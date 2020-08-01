@@ -9,11 +9,25 @@ assent: "2011-08-29"
 
 # Education Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/66-education-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/66-education-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/66/en/2011-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/66-education-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/66-education-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/66/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 29 August 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2011: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -56,8 +70,6 @@ This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legi
 (3) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **international student**, at any time, means a person who is not then a domestic student
-
-.
 
 (4) [Section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is repealed.
 
@@ -170,8 +182,6 @@ This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legi
 >
 > **international student** has the same meaning as in section 2(1)
 
-.
-
 <a id="DLM3882501"></a>
 
 #### 16 Object of provisions relating to tertiary education
@@ -212,8 +222,6 @@ This Act amends the [Education Act 1989](https://github.com/joshmcarthur/nz-legi
 >
 > - (a) leads to an award; but
 > - (b) does not, of itself, lead to an award of a qualification listed on the Qualifications Framework
-
-.
 
 (3) The definition of **domestic student** in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by omitting “foreign” and substituting “international”.
 
@@ -340,8 +348,6 @@ The heading to [Part 16](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 > - (c) details of the education or training in which they are so enrolled, and details of the fees for that education or training:
 
-.
-
 (2) [Sections 226A(6)(d) and (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) are amended by omitting “course” and substituting in each case “education or training”.
 
 (3) [Section 226A(6)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding “or for the determination or provision of an allowance or a benefit”.
@@ -378,8 +384,6 @@ The heading to [Part 16](https://github.com/joshmcarthur/nz-legislation/blob/gui
 (3) [Section 227(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following paragraph after paragraph (a):
 
 > - (ab) the fee for the provision of student services (if any) determined under subsection (1B); and
-
-.
 
 <a id="DLM3612085"></a>
 
@@ -981,8 +985,6 @@ The definition of **international student** in [section 238D](https://github.com
 
 > - (c) in relation to a provider, is an international student as defined in section 2(1)
 
-.
-
 <a id="DLM3612268"></a>
 
 #### 34 New section 238EA inserted
@@ -1023,8 +1025,6 @@ The following section is inserted after [section 238E](https://github.com/joshmc
 
 > - (b) to exercise in relation to universities in accordance with section 253A the powers of the Qualifications Authority under sections 249 to 251C, 254A(2)(b), and 255:
 > - (ba) to list university qualifications on the Qualifications Framework:
-
-.
 
 ### New Part 20 of principal Act substituted
 
@@ -1682,8 +1682,6 @@ The following section is inserted after [section 238E](https://github.com/joshmc
 >
 > 1989 No 80 s 254E
 
-.
-
 ### New Part 21 of principal Act inserted
 
 <a id="DLM3612353"></a>
@@ -2024,8 +2022,6 @@ The heading to [Part 22](https://github.com/joshmcarthur/nz-legislation/blob/gui
 >
 > 1989 No 80 s 292(12)
 
-.
-
 <a id="DLM3612388"></a>
 
 ## Part 2 Transitional arrangements and amendments to other enactments
@@ -2083,12 +2079,12 @@ On the commencement of this Act,—
 (1) A registered private training establishment that existed immediately before the commencement of this Act must, in order to maintain its registration,—
 
 - (a) do the following things within 6 months of the commencement of this Act:
-  - (i) give the Authority a statutory declaration from each governing member of the establishment that satisfies the requirements of section 232D(2)(c)(i) and (ii); and
+  - (i) give the Authority a statutory declaration from each governing member of the establishment that satisfies the requirements of [section 232D(2)(c)(i) and (ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); and
   - (ii) satisfy the Authority that it complies with the requirements of [section 233(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) relating to the provision of certain information; and
 - (b) provide, within 6 months of receiving a request from the Authority, any application or information required by the Authority for the purpose of determining whether each governing member of the establishment is a fit and proper person; and
 - (c) satisfy the Authority, within 3 years of the commencement of this Act, that each governing member of the establishment is a fit and proper person.
 
-(2) A failure to comply with subsection (1) is a failure to meet the relevant criteria set out in [section 233(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and section 233D applies accordingly.
+(2) A failure to comply with subsection (1) is a failure to meet the relevant criteria set out in [section 233(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [section 233D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) applies accordingly.
 
 (3) In subsection (1), a **registered private training establishment** means a private training establishment that was granted registration by the Authority under [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act before it was amended by this Act.
 
@@ -2158,16 +2154,20 @@ The [Education (Change of Name of Education Entities) Order 2000](https://github
 
 [Education (Change of Name of Education Entities) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md)
 
-**Legislative history**
+**Reprints notes**
 
-2011-04-06 Introduction (Bill 279–1)
+### 1 General
 
-2011-04-12 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-07-19 Reported from Education and Science Committee (Bill 279–2)
+### 2 Legal status
 
-2011-08-16 Second reading, committee of the whole House, and third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2011-08-29 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Ministry of Education.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
