@@ -10,7 +10,9 @@ gazetted: "2020-02-20"
 
 # Minimum Wage Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/9/en/2020-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/9-minimum-wage-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/9/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 17th day of February 2020
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 This order is made under [sections 4](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74414), [4A](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174301), and [4B](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM5174309) of the [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74092)—
 
@@ -54,7 +62,7 @@ This order comes into force on 1 April 2020.
   - (i) a starting-out worker; or
   - (ii) a trainee
 
-**industry training programme** means an industry training programme that leads to a qualification that is registered on the New Zealand Qualifications Framework maintained by the New Zealand Qualifications Authority pursuant to its functions under [section 246A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**industry training programme** means an industry training programme that leads to a qualification that is registered on the New Zealand Qualifications Framework maintained by the New Zealand Qualifications Authority pursuant to its functions under [section 433](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172270) of the Education and Training Act 2020
 
 **specified social security benefit** means the following:
 
@@ -84,6 +92,12 @@ This order comes into force on 1 April 2020.
 - (b) is not involved in supervising or training other workers.
 
 (2) Terms or expressions used and not defined in this order but defined in the Act have, in this order, the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **industry training programme**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS310290"></a>
 
@@ -148,30 +162,24 @@ The [Minimum Wage Order 2019](https://github.com/joshmcarthur/nz-legislation/blo
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS310295"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 1 April 2020, revokes and replaces the [Minimum Wage Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/22-minimum-wage-order-2019.md).
-
-This order increases the minimum rates of pay for adult workers, starting-out workers, and trainees. The new minimum hourly rates of pay are as follows:
-
-- $18.90 per hour for adult workers (increased from $17.70 per hour); and
-- $15.12 per hour for starting-out workers and trainees (increased from $14.16 per hour).
-
-**Regulatory impact assessment**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment on 5 December 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.mbie.govt.nz/business-and-employment/employment-and-skills/employment-legislation-reviews/minimum-wage-reviews/
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 February 2020.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Minimum Wage Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
