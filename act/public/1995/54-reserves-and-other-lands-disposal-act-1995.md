@@ -9,9 +9,9 @@ assent: "1995-10-03"
 
 # Reserves and Other Lands Disposal Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/54/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/54-reserves-and-other-lands-disposal-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/54/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 3 October 1995
 
@@ -98,13 +98,23 @@ are hereby revoked.
 
 - (a) 5 members appointed by the Trustees of Pukeroa-Oruawhata:
 - (b) 1 member appointed by the Trustees of Pukeroa-Oruawhata who shall be the Chairperson:
-- (c) 1 member appointed by the Board of Trustees of Rotorua Boys High School:
-- (d) 1 member appointed by the Board of Trustees of Rotorua Girls High School:
-- (e) 1 member appointed by the Board of Trustees of Western Heights High School:
-- (f) 1 member appointed by the Board of Trustees of Rotorua Lakes High School:
-- (g) 1 member appointed by the Board of Trustees of John Paul College.
+- (c) 1 member appointed by the Board of Rotorua Boys High School:
+- (d) 1 member appointed by the Board of Rotorua Girls High School:
+- (e) 1 member appointed by the Board of Western Heights High School:
+- (f) 1 member appointed by the Board of Rotorua Lakes High School:
+- (g) 1 member appointed by the Board of John Paul College.
 
 (4) The members of the Board shall from time to time appoint one of their number to be the Deputy Chairperson.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)(d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)(e): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)(f): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 6(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM368693"></a>
 
@@ -416,5 +426,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
