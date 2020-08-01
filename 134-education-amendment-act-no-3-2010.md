@@ -9,11 +9,25 @@ assent: "2010-12-20"
 
 # Education Amendment Act (No 3) 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/134-education-amendment-act-no-3-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/134-education-amendment-act-no-3-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/134/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/134-education-amendment-act-no-3-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/134-education-amendment-act-no-3-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/134/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 20 December 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act (No 3) 2010: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -98,8 +112,6 @@ The rest of this Act comes into force on 21 December 2010
 >   - (v) a registered establishment; and
 > - (b) may include work experience (other than work experience obtained by a student under section 71) as part of the programme that is approved by the provider of the secondary or tertiary component of the programme
 
-.
-
 <a id="DLM3025344"></a>
 
 #### 5 New section 4E inserted
@@ -143,13 +155,9 @@ The following section is inserted after [section 4D](https://github.com/joshmcar
 
 > - (ab) in the case of a person who is a student participating in a secondary-tertiary programme, when the employment interferes with the person's ability to undertake the secondary-tertiary programme; or
 
-.
-
 (2) [Section 30(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting the following subparagraph after subparagraph (i):
 
 > - (ia) in the case of a person who is a participating student, interferes with the person's ability to undertake his or her secondary-tertiary programme; or
-
-.
 
 <a id="DLM3025349"></a>
 
@@ -677,8 +685,6 @@ The following section is inserted after [section 120B](https://github.com/joshmc
 > - (fb) being the employer of a person to whom section 120C(1) applies, and the board of a State school, the managers of a school registered under section 35A, or the person or body who appoints staff at an early childhood education and care service, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
 > - (fc) being a person to whom section 120C(1) applies, carries out any of the duties of the teaching position in which he or she is employed; or
 
-.
-
 <a id="DLM3369509"></a>
 
 #### 21 Interpretation
@@ -688,8 +694,6 @@ The following section is inserted after [section 120B](https://github.com/joshmc
 > **authorised person** means the holder of an authority
 >
 > **authority** means a limited authority to teach given under Part 10
-
-.
 
 <a id="DLM3332004"></a>
 
@@ -789,13 +793,9 @@ The following sections are inserted after [section 139AZC](https://github.com/jo
 
 > - (b) to provide advice to the Minister on the activities and performance of tertiary education organisations and the tertiary education sector generally; and
 
-.
-
 (2) [Section 159F(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by repealing paragraph (c) and substituting the following paragraph:
 
 > - (c) to provide advice to the Minister on the implementation of policy and on the operational implications of new policy initiatives; and
-
-.
 
 <a id="DLM3025396"></a>
 
@@ -811,8 +811,6 @@ The following sections are inserted after [section 139AZC](https://github.com/jo
 
 > - (iiia) allows, or will allow, every foreign student enrolled for a course of study or training (other than a course of less than 3 months' duration) to withdraw from it at any time within the period specified in the notice made under section 236AB; and
 > - (iiib) refunds, or will refund, to every foreign student who so withdraws, without deduction, at least so much of any payment, or of the sum of any payments, made by the student to the establishment in respect of that course, and, if withdrawal from that course also constitutes withdrawal from the establishment as a whole, in respect of enrolment at the establishment, as exceeds the percentage specified in the notice made under section 236AB; and
-
-.
 
 (5) [Section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by adding the following subsection:
 
@@ -881,8 +879,6 @@ The following section is inserted after [section 236A](https://github.com/joshmc
 >   - (i) in close proximity to the children and are able to be contacted; and
 >   - (ii) able to resume responsibility for the children at short notice:
 
-.
-
 (2) [Section 310(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting “any of paragraphs (a) to (h) or paragraph (i) of” after “described in” in each place where it appears.
 
 ### Amendments to Education Act 1964
@@ -923,7 +919,7 @@ The following section is inserted after [section 236A](https://github.com/joshmc
 
 (1) In this section,—
 
-- (a) **old section 35A** means the [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 repealed by [section 11](#DLM3025364) of this Act; and
+- (a) **old section 35A** means the section 35A of the Education Act 1989 repealed by [section 11](#DLM3025364) of this Act; and
 - (b) **new section 35A** means the [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 substituted by [section 11](#DLM3025364) of this Act.
 
 (2) A school that, immediately before new [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) comes into force, is or is deemed to be fully registered as a school of a particular description or descriptions under old section 35A, is to be regarded as fully registered as a school of that description or those descriptions under new section 35A.
@@ -934,23 +930,23 @@ The following section is inserted after [section 236A](https://github.com/joshmc
 
 (5) Despite subsection (4), when the Secretary is deciding whether to fully register a school to which that subsection applies, he or she must do so as if—
 
-- (a) old [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) had not been repealed by [section 11](#DLM3025364) of this Act, but continued in force; and
-- (b) he or she were considering under old [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) whether to fully register a provisionally registered school.
+- (a) old section 35A had not been repealed by [section 11](#DLM3025364) of this Act, but continued in force; and
+- (b) he or she were considering under old section 35A whether to fully register a provisionally registered school.
 
-**Legislative history**
+**Reprints notes**
 
-2010-06-17 Introduction (Bill 169–1)
+### 1 General
 
-2010-06-30 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act (No 3) 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-10-20 Interim report of Education and Science Committee
+### 2 Legal status
 
-2010-11-02 Reported from Education and Science Committee (Bill 169–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2010-11-16 Second reading
+### 3 Editorial and format changes
 
-2010-12-09 Committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2010-12-20 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
