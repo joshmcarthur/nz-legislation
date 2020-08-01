@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2020
+**Version as at:** 1 August 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -832,7 +832,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.1 | User of traction engine in public place fails to carry and produce copy of prescribed qualification on demand by enforcement officer | 1,000 | — | 55 | — |
 | *Traffic Control Devices 2004 (54002):* |  |  |  |  |  |
 | 13.3 | Responsibilities of operators of manually controlled stop signs | 500 | 500 | 150 | 150 |
-| 13.4 | Responsibilities of members of Boards of Trustees | 500 | 500 | 150 | 150 |
+| 13.4 | Responsibilities of members of school boards | 500 | 500 | 150 | 150 |
 | 13.6A | Responsibilities of school bus operators | 500 | 500 | 150 | 150 |
 | 13.7 | Responsibilities of all persons | 1,000 | 1,000 | 150 | 150 |
 | *Tyres and Wheels 2001 (32013):\** |  |  |  |  |  |
@@ -904,6 +904,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1: amended, on 17 January 2020, by [regulation 4](../2019/302-land-transport-offences-and-penalties-amendment-regulations-no-2-2019.md#LMS286348) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2019 (LI 2019/302).
 - Schedule 1: amended, on 10 January 2020, by [regulation 4](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286190) of the Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019 (LI 2019/303).
 - Schedule 1: amended, on 1 June 2019, by [regulation 4(1)](../2019/74-land-transport-offences-and-penalties-amendment-regulations-2019.md#LMS136693) of the Land Transport (Offences and Penalties) Amendment Regulations 2019 (LI 2019/74).
@@ -2299,6 +2300,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Land Transport (Offences and Penalties) Amendment Regulations (No 3) 2019](../2019/303-land-transport-offences-and-penalties-amendment-regulations-no-3-2019.md#LMS286183) (LI 2019/303)
 
