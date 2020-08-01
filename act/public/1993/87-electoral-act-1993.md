@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 17 August 1993
 
@@ -221,7 +221,7 @@ This Act may be cited as the Electoral Act 1993.
 
 - (a) means a person employed in the service of the Crown, not being honorary service; and
 - (b) includes a person employed in—
-  - (i) the Education service as defined in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+  - (i) the education service as defined in [section 10(7)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
   - (ii) the Cook Islands Public Service; or
   - (iii) the Western Samoan Public Service; and
 - (ba) includes an electoral official; but
@@ -343,6 +343,7 @@ he or she shall not by reason of that membership be deemed to be a public servan
 - Section 3(1) **public inspection period** paragraph (a): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public inspection period** paragraph (b): amended, on 1 October 2010, by [section 32(2)(a)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469790) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (b)(i): substituted, on 3 May 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
+- Section 3(1) **public servant** paragraph (b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 3(1) **public servant** paragraph (b)(iii): amended, on 1 October 2010, by [section 5(4)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (ba): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
 - Section 3(1) **public servant** paragraph (bb): inserted, on 1 October 2010, by [section 5(5)](../2010/26-electoral-administration-amendment-act-2010.md#DLM2469726) of the Electoral (Administration) Amendment Act 2010 (2010 No 26).
@@ -1890,7 +1891,7 @@ the period of leave shall, if the employer so determines after consultation with
 
 (5) During the period of his or her leave, the State servant shall not be required or permitted to carry out any of his or her official duties, nor shall he or she be entitled to receive any salary or other remuneration as a State servant in respect of that period or any part thereof, except to the extent to which he or she takes during that period any leave with pay to which he or she is entitled:
 
-provided that a candidate who, at the time of his or her nomination or of the inclusion of his or her name in a list submitted under [section 127](#DLM309429), is a member of the staff of a university or a university college, or the New Zealand Institute of Skills and Technology (**NZIST**) or an NZIST subsidiary that provides education or training (or both), or a wananga, community college, or teachers college may continue to teach or supervise the studies of students at that university, or university college, NZIST, an NZIST subsidiary, a wananga, a community college, or a teachers college who are preparing for an examination and may engage in marking the examination papers of such students, and may receive remuneration in respect of such teaching, supervision, and marking.
+provided that a candidate who, at the time of his or her nomination or of the inclusion of his or her name in a list submitted under [section 127](#DLM309429), is a member of the staff of an institution (as defined in the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)) may continue to teach or supervise the studies of students at that institution who are preparing for an examination and may engage in marking the examination papers of such students, and may receive remuneration in respect of such teaching, supervision, and marking.
 
 (6) Except as provided in the foregoing provisions of this section, a candidate’s rights as a State servant shall not be affected by his or her candidature.
 
@@ -1899,7 +1900,7 @@ provided that a candidate who, at the time of his or her nomination or of the in
 <details><summary>Amendment history</summary>
 
 - Section 52(1)(b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 52(5): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 52(5): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -15105,6 +15106,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 [Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363969) (2020 No 34)
 
 [Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848) (2020 No 26)
@@ -15112,8 +15115,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Electoral (Expenditure Limit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/92-electoral-expenditure-limit-order-2020.md) (LI 2020/92)
 
 Electoral Amendment Act 2020 (2020 No 2): [Part 1](../2020/2-electoral-amendment-act-2020.md#LMS234393)
-
-Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 [Electoral Amendment Act 2019](../2019/72-electoral-amendment-act-2019.md#LMS284935) (2019 No 72)
 
