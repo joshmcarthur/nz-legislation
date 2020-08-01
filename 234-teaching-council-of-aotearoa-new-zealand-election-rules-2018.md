@@ -10,7 +10,15 @@ gazetted: "2018-11-15"
 
 # Teaching Council of Aotearoa New Zealand Election Rules 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/234/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/234-teaching-council-of-aotearoa-new-zealand-election-rules-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/234/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Teaching Council of Aotearoa New Zealand.
 
 Pursuant to [section 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Teaching Council of Aotearoa New Zealand, after consultation in accordance with subsection (3) of that section, makes the following rules.
 
@@ -34,7 +42,7 @@ These rules come into force on the day after the date of their notification in t
 
 In these rules, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **by post**, in respect of an electronically uncontactable person, means posted to the person’s address as set out in the register of teachers
 
@@ -44,7 +52,7 @@ In these rules, unless the context otherwise requires,—
 
 **counting program** means a computer application that is used to implement the New Zealand method of counting single transferable votes in elections for elected members
 
-**currently authorised person** means a person who holds a limited authority to teach granted under [section 366](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**currently authorised person** means a person who holds a limited authority to teach granted under [clause 16](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171867) of Schedule 3 of the Act
 
 **cut-off date** means, in relation to the preparation of rolls for any election, the date, set by the returning officer under [rule 9(2)](#LMS121416), on which the rolls close
 
@@ -110,6 +118,13 @@ In these rules, unless the context otherwise requires,—
 
 SR 2002/192 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 3 **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3 **currently authorised person**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="LMS121410"></a>
 
 ## Part 1 Timing of elections
@@ -118,7 +133,7 @@ SR 2002/192 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 4 Dates on which elections must be held
 
-(1) The Teaching Council of Aotearoa New Zealand must, as soon as practicable after the commencement of these rules and in accordance with [clause 11H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 1 of the Act, fix a date for the first election of the 7 elected members of the Teaching Council.
+(1) The Teaching Council of Aotearoa New Zealand must, as soon as practicable after the commencement of these rules and in accordance with [clause 4(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177648) of Schedule 20 of the Act, fix a date for the first election of the 7 elected members of the Teaching Council.
 
 (2) Subsequent elections of elected members must be held every 3 years on a date—
 
@@ -127,6 +142,12 @@ SR 2002/192 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 SR 2002/192 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 4(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="LMS121409"></a>
 
 #### 5 Filling extraordinary vacancies
@@ -134,7 +155,7 @@ SR 2002/192 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 (1) This rule applies if—
 
 - (a) an extraordinary vacancy occurs; and
-- (b) the Teaching Council decides, under [clause 4A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 21 of the Act, to—
+- (b) the Teaching Council decides, under [clause 5(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172260) of Schedule 19 of the Act, to—
   - (i) appoint a replacement; or
   - (ii) hold an election for a replacement.
 
@@ -153,6 +174,12 @@ SR 2002/192 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - (d) if no candidate from the previous triennial election is available to serve, the Teaching Council may, after consultation with the sector as it considers appropriate, appoint an eligible person from the sector for which the vacancy exists.
 
 SR 2002/192 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 5(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS121412"></a>
 
@@ -254,11 +281,17 @@ SR 2002/192 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
   - (ii) be working in the field of initial teacher education or the field of ongoing teacher education, or both; or
 - (c) in respect of the early childhood education service leaders sector, be an early childhood education service leader who will be a registered teacher and hold a current practising certificate.
 
-(7) For the purposes of subclause (6)(a), a person is to be treated as not holding a current practising certificate on the cut-off date or election day if the person’s practising certificate is subject to an interim suspension under [section 402](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(7) For the purposes of subclause (6)(a), a person is to be treated as not holding a current practising certificate on the cut-off date or election day if the person’s practising certificate is subject to an interim suspension under [section 498](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172237) of the Act.
 
 (8) The roll must be made available for inspection on the Teaching Council’s Internet site.
 
 SR 2002/192 [rr 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md), [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 9(7): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS121417"></a>
 
@@ -353,7 +386,7 @@ SR 2002/192 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) The closing time and date for the nomination of candidates must be 12 noon on the 60th day before the election day.
 
-(2) To be nominated as a candidate, a person must meet the criteria set out in [section 380](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) To be nominated as a candidate, a person must meet the criteria set out in [section 475](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172210) of the Act.
 
 (3) A nomination of a person as a candidate for election as an elected member is not valid unless—
 
@@ -382,6 +415,12 @@ SR 2002/192 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (7) The returning officer must determine the validity of every nomination.
 
 SR 2002/192 [r 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS121426"></a>
 
@@ -787,16 +826,24 @@ Dated at Wellington this 13th day of November 2018.
 
 Barbara Ala’alatoa, <br>Chairperson, Teaching Council of Aotearoa New Zealand.
 
-<a id="LMS121462"></a>
-
-## Explanatory note
-
-**This note is not part of the rules, but is intended to indicate their general effect.**
-
-[Section 380](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 provides that the Teaching Council of Aotearoa New Zealand is to consist of 13 members, of which 7 must be elected. This legislative instrument, which comes into force on the day after the date of its notification in the *Gazette*, sets out the rules that apply to those elections.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 November 2018.
 
-These rules are administered by the Teaching Council of Aotearoa New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Teaching Council of Aotearoa New Zealand Election Rules 2018 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
