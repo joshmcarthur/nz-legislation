@@ -10,9 +10,9 @@ gazetted: "2016-06-02"
 
 # Teaching Council Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2018-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/122-education-council-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/122/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 September 2018
+**Version as at:** 1 August 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -26,7 +26,13 @@ These rules are administered by the Teaching Council of Aotearoa New Zealand.
 
 </details>
 
-Pursuant to [section 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Education Council of Aotearoa New Zealand, after consulting in accordance with subsection (3) of that section, makes the following rules.
+Pursuant to [section 388](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Teaching Council of Aotearoa New Zealand, after consulting in accordance with subsection (3) of that section, makes the following rules.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 **Rules**
 
@@ -58,7 +64,7 @@ These rules come into force on 1 July 2016.
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **chief executive** means the chief executive of the Teaching Council
 
@@ -67,7 +73,7 @@ These rules come into force on 1 July 2016.
 - (a) who is under the age of 16 years; or
 - (b) who is, or was at the relevant time, a learner at a school or an early childhood education service
 
-**Code of Professional Responsibility** means the code of conduct for teachers established and maintained by the Teaching Council under [section 387](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Code of Professional Responsibility** means the code of conduct for teachers established and maintained by the Teaching Council under [section 485](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172220) of the Act
 
 **Competence Authority** means the Competence Authority established under the Act and these rules
 
@@ -89,7 +95,7 @@ These rules come into force on 1 July 2016.
 
 **investigator** means a person appointed by the Teaching Council to act as an investigator under these rules
 
-**list of authorised persons** means the list of persons who have a limited authority to teach, kept under [section 371](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**list of authorised persons** means the list of persons who have a limited authority to teach, kept under [clause 21](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171872) of Schedule 3 of the Act
 
 **panel** means a panel of the Complaints Assessment Committee, the Competence Authority, or the Disciplinary Tribunal, as applicable
 
@@ -97,21 +103,23 @@ These rules come into force on 1 July 2016.
 
 **psychoactive substance** has the meaning given in [section 9](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
-**register** means the register kept under [section 359](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**register** means the register kept under [clause 8](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171852) of Schedule 3 of the Act
 
-**Registration Panel** means the group of persons to whom the Teaching Council has delegated, under [section 389](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and [rule 60B](#LMS44790), powers relating to applications for teacher registration
+**Registration Panel** means the group of persons to whom the Teaching Council has delegated, under [section 487](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172222) of the Act and [rule 60B](#LMS44790), powers relating to applications for teacher registration
 
 **report** means a mandatory report described in [rule 7(1)](#DLM6851903)
 
-**Teaching Council** means the body continued and renamed the Teaching Council of Aotearoa New Zealand under [section 379(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+**Teaching Council** means the Teaching Council of Aotearoa New Zealand continued by [section 474](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172209) of the Act.
 
 (2) A term that is used in these rules and defined in the Act but not defined in these rules has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
+- Rule 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **chief executive**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **child or young person** paragraph (b): amended, on 19 May 2018, by [rule 4(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **Code of Professional Responsibility**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **Code of Professional Responsibility**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Code of Professional Responsibility**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **competence assessor**: revoked, on 19 May 2018, by [rule 4(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **Competence Authority**: replaced, on 19 May 2018, by [rule 4(3)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
@@ -120,13 +128,16 @@ These rules come into force on 1 July 2016.
 - Rule 3(1) **impairment process**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **initiator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **investigator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 3(1) **list of authorised persons**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **panel**: amended, on 19 May 2018, by [rule 4(4)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **professional practice evaluator**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 3(1) **professional practice evaluator**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 3(1) **psychoactive substance**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **register**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Registration Panel**: inserted, on 19 May 2018, by [rule 4(5)](../2018/59-education-council-amendment-rules-2018.md#LMS22509) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 3(1) **Registration Panel**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 3(1) **Registration Panel**: amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
-- Rule 3(1) **Teaching Council**: inserted, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 3(1) **Teaching Council**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -195,21 +206,28 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 (1) This Part applies to mandatory reporting to the Teaching Council of the following matters:
 
-- (a) a dismissal or resignation of a teacher, under [section 392](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
-- (b) a complaint about a teacher who is a former employee, under [section 393](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
-- (c) possible serious misconduct of a teacher, under [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
-- (d) a failure of a teacher to reach the required level of competence, under [section 395](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
-- (e) a conviction of a teacher, under [section 397](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (a) a dismissal or resignation of a teacher, under [section 489](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172226) of the Act:
+- (b) a complaint about a teacher who is a former employee, under [section 490](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172227) of the Act:
+- (c) possible serious misconduct of a teacher, under [section 491](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172228) of the Act:
+- (d) a failure of a teacher to reach the required level of competence, under [section 492](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172229) of the Act:
+- (e) a conviction of a teacher, under [section 493](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172231) of the Act.
 
 (2) This Part also applies to complaints to the Teaching Council about the following matters:
 
-- (a) the conduct of a teacher, made under [section 399](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act:
-- (b) a teacher’s competence, made under [section 410](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (a) the conduct of a teacher, made under [section 495](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172234) of the Act:
+- (b) a teacher’s competence, made under [section 506](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 7(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 7(1)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 7(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 7(1)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 7(1)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 7(1)(e): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 7(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 7(2)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 7(2)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -275,12 +293,14 @@ This Part applies to—
 
 - (a) reports; and
 - (b) complaints; and
-- (c) matters relating to teacher conduct that the Teaching Council may refer to the Complaints Assessment Committee of its own motion under [section 400(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
-- (d) matters relating to teacher competence that the Teaching Council may investigate of its own motion under [section 410(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (c) matters relating to teacher conduct that the Teaching Council may refer to the Complaints Assessment Committee of its own motion under [section 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) of the Act; and
+- (d) matters relating to teacher competence that the Teaching Council may investigate of its own motion under [section 506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act.
 
 <details><summary>Amendment history</summary>
 
+- Rule 10(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 10(c): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 10(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 10(d): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -296,15 +316,17 @@ This Part applies to—
 - (c) refer the report or complaint, or part of the report or complaint, to the Complaints Assessment Committee, a professional practice evaluator, the Teaching Council, or the teacher’s current employer, as applicable:
 - (d) take no further action.
 
-(2) This rule does not limit the power of the Teaching Council (acting through the chief executive) to investigate and refer matters of its own motion in accordance with [section 400(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [410(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) This rule does not limit the power of the Teaching Council (acting through the chief executive) to investigate and refer matters of its own motion in accordance with [sections 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act.
 
-(3) When a matter is referred to the Complaints Assessment Committee or another body in accordance with [section 400(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [410(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, it is to be treated as if a report or complaint had been made, subject to all necessary modifications in procedure.
+(3) When a matter is referred to the Complaints Assessment Committee or another body in accordance with [sections 496(2)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [506(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172248) of the Act, it is to be treated as if a report or complaint had been made, subject to all necessary modifications in procedure.
 
 <details><summary>Amendment history</summary>
 
 - Rule 11(1)(c): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 11(1)(c): amended, on 19 May 2018, by [rule 7](../2018/59-education-council-amendment-rules-2018.md#LMS22513) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 11(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 11(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
+- Rule 11(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -378,7 +400,13 @@ This Part applies to reports and complaints about teacher conduct referred to th
 
 (2) An investigator is appointed by the chief executive to conduct investigations for the Complaints Assessment Committee and must not be a member of the Complaints Assessment Committee.
 
-(3) The investigator may require information to be provided to him or her under [section 400(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [401(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(3) The investigator may require information to be provided to him or her under [sections 496(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172235) and [497(7)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172236) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 15(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6852035"></a>
 
@@ -404,7 +432,7 @@ This Part applies to reports and complaints about teacher conduct referred to th
 
 (2) A request for a teacher to be heard in person must not be unreasonably refused.
 
-(3) Before taking any action available to it under [section 401](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the Complaints Assessment Committee may—
+(3) Before taking any action available to it under [section 497](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172236) of the Act, the Complaints Assessment Committee may—
 
 - (a) adjourn the matter for further consideration; or
 - (b) refer the matter back to the investigator for further investigation.
@@ -417,6 +445,12 @@ This Part applies to reports and complaints about teacher conduct referred to th
 (5) If the Complaints Assessment Committee decides that it will hear from the teacher concerned or the initiator, or another person, it may hear from him or her by telephone conference or video link, or by any other means that are necessary or convenient.
 
 (6) In the case of a complaint of misconduct that the Complaints Assessment Committee is satisfied is not serious misconduct, the Complaints Assessment Committee must use reasonable efforts to reach agreement between the teacher and the initiator on the course of action to be taken.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Notice of decision and referral to Disciplinary Tribunal
 
@@ -562,7 +596,7 @@ The chairperson of the Disciplinary Tribunal, or a chairperson of a panel, may m
 
 #### 29 Persons who may be present when hearing held in private
 
-If a hearing or part of a hearing is held in private in accordance with [section 405(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, only the following people may be present:
+If a hearing or part of a hearing is held in private in accordance with [section 501(4)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act, only the following people may be present:
 
 - (a) members of the Disciplinary Tribunal; and
 - (b) any administrative officers that the chairperson considers are necessary; and
@@ -571,15 +605,27 @@ If a hearing or part of a hearing is held in private in accordance with [section
 - (e) the witness presenting evidence, and the witness’s support person; and
 - (f) any other person expressly authorised by the Disciplinary Tribunal to be present.
 
+<details><summary>Amendment history</summary>
+
+- Rule 29: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 ### Revocation of order prohibiting publication
 
 <a id="DLM6852055"></a>
 
 #### 30 Application for revocation of order prohibiting publication
 
-(1) Any person may apply to the Disciplinary Tribunal for revocation of an order prohibiting publication made under [section 405(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(1) Any person may apply to the Disciplinary Tribunal for revocation of an order prohibiting publication made under [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act.
 
 (2) The Disciplinary Tribunal may grant the application if it is of the opinion that it is proper to do so, having regard to the interests of any person (including the privacy of any initiator) and to the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Evidence and powers of investigation of Disciplinary Tribunal
 
@@ -633,11 +679,18 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 - (a) the person must be advised that he or she has the right to give evidence in private; and
 - (b) the person must be asked whether he or she would like to give evidence in private; and
-- (c) the Tribunal must consider whether it is proper to make an order, in accordance with [section 405(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
+- (c) the Tribunal must consider whether it is proper to make an order, in accordance with [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
 
 (3) The Disciplinary Tribunal, in its discretion, may arrange for a person described in subclause (1) to give evidence by way of video link or any other alternative means.
 
-(4) If evidence before the Disciplinary Tribunal includes details relating to a person described in subclause (1), the Tribunal must consider whether it is proper to make an order, in accordance with [section 405(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
+(4) If evidence before the Disciplinary Tribunal includes details relating to a person described in subclause (1), the Tribunal must consider whether it is proper to make an order, in accordance with [section 501(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172240) of the Act, prohibiting publication of the name or particulars of the affairs of the person.
+
+<details><summary>Amendment history</summary>
+
+- Rule 34(2)(c): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 34(4): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Orders of Disciplinary Tribunal
 
@@ -673,7 +726,13 @@ At a hearing, the Disciplinary Tribunal may receive as evidence any document, re
 
 #### 36 Determination of application for interim suspension
 
-On receipt of an application for interim suspension under [section 402](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, the chairperson of the Disciplinary Tribunal must consult, by telephone, email, or another method that is reasonably available, with at least 2 other members of the Tribunal as to whether the teacher’s practising certificate or authority to teach should be suspended.
+On receipt of an application for interim suspension under [section 498](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172237) of the Act, the chairperson of the Disciplinary Tribunal must consult, by telephone, email, or another method that is reasonably available, with at least 2 other members of the Tribunal as to whether the teacher’s practising certificate or authority to teach should be suspended.
+
+<details><summary>Amendment history</summary>
+
+- Rule 36: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6852065"></a>
 
@@ -736,13 +795,14 @@ A matter concerning a teacher’s competence must be investigated only if it can
 - (b) arranging and, if necessary, attending meetings between the teacher and other people:
 - (c) seeking further information from the teacher or the initiator:
 - (d) referring the teacher to an impairment process:
-- (e) requiring the teacher’s employer or former employer to provide information in addition to information that has already been provided under [section 411](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (e) requiring the teacher’s employer or former employer to provide information in addition to information that has already been provided under [section 507](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172249) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 40 heading: amended, on 19 May 2018, by [rule 10(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 40(1): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 40(2): amended, on 19 May 2018, by [rule 10(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22516) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 40(2)(e): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -754,7 +814,7 @@ A matter concerning a teacher’s competence must be investigated only if it can
 
 (2) The report must include an assessment from the professional practice evaluator as to whether the teacher has attained the required level of competence.
 
-(3) If the assessment is that the teacher has not attained the required level of competence, then the report may recommend an appropriate outcome (as set out in [section 412](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act).
+(3) If the assessment is that the teacher has not attained the required level of competence, then the report may recommend an appropriate outcome (as set out in [section 508](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172250) of the Act).
 
 (4) A copy of the report must be provided to the teacher.
 
@@ -763,6 +823,7 @@ A matter concerning a teacher’s competence must be investigated only if it can
 - Rule 41 heading: amended, on 19 May 2018, by [rule 11(1)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 41(1): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
 - Rule 41(2): amended, on 19 May 2018, by [rule 11(2)](../2018/59-education-council-amendment-rules-2018.md#LMS22517) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 41(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -931,12 +992,12 @@ The chief executive must, as soon as practicable, give written notice of the dec
 
 (1) This Part applies to an application for registration as a teacher if—
 
-- (a) the application raises concerns as to whether the applicant is of good character under [section 353(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (b) the application raises concerns as to whether the applicant is fit to be a teacher under [section 353(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
+- (a) the application raises concerns as to whether the applicant is of good character under [clause 2(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171846) of Schedule 3 of the Act; or
+- (b) the application raises concerns as to whether the applicant is fit to be a teacher under [clause 2(b)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171846) of Schedule 3 of the Act; or
 - (c) the applicant has previously applied to register as a teacher and that application was declined; or
-- (d) the applicant was previously registered as a teacher and that registration was cancelled under [section 357](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (e) the applicant previously held a practising certificate that was cancelled under [section 362](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (f) the application raises concerns relating to other criteria in [section 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act that the Teaching Council decides ought to be referred to the Registration Panel.
+- (d) the applicant was previously registered as a teacher and that registration was cancelled under [clause 6](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171850) of Schedule 3 of the Act; or
+- (e) the applicant previously held a practising certificate that was cancelled under [clause 11](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171861) of Schedule 3 of the Act; or
+- (f) the application raises concerns relating to other criteria in [clause 2](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171846) of Schedule 3 of the Act that the Teaching Council decides ought to be referred to the Registration Panel.
 
 (2) If any of the criteria in subclause (1) apply, the chief executive may refer the application to the Registration Panel.
 
@@ -945,6 +1006,11 @@ The chief executive must, as soon as practicable, give written notice of the dec
 <details><summary>Amendment history</summary>
 
 - Rule 48A: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 48A(1)(a): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 48A(1)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 48A(1)(d): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 48A(1)(e): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 48A(1)(f): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 48A(1)(f): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -990,7 +1056,7 @@ The chief executive must, as soon as practicable, give written notice of the dec
 
 #### 48C Meeting of Registration Panel regarding application for registration
 
-(1) At a meeting of the Registration Panel, the Registration Panel must consider an application for registration that has been referred to it and decide if the application meets the criteria for registration in [section 353](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(1) At a meeting of the Registration Panel, the Registration Panel must consider an application for registration that has been referred to it and decide if the application meets the criteria for registration in [clause 2](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171846) of Schedule 3 of the Act.
 
 (2) The applicant must be given a reasonable opportunity to be heard, in person or by counsel or another representative, at the meeting.
 
@@ -1011,6 +1077,7 @@ The chief executive must, as soon as practicable, give written notice of the dec
 <details><summary>Amendment history</summary>
 
 - Rule 48C: inserted, on 19 May 2018, by [rule 20](../2018/59-education-council-amendment-rules-2018.md#LMS22536) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 48C(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1066,12 +1133,13 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 (1) A Complaints Assessment Committee is established.
 
-(2) The Teaching Council must appoint the members of the Committee, subject to [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) The Teaching Council must appoint the members of the Committee, subject to [section 494](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172233) of the Act.
 
 (3) The Complaints Assessment Committee must comprise at least 5 people.
 
 <details><summary>Amendment history</summary>
 
+- Rule 49(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 49(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -1120,12 +1188,13 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 (1) A Disciplinary Tribunal is established.
 
-(2) The Teaching Council must appoint the members of the Disciplinary Tribunal, subject to [section 398](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) The Teaching Council must appoint the members of the Disciplinary Tribunal, subject to [section 494](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172233) of the Act.
 
 (3) The Disciplinary Tribunal must have at least 5 members.
 
 <details><summary>Amendment history</summary>
 
+- Rule 53(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 53(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -1193,11 +1262,12 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 (1) A Competence Authority is established.
 
-(2) The Teaching Council must appoint the members of the Competence Authority, subject to [section 410AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) The Teaching Council must appoint the members of the Competence Authority, subject to [section 505](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172247) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 57: replaced, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 57(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 57(2): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
 </details>
@@ -1208,11 +1278,12 @@ A notice of the Registration Panel’s decision must be sent to the applicant as
 
 (1) The Competence Authority must have at least 5 members.
 
-(2) All members must hold a current practising certificate except for members appointed under [section 410AA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+(2) All members must hold a current practising certificate except for members appointed under [section 505(3)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172247) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Rule 58: replaced, on 19 May 2018, by [rule 23](../2018/59-education-council-amendment-rules-2018.md#LMS22545) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 58(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -1327,7 +1398,7 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 
 #### 60B Powers and functions of Registration Panel
 
-(1) The Teaching Council delegates its powers and functions under [sections 352 to 355](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to the Registration Panel in relation to applications for registration as a teacher to which [Part 7A](#LMS44740) applies.
+(1) The Teaching Council delegates its powers and functions under [clauses 1 to 4](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171845) of Schedule 3 of the Act to the Registration Panel in relation to applications for registration as a teacher to which [Part 7A](#LMS44740) applies.
 
 (2) Registration Panel members are appointed to exercise the powers and perform the functions delegated under subclause (1) in accordance with—
 
@@ -1337,6 +1408,7 @@ The Competence Authority may co-opt up to 2 members onto the Authority for their
 <details><summary>Amendment history</summary>
 
 - Rule 60B: inserted, on 19 May 2018, by [rule 27](../2018/59-education-council-amendment-rules-2018.md#LMS22552) of the Education Council Amendment Rules 2018 (LI 2018/59).
+- Rule 60B(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Rule 60B(1): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 - Rule 60B(2)(b): amended, on 29 September 2018, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md) of the Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35).
 
@@ -1566,9 +1638,15 @@ The following rules are revoked:
 
 #### 3 Possible serious misconduct by teacher that occurred before 19 May 2018
 
-(1) For the purposes of [section 394](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, possible serious misconduct by a teacher that occurred before 19 May 2018 must be reported and dealt with in accordance with the principal rules that were in force immediately before that date.
+(1) For the purposes of [section 491](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172228) of the Act, possible serious misconduct by a teacher that occurred before 19 May 2018 must be reported and dealt with in accordance with the principal rules that were in force immediately before that date.
 
 (2) This clause applies even if the possible serious misconduct was discovered or reported on or after 19 May 2018.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 clause 3(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS44882"></a>
 
@@ -1599,6 +1677,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Teaching Council of Aotearoa New Zealand) Amendment Act 2018 (2018 No 35): [sections 11–12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/35-education-teaching-council-of-aotearoa-new-zealand-amendment-act-2018.md)
 
