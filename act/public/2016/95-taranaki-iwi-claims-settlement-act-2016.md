@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Taranaki Iwi Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/95-taranaki-iwi-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/95/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 **Assent:** 5 December 2016
 
@@ -530,10 +530,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6684953"></a>
 
@@ -942,7 +948,7 @@ The only purposes of the statutory acknowledgement are—
 
 (1) This section amends the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
-(2) In [Schedule 11](../1991/69-resource-management-act-1991.md#DLM241247), insert in its appropriate alphabetical order “Taranaki Iwi Claims Settlement Act 2016”.
+(2) In [Schedule 11](../1991/69-resource-management-act-1991.md#DLM242504), insert in its appropriate alphabetical order “Taranaki Iwi Claims Settlement Act 2016”.
 
 2016-12-06
 
@@ -1107,7 +1113,7 @@ In this subpart,—
 
 (1) The reservation of Opunake site A as a reserve for an endowment for primary education subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
-(2) Opunake site A ceases to be a conservation area subject to the [Conservation Act 1987](../1977/66-reserves-act-1977.md#DLM444304).
+(2) Opunake site A ceases to be a conservation area subject to the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (3) The fee simple estate in Opunake site A vests in the trustees.
 
@@ -2248,7 +2254,13 @@ The RFR landowner may, by notice to the trustees of the 1 or both offer trusts, 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 126(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6685207"></a>
 
@@ -2448,11 +2460,17 @@ The Crown may dispose of RFR land—
 
 (5) To avoid doubt, a notice given under this section does not, of itself, mean that an obligation has arisen under—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (concerning the application of [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 to transfers of land under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)); or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020 (concerning the application of [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 to transfers of land under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)); or
 - (b) [sections 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) and [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990 (concerning the disposal of land of the Corporation); or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 (concerning the requirement to offer back surplus land to a previous owner), or that section as applied by another enactment.
 
 (6) In this section, **dispose of** means to transfer the fee simple estate in the land.
+
+<details><summary>Amendment history</summary>
+
+- Section 140(5)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6685224"></a>
 
@@ -2906,7 +2924,7 @@ where—
 (1) This section applies if the relevant subsidiary—
 
 - (a) makes an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of the Income Tax Act 2007 to become a Māori authority; and
-- (b) at the time when the election is made, has an undistributed charitable amount arising from income that was exempt income under [sections CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) and [CW 42](../2007/97-income-tax-act-2007.md#DLM1513269) of the Income Tax Act 2007 at the time when the income was derived.
+- (b) at the time when the election is made, has an undistributed charitable amount arising from income that was exempt income under [sections CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) and [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007 at the time when the income was derived.
 
 (2) The undistributed charitable amount must be calculated on the date when the relevant subsidiary ceases to be a tax charity under [section 151(1)](#DLM6685246).
 
@@ -3102,5 +3120,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
