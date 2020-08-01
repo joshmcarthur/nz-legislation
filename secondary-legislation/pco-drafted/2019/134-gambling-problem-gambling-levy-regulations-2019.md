@@ -10,9 +10,9 @@ gazetted: "2019-06-20"
 
 # Gambling (Problem Gambling Levy) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2019-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/134/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2019
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -94,11 +94,11 @@ Regulation 5 effect to be shown in the Gambling Act as a history note (see other
 
 #### 6 Problem gambling levy
 
-The levy rates set out in [Schedule 2](#LMS209169) must be paid to the Commissioner by casino operators, gaming machine operators, the Lotteries Commission, and the Racing Industry Transition Agency.
+The levy rates set out in [Schedule 2](#LMS209169) must be paid to the Commissioner by casino operators, gaming machine operators, the Lotteries Commission, and TAB NZ.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 6: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -139,18 +139,18 @@ A gaming machine operator must, no later than the 20th day of each month,—
 
 <a id="LMS209162"></a>
 
-#### 11 Racing Industry Transition Agency must provide return and pay levy
+#### 11 TAB NZ must provide return and pay levy
 
-The Racing Industry Transition Agency must, no later than the 20th day of each month,—
+TAB NZ must, no later than the 20th day of each month,—
 
-- (a) provide to the Commissioner a return, in the prescribed form, of the levy payable by the Racing Industry Transition Agency for racing betting and sports betting on events for which results have been declared during the previous month; and
+- (a) provide to the Commissioner a return, in the prescribed form, of the levy payable by TAB NZ for racing betting and sports betting on events for which results have been declared during the previous month; and
 - (b) pay the levy to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11 heading: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Regulation 11: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Regulation 11(a): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 11 heading: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 11: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 11(a): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -196,11 +196,11 @@ There are no transitional, savings, or related provisions relating to these regu
 | Casino operator | 0.56 |
 | Gaming machine operator | 0.78 |
 | Lotteries Commission | 0.43 |
-| Racing Industry Transition Agency | 0.52 |
+| TAB NZ | 0.52 |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Schedule 2: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -226,6 +226,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Subordinate Legislation Confirmation Act 2019 (2019 No 82): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md)
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
+Subordinate Legislation Confirmation Act 2019 (2019 No 82): [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/82-subordinate-legislation-confirmation-act-2019.md)
