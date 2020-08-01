@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Te Uri o Hau Claims Settlement Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/36-te-uri-o-hau-claims-settlement-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/36/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 17 October 2002
 
@@ -21,13 +21,13 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM154885"></a>
 
 ## Preamble
 
-(1) The [Treaty of Waitangi](#DLM156170) is set out, in Maori and English, in [Schedule 1](#DLM156170):
+(1) The Treaty of Waitangi is set out, in Maori and English, in [Schedule 1](#DLM156170):
 
 #### Land Claims Commission
 
@@ -163,7 +163,7 @@ This Act binds the Crown.
 - (j) the Wahi Tapu sites in the Pouto Forest:
 - (k) Pou Tu o Te Rangi, subject to the appointment of a joint Te Uri o Hau and Kaipara District Council administering body to administer the site as a historic reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
-(6) [Part 5](#DLM155582) contains—
+(6) [Part 5](#DLM1975508) contains—
 
 - (a) an acknowledgement of Te Uri o Hau values in respect of each Kirihipi overlay area (Pouto stewardship area and Manukapua Government Purpose (Wildlife Management) Reserve); and
 - (b) a statutory acknowledgement of the special association of Te Uri o Hau with the statutory areas (Pouto stewardship area, Oruawharo River stewardship area, Mangawhai marginal strip, and that part of Pukekaroro scenic reserve not vested in Te Uri o Hau governance entity); and
@@ -191,7 +191,7 @@ This Act binds the Crown.
 
 #### 6 Acknowledgements and apology
 
-[Sections 7 to 10](#DLM154895) record the acknowledgements and the apology based on these acknowledgements given by the Crown to Te Uri o Hau in the deed of settlement.
+[Sections 7 to 10](#DLM2354900) record the acknowledgements and the apology based on these acknowledgements given by the Crown to Te Uri o Hau in the deed of settlement.
 
 <a id="DLM2354900"></a>
 
@@ -443,9 +443,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 19(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM155548"></a>
 
@@ -623,7 +629,7 @@ The rule against perpetuities or any relevant provisions of the [Perpetuities Ac
 - (a) appoint a joint administering body for Pou Tu o Te Rangi comprising 3 persons nominated by Te Uri o Hau governance entity and 3 persons nominated by the Kaipara District Council; and
 - (b) appoint one of the 3 persons appointed by Te Uri o Hau governance entity as chairperson of the joint administering body and with a casting vote.
 
-(6) The joint administering body appointed under subsection (5) is to be named Pou Tu o Te Rangi joint management committee and is an administering body as defined in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 .
+(6) The joint administering body appointed under subsection (5) is to be named Pou Tu o Te Rangi joint management committee and is an administering body as defined in [section 2(1)](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977.
 
 (7) In this section, **Pou Tu o Te Rangi** means the land described by that name in [Schedule 2](#DLM156174).
 
@@ -1172,7 +1178,7 @@ In this subpart, unless the context otherwise requires,—
 
 **Nohoanga entitlement** means a Nohoanga entitlement granted under this subpart
 
-**Nohoanga site** means an area described in [Schedule 11](#DLM156432)
+**Nohoanga site** means an area described in [Schedule 11](#DLM2476210)
 
 **waterway**—
 
@@ -1200,7 +1206,7 @@ A Nohoanga entitlement is granted to Te Uri o Hau governance entity for the sole
 
 (2) The grant of a Nohoanga entitlement must be—
 
-- (a) in the form in [Schedule 12](#DLM156434) subject to variations referred to in [section 78](#DLM155870); and
+- (a) in the form in [Schedule 12](#DLM2476251) subject to variations referred to in [section 78](#DLM155870); and
 - (b) for an initial term of 10 years beginning on the settlement date.
 
 (3) The land holding agent must notify the grant of a Nohoanga entitlement in the *Gazette*.
@@ -1218,7 +1224,7 @@ A Nohoanga entitlement is granted to Te Uri o Hau governance entity for the sole
 
 #### 78 Variation of terms of Nohoanga entitlement
 
-(1) The form of a Nohoanga entitlement granted under [section 77](#DLM155869) may vary from the form in [Schedule 12](#DLM156434) by—
+(1) The form of a Nohoanga entitlement granted under [section 77](#DLM155869) may vary from the form in [Schedule 12](#DLM2476251) by—
 
 - (a) the addition of terms reasonably required by the Crown to give effect to this subpart; or
 - (b) agreement between the land holding agent and Te Uri o Hau governance entity.
@@ -2068,9 +2074,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Pouto stewardship area than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Pouto stewardship area.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pouto stewardship area.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pouto stewardship area.
 
 <a id="DLM1975533"></a>
 
@@ -2136,9 +2142,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Mangawhai marginal strip than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Mangawhai marginal strip.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mangawhai marginal strip.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mangawhai marginal strip.
 
 <a id="DLM1975539"></a>
 
@@ -2210,9 +2216,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to Te Uri o Hau association with the Oruawharo River stewardship area than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Oruawharo River stewardship area.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Oruawharo River stewardship area.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Oruawharo River stewardship area.
 
 <a id="DLM1975545"></a>
 
@@ -2274,9 +2280,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to Te Uri o Hau association with the Pukekaroro scenic reserve than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Pukekaroro scenic reserve.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pukekaroro scenic reserve.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Pukekaroro scenic reserve.
 
 <a id="DLM1975551"></a>
 
@@ -2411,9 +2417,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Kaipara Harbour than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Kaipara harbour.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Kaipara Harbour.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Kaipara Harbour.
 
 <a id="DLM1975562"></a>
 
@@ -2476,9 +2482,9 @@ Except as expressly provided in [sections 58](#DLM155832), [60](#DLM155834), [61
 - (a) this statutory acknowledgement does not affect, and is not to be taken into account in, the exercise of any power, duty, or function by any person or entity under any statute, regulation, or bylaw; and
 - (b) without limiting paragraph (a), no person or entity, in considering any matter or making any decision or recommendation under any statute, regulation, or bylaw, may give greater or lesser weight to the association of Te Uri o Hau with the Mangawhai Harbour than that person or entity would give under the relevant statute, regulation, or bylaw, if no statutory acknowledgement existed in respect of the Mangawhai Harbour.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not affect the lawful rights or interests of any person who is not a party to the deed of settlement.
 
-Except as expressly provided in [Part 5](#DLM155582) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mangawhai Harbour.
+Except as expressly provided in [Part 5](#DLM1975508) of Te Uri o Hau Claims Settlement Act 2002, this statutory acknowledgement does not have the effect of granting, creating, or providing evidence of any estate or interest in, or any rights of any kind whatsoever relating to, the Mangawhai Harbour.
 
 <a id="DLM1975568"></a>
 
@@ -2564,7 +2570,7 @@ The initial term of this Nohoanga entitlement shall be a period of 10 years from
 
 (4.2) Nohoanga entitlement must be renewed
 
-Unless terminated under *[clause 5](#DLM2476251)*, this Nohoanga entitlement must be renewed at the expiry of its term at the option of Te Uri o Hau governance entity for further terms of 10 years each.
+Unless terminated under *[clause 5](#DLM2476256)*, this Nohoanga entitlement must be renewed at the expiry of its term at the option of Te Uri o Hau governance entity for further terms of 10 years each.
 
 (4.3) Nohoanga entitlement period
 
@@ -2616,7 +2622,7 @@ The existence and exercise of this Nohoanga entitlement will not restrict the Cr
 
 (4.12) Access ensured
 
-If the Crown alienates, or changes the classification or status of land adjacent to the entitlement land, with the result that lawful access to the entitlement land no longer exists, the Crown will, subject to its obligations to comply with any statutory or regulatory requirements, ensure that Te Uri o Hau governance entity continues to have the same type of access to the entitlement land as existed prior to such alienation or change of classification or status, unless and until this Nohoanga entitlement is terminated under *[clause 5](#DLM2476251)*.
+If the Crown alienates, or changes the classification or status of land adjacent to the entitlement land, with the result that lawful access to the entitlement land no longer exists, the Crown will, subject to its obligations to comply with any statutory or regulatory requirements, ensure that Te Uri o Hau governance entity continues to have the same type of access to the entitlement land as existed prior to such alienation or change of classification or status, unless and until this Nohoanga entitlement is terminated under *[clause 5](#DLM2476256)*.
 
 (4.13) Suspension of Nohoanga entitlement
 
@@ -2648,7 +2654,7 @@ Te Uri o Hau governance entity is liable to pay rates, charges, and fees payable
 
 - (a) the Crown alienates the entitlement land; or
 - (b) the entitlement land is destroyed or permanently detrimentally affected by any natural cause; or
-- (c) it is a condition of this Nohoanga entitlement set out in *[clause 7](#DLM2476251)* that the entitlement land is reserve land which may be required by the Crown for the specific purpose for which it was originally set apart as a reserve and it becomes so required, or it is unformed legal road which becomes formed; or
+- (c) it is a condition of this Nohoanga entitlement set out in *[clause 7](#DLM2476258)* that the entitlement land is reserve land which may be required by the Crown for the specific purpose for which it was originally set apart as a reserve and it becomes so required, or it is unformed legal road which becomes formed; or
 - (d) subject to *clause 4.12*, if lawful access to the entitlement land no longer exists.
 
 (5.2.2) Te Uri o Hau governance entity and the Crown may terminate this Nohoanga entitlement by agreement in writing.
@@ -2723,6 +2729,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
