@@ -9,9 +9,9 @@ assent: "2009-08-04"
 
 # Port Nicholson Block (Taranaki Whānui ki Te Upoko o Te Ika) Claims Settlement Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/26-port-nicholson-block-taranaki-whanui-ki-te-upoko-o-te-ika-claims-settlement-act.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/26/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 4 August 2009
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -278,7 +278,7 @@ In this Act, unless the context requires another meaning,—
 **statutory plan**—
 
 - (a) means a district plan, proposed plan, regional coastal plan, regional plan, or regional policy statement as defined in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991; and
-- (b) includes a proposed policy statement provided for in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240691) of the Resource Management Act 1991
+- (b) includes a proposed policy statement provided for in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991
 
 **subsidiary** has the meaning given to it in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
@@ -442,7 +442,7 @@ In this Act, unless the context requires another meaning,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
 
@@ -452,6 +452,12 @@ In this Act, unless the context requires another meaning,—
   - (i) the trustees elect to purchase the property under clause 4.7 of the provisions schedule of the deed of settlement; and
   - (ii) the purchase is settled under clause 4.53 of that schedule; or
 - (b) the urupā site only on and from the date (described in [section 48(7)](#DLM1525950)) on which the site vests under section 48(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 12(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1525865"></a>
 
@@ -1044,7 +1050,7 @@ The fee simple estate in the former Waiwhetu School site vests in the trustees.
 
 #### 49 Bed of Lake Kohangatera and Lake Kohangatera esplanade land
 
-(1) The reservation of the Lake Kohangatera esplanade land as a local purpose (esplanade) reserve subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977 is revoked.
+(1) The reservation of the Lake Kohangatera esplanade land as a local purpose (esplanade) reserve subject to [section 23](../1977/66-reserves-act-1977.md#DLM444626) of the Reserves Act 1977is revoked.
 
 (2) The fee simple estate in the Lake Kohangatera esplanade land vests in the Crown as Crown land subject to the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585).
 
@@ -1349,7 +1355,7 @@ The Harbour Islands Kaitiaki Board—
 - (b) the consent of the Minister is not required under [section 58(b)](../1977/66-reserves-act-1977.md#DLM444744); and
 - (c) the parts of the reserves used as sites for residences on the commencement of this Act are to be treated as having been set apart as sites for residences under [section 58(b)](../1977/66-reserves-act-1977.md#DLM444744).
 
-(4) [Section 59A](../1977/66-reserves-act-1977.md#DLM444755) of the Reserves Act 1977 and [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 (as applied by that section) apply in relation to the Harbour Islands reserves as if—
+(4) [Section 59A](../1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977 and [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987 (as applied by that section) apply in relation to the Harbour Islands reserves as if—
 
 - (a) the reserves were vested in the Crown; and
 - (b) references to the Minister were references to the Harbour Islands Kaitiaki Board.
@@ -1367,7 +1373,7 @@ The Harbour Islands Kaitiaki Board—
 
 #### 69 Certain provisions of Reserves Act 1977 do not apply in relation to Harbour Islands reserves
 
-[Sections 8(9)](../1977/66-reserves-act-1977.md#DLM444464) and (10), [15](../1977/66-reserves-act-1977.md#DLM444484), [48](../1977/66-reserves-act-1977.md#DLM444697), [48A](../1977/66-reserves-act-1977.md#DLM444702), [58A](../1977/66-reserves-act-1977.md#DLM444745), [59(2)](../1977/66-reserves-act-1977.md#DLM444755), [64](../1977/66-reserves-act-1977.md#DLM444774), [74](../1977/66-reserves-act-1977.md#DLM444799), [78](../1977/66-reserves-act-1977.md#DLM444920), [79](../1977/66-reserves-act-1977.md#DLM444929), [80](../1977/66-reserves-act-1977.md#DLM444932), [81](../1977/66-reserves-act-1977.md#DLM444934), [88](../1977/66-reserves-act-1977.md#DLM444949), [89](../1977/66-reserves-act-1977.md#DLM444957), [90](../1977/66-reserves-act-1977.md#DLM444958), [113](../1977/66-reserves-act-1977.md#DLM445046), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 do not apply in relation to the Harbour Islands reserves.
+[Sections 8(9) and (10)](../1977/66-reserves-act-1977.md#DLM444464), [15](../1977/66-reserves-act-1977.md#DLM444484), [48](../1977/66-reserves-act-1977.md#DLM444697), [48A](../1977/66-reserves-act-1977.md#DLM444702), [58A](../1977/66-reserves-act-1977.md#DLM444745), [59(2)](../1977/66-reserves-act-1977.md#DLM444755), [64](../1977/66-reserves-act-1977.md#DLM444774), [74](../1977/66-reserves-act-1977.md#DLM444799), [78](../1977/66-reserves-act-1977.md#DLM444920), [79](../1977/66-reserves-act-1977.md#DLM444929), [80](../1977/66-reserves-act-1977.md#DLM444932), [81](../1977/66-reserves-act-1977.md#DLM444934), [88](../1977/66-reserves-act-1977.md#DLM444949), [89](../1977/66-reserves-act-1977.md#DLM444957), [90](../1977/66-reserves-act-1977.md#DLM444958), [113](../1977/66-reserves-act-1977.md#DLM445046), [114](../1977/66-reserves-act-1977.md#DLM445052), and [115](../1977/66-reserves-act-1977.md#DLM445059) of the Reserves Act 1977 do not apply in relation to the Harbour Islands reserves.
 
 <a id="DLM1525980"></a>
 
@@ -1753,7 +1759,7 @@ In this subpart and [Schedule 4](#DLM1526094), unless the context requires anoth
 - (b) land added to the RFR land schedule by an amendment to the deed of settlement if, on the date of the amendment or the settlement date (whichever is later),—
   - (i) the land is vested in the Crown or the Crown holds the fee simple estate in the land; or
   - (ii) a Crown body holds the fee simple estate in the land and has consented in writing to the land becoming RFR land; and
-- (c) land obtained in exchange for a disposal of RFR land under [section 103(1)(c)](#DLM1526048) or (d) or [105(a)](#DLM1526050) or (c).
+- (c) land obtained in exchange for a disposal of RFR land under [section 103(1)(c) or (d)](#DLM1526048) or [105(a) or (c)](#DLM1526050).
 
 (2) However, land ceases to be RFR land when any of the following things happen:
 
@@ -1864,8 +1870,14 @@ An RFR landowner may dispose of RFR land in accordance with—
 The Crown may dispose of RFR land in accordance with—
 
 - (a) [section 54(1)(d)](../1948/64-land-act-1948.md#DLM251706) of the Land Act 1948; or
-- (b) [section 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (b) [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020; or
 - (c) [section 355(3)](../1991/69-resource-management-act-1991.md#DLM239322), [355AA](../1991/69-resource-management-act-1991.md#DLM239326), or [355AB](../1991/69-resource-management-act-1991.md#DLM239328) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM1526048"></a>
 
@@ -1873,11 +1885,11 @@ The Crown may dispose of RFR land in accordance with—
 
 (1) An RFR landowner may dispose of RFR land in accordance with—
 
-- (a) [section 40(2)](../1981/35-public-works-act-1981.md#DLM46055) or (4) or [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 (including as applied by another enactment); or
+- (a) [section 40(2) or (4)](../1981/35-public-works-act-1981.md#DLM46055) or [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 (including as applied by another enactment); or
 - (b) [section 52](../1981/35-public-works-act-1981.md#DLM46307), [105(1)](../1981/35-public-works-act-1981.md#DLM46966), [106](../1981/35-public-works-act-1981.md#DLM46968), [114(3)](../1981/35-public-works-act-1981.md#DLM47315), [117(7)](../1981/35-public-works-act-1981.md#DLM47324), or [119](../1981/35-public-works-act-1981.md#DLM47332) of the Public Works Act 1981; or
 - (c) [section 117(3)(a)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981; or
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
-- (e) [section 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) or (4), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
+- (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
 (2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
@@ -2303,6 +2315,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
