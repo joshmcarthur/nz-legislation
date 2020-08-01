@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 24 December 2002
 
@@ -3490,15 +3490,6 @@ The purpose of the consultation document is to provide an effective basis for pu
 
 #### 93DA Amendments to long-term plan during outbreak of COVID-19
 
-(1) This section applies to a local authority using the special consultative procedure in making an amendment to the authority’s current long-term plan.
-
-(2) Despite [section 93D(4)](#DLM6236841), the local authority may adopt a consultation document that does not contain a report from the Auditor-General as required by that provision if—
-
-- (a) the proposed amendment of the long-term plan is necessary or desirable to support measures taken to contain or mitigate the outbreak of COVID-19 or its effects including, without limitation, by addressing the impacts and consequences of the outbreak for any aspect of the well-being of the community; and
-- (b) the local authority is satisfied that obtaining and including the report will prevent the authority from amending the long-term plan by 30 June 2020.
-
-(3) This section is repealed on 1 August 2020.
-
 2020-08-01
 
 [Local Government Act 2002](#DLM170872)
@@ -3507,9 +3498,11 @@ Section 93DA repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 93DA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 93DA: repealed, on 1 August 2020, by section 93DA(3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6236842"></a>
 
@@ -3589,19 +3582,6 @@ Before adopting a consultation document under [section 93A](#DLM6236838), the lo
 
 #### 94A Long-term plan amended during outbreak of COVID-19
 
-(1) This section applies to a long-term plan that is amended using a special consultative procedure in which the local authority adopts a consultation document of a kind authorised by [section 93DA(2)](#LMS350249).
-
-(2) Despite [section 94(2)](#DLM172346), the amended long-term plan is not required to contain a report by the Auditor-General of the kind required by that provision.
-
-(3) However, the amended long-term plan must contain a statement—
-
-- (a) that the plan incorporates an amendment that has not been audited; and
-- (b) that includes the reasons why the amendment was not audited.
-
-(4) The local authority must include a statement under subsection (3) in the amended long-term plan immediately before the Auditor-General’s report under [section 94(1)](#DLM172346).
-
-(5) This section is repealed on 1 August 2020.
-
 2020-08-01
 
 [Local Government Act 2002](#DLM170872)
@@ -3610,9 +3590,11 @@ Section 94A repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 94A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 94A: repealed, on 1 August 2020, by section 94A(5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172347"></a>
 
@@ -7108,8 +7090,8 @@ A territorial authority must supply all secretarial and administrative services 
 A territorial authority must use a development contribution received for reserves purposes for the purchase or development of reserves within its district, which may include—
 
 - (a) the development of community or recreational facilities associated with the use of a reserve:
-- (b) the provision or improvement of recreational facilities at a school established or about to be established under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, if—
-  - (i) a licence has been granted under [section 6A](../1949/24-education-lands-act-1949.md#DLM258231) of the Education Lands Act 1949 or [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 in relation to the use or occupation of the community recreational facilities; and
+- (b) the provision or improvement of recreational facilities at a school established or about to be established under [subpart 6](../2020/38-education-and-training-act-2020.md#LMS171718) of Part 3 of the Education and Training Act 2020, if—
+  - (i) a licence has been granted under [section 6A](../1949/24-education-lands-act-1949.md#DLM258231) of the Education Lands Act 1949 in relation to the use or occupation of the community recreational facilities; and
   - (ii) the Minister for Sport and Recreation has notified the local authority in writing that he or she is satisfied that the licence provides for the reasonable use of the community recreational facilities by members of the public:
 - (c) the purchase of land or an interest in land—
   - (i) to be held for conservation purposes under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
@@ -7122,7 +7104,8 @@ A territorial authority must use a development contribution received for reserve
 
 <details><summary>Amendment history</summary>
 
-- Section 205(b)(i): amended, on 17 May 2006, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 205(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 205(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -21003,6 +20986,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 3](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327133)
@@ -21099,8 +21084,6 @@ Local Government (Rating) Amendment Act 2006 (2006 No 28): [section 15](../2006/
 
 [Local Government Act 2002 Amendment Act 2006](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373909) (2006 No 26)
 
-Education Amendment Act 2006 (2006 No 19): [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
-
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
 Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DLM309090)
@@ -21110,5 +21093,7 @@ Building Act 2004 (2004 No 72): [section 414](../2004/72-building-act-2004.md#DL
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
+
+Local Government Act 2002 (2002 No 84): [sections 93DA(3)](#LMS350249), [94A(5)](#LMS350253)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
