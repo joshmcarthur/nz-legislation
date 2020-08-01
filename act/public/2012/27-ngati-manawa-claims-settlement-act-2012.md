@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 5 April 2012
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -883,9 +883,15 @@ In this Act, unless the context requires otherwise,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM3276966"></a>
 
@@ -1686,7 +1692,7 @@ Place names altered under [section 59](#DLM3277028) or [61](#DLM3277030) take ef
   - (i) a registrable covenant in relation to section 7 SO 431616 in the form set out in Part 11 of the schedule of the deed of settlement (the **Kāramuramu covenant**); and
   - (ii) a registrable right of way easement in gross in favour of the Minister of Conservation over the area marked “B” on SO 431616 in the form set out in Part 12 of the schedule of the deed of settlement.
 
-(6) The Kāramuramu covenant is to be treated as a conservation covenant for the purposes of [section 77](#DLM3277050) of the Reserves Act 1977.
+(6) The Kāramuramu covenant is to be treated as a conservation covenant for the purposes of [section 77](../1977/66-reserves-act-1977.md#DLM444912) of the Reserves Act 1977.
 
 (7) The reserve created by subsection (4) is named Fort Galatea Historic Reserve.
 
@@ -2786,6 +2792,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Te Urewera Act 2014 (2014 No 51): [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919)
 
