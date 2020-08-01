@@ -10,9 +10,9 @@ gazetted: "2004-09-02"
 
 # Racing (Harm Prevention and Minimisation) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/291/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/291-racing-harm-prevention-and-minimisation-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/291/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -52,19 +52,25 @@ These regulations are the Racing (Harm Prevention and Minimisation) Regulations 
 
 #### 3 Interpretation
 
-(1) In these regulations, **Act** means the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md).
+(1) In these regulations, **Act** means the [Racing Industry Act 2020](../../../act/public/2020/28-racing-industry-act-2020.md#LMS291909).
 
 (2) In these regulations, a term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM285353"></a>
 
 #### 4 Restriction on automatic teller machines
 
-The Agency must ensure that there are no automatic teller machines available at an Agency venue.
+TAB NZ must ensure that there are no automatic teller machines available at a TAB venue.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 4: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -72,14 +78,14 @@ The Agency must ensure that there are no automatic teller machines available at 
 
 #### 5 Requirement to provide information about problem gambling
 
-The Agency must, at each Agency venue, display signage that is clearly visible to players that—
+TAB NZ must, at each TAB venue, display signage that is clearly visible to players that—
 
 - (a) encourages players to gamble only at levels they can afford; and
 - (b) contains advice about how to seek assistance for problem gambling.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5: amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 5: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -87,7 +93,7 @@ The Agency must, at each Agency venue, display signage that is clearly visible t
 
 #### 6 Requirement to provide problem gambling awareness training
 
-(1) The Agency must provide problem gambling awareness training to each employee who is involved in supervising racing betting or sports betting at an Agency venue.
+(1) TAB NZ must provide problem gambling awareness training to each employee who is involved in supervising racing betting or sports betting at a TAB venue.
 
 (2) As a minimum, the training referred to in subclause (1) must enable the employee to whom the training has been provided to—
 
@@ -95,12 +101,12 @@ The Agency must, at each Agency venue, display signage that is clearly visible t
 - (b) provide information to a player about the characteristics of problem gambling (including recognised signs of problem gambling):
 - (c) provide information to a player about the potential risks and consequences of problem gambling:
 - (d) provide information to a player about how to access problem gambling services:
-- (e) remind a player that the Agency may refuse to accept a bet under [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Act.
+- (e) remind a player that TAB NZ may refuse to accept a bet under [section 92](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292157) of the Act.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Regulation 6(2)(e): amended, on 1 July 2019, by [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Regulation 6(1): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Regulation 6(2)(e): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -126,4 +132,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201275)
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
