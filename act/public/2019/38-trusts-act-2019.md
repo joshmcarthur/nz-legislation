@@ -9,11 +9,19 @@ assent: "2019-07-30"
 
 # Trusts Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/38-trusts-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/38-trusts-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/38-trusts-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/38/en/2019-07-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/38-trusts-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/38-trusts-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/38-trusts-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/38/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 30 July 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3369,11 +3377,11 @@ In [section 13(1)](../../private/1975/1-eastwoodhill-trust-act-1975.md#DLM108399
 
 In [section 13(3)](../../private/1975/1-eastwoodhill-trust-act-1975.md#DLM108399), replace “powers to carry on business set out in section 32 of the Trustee Act 1956 shall be varied to permit the board to” with “board may”.
 
-<a id="LMS74739"></a>
+<a id="LMS394832"></a>
 
 #### Education Act 1989 (1989 No 80)
 
-In [section 201D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace “the provisions of the Trustee Act 1956 as to the investment of trust funds” with “the Trusts Act 2019”.
+*\[Repealed\]*
 
 <a id="DLM7383215"></a>
 
@@ -4057,6 +4065,12 @@ Replace [section 17](../1965/39-winston-churchill-memorial-trust-act-1965.md#DLM
 >
 > (3) Any investment under this section must be made in accordance with the Trusts Act 2019.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
 <a id="DLM7383314"></a>
 
 ### Part 2 Amendments to legislative instruments
@@ -4572,20 +4586,20 @@ Replace [section 22(3)](../2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act
 
 Replace the heading to [section 33](../2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md#DLM1502000) with “**Limit on duration of trusts does not apply to first transferees**”.
 
-**Legislative history**
+**Reprints notes**
 
-2017-08-01 Introduction (Bill 290–1)
+### 1 General
 
-2017-12-05 First reading and referral to Justice Committee
+This is a reprint of the Trusts Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2018-10-31 Reported from Justice Committee (Bill 290–2)
+### 2 Legal status
 
-2019-05-09 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-07-23 Committee of the whole House (Bill 290–3)
+### 3 Editorial and format changes
 
-2019-07-24 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-07-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
