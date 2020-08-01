@@ -9,9 +9,9 @@ assent: "1968-12-18"
 
 # Local Authorities (Members' Interests) Act 1968
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2020-07-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1968/147-local-authorities-members-interests-act-1968.md) · [Official version](https://www.legislation.govt.nz/act/public/1968/147/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 18 December 1968
 
@@ -363,14 +363,6 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | Drainage Boards | Land Drainage Act 1908 (1908 No 96) |
 |  |  |
-| Education Boards | Education Act 1964 (1964 No 135) |
-|  |  |
-| Governing bodies of community colleges | Education Act 1964 (1964 No 135) |
-|  |  |
-| Governing bodies of teachers' colleges | Education Act 1964 (1964 No 135) |
-|  |  |
-| Governing bodies of technical institutes | Education Act 1964 (1964 No 135) |
-|  |  |
 | Harbour Boards | Harbours Act 1950 (1950 No 34), and special Acts constituting individual Boards |
 |  |  |
 | Industry Training Boards | Vocational Training Council Act 1982 (1982 No 54) |
@@ -399,8 +391,6 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | River Boards | River Boards Act 1908 (1908 No 165) |
 |  |  |
-| Secondary Schools Councils | Education Act 1964 (1964 No 135) |
-|  |  |
 | Territorial authorities | Local Government Act 2002 (2002 No 84) |
 |  |  |
 | Town Councils | Local Government Act 1974 (1974 No 66) |
@@ -408,6 +398,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 1: amended, on 8 August 2014, by [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Schedule 1 Part 1: amended, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 1 Part 1: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -542,8 +533,6 @@ The Auditor-General shall, either on investigation following receipt of a compla
 |  |  |
 | The Tourist Hotel Corporation of New Zealand | Tourist Hotel Corporation Act 1974 (1974 No 59) |
 |  |  |
-| The University Grants Committee | Universities Act 1961 (1961 No 54) |
-|  |  |
 | The Wellington Regional Water Board | Wellington Regional Water Board Act 1972 (1972 No 3 (L)) |
 |  |  |
 | The Winston Churchill Memorial Trust Board | Winston Churchill Memorial Trust Board Act 1965 (1965 No 39) |
@@ -551,6 +540,7 @@ The Auditor-General shall, either on investigation following receipt of a compla
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 2: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Part 2: amended, on 25 July 2020, by [section 17(a)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052) of the New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37).
 - Schedule 1 Part 2: amended, on 13 December 2016, by [section 35(2)](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675708) of the New Zealand Horticulture Export Authority Amendment Act 2016 (2016 No 99).
 - Schedule 1 Part 2: amended, on 1 June 2010, by [section 12](../2010/34-carter-observatory-act-repeal-act-2010.md#DLM2272429) of the Carter Observatory Act Repeal Act 2010 (2010 No 34).
@@ -857,6 +847,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(a)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
@@ -867,7 +859,7 @@ Civil Defence Emergency Management Amendment Act 2016 (2016 No 88): [section 42]
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
-Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1):[section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
+Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1): [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
