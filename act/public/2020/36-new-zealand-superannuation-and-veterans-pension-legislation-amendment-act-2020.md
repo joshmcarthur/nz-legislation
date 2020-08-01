@@ -9,11 +9,19 @@ assent: "2020-07-24"
 
 # New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/36/en/2020-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/36/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 24 July 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development, Treasury, New Zealand Defence Force and Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -579,9 +587,9 @@ After [section 265(1)(27)](../2014/56-veterans-support-act-2014.md#DLM5551225), 
 
 In Schedule 1, after [Part 4](../2014/56-veterans-support-act-2014.md#LMS209703), insert:
 
-> ## Part 5 Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+> ## Part 6 Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
 >
-> #### 22 Generally abolished rate for veterans with non-qualifying spouse or partner
+> #### 23 Generally abolished rate for veterans with non-qualifying spouse or partner
 >
 > (1) The relationship (partner not receiving superannuation or pension) rate is the appropriate rate of veteran’s pension payable to a person only if—
 >
@@ -766,7 +774,13 @@ In [Schedule 1](../2018/32-social-security-act-2018.md#DLM6784291), after Part 4
 >
 > **Education allowances**
 >
-> (3B) Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under section 303 of the Education Act 1989 must be determined by the Commissioner in consultation with the Secretary for Education.
+> (3B) Despite section RD 10(1), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the Secretary for Education.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): amended, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS250763"></a>
 
@@ -806,7 +820,13 @@ Replace [section 24B(3)](../1994/166-tax-administration-act-1994.md#DLM1252632) 
 >
 > **Education allowances**
 >
-> (3B) The amount of tax for a payment of an allowance under regulations made under section 303 of the Education Act 1989 is determined under section RD 11(3B) of the Income Tax Act 2007.
+> (3B) The amount of tax for a payment of an allowance under regulations made under section 645 of the Education and Training Act 2020 is determined under section RD 11(3B) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 48: amended, on 1 August 2020, by [section 668](38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS286972"></a>
 
@@ -895,20 +915,20 @@ In [Schedule 6](../../../secondary-legislation/pco-drafted/2018/202-social-secur
 > | --- |
 > | New Zealand superannuation, in respect of any rate set out in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001<br>Veteran’s pension, in respect of the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in section 169 of the Veterans’ Support Act 2014 |
 
-**Legislative history**
+**Reprints notes**
 
-2019-10-14 Introduction (Bill 182–1)
+### 1 General
 
-2019-10-17 First reading and referral to Social Services and Community Committee
+This is a reprint of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-03-24 Reported from Social Services and Community Committee (Bill 182–2)
+### 2 Legal status
 
-2020-06-24 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-30 Committee of the whole House (Bill 182–3)
+### 3 Editorial and format changes
 
-2020-07-21 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-07-24 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development, Treasury, New Zealand Defence Force and Inland Revenue Department.
+Education and Training Act 2020 (2020 No 38): [section 668](38-education-and-training-act-2020.md#LMS367713)
