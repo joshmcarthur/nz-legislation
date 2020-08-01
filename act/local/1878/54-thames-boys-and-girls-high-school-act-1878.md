@@ -2,20 +2,22 @@
 title: "Thames Boys' and Girls' High School Act 1878"
 work: "act/local/1878/54"
 number: "1878 No 54"
-assent: "1878-11-01"
+assent: "1878-10-31"
 ---
 
 <a id="DLM14550"></a>
 
 # Thames Boys' and Girls' High School Act 1878
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/54/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1878/54-thames-boys-and-girls-high-school-act-1878.md) · [Official version](https://www.legislation.govt.nz/act/local/1878/54/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 1 November 1878
 
-An Act to provide for the Establishment and Management of a Boys' and Girls' High School at the Thames.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
-BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
+An Act to provide for the establishment and management of a Boys' and Girls' High School at the Thames.
 
 <a id="DLM14555"></a>
 
@@ -27,21 +29,20 @@ The Short Title of this Act shall be the Thames Boys' and Girls' High School Act
 
 #### 2 Board of Governors to be appointed and incorporated
 
-A Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Thames High School Board (hereinafter called “the Board”), by which name such body corporate shall have perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
+A Board of Governors, to be composed and appointed as hereinafter provided, shall be and is hereby constituted a body corporate by the name of the Thames High School Board (hereinafter called the **Board**), by which name such body corporate shall have perpetual succession and a common seal, and may hold lands, and may sue and be sued, and may do and suffer all such things as corporate bodies may do and suffer.
 
 <a id="DLM14557"></a>
 
 #### 3 Constitution of Board of Governors
 
-(1) On and after the first day of June, nineteen hundred and sixty-four, the Board shall be constituted in accordance with section 90 of the Education Act 1914.
+(1) On and after 1 June 1964, the Board shall be constituted in accordance with section 90 of the Education Act 1914.
 
-(2) Until the first day of June, nineteen hundred and sixty-four, the Board shall continue to be constituted as it was constituted immediately before the passing of this section.
+(2) Until the 1 June 1964, the Board shall continue to be constituted as it was constituted immediately before the passing of this section.
 
-(3) For the purposes of subsection [(1)](#DLM14557) of this section, and without restricting the generality of section 90 of the Education Act 1914, it is hereby declared that, at any time after the passing of this section, an Order in Council, to come into force on the first day of June, nineteen hundred and sixty-four, may be made under subsection (1) of the said section 90 (as amended by section 10 of the Educational Amendment Act 1952) varying section [10](#DLM14569) of the Board as prescribed in the said section 90.
+(3) For the purposes of subsection (1) of this section, and without restricting the generality of section 90 of the Education Act 1914, it is hereby declared that, at any time after the passing of this section, an Order in Council, to come into force on 1 June 1964, may be made under subsection (1) of the said section 90 (as amended by section 10 of the Educational Amendment Act 1952) varying [section 10](#DLM14569) of the Board as prescribed in the said section 90.
 
 <details><summary>Amendment history</summary>
 
-- Section 3 was substituted, as from 1 June 1961, by section 2 Thames Boys and Girls' High School Amendment Act 1960 (1960 No 21).
 - Section 3 was substituted, as from 2 October 1963, by section 2 Thames Boys' and Girls' High School Amendment Act 1963 (1963 No 20).
 
 </details>
@@ -50,13 +51,13 @@ A Board of Governors, to be composed and appointed as hereinafter provided, shal
 
 #### 3A Term of Office
 
-(1) Subject to the provisions of this section, every member of the Board shall hold office for a term of three years, but may from time to time be reappointed or re-elected.
+(1) Subject to the provisions of this section, every member of the Board shall hold office for a term of 3 years, but may from time to time be reappointed or re-elected.
 
-(2) Every member of the Board, unless he sooner vacates his office under subsection [(2)](#DLM14557) of section 3 of this Act, shall continue in office until his successor comes into office.
+(2) Every member of the Board, unless he sooner vacates his office under subsection (2) of [section 3](#DLM14557), shall continue in office until his successor comes into office.
 
-(3) On the thirty-first day of May, nineteen hundred and sixty-one, all members of the Board as it is then constituted shall go out of office.
+(3) On 31 May 1961, all members of the Board as it is then constituted shall go out of office.
 
-(4) The first members of the Board, as it is to be constituted on the first day of June, nineteen hundred and sixty-one, shall be appointed and elected not later than the thirty-first day of May in that year, and shall come into office on the first day of June that year.
+(4) The first members of the Board, as it is to be constituted on 1 June 1961, shall be appointed and elected not later than 31 May in that year, and shall come into office on 1 June that year.
 
 <details><summary>Amendment history</summary>
 
@@ -82,11 +83,11 @@ The Board shall also have full power from time to time to make by-laws and regul
 
 #### 6 Part of Te Aroha Block to be granted to Board
 
-Out of the lands comprised within the block of land known as the Te Aroha Block, in the Provincial District of Auckland, the Governor may set apart any block or blocks, not exceeding in value twenty thousand dollars, and shall grant the same to the Board free from all charges or incumbrances as an endowment for the said school.
+Out of the lands comprised within the block of land known as the Te Aroha Block, in the Provincial District of Auckland, the Governor may set apart any block or blocks, not exceeding in value $20,000, and shall grant the same to the Board free from all charges or incumbrances as an endowment for the said school.
 
 <details><summary>Amendment history</summary>
 
-- The expression “ten thousand pounds” was substituted, as from 10 July 1967, for the expression “ten thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “ten thousand pounds” was substituted, as from 10 July 1967, for the expression “ten thousand pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -94,9 +95,9 @@ Out of the lands comprised within the block of land known as the Te Aroha Block,
 
 #### 7 Power to deal with and lease lands vested in Board
 
-The Board shall have power to manage and deal with all lands that may be vested in them by virtue of this Act for the purposes of an endowment in such manner as they may see fit, and from time to time may let the same or any part thereof for any term not exceeding twenty-one years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit.
+The Board shall have power to manage and deal with all lands that may be vested in them by virtue of this Act for the purposes of an endowment in such manner as they may see fit, and from time to time may let the same or any part thereof for any term not exceeding 21 years from the time when such lease shall be made, at such rent and on such terms and conditions as they shall think fit.
 
-Every such lease shall be put up to public competition by auction or tender, of which one month's previous notice shall have been given by public advertisement in some newspaper circulating in the district in which the land about to be leased shall be situated; but no fine, premium, or foregift shall be taken by the Board in respect of any such lease.
+Every such lease shall be put up to public competition by auction or tender, of which 1 month's previous notice shall have been given by public advertisement in some newspaper circulating in the district in which the land about to be leased shall be situated; but no fine, premium, or foregift shall be taken by the Board in respect of any such lease.
 
 <a id="DLM14567"></a>
 
@@ -120,11 +121,11 @@ With respect to any moneys bequeathed or given to the Board for the said school,
 
 #### 11 Application of moneys for building a school
 
-The Board may, out of such moneys as shall come into their hands by virtue of this Act or otherwise for the benefit of the said school, expend any sum or sums not exceeding on the whole ten thousand dollars in erecting suitable buildings and premises for the use of the said school.
+The Board may, out of such moneys as shall come into their hands by virtue of this Act or otherwise for the benefit of the said school, expend any sum or sums not exceeding on the whole $10,000 in erecting suitable buildings and premises for the use of the said school.
 
 <details><summary>Amendment history</summary>
 
-- The expression “ten thousand dollars” was substituted, as from 10 July 1967, for the expression “five thousand pounds” pursuant to section [7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The expression “ten thousand dollars” was substituted, as from 10 July 1967, for the expression “five thousand pounds” pursuant to [section 7(1)](../../public/1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -132,10 +133,24 @@ The Board may, out of such moneys as shall come into their hands by virtue of th
 
 #### 12 Inspection
 
-The said school shall at all times be open to inspection by an Inspector appointed under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+The said school shall at all times be open to inspection by an inspector appointed under the [Education and Training Act 2020](../../public/2020/38-education-and-training-act-2020.md#LMS170674).
 
 <details><summary>Amendment history</summary>
 
-- The Education Act 1877 was substituted, as from 4 November 1904, by section 2 Education Acts Compilation Act 1904 (1904 No 20). The Education Act 1904 was “consolidated”, as from 4 August 1908, by section 1(2) Education Act 1908 (1908 No 52). That Act was in turn repealed, as from 1 January 1915, by section 164(1) Education Act 1914 (1914 No 50). That Act was in turn repealed, as from 15 October 1965, by section [204(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) Education Act 1964 (1964 No 135). That Act was in turn repealed, as from 1 October 1989, by section [142(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) Education Act 1989 (1989 No 80).
+- Section 12: amended, on 1 August 2020, by [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Thames Boys' and Girls' High School Act 1878 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713)
