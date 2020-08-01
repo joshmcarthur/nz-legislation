@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Whare Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/28-ngati-whare-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/28/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 5 April 2012
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -772,9 +772,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4340068"></a>
 
@@ -1592,7 +1598,7 @@ The fee simple estate in the Otutakahiao site vests in the trustees of Te Rūnan
 
 (1) The fee simple estate in the Waimurupūhā site vests in the trustees of Te Rūnanga o Ngāti Whare.
 
-(2) Subsection (1) is subject to [section 101(3)](#DLM4340186).
+(2) Subsection (1) is subject to [section 101(3)](#DLM4340184).
 
 <a id="DLM4340161"></a>
 
@@ -1713,7 +1719,7 @@ An undivided half share of the fee simple estate in the Hināmoki Pā site vests
 
 (4) In relation to Te Ture Whenua Maori Act 1993, [sections 18(1)(c) and (d)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), [19(1)(a)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290549), [20](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290551), [24](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290557), [26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564), [194](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291832), and [342](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898) apply to the jointly vested sites as if the land were Māori freehold land.
 
-(5) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM5227106) of the Crown Minerals Act 1991 is amended by adding the following subsections:
+(5) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM246398) of the Crown Minerals Act 1991 is amended by adding the following subsections:
 
 > (7) No person may, for the purpose of carrying out a minimum impact activity, enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare and the trustees of Te Rūnanga o Ngāti Manawa (as those terms are defined in section 10 of the Ngāti Whare Claims Settlement Act 2012 and section 10 of the Ngāti Manawa Claims Settlement Act 2012), if the land is registered in the names of Wharepakau and Tangiharuru as tenants in common.
 >
@@ -1880,7 +1886,7 @@ If a provision in this Act has the same effect for a jointly vested site as a pr
 
 (3) [Sections 78(1)(a)](../1977/66-reserves-act-1977.md#DLM444920), [79 to 81](../1977/66-reserves-act-1977.md#DLM444929), and [88](../1977/66-reserves-act-1977.md#DLM444949) of the Reserves Act 1977 do not apply in relation to a reserve site.
 
-(4) If the reservation under this Act of a reserve site is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444654) of the Reserves Act 1977 in relation to all or part of the site, [section 25](../1977/66-reserves-act-1977.md#DLM444648) of the Act, except subsection (2) of that provision, does not apply to the revocation.
+(4) If the reservation under this Act of a reserve site is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977 in relation to all or part of the site, [section 25](../1977/66-reserves-act-1977.md#DLM444648) of the Act, except subsection (2) of that provision, does not apply to the revocation.
 
 <a id="DLM4340182"></a>
 
@@ -2018,7 +2024,7 @@ If a provision in this Act has the same effect for a jointly vested site as a pr
 
 (5) In relation to Te Ture Whenua Maori Act 1993, [sections 18(1)(c) and (d)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290548), [19(1)(a)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290549), [20](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290551), [24](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290557), [26](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290564), [194](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291832), and [342](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292898) apply to protected land as if it were Māori freehold land.
 
-(6) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM5227106) of the Crown Minerals Act 1991 is amended by adding the following subsections:
+(6) [Section 51](../1991/70-crown-minerals-act-1991.md#DLM246398) of the Crown Minerals Act 1991 is amended by adding the following subsections:
 
 > (9) No person may, for the purpose of carrying out a minimum impact activity enter on any land without the consent of the trustees of Te Rūnanga o Ngāti Whare (as defined in section 10 of the Ngāti Whare Claims Settlement Act 2012), if the land is—
 >
@@ -2423,7 +2429,7 @@ A joint management agreement referred to in [section 130](#DLM4340224) may, subj
 
 #### 132 Legal framework
 
-(1) [Sections 36C](../1991/69-resource-management-act-1991.md#DLM233023) and [36D](../1991/69-resource-management-act-1991.md#DLM233041) of the Resource Management Act 1991 apply to a joint management agreement entered into under [section 130](#DLM4340224).
+(1) [Sections 36C](../1991/69-resource-management-act-1991.md#DLM233039) and [36D](../1991/69-resource-management-act-1991.md#DLM233041) of the Resource Management Act 1991 apply to a joint management agreement entered into under [section 130](#DLM4340224).
 
 (2) [Sections 36B](../1991/69-resource-management-act-1991.md#DLM233037) and [36E](../1991/69-resource-management-act-1991.md#DLM233043) of the Resource Management Act 1991 do not apply to a joint management agreement entered into under [section 130](#DLM4340224).
 
@@ -2523,6 +2529,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
