@@ -9,9 +9,9 @@ assent: "1993-03-12"
 
 # Reserves and Other Lands Disposal Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/1/en/1999-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/1-reserves-and-other-lands-disposal-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/1/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 1999
+**Version as at:** 1 August 2020
 
 **Assent:** 12 March 1993
 
@@ -35,11 +35,11 @@ This Act may be cited as the Reserves and Other Lands Disposal Act 1993.
 
 #### 2 Ruakura Animal Research Station land
 
-Whereas the Crown land described in subsection (3) was, by Orders in Council made pursuant to [section 10(1)](../1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274884) of the Reserves and Other Lands Disposal Act 1952 (the *Gazette* 1961 at pages 207 and 675, and 1963 at page 1496), set apart for the purposes of the Ruakura Animal Research Station: And whereas it is desired that the land described in paragraph (a) of subsection (3) be set apart for a university and college of education: And whereas it is desired to empower the Minister of Agriculture to grant leases or licences over the land described in paragraphs (b), (c), and (d) of subsection (3) for the purposes of agricultural research and any other research compatible with the purposes for which the Station has been established: And whereas it is desired to enable the land described in paragraphs (e) and (f) of subsection (3) to be declared to be road under [section 114](../1981/35-public-works-act-1981.md#DLM47315) of the Public Works Act 1981: And whereas the proposals are not permitted by the said section 10(1): Be it therefore enacted as follows:
+Whereas the Crown land described in subsection (3) was, by Orders in Council made pursuant to [section 10(1)](../1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274884) of the Reserves and Other Lands Disposal Act 1952 (the *Gazette* 1961 at pages 207 and 675, and 1963 at page 1496), set apart for the purposes of the Ruakura Animal Research Station: And whereas it is desired that the land described in paragraph (a) of subsection (3) be set apart for a university: And whereas it is desired to empower the Minister of Agriculture to grant leases or licences over the land described in paragraphs (b), (c), and (d) of subsection (3) for the purposes of agricultural research and any other research compatible with the purposes for which the Station has been established: And whereas it is desired to enable the land described in paragraphs (e) and (f) of subsection (3) to be declared to be road under [section 114](../1981/35-public-works-act-1981.md#DLM47315) of the Public Works Act 1981: And whereas the proposals are not permitted by the said section 10(1): Be it therefore enacted as follows:
 
 (1) Notwithstanding anything in [section 10](../1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274884) of the Reserves and Other Lands Disposal Act 1952 or any other enactment,—
 
-- (a) the land described in paragraph (a) of subsection (3) may be set apart under [section 52](../1981/35-public-works-act-1981.md#DLM46307) of the Public Works Act 1981 for a university and college of education, and when so set apart shall cease to be subject to [section 10](../1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274884) of the Reserves and Other Lands Disposal Act 1952; and
+- (a) the land described in paragraph (a) of subsection (3) may be set apart under [section 52](../1981/35-public-works-act-1981.md#DLM46307) of the Public Works Act 1981 for a university, and when so set apart shall cease to be subject to [section 10](../1952/69-reserves-and-other-lands-disposal-act-1952.md#DLM274884) of the Reserves and Other Lands Disposal Act 1952; and
 - (b) the Minister of Agriculture may grant leases or licences in respect of any land described in paragraph (b) or paragraph (c) or paragraph (d) of subsection (3), for the purposes of agricultural research and other research that is compatible with the purposes for which the Ruakura Animal Research Station has been established; and
 - (c) the land described in paragraphs (e) and (f) of subsection (3), or any part of that land, may be declared to be road under [section 114](../1981/35-public-works-act-1981.md#DLM47315) of the Public Works Act 1981.
 
@@ -53,6 +53,13 @@ Whereas the Crown land described in subsection (3) was, by Orders in Council mad
 - (d) Allotment 291A and Part Allotment 291, Parish of Kirikiriroa, situated in the South Auckland Land District, comprising 21.6026 hectares, more or less, as shown on NZMS 261, S 14, Sheets 6.3 and 6.4 (SO Plan 143(1)):
 - (e) Part Allotment 407, Parish of Kirikiriroa, situated in the South Auckland Land District, comprising 280 square metres, more or less, as shown marked “A” on SO Plan 58681:
 - (f) Part Allotment 415, Parish of Kirikiriroa, situated in the South Auckland Land District, comprising 815 square metres, more or less, as shown marked “B” on SO Plan 58681.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 preamble: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 2(1)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM289868"></a>
 
@@ -171,7 +178,7 @@ Whereas this section relates to 5 pieces of land vested in the University of Ota
 - (a) freed and discharged from the provisions of the University of Otago Endowment Ordinance 1870; and
 - (b) vested in the University of Otago for an estate in fee simple as an endowment for the benefit of the University.
 
-(5) The University of Otago may sell the land described in paragraph (e) of subsection (7) or any part thereof, and the proceeds of any sale shall be applied in accordance with the provisions of [section 202](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(5) The University of Otago may sell the land described in paragraph (e) of subsection (7) or any part thereof, and the proceeds of any sale shall be applied in accordance with [section 304](../2020/38-education-and-training-act-2020.md#LMS202349) of the Education and Training Act 2020.
 
 (6) The land to which this section relates is hereby released from the endowment for which it was vested in the University of Otago by the University of Otago Endowment Ordinance 1870 (Province of Otago).
 
@@ -182,6 +189,12 @@ Whereas this section relates to 5 pieces of land vested in the University of Ota
 - (c) comprising 970 square metres, more or less, being Part Run 552, Benmore Survey District, and being part of the land comprised and described in certificate of title, Volume 223, folio 10 (Otago Registry) (as shown marked “A” on SO Plan 21084); and
 - (d) comprising 2.8862 hectares, more or less, being Section 1, SO Plan 11949, situated in Block XVI, Benmore Survey District, and being part of the land comprised and described in certificate of title No A1/1022 (Otago Registry); and
 - (e) comprising 8.7007 hectares, more or less, being Section 24, Block VI, Nenthorn Survey District, being Part Deeds Index L 656 (Otago Registry), and being part of the land comprised and described in the University of Otago Endowment Ordinance 1870 (SO Plan 1253).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(5): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM289876"></a>
 
@@ -269,5 +282,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
