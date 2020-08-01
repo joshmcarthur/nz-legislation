@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 1 November 1961
 
@@ -2331,7 +2331,7 @@ In this Part, unless the context otherwise requires,—
 
 **law enforcement officer** means any constable, or any person employed in the detection or prosecution or punishment of offenders
 
-**official** means any person in the service of the Sovereign in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body, or any person employed in the education service within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+**official** means any person in the service of the Sovereign in right of New Zealand (whether that service is honorary or not, and whether it is within or outside New Zealand), or any member or employee of any local authority or public body, or any person employed in the education service within the meaning of [section 10(7)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 1908 No 32 ss 126, 127
 
@@ -2339,7 +2339,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 99 **judicial officer**: amended, on 30 June 1998, by [section 4](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428122) of the Crimes Amendment Act (No 2) 1998 (1998 No 79).
 - Section 99 **judicial officer**: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
-- Section 99 **official**: amended, on 3 May 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md) of the State Sector Amendment Act 1997 (1997 No 8).
+- Section 99 **official**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -7427,7 +7427,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 
 - (a) the activities of the civilian population of New Zealand:
 - (b) something that is or forms part of an infrastructure facility in New Zealand:
-- (c) civil administration in New Zealand (whether administration undertaken by the Government of New Zealand or by institutions such as local authorities, District Health Boards, or boards of trustees of schools):
+- (c) civil administration in New Zealand (whether administration undertaken by the Government of New Zealand or by institutions such as local authorities, District Health Boards, or boards of schools):
 - (d) commercial activity in New Zealand (whether commercial activity in general or commercial activity of a particular kind).
 
 (3) The results are—
@@ -7442,6 +7442,7 @@ Every one is liable to imprisonment for a term not exceeding 10 years who contam
 <details><summary>Amendment history</summary>
 
 - Section 307A: inserted, on 17 November 2003, by [section 6](../2003/105-crimes-amendment-act-no-2-2003.md#DLM219421) of the Crimes Amendment Act (No 2) 2003 (2003 No 105).
+- Section 307A(2)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -10536,6 +10537,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 1](../2020/6-abortion-legislation-act-2020.md#LMS237616)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
@@ -10657,8 +10660,6 @@ Penal Institutions Amendment Act 1999 (1999 No 114): section 10
 [Crimes Amendment Act (No 2) 1998](../1998/79-crimes-amendment-act-no-2-1998.md#DLM428114) (1998 No 79)
 
 [Crimes Amendment Act (No 2) 1997](../1997/93-crimes-amendment-act-no-2-1997.md#DLM418002) (1997 No 93)
-
-State Sector Amendment Act 1997 (1997 No 8): [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/8-state-sector-amendment-act-1997.md)
 
 Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74): section 5(4)
 
