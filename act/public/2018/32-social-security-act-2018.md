@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 July 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 28 September 2018
 
@@ -1259,7 +1259,7 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 
 - (a) P is the spouse or partner of a person who is already receiving an accommodation supplement (except as provided in [section 68](#DLM6783259)); or
 - (b) P—
-  - (i) is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (or under other regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
+  - (i) is receiving a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998 (or under other regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020); or
   - (ii) would be eligible to receive one of those grants if P were to apply for the grant; or
   - (iii) would be eligible to receive one of those grants were it not for the level of income of P or of P’s parent or parents or spouse or partner; or
 - (c) P is a resident assessed as requiring care in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of the Residential Care and Disability Support Services Act 2018; or
@@ -1269,6 +1269,12 @@ A person (**P**) is ineligible for an accommodation supplement (on the ground of
 - (e) P is receiving New Zealand superannuation or a veteran’s pension and the total income of P and P’s spouse or partner (if any) is more than the applicable amount specified in Part 2 of [Schedule 5](#DLM6784890).
 
 1964 No 136 [s 61EA(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(b)(i): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6783259"></a>
 
@@ -2324,9 +2330,15 @@ A beneficiary is subject to the obligations set out in [sections 131 to 135](#DL
 
 (1) A person to whom this section applies must take all reasonable steps to ensure that each dependent child aged 6 to 15 years is enrolled at and regularly attends a registered school (as defined by regulations made under [section 430](#DLM6784001)).
 
-(2) This section does not apply if the child is exempted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 from enrolment at a registered school.
+(2) This section does not apply if the child is exempted under [section 38](../2020/38-education-and-training-act-2020.md#LMS176208), [39](../2020/38-education-and-training-act-2020.md#LMS176209), or [41](../2020/38-education-and-training-act-2020.md#LMS176210) of the Education and Training Act 2020 from enrolment at a registered school.
 
 1964 No 136 [s 60RA(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 133(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6783370"></a>
 
@@ -2749,13 +2761,19 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
 **full-time course** has the same meaning as in—
 
 - (a) [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355) of the Student Allowances Regulations 1998; or
-- (b) the corresponding provision of replacement regulations made under all or any of [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+- (b) the corresponding provision of replacement regulations made under all or any of [sections 645](../2020/38-education-and-training-act-2020.md#LMS202230) and [646](../2020/38-education-and-training-act-2020.md#LMS202236) and [clause 3](../2020/38-education-and-training-act-2020.md#LMS276101) of Schedule 9 of the Education and Training Act 2020.
 
 (4) In this section and in [sections 164 to 167](#DLM6783433) and [200](#DLM6783530), **work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken), in the course of or by virtue of his or her employment, that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
 
 (5) A failure without good and sufficient reason to comply with obligations under this section is subject to sanctions, as provided in Part 5.
 
 1964 No 136 [ss 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [170(1)(a), (b), (d)–(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 162(3) **full-time course** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6783430"></a>
 
@@ -2774,9 +2792,15 @@ The procedure for the granting of an exemption under [section 158](#DLM6783415),
   - (iii) MSD is satisfied that there are no special circumstances justifying the obligation's beginning to apply later:
 - (b) the day on which the child becomes 12 months old.
 
-(3) In this section, **teen parent unit** means an educational facility for teenage parents attached to a State school (within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)).
+(3) In this section, **teen parent unit** means an educational facility for teenage parents attached to a State school (within the meaning of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)).
 
 1964 No 136 [s 170(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 163(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Specific obligations: social obligations of young person granted young parent payment
 
@@ -4243,14 +4267,21 @@ If a person’s specified benefit (as defined in [section 331](#DLM6783809)) is 
 
 <a id="DLM6783643"></a>
 
-#### 243 Exclusion of sanction if failure is subject of prosecution under Education Act 1989
+#### 243 Exclusion of sanction if failure is subject of prosecution under Education and Training Act 2020
 
 MSD must not impose a sanction for a person’s failure to comply with the obligation under [section 133(1)](#DLM6783369) (which relates to the attendance of a dependent child aged 6 to 15 years at a registered school) if—
 
-- (a) the failure is the subject of a prosecution against P for an offence under [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, as the case may be; and
+- (a) the failure is the subject of a prosecution against P for an offence under [section 243(1)](../2020/38-education-and-training-act-2020.md#LMS176215) or [244(1)](../2020/38-education-and-training-act-2020.md#LMS176221) of the Education and Training Act 2020, as the case may be; and
 - (b) the prosecution has not been withdrawn before being finally resolved.
 
 1964 No 136 [s 60RC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 243 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 243(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6783644"></a>
 
@@ -9647,7 +9678,7 @@ In this Act, unless the context otherwise requires,—
 - (a) in full employment; or
 - (b) receiving a basic grant or an independent circumstances grant under—
   - (i) the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
-  - (ii) corresponding replacement regulations made under all or any of [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  - (ii) corresponding replacement regulations made under all or any of [sections 645](../2020/38-education-and-training-act-2020.md#LMS202230) and [646](../2020/38-education-and-training-act-2020.md#LMS202236) and [clause 3](../2020/38-education-and-training-act-2020.md#LMS276101) of Schedule 9 of the Education and Training Act 2020; or
 - (c) receiving payments under a Government-assisted scheme that MSD considers analogous to a main benefit under this Act; or
 - (d) receiving a main benefit under this Act
 
@@ -9687,7 +9718,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) who is enrolled in a full-time course within the meaning of—
   - (i) the [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350); or
-  - (ii) corresponding replacement regulations made under all or any of [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  - (ii) corresponding replacement regulations made under all or any of [sections 645](../2020/38-education-and-training-act-2020.md#LMS202230) and [646](../2020/38-education-and-training-act-2020.md#LMS202236) and [clause 3](../2020/38-education-and-training-act-2020.md#LMS276101) of Schedule 9 of the Education and Training Act 2020; or
 - (b) who, during an academic year that has just ended or is about to end, was so enrolled, and who intends to so enrol in the next academic year
 
 **goods or services**, in [sections 339](#DLM6783824), [341](#DLM6783826), [366 to 372](#DLM6783873), and [442](#DLM6784014), [clause 41(7)](#DLM6784343) of Schedule 1, and this schedule, includes goods and services
@@ -9825,7 +9856,7 @@ In this Act, unless the context otherwise requires,—
 - (a) of the chief executive of the responsible department; and
 - (b) acting under a delegation for the purposes of this Act (direct or indirect) from that chief executive
 
-**NCEA level 2**, in [sections 50](#DLM6783205), [57](#DLM6783221), [162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441), means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**NCEA level 2**, in [sections 50](#DLM6783205), [57](#DLM6783221), [162](#DLM6783420), [166](#DLM6783439), and [167](#DLM6783441), means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020
 
 **necessary consents and authorisations** is defined in [section 257(3)](#DLM6783669) for the purposes of sections 257 and [258](#DLM6783673)
 
@@ -10084,7 +10115,7 @@ In this Act, unless the context otherwise requires,—
 
 **strike** has the same meaning as in [section 81](../2000/24-employment-relations-act-2000.md#DLM59966) of the Employment Relations Act 2000
 
-**student allowance** means an allowance established by regulations made under section 303 (apart from, or with, either or both of [sections 306](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [307](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) of the Education Act 1989
+**student allowance** means an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) (apart from, or with, either or both of [section 646](../2020/38-education-and-training-act-2020.md#LMS202236) and [clause 3](../2020/38-education-and-training-act-2020.md#LMS276101) of Schedule 9) of the Education and Training Act 2020
 
 **subsidy rate** is defined in [section 452(6)](#DLM6784026) for the purposes of section 452
 
@@ -10224,6 +10255,8 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **COVID-19 income relief payment**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **incentive payment**: amended, on 6 June 2019, by [section 11(2)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2020, by [clause 3(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 1** paragraph (a): amended, on 1 April 2020, by [clause 3(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
@@ -10234,7 +10267,9 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -11638,17 +11673,25 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 (1) MSD may enter into an agreement under [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 with the chief executive of the Ministry of Education relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 365(1)(a)](#DLM6783871), of information about young people who have ceased to be enrolled at 1 or both of the following:
 
-- (a) a registered school (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); or
-- (b) a tertiary education organisation (being an organisation as defined in [section 159B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act).
+- (a) a registered school (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020); or
+- (b) a tertiary education organisation (being an organisation as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act).
 
 (2) While the agreement is in force, the chief executive of the Ministry of Education—
 
 - (a) may provide to MSD any information to which subclause (1) applies and that the chief executive of the Ministry of Education considers may facilitate the provision by MSD of services of a kind described in [section 365(1)(a)](#DLM6783871); and
 - (b) may use national student numbers for the purpose of gathering the information.
 
-(3) Subclause (2) overrides [section 344(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(3) Subclause (2) overrides [clause 4(1)(c)](../2020/38-education-and-training-act-2020.md#LMS267886) of Schedule 24 of the Education and Training Act 2020.
 
 1964 No 136 [s 123F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 16(1)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 6 clause 16(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 6 clause 16(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6784933"></a>
 
@@ -14652,6 +14695,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) (LI 2020/126)
 
