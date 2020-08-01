@@ -9,9 +9,9 @@ assent: "2013-06-12"
 
 # Ngāti Whātua o Kaipara Claims Settlement Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/37-ngati-whatua-o-kaipara-claims-settlement-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/37/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 12 June 2013
 
@@ -170,7 +170,7 @@ This Act binds the Crown.
 - (b) in [subpart 2](#DLM4653030), defines terms used in this Act, including key terms such as Ngāti Whātua o Kaipara and historical claims; and
 - (c) in [subpart 3](#DLM4653150), provides that the settlement of the historical claims is final and also provides for—
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
-  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+  - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
 - (d) in [subpart 4](#DLM4653158), provides for the exclusion of the law against perpetuities and for access to the deed of settlement.
 
@@ -280,7 +280,7 @@ In this Act, unless the context otherwise requires,—
 
 **commercial redress property** has the meaning given in [section 82](#DLM4653302)
 
-**Commissioner of Crown Lands** means the Commissioner of Crown Lands appointed under section 24AA of the [Land Act 1948](../1948/64-land-act-1948.md#DLM251181)
+**Commissioner of Crown Lands** means the Commissioner of Crown Lands appointed under [section 24AA](../1948/64-land-act-1948.md#DLM251181) of the Land Act 1948
 
 **consent authority** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
@@ -587,13 +587,13 @@ In this Act, unless the context otherwise requires,—
 
 #### 15 Amendment to Treaty of Waitangi Act 1975
 
-(1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
+(1) This section amends the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367).
 
 (2) In [Schedule 3](../1975/114-treaty-of-waitangi-act-1975.md#DLM1347539), insert in its appropriate alphabetical order “Ngāti Whātua o Kaipara Claims Settlement Act 2013, section 14(4) and (5).”
 
 2013-06-13
 
-[Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834)
+[Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367)
 
 ### Resumptive memorials no longer to apply
 
@@ -614,10 +614,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4653157"></a>
 
@@ -716,7 +722,7 @@ In this Part,—
 
 #### 21 Makarau
 
-(1) Makarau ceases to be a conservation area under the [Conservation Act 1987](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900).
+(1) Makarau ceases to be a conservation area under the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
 (2) The fee simple estate in Makarau vests in the trustees of the Development Trust.
 
@@ -1195,7 +1201,7 @@ A bylaw or prohibition or restriction on the use of, or access to or over, the P
 - (a) to remove the notification on the computer freehold registers required by [section 44(b)(ii)](#DLM4653213); and
 - (b) to take any other action in relation to the computer freehold registers that is—
   - (i) required by the Director-General of Conservation; and
-  - (ii) authorised by the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or the Land Act 1948; and
+  - (ii) authorised by the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) or the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585); and
 - (c) if a part of the reserve is revoked,—
   - (i) to ensure that the notification on the computer freehold registers required by [section 44(b)(ii)](#DLM4653213) remains on the register for the part of the reserve for which the reservation is not revoked; and
   - (ii) to comply with paragraph (b).
@@ -2222,7 +2228,13 @@ The RFR landowner may, by notice to the relevant governance entity, withdraw an 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 105(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4653444"></a>
 
@@ -2407,9 +2419,15 @@ The Crown may dispose of RFR land—
 
 (4) To avoid doubt, a notice given under this section does not, of itself, mean that an obligation has arisen under—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (concerning the application of [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 to transfers of land under the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)); or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020 (concerning the application of [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 to transfers of land under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)); or
 - (b) [sections 23(1)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118) and [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990 (concerning the disposal of land of the Corporation); or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 (concerning the requirement to offer back surplus land to a previous owner), or that section as applied by another enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(4)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM4653462"></a>
 
@@ -2826,6 +2844,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 166](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322755)
 
