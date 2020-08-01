@@ -9,9 +9,9 @@ assent: "2006-11-21"
 
 # Ngāti Mutunga Claims Settlement Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/61/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/61-ngati-mutunga-claims-settlement-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/61/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2020
 
 **Assent:** 21 November 2006
 
@@ -132,7 +132,7 @@ This Act is administered by the Ministry of Justice.
 
 **Kupu Whakataki**
 
-(1) I hainatia te Tiriti o Waitangi, tērā e whakatahia ana i roto i te reo Pākēha me te reo Māori i te Wāhanga Tuatahi o te Ture Tiriti o Waitangi 1975, i te tau 1840:
+(1) I hainatia te Tiriti o Waitangi, tērā e whakatahia ana i roto i te reo Pākēha me te reo Māori i te Wāhanga Tuatahi o [te Ture Tiriti o Waitangi 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367), i te tau 1840:
 
 (2) Kei ngā Wāhanga (3) ki te (28) o tēnei Kupu Whakataki ka kitea he whakarāpopototanga o ngā kerēme o nehe o Ngāti Mutunga me te tāhuhu kōrero, kua whakatakotoria ki roto i te whakatau taketake i uru tahi ai a Ngāti Mutunga me te Karauna:
 
@@ -848,9 +848,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM391704"></a>
 
@@ -2227,6 +2233,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
