@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Te Aupouri Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/77/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/77/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -569,10 +569,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6576454"></a>
 
@@ -917,7 +923,7 @@ In this subpart,—
 (3) The fee simple estate in Beach site C vests as equal undivided shares in the following as tenants in common:
 
 - (a) a share vests in the trustees under this section; and
-- (b) a share vests in the trustees of the Te Manawa O Ngāti Kuri Trust under [section 37](76-ngati-kuri-claims-settlement-act-2015.md#DLM6056105) of the Ngāti Kuri Claims Settlement Act 2015; and
+- (b) a share vests in the trustees of the Te Manawa O Ngāti Kuri Trust under [section 37](76-ngati-kuri-claims-settlement-act-2015.md#DLM6056069) of the Ngāti Kuri Claims Settlement Act 2015; and
 - (c) a share vests in the trustees of Te Rūnanga o NgāiTakoto under [section 28](78-ngaitakoto-claims-settlement-act-2015.md#DLM6578487) of the NgāiTakoto Claims Settlement Act 2015; and
 - (d) a share vests in the trustees of Te Rūnanga o Te Rarawa under [section 48](79-te-rarawa-claims-settlement-act-2015.md#DLM6577605) of the Te Rarawa Claims Settlement Act 2015.
 
@@ -3229,7 +3235,7 @@ In this subpart and [Schedule 5](#DLM6577073),—
   - (i) the date that is 24 months after the Te Aupouri settlement date; and
   - (ii) the settlement date for the last of the other relevant iwi to settle their historical claims under an enactment
 
-**subsidiary** has the meaning given in section 5 of the Companies Act 1993
+**subsidiary** has the meaning given in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **Te Aupouri settlement date** means the settlement date under this Act.
 
@@ -3365,7 +3371,13 @@ The RFR landowner may, by notice to the trustees of the 1 or more offer trusts, 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 162(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6576899"></a>
 
@@ -4045,7 +4057,7 @@ settlement date defined in s 12 – the date that is 60 working days after the d
 | Te Ārai Conservation Area | *North Auckland Land District—Far North District*<br>1195.8450 hectares, more or less, being Section 1 SO 470871. Part *Gazette* 1961, p 911.<br>All computer freehold register NA31A/52. | Subject to being a scenic reserve, as referred to in [section 32(3)](#DLM6576488).<br>Subject to the right of way easement referred to in [section 32(5)](#DLM6576488). |
 | Te Ārai Ecological Sanctuary | *North Auckland Land District—Far North District*<br>4.7626 hectares, more or less, being Section 1 Block III Houhora West Survey District. All *Gazette* 1970, p 2362. | Subject to being a nature reserve, as referred to in [section 33(3)](#DLM6576489). |
 | Te Tomo a Tāwhana (Twin Pā) Sites | *North Auckland Land District—Far North District*<br>70.7357 hectares, more or less, being Sections 1 and 2 SO 470882. All computer freehold register NA120C/540 and Part Proclamation B342446.1. | Subject to being a historic reserve, as referred to in [section 34(3)](#DLM6576490).<br>Subject to [section 241(2)](../1991/69-resource-management-act-1991.md#DLM237612) of the Resource Management Act 1991 (affects the part formerly held in computer freehold register NA120C/540).<br>Subject to the right of way easement in gross referred to in [section 34(5)](#DLM6576490). |
-| Mai i Waikanae ki Waikoropūpūnoa | *North Auckland Land District—Far North District*<br>18.7500 hectares, more or less, being Section 2 SO 470146. Part *Gazette* notice C195138.1. | Subject to being a scenic reserve, as referred to in [section 35(4)](#DLM6576492).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Together with a right of way easement created by D592406A.2.<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1. |
+| Mai i Waikanae ki Waikoropūpūnoa | *North Auckland Land District—Far North District*<br>18.7500 hectares, more or less, being Section 2 SO 470146. Part *Gazette* notice C195138.1. | Subject to being a scenic reserve, as referred to in [section 35(4)](#DLM6576491).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Together with a right of way easement created by D592406A.2.<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1. |
 | Mai i Hukatere ki Waimahuru | *North Auckland Land District—Far North District*<br>80.8425 hectares, more or less, being Sections 8, 9, and 10 SO 469833. Part *Gazette* notice B342446.1 and Part *Gazette* 1966, p 1435. | Subject to being a scenic reserve, as referred to in [section 36(4)](#DLM6576492).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown Forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Together with a right of way easement created by D145215.1 (affects the part formerly Lot 1 DP 136868).<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1 (affects the parts formerly Part Lot 1 DP 136869, Part Lot 1 DP 136868, and Part Lot 1 DP 137713). |
 | Mai i Ngāpae ki Waimoho | *North Auckland Land District—Far North District*<br>44.2385 hectares, more or less, being Sections 1, 2, 3, and 4 SO 469833. Part *Gazette* 1966, p 1435. | Subject to being a scenic reserve, as referred to in [section 37(4)](#DLM6576493).<br>Subject to the protective covenant certificate C626733.1.<br>Subject to Crown Forestry licence registered as C312828.1F and held in computer interest register NA100A/1.<br>Subject to a Notice pursuant to [section 195(2)](../2002/40-climate-change-response-act-2002.md#DLM1662799) of the Climate Change Response Act 2002 registered as Instrument 9109779.1.<br>Subject to a Notice pursuant to section 91 of the Government Roading Powers Act 1989 created by Instrument D538881.1 (affects the part formerly Lot 1 DP 137714). |
 | Mai i Waimimiha ki Ngāpae | *North Auckland Land District—Far North District*<br>72.1300 hectares, more or less, being Section 1 SO 469396. | Subject to being a scenic reserve, as referred to in [section 38(3)](#DLM6576494). |
@@ -4671,7 +4683,7 @@ In this Part,—
 - (a) a concession under [section 59A](../1977/66-reserves-act-1977.md#DLM444760) of the Reserves Act 1977:
 - (b) any other authorisation under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (c) a permit or an authorisation under the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813):
-- (d) an access arrangement under the [Crown Minerals Act 1991](../1953/31-wildlife-act-1953.md#DLM276813)
+- (d) an access arrangement under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535)
 
 **relevant process** means a proposal, in relation to all or part of Te Rerenga Wairua Reserve, to—
 
@@ -4819,5 +4831,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
