@@ -9,11 +9,25 @@ assent: "2013-06-12"
 
 # Education Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/34-education-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/34-education-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/34/en/2013-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/34-education-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/34-education-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/34/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Amendment Act 2013: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -72,19 +86,13 @@ Sections 28 and 41
 >
 > **sponsor** means a body approved by the Minister under section 158B to operate a partnership school kura hourua
 
-.
-
 (2) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace the definition of **principal** with:
 
 > **principal** means the chief executive of a State school; and, in relation to a school, a person enrolled at the school, or the enrolment of a person at a school, means the principal of the school
 
-.
-
 (3) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), replace the definition of **registered school** with:
 
 > **registered school** means a school that is a State school, a partnership school kura hourua, or a school registered under section 35A
-
-.
 
 <a id="DLM4807428"></a>
 
@@ -100,8 +108,6 @@ Replace [section 7A(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 > - (ab) domestic student enrolled at a school registered under section 35A; or
 
-.
-
 ### Expulsion and exclusion of students and attendance at school
 
 <a id="DLM4807431"></a>
@@ -111,8 +117,6 @@ Replace [section 7A(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/
 (1) After [section 16(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ba) arrange for and, if necessary, direct the sponsor of a partnership school kura hourua to enrol the student at the partnership school kura hourua; or
-
-.
 
 (2) After [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
@@ -204,8 +208,6 @@ After [section 31B(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob
 
 > - (ia) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
 
-.
-
 <a id="DLM4807441"></a>
 
 #### 12 Section 31F amended (Recognition as lead provider of secondary-tertiary programme)
@@ -213,8 +215,6 @@ After [section 31B(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob
 After [section 31F(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ab) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
-
-.
 
 <a id="DLM4807442"></a>
 
@@ -224,8 +224,6 @@ After [section 31G(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 > - (ab) a sponsor of a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
 
-.
-
 <a id="DLM4807443"></a>
 
 #### 14 Section 31I amended (Entry into secondary-tertiary programme)
@@ -233,8 +231,6 @@ After [section 31G(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 After [section 31I(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ba) a partnership school kura hourua, other than a partnership school kura hourua that is only a primary partnership school kura hourua:
-
-.
 
 ### Multiple timetable arrangements
 
@@ -375,23 +371,17 @@ Repeal [section 110(1)(ba)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 > - (ab) the sponsor of a partnership school kura hourua:
 
-.
-
 (2) In [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **professional leader**, paragraph (a), after “school”, insert “other than a partnership school kura hourua”.
 
 (3) In [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **professional leader**, after paragraph (a), insert:
 
 > - (ab) in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
 
-.
-
 (4) In [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert in their appropriate alphabetical order:
 
 > **partnership school kura hourua** has the meaning given by section 2(1)
 >
 > **sponsor** has the meaning given by section 2(1)
-
-.
 
 <a id="DLM4807474"></a>
 
@@ -425,13 +415,9 @@ In [section 120A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 > - (ba) is employed by the sponsor of a partnership school kura hourua at or in respect of the school; or
 
-.
-
 (2) After [section 139A(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ba) on behalf of a sponsor of a partnership school kura hourua any student enrolled at or attending the school; or
-
-.
 
 ### Surrender and retention of property and searches
 
@@ -539,7 +525,7 @@ After [section 139A](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >
 > (2) Nothing in section 139AAA or 139AAB permits a teacher or an authorised staff member to have a dog with him or her for the purpose of exercising a power under that section.
 >
-> (3) The powers set out in  sections 139AAA and 139AAB  may not be exercised in relation to 2 or more students together unless the teacher or authorised staff member has reasonable grounds to believe that each student has an item specified in section 139AAA(1)  or a harmful item on or about his or her person, or in any bag or other container under his or her control.
+> (3) The powers set out in  sections 139AAA and 139AAB  may not be exercised in relation to 2 or more students together unless the teacher or authorised staff member has reasonable grounds to believe that each student has an item specified in section 139AAA(1) or a harmful item on or about his or her person, or in any bag or other container under his or her control.
 >
 > (4) Nothing in subsection (1) limits or affects sections 15 and 17 of this Act or sections 41, 48, and 59 of the Crimes Act 1961.
 >
@@ -609,8 +595,6 @@ After [section 139A](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 (1) After [section 144A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ab) the sponsor of any partnership school kura hourua; or
-
-.
 
 (2) In [section 144A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “the board,”, insert “sponsor,” in each place.
 
@@ -1065,8 +1049,6 @@ In [section 246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 > - (ba) a partnership school kura hourua (as that term is defined in section 2(1)), other than a partnership school kura hourua that is only a primary partnership school kura hourua (as that term is defined in section 2(1)); or
 
-.
-
 <a id="DLM4807563"></a>
 
 #### 33 Section 246A amended (Functions of Authority)
@@ -1114,8 +1096,6 @@ Replace [section 319J](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 > **early childhood service** means a licensed early childhood service (as defined in section 309)
 
-.
-
 (2) In [section 342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), definition of **education provider**, paragraph (a), delete “as defined in section 120”.
 
 <a id="DLM4807573"></a>
@@ -1136,8 +1116,6 @@ After [section 343(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 After [section 344(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ab) encouraging attendance at early childhood services:
-
-.
 
 <a id="DLM4807575"></a>
 
@@ -1171,7 +1149,7 @@ Until the commencement date of the [Criminal Procedure Act 2011](../2011/81-crim
 
 #### 41 Transitional provision relating to Legislation Act 2012
 
-Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, section 139AAH(2) must be read as if it declared rules made under section 139AAH to be regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
+Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, [section 139AAH(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) must be read as if it declared rules made under section 139AAH to be regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md).
 
 ### Consequential amendments
 
@@ -1181,11 +1159,9 @@ Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-leg
 
 (1) This section amends the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
-(2) In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100990), definition of **place of education**, replace paragraph (a)(i) with:
+(2) In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), definition of **place of education**, replace paragraph (a)(i) with:
 
 > - (i) a composite school or a secondary school as defined by section 2(1) of the Education Act 1989, or a secondary school registered under section 35A of the Education Act 1989, or a secondary partnership school kura hourua or composite partnership school kura hourua (within the meaning of section 158A of the Education Act 1989); and
-
-.
 
 2013-06-13
 
@@ -1213,8 +1189,6 @@ Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-leg
 
 > **partnership school kura hourua** has the meaning given by section 2(1) of the Education Act 1989
 
-.
-
 (3) In [section 125(2)](../1956/65-health-act-1956.md#DLM308462), after “public school”, insert “, partnership school kura hourua,”.
 
 2013-06-13
@@ -1241,11 +1215,9 @@ Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-leg
 
 (1) This section amends the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
-(2) After section CW 55BB(1)(b)(i), insert:
+(2) After [section CW 55BB(1)(b)(i)](../2007/97-income-tax-act-2007.md#DLM4514504), insert:
 
 > - (ia) a partnership school kura hourua (within the meaning of section 2(1) of the Education Act 1989):
-
-.
 
 2013-06-13
 
@@ -1260,8 +1232,6 @@ Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-leg
 (2) In [Schedule 1](../2002/6-local-government-rating-act-2002.md#DLM133512), after clause 6(b)(v), insert:
 
 > - (vi) a partnership school kura hourua (within the meaning of section 2(1) of the Education Act 1989), excluding any partnership school kura hourua that operates for profit:
-
-.
 
 2013-06-13
 
@@ -1293,28 +1263,24 @@ Until the commencement of [section 77(2)](https://github.com/joshmcarthur/nz-leg
 
 > sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function
 
-.
-
 2013-06-13
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
-**Legislative history**
+**Reprints notes**
 
-2012-10-15 Introduction (Bill 77–1)
+### 1 General
 
-2012-10-18 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-04-12 Reported from Education and Science Committee (Bill 77–2)
+### 2 Legal status
 
-2013-05-14 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-05-29 Committee of the whole House
+### 3 Editorial and format changes
 
-2013-05-30 Reported from committee of the whole House
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-06-04 Third reading
+### 4 Amendments incorporated in this reprint
 
-2013-06-12 Royal assent
-
-This Act is administered by the Ministry of Education.
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
