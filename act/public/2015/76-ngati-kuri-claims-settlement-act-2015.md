@@ -9,9 +9,9 @@ assent: "2015-09-22"
 
 # Ngāti Kuri Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/76/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/76-ngati-kuri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/76/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 1 August 2020
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -700,10 +700,16 @@ In this Act, unless the context otherwise requires,—
 (2) The enactments are—
 
 - (a) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
-- (b) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (c) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990:
 - (d) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
 - (e) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2)(b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6056029"></a>
 
@@ -868,9 +874,16 @@ In this subpart,—
 
 (1) In this section, **Te Hāpua School House site** means the areas shown labelled “A”, “B”, and “C” on the Te Hāpua School House site plan (OTS-088-41) in part 2.2 of the attachments.
 
-(2) If the board of trustees of Te Hāpua School relinquishes the beneficial interest it has in Te Hāpua School House site as provided for in clause 8.3 of the deed of settlement, [section 25(2) and (3)(a)](#DLM6056054) applies, but in relation to Te Hāpua School site B as described in [Part 2](#DLM6058541) of Schedule 1.
+(2) If the board of Te Hāpua School relinquishes the beneficial interest it has in Te Hāpua School House site as provided for in clause 8.3 of the deed of settlement, [section 25(2) and (3)(a)](#DLM6056054) applies, but in relation to Te Hāpua School site B as described in [Part 2](#DLM6058541) of Schedule 1.
 
-(3) However, if the board of trustees of Te Hāpua School does not relinquish the beneficial interest it has in Te Hāpua School House site as provided for in clause 8.3 of the deed of settlement, [section 25(2) and (3)](#DLM6056054) applies in relation to Te Hāpua School site B as described in [Part 1](#DLM6058532) of Schedule 1.
+(3) However, if the board of Te Hāpua School does not relinquish the beneficial interest it has in Te Hāpua School House site as provided for in clause 8.3 of the deed of settlement, [section 25(2) and (3)](#DLM6056054) applies in relation to Te Hāpua School site B as described in [Part 1](#DLM6058532) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 26(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6056057"></a>
 
@@ -998,16 +1011,16 @@ In this subpart,—
 
 (5) Subsections (1) to (4) do not take effect until the trustees have provided the Crown with a registrable right of way easement in gross on the terms and conditions set out in part 5.15 of the documents schedule.
 
-(6) Despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444607), the easement—
+(6) Despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the easement—
 
 - (a) is enforceable in accordance with its terms; and
-- (b) is to be treated as having been granted in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444607).
+- (b) is to be treated as having been granted in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 <a id="DLM6056066"></a>
 
 #### 34 Te Rerenga Wairua
 
-(1) The reservation of part of Te Rerenga Wairua (being part of Te Paki Recreation Reserve) as a recreation reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444607) is revoked.
+(1) The reservation of part of Te Rerenga Wairua (being part of Te Paki Recreation Reserve) as a recreation reserve subject to the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) is revoked.
 
 (2) The fee simple estate in Te Rerenga Wairua vests in the trustees.
 
@@ -1021,10 +1034,10 @@ In this subpart,—
 - (b) a registrable right of way easement in gross in favour of Maritime New Zealand on the terms and conditions set out in part 5.13 of the documents schedule; and
 - (c) a registrable lease to Maritime New Zealand on the terms and conditions set out in part 6.3 of the documents schedule.
 
-(6) Despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444607), the easements and lease required by subsection (5)—
+(6) Despite the provisions of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304), the easements and lease required by subsection (5)—
 
 - (a) are enforceable in accordance with their terms; and
-- (b) are to be treated as having been granted in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444607).
+- (b) are to be treated as having been granted in accordance with the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304).
 
 (7) Improvements in or on Te Rerenga Wairua do not vest in the trustees, despite the vesting referred to in subsection (2).
 
@@ -1884,8 +1897,8 @@ The Councils must take the beach management plan into account when making decisi
 (1) To the extent that they are relevant to the purpose and functions of the Board under this Act, the provisions of the following Acts apply to the Board, with the necessary modifications, unless otherwise provided in this subpart or [Schedule 2](#DLM6058543):
 
 - (a) the [Local Authorities (Members' Interests) Act 1968](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
-- (b) the [Local Government Act 1974](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
-- (c) the [Local Government Act 2002](../1968/147-local-authorities-members-interests-act-1968.md#DLM390002); and
+- (b) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); and
+- (c) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872); and
 - (d) the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241).
 
 (2) [Clause 31(1)](../2002/84-local-government-act-2002.md#DLM176002) of Schedule 7 of the Local Government Act 2002 applies only to the members of the Board appointed by the Councils.
@@ -3461,7 +3474,13 @@ The RFR landowner may, by notice to the trustees of the 1 or more offer trusts, 
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 160(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6056468"></a>
 
@@ -4555,5 +4574,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
