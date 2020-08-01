@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 17 December 1982
 
@@ -1536,7 +1536,7 @@ Animal Control Products Limited
 
 Armed Forces Canteen Council
 
-Boards of Trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+Boards constituted under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Education and Training Act 2020
 
 Broadcasting Commission
 
@@ -1549,8 +1549,6 @@ Conservation Boards
 Criminal Cases Review Commission
 
 Deer Industry New Zealand
-
-Education Authorities (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964)
 
 Electricity Corporation of New Zealand Limited
 
@@ -1620,8 +1618,6 @@ Public Trust
 
 Queen Elizabeth the Second National Trust
 
-Racing Industry Transition Agency
-
 Radiation Safety Advisory Council
 
 Radio New Zealand Limited
@@ -1637,6 +1633,8 @@ Reserve Bank of New Zealand
 Rugby World Cup Authority
 
 Survey Board of New Zealand
+
+TAB NZ
 
 Takeovers Panel
 
@@ -1664,7 +1662,8 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Apple and Pear Prices Authority: repealed, on 1 April 2000, by section 27(2) of the Apple and Pear Industry Restructuring Act 1999 (1999 No 96).
 - Schedule 1 Area Health Boards: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Berryfruit Marketing Licensing Authority: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
-- Schedule 1 Boards of Trustees constituted under Part 9 of the Education Act 1989: inserted, on 1 October 1989, by [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (1989 No 80).
+- Schedule 1 Boards constituted under subpart 5 of Part 3 of the Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 1 Boards of Trustees constituted under Part 9 of the Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Broadcasting Commission: inserted, on 1 July 1989, by [section 88](../1989/25-broadcasting-act-1989.md#DLM158930) of the Broadcasting Act 1989 (1989 No 25).
 - Schedule 1 Broadcasting Corporation of New Zealand: repealed, on 1 December 1988, by section 15 of the Broadcasting Amendment Act (No 2) 1988 (1988 No 161).
 - Schedule 1 Broadcasting Standards Authority: inserted, on 1 July 1989, by [section 88](../1989/25-broadcasting-act-1989.md#DLM158930) of the Broadcasting Act 1989 (1989 No 25).
@@ -1683,6 +1682,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 DFC New Zealand Limited: repealed, on 18 November 1988, by [section 15(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md) of the Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141).
 - Schedule 1 Early Childhood Development Board: repealed, on 6 April 2004, by [section 7(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/14-education-disestablishment-of-early-childhood-development-board-amendment-act.md) of the Education (Disestablishment of Early Childhood Development Board) Amendment Act 2004 (2004 No 14).
 - Schedule 1 Early Childhood Development Unit Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
+- Schedule 1 Education Authorities (as defined in section 2(1) of the Education Act 1964): repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Emergency Protection Authorities appointed for the purposes of the Industries Development Commission Act 1961: repealed, on 13 June 1987, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/88-temporary-safeguard-authorities-act-1987.md) of the Temporary Safeguard Authorities Act 1987 (1987 No 88).
 - Schedule 1 Energy Efficiency and Conservation Authority: inserted, on 1 July 2000, by [section 41](../2000/14-energy-efficiency-and-conservation-act-2000.md#DLM55735) of the Energy Efficiency and Conservation Act 2000 (2000 No 14).
 - Schedule 1 External Reporting Board: inserted, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
@@ -1785,7 +1785,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Public Advisory Committee on Disarmament and Arms Control: inserted, on 8 June 1987, by [section 27](../1987/86-new-zealand-nuclear-free-zone-disarmament-and-arms-control-act-1987.md#DLM115176) of the New Zealand Nuclear Free Zone, Disarmament, and Arms Control Act 1987 (1987 No 86).
 - Schedule 1 Public Trust: inserted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Public Trust Office Investment Board: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Schedule 1 Racing Industry Transition Agency: inserted, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Schedule 1 Racing Industry Transition Agency: repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Schedule 1 Radiation Protection Advisory Council: repealed: on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 1 Radiation Safety Advisory Council: inserted: on 7 March 2017, by [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763) of the Radiation Safety Act 2016 (2016 No 6).
 - Schedule 1 Radio New Zealand Limited: replaced, on 1 December 1995, by [section 20](../1995/52-radio-new-zealand-act-1995.md#DLM368655) of the Radio New Zealand Act 1995 (1995 No 52).
@@ -1804,6 +1804,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Special Education Service Board: repealed, on 1 August 2000, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) of the Education (Change of Name of Education Entities) Order 2000 (SR 2000/117).
 - Schedule 1 Specialist Education Services Board: repealed, on 28 February 2002, by [section 94(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 State Forest Parks Advisory Committees: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
+- Schedule 1 TAB NZ: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Schedule 1 Takeovers Panel: inserted, on 1 July 1994, by [section 49](../1993/107-takeovers-act-1993.md#DLM326769) of the Takeovers Act 1993 (1993 No 107).
 - Schedule 1 Teacher Registration Board: repealed, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 5](../1990/20-finance-act-1990.md#DLM203568) of the Finance Act 1990 (1990 No 20).
@@ -1912,6 +1913,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 Abortion Legislation Act 2020 (2020 No 6): [section 18(1)](../2020/6-abortion-legislation-act-2020.md#LMS237625)
 
@@ -2124,8 +2129,6 @@ Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130): [sections 16](h
 [Official Information Amendment Act 1989](../1989/122-official-information-amendment-act-1989.md#DLM194211) (1989 No 122)
 
 Gaming and Lotteries Amendment Act 1989 (1989 No 118): section 6(4)
-
-Education Act 1989 (1989 No 80): [section 142(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 Waterfront Industry Restructuring Act 1989 (1989 No 66): [section 51(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/66-waterfront-industry-restructuring-act-1989.md)
 
