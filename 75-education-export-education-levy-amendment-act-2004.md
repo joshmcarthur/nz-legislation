@@ -9,9 +9,21 @@ assent: "2004-08-30"
 
 # Education (Export Education Levy) Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/75/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/75/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 30 August 2004
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Export Education Levy) Amendment Act 2004: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -37,19 +49,17 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 3 Export education levy
 
-Section [238H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+[Section 238H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (e).
 
 <a id="DLM310538"></a>
 
 #### 4 Purpose and administration of export education levy
 
-(1) Section [238I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+(1) [Section 238I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) the making of payments as set out in subsections (1A) and (1B):
 
-.
-
-(2) Section [238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsections:
+(2) [Section 238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting, after subsection (1), the following subsections:
 
 > (1A) Subsection (1B) applies if—
 >
@@ -85,18 +95,18 @@ Section [238H(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 #### 6 Use of export education levy
 
-Any funds of the levy that are unspent on the day that this Act comes into force may be used in accordance with the purposes specified in section [238I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (as amended by this Act).
+Any funds of the levy that are unspent on the day that this Act comes into force may be used in accordance with the purposes specified in section 238I of the Education Act 1989 (as amended by this Act).
 
-**Legislative history**
+**Reprint notes**
 
-3 December 2003 Introduction (Bill 101-1)
+### 1 General
 
-11 December 2003 First reading and referral to Education and Science Committee
+This is a reprint of the Education (Export Education Levy) Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-25 June 2004 Reported from Education and Science Committee (Bill 101-2)
+### 2 About this reprint
 
-3 August 2004 Second reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-10 August 2004 Committee of the whole House (Bill 101-3)
+### 3 Amendments incorporated in this reprint
 
-24 August 2004 Third reading
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
