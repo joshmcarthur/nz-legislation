@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 1 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -363,7 +363,7 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 - (a) has a maximum possible value at any one time of,—
   - (i) if the stored value instrument is redeemable for cash, $1,000 or more:
   - (ii) if the stored value instrument is not redeemable for cash, $5,000 or more; or
-  - (iii) despite subparagraphs (i) and (ii), if the stored value instrument is a voucher issued by the Racing Industry Transition Agency, $10,000 or more; or
+  - (iii) despite subparagraphs (i) and (ii), if the stored value instrument is a voucher issued by TAB NZ, $10,000 or more; or
 - (b) is capable of being reloaded with $10,000 or more in any consecutive 12-month period; or
 - (c) is capable of being reloaded directly through transfer from an account held at a financial institution that is—
   - (i) unregulated for AML/CFT purposes; or
@@ -393,7 +393,7 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
   - (ii) any account or other arrangement associated with the value stored on the device; but
 - (c) does not include a credit card or a debit card
 
-**voucher** includes any document or other instrument issued by the Racing Industry Transition Agency that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
+**voucher** includes any document or other instrument issued by TAB NZ that has a monetary value and can be used to facilitate or carry out a transaction (for example to place a bet) irrespective of whether—
 
 - (a) it can be redeemed for cash:
 - (b) it can be split or consolidated for use in 2 or more transactions.
@@ -402,8 +402,10 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 - Regulation 15: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 - Regulation 15(1)(a)(iii): inserted, on 1 August 2019, by [regulation 4(1)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
+- Regulation 15(1)(a)(iii): amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Regulation 15(4) **stored value instrument** paragraph (a): amended, on 1 August 2019, by [regulation 4(2)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
 - Regulation 15(4) **voucher**: inserted, on 1 August 2019, by [regulation 4(3)](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92700) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018 (LI 2018/199).
+- Regulation 15(4) **voucher**: amended, on 1 August 2020, by [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -706,6 +708,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204755) (LI 2019/143).
 
