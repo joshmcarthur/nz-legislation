@@ -9,9 +9,9 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 August 2020
 
 **Assent:** 2 July 2015
 
@@ -46,9 +46,9 @@ This Act is the Harmful Digital Communications Act 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2): sections 8 to 21 and 26 to 28 brought into force, on 21 November 2016, by the [Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226).
-- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by the [Harmful Digital Communications Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md#DLM6626512) (LI 2015/248).
-- Section 2(2): section 7 brought into force, on 20 May 2016, by the [Harmful Digital Communications Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/90-harmful-digital-communications-act-commencement-order-2016.md#DLM6800204) (LI 2016/90).
+- Section 2(2): sections 8 to 21 and 26 to 28 brought into force, on 21 November 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978428) of the Harmful Digital Communications Act Commencement Order (No 2) 2016 (LI 2016/226).
+- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by [clause 2](../../../secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md#DLM6626517) of the Harmful Digital Communications Act Commencement Order 2015 (LI 2015/248).
+- Section 2(2): section 7 brought into force, on 20 May 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2016/90-harmful-digital-communications-act-commencement-order-2016.md#DLM6800209) of the Harmful Digital Communications Act Commencement Order 2016 (LI 2016/90).
 
 </details>
 
@@ -121,13 +121,15 @@ In this Act, unless the context otherwise requires,—
   - (ii) an intimate visual recording of another individual; and
 - (b) includes an attempt to do anything referred to in paragraph (a)
 
-**professional leader** has the same meaning as in [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**professional leader** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**registered school** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+**registered school** has the same meaning as in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **application**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **professional leader**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 4 **registered school**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -831,13 +833,13 @@ In [section 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM6124421"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in its appropriate alphabetical order: “Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act”.
 
 <a id="DLM6124422"></a>
 
-#### [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) (2005 No 40)
+#### Public Records Act 2005 (2005 No 40)
 
 In [section 4](../2005/40-public-records-act-2005.md#DLM345537), definition of **public office**, after paragraph (c)(x), insert:
 
@@ -858,6 +860,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226)
 
