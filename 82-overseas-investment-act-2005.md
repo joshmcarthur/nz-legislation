@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 21 June 2005
 
@@ -272,7 +272,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 
 - (a) means—
   - (i) a retirement village or rest home; or
-  - (ii) a hostel within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or other facility used or intended to be used to provide accommodation to students in accordance with the requirements of [section 5B](../1986/120-residential-tenancies-act-1986.md#DLM3279734) of the Residential Tenancies Act 1986; but
+  - (ii) a hostel within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020, or other facility used or intended to be used to provide accommodation to students in accordance with the requirements of [section 5B](../1986/120-residential-tenancies-act-1986.md#DLM3279734) of the Residential Tenancies Act 1986; but
 - (b) does not include any facility to the extent that it is, or is part of, an excluded accommodation facility
 
 **managed investment scheme** has the meaning set out in [section 9](../2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013
@@ -560,6 +560,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 - Section 6(1) **involved**: replaced, on 16 June 2020, by [section 6(5)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **long-term accommodation facility**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) **long-term accommodation facility** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1) **managed investment scheme**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **marine and coastal area**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **media business with significant impact**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -781,7 +782,7 @@ This Act binds the Crown.
 An **overseas investment in sensitive land** is the acquisition by an overseas person, or an associate of an overseas person, of all or any of the following (a **section 12 interest**):
 
 - (a) an estate or interest in land if—
-  - (i) the land that the estate or interest relates to is sensitive land under [Part 1](#LMS111984) of Schedule 1; and
+  - (i) the land that the estate or interest relates to is sensitive land under [Part 1](#DLM358553) of Schedule 1; and
   - (ii) the estate or interest acquired is a freehold estate or a lease, or any other estate or interest, for a term of 3 years or more (including rights of renewal, whether of the grantor or grantee), and is not an exempted interest; or
 - (b) rights or interests in securities of a person (**A**) if A owns or controls (directly or indirectly) an estate or interest in land described in paragraph (a) and, as a result of the acquisition,—
   - (i) the overseas person or the associate (either alone or together with its associates) has a more than 25% ownership or control interest in A; or
@@ -6436,6 +6437,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Overseas Investment (Urgent Measures) Amendment Act 2020](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342267) (2020 No 21)
 
