@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 18 September 2003
 
@@ -52,7 +52,7 @@ This Act is the Gambling Act 2003.
 - (k) [section 314](#DLM210251); and
 - (l) [sections 317 to 325](#DLM210255); and
 - (m) [section 372](#DLM210733) as far as it relates to [section 314](#DLM210251); and
-- (n) [section 374](#DLM210735) as far as it relates to the items in [Schedule 8](#DLM211307) relating to the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (except new [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md)); and
+- (n) *\[Repealed\]*
 - (o) [section 376(2)](#DLM210737); and
 - (p) [section 377](#DLM210738); and
 - (q) [Schedule 7](#DLM211295) as far as it relates to the Casino Control Act 1990; and
@@ -64,6 +64,7 @@ This Act is the Gambling Act 2003.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(1)(n): repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 2(3): sections 16 and 376(3), and section 4(1), so far as it relates to those sections, brought into force, on 15 January 2004, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): sections 220–223, 224(1)(o), 224(2), 225–234, and 235(5), and section 4(1), so far as it relates to those sections, brought into force, on 1 March 2004, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
 - Section 2(3): the rest of the Act, except for section 374 so far as it relates to the items in Schedule 9 relating to the Tax Administration Act 1994, brought into force, on 1 July 2004, by [clause 2(3)](../../../secondary-legislation/pco-drafted/2003/384-gambling-act-commencement-order-2003.md#DLM235762) of the Gambling Act Commencement Order 2003 (SR 2003/384).
@@ -121,7 +122,7 @@ The purpose of this Act is to—
 - (a) for class 1 gambling, class 2 gambling, and class 3 gambling, any of the following purposes:
   - (i) a charitable purpose:
   - (ii) a non-commercial purpose that is beneficial to the whole or a section of the community:
-  - (iii) promoting, controlling, and conducting race meetings under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), including the payment of stakes:
+  - (iii) promoting, controlling, and conducting race meetings under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), including the payment of stakes:
   - (iv) an electioneering purpose:
 - (b) for class 4 gambling, any of the purposes specified in paragraph (a)(i) to (iii)
 
@@ -140,7 +141,7 @@ The purpose of this Act is to—
   - (iv) laying or offering odds:
   - (v) offering to bet with more than 1 person; but
 - (b) does not include—
-  - (i) the activities of the Racing Industry Transition Agency or a racing club under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md); or
+  - (i) the activities of TAB NZ or a racing club under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
   - (ii) private gambling; or
   - (iii) casino gambling
 
@@ -420,6 +421,8 @@ The purpose of this Act is to—
 
 **previous gaming Acts** means the Gaming and Lotteries Act 1977 and the Casino Control Act 1990
 
+**previous racing Acts** means the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) and the Racing Act 1971
+
 **private gambling** means gambling by persons at a private residence in the following circumstances:
 
 - (a) all the stakes placed are distributed as reward to the winners; and
@@ -463,9 +466,9 @@ The purpose of this Act is to—
 - (j) store electronically in a way that it is accessible to the public; or
 - (k) bring to the notice of the public in New Zealand in any other manner
 
-**racing club** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
+**racing club** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
 
-**racing code** has the same meaning as in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003
+**racing code** has the same meaning as in [section 5(1)](../2020/28-racing-industry-act-2020.md#LMS292041) of the Racing Industry Act 2020
 
 **registered bank** has the meaning given by [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
 
@@ -473,8 +476,8 @@ The purpose of this Act is to—
 
 - (a) a crime involving dishonesty; or
 - (b) an offence considered by the Secretary or the Gambling Commission (as the case may be) to be relevant; or
-- (c) an offence against this Act, the previous gaming Acts, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), or the Racing Act 1971; or
-- (d) an offence against a regulation made under the previous gaming Acts, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), or the Racing Act 1971
+- (c) an offence against this Act, the previous gaming Acts, the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts; or
+- (d) an offence against a regulation made under the previous gaming Acts, the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts
 
 **remote interactive gambling**—
 
@@ -483,7 +486,7 @@ The purpose of this Act is to—
   - (ii) the conduct of gambling described in subparagraph (i) by a person; but
 - (b) does not include—
   - (i) gambling conducted by the Lotteries Commission; or
-  - (ii) gambling authorised under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md); or
+  - (ii) gambling authorised under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909); or
   - (iii) gambling by a person in New Zealand conducted by a gambling operator located outside New Zealand; or
   - (iv) a sales promotion scheme that is in the form of a lottery and is conducted in New Zealand
 
@@ -553,7 +556,8 @@ The purpose of this Act is to—
 - Section 4(1) **allocation**: repealed, on 3 March 2015, by [section 5(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **apply**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **approved evidence of age document**: inserted, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
-- Section 4(1) **bookmaking** paragraph (b)(i): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 4(1) **authorised purpose** paragraph (a)(iii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **bookmaking** paragraph (b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **class 4 venue**: amended, on 3 March 2015, by [section 5(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **distribute**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **EFTPOS device**: inserted, on 3 March 2015, by [section 5(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -577,9 +581,15 @@ The purpose of this Act is to—
 - Section 4(1) **management services provider**: inserted, on 21 October 2015, by [section 4(3)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **net proceeds**: replaced, on 21 October 2015, by [section 4(4)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117621) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 4(1) **New Zealand lottery** paragraph (a): amended, on 3 March 2015, by [section 5(11)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **previous racing Acts**: inserted, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **racing club**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **racing code**: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **relevant offence** paragraph (b): replaced, on 3 March 2015, by [section 5(12)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **relevant offence** paragraph (c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 4(1) **relevant offence** paragraph (d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **remote interactive gambling** paragraph (a): replaced, on 3 March 2015, by [section 5(13)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **remote interactive gambling** paragraph (b)(i): amended, on 3 March 2015, by [section 5(14)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 4(1) **remote interactive gambling** paragraph (b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 4(1) **responsible gambling**: replaced, on 3 March 2015, by [section 5(15)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **sales promotion scheme**: amended, on 3 March 2015, by [section 5(16)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 4(1) **sales promotion scheme** paragraph (c): replaced, on 3 March 2015, by [section 5(17)](../2015/3-gambling-amendment-act-2015.md#DLM1170609) of the Gambling Amendment Act 2015 (2015 No 3).
@@ -747,13 +757,19 @@ This Act binds the Crown.
 (1) Gambling is prohibited and illegal unless it is—
 
 - (a) authorised by or under this Act and complies with this Act and any relevant licence, game rules, and minimum standards; or
-- (b) authorised by or under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) and complies with that Act and any regulations made under it; or
+- (b) authorised by or under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) and complies with that Act and any regulations made under it; or
 - (c) private gambling.
 
 (2) The following types of gambling are prohibited and illegal and are not authorised by and may not be authorised under this Act:
 
 - (a) bookmaking:
 - (b) remote interactive gambling.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM208234"></a>
 
@@ -784,7 +800,7 @@ A person must not increase the opportunities for casino gambling.
 (3) Opportunities for casino gambling are not increased—
 
 - (a) by increases, in the Auckland casino, that comply with the Order for the Variation of Conditions of Casino Premises Licence dated 6 December 2002:
-- (b) by gambling conducted by the Racing Industry Transition Agency referred to in [section 120](#DLM208689).
+- (b) by gambling conducted by TAB NZ referred to in [section 120](#DLM208689).
 
 <details><summary>Amendment history</summary>
 
@@ -792,7 +808,7 @@ A person must not increase the opportunities for casino gambling.
 - Section 12(2)(a): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12(2)(b): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 12(2)(c): amended, on 3 March 2015, by [section 8(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170647) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 12(3)(b): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 12(3)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -963,7 +979,13 @@ A sales promotion scheme is authorised by this Act.
 
 - (a) authorises private gambling; and
 - (b) authorises sales promotion schemes; and
-- (c) recognises gambling authorised by or under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md).
+- (c) recognises gambling authorised by or under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909).
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2)(c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM208247"></a>
 
@@ -1176,38 +1198,38 @@ Class 4 gambling may be conducted only by a corporate society that holds—
 
 <a id="DLM208271"></a>
 
-#### 33 Status of Racing Industry Transition Agency and racing clubs
+#### 33 Status of TAB NZ and racing clubs
 
-(1) The Racing Industry Transition Agency and societies that are racing clubs under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) must be treated as corporate societies—
+(1) TAB NZ and societies that are racing clubs under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) must be treated as corporate societies—
 
 - (a) for the purposes of—
   - (i) a class 4 operator's licence or class 4 venue licence; or
   - (ii) an application for, or the renewal or amendment of, either licence; and
 - (b) that, for the purposes of a class 4 operator's licence or a class 4 venue licence, apply net proceeds from class 4 gambling to an authorised purpose.
 
-(1A) Despite subsection (1)(b) and to avoid doubt, [section 52A](#DLM6399322) does not apply to the Racing Industry Transition Agency or a racing club.
+(1A) Despite subsection (1)(b) and to avoid doubt, [section 52A](#DLM6399322) does not apply to TAB NZ or a racing club.
 
-(2) A class 4 venue licence may be issued to the Racing Industry Transition Agency or a racing club to conduct class 4 gambling only at—
+(2) A class 4 venue licence may be issued to TAB NZ or a racing club to conduct class 4 gambling only at—
 
-- (a) a venue owned or leased by the Racing Industry Transition Agency and used mainly for racing betting or sports betting; or
+- (a) a venue owned or leased by TAB NZ and used mainly for racing betting or sports betting; or
 - (b) a racecourse.
 
-(3) However, a class 4 venue licence may not be issued to the Racing Industry Transition Agency or a racing club if another corporate society (other than the Racing Industry Transition Agency or that racing club)—
+(3) However, a class 4 venue licence may not be issued to TAB NZ or a racing club if another corporate society (other than TAB NZ or that racing club)—
 
 - (a) holds a class 4 venue licence for the venue; or
 - (b) held a class 4 venue licence for the venue at any time during the 5-year period immediately before the date on which the application for the licence is made.
 
 <details><summary>Amendment history</summary>
 
-- Section 33 heading: amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 33 heading: amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 33(1): replaced, on 3 March 2015, by [section 17](../2015/3-gambling-amendment-act-2015.md#DLM1328603) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 33(1): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 33(1): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 33(1A): inserted, on 3 March 2015, by [section 17](../2015/3-gambling-amendment-act-2015.md#DLM1328603) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 33(1A): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Section 33(2): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Section 33(2)(a): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 33(1A): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 33(2): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 33(2)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 33(3): inserted, on 21 October 2015, by [section 8](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6547600) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
-- Section 33(3): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 33(3): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -1222,12 +1244,12 @@ In this Act, **casino gambling**—
   - (ii) that satisfies those game rules; and
   - (iii) which is conducted in accordance with those game rules; and
   - (iv) to which both a casino venue licence and casino operator’s licence apply; but
-- (b) does not include gambling conducted by the Racing Industry Transition Agency referred to in [section 120](#DLM208689).
+- (b) does not include gambling conducted by TAB NZ referred to in [section 120](#DLM208689).
 
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 3 March 2015, by [section 18](../2015/3-gambling-amendment-act-2015.md#DLM1170661) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 34(b): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 34(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -1277,8 +1299,8 @@ In this Act, **casino gambling**—
 
 (3) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts.
 
 (4) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
@@ -1286,7 +1308,9 @@ In this Act, **casino gambling**—
 
 <details><summary>Amendment history</summary>
 
+- Section 36(3)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 36(3)(a): amended, on 3 March 2015, by [section 19](../2015/3-gambling-amendment-act-2015.md#DLM1328604) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 36(3)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 36(3)(b): amended, on 3 March 2015, by [section 19](../2015/3-gambling-amendment-act-2015.md#DLM1328604) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -1685,8 +1709,8 @@ A class 3 operator’s licence is not transferable.
 
 (3) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts.
 
 (4) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
@@ -1694,7 +1718,9 @@ A class 3 operator’s licence is not transferable.
 
 <details><summary>Amendment history</summary>
 
+- Section 51(3)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 51(3)(a): amended, on 3 March 2015, by [section 27](../2015/3-gambling-amendment-act-2015.md#DLM1328606) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 51(3)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 51(3)(b): amended, on 3 March 2015, by [section 27](../2015/3-gambling-amendment-act-2015.md#DLM1328606) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -1734,7 +1760,7 @@ A class 3 operator’s licence is not transferable.
 - (b) the financial position and credit history of the applicant and each key person; and
 - (c) the profile of past compliance by the applicant and each key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
-  - (ii) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
+  - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
   - (d) any other matter that the Secretary considers relevant.
@@ -1757,6 +1783,7 @@ A class 3 operator’s licence is not transferable.
 - Section 52(4)(a)(v): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(a)(vi): inserted, on 3 March 2015, by [section 28(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 52(4)(b): replaced, on 3 March 2015, by [section 28(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170666) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 52(4)(c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 52(4)(c)(iv): amended, on 21 October 2015, by [section 11(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468305) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 52(4)(d): inserted, on 21 October 2015, by [section 11(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468305) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
@@ -1853,7 +1880,7 @@ Every corporate society that holds a class 4 operator’s licence must, in relat
 
 - (a) the corporate society or a key person is convicted of a relevant offence:
 - (b) the corporate society or a key person is placed in receivership, goes into liquidation, or is adjudged bankrupt:
-- (c) the corporate society or a key person breaches a rule of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md):
+- (c) the corporate society or a key person breaches a rule of racing made under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909):
 - (d) a key person ceases to be a key person or is incapable of performing the duties of his or her position:
 - (e) a change is proposed to the corporate society’s governing document that may affect the corporate society’s ability to comply with this Act or the licence.
 
@@ -1862,6 +1889,12 @@ Every corporate society that holds a class 4 operator’s licence must, in relat
 (3) The powers and obligations in [section 51](#DLM208297) apply to a notification as if the notification were an application for a class 4 operator’s licence.
 
 (4) The Secretary may require the corporate society to apply for an amendment under [section 57](#DLM208605), or may invoke the suspension or cancellation provisions under [sections 58](#DLM208607) and [59](#DLM208608), as a result of the notification.
+
+<details><summary>Amendment history</summary>
+
+- Section 54(1)(c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM208602"></a>
 
@@ -2152,7 +2185,7 @@ A class 4 operator’s licence is not transferable.
 - (a) it owns or leases; and
 - (b) is mainly for the use of club members.
 
-(4) Despite subsection (3), an application by the Racing Industry Transition Agency or a racing club is not required to be accompanied by a venue agreement.
+(4) Despite subsection (3), an application by TAB NZ or a racing club is not required to be accompanied by a venue agreement.
 
 (5) The Secretary may return an incomplete application, and the accompanying documents and any fee, to an applicant.
 
@@ -2163,7 +2196,7 @@ A class 4 operator’s licence is not transferable.
 - Section 65(2)(d): amended, on 3 March 2015, by [section 36(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 65(2)(e): amended, on 3 March 2015, by [section 36(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 65(2)(k): amended, on 3 March 2015, by [section 36(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170671) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 65(4): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 65(4): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -2186,8 +2219,8 @@ A class 4 operator’s licence is not transferable.
 
 (4) If a racing code is required to provide information about a person, then it must provide any information that it holds that relates to—
 
-- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971; or
-- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971.
+- (a) breaches, within the last 7 years, by the person of any rules of racing made under the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts; or
+- (b) the conviction, within the last 7 years, of the person for an offence against the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts.
 
 (5) A person required to provide information under this section must provide the information as promptly as is reasonable in the circumstances.
 
@@ -2195,7 +2228,9 @@ A class 4 operator’s licence is not transferable.
 
 <details><summary>Amendment history</summary>
 
+- Section 66(4)(a): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 66(4)(a): amended, on 3 March 2015, by [section 37(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 66(4)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 66(4)(b): amended, on 3 March 2015, by [section 37(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 66(6): amended, on 3 March 2015, by [section 37(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170672) of the Gambling Amendment Act 2015 (2015 No 3).
 
@@ -2226,8 +2261,8 @@ A class 4 operator’s licence is not transferable.
 - (k) the class 4 venue is not used mainly for operating gaming machines; and
 - (l) if the application relates to a venue for which a class 4 venue licence was not held at the time of commencement of this section, the class 4 venue is not to be part of a place at which another class 4 venue or a casino is located; and
 - (m) for an application that is required under [section 65(3)](#DLM208616) to be accompanied by a class 4 venue agreement, no person will be both a key person in relation to the relevant class 4 operator’s licence and a key person in relation to the class 4 venue licence; and
-- (n) if the Racing Industry Transition Agency is the applicant, the class 4 venue is either—
-  - (i) owned or leased by the Racing Industry Transition Agency and used mainly for racing betting or sports betting; or
+- (n) if TAB NZ is the applicant, the class 4 venue is either—
+  - (i) owned or leased by TAB NZ and used mainly for racing betting or sports betting; or
   - (ii) a racecourse; and
 - (o) if the applicant is a racing club, the class 4 venue is a racecourse; and
 - (p) the risk of problem gambling at the class 4 venue is minimised; and
@@ -2246,8 +2281,8 @@ A class 4 operator’s licence is not transferable.
 - Section 67(1)(b): amended, on 3 March 2015, by [section 38(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 67(1)(l): amended, on 3 March 2015, by [section 38(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 67(1)(m): amended, on 3 March 2015, by [section 38(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 67(1)(n): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Section 67(1)(n)(i): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 67(1)(n): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 67(1)(n)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 67(1)(s): replaced, on 3 March 2015, by [section 38(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170673) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -2268,7 +2303,7 @@ A class 4 operator’s licence is not transferable.
 - (b) the financial position and the credit history of the key person:
 - (c) the profile of past compliance by the key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
-  - (ii) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
+  - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
 - (d) any other matter that the Secretary considers relevant.
@@ -2281,6 +2316,7 @@ A class 4 operator’s licence is not transferable.
 - Section 68(1)(a)(iv): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(a)(v): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 68(1)(a)(vi): inserted, on 3 March 2015, by [section 39(b)](../2015/3-gambling-amendment-act-2015.md#DLM1170674) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 68(1)(c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 68(1)(c)(iv): amended, on 21 October 2015, by [section 15(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468308) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 68(1)(d): inserted, on 21 October 2015, by [section 15(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468308) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
@@ -2321,13 +2357,13 @@ A corporate society that holds a class 4 venue licence must, in relation to clas
 - (c) the corporate society does not operate any gambling equipment that is financed by the manufacturer, distributor, or vendor of the equipment; and
 - (d) all gambling equipment operated at the venue meets relevant minimum standards; and
 - (e) the venue is not used mainly for operating gaming machines; and
-- (f) if the Racing Industry Transition Agency is the licensee, the venue is used mainly for racing betting or sports betting; and
+- (f) if TAB NZ is the licensee, the venue is used mainly for racing betting or sports betting; and
 - (g) the risk of problem gambling is minimised.
 
 <details><summary>Amendment history</summary>
 
 - Section 69A: inserted, on 3 March 2015, by [section 40](../2015/3-gambling-amendment-act-2015.md#DLM6174129) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 69A(f): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 69A(f): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -2401,7 +2437,7 @@ A corporate society that holds a class 4 venue licence must, in relation to clas
 
 - (a) a key person in relation to the class 4 venue licence is convicted of a relevant offence:
 - (b) a key person in relation to the class 4 venue licence is placed in receivership, goes into liquidation, or is adjudged bankrupt:
-- (c) a key person in relation to a class 4 venue licence breaches a rule of racing made under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003:
+- (c) a key person in relation to a class 4 venue licence breaches a rule of racing made under [section 37](../2020/28-racing-industry-act-2020.md#LMS292080) of the Racing Industry Act 2020:
 - (d) the venue manager ceases to be the venue manager or is incapable of performing the duties of his or her position:
 - (da) the venue manager changes:
 - (e) the venue operator changes:
@@ -2416,6 +2452,7 @@ A corporate society that holds a class 4 venue licence must, in relation to clas
 
 <details><summary>Amendment history</summary>
 
+- Section 71(1)(c): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 71(1)(da): inserted, on 3 March 2015, by [section 42(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170676) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 71(1)(g): amended, on 3 March 2015, by [section 42(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170676) of the Gambling Amendment Act 2015 (2015 No 3).
 
@@ -3850,14 +3887,14 @@ A casino may be operated only by a person who holds a casino operator’s licenc
 
 #### 120 Racing betting and sports betting in casinos
 
-(1) Racing betting or sports betting in a casino that is conducted by the Racing Industry Transition Agency and that is authorised by, and complies with, the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) must not be treated as casino gambling and, accordingly, is not subject to this subpart.
+(1) Racing betting or sports betting in a casino that is conducted by TAB NZ and that is authorised by, and complies with, the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) must not be treated as casino gambling and, accordingly, is not subject to this subpart.
 
-(2) A casino licence holder must notify the Secretary within 10 working days after the licence holder enters into an agreement with the Racing Industry Transition Agency that allows the Racing Industry Transition Agency to conduct racing betting or sports betting in a casino.
+(2) A casino licence holder must notify the Secretary within 10 working days after the licence holder enters into an agreement with TAB NZ that allows TAB NZ to conduct racing betting or sports betting in a casino.
 
 <details><summary>Amendment history</summary>
 
-- Section 120(1): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Section 120(2): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 120(1): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 120(2): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -5336,7 +5373,7 @@ The Secretary may appoint an administrator—
   - (vi) been prohibited from acting as a director or directly or indirectly being concerned, or taking part, in the management of a company under [section 299](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006:
 - (b) the profile of past compliance by the applicant and each key person with—
   - (i) this Act, minimum standards, game rules, *Gazette* notices, and licence conditions; and
-  - (ii) the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) or the Racing Act 1971 (and any rules of racing made under either of those Acts); and
+  - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
 - (c) the financial position and credit history of the applicant and each key person.
@@ -5358,6 +5395,7 @@ The Secretary may appoint an administrator—
 
 - Section 201(1): amended, on 3 March 2015, by [section 83(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 201(2): replaced, on 3 March 2015, by [section 83(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170716) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 201(2)(b)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -7718,7 +7756,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
   - (i) at least 1 representative of corporate societies licensed to operate gaming machines in commercial venues; and
   - (ii) at least 1 representative of corporate societies licensed to operate gaming machines in non-commercial venues; and
   - (iii) at least 1 representative of casino licence holders; and
-  - (iv) the Racing Industry Transition Agency; and
+  - (iv) TAB NZ; and
   - (v) the New Zealand Lotteries Commission; and
   - (vi) representatives of the providers of problem gambling services; and
   - (vii) any other groups it believes are likely to be affected significantly by the proposed strategy.
@@ -7742,7 +7780,7 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 <details><summary>Amendment history</summary>
 
 - Section 318(1)(e): replaced, on 3 March 2015, by [section 106](../2015/3-gambling-amendment-act-2015.md#DLM1170747) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 318(1)(h)(iv): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 318(1)(h)(iv): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 
 </details>
 
@@ -7818,16 +7856,16 @@ where—
 (3) In this section,—
 
 - (a) **player expenditure**,—
-  - (i) for the Racing Industry Transition Agency, has the same meaning as betting profits in [section 17A(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003; and
-  - (ii) for a gaming machine operator (including the Racing Industry Transition Agency), has the same meaning as gaming machine profits in [section 104(5)](#DLM208664); and
+  - (i) for TAB NZ, has the same meaning as betting profits in [section 73(3)](../2020/28-racing-industry-act-2020.md#LMS292127) of the Racing Industry Act 2020; and
+  - (ii) for a gaming machine operator (including TAB NZ), has the same meaning as gaming machine profits in [section 104(5)](#DLM208664); and
   - (iii) for a casino operator, has the same meaning as casino win in [section 12M](../1971/34-gaming-duties-act-1971.md#DLM399201) of the Gaming Duties Act 1971; and
   - (iv) for the Lotteries Commission, means turnover less prizes paid and payable:
 - (b) the proposed amounts of A and B, and the periods to which they apply, must take into account the latest, most reliable, and most appropriate sources of information from—
-  - (i) the Inland Revenue Department, the Racing Industry Transition Agency (or its successor organisation), or the department responsible for the administration of this Act on expenditure; and
+  - (i) the Inland Revenue Department, TAB NZ or the department responsible for the administration of this Act on expenditure; and
   - (ii) the department responsible for the integrated problem gambling strategy on customer presentations to problem gambling services:
 - (c) the proposed amount of C must take into account the approximate cost to Government of the integrated problem gambling strategy in the 3-year period for which the levy is payable:
 - (d) the proposed amount of D must take into account—
-  - (i) the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department, the Racing Industry Transition Agency (or its successor organisation), or the department responsible for the administration of this Act; and
+  - (i) the latest, most reliable, and most appropriate sources of information on past expenditure available from the Inland Revenue Department, TAB NZ or the department responsible for the administration of this Act; and
   - (ii) advice from the Secretary on an appropriate forecasting method:
 - (e) the values of W1 and W2 must be specified in the regulations.
 
@@ -7845,13 +7883,13 @@ where—
 - Section 320(2) formula item R: inserted, on 3 March 2015, by [section 107(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3): amended, on 3 March 2015, by [section 107(3)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)(a): amended, on 3 March 2015, by [section 107(4)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 320(3)(a)(i): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
-- Section 320(3)(a)(ii): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 320(3)(a)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 320(3)(a)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(a)(ii): amended, on 3 March 2015, by [section 107(5)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 320(3)(b)(i): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 320(3)(b)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(b)(i): amended, on 3 March 2015, by [section 107(6)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 320(3)(c): replaced, on 3 March 2015, by [section 107(7)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 320(3)(d)(i): amended, on 1 July 2019, by [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275) of the Racing Reform Act 2019 (2019 No 32).
+- Section 320(3)(d)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 320(3)(d)(i): amended, on 3 March 2015, by [section 107(8)](../2015/3-gambling-amendment-act-2015.md#DLM1170748) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -8726,12 +8764,12 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 (1) The Secretary may require information from the following persons for research, and policy analysis and development, associated with the purposes of this Act:
 
 - (a) holders of class 3 operators’ licences, class 4 operators’ licences, class 4 venue licences, casino licences, licensed promoters’ licences, and certificates of approval; and
-- (b) any other person who conducts gambling authorised by this Act or the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md).
+- (b) any other person who conducts gambling authorised by this Act or the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909).
 
 (2) The Secretary may require the information necessary to calculate, administer, and collect levies and fees under this Act from the following persons:
 
 - (a) holders of venue licences and operators’ licences; and
-- (b) any other person who conducts gambling authorised by this Act or the [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md).
+- (b) any other person who conducts gambling authorised by this Act or the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909).
 
 (3) A person who is required by the Secretary to provide information under subsection (1) or subsection (2) must provide that information within 10 working days, or any longer time frame that the Secretary may allow.
 
@@ -8744,6 +8782,8 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 <details><summary>Amendment history</summary>
 
+- Section 365(1)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+- Section 365(2)(b): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 365(4): inserted, on 3 March 2015, by [section 119](../2015/3-gambling-amendment-act-2015.md#DLM1328612) of the Gambling Amendment Act 2015 (2015 No 3).
 
 </details>
@@ -10186,7 +10226,11 @@ The powers of a distribution committee are not affected by any vacancy in its me
 
 [s 374](#DLM210735)
 
-*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md).*
+<details><summary>Amendment history</summary>
+
+- Schedule 8: repealed, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
+
+</details>
 
 <a id="DLM211347"></a>
 
@@ -10402,9 +10446,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
-Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
+COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md)
 
