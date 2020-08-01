@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 19 August 2000
 
@@ -3922,11 +3922,12 @@ The cleaner may elect to transfer and become an employee of the second independe
 
 (1) To avoid doubt, this subpart does not limit or affect any terms and conditions of employment under which the employee's entitlement to redundancy entitlements is excluded where the employee may transfer to the new employer but elects not to do so.
 
-(2) This subpart does not limit or affect [section 77HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) This subpart does not limit or affect [section 605](../2020/38-education-and-training-act-2020.md#LMS267855) of the Education and Training Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 69L: substituted, on 14 September 2006, by [section 6](../2006/41-employment-relations-amendment-act-2006.md#DLM379783) of the Employment Relations Amendment Act 2006 (2006 No 41).
+- Section 69L(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -5394,12 +5395,13 @@ Participation in a strike or lockout is lawful if the employees who strike have,
 
 - (a) [section 90](#DLM59985) (strikes in essential services):
 - (b) [section 93](#DLM59989) (procedure to provide public with notice before strike in certain passenger transport services):
-- (c) [section 74AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (strikes in schools to be notified).
+- (c) [section 589](../2020/38-education-and-training-act-2020.md#LMS267836) of the Education and Training Act 2020 (strikes in schools to be notified).
 
 <details><summary>Amendment history</summary>
 
 - Section 86A: inserted, on 6 March 2015, by [section 55](../2014/61-employment-relations-amendment-act-2014.md#DLM5160303) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 86A(3A): inserted, on 12 December 2018, by [section 28](../2018/53-employment-relations-amendment-act-2018.md#LMS70151) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 86A(4)(c): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -7062,12 +7064,13 @@ The chief executive or a Labour Inspector may recover in the District Court as a
   - (iiia) an enforceable undertaking that [section 223C(1)](#DLM3641391) provides may be enforced by compliance order; or
   - (iiib) an improvement notice that [section 223D(6)](#DLM3641367) provides may be enforced by compliance order; or
   - (iv) a demand notice that [section 225(4)](#DLM61450) provides may be enforced by compliance order; or
-  - (v) [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [77D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
-  - (vi) [Parts 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+  - (v) [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+  - (vi) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
   - (vii) section 11(3)(c) of the Health and Disability Services Act 1993; or
   - (viii) [clauses 5](../1989/25-broadcasting-act-1989.md#DLM158958) and [6](../1989/25-broadcasting-act-1989.md#DLM158960) of Schedule 1 of the Broadcasting Act 1989; or
   - (ix) [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), and [83B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
   - (x) [clauses 18](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106182), [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106184), and [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106188) of Schedule 5 of the Accident Compensation Act 2001; or
+  - (xi) [Part 3](../2020/38-education-and-training-act-2020.md#LMS171878) and [sections 589](../2020/38-education-and-training-act-2020.md#LMS267836) and [600](../2020/38-education-and-training-act-2020.md#LMS267849) of the Education and Training Act 2020; or
   - (xi) *\[Repealed\]*
 - (b) any order, determination, direction, or requirement made or given under this Act by the Authority or a member or officer of the Authority.
 
@@ -7089,8 +7092,11 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 137(1)(a)(v): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 137(1)(a)(vi): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 137(1)(a)(x): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 137(1)(a)(xi): inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 137(1)(a)(xi): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 137(4): substituted, on 5 May 2003, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 137(4)(b): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
@@ -9494,11 +9500,11 @@ The provisions of [Schedule 3](#DLM61794) have effect in relation to the court a
 - (g) the chief executive; or
 - (h) any other person—
 
-of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the provisions of subsections (2) to (4) of this section apply.
+of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or [subpart 4](../2020/38-education-and-training-act-2020.md#LMS240416) of Part 6 of the Education and Training Act 2020, the provisions of subsections (2) to (4) of this section apply.
 
 (2) Despite any other Act or rule of law, but subject to [section 184(1A)](#DLM60977), the court has full and exclusive jurisdiction to hear and determine any application or proceedings of the type referred to in subsection (1) and all such applications or proceedings must be made to or brought in the court.
 
-(3) Where a right of appeal (which includes, for the purposes of this subsection, the right to make an election under [section 179](#DLM60967)) is conferred on any person under this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) in respect of any matter, that person may not make an application under subsection (1) in respect of that matter unless any appeal brought by that person in the exercise of that right of appeal has first been determined.
+(3) Where a right of appeal (which includes, for the purposes of this subsection, the right to make an election under [section 179](#DLM60967)) is conferred on any person under this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) in respect of any matter, that person may not make an application under subsection (1) in respect of that matter unless any appeal brought by that person in the exercise of that right of appeal has first been determined.
 
 (4) A Judge may at any time and after hearing such persons, if any, as the Judge thinks fit, give such directions prescribing the procedure to be followed in any particular case under this section as the Judge deems expedient having regard to the exigencies of the case and the interests of justice.
 
@@ -9506,8 +9512,10 @@ of a statutory power or statutory power of decision (as defined by [section 4](.
 
 <details><summary>Amendment history</summary>
 
+- Section 194(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 194(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 194(2): amended, on 1 December 2004, by [section 64](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316464) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 194(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -13868,6 +13876,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 1](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83686)
 
