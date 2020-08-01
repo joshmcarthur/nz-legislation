@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2020
+**Version as at:** 1 August 2020
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -106,7 +106,7 @@ Title
 - (i) every registered community housing provider (as defined in [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992):
 - (j) every DHB:
 - (k) every school board (as defined in [section 15(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501651) of the Children’s Act 2014):
-- (l) every early childhood service (as defined in [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+- (l) every early childhood service (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020):
 - (m) any person, body, or organisation that provides regulated services (as specified in [Schedule 1](../2014/40-vulnerable-children-act-2014.md#DLM6006325) of the Children’s Act 2014):
 - (n) any organisation or class of organisation designated as a child welfare and protection agency by regulations made under [section 447(1)(ga)(i)](#DLM155080)
 
@@ -305,6 +305,7 @@ but nothing in this subsection shall—
 - Section 2(1) **child abuse**: inserted, on 8 January 1995, by [section 2(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **child and family support service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **child welfare and protection agency**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **child welfare and protection agency** paragraph (l): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **community service**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **convene**: inserted, on 8 January 1995, by [section 2(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -2746,11 +2747,12 @@ The Code is a legislative instrument and a disallowable instrument for the purpo
 
 (4) However, if there is any other inconsistency between [sections 66 to 66P](#DLM150049) of this Act and any provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), sections 66 to 66P prevail.
 
-(5) Despite [section 344(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in [section 66A(1)](#LMS219573), and the information so gathered may be used for any of those purposes.
+(5) Despite [clause 4(1)(c)](../2020/38-education-and-training-act-2020.md#LMS267886) of Schedule 24 of the Education and Training Act 2020, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in [section 66A(1)](#LMS219573), and the information so gathered may be used for any of those purposes.
 
 <details><summary>Amendment history</summary>
 
 - Section 66Q: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 66Q(5): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -15710,6 +15712,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 COVID-19 Public Health Response Act 2020 (2020 No 12): [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
