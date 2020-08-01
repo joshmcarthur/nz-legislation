@@ -10,7 +10,9 @@ gazetted: "2016-03-10"
 
 # Social Security (Support for Children in Hardship—Transitional Subsidy) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/52/en/2016-03-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/52-social-security-support-for-children-in-hardshiptransitional-subsidy.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 7th day of March 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under clause 21(3) of Schedule 32 of the Social Security Act 1964 on the advice and with the consent of the Executive Council.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Social Development.
+
+These regulations are made under [clause 21(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32 of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) on the advice and with the consent of the Executive Council.
 
 **Regulations**
 
@@ -76,7 +84,7 @@ These regulations are revoked on the close of 30 June 2021.
 - (a) to reflect specified movements in the consumers price index; and
 - (b) by any order, regulations, or other instrument made under—
   - (i) the Act; or
-  - (ii) [section 303(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+  - (ii) [section 645(6)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020; or
   - (iii) [section MF 7(1)(a) and (2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518597) of the Income Tax Act 2007; or
   - (iv) [section 15](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001; or
   - (v) [section 265(1)(29)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5551225) (on regulations for the purposes of [section 170](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538034)) of the Veterans’ Support Act 2014
@@ -117,11 +125,18 @@ These regulations are revoked on the close of 30 June 2021.
 - (a) under [Part M](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518405) of the Income Tax Act 2007; and
 - (b) called a child tax credit, a family tax credit, an in-work tax credit, a minimum family tax credit, a parental tax credit, or a WFF tax credit
 
-**student allowance** means an allowance under regulations made under [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**student allowance** means an allowance under regulations made under [section 645](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **subsidy** means a transitional subsidy that may be, or has been, granted under these regulations.
 
 (2) Terms used and not defined in these regulations, but defined in [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act or in [section MA 8](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518423) of the Income Tax Act 2007, have the meanings so defined.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1) **CPI increase** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 5(1) **student allowance**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6753991"></a>
 
@@ -324,21 +339,24 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6754338"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2016 and are revoked on the close of 30 June 2021, authorise the provision of a transitional subsidy to people who would otherwise be disadvantaged financially by the net effect of the amendments made by the following enactments (divided from, or related to, the Support for Children in Hardship Bill (23—1) introduced on 21 May 2015):
-
-- [Social Security Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md):
-- [Education Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/117-education-amendment-act-no-2-2015.md):
-- [Taxation (Support for Children in Hardship) Act 2015](../../../act/public/2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653404):
-- specified related regulations or other instruments.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 10 March 2016.
 
-These regulations are administered by the Ministry of Social Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Social Security (Support for Children in Hardship—Transitional Subsidy) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
