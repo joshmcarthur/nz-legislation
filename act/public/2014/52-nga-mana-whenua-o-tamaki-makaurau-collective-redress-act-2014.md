@@ -9,9 +9,9 @@ assent: "2014-07-31"
 
 # Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2019-01-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 January 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 31 July 2014
 
@@ -448,9 +448,15 @@ In this Act, unless the context requires another meaning, **maunga** means—
 
 - (a) [sections 8A to 8HJ](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) of the Treaty of Waitangi Act 1975:
 - (b) [sections 27A to 27C](../1986/124-state-owned-enterprises-act-1986.md#DLM98097) of the State-Owned Enterprises Act 1986:
-- (c) [sections 211 to 213](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (c) [sections 568 to 570](../2020/38-education-and-training-act-2020.md#LMS172546) of the Education and Training Act 2020:
 - (d) [Part 3](../1989/99-crown-forest-assets-act-1989.md#DLM192356) of the Crown Forest Assets Act 1989:
 - (e) [Part 3](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223144) of the New Zealand Railways Corporation Restructuring Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2)(c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5322489"></a>
 
@@ -2548,9 +2554,16 @@ This section establishes the Tūpuna Maunga o Tāmaki Makaurau Authority.
 
 **subsidiary** has the meaning given in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
-**tertiary education institution** means an institution as that term is defined in [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**tertiary education institution** means an institution as that term is defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
 
-**Unitec** means the Unitec Institute of Technology.
+**Unitec** means Unitec New Zealand Limited.
+
+<details><summary>Amendment history</summary>
+
+- Section 117(2) **tertiary education institution**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 117(2) **Unitec**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5322680"></a>
 
@@ -2656,9 +2669,15 @@ This section establishes the Tūpuna Maunga o Tāmaki Makaurau Authority.
 
 (4) The giving of the notice does not, of itself, mean that an obligation has arisen under—
 
-- (a) [section 207(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; or
+- (a) [section 564(3)](../2020/38-education-and-training-act-2020.md#LMS172542) of the Education and Training Act 2020; or
 - (b) [section 23(1](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118)) or [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119) of the New Zealand Railways Corporation Restructuring Act 1990; or
 - (c) [section 40](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 or that section as applied by another enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(4)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Limited Partnership's right of first refusal
 
@@ -2747,7 +2766,13 @@ An RFR landowner may, by notice to the Limited Partnership, withdraw an offer at
 - (a) the Crown; or
 - (b) a Crown body.
 
-(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 143(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(2) To avoid doubt, the Crown may dispose of RFR land to a Crown body in accordance with [section 563](../2020/38-education-and-training-act-2020.md#LMS172541) of the Education and Training Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(2): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM5322702"></a>
 
@@ -4195,6 +4220,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Authorisation Under Section 38(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (*Gazette* 2018-ln6487)
 
