@@ -9,11 +9,25 @@ assent: "2016-10-28"
 
 # Education Legislation Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/72-education-legislation-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/72-education-legislation-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/72/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/72-education-legislation-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/72-education-legislation-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/72/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 28 October 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education Legislation Act 2016: repealed, on 1 August 2020, by [section 669(3)(d)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1526,20 +1540,20 @@ In [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790), defini
 
 [New Zealand Council for Educational Research (Electoral College) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/92-new-zealand-council-for-educational-research-electoral-college-order-2009.md) (SR 2009/92)
 
-**Legislative history**
+**Reprints notes**
 
-2015-11-26 Introduction (Bill 100–1)
+### 1 General
 
-2015-12-08 First reading and referral to Education and Science Committee
+This is a reprint of the Education Legislation Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-06-30 Reported from Education and Science Committee (Bill 100–2)
+### 2 Legal status
 
-2016-08-16 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-10-11 Committee of the whole House (Bill 100–3)
+### 3 Editorial and format changes
 
-2016-10-20 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-10-28 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Education and Training Act 2020 (2020 No 38): [section 669(3)(d)](../2020/38-education-and-training-act-2020.md#LMS172572)
