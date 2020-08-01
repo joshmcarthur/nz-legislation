@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 18 November 2002
 
@@ -2455,7 +2455,7 @@ The Minister must, no later than 6 months after the date on which the Minister r
 - (a) the Public Service, as defined in [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (b) local authorities, as defined in [section 5(1)](84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
 - (c) council-controlled organisations, as defined in [section 6(1)](84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002:
-- (d) Crown entities, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding school boards of trustees:
+- (d) Crown entities, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding school boards:
 - (e) companies listed in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (f) organisations listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986:
 - (g) lifeline utilities listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
@@ -2465,6 +2465,7 @@ The Minister must, no later than 6 months after the date on which the Minister r
 <details><summary>Amendment history</summary>
 
 - Section 5ZW: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZW(8)(d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -15633,6 +15634,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020: (2020 No 22): [subpart 1](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254569) Part 1
 
