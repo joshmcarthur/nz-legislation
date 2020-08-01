@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-01-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 January 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 15 December 1994
 
@@ -153,25 +153,14 @@ and **copy** and **copies** have corresponding meanings
 
 **educational establishment** means—
 
-- (a) any school to which the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or the [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md) applies:
-- (b) any—
-  - (i) special school; or
-  - (ii) special class; or
-  - (iii) special clinic; or
-  - (iv) special service—
-
-  established under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964:
-
-- (c) any special institution within the meaning of [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (d) any early childhood service within the meaning of [section 309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (e) any—
-  - (i) institution; or
-  - (ii) private training establishment; or
-  - (iii) government training establishment—
-
-  within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, that is not conducted for profit:
-
-- (f) any body, or class of body, that is not conducted for profit and that is approved by the Minister of Education as an educational establishment for the purposes of this Act by a notice published in the *Gazette*
+- (a) a school to which the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) applies:
+- (b) a specialist school or special service established under [section 197](../2020/38-education-and-training-act-2020.md#LMS180401) of the Education and Training Act 2020:
+- (c) an early childhood service within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020:
+- (d) any of the following within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020 that is not conducted for profit:
+  - (i) an institution:
+  - (ii) a private training establishment:
+  - (iii) a government training establishment:
+- (e) any body, or class of body, that is not conducted for profit and that is approved by the Minister of Education as an educational establishment for the purposes of this Act by notice published in the *Gazette*
 
 **educational resource supplier** means any person—
 
@@ -382,7 +371,7 @@ regardless of the medium on which the recording is made or the method by which t
 - Section 2(1) **copying** paragraph (d): substituted, on 31 October 2008, by [section 4(4)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **Crown** paragraph (b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **document**: inserted, on 7 October 2011, by [section 4](../2011/72-copyright-amendment-act-2011.md#DLM3987407) of the Copyright Amendment Act 2011 (2011 No 72).
-- Section 2(1) **educational establishment** paragraph (d): substituted, on 1 December 2008, by [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 2(1) **educational establishment**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **educational resource supplier**: inserted, on 31 October 2008, by [section 4(2)](../2008/27-copyright-new-technologies-amendment-act-2008.md#DLM1122509) of the Copyright (New Technologies) Amendment Act 2008 (2008 No 27).
 - Section 2(1) **government department** paragraph (c): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **government department** paragraph (e): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -3755,9 +3744,15 @@ shall, notwithstanding that the copyright in the work may have expired, be actio
 
 (3) Nothing in this section applies to any publication with the consent of the person who would be the owner of the copyright in the work if the copyright had not expired.
 
-(4) In this section, the term **institution** means the Crown, a local body, a prescribed library or archive within the meaning of [section 50](#DLM345976), an institution within the meaning of [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or any other institution prescribed by regulations made under this Act.
+(4) In this section, the term **institution** means the Crown, a local body, a prescribed library or archive within the meaning of [section 50](#DLM345976), an institution within the meaning of [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020, or any other institution prescribed by regulations made under this Act.
 
 1962 No 33 s 58
+
+<details><summary>Amendment history</summary>
+
+- Section 117(4): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 ### Moral rights
 
@@ -10669,6 +10664,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 Copyright (Marrakesh Treaty Implementation) Amendment Act 2019 (2019 No 43): [Part 1](../2019/43-copyright-marrakesh-treaty-implementation-amendment-act-2019.md#LMS110886)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 2](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374138)
@@ -10724,8 +10721,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DLM394552)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
-
-Education Amendment Act 2006 (2006 No 19): [section 60(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md)
 
 Lawyers and Conveyancers Act 2006 (2006 No 1): [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849)
 
