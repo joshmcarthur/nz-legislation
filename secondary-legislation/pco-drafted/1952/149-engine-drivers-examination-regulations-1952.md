@@ -10,9 +10,9 @@ gazetted: "1952-08-07"
 
 # Engine Drivers' Examination Regulations 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1952/149/en/2004-09-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1952/149-engine-drivers-examination-regulations-1952.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1952/149/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 September 2004
+**Version as at:** 1 August 2020
 
 Freyberg, Governor-General
 
@@ -22,9 +22,9 @@ At the Government House at Wellington, this 6th day of August 1952
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -56,12 +56,13 @@ In these regulations, unless the context otherwise requires,—
 
 **examiner** means the person for the time being in charge of an examination
 
-**prescribed fee**, in relation to any matter connected with any examination conducted under these regulations, means the fee (if any) prescribed in respect of that matter under [Part 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 by the body that governs the institution conducting the examination under section 40 of the Act.
+**prescribed fee**, in relation to any matter connected with any examination conducted under these regulations, means the fee (if any) prescribed in respect of that matter under [subpart 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202419) of Part 4 of the Education and Training Act 2020 by the body that governs the institution conducting the examination under section 40 of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2 **Department**: revoked, on 18 January 1995, by regulation 2(1) of the Engine Drivers' Examination Regulations 1952, Amendment No 14 (SR 1994/311).
 - Regulation 2 **prescribed fee**: inserted, on 18 January 1995, by regulation 2(2) of the Engine Drivers' Examination Regulations 1952, Amendment No 14 (SR 1994/311).
+- Regulation 2 **prescribed fee**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2 **Secretary**: revoked, on 18 January 1995, by regulation 2(2) of the Engine Drivers' Examination Regulations 1952, Amendment No 14 (SR 1994/311).
 
 </details>
@@ -766,7 +767,7 @@ Should any doubt exist as to the age of a candidate, he may be required to produ
 (2) An applicant for a certificate under these provisions shall—
 
 - (a) be of the age prescribed for the desired certificate:
-- (b) make his application on the form Marine 376 set out in the [Schedule](#DLM6118):
+- (b) make his application on the form Marine 376 set out in the Schedule:
 - (c) forward with his application the prescribed fee:
 - (d) forward with his application a testimonial in accordance with [regulation 16(3)](#DLM5932):
 - (e) forward with his application the certificate from outside New Zealand upon which his application is based:
@@ -793,26 +794,26 @@ Should any doubt exist as to the age of a candidate, he may be required to produ
 (4) The following provisions shall apply to applicants for certificates under this regulation:
 
 - (a) in the case of an application for the locomotive and traction engine driver's certificate by a person having had service in the New Zealand Government Railways, the applicant shall—
-  - (i) make application on the form Marine 376 set out in the [Schedule](#DLM6118):
+  - (i) make application on the form Marine 376 set out in the Schedule:
   - (ii) forward a reference in accordance with [regulation 16(3)](#DLM5932):
   - (iii) furnish a medical certificate in accordance with [regulation 20](#DLM5942):
 
   provided that if the applicant is at the date of his application still in the employ of the New Zealand Government Railways, the provisions of subparagraphs (ii) and (iii) shall not apply:
 
 - (b) in the case of an application for the boiler attendant's certificate by a person having had service in the New Zealand Government Railways, that person shall—
-  - (i) make application on the form Marine 376 set out in the [Schedule](#DLM6118):
+  - (i) make application on the form Marine 376 set out in the Schedule:
   - (ii) forward a reference in accordance with [regulation 16(3)](#DLM5932):
 
   provided that if the applicant is at the date of his application still in the employ of the New Zealand Government Railways, the provisions of subparagraph (ii) shall not apply:
 
 - (c) for the purposes of paragraphs (a) and (b) the necessary details of the qualifications and service of the applicant shall be obtained by the Secretary from the General Manager of the New Zealand Government Railways:
 - (d) in the case of an application for the locomotive and traction engine driver's certificate by a person with service on a British railway outside New Zealand, that person shall—
-  - (i) make application on the form Marine 376 set out in the [Schedule](#DLM6118):
+  - (i) make application on the form Marine 376 set out in the Schedule:
   - (ii) furnish a reference in accordance with [regulation 16(3)](#DLM5932):
   - (iii) furnish a medical certificate in accordance with [regulation 20](#DLM5942):
   - (iv) produce a certificate of service from the management of the railway, giving details of his service, and showing that the applicant has qualified as a steam locomotive driver and has actually been employed in that capacity on the railway:
 - (e) in the case of an application for the boiler attendant's certificate by a person with service on a British railway outside New Zealand, that person shall—
-  - (i) make application on the form Marine 376 set out in the [Schedule](#DLM6118):
+  - (i) make application on the form Marine 376 set out in the Schedule:
   - (ii) furnish a reference in accordance with [regulation 16(3)](#DLM5932):
   - (iii) produce a certificate of service from the management of the railway, giving details of his service, and showing that the applicant has qualified as a stationary steam engine driver and has actually been employed in that capacity on the railway.
 
@@ -1071,54 +1072,27 @@ The candidate is expected to show by oral examination that he is familiar with a
 
 T J Sherrard,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 August 1952.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Engine Drivers' Examination Regulations 1952. The reprint incorporates all the amendments to the regulations as at 18 September 2004, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Engine Drivers' Examination Regulations 1952 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009)
 
