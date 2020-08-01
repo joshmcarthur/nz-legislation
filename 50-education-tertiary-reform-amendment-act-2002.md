@@ -9,9 +9,21 @@ assent: "2002-12-11"
 
 # Education (Tertiary Reform) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/50/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/50/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 **Assent:** 11 December 2002
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Tertiary Reform) Amendment Act 2002: repealed, on 1 August 2020, pursuant to [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -27,13 +39,13 @@ The Parliament of New Zealand enacts as follows:
 
 #### 2 Commencement
 
-(1) This Act, other than the sections referred to in subsections [(2) to (4)](#DLM165297), comes into force on 1 January 2003.
+(1) This Act, other than the sections referred to in subsections (2) to (4), comes into force on 1 January 2003.
 
-(2) Section [21](#DLM165893) comes into force on 1 July 2003.
+(2) [Section 21](#DLM165893) comes into force on 1 July 2003.
 
-(3) Sections [15](#DLM165882), [17](#DLM165886), [18](#DLM165887), and [26](#DLM166202) come into force on 1 January 2004.
+(3) [Sections 15](#DLM165882), [17](#DLM165886), [18](#DLM165887), and [26](#DLM166202) come into force on 1 January 2004.
 
-(4) Sections [27 to 31](#DLM166204) come into force on the day after the date on which this Act receives the Royal assent.
+(4) [Sections 27 to 31](#DLM166204) come into force on the day after the date on which this Act receives the Royal assent.
 
 <a id="DLM165298"></a>
 
@@ -50,17 +62,17 @@ The purpose of this Act is to amend the [Education Act 1989](https://github.com/
 
 <a id="DLM165299"></a>
 
-## Part Amendments to Part [I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Rights to Primary and Secondary Education) of principal Act
+## Part Amendments to Part I (Rights to Primary and Secondary Education) of principal Act
 
 <a id="DLM165800"></a>
 
 #### 4 Interpretation
 
-(1) Section [2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) of the definition of **domestic student**, and substituting the following paragraph:
+(1) [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) of the definition of **domestic student**, and substituting the following paragraph:
 
 > - (b) the holder of a residence permit under the Immigration Act 1987 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or.
 
-(2) Section [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
+(2) [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the Immigration Act 1987 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of **domestic student** in subsection (1).
 >
@@ -73,19 +85,19 @@ The purpose of this Act is to amend the [Education Act 1989](https://github.com/
 
 <a id="DLM165801"></a>
 
-## Part Amendments to Part [XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Interpretation) of principal Act
+## Part Amendments to Part XIII (Interpretation) of principal Act
 
 <a id="DLM165802"></a>
 
 #### 5 Heading to Part XIII amended
 
-The principal Act is amended by omitting the heading to Part [XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following heading: “General provisions relating to tertiary education”.
+The principal Act is amended by omitting the heading to [Part XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following heading: “General provisions relating to tertiary education”.
 
 <a id="DLM165803"></a>
 
 #### 6 New section 159AAA inserted
 
-The principal Act is amended by inserting in Part [XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), before section [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting in Part XIII, before [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 159AAA Object of provisions relating to tertiary education
 >
@@ -104,13 +116,13 @@ The principal Act is amended by inserting in Part [XIII](https://github.com/josh
 
 #### 7 Interpretation
 
-(1) Section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “Parts XIV to XXIV of this Act, and in the Thirteenth to the Eighteenth Schedules to this Act”, and substituting the words “Part 13A to Part XXIV, and in the Thirteenth to Seventeenth Schedules”.
+(1) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “Parts XIV to XXIV of this Act, and in the Thirteenth to the Eighteenth Schedules to this Act”, and substituting the words “Part 13A to Part XXIV, and in the Thirteenth to Seventeenth Schedules”.
 
-(2) Section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) of the definition of **domestic student**, and substituting the following paragraph:
+(2) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (b) of the definition of **domestic student**, and substituting the following paragraph:
 
 > - (b) the holder of a residence permit under the Immigration Act 1987 who satisfies the criteria (if any) prescribed by regulations made under subsection (4); or.
 
-(3) Section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
+(3) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, in their appropriate alphabetical order, the following definitions:
 
 > **charter** means a document of the kind described in section 159L or, in the case of an institution that has a charter approved under Part XV, a document of the kind described in section 184
 >
@@ -138,15 +150,15 @@ The principal Act is amended by inserting in Part [XIII](https://github.com/josh
 >
 > **tertiary education strategy** means the latest strategy document approved under section 159AA.
 
-(4) Section [159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting in the definition of **institution**, after paragraph (b), the following paragraph:
+(4) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting in the definition of **institution**, after paragraph (b), the following paragraph:
 
 > - (ba) specialist college; or.
 
-(5) Section 159(1) of the principal Act is amended by repealing the definition of **association**.
+(5) [Section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing the definition of **association**.
 
-(6) Section [159(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “polytechnic,”, the words “specialist college,”.
+(6) [Section 159(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “polytechnic,”, the words “specialist college,”.
 
-(7) Section [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
+(7) [Section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (4) The Governor-General may, by Order in Council, make regulations prescribing criteria that the holder of a residence permit under the Immigration Act 1987 must satisfy in order to fulfil the requirements of paragraph (b) of the definition of **domestic student** in subsection (1).
 >
@@ -161,7 +173,7 @@ The principal Act is amended by inserting in Part [XIII](https://github.com/josh
 
 #### 8 New sections 159AA to 159AF inserted
 
-The principal Act is amended by inserting in Part [XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after section [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following sections:
+The principal Act is amended by inserting in Part XIII, after [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following sections:
 
 > #### 159AA Tertiary education strategy
 >
@@ -238,7 +250,7 @@ The principal Act is amended by inserting in Part [XIII](https://github.com/josh
 
 #### 9 New Part 13A inserted
 
-The principal Act is amended by inserting, after Part [XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following Part:
+The principal Act is amended by inserting, after [Part XIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following Part:
 
 > ## Part 13A Tertiary Education Commission
 >
@@ -633,21 +645,21 @@ The principal Act is amended by inserting, after Part [XIII](https://github.com/
 
 <a id="DLM165874"></a>
 
-## Part Amendments to Part [XIV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Establishment and disestablishment of institutions) of principal Act
+## Part Amendments to Part XIV (Establishment and disestablishment of institutions) of principal Act
 
 <a id="DLM165875"></a>
 
 #### 10 Establishment of institutions
 
-(1) Section [162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “a polytechnic,”, the words “a specialist college,”.
+(1) [Section 162(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “a polytechnic,”, the words “a specialist college,”.
 
-(2) Section [162(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+(2) [Section 162(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) satisfy himself or herself that the establishment of the institution is in the interests of the tertiary education system and the nation as a whole; and.
 
-(3) Section [162(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “a polytechnic,”, the words “a specialist college,”.
+(3) [Section 162(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “a polytechnic,”, the words “a specialist college,”.
 
-(4) Section [162(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subparagraph [(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subparagraph:
+(4) [Section 162(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subparagraph (ii), the following subparagraph:
 
 > - (iia) a specialist college is characterised by teaching and (if relevant) research of a specialist nature that maintains, enhances, disseminates, and assists in the application of knowledge and expertise:
 
@@ -655,32 +667,32 @@ The principal Act is amended by inserting, after Part [XIII](https://github.com/
 
 #### 11 Disestablishment of institutions
 
-Section [164(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+[Section 164(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (a), the following paragraph:
 
 > - (ab) is satisfied that the disestablishment is in the interests of the tertiary education system and the nation as a whole; and.
 
 <a id="DLM165877"></a>
 
-## Part Amendments to Part [XV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Administration of tertiary institution) of principal Act
+## Part Amendments to Part XV (Administration of tertiary institution) of principal Act
 
 <a id="DLM165878"></a>
 
 #### 12 Incorporation
 
-Section [166(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “polytechnic,”, the words “specialist college,”.
+[Section 166(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “polytechnic,”, the words “specialist college,”.
 
 <a id="DLM165879"></a>
 
 #### 13 Functions of Councils
 
-(1) Section [180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting paragraphs [(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following paragraphs:
+(1) [Section 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting paragraphs (b) to (e), and substituting the following paragraphs:
 
 > - (b) to prepare, negotiate, and adopt a charter for the institution:
 > - (c) to adopt a profile for the institution:
 > - (d) to ensure that the institution is managed in accordance with its charter and its profile:
 > - (e) to determine the policies of the institution in relation to the implementation of its charter, the carrying out of its profile, and, subject to the State Sector Act 1988, the management of its affairs.
 
-(2) Section [180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding, as subsection (2), the following subsection:
+(2) [Section 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding, as subsection (2), the following subsection:
 
 > (2) If, at any time before 1 January 2004, an institution does not have a profile, the references in subsection (1) to a profile must be taken to refer instead to the statement of objectives required under section 41 of the Public Finance Act 1989.
 
@@ -688,7 +700,7 @@ Section [166(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 #### 14 New section 184A inserted
 
-The principal Act is amended by inserting, after section [184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 184A Interim arrangements for charters
 >
@@ -707,13 +719,13 @@ The principal Act is amended by inserting, after section [184](https://github.co
 
 #### 15 Heading and sections 184 to 191 repealed
 
-The heading above section [184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and sections [184 to 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act are repealed.
+The heading above [section 184](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and sections 184 to 191 of the principal Act are repealed.
 
 <a id="DLM165883"></a>
 
 #### 16 New heading and section 191A inserted
 
-The principal Act is amended by inserting, after section [191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following heading and section:
+The principal Act is amended by inserting, after [section 191](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following heading and section:
 
 > ### Profiles
 >
@@ -729,15 +741,15 @@ The principal Act is amended by inserting, after section [191](https://github.co
 
 #### 17 Heading and section 199 repealed
 
-(1) The principal Act is amended by repealing section [199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the heading before it.
+(1) The principal Act is amended by repealing [section 199](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the heading before it.
 
-(2) Section [228(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the words “section 199 of this Act”, and substituting the expression “section 159ZC”.
+(2) [Section 228(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially amended by omitting the words “section 199 of this Act”, and substituting the expression “section 159ZC”.
 
 <a id="DLM165887"></a>
 
 #### 18 New section 201A inserted
 
-The principal Act is amended by inserting, after section [201](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 201](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 201A How institutions may use income and capital
 >
@@ -752,35 +764,35 @@ The principal Act is amended by inserting, after section [201](https://github.co
 
 #### 19 Application of Public Finance Act 1989
 
-(1) Section [203](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsections:
+(1) [Section 203](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsection (2), and substituting the following subsections:
 
 > (2) Section 41 of the Public Finance Act 1989 applies to every institution, but every reference in that section to a financial year must be read as a reference to an academic year.
 >
 > (3) Every institution must include in the financial statements required under section 41 of the Public Finance Act 1989 a statement of service performance reporting on the performance of the institution as compared with the institution's objectives and performance measures and targets specified in the institution's profile for that year.
 
-(2) Despite subsection [(1)](#DLM165889), section [203(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act, as it read immediately before 1 January 2003, continues to apply after that date to every institution that does not have a profile.
+(2) Despite subsection (1), [section 203(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act, as it read immediately before 1 January 2003, continues to apply after that date to every institution that does not have a profile.
 
 <a id="DLM165890"></a>
 
-## Part Amendments to Part [XVI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Courses and students) of principal Act
+## Part Amendments to Part XVI (Courses and students) of principal Act
 
 <a id="DLM165891"></a>
 
 #### 20 Fees for domestic students
 
-Section [227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsection:
+[Section 227](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection (1), the following subsection:
 
 > (1A) The Council of an institution that receives funding under section 159ZC must not fix, in relation to domestic students, a fee (or a fee of a particular kind) that exceeds any maximum specified in a condition imposed under section 159ZD(2) as being the maximum fee (or fee of that kind) that can be charged to a domestic student.
 
 <a id="DLM165892"></a>
 
-## Part Amendments to Part [XVIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Private training establishments) of principal Act
+## Part Amendments to Part XVIII (Private training establishments) of principal Act
 
 <a id="DLM165893"></a>
 
 #### 21 New section 232 substituted
 
-The principal Act is amended by repealing section [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following section:
+The principal Act is amended by repealing [section 232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following section:
 
 > #### 232 Courses for foreign students to be quality assured unless exempt
 >
@@ -805,22 +817,22 @@ The principal Act is amended by repealing section [232](https://github.com/joshm
 
 #### 22 Grant or refusal of application
 
-(1) Section [236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting all the words before paragraph [(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the words “The Qualifications Authority must grant an application for registration of a private training establishment, and may only grant such an application, if it is satisfied that—”.
+(1) [Section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting all the words before paragraph (a), and substituting the words “The Qualifications Authority must grant an application for registration of a private training establishment, and may only grant such an application, if it is satisfied that—”.
 
-(2) Section [236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by—
+(2) [Section 236(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by—
 
-- (a) omitting from paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the word “education,—”, and substituting the word “education.”; and
-- (b) omitting all the words after paragraph [(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
+- (a) omitting from paragraph (e) the word “education,—”, and substituting the word “education.”; and
+- (b) omitting all the words after paragraph (e).
 
-(3) Section [236(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “has”, the words “, or will at the relevant time have,”.
+(3) [Section 236(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the word “has”, the words “, or will at the relevant time have,”.
 
-(4) Section [236(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “study or training”, the words “(other than a course of less than 3 months' duration)”.
+(4) [Section 236(1)(d)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after the words “study or training”, the words “(other than a course of less than 3 months' duration)”.
 
-(5) Section [236(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subparagraph:
+(5) [Section 236(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subparagraph:
 
 > - (iv) allows, or will allow, every foreign student enrolled for a course of study or training that is of less than 3 months' duration to withdraw from it within a period (being less than 7 days) specified by the Authority, and refunds, or will refund, to any student who so withdraws a minimum amount or proportion, specified by the Authority, of any payments made by the student to the establishment in respect of the course; and
 
-(6) Section [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
+(6) [Section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (4) The Authority must give written notice to a private training establishment when it grants or refuses to grant registration and, if it refuses registration, it must give reasons for the refusal.
 
@@ -828,7 +840,7 @@ The principal Act is amended by repealing section [232](https://github.com/joshm
 
 #### 23 New section 236AA inserted
 
-The principal Act is amended by inserting, after section [236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 236](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 236AA Conditions on registration
 >
@@ -850,7 +862,7 @@ The principal Act is amended by inserting, after section [236](https://github.co
 
 #### 24 New section 236C inserted
 
-The principal Act is amended by inserting, after section [236B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 236B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 236C Fees for domestic students must not exceed maximums set in conditions of funding
 >
@@ -860,7 +872,7 @@ The principal Act is amended by inserting, after section [236B](https://github.c
 
 #### 25 New section 237 substituted
 
-(1) The principal Act is amended by repealing section [237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following section:
+(1) The principal Act is amended by repealing [section 237](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following section:
 
 > #### 237 Cancellation of registration
 >
@@ -879,35 +891,35 @@ The principal Act is amended by inserting, after section [236B](https://github.c
 >
 > (4) Nothing in this section limits the Authority's powers under section 255A(7) to cancel an establishment's registration.
 
-(2) Section [238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially repealed.
+(2) [Section 238](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is consequentially repealed.
 
 <a id="DLM166202"></a>
 
 #### 26 Section 238A repealed
 
-Section [238A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is repealed.
+[Section 238A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is repealed.
 
 <a id="DLM166203"></a>
 
-## Part Amendments to Part [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Code of practice for providers who enrol international students) of principal Act
+## Part Amendments to Part 18A (Code of practice for providers who enrol international students) of principal Act
 
 <a id="DLM166204"></a>
 
 #### 27 Heading to Part 18A amended
 
-The principal Act is amended by omitting from the heading to Part [18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “Code of practice for providers who enrol international”, and substituting the word “International”.
+The principal Act is amended by omitting from the heading to [Part 18A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “Code of practice for providers who enrol international”, and substituting the word “International”.
 
 <a id="DLM166205"></a>
 
 #### 28 Interpretation
 
-Section [238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (a) of the definition of **international student**.
+[Section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing paragraph (a) of the definition of **international student**.
 
 <a id="DLM166206"></a>
 
 #### 29 Signatories to code may enrol persons as international students
 
-Section [238E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
+[Section 238E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsection:
 
 > (4) Until 1 July 2003, nothing in subsection (1) or subsection (2) applies to providers who enrol international students only on courses of less than 3 months' duration (as that term is defined in section 232(4)).
 
@@ -915,7 +927,7 @@ Section [238E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pub
 
 #### 30 New sections 238H and 238I substituted
 
-The principal Act is amended by repealing section [238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following sections:
+The principal Act is amended by repealing [section 238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following sections:
 
 > #### 238H Export education levy
 >
@@ -962,39 +974,39 @@ The principal Act is amended by repealing section [238H](https://github.com/josh
 
 #### 31 Money for annual fee to transfer into export education levy account
 
-The money held for the purpose of the annual fee for the administration of the code in the trust account established under section [238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (as it was immediately before the commencement of section [30](#DLM166207) of this Act) must be transferred to the export education account referred to in section [238I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as soon as practicable after the establishment of that account.
+The money held for the purpose of the annual fee for the administration of the code in the trust account established under [section 238H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act (as it was immediately before the commencement of [section 30](#DLM166207) of this Act) must be transferred to the export education account referred to in [section 238I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act as soon as practicable after the establishment of that account.
 
 <a id="DLM166211"></a>
 
-## Part Amendment to Part [XIX](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Vice-Chancellors Committee) of principal Act
+## Part Amendment to Part XIX (Vice-Chancellors Committee) of principal Act
 
 <a id="DLM166212"></a>
 
 #### 32 Functions of Committee
 
-Section [241(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “sections 258 and 259 of this Act”, and substituting the words “sections 255A, 258, 258A, 259, and 259A”.
+[Section 241(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “sections 258 and 259 of this Act”, and substituting the words “sections 255A, 258, 258A, 259, and 259A”.
 
 <a id="DLM166213"></a>
 
-## Part Amendments to Part [XX](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (New Zealand Qualifications Authority) of principal Act
+## Part Amendments to Part XX (New Zealand Qualifications Authority) of principal Act
 
 <a id="DLM166214"></a>
 
 #### 33 Functions of Authority
 
-(1) Section [253(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+(1) Section 253(1) of the principal Act is amended by inserting, after paragraph (c), the following paragraph:
 
 > - (ca) subject to subsection (2), to establish policies and criteria for the registration of private training establishments:.
 
-(2) Section [253(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “paragraph (d) or paragraph (e) of subsection (1) of this section”, and substituting the words “subsection (1)(ca), (d), or (e)”.
+(2) Section 253(2) of the principal Act is amended by omitting the words “paragraph (d) or paragraph (e) of subsection (1) of this section”, and substituting the words “subsection (1)(ca), (d), or (e)”.
 
-(3) Section [253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “paragraph (d) or paragraph (e) of subsection (1) of this section”, and substituting the words “subsection (1)(ca), (d), and (e)”.
+(3) Section 253(3) of the principal Act is amended by omitting the words “paragraph (d) or paragraph (e) of subsection (1) of this section”, and substituting the words “subsection (1)(ca), (d), and (e)”.
 
 <a id="DLM166215"></a>
 
 #### 34 New section 255A inserted
 
-The principal Act is amended by inserting, after section [255](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 255](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 255A Compliance notices
 >
@@ -1029,19 +1041,19 @@ The principal Act is amended by inserting, after section [255](https://github.co
 
 #### 35 Approval of courses
 
-(1) Section [258](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection [(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsections:
+(1) [Section 258](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after subsection (9), the following subsections:
 
 > (9A) If the Authority withdraws an approval under this section, it must give notice of the withdrawal, with reasons, to the institution concerned.
 >
 > (9B) Nothing in this section limits the Authority's power to withdraw an approval under section 255A(7).
 
-(2) Section [258(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the words “, and may impose conditions on any such grant”.
+(2) [Section 258(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the words “, and may impose conditions on any such grant”.
 
 <a id="DLM166219"></a>
 
 #### 36 New section 258A inserted
 
-The principal Act is amended by inserting, after section [258](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 258](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 258A Conditions on course approvals
 >
@@ -1063,7 +1075,7 @@ The principal Act is amended by inserting, after section [258](https://github.co
 
 #### 37 Accreditation to provide approved courses
 
-Section [259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
+[Section 259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (7) If the Authority withdraws an accreditation under this section, it must give notice of the withdrawal, with reasons, to the institution concerned.
 >
@@ -1073,7 +1085,7 @@ Section [259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 38 New section 259A inserted
 
-The principal Act is amended by inserting, after section [259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
+The principal Act is amended by inserting, after [section 259](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following section:
 
 > #### 259A Conditions on accreditation to provide approved courses
 >
@@ -1095,17 +1107,17 @@ The principal Act is amended by inserting, after section [259](https://github.co
 
 #### 39 Exercise of certain powers of Authority
 
-Section [260](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting from subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) the words “sections 258 and 259 of this Act” wherever they appear, and substituting in each case the words “sections 255A, 258, 258A, 259, and 259A”.
+[Section 260](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting from subsections (1) and (2) the words “sections 258 and 259 of this Act” wherever they appear, and substituting in each case the words “sections 255A, 258, 258A, 259, and 259A”.
 
 <a id="DLM166225"></a>
 
 #### 40 Minister may consent to registered establishments using certain terms in their names
 
-(1) Section [264A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph [(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following paragraph:
+(1) [Section 264A(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, after paragraph (b), the following paragraph:
 
 > - (ba) be satisfied that consenting to the application is in the interests of the tertiary education system and the nation as a whole; and.
 
-(2) Section [264A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
+(2) [Section 264A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by adding the following subsections:
 
 > (4) The Minister may audit any registered establishment that has been given consent to use one of the terms in subsection (1) for continuous compliance with the requirements for consent to use the term.
 >
@@ -1116,23 +1128,23 @@ Section [260](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM166226"></a>
 
-## Part Repeal of Part [XXI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Skill New Zealand) and Sixteenth Schedule of principal Act
+## Part Repeal of Part XXI (Skill New Zealand) and Sixteenth Schedule of principal Act
 
 <a id="DLM166227"></a>
 
 #### 41 Part XXI and Sixteenth Schedule repealed
 
-Part [XXI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the [Sixteenth Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act are repealed.
+[Part XXI](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and the [Sixteenth Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act are repealed.
 
 <a id="DLM166228"></a>
 
-## Part Amendments to Part [XXVII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Recognition and funding of other services) of principal Act
+## Part Amendments to Part XXVII (Recognition and funding of other services) of principal Act
 
 <a id="DLM166229"></a>
 
 #### 42 Interpretation
 
-Section [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, before the definition of **financial year**, the following definition:
+[Section 320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by inserting, before the definition of **financial year**, the following definition:
 
 > **educational body**, or **body**, means a body corporate that is recognised by the Minister as a body that provides any educational or developmental service or facility, including an organisation as defined in section 159B.
 
@@ -1140,9 +1152,9 @@ Section [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 43 Grants to other education services
 
-(1) The heading to section [321](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “other education services”, and substituting the words “educational bodies”.
+(1) The heading to [section 321](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “other education services”, and substituting the words “educational bodies”.
 
-(2) Section [321](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsections:
+(2) [Section 321](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (1) and (2), and substituting the following subsections:
 
 > (1) An educational body may be paid grants out of public money appropriated by Parliament for the purpose on such conditions as the Minister thinks fit.
 >
@@ -1152,9 +1164,9 @@ Section [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 #### 44 Recognised bodies to keep accounts
 
-(1) The heading to section [322](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the word “Recognised”, and substituting the word “Educational”.
+(1) The heading to [section 322](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the word “Recognised”, and substituting the word “Educational”.
 
-(2) Section [322](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(2) to (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsection:
+(2) [Section 322](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (2) to (4), and substituting the following subsection:
 
 > (2) Every grant under section 321 to an educational body must be paid under a funding agreement that specifies—
 >
@@ -1164,29 +1176,29 @@ Section [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 
 <a id="DLM166235"></a>
 
-## Part Repeal of Part [XXIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Tertiary Research Board) of principal Act
+## Part Repeal of Part XXIII (Tertiary Research Board) of principal Act
 
 <a id="DLM166236"></a>
 
 #### 45 Repeal of Part XXIII
 
-(1) The principal Act is amended by repealing Part [XXIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Tertiary Research Board).
+(1) The principal Act is amended by repealing [Part XXIII](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Tertiary Research Board).
 
 (2) The principal Act is consequentially amended by—
 
-- (a) repealing section [202(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
-- (b) repealing section [297(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
-- (c) repealing the Eighteenth Schedule.
+- (a) repealing [section 202(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (b) repealing [section 297(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md):
+- (c) repealing the [Eighteenth Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md).
 
 <a id="DLM166237"></a>
 
-## Part Amendments to Part [XXIV](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (Miscellaneous provisions) of principal Act
+## Part Amendments to Part XXIV (Miscellaneous provisions) of principal Act
 
 <a id="DLM166238"></a>
 
 #### 46 Offences
 
-(1) Section [292](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) and [(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), and substituting the following subsections:
+(1) [Section 292](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by repealing subsections (4) and (5), and substituting the following subsections:
 
 > (4) A person must not—
 >
@@ -1212,17 +1224,17 @@ Section [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publ
 > - (a) the person has the consent of the Qualifications Authority or body subject to a delegation under section 254(5); or
 > - (b) as provided by section 192(11).
 
-(2) Section [292(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “subsection (4) or subsection (6) of this section”, and substituting the words “any of subsections (4), (5), or (6)”.
+(2) [Section 292(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the principal Act is amended by omitting the words “subsection (4) or subsection (6) of this section”, and substituting the words “any of subsections (4), (5), or (6)”.
 
 <a id="DLM166243"></a>
 
-## Part New Schedule [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) inserted in principal Act
+## Part New Schedule 13A inserted in principal Act
 
 <a id="DLM166244"></a>
 
 #### 47 New Schedule 13A inserted
 
-The principal Act is amended by inserting, after Schedule [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Schedule [13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) set out in Schedule [1](#DLM166274) of this Act.
+The principal Act is amended by inserting, after [Schedule 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the Schedule 13A set out in [Schedule 1](#DLM166274) of this Act.
 
 <a id="DLM166245"></a>
 
@@ -1232,17 +1244,17 @@ The principal Act is amended by inserting, after Schedule [13](https://github.co
 
 #### 48 Interpretation
 
-In sections [49 to 57](#DLM166260), unless the context otherwise requires,—
+In [sections 49 to 57](#DLM166260), unless the context otherwise requires,—
 
-**assets** has the same meaning as in section [216(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**assets** has the same meaning as in [section 216(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
-**Commission** means the Tertiary Education Commission established under section [159C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (as inserted by section [9](#DLM165832) of this Act)
+**Commission** means the Tertiary Education Commission established under [section 159C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 (as inserted by [section 9](#DLM165832) of this Act)
 
-**liabilities** has the same meaning as in section [216(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**liabilities** has the same meaning as in [section 216(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
 
 **Ministry** means the Ministry of Education
 
-**Skill New Zealand** means the agency that was continued by section [270](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) as in force immediately before the commencement of this section
+**Skill New Zealand** means the agency that was continued by [section 270](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 as in force immediately before the commencement of this section
 
 **transferred employee** means an employee of Skill New Zealand or of the Ministry who transfers to the Commission.
 
@@ -1273,18 +1285,18 @@ In sections [49 to 57](#DLM166260), unless the context otherwise requires,—
 
 - (a) describe Skill New Zealand's operations for the period beginning on 1 July 2002 and ending immediately before the commencement of this section; and
 - (b) include—
-  - (i) financial statements of Skill New Zealand prepared, in accordance with Part [V](../1989/44-public-finance-act-1989.md#DLM162706) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for that period; and
+  - (i) financial statements of Skill New Zealand prepared, in accordance with [Part V](../1989/44-public-finance-act-1989.md#DLM162706) of the Public Finance Act 1989, for that period; and
   - (ii) an audit report prepared by the Auditor-General.
 
-(3) The Minister must present a copy of the report to the House of Representatives under section [44A](../1989/44-public-finance-act-1989.md#DLM162472) of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808).
+(3) The Minister must present a copy of the report to the House of Representatives under [section 44A](../1989/44-public-finance-act-1989.md#DLM162472) of the Public Finance Act 1989.
 
 <a id="DLM166262"></a>
 
 #### 51 Transfers of contracts and leases do not give rise to claims
 
-(1) No person has any claim against the Crown for breach of any contract merely because the administration of the contract or the benefit of the contract is vested in the Commission by section [49](#DLM166260).
+(1) No person has any claim against the Crown for breach of any contract merely because the administration of the contract or the benefit of the contract is vested in the Commission by [section 49](#DLM166260).
 
-(2) Subsection [(1)](#DLM166262) applies whether or not the vesting involves the Commission and its employees gaining access to any information, data, programme, intellectual property right, know-how, chattel, equipment, transmission device, or facility of the claimant or any other person.
+(2) Subsection (1) applies whether or not the vesting involves the Commission and its employees gaining access to any information, data, programme, intellectual property right, know-how, chattel, equipment, transmission device, or facility of the claimant or any other person.
 
 <a id="DLM166263"></a>
 
@@ -1297,9 +1309,9 @@ In sections [49 to 57](#DLM166260), unless the context otherwise requires,—
 - (a) the assets, liabilities, or rights of the Crown or Skill New Zealand (other than by transferring them); or
 - (b) the commencement or continuation of proceedings by or against Skill New Zealand; those proceedings may instead be commenced or continued by or against the Commission.
 
-(3) If the transfer of an asset or liability under section [49](#DLM166260) is registrable, the person responsible for keeping the register must register the transfer immediately after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister.
+(3) If the transfer of an asset or liability under [section 49](#DLM166260) is registrable, the person responsible for keeping the register must register the transfer immediately after written notice of the transfer is received by him or her from any person authorised for this purpose by the Minister.
 
-(4) Subsection [(2)](#DLM166263) does not limit section [49](#DLM166260), section [51](#DLM166262), or sections [53 to 57](#DLM166265).
+(4) Subsection (2) does not limit [section 49](#DLM166260), [section 51](#DLM166262), or [sections 53 to 57](#DLM166265).
 
 <a id="DLM166264"></a>
 
@@ -1313,13 +1325,13 @@ In sections [49 to 57](#DLM166260), unless the context otherwise requires,—
 
 (2) The transfer of an employee by this section is subject to any relevant transfer provisions in the employment agreement or contract applying to that employee.
 
-(3) Subsection [(2)](#DLM166265) is subject to section [57](#DLM166269).
+(3) Subsection (2) is subject to [section 57](#DLM166269).
 
 <a id="DLM166266"></a>
 
 #### 54 Transfer of employees of Ministry
 
-Employees of the Ministry may be transferred to the Commission under section [61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as if their duties were no longer to be carried out by the Ministry and the Commission were a Department.
+Employees of the Ministry may be transferred to the Commission under [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 as if their duties were no longer to be carried out by the Ministry and the Commission were a Department.
 
 <a id="DLM166267"></a>
 
@@ -1333,7 +1345,7 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 
 (1) The employment of a transferred employee must be on terms and conditions no less favourable than those applying to the employee immediately before the date of the person's transfer to the Commission.
 
-(2) Subsection [(1)](#DLM166268)—
+(2) Subsection (1)—
 
 - (a) continues to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee and the Commission; but
 - (b) does not apply to a transferred employee who, after the transfer, receives any subsequent appointment within the Commission.
@@ -1342,13 +1354,13 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 
 #### 57 No compensation for technical redundancy
 
-(1) An employee who has transferred, or will transfer, to the Commission under section [53](#DLM166265) or section [54](#DLM166266) is not entitled to receive any payment or other benefit solely on the ground that the person has ceased, or will cease, to be an employee of Skill New Zealand or the Ministry as a result of his or her transfer to the Commission.
+(1) An employee who has transferred, or will transfer, to the Commission under [section 53](#DLM166265) or [section 54](#DLM166266) is not entitled to receive any payment or other benefit solely on the ground that the person has ceased, or will cease, to be an employee of Skill New Zealand or the Ministry as a result of his or her transfer to the Commission.
 
 (2) An employee of the Ministry is not entitled to receive any payment or other benefit on the ground that his or her position in the Ministry has ceased to exist if—
 
 - (a) the position ceases to exist as a result of a transfer of functions of the Ministry to the Commission; and
 - (b) in connection with that transfer of functions,—
-  - (i) the employee is given the opportunity, under section [54](#DLM166266), to transfer to the Commission, to employment that complies with section [56](#DLM166268), but he or she declines to transfer; or
+  - (i) the employee is given the opportunity, under [section 54](#DLM166266), to transfer to the Commission, to employment that complies with [section 56](#DLM166268), but he or she declines to transfer; or
   - (ii) the employee is offered, and accepts, other employment in the Ministry.
 
 (3) This section overrides an employee's employment agreement to the extent that it is inconsistent with that agreement.
@@ -1361,7 +1373,7 @@ For the purpose of any provisions of a transferred employee's employment agreeme
 
 #### 58 Chief executive may be called General Manager
 
-For the first 3 years after the Tertiary Education Commission is established, the person appointed as its chief executive officer under clause [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 13A of the principal Act (as inserted by section [47](#DLM166244) of this Act) may be called the General Manager.
+For the first 3 years after the Tertiary Education Commission is established, the person appointed as its chief executive officer under clause 36 of Schedule 13A of the principal Act (as inserted by [section 47](#DLM166244) of this Act) may be called the General Manager.
 
 <a id="DLM166272"></a>
 
@@ -1371,13 +1383,13 @@ For the first 3 years after the Tertiary Education Commission is established, th
 
 #### 59 Consequential amendments
 
-The enactments specified in Schedule [2](#DLM166464) are consequentially amended in the manner set out in that schedule.
+The enactments specified in [Schedule 2](#DLM166464) are consequentially amended in the manner set out in that schedule.
 
 <a id="DLM166274"></a>
 
 ## Schedule 1 New Schedule 13A inserted in principal Act
 
-s [47](#DLM166244)
+[s 47](#DLM166244)
 
 > ## Schedule 13A Administrative provisions applying to Tertiary Education Commission
 >
@@ -1953,92 +1965,92 @@ s [47](#DLM166244)
 
 ## Schedule 2 Consequential amendments
 
-s [37](#DLM166221)
+[s 37](#DLM166221)
 
 <a id="DLM166465"></a>
 
-### 1 Acts amended
+### Part 1 Acts amended
 
 <a id="DLM166466"></a>
 
-###### [Education Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) (1990 No 60)
+###### Education Amendment Act 1990 (1990 No 60)
 
-Repeal section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md).
+Repeal [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md).
 
-Repeal section [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md).
+Repeal [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md).
 
-Omit from Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) the item that inserts paragraph (cb) into the [Government Superannuation Act 1975](../1956/47-superannuation-act-1956.md#DLM446000).
+Omit from [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) the item that inserts paragraph (cb) into the Government Superannuation Act 1975.
 
-Omit from Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) the item that inserts the Education Training and Support Agency into Part [2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
+Omit from [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) the item that inserts the Education Training and Support Agency into Part 2 of Schedule 1 of the Ombudsmen Act 1975.
 
 <a id="DLM166467"></a>
 
-###### [Education Amendment Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) (1993 No 51)
+###### Education Amendment Act 1993 (1993 No 51)
 
-Repeal section [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md).
+Repeal [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md).
 
 <a id="DLM166468"></a>
 
-###### [Government Superannuation Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) (1956 No 47)
+###### Government Superannuation Act 1956 (1956 No 47)
 
-Omit paragraph (cb) from the definition of **controlling authority** in section [2](../1956/47-superannuation-act-1956.md#DLM446007), and substitute the following paragraphs:
+Omit paragraph (cb) from the definition of **controlling authority** in [section 2](../1956/47-superannuation-act-1956.md#DLM446007), and substitute the following paragraphs:
 
 > - (cb) a contributor employed by Career Services established under Part XXII of the Education Act 1989 means the general manager of that Service:
 > - (cc) a contributor employed by the Tertiary Education Commission established under Part 13A of the Education Act 1989 means the chief executive of the Commission:
 
 <a id="DLM166469"></a>
 
-###### [Modern Apprenticeship Training Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) (2000 No 94)
+###### Modern Apprenticeship Training Act 2000 (2000 No 94)
 
-Repeal the definition of **Agency** in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md).
+Repeal the definition of **Agency** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md).
 
-Omit from the definition of **apprenticeship co-ordinator** in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
+Omit from the definition of **apprenticeship co-ordinator** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
 
-Insert in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md), in its appropriate alphabetical order, the following definition:
+Insert in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md), in its appropriate alphabetical order, the following definition:
 
 > **Commission** means the Tertiary Education Commission established by section 159C of the Education Act 1989.
 
-Omit from the definition of **funding agreement** in section [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from the definition of **funding agreement** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from the heading above section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency's” and substitute the word “Commission's”.
+Omit from the heading above [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency's” and substitute the word “Commission's”.
 
-Omit from the heading to section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from the heading to [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section 9 the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
+Omit from [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
 
-Omit from section [10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the words “the existence of other funding agreements, or funding agreements under the Industry Training Act 1992” and substitute the words “the existence of other funding arrangements”.
+Omit from [section 10(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the words “the existence of other funding agreements, or funding agreements under the Industry Training Act 1992” and substitute the words “the existence of other funding arrangements”.
 
-Omit from section [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from the heading to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from the heading to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section 12 the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from the heading to section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” wherever it appears and substitute in each case the word “Commission”.
+Omit from the heading to [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section 13 the word “Agency” wherever it appears and substitute in each case the word “Commission”.
 
-Omit from the heading to section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from the heading to [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) and section 14 the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
+Omit from [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” and substitute the word “Commission”.
 
-Omit from section [20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
+Omit from [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” in both places where it appears and substitute in each case the word “Commission”.
 
-Omit from section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” wherever it appears and substitute in each case the word “Commission”.
+Omit from [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md) the word “Agency” wherever it appears and substitute in each case the word “Commission”.
 
 <a id="DLM166472"></a>
 
-###### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+###### Ombudsmen Act 1975 (1975 No 9)
 
-Insert in Part [II](../1975/9-ombudsmen-act-1975.md#DLM431296) of the First Schedule, in its appropriate alphabetical order, the item “Tertiary Education Commission.”
+Insert in [Part II](../1975/9-ombudsmen-act-1975.md#DLM431296) of the First Schedule, in its appropriate alphabetical order, the item “Tertiary Education Commission.”
 
-Omit from Part [II](../1975/9-ombudsmen-act-1975.md#DLM431296) of the First Schedule the items relating to Skill New Zealand and the Tertiary Research Board.
+Omit from [Part II](../1975/9-ombudsmen-act-1975.md#DLM431296) of the First Schedule the items relating to Skill New Zealand and the Tertiary Research Board.
 
 <a id="DLM166473"></a>
 
-###### [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (1989 No 44)
+###### Public Finance Act 1989 (1989 No 44)
 
 Insert in the [Fourth](../1989/44-public-finance-act-1989.md#DLM163544), [Fifth](../1989/44-public-finance-act-1989.md#DLM163652), [Sixth](../1989/44-public-finance-act-1989.md#DLM163731), and [Seventh](../1989/44-public-finance-act-1989.md#DLM163806) Schedules, in its appropriate alphabetical order, the item “Tertiary Education Commission”.
 
@@ -2046,24 +2058,32 @@ Omit from the [Fourth](../1989/44-public-finance-act-1989.md#DLM163544), [Fifth]
 
 <a id="DLM166474"></a>
 
-### 2 Regulations amended
+### Part 2 Regulations amended
 
 <a id="DLM166475"></a>
 
-###### [Education (Change of Name of Education Entities) Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) (SR 2000/117)
+###### Education (Change of Name of Education Entities) Order 2000 (SR 2000/117)
 
-Revoke clause [3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) and so much of the Schedule as relates to Skill New Zealand.
+Revoke [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/117-education-change-of-name-of-education-entities-order-2000.md) and so much of the Schedule as relates to Skill New Zealand.
 
 <a id="DLM166476"></a>
 
-###### [New Zealand Council for Educational Research (Electoral College) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) (SR 1998/336)
+###### New Zealand Council for Educational Research (Electoral College) Order 1998 (SR 1998/336)
 
-Revoke clause [2(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) and substitute:
+Revoke [clause 2(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/336-new-zealand-council-for-educational-research-electoral-college-order-1998.md) and substitute:
 
 > (11) the chief executive of the Tertiary Education Commission:
 
-**Legislative history**
+**Reprint notes**
 
-3 December 2002 Divided from Tertiary Education Reform Bill (Bill 180-2) as Bill 180-3A
+### 1 General
 
-5 December 2002 Third reading
+This is a reprint of the Education (Tertiary Reform) Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 669(3)(b)](../2020/38-education-and-training-act-2020.md#LMS172572)
