@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -50,17 +50,17 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **accommodation supplement** means an accommodation supplement under [sections 65](../../../act/public/2018/32-social-security-act-2018.md#DLM6783242), [66](../../../act/public/2018/32-social-security-act-2018.md#DLM6783244), and [67](../../../act/public/2018/32-social-security-act-2018.md#DLM6783256) of the Social Security Act 2018
 
-**the Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**the Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
-**appeal** means an appeal under [section 305](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**appeal** means an appeal under [clause 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202235) of Schedule 10 of the Act
 
 **applicant** means an applicant for a student allowance or, if the context requires, a recipient of a student allowance
 
-**Authority** means the Student Allowance Appeal Authority established by [section 304](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**Authority** means a Student Allowance Appeal Authority appointed under [clause 1](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202231) of Schedule 10 of the Act
 
 **basic grant** means a basic grant continued by [regulation 3(a)](#DLM259987)
 
-**chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102), and is the same person as the Secretary, as defined in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**chief executive** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **childless** means not having a supported child or children
 
@@ -112,7 +112,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (a) means having a spouse; and
 - (b) for the avoidance of doubt, does not include a person who is legally married but who does not have a spouse (as that term is defined in this subclause)
 
-**merit grant** means a University Junior Scholarship, an A-Bursary, or a B-Bursary; and includes any other award declared by the chief executive of the Ministry of Education to be a merit grant
+**merit grant** means a University Junior Scholarship; and includes any other award declared by the chief executive of the Ministry of Education to be a merit grant
 
 **overseas campus or delivery site**, in relation to a tertiary provider, means—
 
@@ -187,19 +187,19 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (i) that was a recognised programme when the person enrolled in it; but
   - (ii) whose recognition for the purposes of these regulations the Tertiary Education Commission or the chief executive of the Ministry of Education has later withdrawn
 
-**recognised programme** means,—
+**recognised programme** means—
 
-- (a) in relation to a tertiary provider, a programme approved by the Tertiary Education Commission, and recognised by—
-  - (i) the New Zealand Qualifications Authority under [section 249](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-  - (ii) the New Zealand Vice Chancellors Committee under [section 241](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; and
+- (a) in relation to a tertiary provider, a programme approved by the Tertiary Education Commission, and approved—
+  - (i) by the New Zealand Qualifications Authority under [section 439](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172280) of the Act; or
+  - (ii) by the New Zealand Vice-Chancellors Committee under [section 453](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172303) of the Act; and
 - (b) in relation to a secondary school, a programme determined by the chief executive of the Ministry of Education to be a full-time course of secondary instruction; and
-- (c) in relation to any disabled student, a programme approved by the chief executive
+- (c) in relation to any disabled student, a programme approved by the chief executive of the Ministry of Education
 
 **secondary school** means—
 
-- (a) a secondary school established under [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (b) a school that provides secondary instruction and is a correspondence school under [section 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act or is designated as a correspondence school under [section 152](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (c) a special school that provides secondary instruction and is continued by [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, or a specified institution in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+- (a) a secondary school established under [Part 3](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171878) of the Act or registered under [section 214](../../../act/public/2020/38-education-and-training-act-2020.md#LMS202073) of the Act; or
+- (b) a school that provides secondary instruction and is designated as a distance school under [section 196](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177833) of the Act; or
+- (c) a specialist school established under [section 197](../../../act/public/2020/38-education-and-training-act-2020.md#LMS180401) of the Act or a specified institution listed in [Schedule 2](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172610) of the Act
 
 **single**—
 
@@ -274,13 +274,13 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **taxable income** has the same meaning as in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**tertiary provider** means a university, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, college of education, or wananga, a private training establishment continued by the Act, or any other education provider approved by the chief executive of the Ministry of Education for the purpose
+**tertiary provider** means a university, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, a wānanga, a private training establishment, or any other education provider approved by the chief executive of the Ministry of Education for the purpose
 
 **value** means amount payable per week before tax
 
 **weekly parental income**, in relation to any person, means the amount of parental income in relation to that person divided by 52.
 
-(2) Terms used in these regulations that are defined in [section 302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act have the meanings given to them by that section.
+(2) Terms used in these regulations that are defined in [clause 1](../../../act/public/2020/38-education-and-training-act-2020.md#LMS276092) of Schedule 9 of the Act have the meanings given to them by that section.
 
 SR 1991/295 r 2
 
@@ -289,9 +289,12 @@ SR 1991/295 r 2
 - Regulation 2(1) **A-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **accommodation supplement**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **accommodation supplement**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **the Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2(1) **appeal**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **applicant**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 2(1) **Authority**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
-- Regulation 2(1) **chief executive**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Regulation 2(1) **chief executive**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **Crown**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
@@ -303,6 +306,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **living with a parent**: amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1) **merit grant**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **overseas campus or delivery site**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **parent**: replaced, on 13 December 2019, by [regulation 4(1)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **parental home**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(2)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
@@ -335,9 +339,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
-- Regulation 2(1) **recognised programme** paragraph (a): amended, on 28 September 2006, by [regulation 5(2)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
-- Regulation 2(1) **recognised programme** paragraph (a)(i): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(a)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
-- Regulation 2(1) **recognised programme** paragraph (a)(ii): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(b)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 2(1) **recognised programme**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2(1) **secondary school**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **single**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **specified caregiver**: inserted, on 13 December 2019, by [regulation 4(3)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **specified country**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
@@ -383,8 +386,10 @@ SR 1991/295 r 2
 - Regulation 2(1) **tax year**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **tax year**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 2(1) **taxable income**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Regulation 2(1) **tertiary provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **tertiary provider**: amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 2(1) **weekly parental income**: added, on 7 October 2004, by [regulation 3(5)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -401,11 +406,12 @@ SR 1991/295 r 2
 
 (3) Subclause (2) does not apply to a Bachelor Honours degree described in the Qualifications Framework.
 
-(4) In this regulation, **Qualifications Framework** means the framework referred to in [section 248](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+(4) In this regulation, **Qualifications Framework** means the framework referred to in [section 436](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172274) of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 2A: inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633918) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 2A(4): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -564,7 +570,7 @@ SR 1991/295 r 16
 
 - (a) has completed a course of secondary instruction to year 13 level; or
 - (b) has not completed a course of secondary instruction to year 13 level but—
-  - (i) has obtained, in the University Bursaries Examination, 3 “C” grade passes or better; or
+  - (i) *\[Revoked\]*
   - (ii) has obtained, at level 3 of the National Certificate of Educational Achievement, 42 credits or more.
 
 (2) This regulation is subject to [regulations 4 to 6](#DLM259991), [12 to 16](#DLM260337), [20](#DLM260357), [28 to 31](#DLM260373), [34](#DLM260386), [35](#DLM260387), [40](#DLM260394), and [44 to 48](#DLM260807).
@@ -576,6 +582,7 @@ SR 1991/295 rr 2(1), 22(1)
 - Regulation 7(1)(a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 7(1)(b): substituted, on 7 October 2004, by [regulation 4(1)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286431) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 7(1A): inserted, on 16 October 2003, by [regulation 3](../2003/251-student-allowances-amendment-regulations-no-2-2003.md#DLM211973) of the Student Allowances Amendment Regulations (No 2) 2003 (SR 2003/251).
+- Regulation 7(1A)(b)(i): revoked, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 7(1A)(b)(ii): amended, on 7 October 2004, by [regulation 4(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286431) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 7(2): amended, on 1 January 2013, by [regulation 13(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633931) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 7(2): amended, on 1 September 2005, by [regulation 6](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347850) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
@@ -2200,6 +2207,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
