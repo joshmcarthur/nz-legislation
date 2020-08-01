@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 1 August 2020
 
 **Assent:** 3 October 1981
 
@@ -69,7 +69,16 @@ In this Act, unless the context otherwise requires,—
 
 **land** includes any estate or interest in land
 
-**local authority** means any regional council, territorial authority, catchment authority or regional water board, harbour board, electric power board, education authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), council of any university within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), airport authority, and any other person or body, however designated, having authority, under any Act, to undertake the construction or execution of any public work
+**local authority** means—
+
+- (a) any regional council, territorial authority, catchment authority or regional water board, harbour board, or electric power board:
+- (b) any of the following as constituted, established, or continued by the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674):
+  - (i) a board:
+  - (ii) the council of a university:
+  - (iii) a wānanga:
+  - (iv) the New Zealand Institute of Skills and Technology or any of its subsidiaries that provide education or training (or both):
+- (c) an airport authority:
+- (d) any other person or body (however designated) having authority, under any Act, to undertake the construction or execution of any public work
 
 **local work** means a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority
 
@@ -84,8 +93,10 @@ In this Act, unless the context otherwise requires,—
 **public work** and **work** mean—
 
 - (a) every Government work or local work that the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain, and every use of land for any Government work or local work which the Crown or any local authority is authorised to construct, undertake, establish, manage, operate, or maintain by or under this or any other Act; and include anything required directly or indirectly for any such Government work or local work or use:
-- (b) every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any education authority within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and every use of land for any Government work or local work which such education authority constructs, undertakes, establishes, manages, operates, or maintains, and include anything required directly or indirectly for any such Government work or local work or use:
-- (c) any Government work or local work that is, or is required, for any university within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+- (b) every Government work or local work constructed, undertaken, established, managed, operated, or maintained by any board (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020) and every use of land for any Government work or local work that the board constructs, undertakes, establishes, manages, operates, or maintains, and includes anything required (whether directly or indirectly) for any such Government work or local work or use:
+- (c) any Government work or local work that is, or is required, for—
+  - (i) a university or wānanga as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020; or
+  - (ii) the New Zealand Institute of Skills and Technology (as continued by that Act) or any of its subsidiaries that provide education or training (or both)
 
 **railway** includes—
 
@@ -129,17 +140,15 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **intellectual property**: amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **intellectual property**: amended, on 16 June 1988, pursuant to [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
-- Section 2 **local authority**: amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2 **local authority**: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 2 **local authority**: amended, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 2 **local authority**: amended, on 31 March 1987, by section 2(4) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 2 **local authority**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **Minister**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **Ministry**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
-- Section 2 **public work** and **work** paragraph (c): amended, on 23 July 1990, pursuant to [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 2 **public work** and **work** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 2 **public work** and **work** paragraph (c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment act 2013 (2013 No 35).
@@ -6507,6 +6516,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -6567,8 +6578,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 
 Local Electoral Act 2001 (2001 No 35): [section 151](../2001/35-local-electoral-act-2001.md#DLM95330)
 
-New Zealand Public Health and Disability Act 2000 (2000 No 91): [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
-
 Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377)
 
 Land Transport Act 1998 (1998 No 110): [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)
@@ -6604,8 +6613,6 @@ Public Works Amendment Act 1991 (1991 No 87)
 Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
 New Zealand Railways Corporation Restructuring Act 1990 (1990 No 105): [section 35](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223141)
-
-Education Amendment Act 1990 (1990 No 60): [section 50(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md)
 
 Irrigation Schemes Act 1990 (1990 No 52): sections [19](../1990/52-irrigation-schemes-act-1990.md#DLM211854), [20(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211856), [21(1)](../1990/52-irrigation-schemes-act-1990.md#DLM211858)
 
