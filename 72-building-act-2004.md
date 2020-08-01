@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 **Assent:** 24 August 2004
 
@@ -4549,10 +4549,10 @@ If a territorial authority determines that a building meets between 0% and 10% o
 - (b) a building that is likely to be needed in an emergency for use as an emergency shelter or emergency centre:
 - (c) a building that is used to provide emergency response services (for example, policing, fire, ambulance, or rescue services):
 - (d) a building that is regularly occupied by at least 20 people and that is used as any of the following:
-  - (i) an early childhood education and care centre licensed under [Part 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-  - (ii) a registered school or an integrated school (within the meaning of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)):
-  - (iii) a private training establishment registered under [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-  - (iv) a tertiary institution established under [section 162](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+  - (i) an early childhood education and care centre licensed under [Part 2](../2020/38-education-and-training-act-2020.md#LMS171362) of the Education and Training Act 2020:
+  - (ii) a registered school or an integrated school (within the meaning of the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674)):
+  - (iii) a private training establishment registered under [subpart 5](../2020/38-education-and-training-act-2020.md#LMS202475) of Part 4 of the Education and Training Act 2020:
+  - (iv) an institution established under [section 268](../2020/38-education-and-training-act-2020.md#LMS202213) of the Education and Training Act 2020:
 - (e) any part of an unreinforced masonry building that could—
   - (i) fall from the building in an earthquake (for example, a parapet, an external wall, or a veranda); and
   - (ii) fall onto any part of a public road, footpath, or other thoroughfare that a territorial authority has identified under [section 133AF(2)(a)](#DLM7340942):
@@ -4573,6 +4573,7 @@ If a territorial authority determines that a building meets between 0% and 10% o
 <details><summary>Amendment history</summary>
 
 - Section 133AE: inserted, on 1 July 2017, by [section 24](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616125) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 133AE(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
 
@@ -15521,6 +15522,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
