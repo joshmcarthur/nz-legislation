@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # International Student Contract Dispute Resolution Scheme Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/42-international-student-contract-dispute-resolution-scheme-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/42/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 1 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -53,7 +53,7 @@ These rules come into force on 1 July 2016.
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **adjudicator** means an adjudicator appointed by the DRS operator
 
@@ -61,25 +61,25 @@ These rules come into force on 1 July 2016.
 
 **code** means the [Education (Pastoral Care of International Students) Code of Practice 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md)
 
-**code administrator** means the person or agency appointed under [section 238FA(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be responsible for administering the code
+**code administrator** means a person or agency appointed under regulations made under [section 648](../../../act/public/2020/38-education-and-training-act-2020.md#LMS348617) of the Act
 
 **dispute** means a dispute between an international student and a provider that is contractual or financial, or both
 
-**DRS operator** means the person or agency appointed under [section 238J(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to be responsible for administering the scheme
+**DRS operator** means the person or agency appointed under [section 536(4)(a)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act to be responsible for administering the scheme
 
 **enrol** means register or admit a person as a student to receive educational instruction provided by a signatory after the student has accepted an offer of educational instruction from the signatory, and **enrolment** has a corresponding meaning
 
-**international student** has the same meaning as in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**international student** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
 **legal guardian**, in relation to an international student, means a person who, by court or testamentary appointment, is responsible for the student’s well-being and financial support and provides for the care of the student in the student’s home country
 
 **mediator** means a mediator appointed by the DRS operator
 
-**Minister** means the Minister for Tertiary Education, Skills and Employment
+**Minister** means the Minister  of Education
 
-**provider** has the same meaning as in [section 238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**provider** has the same meaning as in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act
 
-**scheme** means the International Student Contract Dispute Resolution Scheme established by [section 238J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
+**scheme** means the student contract dispute resolution scheme established by [section 536](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267818) of the Act
 
 **serious misconduct**, in relation to a provider, means misconduct that the DRS operator considers, on reasonable grounds, to be fraudulent or grossly negligent or a breach of any applicable law or regulations or the code
 
@@ -94,6 +94,18 @@ These rules come into force on 1 July 2016.
 **systemic issue** means an issue that has material implications that not only affect the parties to a particular dispute but also relate to the systems, processes, or conduct of the provider who is the subject of a claim.
 
 (2) A term that is used in these rules and defined in the Act but not in these rules has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **code administrator**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **DRS operator**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **international student**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **Minister**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Rule 3(1) **scheme**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6748757"></a>
 
@@ -308,11 +320,17 @@ A dispute resolution process under the scheme is terminated if—
 
 #### 20 Application to District Court
 
-A student claimant, a provider, or the DRS operator may apply to the District Court for, and the District Court may make, an order in accordance with [section 238L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act—
+A student claimant, a provider, or the DRS operator may apply to the District Court for, and the District Court may make, an order in accordance with [section 538](../../../act/public/2020/38-education-and-training-act-2020.md#LMS267820) of the Act—
 
 - (a) requiring a provider to comply with the rules of the DRS; or
 - (b) requiring a claimant or provider to give effect to any binding resolution; or
 - (c) modifying a resolution where its terms are manifestly unreasonable, before giving effect to it.
+
+<details><summary>Amendment history</summary>
+
+- Rule 20: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="DLM6748773"></a>
 
@@ -458,6 +476,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
