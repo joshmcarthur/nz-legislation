@@ -10,7 +10,9 @@ gazetted: "2019-08-08"
 
 # Education (2020 School Staffing) Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/180/en/2019-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/180-education-2020-school-staffing-order-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/180/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 5th day of August 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 This order is made under [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) on the advice and with the consent of the Executive Council.
 
@@ -50,9 +58,15 @@ This order applies only to State schools, and only to the 2020 school year.
 
 #### 4 Purpose of this order
 
-(1) The purpose of this order is, in accordance with [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act, to limit the financial liability of the Crown arising out of its obligation under [section 91C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to pay the salaries of all regular teachers employed at payrolled schools.
+(1) The purpose of this order is, in accordance with [section 582](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172525) of the Act, to limit the financial liability of the Crown arising out of its obligation under [section 579](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172521) of the Act to pay the salaries of all regular teachers employed at payrolled schools.
 
 (2) To that end, this order prescribes limitations on the number of regular teachers who may be employed at payrolled schools during the school year to which this order applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227344"></a>
 
@@ -82,7 +96,7 @@ This order applies only to State schools, and only to the 2020 school year.
 
 (1) In this order, unless the context otherwise requires,—
 
-**Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+**Act** means the [Education and Training Act 2020](../../../act/public/2020/38-education-and-training-act-2020.md#LMS170674)
 
 **adjusted entitlement** means the entitlement staffing that is calculated under [clause 30](#LMS227474) if, for the purposes of [clause 55(2)(b)](#LMS227513), no student who is enrolled in a secondary-tertiary programme is counted on a school’s Māori-medium or non-Māori-medium roll
 
@@ -143,7 +157,14 @@ This order applies only to State schools, and only to the 2020 school year.
 
 **year 7 to 13 school** means a composite school that offers education to students in any of years 7 to 13.
 
-(2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 2(1) or (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), or [145(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act and used, but not defined, in this order has the same meaning as in that section.
+(2) In this order, unless the context otherwise requires, any term or expression that is defined in [section 10(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171311) of the Act and used, but not defined, in this order has the same meaning as in that section.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Clause 6(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227434"></a>
 
@@ -527,9 +548,15 @@ The board of a high school or an area school must not employ a part-time teacher
 
 (1) The board of a school must not employ more than 1 principal for the school at any time.
 
-(2) A combined board established under section 110 of the Act must not employ more than 1 principal for each school that the combined board administers at that time.
+(2) A combined board established under [clause 7](../../../act/public/2020/38-education-and-training-act-2020.md#LMS177795) of Schedule 22 of the Act must not employ more than 1 principal for each school that the combined board administers at that time.
 
 (3) Subclauses (1) and (2) do not prevent the appointment of a principal during the term of the principal’s predecessor in office.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227468"></a>
 
@@ -1099,8 +1126,15 @@ As soon as practicable after 1 March 2020, the board of every school must give t
 
 An international student must not be included in any roll or special education list for the purposes of this order unless the student—
 
-- (a) is of a kind exempted (under a notice under [section 4C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act) from paying all of the amount required to be paid by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act; or
-- (b) has been or is to be paid, by the Ministry of Foreign Affairs and Trade, all of the amount required to be paid by [section 4B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+- (a) is of a kind exempted (under a notice under [section 522](../../../act/public/2020/38-education-and-training-act-2020.md#LMS289512) of the Act) from paying all of the amount required to be paid by [section 521](../../../act/public/2020/38-education-and-training-act-2020.md#LMS289511) of the Act; or
+- (b) has been or is to be paid, by the Ministry of Foreign Affairs and Trade, all of the amount required to be paid by [section 521](../../../act/public/2020/38-education-and-training-act-2020.md#LMS289511) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 63(a): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Clause 63(b): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227527"></a>
 
@@ -1186,13 +1220,25 @@ The Secretary may exempt a board, in respect of a school it administers, from th
 
 #### 71 Schools subject to interventions
 
-If the Minister or the Secretary has applied any of the interventions described in [Part 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act to a school, the Secretary may exempt the board or any commissioner of the school from any or all of the limitations imposed by this order, and may impose conditions on any exemption, if the Secretary is satisfied that the exemption and any conditions are necessary in the circumstances.
+If the Minister or the Secretary has applied any of the interventions described in [subpart 5](../../../act/public/2020/38-education-and-training-act-2020.md#LMS171675) of Part 3 of the Act to a school, the Secretary may exempt the board or any commissioner of the school from any or all of the limitations imposed by this order, and may impose conditions on any exemption, if the Secretary is satisfied that the exemption and any conditions are necessary in the circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Clause 71: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227541"></a>
 
 #### 72 Board-funded teachers
 
-The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if the Minister has given consent to the board under [section 91F(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act.
+The Secretary may exempt a board, in respect of a school it administers, from the limitations imposed by this order if the Minister has given consent to the board under [section 580](../../../act/public/2020/38-education-and-training-act-2020.md#LMS172522) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 72: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS227542"></a>
 
@@ -1486,29 +1532,26 @@ The [Education (2018 School Staffing) Order 2017](https://github.com/joshmcarthu
 
 Rachel Hayward,<br>for the Clerk of the Executive Council.
 
-<a id="LMS227578"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order, which comes into force on 5 September 2019, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2020 school year.
-
-The changes from the [Education (2019 School Staffing Order) 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/129-education-2019-school-staffing-order-2018.md) are as follows:
-
-- [clause 6(1)](#LMS227404) is changed to adjust the definitions of area school, high school, and restricted composite school, to add a definition of year 7 to 13 school, and to delete the definitions of special school and Form 1 to 7 school (to align the definitions with the order’s focus on the year levels being taught):
-- [clause 13(2)](#LMS227447) is changed to replace “Form 1 to 7” with “year 7 to 13”:
-- [clause 35(2)](#LMS227481) is changed to provide that, for year 2 of the employment-based trainee teacher training programme, schools should receive an allowance of 0.1 FTTE rather than 0.2 FTTE (which is the case for year 1):
-- [clause 40(2) and (3)](#LMS227488) is changed to replace “Form 1 to 7” with “year 7 to 13”:
-- [clause 52(5)](#LMS227508) is changed to replace “relinquish” with “receive” to clarify that schools that employ itinerant music teachers receive staffing entitlements from other schools that use those teachers:
-- [clause 79(1)(b)](#LMS227549) is added to account for resource teacher managers:
-- *new clause 80* is added to permit the Secretary to grant exemptions from staffing limitations to boards of State schools with students with particular needs (up to 623 FTTEs can be added nationally) and the remaining clauses are renumbered:
-- [Schedule 3](#LMS227567) is changed to provide for a school with a maximum role of 23:
-- [Schedule 6](#LMS227573) is changed to increase the entitlement staffing in FTTEs and salary units for a certain school:
-- [Schedule 8](#LMS227577) is changed to increase the entitlement staffing in FTTEs and salary units for certain schools.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 August 2019.
 
 This order is administered by the Ministry of Education.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2020 School Staffing) Order 2019 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
