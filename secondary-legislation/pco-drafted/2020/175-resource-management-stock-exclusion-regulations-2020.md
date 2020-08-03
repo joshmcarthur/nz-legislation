@@ -10,7 +10,7 @@ gazetted: "2020-08-05"
 
 # Resource Management (Stock Exclusion) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2020-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/175-resource-management-stock-exclusion-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/175/en/2020-08-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -230,7 +230,7 @@ Beef cattle that are intensively grazing on any terrain—
 
 #### 13 Deer intensively grazing on any terrain
 
-Deer that are intensively grazing any terrain must be excluded from lakes and wide rivers (except when crossing).
+Deer that are intensively grazing on any terrain must be excluded from lakes and wide rivers (except when crossing).
 
 <a id="LMS379919"></a>
 
