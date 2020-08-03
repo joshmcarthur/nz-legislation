@@ -10,7 +10,7 @@ gazetted: "2020-08-06"
 
 # Health Sector Transfers (Christchurch Hospital Hagley Facility) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/178/en/2020-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/178-health-sector-transfers-christchurch-hospital-hagley-facility-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/178/en/2020-08-03B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -146,7 +146,7 @@ The transferring Ministers are jointly authorised, in accordance with [clause 16
 
 #### 11 Date and execution
 
-This proposal is dated  \_\_\_\_  and is signed by the transferring Ministers, Grant Murray Robertson, Minister of Finance, and Christopher John Hipkins, Minister of Health.
+This proposal is dated 17th July 2020 and is signed by the transferring Ministers, Grant Murray Robertson, Minister of Finance, and Christopher John Hipkins, Minister of Health.
 
 <a id="LMS258216"></a>
 
