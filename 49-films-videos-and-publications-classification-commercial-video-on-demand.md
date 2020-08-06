@@ -9,7 +9,7 @@ assent: "2020-08-06"
 
 # Films, Videos, and Publications Classification (Commercial Video on-Demand) Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/49/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/49-films-videos-and-publications-classification-commercial-video-on-demand.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/49/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2020
 
@@ -39,6 +39,18 @@ This Act is the Films, Videos, and Publications Classification (Commercial Video
 #### 3 Principal Act
 
 This Act amends the [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) (the **principal Act**).
+
+2021-08-01
+
+[Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
+
+Sections 4(2) & (3), 6, 7, 11–16, 18–21; can be brought into force earlier by Order in Council
+
+2020-08-10
+
+[Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894)
+
+Rest of the Act
 
 <a id="LMS294286"></a>
 
@@ -423,7 +435,7 @@ After [section 131(5)(f)](../1993/94-films-videos-and-publications-classificatio
 
 (3) After [section 149(k)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314419), insert:
 
-> - (ka) prescribing factors that must be taken into account when the rating to be applied to commercial video on-demand content is determined by use of an approved self-rating system (*see* section 46F(1)(f)):
+> - (ka) prescribing factors that must be taken into account when the rating to be applied to commercial video on-demand content is determined by use of an approved self-rating system (*see* section 46F(1)(g)):
 > - (kb) prescribing information to be included in the film database maintained by the Classification Office under section 11A:
 
 <a id="LMS361256"></a>
