@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 6 August 2020
 
 **Assent:** 20 December 1994
 
@@ -1942,7 +1942,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 **Commissioner’s discretionary power**
 
-(1) [Section 6I](#LMS345516) provides the Commissioner with a discretionary power to extend a due date, deadline, time period, or timeframe set out in an Inland Revenue Act, or to vary a procedural or administrative requirement of an Inland Revenue Act, to apply in certain circumstances and for a limited time.
+(1) [Section 6I](#LMS345516) provides the Commissioner with a discretionary power to extend or otherwise modify a due date, deadline, time period, or timeframe set out in an Inland Revenue Act, or to vary a procedural or administrative requirement of an Inland Revenue Act, to apply in certain circumstances and for a limited time.
 
 **Purpose of section 6I**
 
@@ -1963,6 +1963,7 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 <details><summary>Amendment history</summary>
 
 - Section 6H: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 6H(1): amended (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -1974,11 +1975,15 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 (1) The Commissioner may vary the application of a provision in an Inland Revenue Act by—
 
-- (a) extending a due date, deadline, time period, or timeframe by, within, or in relation to which—
+- (a) extending or otherwise modifying a due date, deadline, time period, or timeframe by, within, or in relation to which—
   - (i) a person must comply with a requirement set out in the provision:
   - (ii) a person must make an election under the provision:
   - (iii) a person’s entitlements, rights, or obligations are affected:
 - (b) modifying a procedural or administrative requirement that a person must meet under the provision, *for example*, modifying the nature or form of information or action required under the provision.
+
+**Meaning of modifying**
+
+(1B) For the purposes of subsection (1), modifying a due date, deadline, time period, or timeframe may include shortening or reducing it if the Commissioner considers it would be advantageous for persons generally or for a particular class of persons.
 
 **Person treated as meeting requirements**
 
@@ -2002,6 +2007,9 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 <details><summary>Amendment history</summary>
 
 - Section 6I: inserted (with effect on 17 March 2020), on 30 April 2020, by [section 18](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340944) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 6I(1)(a): amended (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(1B) heading: inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 6I(1B): inserted (with effect on 17 March 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -26472,11 +26480,13 @@ This schedule contains the following parts:
 - (a) a department named in [schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (b) the New Zealand Police:
 - (c) the Accident Compensation Corporation:
-- (d) Kāinga Ora–Homes and Communities.
+- (d) Kāinga Ora–Homes and Communities:
+- (e) Callaghan Innovation.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by [section 34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327228) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -26785,13 +26795,17 @@ This schedule contains the following parts:
 
 (1) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), of Callaghan Innovation, of the Ministry of Business, Innovation and Employment, or of a state sector entity responsible for any function related to research and development advice or incentives, information reasonably necessary for that person to perform their work in relation to evaluating (in accordance with [section LY 10](../2007/97-income-tax-act-2007.md#LMS199261) of the Income Tax Act 2007), administering, statistical reporting on, and policy formation for, tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of that Act.
 
-(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation or of the Ministry of Business, Innovation and Employment, information reasonably necessary for that person to perform their work in relation to offering research and development advice and incentives.
+(2) [Section 18](#DLM350412) does not prevent the Commissioner communicating to an officer, employee, or agent of Callaghan Innovation or of the Ministry of Business, Innovation, and Employment information reasonably necessary for that person to perform their work in relation to—
+
+- (a) the offer of research and development advice and incentives, including tax incentives, grants, loans, and any related measures aimed at incentivising research and development:
+- (b) the grant and administration of a loan made under the research and development loan scheme established by Ministerial direction to Callaghan Innovation under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004, notice number 2020–go2811.
 
 (3) [Section 18](#DLM350412) does not prevent the Commissioner allowing an officer, employee, or agent of Callaghan Innovation access to information reasonably necessary for that person to perform their work in relation to administering tax credits provided in [subparts LY](../2007/97-income-tax-act-2007.md#LMS199262) and [MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 38: replaced (with effect on 1 April 2019), on 23 March 2020, by [section 239(4)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217902) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Schedule 7 clause 38(2): replaced (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -28288,6 +28302,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
