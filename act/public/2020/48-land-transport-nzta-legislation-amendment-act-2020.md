@@ -9,7 +9,7 @@ assent: "2020-08-06"
 
 # Land Transport (NZTA) Legislation Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/48/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/48-land-transport-nzta-legislation-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/48/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2020
 
@@ -30,7 +30,7 @@ This Act is the Land Transport (NZTA) Legislation Amendment Act 2020.
 (1) The following provisions come into force on 1 September 2020:
 
 - (a) [Part 1](#LMS286680): [sections 3](#LMS286658), [4(2)](#LMS286664), [5](#LMS286665), [6](#LMS286666), [14](#LMS286667), [19](#LMS286679), [20](#LMS324608), and [21](#LMS325613); and
-- (b) [Part 2](#LMS286831): [sections 23](#LMS286681), [24(2), (4), (5), (7), (8), (11), (12), and (8)](#LMS286695), [28](#LMS350276), [35](#LMS286705), [53](#LMS286723), [54](#LMS286727), [102](#LMS286782), [113](#LMS286793), [116](#LMS346699), [118(2) and (3)](#LMS286800), [120](#LMS346336), [123](#LMS286824), and [125](#LMS286827).
+- (b) [Part 2](#LMS286831): [sections 23](#LMS286681), [24(2), (4), (5), (7), (8), (11), (12), and (13)](#LMS286695), [28](#LMS350276), [35](#LMS286705), [53](#LMS286723), [54](#LMS286727), [102](#LMS286782), [113](#LMS286793), [116](#LMS346699), [118(2) and (3)](#LMS286800), [120](#LMS346336), [123](#LMS286824), and [125](#LMS286827).
 
 (2) The rest of this Act comes into force on the earlier of—
 
@@ -46,6 +46,18 @@ This Act is the Land Transport (NZTA) Legislation Amendment Act 2020.
 #### 3 Amendments to Land Transport Management Act 2003
 
 This Part amends the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229).
+
+2020-09-01
+
+[Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
+
+Sections 3, 4(2), 5, 6, 14, 19, 20, 21
+
+2021-04-01
+
+[Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229)
+
+Rest of Part 1; can be brought into force earlier by Order in Council
 
 <a id="LMS286664"></a>
 
@@ -462,6 +474,18 @@ In Schedule 1AA, after [Part 1](../2003/118-land-transport-management-act-2003.m
 #### 23 Amendments to Land Transport Act 1998
 
 This Part amends the [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612).
+
+2020-09-01
+
+[Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+Sections 23, 24(2), (4), (5), (7), (8), (11), (12), and (13), 28, 35, 53, 54, 102, 113, 116, 118(2) and (3), 120, 123, and 125 (NB. there is a change request in progress re s 2(1)(b))
+
+2021-04-01
+
+[Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612)
+
+Rest of Part 2; can be brought into force earlier by Order in Council
 
 <a id="LMS286695"></a>
 
@@ -1650,6 +1674,12 @@ In Schedule 1, after [Part 1](../1998/110-land-transport-act-1998.md#DLM7417426)
 
 This Part amends the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567).
 
+2021-04-01
+
+[Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
+
+Can be brought into force earlier by Order in Council
+
 <a id="LMS286837"></a>
 
 #### 130 Section 4 amended (Interpretation)
@@ -2077,6 +2107,18 @@ Insert the Schedule 1AA set out in [Schedule 3](#LMS350008) of this Act as the f
 (1) Amend the Acts specified in [Schedule 4](#LMS286890) as set out in that schedule.
 
 (2) Amend the secondary legislation specified in [Schedule 5](#LMS347680) as set out in that schedule.
+
+2021-04-01
+
+[Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) [Local Government (Auckland Council) Act 2009](../2009/32-local-government-auckland-council-act-2009.md#DLM2044900) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341)
+
+Can be brought into force earlier by Order in Council
+
+2021-04-01
+
+[Goods-service Vehicle (Constructional) Regulations 1936](../../../secondary-legislation/pco-drafted/1936/80-goods-service-vehicle-constructional-regulations-1936.md#DLM1987) [Land Transport (Alcohol Interlock) Regulations 2012](../../../secondary-legislation/pco-drafted/2012/202-land-transport-alcohol-interlock-regulations-2012.md#DLM4629300) [Land Transport (Certification and Other Fees) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/291-land-transport-certification-and-other-fees-regulations-2014.md) [Land Transport (Driver Licensing) Rule 1999](../../../secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md#DLM280561) [Land Transport (Offences and Penalties) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md#DLM280109) [Land Transport (Ordering a Vehicle off the Road) Notice 1999](../../../secondary-legislation/pco-drafted/1999/33-land-transport-ordering-a-vehicle-off-the-road-notice-1999.md#DLM275488) [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187) [Land Transport (Trade Plates) Notice 2011](../../../secondary-legislation/pco-drafted/2011/82-land-transport-trade-plates-notice-2011.md#DLM3602807) [Maritime Security Regulations 2004](../../../secondary-legislation/pco-drafted/2004/153-maritime-security-regulations-2004.md#DLM261194) [Railways Regulations 2019](../../../secondary-legislation/pco-drafted/2019/286-railways-regulations-2019.md#LMS283873) [Traffic Regulations 1976](../../../secondary-legislation/pco-drafted/1976/227-traffic-regulations-1976.md#DLM50037)
+
+Can be brought into force earlier by Order in Council
 
 <a id="LMS351684"></a>
 
