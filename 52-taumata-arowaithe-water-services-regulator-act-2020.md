@@ -9,7 +9,7 @@ assent: "2020-08-06"
 
 # Taumata Arowai–the Water Services Regulator Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2020
 
@@ -104,7 +104,7 @@ A café building supplied by a rainwater tank is not a domestic self-supplier.
 **stormwater network operator** means each of the following, to the extent that they operate a stormwater network:
 
 - (a) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation:
-- (b) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a department named in Part 1 of [Schedule 2](40-public-service-act-2020.md#LMS207451) of the Public Service Act 2020:
 - (c) the New Zealand Defence Force
 
 **Taumata Arowai** means Taumata Arowai–the Water Services Regulator established by [section 8](#LMS294381)
@@ -121,7 +121,7 @@ A café building supplied by a rainwater tank is not a domestic self-supplier.
 **wastewater network operator** means each of the following, to the extent that they operate a wastewater network:
 
 - (a) a local authority, council-controlled organisation, or subsidiary of a council-controlled organisation that operates a wastewater network:
-- (b) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a department named in Part 1 of [Schedule 2](40-public-service-act-2020.md#LMS207451) of the Public Service Act 2020:
 - (c) the New Zealand Defence Force.
 
 <a id="LMS294377"></a>
@@ -386,7 +386,7 @@ The board may delegate any of its functions or powers in accordance with [sectio
 
 Amend the Acts specified in [Schedule 2](#LMS294414) as set out in that schedule.
 
-2021-11-06
+OIC LI 2021/23 2021-03-01
 
 [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
