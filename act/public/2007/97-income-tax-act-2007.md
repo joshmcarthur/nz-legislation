@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 6 August 2020
 
 **Assent:** 1 November 2007
 
@@ -19236,6 +19236,7 @@ amount, business, business use, Commissioner, deduction, income year, motor vehi
   - (ii) is a grant-related suspensory loan to the person; and
 - (c) the payment is not in the nature of an advance or loan other than a grant-related suspensory loan; and
 - (cb) the payment is not an amount of a loan under the small business cashflow scheme under [section 7AA](../1994/166-tax-administration-act-1994.md#LMS345772) of the Tax Administration Act 1994; and
+- (cc) the payment is not an amount of a loan made under the research and development loan scheme; and
 - (d) the person does not make an election that [section CX 47(4)](#DLM1513448) (Government grants to businesses) apply to the payment.
 
 **When this section does not apply**
@@ -19273,7 +19274,7 @@ amount, business, business use, Commissioner, deduction, income year, motor vehi
 
 (7) This section overrides the general permission.
 
-amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, R&D loss tax credit, small business cashflow scheme, time bar
+amount, assessment, business, Commissioner, deduction, depreciable property, depreciation loss, general permission, grant-related suspensory loan, local authority, pay, public authority, R&D loss tax credit, research and development loan scheme, small business cashflow scheme, time bar
 
 2004 No 35 s [DF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -19282,6 +19283,7 @@ amount, assessment, business, Commissioner, deduction, depreciable property, dep
 - Section DF 1(1) heading: substituted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1): substituted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section DF 1(1)(cb): inserted, on 30 April 2020, by [section 5(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340894) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section DF 1(1)(cc): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section DF 1(1BA) heading: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DF 1(1BA): inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section DF 1(1B) heading: inserted (with effect on 1 October 2010), on 21 December 2010, by [section 42(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425527) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -19291,6 +19293,7 @@ amount, assessment, business, Commissioner, deduction, depreciable property, dep
 - Section DF 1(6): repealed (with effect on 1 October 2009), on 6 October 2009, by [section 87(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400251) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms **large budget screen production grant**: repealed (with effect on 1 October 2009), on 6 October 2009, by [section 87(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400251) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section DF 1 list of defined terms **R&D loss tax credit**: inserted (with effect on 1 April 2015 and applying for income years beginning on or after that date), on 24 February 2016, by [section 100(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391652) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section DF 1 list of defined terms **research and development loan scheme**: inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section DF 1 list of defined terms **small business cashflow scheme**: inserted, on 30 April 2020, by [section 5(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340894) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
@@ -109815,6 +109818,8 @@ In this Act, unless the context requires otherwise,—
 - (a) means, for a research and development activity and a person (**person A**), another person (the **contractor**) that performs the research and development activity on behalf of person A:
 - (b) does not include a levy body researcher
 
+**research and development loan scheme** means the research and development loan scheme established by Ministerial direction to Callaghan Innovation under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004, notice number 2020–go2811
+
 **research and development project**
 
 **research and development tax credit** means a tax credit under [section LY 1](#LMS199229) (Research and development tax credits)
@@ -112051,6 +112056,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **research and development activity**: inserted, on 1 April 2019, by [section 21(15)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **research and development contractor**: inserted, on 1 April 2019, by [section 21(16)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **research and development contractor** paragraph (b): replaced, on 1 April 2020, by [section 185(18)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section YA 1 **research and development loan scheme**: inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section YA 1 **research and development project**: repealed, on 1 October 2009, by [section 20(6)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **research and development tax credit**: inserted, on 1 April 2019, by [section 21(17)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110327) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section YA 1 **resident group member**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(183)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -117354,10 +117360,16 @@ expenditure related to the acquisition of land
 - 18 Gifts.
 - 19 Expenditure or loss that is ineligible technology expenditure.
 - 20 Expenditure or loss for plant, machinery, or materials to commercialise research and development activities’ results, including preproduction expenditure or loss.
-- 21 Expenditure or loss that is a precondition to, subject to the terms of, required by, or otherwise related to a grant made by the Crown or a local authority.
+- 21 Expenditure or loss that is a precondition to, subject to the terms of, required by, or otherwise related to a grant made by the Crown or a local authority. However, this expenditure does not include an amount funded through a loan made under the research and development loan scheme.
 - 22 Expenditure or loss incurred in acquiring or producing goods, including expenditure or loss for energy (**inputs**), to the extent to which the expenditure or loss does not exceed the market value of goods that result from the total inputs being used in, or subject to, a process or transformation.
 - 23 Expenditure or loss to the extent to which a country or territory outside New Zealand allows a credit of tax (a **foreign credit**) of a similar nature to the research and development tax credit for the expenditure or loss, and the person receives the foreign credit for the expenditure or loss.
 - 24 Expenditure or loss that is not for an approved research provider performing a research and development activity on behalf of the person, if [section LY 4(1)(b)](#LMS199239) applies, and [section LY 4(1)(a)](#LMS199239) does not apply.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21B Part B clause 21: amended (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
 
 <a id="DLM6773204"></a>
 
@@ -134951,6 +134963,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
