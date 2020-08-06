@@ -9,11 +9,19 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 August 2020
 
 **Assent:** 13 May 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -46,17 +54,17 @@ This Act comes into force on Royal assent.
 
 (3) If not repealed sooner under subsection (1), this Act is repealed on the date that is 2 years after the date of its commencement.
 
-2020-08-11
+2021-01-15
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
 
-see section 3(2)(a). Note. see section 3(3), if not repealed sooner, it is repealed on the date that is 2 years after the date of its commencement.
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 3(2)(b) — Parliament agreed to extend Act on 5/08/2020 to the later of 1 December 2020 or the 10th sitting day following the first meeting of Parliament after the 2020 general election (https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_32). Note. see also section 3(3) — if not repealed sooner, it is repealed on the date that is 2 years after the date of its commencement.
 
-2020-08-11
+2021-01-15
 
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
-See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this Covid-19 Public Health Act.
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Act. Parliament agreed to extend that Act on 5/08/2020 to the later of 1 December 2020 or the 10th sitting day following the first meeting of Parliament after the 2020 general election https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_32
 
 <a id="LMS344139"></a>
 
@@ -67,7 +75,16 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - (a) prevents, and limits the risk of, the outbreak or spread of COVID-19 (taking into account the infectious nature and potential for asymptomatic transmission of COVID-19); and
 - (b) avoids, mitigates, or remedies the actual or potential adverse effects of the COVID-19 outbreak (whether direct or indirect); and
 - (c) is co-ordinated, orderly, and proportionate; and
+- (ca) allows social, economic, and other factors to be taken into account where it is relevant to do so; and
+- (cb) is economically sustainable and allows for the recovery of MIQF costs; and
 - (d) has enforceable measures, in addition to the relevant voluntary measures and public health and other guidance that also support that response.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(ca): inserted, on 6 August 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 4(cb): inserted, on 6 August 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344170"></a>
 
@@ -80,6 +97,8 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 **Commissioner** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
 **constable** has the meaning given to it by [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
+
+**COVID-19 order** means an order made under [section 11](#LMS344177) (as may be amended or extended from time to time under [section 15](#LMS344183))
 
 **Director-General** means the Director-General of Health
 
@@ -94,7 +113,13 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **infringement offence** means an infringement offence against [section 26(3)](#LMS344200)
 
+**managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
+
+**MBIE** means the Ministry of Business, Innovation, and Employment
+
 **Minister** means the Minister of Health
+
+**MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
 **New Zealand** includes all waters within the outer limits of the territorial sea of New Zealand (as defined by [section 3](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
@@ -102,15 +127,29 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **premises** includes any commercial premises and private premises
 
+**prescribed charge** means a charge prescribed by regulations made under [section 33A](#LMS390448)
+
 **public place** has the meaning given to it by [section 2(1)](../1981/113-summary-offences-act-1981.md#DLM53353) of the Summary Offences Act 1981
 
-**road** has the meaning given to it by [section 35(2)](../2008/72-policing-act-2008.md#DLM1102226) of the Policing Act 2008
+**relevant Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of [subpart 3A](#LMS390412) of Part 2
 
-**section 11 order** means an order made by the Minister or the Director-General under [section 11](#LMS344177)
+**road** has the meaning given to it by [section 35(2)](../2008/72-policing-act-2008.md#DLM1102226) of the Policing Act 2008
 
 **territorial authority** has the meaning given to it by [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
 (2) Terms and expressions used and not defined in this Act, but defined in the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), have the same meanings as in the Health Act 1956.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **COVID-19 order**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **managed isolation or quarantine facility** or **MIQF**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **MBIE**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **MIQF costs**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **prescribed charge**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **relevant Minister**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **section 11 order**: repealed, on 6 August 2020, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344171"></a>
 
@@ -130,49 +169,79 @@ This Act binds the Crown.
 
 <a id="LMS344180"></a>
 
-### Subpart 1 Section 11 orders
+### Subpart 1 COVID-19 orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344174"></a>
 
-#### 8 Prerequisites for all section 11 orders
+#### 8 Prerequisites for all COVID-19 orders
 
-A section 11 order may be made under this Act only—
+A COVID-19 order may be made under this Act only—
 
 - (a) while an epidemic notice under [section 5](../2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006 is in force for COVID-19; or
 - (b) while a state of emergency or transition period in respect of COVID-19 under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) is in force; or
-- (c) if the Prime Minister, by notice in the *Gazette*, after being satisfied that there is a risk of an outbreak or the spread of COVID-19, has authorised the use of section 11 orders (either generally or specifically) and the authorisation is in force.
+- (c) if the Prime Minister, by notice in the *Gazette*, after being satisfied that there is a risk of an outbreak or the spread of COVID-19, has authorised the use of COVID-19 orders (either generally or specifically) and the authorisation is in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 8 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 8: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 8(c): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344175"></a>
 
-#### 9 Minister may make section 11 orders
+#### 9 Minister may make COVID-19 orders
 
-(1) The Minister may make a section 11 order in accordance with the following provisions:
+(1) The Minister may make a COVID-19 order in accordance with the following provisions:
 
 - (a) the Minister must have had regard to advice from the Director-General about—
   - (i) the risks of the outbreak or spread of COVID-19; and
   - (ii) the nature and extent of measures (whether voluntary or enforceable) that are appropriate to address those risks; and
 - (b) the Minister may have had regard to any decision by the Government on the level of public health measures appropriate to respond to those risks and avoid, mitigate, or remedy the effects of the outbreak or spread of COVID-19 (which decision may have taken into account any social, economic, or other factors); and
+- (ba) the Minister must be satisfied that the order does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
 - (c) the Minister must have consulted the Prime Minister and the Minister of Justice, and may have consulted any other Minister that the Minister of Health thinks fit; and
 - (d) before making the order, the Minister must be satisfied that the order is appropriate to achieve the purpose of this Act.
 
 (2) Nothing in this section requires the Minister to receive specific advice from the Director-General about the content of a proposed order or proposal to amend, extend, or revoke an order.
 
+<details><summary>Amendment history</summary>
+
+- Section 9 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 9(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 9(1)(ba): inserted, on 6 August 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344176"></a>
 
-#### 10 Director-General may make section 11 orders
+#### 10 Director-General may make COVID-19 orders
 
-The Director-General may make a section 11 order that meets both of the following requirements:
+The Director-General may make a COVID-19 order that meets both of the following requirements:
 
 - (a) the order may apply only within the boundaries of a single territorial authority district:
 - (b) in the opinion of the Director-General, the order—
   - (i) is urgently needed to prevent or contain the outbreak or spread of COVID-19; and
   - (ii) is the most appropriate way of addressing those matters at the time.
 
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 10: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344177"></a>
 
 #### 11 Orders that can be made under this Act
 
-(1) An order made by the Minister or the Director-General (as the case may be) under this section may be made for 1 or more of the following purposes:
+(1) The Minister or Director-General may in accordance with [section 9](#LMS344175) or [10](#LMS344176) (as the case may be) make an order under this section for 1 or more of the following purposes:
 
 - (a) to require persons to refrain from taking any specified actions that contribute or are likely to contribute to the risk of the outbreak or spread of COVID-19, or require persons to take any specified actions, or comply with any specified measures, that contribute or are likely to contribute to preventing the risk of the outbreak or spread of COVID-19, including (without limitation) requiring persons to do any of the following:
   - (i) stay in any specified place or refrain from going to any specified place:
@@ -182,8 +251,9 @@ The Director-General may make a section 11 order that meets both of the followin
   - (v) refrain from carrying out specified activities (for example, business activities involving close personal contact) or require specified activities to be carried out only in any specified way or in compliance with specified measures:
   - (vi) be isolated or quarantined in any specified place or in any specified way:
   - (vii) refrain from participating in gatherings of any specified kind, in any specified place, or in specified circumstances:
-  - (viii) report for medical examination or testing in any specified way or in any specified circumstances:
+  - (viii) report for and undergo a medical examination or testing of any kind, and at any place or time, specified and in any specified way or specified circumstances:
   - (ix) provide, in specified circumstances or in any specified way, any information necessary for the purpose of contact tracing:
+  - (x) satisfy any specified criteria before entering New Zealand from a place outside New Zealand, which may include being registered to enter an MIQF on arrival in New Zealand:
 - (b) in relation to any places, premises, crafts, vehicles, animals, or other things, to require specified actions to be taken, require compliance with any specified measures, or impose specified prohibitions that contribute or are likely to contribute to preventing the risk of the outbreak or spread of COVID-19, including (without limitation) any of the following:
   - (i) require things to be closed or only open if specified measures are complied with:
   - (ii) prohibit things from entering any port or place, or permit the entry of things into any port or place only if specified measures are complied with:
@@ -195,11 +265,19 @@ The Director-General may make a section 11 order that meets both of the followin
 
 (3) For the purpose of this section and [section 12](#LMS344178), **things** means any things mentioned in subsection (1)(b), including places, premises, ports, crafts, vehicles, and animals.
 
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 6 August 2020, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 11(1)(a)(viii): replaced, on 6 August 2020, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 11(1)(a)(x): inserted, on 6 August 2020, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344178"></a>
 
-#### 12 General provisions relating to section 11 orders
+#### 12 General provisions relating to COVID-19 orders
 
-(1) A section 11 order may—
+(1) A COVID-19 order may—
 
 - (a) impose different measures for different circumstances and different classes of persons or things:
 - (b) apply,—
@@ -214,7 +292,7 @@ The Director-General may make a section 11 order that meets both of the followin
   - (ii) authorise (with or without conditions) a specified activity that would otherwise be prohibited by the order:
 - (e) if any thing can be prohibited under [section 11](#LMS344177), permit that thing but only subject to specified conditions.
 
-(2) However, a section 11 order—
+(2) However, a COVID-19 order—
 
 - (a) may not apply only to a specific individual:
 - (b) if made by the Director-General, may apply only within the boundaries of a single territorial authority district:
@@ -227,65 +305,107 @@ The Director-General may make a section 11 order that meets both of the followin
 
 (3) A breach of a condition of an exemption or a condition of an authorisation is a breach of the provision of the order to which that exemption or authorisation relates.
 
+<details><summary>Amendment history</summary>
+
+- Section 12 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 12(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 12(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344179"></a>
 
-#### 13 Effect of section 11 orders
+#### 13 Effect of COVID-19 orders
 
-(1) A section 11 order may not be held invalid just because—
+(1) A COVID-19 order may not be held invalid just because—
 
 - (a) it is, or authorises any act or omission that is, inconsistent with the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) or any other enactment relevant to the subject matter of the order; or
 - (b) it confers any discretion on, or allows any matter to be determined, approved, or exempted by any person.
 
 (2) However, subsection (1)(a) does not limit or affect the application of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
 
-(3) To avoid doubt, nothing in this Act prevents the filing, hearing, or determination of any legal proceedings in respect of the making or terms of any section 11 order.
+(3) To avoid doubt, nothing in this Act prevents the filing, hearing, or determination of any legal proceedings in respect of the making or terms of any COVID-19 order.
+
+<details><summary>Amendment history</summary>
+
+- Section 13 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 13(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 13(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344189"></a>
 
-### Subpart 2 Further provisions relating to section 11 orders
+### Subpart 2 Further provisions relating to COVID-19 orders
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 ### Form of orders, etc
 
 <a id="LMS344182"></a>
 
-#### 14 Form, publication, and duration of section 11 orders
+#### 14 Form, publication, and duration of COVID-19 orders
 
-(1) A section 11 order must—
+(1) A COVID-19 order must—
 
 - (a) be in writing; and
 - (b) state the area to which it applies; and
 - (c) state when it comes into force.
 
-(2) A section 11 order must, at least 48 hours before it comes into force,—
+(2) A COVID-19 order must, at least 48 hours before it comes into force,—
 
 - (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
 - (b) be notified in the *Gazette*.
 
 (3) However, the Minister or Director-General (as the case may be) need not comply with the 48-hour time limit in subsection (2) if satisfied that the order should come into force urgently to prevent or contain the outbreak or spread of COVID-19, but in that case must comply with subsection (2)(a) and (b) as soon as practicable.
 
-(4) A section 11 order made by the Director-General expires 1 month after the date on which it comes into force, unless it is sooner revoked or extended.
+(4) A COVID-19 order made by the Director-General expires 1 month after the date on which it comes into force, unless it is sooner revoked or extended.
 
-(5) The Minister and the Director-General must keep their section 11 orders under review.
+(5) The Minister and the Director-General must keep their COVID-19 orders under review.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(4): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(5): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344183"></a>
 
-#### 15 Amendment or extension of section 11 orders
+#### 15 Amendment or extension of COVID-19 orders
 
-(1) The Minister may, at any time, amend, extend, or revoke any section 11 order made by the Minister.
+(1) The Minister may, at any time, amend, extend, or revoke any COVID-19 order made by the Minister.
 
-(2) The Director-General may, at any time, amend, extend by up to 1 month on each occasion, or revoke any section 11 order made by the Director-General.
+(2) The Director-General may, at any time, amend, extend by up to 1 month on each occasion, or revoke any COVID-19 order made by the Director-General.
 
-(3) The Minister may, at any time, revoke any section 11 order made by the Director-General.
+(3) The Minister may, at any time, revoke any COVID-19 order made by the Director-General.
 
-(4) Requirements that apply in relation to the making of a section 11 order also apply, with all necessary modifications, in relation to its amendment or extension.
+(4) Requirements that apply in relation to the making of a COVID-19 order also apply, with all necessary modifications, in relation to its amendment or extension.
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 15(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 15(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 15(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 15(4): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 ### Parliamentary approval
 
 <a id="LMS344186"></a>
 
-#### 16 Section 11 order made by Minister revoked if not approved by House of Representatives
+#### 16 COVID-19 order made by Minister revoked if not approved by House of Representatives
 
-(1) A section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period.
+(1) A COVID-19 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period.
 
 (2) The **relevant period** is the longer of the following:
 
@@ -301,27 +421,143 @@ The Director-General may make a section 11 order that meets both of the followin
 
 [COVID-19 Public Health Response (Air Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/120-covid-19-public-health-response-air-border-order-2020.md)
 
-subsection (1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made on 20 June 2020 is 20 August 2020). see section 16 above.Also LI 2020/159 and amendment order will be revoked on 20 August 2020.
+Order approved by Parliament on 5/08/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_34
 
 2020-08-26
 
 [COVID-19 Public Health Response (Maritime Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
-subsection (1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made on 26 June 2020 is 26 August 2020). see section 16 above.
+Order approved by Parliament on 5/08/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_36
 
-2020-10-12
+2020-10-14
 
-[COVID–19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md)
+[COVID-19 Public Health Response (COVID-19 Testing) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md)
 
-subsection (1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made on 12 August 2020 is 12 October 2020). see section 16 above.
+Order approved by Parliament on 18/08/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200818\_20200818\_12
+
+2020-10-20
+
+[COVID-19 Public Health Response (Security of Managed Isolation and Quarantine Facilities) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/221-covid-19-public-health-response-security-of-managed-isolation-and-quarantine.md)
+
+Order revoked by LI 2020/241 on 06/09/2020 and ED entry closed off.
+
+2020-10-20
+
+[COVID-19 Public Health Response (Alert Levels 3 and 2) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md)
+
+Order revoked by LI 2020/231 on 30/08/2020 and ED entry closed off.
+
+2021-01-15
+
+[COVID-19 Public Health Response (Required Testing) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md)
+
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked. Order made LI 2020/230 on 27 August 2020. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2021-01-15
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md)
+
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked. Order made LI 2020/231 on 28 August 2020. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/239 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/240 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/241 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/242 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/246 on 11 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/253 on 18 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/254 on 18 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-16
+
+[COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md)
+
+Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/257 on 21 September 2020 is 21 November 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2021-01-15
+
+[COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
+
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/273 on 2 October 2020 is 2 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2021-01-15
+
+[COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/275-covid-19-public-health-response-alert-level-requirements-amendment-order-no-3.md)
+
+Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/275 on 5 October 2020 is 5 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2020-12-30
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md)
+
+See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/280 on 30 October 2020 is 30 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2021-01-16
+
+[COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 4) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/283-covid-19-public-health-response-alert-level-requirements-amendment-order-no-4.md)
+
+See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/283 on 16 November 2020 is 16 January 2021). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+2021-01-18
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md)
+
+See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/284 on 18 November 2020 is 18 January 2021). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+
+<details><summary>Amendment history</summary>
+
+- Section 16 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 16(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 ### Application of Legislation Act 2012
 
 <a id="LMS344188"></a>
 
-#### 17 Section 11 orders to be disallowable instruments
+#### 17 COVID-19 orders to be disallowable instruments
 
-A section 11 order is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives as soon as practicable.
+A COVID-19 order is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 17: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344208"></a>
 
@@ -333,7 +569,7 @@ A section 11 order is a disallowable instrument for the purposes of the [Legisla
 
 #### 18 Authorised persons
 
-(1) The Director-General may authorise a suitably qualified and trained person who is employed or engaged by the Crown or a Crown entity (if specified in [Part 1](../2004/115-crown-entities-act-2004.md#LMS117664) of Schedule 1 of the Crown Entities Act 2004), or a class of suitably qualified and trained persons who are employed or engaged by the Crown or a Crown entity (if specified in Part 1 of Schedule 1 of the Crown Entities Act 2004), to carry out any functions and powers of an enforcement officer under this Act.
+(1) The Director-General may authorise a suitably qualified and trained person who is employed or engaged by the Crown or a Crown entity (if specified in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1 of the Crown Entities Act 2004), or a class of suitably qualified and trained persons who are employed or engaged by the Crown or a Crown entity (if specified in Part 1 of Schedule 1 of the Crown Entities Act 2004), to carry out any functions and powers of an enforcement officer under this Act.
 
 (2) An authorisation under subsection (1) must—
 
@@ -368,11 +604,11 @@ Every enforcement officer (other than a constable in Police uniform) exercising 
 
 #### 20 Powers of entry
 
-(1) An enforcement officer may enter, without a warrant, any land, building, craft, vehicle, place, or thing if they have reasonable grounds to believe that a person is failing to comply with any aspect of a section 11 order.
+(1) An enforcement officer may enter, without a warrant, any land, building, craft, vehicle, place, or thing if they have reasonable grounds to believe that a person is failing to comply with any aspect of a COVID-19 order.
 
 (2) However, subsection (1) does not apply to a private dwellinghouse.
 
-(3) A constable may enter a private dwellinghouse without warrant only if they have reasonable grounds to believe that people have gathered there in contravention of a section 11 order and entry is necessary for the purpose of giving a direction under [section 21](#LMS344195).
+(3) A constable may enter a private dwellinghouse without warrant only if they have reasonable grounds to believe that people have gathered there in contravention of a COVID-19 order and entry is necessary for the purpose of giving a direction under [section 21](#LMS344195).
 
 (4) A constable exercising a power of entry under this section may use reasonable force in order to effect entry into or onto the land, building, craft, vehicle, place, or thing if, following a request, a person present refuses entry or does not allow entry within a reasonable time.
 
@@ -387,26 +623,46 @@ Every enforcement officer (other than a constable in Police uniform) exercising 
 
 (8) If a marae is entered under subsection (1), the person exercising the power must also send a copy of the report referred to in subsection (5) or (6) (as the case may be) to the committee of the relevant marae.
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 20(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344195"></a>
 
 #### 21 Power to give directions
 
-An enforcement officer who has reasonable grounds to believe that a person is contravening or likely to contravene a section 11 order may—
+An enforcement officer who has reasonable grounds to believe that a person is contravening or likely to contravene a COVID-19 order may—
 
 - (a) direct that person to stop any activity that is contravening or likely to contravene the order:
 - (b) direct that person to take any action to prevent or limit the extent of the person’s non-compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344196"></a>
 
 #### 22 Power to close roads and public places and stop vehicles
 
-(1) Subsection (2) applies if a section 11 order provides for the total or partial prohibition or restriction of public access, with or without vehicles, to any road or public place within an area specified in the order for the purpose of this section.
+(1) Subsection (2) applies if a COVID-19 order provides for the total or partial prohibition or restriction of public access, with or without vehicles, to any road or public place within an area specified in the order for the purpose of this section.
 
 (2) For the purpose of enforcing those measures contained in the order, a constable or an enforcement officer acting under the authority of the constable may totally or partially prohibit or restrict public access, with or without vehicles, to any road or public place in that area.
 
-(3) For the purpose of a section 11 order that provides for restriction of movement, a constable may stop a vehicle.
+(3) For the purpose of a COVID-19 order that provides for restriction of movement, a constable may stop a vehicle.
 
 (4) [Sections 128](../2012/24-search-and-surveillance-act-2012.md#DLM4355802) and [129](../2012/24-search-and-surveillance-act-2012.md#DLM2136830) of the Search and Surveillance Act 2012 (duty to remain stopped and to provide information), with any necessary modifications, apply to the powers conferred by subsection (3) and apply in addition to the requirement to provide evidence of identity in [section 19](#LMS344192).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 22(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344197"></a>
 
@@ -418,7 +674,7 @@ For the purpose of exercising powers under this subpart, an enforcement officer 
 
 #### 24 Power to direct business or undertaking to close
 
-(1) An enforcement officer who has reasonable grounds to believe that a business or undertaking, or part of a business or undertaking, is operating in contravention of a section 11 order or contrary to any conditions imposed on its operation by a section 11 order may direct any person who appears to be in charge of the business or undertaking, or that part, to close and cease operation until a later time stated in the direction that does not exceed 24 hours after it is given.
+(1) An enforcement officer who has reasonable grounds to believe that a business or undertaking, or part of a business or undertaking, is operating in contravention of a COVID-19 order or contrary to any conditions imposed on its operation by a COVID-19 order may direct any person who appears to be in charge of the business or undertaking, or that part, to close and cease operation until a later time stated in the direction that does not exceed 24 hours after it is given.
 
 (2) As soon as a direction is given, the owner or manager or person to whom it is given may appeal to the District Court for the revocation of the direction.
 
@@ -428,6 +684,12 @@ For the purpose of exercising powers under this subpart, an enforcement officer 
 - (b) may refuse to revoke the direction.
 
 (4) The filing of an appeal does not suspend, interfere with, or affect the application of the direction concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344671"></a>
 
@@ -441,19 +703,26 @@ A direction under this subpart may be given verbally or in writing.
 
 #### 26 Offences relating to compliance with orders
 
-(1) A person commits an offence if the person intentionally fails to comply with a section 11 order.
+(1) A person commits an offence if the person intentionally fails to comply with a COVID-19 order.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to—
 
 - (a) imprisonment for a term not exceeding 6 months; or
 - (b) a fine not exceeding $4,000.
 
-(3) A person commits an infringement offence if the person does anything specified as an infringement offence in a section 11 order.
+(3) A person commits an infringement offence if the person does anything specified as an infringement offence in a COVID-19 order.
 
 (4) A person who commits an infringement offence is liable to—
 
 - (a) an infringement fee of $300; or
 - (b) a fine imposed by a court not exceeding $1,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 26(3): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344201"></a>
 
@@ -516,6 +785,172 @@ A reminder notice must be in the form prescribed by regulations made under [sect
 
 All infringement fees paid in respect of infringement offences must be paid into a Crown Bank Account.
 
+<a id="LMS390412"></a>
+
+### Subpart 3A Cost recovery
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3A: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390402"></a>
+
+#### 32A Purpose of subpart
+
+The purpose of this subpart is to enable the New Zealand Government to recover MIQF costs.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390403"></a>
+
+#### 32B MIQF costs subject to recovery
+
+The relevant Minister may recommend the making of regulations under [section 33A](#LMS390448) prescribing charges only if satisfied that the charges concerned relate to MIQF costs (including direct and indirect costs).
+
+<details><summary>Amendment history</summary>
+
+- Section 32B: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390404"></a>
+
+#### 32C Criteria for cost recovery
+
+The relevant Minister may recommend that regulations be made under [section 33A](#LMS390448) only if the Minister is satisfied of the following matters:
+
+- (a) the prescribed charges recover from any class of persons no more than an estimate of the actual and reasonable MIQF costs incurred in relation to that class (including both direct and indirect costs); and
+- (b) there is appropriate provision to grant relief from the payment of the prescribed charges in circumstances where payment of the charges would cause undue financial hardship; and
+- (c) the prescribed charges do not limit or are justified limits on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791).
+
+<details><summary>Amendment history</summary>
+
+- Section 32C: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390405"></a>
+
+#### 32D Methods of cost recovery
+
+(1) The methods by which MIQF costs may be recovered are as follows:
+
+- (a) fixed charges, or a method of calculating or ascertaining the charges:
+- (b) charges based on a scale or formula or at a rate determined on a unit basis:
+- (c) charges based on costs incurred from third parties:
+- (d) charges of estimated actual and reasonable costs to be spent on or in connection with the use of an MIQF.
+
+(2) Without limiting the way in which a charge may be set, a charge may be set at a level or in a way that—
+
+- (a) is determined by calculations that involve an averaging of costs:
+- (b) takes account of costs or potential costs that are not directly incurred in relation to the use of an MIQF by the person paying the charge, but which are costs or potential costs arising indirectly in relation to the use of an MIQF by 1 or more classes of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 32D: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390407"></a>
+
+#### 32E Persons in respect of whom prescribed charges payable
+
+(1) A prescribed charge is payable by or on behalf of a person, in accordance with regulations made under [section 33A](#LMS390448), if—
+
+- (a) the person—
+  - (i) has arrived in New Zealand from a place outside New Zealand and is required by or under a COVID-19 order to stay at an MIQF; and
+  - (ii) is a member of any prescribed class of persons; and
+  - (iii) is not an exempt person; or
+- (b) the person—
+  - (i) has elected to enter an MIQF for isolation or quarantine; and
+  - (ii) is not an exempt person.
+
+(2) An **exempt person** is a person who—
+
+- (a) is, for the time being, accorded privileges and immunities under—
+  - (i) the Vienna Convention on Diplomatic Relations in accordance with the [Diplomatic Privileges and Immunities Act 1968](../1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495); or
+  - (ii) the Vienna Convention on Consular Relations in accordance with the [Consular Privileges and Immunities Act 1971](../1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288); or
+- (b) is officially recognised as accompanying family of a person described in paragraph (a); or
+- (c) is an official of a government entity travelling to New Zealand to conduct business with—
+  - (i) New Zealand Ministers of the Crown; or
+  - (ii) a ministry or department of the New Zealand Government; or
+- (d) is a holder of a diplomatic or other official passport entering or transiting through New Zealand—
+  - (i) en route to, or returning from, a diplomatic posting in a country other than New Zealand; or
+  - (ii) for the purpose of assisting with the operations of the embassy or consulate (in New Zealand or elsewhere) of the country for which the person holds a passport on which the person is travelling; or
+- (e) is an official of a government entity entering or transiting through New Zealand en route to, or returning from, a third country—
+  - (i) where the purpose of the visit to the third country was or is to conduct official government-to-government business; and
+  - (ii) the person is able to provide evidence to verify that purpose; or
+- (f) is, or is a member of a class of persons that is, exempted by or under regulations made under [section 33A](#LMS390448) from paying the prescribed charges.
+
+<details><summary>Amendment history</summary>
+
+- Section 32E: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390408"></a>
+
+#### 32F Exemptions, waivers, and refunds
+
+(1) Regulations made under [section 33A](#LMS390448) may provide for exemptions from, or waivers or refunds of, the whole or part of any prescribed charge in any class or classes of cases.
+
+(2) Regulations made under [section 33A](#LMS390448) may authorise the relevant Minister or the chief executive of MBIE to exempt, waive, or refund the whole or part of any prescribed charge, or defer the time for payment, in any particular case or any class or classes of cases (and may or may not prescribe criteria to be applied by the relevant Minister or the chief executive in doing so).
+
+<details><summary>Amendment history</summary>
+
+- Section 32F: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390409"></a>
+
+#### 32G Payment of charge
+
+(1) A prescribed charge is payable by a person—
+
+- (a) in the manner prescribed (for example, by instalments); and
+- (b) at the time prescribed.
+
+(2) Regulations made under [section 33A](#LMS390448) may authorise the chief executive of MBIE to specify in relation to 1 or more classes of persons, or all persons, the manner and time of payment of any prescribed charge.
+
+(3) All prescribed charges received by or on behalf of the New Zealand Government must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 32G: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390410"></a>
+
+#### 32H Express authorisation for purpose of section 65K of Public Finance Act 1989
+
+To the extent that this subpart and any regulations made under [section 33A](#LMS390448) enable the relevant Minister or the chief executive of MBIE on behalf of the Crown to lend money (as that term is defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989) to a person or organisation, this subpart is an express authorisation for the purpose of [section 65K](../1989/44-public-finance-act-1989.md#DLM162926) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 32H: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
+<a id="LMS390411"></a>
+
+#### 32I Prescribed charges to constitute debt due to Crown
+
+A prescribed charge or part of a charge that is not paid by the due date is recoverable in a court of competent jurisdiction as a debt to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 32I: inserted, on 6 August 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344211"></a>
 
 ### Subpart 4 Miscellaneous provisions
@@ -528,6 +963,37 @@ The Governor-General may, by Order in Council, make regulations—
 
 - (a) prescribing the form of infringement notices and reminder notices, and the information to be included in the notices:
 - (b) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+<a id="LMS390448"></a>
+
+#### 33A Regulations relating to cost recovery
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister made after consultation with the Minister of Health,—
+
+- (a) make regulations prescribing charges for MIQF costs in accordance with the provisions of [subpart 3A](#LMS390412):
+- (b) make regulations for the purposes of [section 32E](#LMS390407):
+- (c) make regulations for the purposes of [section 32F](#LMS390408):
+- (d) make regulations for the purposes of [section 32G](#LMS390409):
+- (e) make regulations prescribing how the charges may be collected:
+- (f) make regulations providing for the payment of increased or additional charges in the event of late payment or non-payment:
+- (g) make regulations providing for any other matters necessary or desirable for the efficient recovery of MIQF costs.
+
+(2) The charges may be prescribed using any 1 or more of the methods specified in [section 32D](#LMS390405), or any combination of those methods.
+
+(3) Different charges, or different rates or types of charges, may be prescribed in respect of—
+
+- (a) different classes of persons:
+- (b) persons in different circumstances:
+- (c) different types of MIQFs:
+- (d) different locations of MIQFs.
+
+(4) Any regulations made under this section may not be held invalid just because they confer a discretion on, or allow any matter to be determined by, any person whether or not there are prescribed criteria.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A: inserted, on 6 August 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344210"></a>
 
@@ -613,7 +1079,7 @@ This Part amends the [Oranga Tamariki Act 1989](../1989/24-children-young-person
 
 #### 41 Section 272 amended (Jurisdiction of Youth Court and children’s liability to be prosecuted for criminal offences)
 
-(1) After section 272(3)(ba), insert:
+(1) After [section 272(3)(ba)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418), insert:
 
 > - (bb) an infringement offence against the COVID-19 Public Health Response Act 2020; or
 
@@ -633,21 +1099,36 @@ This Part amends the [Oranga Tamariki Act 1989](../1989/24-children-young-person
 
 #### 1 Orders made under section 70 of Health Act 1956
 
-(1) Every order made under [section 70](../1956/65-health-act-1956.md#DLM307083) of the Health Act 1956 that is listed in Schedule 2 and every amendment or extension of the order—
+(1) Every order made under [section 70](../1956/65-health-act-1956.md#DLM307083) of the Health Act 1956 that is listed in [Schedule 2](#LMS344230) and every amendment or extension of the order—
 
 - (a) continues in force as if made under this Act for the purposes of amending, extending, revoking, or enforcing it; and
-- (b) may be amended, extended, or revoked by a section 11 order made by the Minister; and
-- (c) may be enforced as if it were a section 11 order.
+- (b) may be amended, extended, or revoked by a COVID-19 order made by the Minister; and
+- (c) may be enforced as if it were a COVID-19 order.
 
 (2) To avoid doubt, nothing in this Act prevents the filing, hearing, or determination of any legal proceedings in respect of the making or terms of any order listed in [Schedule 2](#LMS344230).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(1)(b): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Schedule 1 clause 1(1)(c): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
+
 <a id="LMS344224"></a>
 
-#### 2 Section 11 order may be prepared before enactment or commencement of this Act
+#### 2 COVID-19 order may be prepared before enactment or commencement of this Act
 
-(1) Any action taken before the enactment or commencement of this Act by or on behalf of the Minister or Director-General or the Government in relation to a section 11 order must be treated as having been taken by the relevant person under and for the purposes of this Act (as if this Act was already enacted and in force).
+(1) Any action taken before the enactment or commencement of this Act by or on behalf of the Minister or Director-General or the Government in relation to a COVID-19 order must be treated as having been taken by the relevant person under and for the purposes of this Act (as if this Act was already enacted and in force).
 
-(2) However, [section 14(2)](#LMS344182) does not apply to the first section 11 order made under this Act.
+(2) However, [section 14(2)](#LMS344182) does not apply to the first COVID-19 order made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Schedule 1 clause 2(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Schedule 1 clause 2(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+
+</details>
 
 <a id="LMS344225"></a>
 
@@ -685,7 +1166,7 @@ Nothing in this Act affects any proceedings commenced before the commencement of
 
 ### 1 Infringement notice
 
-*Section 30*, COVID-19 Public Health Response Act 2020
+[Section 30](#LMS344205), COVID-19 Public Health Response Act 2020
 
 Infringement notice No:
 
@@ -799,7 +1280,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ### 2 Reminder notice
 
-*Section 31*, COVID-19 Public Health Response Act 2020
+[Section 31](#LMS344206), COVID-19 Public Health Response Act 2020
 
 Reminder notice No:
 
@@ -916,12 +1397,20 @@ If there is anything in these notes you do not understand, you should consult a 
 
 - (13) Further details of your rights and obligations are set out in [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
-**Legislative history**
+**Reprints notes**
 
-2020-05-12 Introduction (Bill 246–1), first reading, second reading, committee of the whole House
+### 1 General
 
-2020-05-13 Third reading
+This is a reprint of the COVID-19 Public Health Response Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-05-13 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Health.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) (2020 No 57)
