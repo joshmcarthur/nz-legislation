@@ -9,7 +9,7 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2020
 
@@ -2061,9 +2061,9 @@ Replace the definition of **department** with:
 
 #### 128 Section 201 amended (Privacy officers)
 
-In [section 201](31-privacy-act-2020.md#LMS23683), insert as subsection (2):
+After [section 201(2)](31-privacy-act-2020.md#LMS23683), insert:
 
-> (2) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+> (3) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
 
 <a id="LMS375531"></a>
 
@@ -2565,15 +2565,15 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (2) The Commissioner,—
 
-- (a) if directed to do so by the Prime Minister, must perform functions or exercise powers under [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [7 to 11](#LMS172683) in relation to an agency:
-- (b) if requested by the head of an agency, may, and, if requested by the Minister responsible for an agency, must, perform functions or exercise powers under [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [7 to 11](#LMS172683) in relation to an agency:
+- (a) if directed to do so by the Prime Minister, must perform functions or exercise powers under [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314) in relation to an agency:
+- (b) if requested by the head of an agency, may, and, if requested by the Minister responsible for an agency, must, perform functions or exercise powers under [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314) in relation to an agency:
 - (c) if requested by the head of an agency, or of any organisation listed in [Schedule 1](../1986/124-state-owned-enterprises-act-1986.md#DLM98444) of the State-Owned Enterprises Act 1986, may provide assistance for the setting or application of conditions of employment of its employees.
 
 (3) A direction by the Prime Minister must be in writing and must specify which functions or powers are to be performed or exercised by the Commissioner.
 
-(4) When performing a function or exercising a power in relation to an agency under [section 44(b)](#LMS356898) (relating to promoting integrity, accountability, and transparency), or [section 17](#LMS356879) or [18](#LMS223614) (relating to integrity and conduct), the Commissioner may also perform functions or exercise powers under [clauses 1 to 4](#LMS356979) and [7 to 11](#LMS172683).
+(4) When performing a function or exercising a power in relation to an agency under [section 44(b)](#LMS356898) (relating to promoting integrity, accountability, and transparency), or [section 17](#LMS356879) or [18](#LMS223614) (relating to integrity and conduct), the Commissioner may also perform functions or exercise powers under [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314).
 
-(5) In this clause, [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [7 to 11](#LMS172683) apply as if the relevant agency were a department, with any necessary modifications.
+(5) In this clause, [section 44](#LMS356898) and [clauses 1 to 4](#LMS356979) and [8 to 11](#LMS170314) apply as if the relevant agency were a department, with any necessary modifications.
 
 (6) This clause does not—
 
@@ -2705,7 +2705,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 (1) This clause applies to an inquiry or an investigation for which a certificate has been issued under [clause 8(1)(b)](#LMS170314).
 
-(2) Information privacy principles 6 and 7 do not apply to personal information contained in evidence given or submissions made to an inquiry or investigation conducted under [clause 7](#LMS172683), until the Commissioner publishes a final report or otherwise concludes the inquiry or investigation.
+(2) Information privacy principles 6 and 7 do not apply to personal information contained in evidence given or submissions made to an inquiry or investigation conducted under [clause 2](#LMS359129), until the Commissioner publishes a final report or otherwise concludes the inquiry or investigation.
 
 (3) In subclause (2), **information privacy principle** and **personal information** have the meanings given to them in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
 
@@ -2715,7 +2715,7 @@ The Commissioner has all the powers that are reasonably necessary or desirable t
 
 #### 11 Immunities and privileges of participants in inquiry or investigation
 
-(1) Witnesses and other persons (other than counsel) participating in an inquiry or investigation under [clause 7](#LMS172683) have the same immunities and privileges as if they were appearing in civil proceedings, and [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006 applies to the inquiry or investigation, to the extent that it is relevant, as if the inquiry or investigation were a civil proceeding.
+(1) Witnesses and other persons (other than counsel) participating in an inquiry or investigation under [clause 2](#LMS359129) have the same immunities and privileges as if they were appearing in civil proceedings, and [subpart 8](../2006/69-evidence-act-2006.md#DLM393646) of Part 2 of the Evidence Act 2006 applies to the inquiry or investigation, to the extent that it is relevant, as if the inquiry or investigation were a civil proceeding.
 
 (2) The Commissioner may make any order or direction that a Judge may make under [section 52](../2006/69-evidence-act-2006.md#DLM393656), [53](../2006/69-evidence-act-2006.md#DLM393658), [69](../2006/69-evidence-act-2006.md#DLM393690), or [70](../2006/69-evidence-act-2006.md#DLM393692) of that Act with the same effect as if it were an order or a direction of a Judge.
 
@@ -4557,7 +4557,7 @@ In [section 166(1)(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM
 
 Replace [section 166(1)(c)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888432) with:
 
-> - (b) a public service employee as defined in section 65 of the Public Service Act 2020:
+> - (c) a public service employee as defined in section 65 of the Public Service Act 2020:
 
 <a id="LMS359240"></a>
 
@@ -5454,7 +5454,7 @@ In the heading to [section 7A](../1989/24-children-young-persons-and-their-famil
 
 In [section 7A(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
 
-In [section 7A(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “section 41(2)” with “clause 2(3)”.
+In [section 7A(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “section 41(2) of that Act” with “clause 2(3) of that schedule”.
 
 In the heading to [section 7B](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220901), replace “**section 41 of State Sector Act 1988**” with “**clauses 2 and 3 of Schedule 6 of Public Service Act 2020**”.
 
@@ -5856,7 +5856,7 @@ In [section 29(1)](../1991/69-resource-management-act-1991.md#DLM232556), replac
 
 In [section 29(2)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
 
-In [section 29(2)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 28” with “clause 5 of Schedule 6”.
+In [section 29(2)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 28 of that Act” with “clause 5 of that schedule”.
 
 In [section 29(3)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 29 or section 42 of the State Sector Act 1988” with “clause 4 or 6 of Schedule 6 of the Public Service Act 2020”.
 
