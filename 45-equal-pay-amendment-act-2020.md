@@ -9,7 +9,7 @@ assent: "2020-08-06"
 
 # Equal Pay Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/45-equal-pay-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/45/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/45-equal-pay-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/45/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 6 August 2020
 
@@ -34,6 +34,10 @@ This Act comes into force 3 months after the date on which it receives the Royal
 #### 3 Principal Act
 
 This Act amends the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) (the **principal Act**).
+
+2020-11-06
+
+[Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769)
 
 <a id="LMS86557"></a>
 
@@ -616,7 +620,7 @@ After [section 13](../1972/118-equal-pay-act-1972.md#DLM408080), insert:
 > - (c) be given in writing and expressed in plain language; and
 > - (d) be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable.
 >
-> (4) Despite subsection (3)(c), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
+> (4) Despite subsection (3)(d), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
 >
 > (5) A notice extending the time limit must not extend the time limit by more than 25 working days, and must—
 >
@@ -1496,7 +1500,13 @@ Insert the Schedules 1 and 2 set out in [Schedule 1](#LMS86580) of this Act as t
 
 #### 26 Related amendments to Employment Relations Act 2000
 
-[Sections 27 to 33](../2000/24-employment-relations-act-2000.md#DLM58654) amend the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+[Sections 27](#LMS86560) and [28](#LMS86562) amend the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+2020-11-06
+
+[Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+
+Sections 27 & 28
 
 <a id="LMS86560"></a>
 
@@ -1531,7 +1541,13 @@ Replace [section 100C](../2000/24-employment-relations-act-2000.md#DLM60309) wit
 
 #### 29 Related amendments to Public Service Act 2020
 
-[Sections 30 to 32](40-public-service-act-2020.md#LMS356890) amend the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157).
+[Sections 30 to 32](#LMS378244) amend the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157).
+
+2020-11-06
+
+[Public Service Act 2020](40-public-service-act-2020.md#LMS106157)
+
+Sections 30 to 32
 
 <a id="LMS378244"></a>
 
@@ -1613,6 +1629,10 @@ In [section 77](40-public-service-act-2020.md#LMS219489), replace “81 to 83”
 
 Amend the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) as set out in [Schedule 2](#LMS86588).
 
+2020-11-06
+
+[Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+
 ### Repeal
 
 <a id="LMS86565"></a>
@@ -1620,6 +1640,10 @@ Amend the [Employment Relations Act 2000](../2000/24-employment-relations-act-20
 #### 34 Repeal of Government Service Equal Pay Act 1960
 
 The [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md) (1960 No 117) is repealed.
+
+2020-11-06
+
+[Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md)
 
 <a id="LMS86580"></a>
 
