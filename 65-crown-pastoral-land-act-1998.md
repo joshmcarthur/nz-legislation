@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 23 June 1998
 
@@ -949,7 +949,7 @@ An expert determiner is not liable for any act done or omitted to be done by the
 
 #### 23M Delegation of Valuer-General's functions, duties, and powers
 
-The Valuer-General may, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, delegate to employees of the department, in the same manner and to the same extent as if the Valuer-General were its chief executive,—
+The Valuer-General may, in accordance with [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, delegate to employees of the department, in the same manner and to the same extent as if the Valuer-General were its chief executive,—
 
 - (a) any function, duty, or power conferred on the Valuer-General by this Act (other than the power to make rules under [section 23O](#DLM4592579)) or any other enactment:
 - (b) any function, duty, or power delegated to the Valuer-General by any Minister of the Crown (other than a power that is subject to a delegation that provides that the power may not be delegated).
@@ -957,6 +957,7 @@ The Valuer-General may, in accordance with [section 41](https://github.com/joshm
 <details><summary>Amendment history</summary>
 
 - Section 23M: inserted, on 6 July 2012, by [section 6](../2012/36-crown-pastoral-land-rent-for-pastoral-leases-amendment-act-2012.md#DLM3404640) of the Crown Pastoral Land (Rent for Pastoral Leases) Amendment Act 2012 (2012 No 36).
+- Section 23M: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2417,6 +2418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
