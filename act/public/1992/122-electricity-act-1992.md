@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 17 December 1992
 
@@ -1152,11 +1152,14 @@ The owner or occupier of the land may set reasonable conditions relating to the 
 
 (4) If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
+(5) In subsection (3), a reference to a district plan includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
+
 2001 No 103 [s 119](../2001/103-telecommunications-act-2001.md#DLM127423)
 
 <details><summary>Amendment history</summary>
 
 - Section 24A: inserted, on 6 August 2010, by [section 15](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924925) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 24A(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -1517,7 +1520,7 @@ if that official standard or, as the case may be, that part of that official sta
 
 (7) Subsection (8) applies if, pursuant to [section 5A(3) and (4)](#DLM5834220), the Secretary may exercise the power conferred by this section in relation to a matter specified in a *Gazette* notice under section 5A(2).
 
-(8) Despite [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Secretary must not delegate to any person the power conferred by this section.
+(8) Despite [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, the Secretary must not delegate to any person the power conferred by this section.
 
 1968 No 125 s 24D; 1983 No 123 s 6
 
@@ -1527,6 +1530,7 @@ if that official standard or, as the case may be, that part of that official sta
 - Section 40(6): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 40(7): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 40(8): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 40(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4860,11 +4864,17 @@ The functions of the Board are—
 
 #### 151 Registrar
 
-(1) There shall be a Registrar of the Board, who shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by the Secretary.
+(1) There shall be a Registrar of the Board, who shall be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by the Secretary.
 
 (2) The office of Registrar may be held concurrently with any other office.
 
 1959 No 46 s 8; 1979 No 139 s 12
+
+<details><summary>Amendment history</summary>
+
+- Section 151(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM283302"></a>
 
@@ -7157,10 +7167,11 @@ Except as expressly provided in this Act, the Board may regulate its procedure i
 
 #### 14 Application of certain Acts to members
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as a member of the Board or any committee appointed by the Board.
+No person shall be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as a member of the Board or any committee appointed by the Board.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 14: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 clause 14: amended, on 1 April 2010, by [section 28(f)](../2006/70-electricity-amendment-act-2006.md#DLM396276) of the Electricity Amendment Act 2006 (2006 No 70).
 
 </details>
@@ -8167,6 +8178,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [section 53](../2019/56-statutes-amendment-act-2019.md#LMS58960)
 
