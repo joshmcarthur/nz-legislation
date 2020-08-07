@@ -9,9 +9,19 @@ assent: "1908-08-04"
 
 # Civil Service Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/23-civil-service-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/23-civil-service-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/23-civil-service-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/23-civil-service-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/23-civil-service-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/23-civil-service-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/23/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 4 August 1908
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Civil Service Act 1908: repealed, on 7 August 2020, by [section 132(2)](../2020/40-public-service-act-2020.md#LMS176958) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, and by the authority of the same, as follows:—
 
@@ -21,20 +31,20 @@ BE IT ENACTED by the General Assembly of New Zealand in Parliament assembled, an
 
 (1) The Short Title of this Act is The Civil Service Act 1908.
 
-(2) This Act is a consolidation of the enactments mentioned in Schedule [1](#DLM138664) hereto, and with respect to those enactments the following provisions shall apply:—
+(2) This Act is a consolidation of the enactments mentioned in [Schedule 1](#DLM138664) hereto, and with respect to those enactments the following provisions shall apply:—
 
 - (a) All Orders in Council, orders, regulations, warrants, instruments, and generally all acts of authority which originated under any of the said enactments, and are subsisting or in force on the coming into operation of this Act, shall enure for the purposes of this Act as fully and effectually as if they had originated under the corresponding provisions of this Act, and accordingly shall, where necessary, be deemed to have so originated.
 - (b) All matters and proceedings commenced under any such enactment, and pending or in progress on the coming into operation of this Act, may be continued, completed, and enforced under this Act.
 
 (3) This Act is divided into Parts, as follows:—
 
-PART [1](#DLM138601)—Appointments. (Sections [4 to 11](#DLM138603))
+[PART 1](#DLM138601)—Appointments. ([Sections 4 to 11](#DLM138603))
 
-PART [2](#DLM138622)—Discipline. (Sections [12 to 21](#DLM138624))
+[PART 2](#DLM138622)—Discipline. ([Sections 12 to 21](#DLM138624))
 
-PART [3](#DLM138644)—Officers' Guarantee. (Sections [22 to 27](#DLM138646))
+[PART 3](#DLM138644)—Officers' Guarantee. ([Sections 22 to 27](#DLM138646))
 
-PART [4](#DLM138658)—Miscellaneous and Saving Provisions. (Sections [28 to 31](#DLM138659))
+[PART 4](#DLM138658)—Miscellaneous and Saving Provisions. ([Sections 28 to 31](#DLM138659))
 
 <a id="DLM138297"></a>
 
@@ -56,7 +66,7 @@ PART [4](#DLM138658)—Miscellaneous and Saving Provisions. (Sections [28 to 31]
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -139,7 +149,7 @@ PART [4](#DLM138658)—Miscellaneous and Saving Provisions. (Sections [28 to 31]
 <details><summary>Amendment history</summary>
 
 - Part 1, comprising sections 4 to 11, was repealed, as from 1 April 1913, by section 2 Public Service Act 1912 (1912 No 23).
-- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to section [18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
+- The words “District Court” were substituted, as from 1 April 1980, for the words “Magistrates Court” pursuant to section [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) District Courts Amendment Act 1979 (1979 No 125).
 
 </details>
 
@@ -412,7 +422,7 @@ PART [4](#DLM138658)—Miscellaneous and Saving Provisions. (Sections [28 to 31]
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -537,7 +547,7 @@ Except as provided by this Act, nothing herein shall apply to—
 
 <details><summary>Amendment history</summary>
 
-- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to section [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
+- The words “High Court” were substituted, as from 1 April 1980, for the words the “Supreme Court” pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) Judicature Amendment Act 1979 (1979 No 124).
 
 </details>
 
@@ -579,19 +589,19 @@ Every officer hereafter appointed to the Civil Service shall, on his appointment
 
 And every such policy shall be effected with the Government Insurance Commissioner appointed under The Government Insurance anal Annuities Act 1874 *\[Repealed\]*, and on such terms and conditions, precedent or otherwise, as may from time to time be made by regulations under this Act.
 
-Nothing in this section contained shall prevent any such officer as aforesaid from paying such additional premiums as may be necessary to make the amount assured under subsection [one](#DLM138686) of this section payable at death whenever it may happen.
+Nothing in this section contained shall prevent any such officer as aforesaid from paying such additional premiums as may be necessary to make the amount assured under subsection one of this section payable at death whenever it may happen.
 
 <a id="DLM138687"></a>
 
 #### 9 Officers appointed under Act of 1886 to come under this Act
 
-Every officer who, before the commencement of this Act, has been appointed to the Civil Service under the said Act may, at his option, and within such period and subject to such conditions as shall be determined by regulations, be brought under the provisions of the last-preceding section, and shall then be entitled to the benefit and advantage thereof accordingly, and the amount standing to his credit under the said Act shall be paid by the Public Trustee to the Government Insurance Commissioner, who shall apply the same for or towards an increase of the annuity provided by the policy effected on his life under section [eight](#DLM138686). In any such case the provisions of sections eleven and twelve of the said Act shall cease to be applicable to any such officer.
+Every officer who, before the commencement of this Act, has been appointed to the Civil Service under the said Act may, at his option, and within such period and subject to such conditions as shall be determined by regulations, be brought under the provisions of the last-preceding section, and shall then be entitled to the benefit and advantage thereof accordingly, and the amount standing to his credit under the said Act shall be paid by the Public Trustee to the Government Insurance Commissioner, who shall apply the same for or towards an increase of the annuity provided by the policy effected on his life under [section eight](#DLM138686). In any such case the provisions of sections eleven and twelve of the said Act shall cease to be applicable to any such officer.
 
 <a id="DLM138688"></a>
 
 #### 10 Certain officers may either have deductions accumulated in Public Trust Office or applied towards payment of premiums
 
-(1) With respect to officers who have been appointed as last aforesaid, and who may not elect to avail themselves of the provisions of section [eight](#DLM138686) of this Act; and
+(1) With respect to officers who have been appointed as last aforesaid, and who may not elect to avail themselves of the provisions of [section eight](#DLM138686) of this Act; and
 
 (2) With respect to officers who may hereafter be appointed to the Civil Service, and have attained a certain age, to be determined by the Governor in Council, which would render it inexpedient or impossible that they should effect policies providing for the combined insurance and annuity benefits as aforesaid:
 
@@ -607,7 +617,7 @@ Nothing in this Act contained shall be construed to annul, limit, or repeal the 
 
 #### 12 Monthly deduction from salary for securing the benefits
 
-From the salary of every officer who shall effect a policy in accordance with the provisions of section [eight](#DLM138686) there shall be deducted a sum of money according to the rate of his salary, as set forth in the Schedule appended to this Act; and every such deduction shall be paid into the Government Insurance Account and treated as the premium for such policy.
+From the salary of every officer who shall effect a policy in accordance with the provisions of [section eight](#DLM138686) there shall be deducted a sum of money according to the rate of his salary, as set forth in the Schedule appended to this Act; and every such deduction shall be paid into the Government Insurance Account and treated as the premium for such policy.
 
 <a id="DLM138691"></a>
 
@@ -631,8 +641,8 @@ When, after the commencement of this Act, the services of any officer are dispen
 
 (2) If the officer has been appointed to the Civil Service under the said Act, and
 
-- (a) Has elected, in terms of section [ten](#DLM138688) of this Act, to have the deductions made as required by section eleven of the said Act, he shall, subject to the provisions of the said Act, be entitled to be repaid the amount standing to his credit under the said Act:
-- (b) Has effected a policy on his life in terms of sections [eight](#DLM138686), [nine](#DLM138687), or [ten](#DLM138688) of this Act, he shall, subject to regulations respecting surrender values, be entitled to be paid the surrender value of his policy effected under this Act, unless he shall elect to continue paying the premiums thereon.
+- (a) Has elected, in terms of [section ten](#DLM138688) of this Act, to have the deductions made as required by section eleven of the said Act, he shall, subject to the provisions of the said Act, be entitled to be repaid the amount standing to his credit under the said Act:
+- (b) Has effected a policy on his life in terms of [sections eight](#DLM138686), [nine](#DLM138687), or [ten](#DLM138688) of this Act, he shall, subject to regulations respecting surrender values, be entitled to be paid the surrender value of his policy effected under this Act, unless he shall elect to continue paying the premiums thereon.
 
 <a id="DLM138694"></a>
 
@@ -644,7 +654,7 @@ If any officer appointed under the said Act shall through no fault of his own be
 
 #### 17 Power of dismissal not affected
 
-Nothing in section [fifteen](#DLM138693) shall be deemed to prevent the dismissal of any officer appointed under the said Act for misconduct, or on the commission of a crime which would justify such dismissal; but notwithstanding his dismissal every such officer shall on retirement be entitled to be paid the surrender value of his policy effected under this Act.
+Nothing in [section fifteen](#DLM138693) shall be deemed to prevent the dismissal of any officer appointed under the said Act for misconduct, or on the commission of a crime which would justify such dismissal; but notwithstanding his dismissal every such officer shall on retirement be entitled to be paid the surrender value of his policy effected under this Act.
 
 <a id="DLM138696"></a>
 
@@ -713,7 +723,7 @@ The Governor from time to time, by Order in Council, may bring under this Act, u
 
 <details><summary>Amendment history</summary>
 
-- The decimal currency references were substituted for the previous sterling currency references, as from 10 July 1967, pursuant to section [7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
+- The decimal currency references were substituted for the previous sterling currency references, as from 10 July 1967, pursuant to [section 7(1)](../1964/27-decimal-currency-act-1964.md#DLM351265) Decimal Currency Act 1964 (1964 No 27).
 
 </details>
 
@@ -880,3 +890,17 @@ No person who ceased to be in the Civil Service before the coming into operation
 #### 8 Provincial officers transferred to Civil Service on Abolition of Provinces Act 1875 coming into operation, not entitled
 
 No person who was a provincial officer on the coming into operation of The Abolition of Provinces Act 1875, and transferred to the Civil Service on the coming into operation of the Act last mentioned, shall be entitled to any retiring allowance under The Civil Service Act 1866, or any Acts repealed by such Act.
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Civil Service Act 1908 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 132(2)](../2020/40-public-service-act-2020.md#LMS176958)
