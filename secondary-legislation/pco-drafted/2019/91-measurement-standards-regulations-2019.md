@@ -10,7 +10,9 @@ gazetted: "2019-05-16"
 
 # Measurement Standards Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/91/en/2019-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [section 5](../../../act/public/1992/52-measurement-standards-act-1992.md#DLM266243) of the [Measurement Standards Act 1992](../../../act/public/1992/52-measurement-standards-act-1992.md#DLM266222) on the advice and with the consent of the Executive Council.
 
@@ -46,7 +54,7 @@ In these regulations, unless the context otherwise requires,—
 
 **government agency** means any of the following:
 
-- (a) a department under [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) a department under [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (b) a statutory entity that is a Crown entity under [section 7(1)(a)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
 - (c) a Crown Research Institute established under [section 11](../../../act/public/1992/47-crown-research-institutes-act-1992.md#DLM265167) of the Crown Research Institutes Act 1992
 
@@ -57,6 +65,12 @@ In these regulations, unless the context otherwise requires,—
 **participating institute** means a national metrology institute or other organisation recognised as a participating institute under the CIPM MRA
 
 **Table** means a table in [Schedule 2](#LMS169053).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **government agency** paragraph (a): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS169049"></a>
 
@@ -237,30 +251,24 @@ There are no transitional, savings, or related provisions relating to these regu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS169054"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Measurement Standards Act 1992](../../../act/public/1992/52-measurement-standards-act-1992.md#DLM266222) and replace the [National Standards Regulations 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1976/239-national-standards-regulations-1976.md) (the **revoked regulations**).
-
-The regulations prescribe the units of measurement to be used in New Zealand for each of the physical quantities listed in *Tables 2 and 3 of [Schedule 2](#LMS169053)* and the standards of measurements to be used for those units of measurements.
-
-Like the revoked regulations, these regulations provide for the use in New Zealand of the International System of Units (known as SI) that is recognised through the international Convention of the Metre 1875.
-
-However, the revoked regulations needed to be replaced because in November 2018 the parties to the convention (including New Zealand) agreed to major changes in the way that the basic units of measurement will be defined. Rather than relying on physical artefacts (such as the kilogram prototype in Paris), they will be determined using fundamental constants of physics or nature (such as the speed of light).
-
-These changes to the SI will take effect on 20 May 2019 and are reflected in *[Schedule 2](#LMS169053)* of these regulations. The fundamental constants used in the SI are set out in *Table 1*. The 7 base units of the SI, the physical quantities that they measure, and their new definitions are set out in *Table 2*.
-
-*Table 3* sets out the New Zealand units of measurement for physical quantities that are not themselves part of the SI but can be derived from 1 or more of the base units of the SI. *Table 4* sets out prefixes that may be used with units of measurement.
-
-The regulations continue the provisions for the appointment and powers of verifying authorities from the revoked regulations. The only substantive change is to expand the class of eligible office holders to include office holders at certain Crown entities or Crown Research Institutes as well as departments. This is to ensure that New Zealand can appropriately fulfil its obligations under the International Committee for Weights and Measures’ mutual recognition arrangement.
-
-These regulations will come into force on 20 May 2019 to coincide with the changes to the SI.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 May 2019.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Measurement Standards Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
