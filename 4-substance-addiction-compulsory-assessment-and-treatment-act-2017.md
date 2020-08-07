@@ -9,9 +9,9 @@ assent: "2017-02-21"
 
 # Substance Addiction (Compulsory Assessment and Treatment) Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2019-04-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 April 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 21 February 2017
 
@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 **Director** means the Director of Addiction Services appointed under [section 86(1)](#DLM6609240)
 
-**Director-General of Health** means the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Ministry of Health, and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
+**Director-General of Health** means the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health, and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
 **district inspector** means a person appointed under [section 90](#DLM6609245) to be a district inspector
 
@@ -143,7 +143,7 @@ In this Act, unless the context otherwise requires,—
 - (a) the spouse, civil union partner, or de facto partner of that person; or
 - (b) a person who is connected by blood relationship to a person referred to in paragraph (a)
 
-**responsible clinician**, in relation to a patient, means the approved specialist who is assigned to that patient under section [28](#DLM6609170)
+**responsible clinician**, in relation to a patient, means the approved specialist who is assigned to that patient under [section 28](#DLM6609170)
 
 **severe substance addiction** has the meaning given by [section 8](#DLM6609142)
 
@@ -168,6 +168,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **chief executive**: amended, on 14 July 2017, by [section 149](31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 4 **Director-General of Health**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **medical practitioner**: replaced, on 12 April 2019, by [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
 
 </details>
@@ -327,9 +328,9 @@ Every person and every court that exercises, or proposes to exercise, a power co
 
 (1) At any time before making an application, the applicant may request the assistance of an authorised officer in arranging for a medical practitioner to examine the person whom the applicant seeks to have assessed.
 
-(2) The authorised officer must investigate the matter to the extent necessary to satisfy himself or herself that there are reasonable grounds to believe that the person whom the applicant seeks to have assessed meets the criteria set out in [section 7(a)](#DLM6609141) and (b).
+(2) The authorised officer must investigate the matter to the extent necessary to satisfy himself or herself that there are reasonable grounds to believe that the person whom the applicant seeks to have assessed meets the criteria set out in [section 7(a) and (b)](#DLM6609141).
 
-(3) If the authorised officer considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a)](#DLM6609141) and (b), he or she must make, or assist in making, arrangements for the person to be examined by a medical practitioner.
+(3) If the authorised officer considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a) and (b)](#DLM6609141), he or she must make, or assist in making, arrangements for the person to be examined by a medical practitioner.
 
 (4) If, in any case to which subsection (3) applies, the authorised officer considers that a medical examination is urgently required in the person’s own interests, the authorised officer must,—
 
@@ -344,16 +345,16 @@ Every person and every court that exercises, or proposes to exercise, a power co
 
 (1) A medical practitioner may—
 
-- (a) examine a person whom an applicant seeks to have assessed to investigate whether there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a)](#DLM6609141) and (b); and
+- (a) examine a person whom an applicant seeks to have assessed to investigate whether there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a) and (b)](#DLM6609141); and
 - (b) request the assistance of an authorised officer for the purposes of that examination.
 
-(2) If, after examining a person, the medical practitioner considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a)](#DLM6609141) and (b), the medical practitioner must issue a medical certificate under this section.
+(2) If, after examining a person, the medical practitioner considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a) and (b)](#DLM6609141), the medical practitioner must issue a medical certificate under this section.
 
 (3) The medical certificate must—
 
 - (a) state that the medical practitioner has examined the person; and
 - (b) state the date of that examination; and
-- (c) state that the medical practitioner considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a)](#DLM6609141) and (b); and
+- (c) state that the medical practitioner considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a) and (b)](#DLM6609141); and
 - (d) set out full particulars of the grounds; and
 - (e) be dated and signed by the medical practitioner.
 
@@ -376,7 +377,7 @@ Every person and every court that exercises, or proposes to exercise, a power co
 
 - (a) describe the attempts that have been made to have the person examined by a medical practitioner; and
 - (b) explain why the attempts have been unsuccessful; and
-- (c) state that the authorised officer considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a)](#DLM6609141) and (b); and
+- (c) state that the authorised officer considers that there are reasonable grounds to believe that the person meets the criteria set out in [section 7(a) and (b)](#DLM6609141); and
 - (d) set out full particulars of the grounds.
 
 (2) The authorised officer must date and sign the memorandum.
@@ -1142,7 +1143,7 @@ In this subpart, party, —
 - (j) the responsible district inspector:
 - (k) any other person the court considers should be entitled to appear and be heard because of that person's interest in the welfare of the patient.
 
-(2) Subsection (1) is subject to [section 77](#DLM6609229)(3).
+(2) Subsection (1) is subject to [section 77(3)](#DLM6609229).
 
 <a id="DLM6609224"></a>
 
@@ -1374,7 +1375,7 @@ Despite any other provision of this subpart, the court may determine an applicat
 
 #### 86 Director of Addiction Services
 
-(1) The Director-General of Health must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Director of Addiction Services.
+(1) The Director-General of Health must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Director of Addiction Services.
 
 (2) The Director is responsible for the general administration of this Act under the direction of the Minister and the Director-General of Health.
 
@@ -1383,7 +1384,13 @@ Despite any other provision of this subpart, the court may determine an applicat
 - (a) may, at any time and without previous notice, visit any treatment centre; and
 - (b) must be given access to every part of the treatment centre and to every patient in it.
 
-(4) [Section 99(2)](#DLM6609258) and (3) applies in relation to a Director’s visit to a treatment centre under subsection (3) as if the Director were a district inspector.
+(4) [Section 99(2) and (3)](#DLM6609258) applies in relation to a Director’s visit to a treatment centre under subsection (3) as if the Director were a district inspector.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6609241"></a>
 
@@ -1417,7 +1424,7 @@ Despite any other provision of this subpart, the court may determine an applicat
 - (a) may, at any time and without previous notice, visit any treatment centre located in the area for which that Area Director is responsible; and
 - (b) must be given access to every part of the treatment centre and to every patient in it.
 
-(4) [Section 99(2)](#DLM6609258) and (3) applies in relation to an Area Director’s visit to a treatment centre under subsection (3) as if the Area Director were a district inspector.
+(4) [Section 99(2) and (3)](#DLM6609258) applies in relation to an Area Director’s visit to a treatment centre under subsection (3) as if the Area Director were a district inspector.
 
 (5) Every Area Director must, every 3 months,—
 
@@ -1611,7 +1618,7 @@ So far as practicable, the Area Director or an authorised officer acting with th
 
 - (a) every record relating to a patient, including the patient's compulsory treatment certificate, compulsory treatment order, and treatment plan:
 - (b) any item of mail or electronic communication that, under a direction given under [section 61(4)](#DLM6609209) has not been received or sent by the patient:
-- (c) any computer or device taken from the patient under a direction given under [section 61](#DLM6609209)(5).
+- (c) any computer or device taken from the patient under a direction given under [section 61(5)](#DLM6609209).
 
 (3) Subsection (2)(b) only applies to an item of electronic communication that is in the possession or under the control of the manager.
 
@@ -1749,7 +1756,7 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 #### 108 Certain sections of Crimes Act 1961 apply to powers to take and retake
 
-[Sections 30](../1961/43-crimes-act-1961.md#DLM328244), [31](../1961/43-crimes-act-1961.md#DLM328246), and [34](../1961/43-crimes-act-1961.md#DLM328249) of the Crimes Act 1961 apply, with any necessary modifications, to [sections 21(a)](#DLM6609162), [30(4)](#DLM6609172), [40](#DLM6609184), [105(3)](#DLM6609265) and (4), and [106(2)](#DLM6609266) as if the power contained in each of those sections to take or retake a person were a power of arrest.
+[Sections 30](../1961/43-crimes-act-1961.md#DLM328244), [31](../1961/43-crimes-act-1961.md#DLM328246), and [34](../1961/43-crimes-act-1961.md#DLM328249) of the Crimes Act 1961 apply, with any necessary modifications, to [sections 21(a)](#DLM6609162), [30(4)](#DLM6609172), [40](#DLM6609184), [105(3) and (4)](#DLM6609265), and [106(2)](#DLM6609266) as if the power contained in each of those sections to take or retake a person were a power of arrest.
 
 1992 No 46 [s 122A](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264220)
 
@@ -1761,8 +1768,8 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 
 (2) The powers are—
 
-- (a) a power to take or retake a person under any of [sections 21(a)](#DLM6609162), [30(4)](#DLM6609172), [40](#DLM6609184), [105(3)](#DLM6609265) and (4), and [106(2)](#DLM6609266):
-- (b) a power to detain a person under [section 105(3)](#DLM6609265) or (4):
+- (a) a power to take or retake a person under any of [sections 21(a)](#DLM6609162), [30(4)](#DLM6609172), [40](#DLM6609184), [105(3) and (4)](#DLM6609265), and [106(2)](#DLM6609266):
+- (b) a power to detain a person under [section 105(3) or (4)](#DLM6609265):
 - (c) a power to enter premises under [section 105(2)](#DLM6609265).
 
 (3) The following persons may use such force as is reasonably necessary in the circumstances:
@@ -2196,6 +2203,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
