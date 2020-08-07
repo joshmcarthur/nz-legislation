@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 September 1993
 
@@ -11441,6 +11441,8 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
     the period of 2 years before the making of the application to the court together with the period commencing on the date of the making of that application and ending on the date and at the time of the commencement of the liquidation.
 
+(4) This section does not apply to transactions to which the limit in [section 142(2)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284776) of the Infrastructure Funding and Financing Act 2020 applies under a levy order made under that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 297(1): replaced, on 1 November 2007, by [section 32(1)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
@@ -11454,6 +11456,7 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 - Section 297(3)(b)(iii): inserted, on 3 June 1998, by [section 14](../1998/31-companies-amendment-act-1998.md#DLM426283) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 297(3)(b)(iii): amended, on 1 November 2007, by [section 32(3)](../2006/56-companies-amendment-act-2006.md#DLM389257) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 297(3)(b)(iii): amended, on 26 April 1999, by [section 10(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22777) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 297(4): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -13295,7 +13298,7 @@ A company must not apply to be removed from the New Zealand register under [sect
 - (a) a Registrar of Companies; and
 - (b) as many Deputy Registrars of Companies as may be necessary for the purposes of this Act and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100),—
 
-each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+each of whom must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act, the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
 
@@ -13305,6 +13308,7 @@ each of whom must be appointed under the [State Sector Act 1988](https://github.
 
 <details><summary>Amendment history</summary>
 
+- Section 357(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 357(1)(b): amended, on 2 May 2008, by [section 119(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
 - Section 357(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 357(2): amended, on 2 May 2008, by [section 119(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
@@ -13315,7 +13319,7 @@ each of whom must be appointed under the [State Sector Act 1988](https://github.
 
 #### 358 District and Assistant Registrars of Companies
 
-(1) As many District Registrars of Companies and Assistant Registrars of Companies as may be necessary for the purposes of this Act must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) As many District Registrars of Companies and Assistant Registrars of Companies as may be necessary for the purposes of this Act must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) Subject to the control of the Registrar and of a Deputy Registrar, a District Registrar has and may exercise the powers, duties, and functions of the Registrar.
 
@@ -13324,6 +13328,12 @@ each of whom must be appointed under the [State Sector Act 1988](https://github.
 (4) The fact that a District Registrar or an Assistant Registrar exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
 
 (5) Every person holding office as a District Registrar of Companies or an Assistant Registrar of Companies under the Companies Act 1955, immediately before the commencement of this Act, shall be deemed to have been appointed as a District Registrar of Companies or an Assistant Registrar of Companies, as the case may be, in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 358(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM323202"></a>
 
@@ -18532,6 +18542,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
