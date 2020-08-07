@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Industrial and Provident Societies Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/81-industrial-and-provident-societies-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/81/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 4 August 1908
 
@@ -81,12 +81,12 @@ Every incorporated society now subsisting whose rules have been registered or ce
 
 #### 3A Registrar of Industrial and Provident Societies
 
-For the purposes of this Act there shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of Industrial and Provident Societies.
+For the purposes of this Act there shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Registrar of Industrial and Provident Societies.
 
 <details><summary>Amendment history</summary>
 
 - Section 3A was inserted, as from 16 October 1957, by section 2(1) Industrial and Provident Societies Amendment Act 1957 (1957 No 28).
-- A reference to the State Services 1962 in subsection (1) was substituted, as from 1 January 1963, for a reference to the Public Services Act 1912 pursuant to section 77(1) State Services Act 1962 (1962 No 132). This reference was in turn substituted, as from 1 April 1988, by a reference to the State Sector Act 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 3A: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -94,7 +94,7 @@ For the purposes of this Act there shall from time to time be appointed under th
 
 #### 3B Deputy Registrar of Industrial and Provident Societies
 
-(1) There may also from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Deputy Registrar of Industrial and Provident Societies, who shall, under the control of the Registrar, perform such general official duties as he is called upon to perform by the Registrar.
+(1) There may also from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Deputy Registrar of Industrial and Provident Societies, who shall, under the control of the Registrar, perform such general official duties as he is called upon to perform by the Registrar.
 
 (2) On the occurrence from any cause of a vacancy in the office of Registrar (whether by reason of death, resignation, or otherwise), and in case of the absence from duty of the Registrar (from whatever cause arising), and so long as any such vacancy or absence continues, the Deputy Registrar shall have and may exercise all the powers, duties, and functions of the Registrar.
 
@@ -103,7 +103,7 @@ For the purposes of this Act there shall from time to time be appointed under th
 <details><summary>Amendment history</summary>
 
 - Section 3B was inserted, as from 16 October 1957, by section 3 Industrial and Provident Societies Amendment Act 1957 (1957 No 28).
-- A reference to the State Services 1962 in subsection (1) was substituted, as from 1 January 1963, for a reference to the Public Services Act 1912, pursuant to section 77(1) State Services Act 1962 (1962 No 132). This reference was in turn substituted, as from 1 April 1988, by a reference to the State Sector Act 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 3B(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -111,14 +111,14 @@ For the purposes of this Act there shall from time to time be appointed under th
 
 #### 3C District and Assistant Registrars of Industrial and Provident Societies
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many District Registrars of Industrial and Provident Societies and Assistant Registrars of Industrial and Provident Societies as may be found necessary for the purposes of this Act.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as many District Registrars of Industrial and Provident Societies and Assistant Registrars of Industrial and Provident Societies as may be found necessary for the purposes of this Act.
 
 (2) Subject to the control of the Registrar, every District Registrar shall have and may exercise all the duties and powers of the Registrar. Subject to the control of the Registrar and of the District Registrar, every Assistant Registrar shall have and may exercise all the duties and powers of the Registrar. The fact that a District Registrar or an Assistant Registrar exercises any powers or functions conferred by this Act on the Registrar shall be conclusive evidence of his authority to do so.
 
 <details><summary>Amendment history</summary>
 
 - Section 3C was inserted, as from 16 October 1957, by section 4 Industrial and Provident Societies Amendment Act 1957 (1957 No 28).
-- A reference to the State Services 1962 in subsection (1) was substituted, as from 1 January 1963, for a reference to the Public Services Act 1912, pursuant to section 77(1) State Services Act 1962 (1962 No 132). This reference was in turn substituted, as from 1 April 1988, by a reference to the State Sector Act 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
+- Section 3C(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1377,6 +1377,8 @@ This is a reprint of the Industrial and Provident Societies Act 1908 that incorp
 This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
