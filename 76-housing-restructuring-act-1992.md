@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -3542,7 +3542,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
   - (i) an employee of the agency; or
   - (ii) engaged by the agency under a contract for services providing for the person to exercise that power.
 
-(2) Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department or Kāinga Ora–Homes and Communities, or to an employee of the department, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) Despite subsection (1), if the agency is a department, it may delegate any power under this Part to the chief executive of another department or Kāinga Ora–Homes and Communities, or to an employee of the department, in accordance with [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020.
 
 (3) A power that has been delegated in accordance with subsection (2) may, with the consent of the agency, be delegated,—
 
@@ -3561,6 +3561,7 @@ If the agency is not the Ministry and regulations under [section 136(1)(a)](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 137: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 137(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 137(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 137(3)(b): replaced, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 137(3)(c): repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -3855,13 +3856,14 @@ In this section and in [sections 146 to 155](#DLM6091149), unless the context ot
 
 #### 148 Issue of deduction notice to State sector employer
 
-In any case where a tenant is employed within a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)), a deduction notice may be issued under [section 146](#DLM6091149) to the chief executive of that department in respect of any salary or wages payable to the tenant.
+In any case where a tenant is employed within a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), a deduction notice may be issued under [section 146](#DLM6091149) to the chief executive of that department in respect of any salary or wages payable to the tenant.
 
 1964 No 136 [s 86B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 148: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 148: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4824,7 +4826,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 - (a) an employee of the authority; or
 - (b) a person engaged by the authority under a contract for services providing for the person to exercise that power.
 
-(2) Despite subsection (1), if the authority is a department it may, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, delegate any power under this Part to the chief executive of another department, or to an employee of the department.
+(2) Despite subsection (1), if the authority is a department it may, in accordance with [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, delegate any power under this Part to the chief executive of another department, or to an employee of the department.
 
 (3) A power delegated by the authority in accordance with subsection (1) or (2) may, with the consent of the authority, be further delegated,—
 
@@ -4841,6 +4843,7 @@ If regulations under [section 187(1)(a)](#DLM5772945) establish a body to dispos
 <details><summary>Amendment history</summary>
 
 - Section 189: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 189(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5757,6 +5760,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
