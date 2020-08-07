@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 10 July 1987
 
@@ -1358,11 +1358,11 @@ An employer must deal with a request for negotiated carer leave as soon as possi
 
 This Part is repealed immediately after the expiry of the 2-year period that starts at the end of the COVID-19 response period.
 
-2022-09-26
+2023-12-20
 
 [Parental Leave and Employment Protection Act 1987](#DLM120103)
 
-Part 3B is repealed immediately after the expiry of the 2-year period that starts at the end of the COVID-19 response period (see section 30JA). The 'COVID-19 response period' is defined in section 30JC as ending 3 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006)
+Part 3B is repealed immediately after the expiry of the 2-year period that starts at the end of the COVID-19 response period (see section 30JA). The 'COVID-19 response period' is defined in section 30JC as ending 3 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -3719,7 +3719,7 @@ The department may not recover any payment or part of a payment under this Part 
 
 (2) The delegation must be in writing.
 
-(3) [Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies if the delegation is to a chief executive or to an employee (as those terms are defined in that Act).
+(3) [Clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 applies if the delegation is to a chief executive or to an employee (as those terms are defined in that Act).
 
 (4) If the delegation is to another person,—
 
@@ -3730,6 +3730,7 @@ The department may not recover any payment or part of a payment under this Part 
 <details><summary>Amendment history</summary>
 
 - Section 71ZA: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 71ZA(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 71ZA(3): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 
 </details>
@@ -4025,7 +4026,7 @@ may be continued and determined in accordance with the provisions of the Materni
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA: inserted, on 20 May 2014, by [section 5](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316668) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
+- Schedule 1AA: inserted, on 20 May 2014, by [section 5](../2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107720) of the Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27).
 
 </details>
 
@@ -4430,6 +4431,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
