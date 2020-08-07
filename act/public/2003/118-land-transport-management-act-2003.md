@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 12 November 2003
 
@@ -176,6 +176,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **impact** means the contribution made to an objective or outcome, including by a specified activity class or activity classes
 
+**Kāinga Ora–Homes and Communities** means the Crown entity established under [section 8](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191160) of the Kāinga Ora–Homes and Communities Act 2019
+
 **KiwiRail** means KiwiRail Holdings Limited or any subsidiary of, or successor to, that company
 
 **land transport**—
@@ -252,7 +254,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (cb) a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (d) a State enterprise (as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986):
 - (e) a local authority:
-- (f) a council-controlled organisation
+- (f) a council-controlled organisation:
+- (g) a responsible SPV (as defined in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020)
 
 **public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
 
@@ -337,6 +340,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 **shuttle service** means a passenger service carried on by means of a shuttle or shuttles
 
 **small passenger service vehicle** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
+
+**specified development project** has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020
 
 **State highway** means a road, whether or not constructed or vested in the Crown, that is declared to be a State highway under section 11 of the National Roads Act 1953, [section 60](../1989/75-transit-new-zealand-act-1989.md#DLM175415) of the Government Roading Powers Act 1989 (formerly known as the Transit New Zealand Act 1989), or under [section 103](#DLM228055); and includes—
 
@@ -428,6 +433,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **GPS on land transport**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **impact**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **interested**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **Kāinga Ora–Homes and Communities**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) **KiwiRail**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **land transport**: substituted, on 1 December 2004, by [section 3(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
 - Section 5(1) **land transport programme**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -453,6 +459,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **public organisation** paragraph (c): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (ca): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(1) **public organisation** paragraph (cb): inserted, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 5(1) **public organisation** paragraph (g): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **public road controlling authority**: substituted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **public transport service**: replaced, on 13 June 2013, by [section 6(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **rail activity**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
@@ -480,6 +487,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **shuttle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **shuttle service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **small passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 5(1) **specified development project**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) **State highway**: substituted, on 1 August 2008, by [section 6(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(12)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **State highway** paragraph (c): amended, on 13 June 2013, by [section 6(13)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -1874,10 +1882,13 @@ The Agency and KiwiRail must make available on their Internet sites each rail ne
 
 (4) The Department of Conservation and the Waitangi National Trust Board and Auckland Transport are deemed to be approved public organisations under this section.
 
+(5) Kāinga Ora–Homes and Communities is deemed to be an approved public organisation under this section in relation to its activities related to specified development projects.
+
 <details><summary>Amendment history</summary>
 
 - Section 23(1)(a): amended, on 1 August 2008, by [section 21](../2008/47-land-transport-management-amendment-act-2008.md#DLM1407703) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 23(4): amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 23(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -5269,7 +5280,10 @@ In the course of performing its functions and exercising its powers, the Agency 
 
 (7) Subsection (6) does not limit the ability of the Agency to take similar action in respect of any other population group.
 
-(8) Before making a declaration under subsection (1) or varying or revoking a declaration under subsection (4), the Agency must consult any regional council or territorial authority that may be affected by the proposed declaration, variation, or revocation and, if the road concerned is within Auckland, the Agency must also consult Auckland Transport and the Auckland Council.
+(8) Before making a declaration under subsection (1) or varying or revoking a declaration under subsection (4), the Agency must consult any regional council or territorial authority that may be affected by the proposed declaration, variation, or revocation and,—
+
+- (a) if the road concerned is within Auckland, the Agency must also consult Auckland Transport and the Auckland Council; and
+- (b) if the road concerned is within a project area for a specified development project, the Agency must also consult Kāinga Ora–Homes and Communities.
 
 (9) A declaration, variation, or revocation made under this section comes into force on a date to be specified in the relevant *Gazette* notice.
 
@@ -5283,7 +5297,7 @@ In the course of performing its functions and exercising its powers, the Agency 
 - Section 103(3): amended, on 13 June 2013, by [section 66(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(3)(b): amended, on 13 June 2013, by [section 66(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 103(4): amended, on 13 June 2013, by [section 66(4)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 103(8): replaced, on 13 June 2013, by [section 66(5)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663339) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 103(8): replaced, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -5654,11 +5668,14 @@ For the purposes of this Act, [sections 76 to 83A](../2002/84-local-government-a
 - (b) the Environment Court when it considers an appeal against a regional public transport plan under [section 140](#DLM5285447):
 - (c) the Minister when the Minister considers making a recommendation under [section 150](#DLM5285459).
 
+(3) In this section, **territorial authority** includes Kāinga Ora–Homes and Communities if there are any specified development projects in the region.
+
 2004 No 92 [s 4](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319248)
 
 <details><summary>Amendment history</summary>
 
 - Section 115: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 115(3): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -5815,6 +5832,7 @@ A regional public transport plan is not invalid merely because the regional coun
     - (C) the Minister of Education:
     - (D) the relevant railway line access provider:
     - (E) territorial authorities in the region:
+    - (EA) if there are any specified development projects in the region, Kāinga Ora–Homes and Communities:
     - (F) the relevant regional transport committee:
     - (G) in the case of a plan or a variation adopted by Auckland Transport, the Auckland Council; and
   - (ii) ensure that—
@@ -5826,6 +5844,7 @@ A regional public transport plan is not invalid merely because the regional coun
 <details><summary>Amendment history</summary>
 
 - Section 121: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 121(1)(c)(i)(EA): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -5897,7 +5916,8 @@ A regional council must, before adopting a regional public transport plan,—
 - (d) every person who has notified the regional council of a proposal to operate an exempt service in the region; and
 - (e) the Minister of Education; and
 - (f) the territorial authorities in the region; and
-- (g) the relevant railway line access provider.
+- (g) the relevant railway line access provider; and
+- (h) if there are any specified development projects in the region, Kāinga Ora–Homes and Communities.
 
 (2) Before adopting a regional public transport plan, a regional council or Auckland Transport (as the case may be)—
 
@@ -5911,6 +5931,7 @@ A regional council must, before adopting a regional public transport plan,—
 <details><summary>Amendment history</summary>
 
 - Section 125: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 125(1)(h): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -7208,6 +7229,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): [Part 1](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286633)
 
