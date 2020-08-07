@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 1 December 1982
 
@@ -176,7 +176,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 3 Registrar of Friendly Societies and Credit Unions
 
-(1) There shall from time to time be appointed, pursuant to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Friendly Societies and Credit Unions.
+(1) There shall from time to time be appointed, pursuant to the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Registrar of Friendly Societies and Credit Unions.
 
 (2) *\[Repealed\]*
 
@@ -186,7 +186,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 3(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(2): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -195,7 +195,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 4 Deputy Registrar of Friendly Societies and Credit Unions
 
-(1) There may from time to time be appointed, pursuant to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), 1 or more Deputy Registrars of Friendly Societies and Credit Unions.
+(1) There may from time to time be appointed, pursuant to the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), 1 or more Deputy Registrars of Friendly Societies and Credit Unions.
 
 (2) *\[Repealed\]*
 
@@ -209,7 +209,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 4(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4(2): repealed, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -259,13 +259,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 #### 6 Appointment of officers and employees
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such officers and employees as may be necessary for the effective and efficient carrying out of the functions and duties of the Registrar.
+There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such officers and employees as may be necessary for the effective and efficient carrying out of the functions and duties of the Registrar.
 
 1909 No 12 s 6
 
 <details><summary>Amendment history</summary>
 
-- Section 6: amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 6: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5264,6 +5264,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
@@ -5333,8 +5335,6 @@ Private Savings Banks (Transfer of Undertakings) Act 1992 (1992 No 21): [section
 Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
 
 Disputes Tribunals Act 1988 (1988 No 110): [section 82(2)](../1988/110-disputes-tribunals-act-1988.md#DLM134169)
-
-State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Protection of Personal and Property Rights Act 1988 (1988 No 4): [section 117(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128108)
 
