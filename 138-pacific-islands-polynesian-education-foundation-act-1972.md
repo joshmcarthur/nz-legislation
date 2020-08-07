@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Pacific Education Foundation Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/138-pacific-islands-polynesian-education-foundation-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/138/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 7 August 2020
 
 **Former title:** Pacific Islands Polynesian Education Foundation Act 1972
 
@@ -76,11 +76,12 @@ In this Act, unless the context otherwise requires,—
   - (ii) a New Zealand citizen or a person who has been granted permanent residence or who has been permitted to enter New Zealand with the intention of permanent residence; and
 - (b) a descendant of a person described in paragraph (a)
 
-**Public Service** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+**public service** has the same meaning as in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 29 October 2016, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 2 **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -193,7 +194,7 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 - (c) the manager at the Ministry of Education who has responsibility for the education of Pacific peoples:
 - (d) 5 other members, to be appointed jointly by the Minister and the Minister for Pacific Peoples after consultation with those Pacific communities that the Ministers consider it appropriate to consult.
 
-(3) If a member who is an employee of the Public Service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
+(3) If a member who is an employee of the public service is absent from any meeting, the member may authorise another employee to attend the meeting in the member’s place (and the employee is, for the purposes of the meeting, a member of the Board).
 
 (4) If a member appointed under subsection (2)(d) is absent from any meeting, the member may authorise any other person to attend the meeting in the member’s place (and the person is, for the purposes of the meeting, a member of the Board).
 
@@ -216,6 +217,7 @@ The general purpose of the Foundation shall be to promote and encourage the bett
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 29 October 2016, by [section 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 8(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -396,15 +398,15 @@ The common seal of the Foundation shall not be affixed to any document except pu
 
 #### 15 Appointment of officers and collectors
 
-(1) There shall be appointed in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) all such officers and servants of the Board as may be necessary for the efficient exercise and performance of the powers and functions of the Board, including a secretary and a treasurer.
+(1) There shall be appointed in accordance with the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) all such officers and servants of the Board as may be necessary for the efficient exercise and performance of the powers and functions of the Board, including a secretary and a treasurer.
 
-(2) The Board may appoint such persons as it thinks fit for the purpose of collecting voluntary contributions and donations from the public for the purposes of the Foundation. No person shall be deemed to be subject to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of the person’s appointment under this subsection.
+(2) The Board may appoint such persons as it thinks fit for the purpose of collecting voluntary contributions and donations from the public for the purposes of the Foundation. No person shall be deemed to be subject to the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of the person’s appointment under this subsection.
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 15(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(2): amended, on 29 October 2016, by [section 93](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
-- Section 15(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -790,6 +792,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
@@ -803,8 +807,6 @@ Public Trust Act 2001 (2001 No 100): [section 170(1)](../2001/100-public-trust-a
 Public Audit Act 2001 (2001 No 10): [sections 52](../2001/10-public-audit-act-2001.md#DLM88956), [53](../2001/10-public-audit-act-2001.md#DLM88957)
 
 Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Pacific Islands Polynesian Education Foundation Amendment Act 1975 (1975 No 96)
 
