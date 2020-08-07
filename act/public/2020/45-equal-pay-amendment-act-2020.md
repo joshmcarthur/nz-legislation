@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Equal Pay Amendment Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/45-equal-pay-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/45/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/45-equal-pay-amendment-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/45-equal-pay-amendment-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/45/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1732,7 +1740,7 @@ The [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-l
 > - (a) a written settlement agreement entered into between 1 or more employers and 1 or more employees or a union representing 1 or more employees before the date on which the amendment Act came into force, if the process undertaken by the parties to reach that settlement involved—
 >   - (i) an assessment of the matters set out in section 13ZD based on comparators identified in accordance with section 13ZE; or
 >   - (ii) a pay equity bargaining process that the parties agreed in writing was suitable and sufficient to settle the claim:
-> - (b) a claim settled under the Care and Support Workers (Pay Equity) Settlement Act 2017:
+> - (b) a claim settled under the Support Workers (Pay Equity) Settlements Act 2017:
 > - (c) the settlement of the claim raised by the New Zealand Educational Institute Te Riu Roa Incorporated and others with the Chief Executive of the Ministry of Education in respect of support workers, recorded in the Education Support Workers, Behaviour Support Workers and Communication Support Workers Pay Equity Settlement Agreement dated 1 July 2018:
 > - (d) the settlement of the claim raised by the New Zealand Educational Institute Te Riu Roa Incorporated with the Secretary for Education in respect of teacher aides, recorded in the Teacher Aide Pay Equity Settlement Agreement dated 12 February 2020.
 >
@@ -1784,6 +1792,12 @@ The [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-l
 >   - (b) if the employee declines the offer of the benefit of the settlement, they will retain the right to raise their own claim.
 > - (11.) An explanation of the steps that the affected employee may take to raise their own pay equity claim.
 > - (12.) A recommendation that the employee seek independent legal advice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 7 August 2020, by [section 24(2)](50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS381334) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+
+</details>
 
 <a id="LMS86588"></a>
 
@@ -1866,20 +1880,20 @@ After [section 161(1)(qc)](../2000/24-employment-relations-act-2000.md#DLM60939)
 
 In [section 161(2)](../2000/24-employment-relations-act-2000.md#DLM60939), replace “and (f)” with “(f), and (qd)”.
 
-**Legislative history**
+**Reprints notes**
 
-2018-09-19 Introduction (Bill 103–1)
+### 1 General
 
-2018-10-16 First reading and referral to Education and Workforce Committee
+This is a reprint of the Equal Pay Amendment Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-05-13 Reported from Education and Workforce Committee
+### 2 Legal status
 
-(Bill 103–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-24 Second reading
+### 3 Editorial and format changes
 
-2020-07-22 Committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-08-06 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50): [section 24](50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS381334)
