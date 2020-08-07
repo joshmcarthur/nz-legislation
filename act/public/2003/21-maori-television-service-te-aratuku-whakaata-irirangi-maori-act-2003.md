@@ -9,9 +9,9 @@ assent: "2003-05-07"
 
 # Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/21/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 7 May 2003
 
@@ -2455,12 +2455,15 @@ The Service must, as soon as reasonably practicable, supply information required
 
 (4) In determining or amending the terms and conditions of employment of the chief executive, the board must—
 
-- (a) consult with the State Services Commissioner; and
-- (b) consider any recommendations made by the State Services Commissioner about the terms and conditions of employment; and
-- (c) if the proposed terms and conditions of employment do not comply with the recommendations of the State Services Commissioner, consult with the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
+- (a) consult with the Public Service Commissioner; and
+- (b) consider any recommendations made by the Public Service Commissioner about the terms and conditions of employment; and
+- (c) if the proposed terms and conditions of employment do not comply with the recommendations of the Public Service Commissioner, consult with the responsible Ministers and the chairperson of Te Mātāwai, on behalf of Te Mātāwai.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 35(4)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 clause 35(4)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 clause 35(4)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 clause 35(4)(c): amended, on 30 March 2017, by [section 49](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174612) of Te Ture mō Te Reo Māori 2016 (2016 No 17).
 
 </details>
@@ -2577,6 +2580,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 2](../2017/18-maori-purposes-act-2017.md#DLM6982901)
 
