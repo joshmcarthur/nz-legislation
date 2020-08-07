@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 October 2019
 
@@ -271,7 +271,7 @@ In legislation,—
 
 **de facto partner** means a person who is a party to a de facto relationship (as defined in [section 14](#DLM7298260))
 
-**department**, in relation to any legislation, means the department or departmental agency (within the meaning of [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
+**department**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452), [2](../2020/40-public-service-act-2020.md#LMS207453), or [4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
 
 **enactment** means the whole or a part of an Act or any secondary legislation
 
@@ -346,6 +346,12 @@ In legislation,—
 **writing** means representing or reproducing words, figures, or symbols in a visible and tangible form and medium (for example, in print) (but *see* [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017, which provides for meeting written requirements by electronic means).
 
 1999 No 85 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7298260"></a>
 
@@ -938,7 +944,7 @@ If the legislation refers to a period of 1 month starting on 15 February, the pe
 
 If the legislation refers to a period of 6 months starting on 31 October, the period starts on 31 October and ends at the close of 30 April (because April does not have 31 days).
 
-If the legislation refers to a period of 3 months *after* the date on which notice is sent and notice is sent on 2 August, the period starts on 3 August (under item 2 in section 54) and ends at the close of 2 October.
+If the legislation refers to a period of 3 months *after* the date on which notice is sent and notice is sent on 2 August, the period starts on 3 August (under item 2 in section 54) and ends at the close of 2 November.
 
 (2) This section does not apply to commencement of legislation (*see* [section 28](#DLM7298275)).
 
@@ -1286,7 +1292,8 @@ In this section and [sections 74 to 76](#LMS260122),—
 
 **relevant central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 
-- (a) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, including any departmental agency that, under [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, is part of that department:
+- (a) a department named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020, including any departmental agency named in [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of that schedule that is part of that department:
+- (aa) an interdepartmental venture named in [Part 4](../2020/40-public-service-act-2020.md#LMS207455) of that schedule:
 - (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
 - (c) the Reserve Bank of New Zealand:
 - (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by regulations made under this Act (if any).
@@ -1295,6 +1302,8 @@ In this section and [sections 74 to 76](#LMS260122),—
 
 <details><summary>Amendment history</summary>
 
+- Section 77 **relevant central government entity** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 77 **relevant central government entity** paragraph (aa): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 77 **relevant central government entity** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -1826,9 +1835,15 @@ In this Part, unless the context otherwise requires,—
 
 (1) The chief executive of the relevant policy agency is responsible for acting independently (and is not responsible to a Minister) when performing the duties under [section 103](#DLM7298414) and when acting under [section 105(2)(c) and (3)](#DLM7298416).
 
-(2) Subsection (1) applies despite [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or any other legislation to the contrary.
+(2) Subsection (1) applies despite [section 52](../2020/40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020 or any other legislation to the contrary.
 
 (3) The chief executive must ensure that the disclosure statement includes a statement of responsibility in the form required by the notice under [section 107](#DLM7298419).
+
+<details><summary>Amendment history</summary>
+
+- Section 106(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7298419"></a>
 
@@ -2316,19 +2331,31 @@ The Chief Parliamentary Counsel has all the rights, duties, and powers of an emp
 (1) The Chief Parliamentary Counsel must conduct any negotiations for a collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)—
 
 - (a) with a union of which employees are members; and
-- (b) in consultation with the State Services Commissioner.
+- (b) in consultation with the Public Service Commissioner.
 
 (2) In this section, **union** has the meaning given to that term by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
 
 2012 No 119 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 141(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM7298474"></a>
 
 #### 142 Employment principles
 
-The Chief Parliamentary Counsel must operate a personnel policy that complies with the principle of being a good employer by following, as if the Chief Parliamentary Counsel were the chief executive of a department, [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+The Chief Parliamentary Counsel must operate a personnel policy that complies with the principle of being a good employer by following, as if the Chief Parliamentary Counsel were the chief executive of a department, [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 2012 No 119 [s 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 142: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7298475"></a>
 
@@ -2354,9 +2381,15 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 #### 145 Secondments from elsewhere in State Services for developing senior leadership and management capability
 
-[Sections 143](#DLM7298475) and [144](#DLM7298476) of this Act do not apply to any secondment arranged under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+[Sections 143](#DLM7298475) and [144](#DLM7298476) of this Act do not apply to any secondment arranged under [section 64](../2020/40-public-service-act-2020.md#LMS356911) of the Public Service Act 2020.
 
 1988 No 20 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 145: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7298478"></a>
 
@@ -3216,6 +3249,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
