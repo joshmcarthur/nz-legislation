@@ -2,16 +2,16 @@
 title: "Treaty of Waitangi Act 1975"
 work: "act/public/1975/114"
 number: "1975 No 114"
-assent: "1975-10-09"
+assent: "1975-10-10"
 ---
 
 <a id="DLM435367"></a>
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 10 October 1975
 
@@ -98,7 +98,7 @@ This Act shall bind the Crown.
 
 (3) Every member of the Tribunal appointed under subsection (2)(b) shall hold office for such term as the Governor-General shall specify in his or her appointment, being a term not exceeding 3 years, but may from time to time be reappointed.
 
-(4) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Tribunal.
+(4) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Tribunal.
 
 (5) The Ministry of Justice shall furnish such secretarial, recording, and other services as may be necessary to enable the Tribunal to exercise its functions and powers.
 
@@ -113,7 +113,7 @@ This Act shall bind the Crown.
 - Section 4(2B): inserted, on 11 December 1998, by [section 2(2)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(2C): inserted, on 11 December 1998, by [section 2(2)](../1998/113-treaty-of-waitangi-amendment-act-1998.md#DLM18053) of the Treaty of Waitangi Amendment Act 1998 (1998 No 113).
 - Section 4(3): replaced, on 1 January 1989, by section 2(1) of the Treaty of Waitangi Amendment Act 1988 (1988 No 233).
-- Section 4(4): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 4(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4(4): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 - Section 4(5): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -1379,15 +1379,16 @@ For the purposes of an inquiry into a particular claim or other matter under [se
 
 #### 9 Staff of Tribunal
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Director of the Tribunal, a Registrar of the Tribunal, and such research officer or officers or other staff as may be necessary for the efficient operation of the Tribunal.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Director of the Tribunal, a Registrar of the Tribunal, and such research officer or officers or other staff as may be necessary for the efficient operation of the Tribunal.
 
-(2) Any person appointed to any position under subclause (1) may hold that position either separately or in conjunction with any other position in the Public Service.
+(2) Any person appointed to any position under subclause (1) may hold that position either separately or in conjunction with any other position in the public service.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 9: replaced, on 6 January 1986, by section 9 of the Treaty of Waitangi Amendment Act 1985 (1985 No 148).
+- Schedule 2 clause 9(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 clause 9(1): amended (with effect on 9 December 1987), on 30 June 1988, by [section 6](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132583) of the Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105).
-- Schedule 2 clause 9(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Schedule 2 clause 9(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1663,6 +1664,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 16](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48129)
@@ -1806,8 +1809,6 @@ Crown Forest Assets Act 1989 (1989 No 99): [sections 39–41](../1989/99-crown-f
 Treaty of Waitangi Amendment Act 1988 (1988 No 233)
 
 Treaty of Waitangi (State Enterprises) Act 1988 (1988 No 105): [sections 3–7](../1988/105-treaty-of-waitangi-state-enterprises-act-1988.md#DLM132570)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Constitution Act 1986 (1986 No 114): [section 27](../1986/114-constitution-act-1986.md#DLM94261)
 
