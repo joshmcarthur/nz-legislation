@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2019-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 17 July 2013
 
@@ -1460,8 +1460,8 @@ All infringement fees paid in respect of infringement offences must be paid into
 
 (3) A person appointed under subsection (1) is not by virtue of that appointment alone—
 
-- (a) an officer or employee of the Public Service; or
-- (b) a person to whom the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies.
+- (a) an officer or employee of the public service; or
+- (b) a person to whom the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies.
 
 (4) The Authority must not appoint a person under subsection (1) unless the Authority is satisfied that the person is suitably qualified and trained and is a fit and proper person for appointment as an enforcement officer.
 
@@ -1486,6 +1486,13 @@ All infringement fees paid in respect of infringement offences must be paid into
 - (c) all limitations and restrictions (if any) that are imposed on the person's exercise of enforcement powers under subsection (5)(c).
 
 1990 No 108 [s 14](../1990/108-smoke-free-environments-act-1990.md#DLM223954); 2005 No 81 [s 55](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356843)
+
+<details><summary>Amendment history</summary>
+
+- Section 76(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 76(3)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Enforcement powers
 
@@ -2638,6 +2645,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Misuse of Drugs Amendment Act 2019 (2019 No 42): [Part 2](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167571)
 
