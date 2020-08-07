@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2020-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 14 October 1999
 
@@ -2819,11 +2819,12 @@ The purpose of this Part is to—
 
 (2) The Director-General may appoint as auditors only those persons who have appropriate experience, technical competence, and qualifications relevant to the audits.
 
-(3) Auditors may, but need not, be persons who are employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(3) Auditors may, but need not, be persons who are employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 <details><summary>Amendment history</summary>
 
 - Section 123A: inserted, on 10 May 2015, by [section 45](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174868) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 123A(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2935,7 +2936,7 @@ The purpose of this Part is to—
 
 (7) Without limiting subsection (6)(b), it is declared that where an approved organisation informs the Minister in writing that an inspector who was appointed on the recommendation of that approved organisation is no longer acting for that approved organisation or for an incorporated society that is a branch or member of that approved organisation in that capacity or in the particular district or part or parts of New Zealand for which the inspector was appointed, the Minister may, by written notice to that inspector, invite that inspector to both resign his or her office in accordance with subsection (6)(c) and surrender his or her instrument of appointment in accordance with subsection (6)(d) by a date specified in the notice, and, if that inspector fails to do so by that date, the Minister may revoke that inspector's appointment.
 
-(8) No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the Public Service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(8) No person appointed by the Minister under subsection (2) to be an inspector is by virtue of that appointment employed in the public service for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (9) The Director-General may from time to time establish performance standards and technical standards for inspectors appointed under subsection (1).
 
@@ -2951,6 +2952,7 @@ The purpose of this Part is to—
 - Section 124(6)(aa): inserted, on 10 May 2015, by [section 46(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(6A): inserted, on 10 May 2015, by [section 46(4)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(7): amended, on 27 September 2001, by [section 4](../2001/52-animal-welfare-amendment-act-2001.md#DLM110927) of the Animal Welfare Amendment Act 2001 (2001 No 52).
+- Section 124(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2960,7 +2962,7 @@ The purpose of this Part is to—
 
 (1) The Director-General may from time to time, on the recommendation of an approved organisation, appoint any person to be an auxiliary officer for the purposes of this Act.
 
-(2) No person appointed by the Director-General under this section to be an auxiliary officer is by virtue of that appointment employed in the Public Service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(2) No person appointed by the Director-General under this section to be an auxiliary officer is by virtue of that appointment employed in the public service for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (2A) The Director-General may at any time suspend a person's appointment as an auxiliary officer.
 
@@ -2968,6 +2970,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 125(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 125(2A): inserted, on 10 May 2015, by [section 47](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174874) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
 </details>
@@ -5452,6 +5455,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 1](../2018/27-statutes-amendment-act-2018.md#DLM7227046)
 
