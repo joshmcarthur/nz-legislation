@@ -9,9 +9,9 @@ assent: "2006-11-21"
 
 # Geographical Indications (Wine and Spirits) Registration Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/60/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 21 November 2006
 
@@ -659,13 +659,14 @@ A person who contravenes any of [sections 21 to 24](#DLM390840) contravenes [sec
 
 #### 34 Registrar
 
-(1) The chief executive of the ministry must, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), appoint a Registrar of Geographical Indications.
+(1) The chief executive of the ministry must, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), appoint a Registrar of Geographical Indications.
 
 (2) The Registrar must be an officer or employee of the ministry, and his or her appointment may be held either separately or in conjunction with any other office in the ministry.
 
 <details><summary>Amendment history</summary>
 
 - Section 34(1): replaced, on 26 November 2016, by [section 19](../2016/91-geographical-indications-wine-and-spirits-registration-amendment-act-2016.md#DLM6641952) of the Geographical Indications (Wine and Spirits) Registration Amendment Act 2016 (2016 No 91).
+- Section 34(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1614,6 +1615,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 41–47](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85606)
 
