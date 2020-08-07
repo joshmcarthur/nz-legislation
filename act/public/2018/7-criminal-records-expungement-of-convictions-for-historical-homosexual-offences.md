@@ -9,11 +9,19 @@ assent: "2018-04-09"
 
 # Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/7/en/2018-04-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/7/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 9 April 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -68,7 +76,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) has not ceased to be an expunged conviction under [section 20](#DLM7293904); and
 - (b) in [section 9](#DLM7293292), includes any criminal record of a conviction of that kind
 
-**government department** means a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**government department** means a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **historical homosexual offence** or **historical offence** has the meaning given to it by [section 5](#DLM7293284)
 
@@ -98,6 +106,12 @@ In this Act, unless the context otherwise requires,—
 - (d) a person who the Secretary has decided under [section 16](#DLM7293900) can represent the convicted person for an application for expungement of the conviction (and *see also* [section 15(2)](#DLM7293298))
 
 **Secretary** means the Secretary for Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **government department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7293284"></a>
 
@@ -484,22 +498,20 @@ In the heading to [section 23](../2004/36-criminal-records-clean-slate-act-2004.
 
 In [section 23](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293523), replace “2000” with “2011”.
 
-**Legislative history**
+**Reprints notes**
 
-2017-06-28 Introduction (Bill 274–1)
+### 1 General
 
-2017-07-06 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-11-08 Reinstated before Justice Committee
+### 2 Legal status
 
-2018-03-06 Reported from Justice Committee (Bill 274–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-03-27 Second reading
+### 3 Editorial and format changes
 
-2018-03-28 Committee of the whole House
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-04-03 Third reading
+### 4 Amendments incorporated in this reprint
 
-2018-04-09 Royal assent
-
-This Act is administered by the Ministry of Justice.
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
