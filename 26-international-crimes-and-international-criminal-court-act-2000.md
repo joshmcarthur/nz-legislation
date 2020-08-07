@@ -9,9 +9,9 @@ assent: "2000-09-06"
 
 # International Crimes and International Criminal Court Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/26-international-crimes-and-international-criminal-court-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/26/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 6 September 2000
 
@@ -2419,15 +2419,22 @@ Statute arts 90, 93(9)(a)
 
 - (a) the ICC makes a request for assistance; and
 - (b) the ICC has not previously made a final determination on whether or not Article 98(1) of the Statute applies to that request; and
-- (c) a request is made to the ICC to determine whether or not Article 98(1) applies to the request for surrender.
+- (c) a request is made to the ICC to determine whether or not Article 98(1) applies to the request for assistance.
 
-(3) If this subsection applies, the Minister may postpone the request for assistance until the ICC advises whether or not it wishes to proceed with the request for assistance.
+(3) If this subsection applies, the Attorney-General may postpone the request for assistance until the ICC advises whether or not it wishes to proceed with the request for assistance.
 
 (4) If the ICC advises that it does not intend to proceed with the request, the request for assistance must be refused.
 
 (5) If the ICC advises that it intends to proceed with the request for assistance, and there is no other ground for refusing or postponing the request, the request must continue to be dealt with under this Part.
 
 Statute art 98(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(2)(c): amended, on 7 August 2020, by [section 6(1)](../2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md#LMS245278) of the International Crimes and International Criminal Court Amendment Act 2020 (2020 No 39).
+- Section 120(3): amended, on 7 August 2020, by [section 6(2)](../2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md#LMS245278) of the International Crimes and International Criminal Court Amendment Act 2020 (2020 No 39).
+
+</details>
 
 ### Miscellaneous
 
@@ -5299,6 +5306,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[International Crimes and International Criminal Court Amendment Act 2020](../2020/39-international-crimes-and-international-criminal-court-amendment-act-2020.md#LMS245061) (2020 No 39)
 
 Courts Matters Act 2018 (2018 No 50): [section 101](../2018/50-courts-matters-act-2018.md#LMS29364)
 
