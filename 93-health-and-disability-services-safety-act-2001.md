@@ -9,9 +9,9 @@ assent: "2001-11-30"
 
 # Health and Disability Services (Safety) Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/93-health-and-disability-services-safety-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 30 November 2001
 
@@ -265,7 +265,13 @@ The Minister may, by written notice describing by name the standards concerned, 
 
 (1) The Minister may not delegate the power to approve standards or amendments of standards, or the power to revoke approvals of standards or amendments of standards.
 
-(2) Subsection (1) overrides [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) Subsection (1) overrides [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM120548"></a>
 
@@ -1665,6 +1671,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
