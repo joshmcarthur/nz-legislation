@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (Costs) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2018-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2018
+**Version as at:** 7 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -467,7 +467,7 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $102.27 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
 | 21 | Assessing results obtained from inspection and compliance auditing of a transitional or containment facility, determining whether to confirm that the facility can continue to be approved under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act and, if appropriate, issuing confirmation documentation<br>Development and maintenance of facility and operator administrative systems and processes, including legal and finance (invoicing) systems<br>Development and maintenance of databases and registers<br>Dealing with general and technical enquiries, including time spent in sourcing requested information and undertaking required research |  | $298.05 per annum for each registered facility | Facility operator |
 | *Auditing a ruminant protein control programme* |  |  |  |  |
-| 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $186.30 per hour for each inspector or authorised person involved who is employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or who is an agent of, or contracted to, the Ministry | Operator |
+| 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $186.30 per hour for each inspector or authorised person involved who is employed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or who is an agent of, or contracted to, the Ministry | Operator |
 | *Functions, powers, and duties not prescribed elsewhere in Schedule* |  |  |  |  |
 | 23 | Performing or exercising a function, power, or duty—<br>- (a) required to be undertaken under the Act or regulations made under the Act; and<br>- (b) not prescribed elsewhere in this schedule |  | \$102.27 per hour for each general inspector or biosecurity adviser involved<br>\$186.30 per hour for each veterinary inspector involved | Person whose actions result in the function, power, or duty being required |
 | 24 | Carrying out an activity relating to equivalences or Chief Technical Officer directions due to an individual or company’s non-compliance with import health standards or other import regulations, or providing advice, beyond an initial 15-minute period, to an importer in relation to the importation of goods |  | $102.27 per hour for each biosecurity adviser involved | Importer |
@@ -479,6 +479,7 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 - Schedule item 9: replaced, on 1 July 2018, by [regulation 4(2)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
 - Schedule item 11: replaced, on 1 July 2018, by [regulation 4(3)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
 - Schedule item 12: replaced, on 1 July 2018, by [regulation 4(4)](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44433) of the Biosecurity (Costs) Amendment Regulations 2018 (LI 2018/90).
+- Schedule item 22: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -503,6 +504,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Biosecurity (Costs) Amendment Regulations 2018](../2018/90-biosecurity-costs-amendment-regulations-2018.md#LMS44422) (LI 2018/90)
 
