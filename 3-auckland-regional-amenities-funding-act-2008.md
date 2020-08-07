@@ -9,9 +9,9 @@ assent: "2008-08-29"
 
 # Auckland Regional Amenities Funding Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2020-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2008/3-auckland-regional-amenities-funding-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/private/2008/3/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 29 August 2008
 
@@ -494,7 +494,7 @@ The Auckland Council must—
 - (c) funding is not available for any part of facilities or services that the specified amenity provides outside the Auckland region; and
 - (d) funding is not available for facilities or services that at any time in the 5 years immediately before the date on which the Funding Board or the Auckland Council applies this paragraph have been provided funding by—
   - (i) a Crown entity, as defined in [section 7(1)](../../public/2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
-  - (ii) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
+  - (ii) a department specified in [Part 1](../../public/2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020; and
 - (e) funding for the retention and preservation of a specified amenity’s library or collection takes priority over the amenity’s other expenses; and
 - (f) funding is available only if the specified amenity has made all reasonable endeavours to maximise its funding from other available funding sources; and
 - (g) total funding for all specified amenities assessed for a financial year must not exceed the maximum levy for that year under [section 34](#DLM1140097); and
@@ -512,6 +512,7 @@ The Auckland Council must—
 
 - Section 21(1): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 21(1)(d): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 21(1)(d)(ii): amended, on 7 August 2020, by [section 135](../../public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 21(1)(g): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 21(1)(h): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 21(2): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -979,12 +980,13 @@ The Auckland Council must include information about its dealings with, and payme
 (2) The specified amenity may receive public funding from any other funding agencies or sources, including—
 
 - (a) a central government agency; and
-- (b) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (b) a department specified in [Part 1](../../public/2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020.
 
 (3) The specified amenity may not receive funding from the Auckland Council for expenses that have been or are being funded under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 42(2)(b): amended, on 7 August 2020, by [section 135](../../public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 42(3): amended, on 1 November 2010, by [section 113(1)](../../public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 
 </details>
@@ -1448,6 +1450,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Auckland Regional Amenities Funding Amendment Act 2020](../2020/1-auckland-regional-amenities-funding-amendment-act-2020.md#LMS255266) (2020 No 1 (P))
 
