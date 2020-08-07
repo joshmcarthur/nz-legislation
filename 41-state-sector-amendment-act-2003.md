@@ -9,9 +9,21 @@ assent: "2003-08-01"
 
 # State Sector Amendment Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/41-state-sector-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/41-state-sector-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/41/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/41-state-sector-amendment-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/41-state-sector-amendment-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/41/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 1 August 2003
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Amendment Act 2003: repealed, on 7 August 2020, pursuant to [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,7 +47,7 @@ The Parliament of New Zealand enacts as follows:
 
 (2) Sections [6 to 11](#DLM201363) and [14 to 16](#DLM201378), so far as they relate to the Department for Courts or to the Ministry of Justice, come into force on 1 October 2003.
 
-(3) Section [12(2)](#DLM201376) and [(3)](#DLM201337), and Schedules [2](#DLM201397) and [3](#DLM201706) come into force on 1 October 2003.
+(3) Section [12(2) and (3)](#DLM201376), and Schedules [2](#DLM201397) and [3](#DLM201706) come into force on 1 October 2003.
 
 (4) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -59,7 +71,7 @@ The purpose of this Act is to—
 
 <a id="DLM201340"></a>
 
-#### 4 New sections [30A to 30L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) inserted
+#### 4 New sections 30A to 30L inserted
 
 The principal Act is amended by inserting, after section [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the following sections:
 
@@ -186,9 +198,9 @@ The principal Act is amended by inserting, after section [30](https://github.com
 
 <a id="DLM201361"></a>
 
-#### 5 Consequential amendment relating to new sections [30A to 30L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+#### 5 Consequential amendment relating to new sections 30A to 30L
 
-Section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the principal Act is amended by repealing subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+Section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the principal Act is amended by repealing subsection (2).
 
 ### Specific reorganisations
 
@@ -208,14 +220,14 @@ Section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 - (a) in relation to the Department of Social Welfare, the Ministry of Social Development; and
 - (b) in relation to the Department for Courts, the Ministry of Justice.
 
-(2) In subsection [(1)](#DLM201363) and in sections [7 to 16](#DLM201368), a reference to—
+(2) In subsection (1) and in sections [7 to 16](#DLM201368), a reference to—
 
 - (a) the Department of Social Welfare includes a reference to the Department known as the Ministry of Social Policy; and
 - (b) a reference to the Department of Work and Income includes a reference to the Department known as Work and Income New Zealand.
 
 <a id="DLM201368"></a>
 
-#### 7 Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) amended
+#### 7 Schedule 1 amended
 
 (1) The Schedule [1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the principal Act is amended—
 
@@ -224,7 +236,7 @@ Section [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/publi
 - (c) by omitting the item “Department of Social Welfare.” ; and
 - (d) by omitting the item “Department of Work and Income.”.
 
-(2) To avoid doubt, it is declared that the amendments made by subsection [(1)(b)](#DLM201368) and [(d)](#DLM201368) are made solely to facilitate the change in name of the Department of Work and Income, which continues to exist under the name of the Ministry of Social Development.
+(2) To avoid doubt, it is declared that the amendments made by subsection (1)(b) and (d) are made solely to facilitate the change in name of the Department of Work and Income, which continues to exist under the name of the Ministry of Social Development.
 
 <a id="DLM201369"></a>
 
@@ -268,9 +280,9 @@ Sections [60 to 61B](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 (2) After that transfer of functions,—
 
 - (a) the only employees of the appropriate successor department who are entitled to be bound by or enforce collective agreement A are those employees who are appointed to a position in the appropriate successor department that has been established (whether or not previously existing in the abolished department) to enable the appropriate successor department to perform the transferred functions; and
-- (b) the only employees of the appropriate successor department who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position other than a position referred to in paragraph [(a)](#DLM201373).
+- (b) the only employees of the appropriate successor department who are entitled to be bound by or enforce collective agreement B are those employees who hold, or are appointed to, a position other than a position referred to in paragraph (a).
 
-(3) Subsection [(2)](#DLM201373) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
+(3) Subsection (2) does not bind an employee to a collective agreement, or entitle an employee to be bound by or enforce a collective agreement, if the employee would not otherwise be bound by, or be entitled to be bound by or enforce, that agreement.
 
 (4) This section limits which employees may be bound by collective agreements (including collective employment contracts), and the coverage of those agreements, under Part [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the principal Act and sections [56(1)](../2000/24-employment-relations-act-2000.md#DLM59118), [57](../2000/24-employment-relations-act-2000.md#DLM59124), [62(3)](../2000/24-employment-relations-act-2000.md#DLM59143), [63(3)](../2000/24-employment-relations-act-2000.md#DLM59147), and [243](../2000/24-employment-relations-act-2000.md#DLM61491) of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
@@ -316,7 +328,7 @@ Sections [60 to 61B](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 - (a) applies to collective employment agreements subject to sections [8](#DLM201369) and [11](#DLM201373); but
 - (b) does not apply to individual employment agreements.
 
-(3) The **transitional period**, in relation to any department, ends on 1 October 2004 unless it is extended, under subsection [(4)](#DLM201379), in relation to the department.
+(3) The **transitional period**, in relation to any department, ends on 1 October 2004 unless it is extended, under subsection (4), in relation to the department.
 
 (4) The Governor-General may, by Order in Council, extend the transitional period in relation to the Department of Work and Income or any abolished department to any date specified in the order, and different dates may be specified in respect of different departments.
 
@@ -467,7 +479,7 @@ Omit from Part [1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 the 
 
 <a id="DLM201704"></a>
 
-###### [Disputes Tribunals Rules 1989](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md#DLM128837) (SR 1989/34)
+###### Disputes Tribunals Rules 1989 (SR 1989/34)
 
 Repeal rule [35A(5)](../../../secondary-legislation/pco-drafted/1989/34-disputes-tribunals-rules-1989.md#DLM128897) and substitute:
 
@@ -478,15 +490,15 @@ Repeal rule [35A(5)](../../../secondary-legislation/pco-drafted/1989/34-disputes
 
 <a id="DLM201705"></a>
 
-###### [Jury Rules 1990](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md#DLM140657) (SR 1990/226)
+###### Jury Rules 1990 (SR 1990/226)
 
-Omit from rule [24](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md#DLM141215) the words “the chief executive of the Department for Courts, after consultation with the Secretary for Justice” and substitute the words “the Secretary for Justice”.
+Omit from [rule 24](../../../secondary-legislation/pco-drafted/1990/226-jury-rules-1990.md#DLM141215) the words “the chief executive of the Department for Courts, after consultation with the Secretary for Justice” and substitute the words “the Secretary for Justice”.
 
 <a id="DLM201706"></a>
 
-## Schedule 3 Consequential amendments to Schedule 5 of [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) arising out of abolition of Department for Courts
+## Schedule 3 Consequential amendments to Schedule 5 of Privacy Act 1993 arising out of abolition of Department for Courts
 
-s [12(3)](#DLM201376)
+[s 12(3)](#DLM201376)
 
 <a id="DLM201707"></a>
 
@@ -558,16 +570,16 @@ Omit from the third column, opposite the item “Records of inmates”, the item
 
 Omit from the item relating to the Ministry of Justice in the third column, opposite the item “Records for inmates”, all the words after the words “Ministry of Justice”.
 
-**Legislative history**
+**Reprint notes**
 
-23 July 2001 Introduction (Bill 143-1)
+### 1 General
 
-31 July 2001 First reading and referral to Government Administration Committee
+This is a reprint of the State Sector Amendment Act 2003 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-4 September 2001 Discharged from Government Administration Committee
+### 2 About this reprint
 
-11 September 2001 Second reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-23, 24 July 2003 Committee of the whole House (Bill 143-2)
+### 3 Amendments incorporated in this reprint
 
-29 July 2003 Third reading
+Public Service Act 2020 (2020 No 40): [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958)
