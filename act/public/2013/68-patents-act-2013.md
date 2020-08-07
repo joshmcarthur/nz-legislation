@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 13 September 2013
 
@@ -3713,7 +3713,7 @@ In any proceeding before a court under this Act, the costs of the Commissioner a
 
 #### 217 Commissioner and Assistant Commissioners
 
-(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md),—
+(1) The chief executive of the Ministry must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157),—
 
 - (a) the Commissioner of Patents; and
 - (b) as many Assistant Commissioners of Patents as may be necessary for the purposes of this Act.
@@ -3721,6 +3721,12 @@ In any proceeding before a court under this Act, the costs of the Commissioner a
 (2) These persons are employees of the Ministry, and those appointments may be held separately or in conjunction with any other office in the Ministry.
 
 1953 No 64 [ss 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 217(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1419585"></a>
 
@@ -5620,6 +5626,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): Part 3 [subpart 10](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962233)
 
