@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 1 November 1961
 
@@ -449,7 +449,7 @@ provided that paragraph (c) shall not apply where the act was done or omitted by
 - (c) a New Zealand citizen ordinarily resident in New Zealand and who is—
   - (i) a member of the family of a person described in paragraph (a) or paragraph (b); or
   - (ii) a member of the staff of a New Zealand overseas post or a New Zealand overseas mission, whether or not an officer or employee of the Ministry of Foreign Affairs and Trade or a person employed under [section 10](../1988/159-external-relations-act-1988.md#DLM138735) of the Foreign Affairs Act 1988; or
-  - (iii) an officer or employee of the State services (as defined in section 2(1) of the State Sector Act 1988), or of New Zealand Trade and Enterprise (as established by the [New Zealand Trade and Enterprise Act 2003](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197075)), who is serving in a New Zealand overseas post or a New Zealand overseas mission.
+  - (iii) an officer or employee of the State services (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), or of New Zealand Trade and Enterprise (as established by the [New Zealand Trade and Enterprise Act 2003](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197075)), who is serving in a New Zealand overseas post or a New Zealand overseas mission.
 
 (2) Where—
 
@@ -478,6 +478,7 @@ and he or she may be remanded in custody or on bail, notwithstanding that the co
 - Section 8A(1)(b): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 8A(1)(c)(ii): amended, on 1 July 1993, pursuant to [section 2(3)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302521) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
 - Section 8A(1)(c)(ii): amended, on 1 July 1993, by [section 6(1)](../1993/48-foreign-affairs-amendment-act-1993.md#DLM302525) of the Foreign Affairs Amendment Act 1993 (1993 No 48).
+- Section 8A(1)(c)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8A(1)(c)(iii): amended, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
 - Section 8A(3): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 8A(4): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
@@ -4781,9 +4782,18 @@ the court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 (1) For the purposes of this section,—
 
-**female genital mutilation** means the excision, infibulation, or mutilation of the whole or part of the labia majora, labia minora, or clitoris of any person
+**female genital mutilation**—
+
+- (a) means the excision, infibulation, or mutilation of the whole or part of the female genitalia of any person; and
+- (b) includes—
+  - (i) the partial or total removal of the clitoris, labia majora, labia minora, or prepuce, or any combination of these:
+  - (ii) the narrowing of the vaginal opening by cutting or repositioning the labia majora or the labia minora, or both:
+  - (iii) other harmful procedures carried out on any part of the female genitalia, such as pricking, piercing, incising, scraping, or cauterising; but
+- (c) does not include a procedure carried out for cosmetic or enhancement purposes only
 
 **midwife** means a health practitioner who is, or is deemed to be, registered with the Midwifery Council established by [section 114(3)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of midwifery
+
+**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing
 
 **sexual reassignment procedure** means any surgical procedure that is performed for the purposes of altering (whether wholly or partly) the genital appearance of a person to the genital appearance of a person of the opposite sex
 
@@ -4798,11 +4808,11 @@ the court shall impose a sentence of imprisonment (within the meaning of [sectio
 
 - (a) any medical or surgical procedure (including a sexual reassignment procedure) that is performed on any person—
   - (i) for the benefit of that person's physical or mental health; and
-  - (ii) by a medical practitioner:
+  - (ii) by a medical practitioner or nurse:
 - (b) any medical or surgical procedure that is performed on any person—
   - (i) while that person is in labour or immediately after that person gives birth; and
   - (ii) for the benefit of that person's health or the health of the child; and
-  - (iii) by a medical practitioner or a midwife or a trainee health professional, or by any other person in any case where the case is urgent and no medical practitioner or midwife or trainee health professional is available.
+  - (iii) by a medical practitioner, midwife, nurse, or trainee health professional, or, if the case is urgent and none of them are available, by any other person.
 
 (4) In determining, for the purposes of subsection (3), whether or not any medical or surgical procedure is performed on any person for the benefit of that person's physical or mental health, no account shall be taken of the effect on that person of any belief on the part of that person or any other person that the procedure is necessary or desirable as, or as part of, a cultural, religious, or other custom or practice.
 
@@ -4815,10 +4825,13 @@ the court shall impose a sentence of imprisonment (within the meaning of [sectio
 <details><summary>Amendment history</summary>
 
 - Section 204A: inserted, on 1 January 1996, by section 3 of the Crimes Amendment Act 1995 (1995 No 49).
+- Section 204A(1) **female genital mutilation**: replaced, on 7 August 2020, by [section 4(1)](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289817) of the Crimes (Definition of Female Genital Mutilation) Amendment Act 2020 (2020 No 53).
 - Section 204A(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 204A(1) **nurse**: inserted, on 7 August 2020, by [section 4(2)](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289817) of the Crimes (Definition of Female Genital Mutilation) Amendment Act 2020 (2020 No 53).
 - Section 204A(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 204A(1) **trainee health professional** paragraph (b): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
-- Section 204A(3)(b)(iii): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Section 204A(3)(a)(ii): amended, on 7 August 2020, by [section 4(3)](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289817) of the Crimes (Definition of Female Genital Mutilation) Amendment Act 2020 (2020 No 53).
+- Section 204A(3)(b)(iii): replaced, on 7 August 2020, by [section 4(4)](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289817) of the Crimes (Definition of Female Genital Mutilation) Amendment Act 2020 (2020 No 53).
 
 </details>
 
@@ -10536,6 +10549,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crimes (Definition of Female Genital Mutilation) Amendment Act 2020](../2020/53-crimes-definition-of-female-genital-mutilation-amendment-act-2020.md#LMS289801) (2020 No 53)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
