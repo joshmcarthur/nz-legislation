@@ -9,9 +9,9 @@ assent: "2009-04-21"
 
 # Criminal Proceeds (Recovery) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/8-criminal-proceeds-recovery-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/8/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 21 April 2009
 
@@ -115,7 +115,7 @@ This Act comes into force on 1 December 2009.
   - (iii) receiving or making a gift of property; and
   - (iv) registering an interest in property
 
-**department** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **document**—
 
@@ -230,6 +230,7 @@ This Act comes into force on 1 December 2009.
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **financial institution**: substituted, on 17 October 2009, by [section 161(2)](35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 5(1) **lawyer**: replaced, on 25 February 2012, by [section 4](../2012/9-criminal-proceeds-recovery-amendment-act-2012.md#DLM4014307) of the Criminal Proceeds (Recovery) Amendment Act 2012 (2012 No 9).
 - Section 5(1) **prosecutor** paragraph (b)(ii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1563,7 +1564,7 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 
 - (a) delegate all or any of the functions and powers conferred or imposed on the Official Assignee by or under this Act to the following persons:
   - (i) the Deputy Official Assignee for New Zealand; or
-  - (ii) an Official Assignee or Deputy Official Assignee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+  - (ii) an Official Assignee or Deputy Official Assignee appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (b) delegate all or any of the functions and powers conferred or imposed on the Official Assignee under [subpart 7](#DLM1451282) of Part 2 to any member of the police or any class of member of the police.
 
 (2) A delegation under subsection (1)—
@@ -1574,6 +1575,12 @@ If a court makes an instrument forfeiture order, the Official Assignee must, as 
 (3) The power of the Official Assignee to delegate under subsection (1) does not limit any power of delegation conferred on the Official Assignee by any other Act.
 
 1991 No 120 [s 86(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88(1)(a)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1451241"></a>
 
@@ -3636,6 +3643,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 11](../2019/56-statutes-amendment-act-2019.md#LMS58936)
 
