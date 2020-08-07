@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 1 December 1977
 
@@ -43,9 +43,9 @@ An Act to make better provision with respect to the status of New Zealand citize
 
 **Armed Forces** has the meaning given to it by [section 2](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
-**Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of Her Majesty's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**Crown service under the New Zealand Government** means the service of the Crown under the Government of New Zealand or under the Government of a New Zealand mandated territory or New Zealand trust territory, whether that service is in any part of Her Majesty's realms and territories or elsewhere; and includes employment in any of the State Services, as that term is defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
-**employee** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, except that it includes—
+**employee** has the meaning given to it by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, except that it includes—
 
 - (a) any chief executive
 - (b) *\[Repealed\]*
@@ -75,8 +75,10 @@ An Act to make better provision with respect to the status of New Zealand citize
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **Armed Forces**: inserted, on 18 November 1992, by [section 2(2)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 2(1) **Crown service under the New Zealand Government**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **Crown service under the New Zealand Government**: amended, on 18 November 1992, by [section 2(1)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
 - Section 2(1) **employee**: inserted, on 18 November 1992, by [section 2(2)](../1992/104-citizenship-amendment-act-1992.md#DLM280673) of the Citizenship Amendment Act 1992 (1992 No 104).
+- Section 2(1) **employee**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **employee** paragraph (b): repealed, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 2(1) **ordinarily resident**: repealed, on 21 April 2005, by [section 3](../2005/43-citizenship-amendment-act-2005.md#DLM346739) of the Citizenship Amendment Act 2005 (2005 No 43).
 
@@ -1151,6 +1153,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 6](../2019/56-statutes-amendment-act-2019.md#LMS58908)
 
