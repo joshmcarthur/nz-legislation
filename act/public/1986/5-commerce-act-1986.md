@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 April 1986
 
@@ -1097,7 +1097,7 @@ In this Act, in relation to a cartel provision,—
 
 (1) No cartel provision is enforceable.
 
-(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in any contract to which [section 31](#DLM88272), [32](#DLM88273), [33](#DLM88274), 44A(4) or (5), or 44B applies.
+(2) However, nothing in subsection (1) affects the enforceability of a cartel provision in any contract to which [section 31](#DLM88272), [32](#DLM88273), [33](#DLM88274), [44A(4) or (5)](#LMS239751), or [44B](#LMS239768) applies.
 
 <details><summary>Amendment history</summary>
 
@@ -1776,7 +1776,7 @@ In this Part, unless the context otherwise requires,—
 
 **competition study** means a study of any factors that may affect competition for the supply or acquisition of goods or services
 
-**department** means a department of the public service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** means a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **organisation** means any of the following:
 
@@ -1787,6 +1787,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 48: inserted, on 26 October 2018, by [section 4](../2018/42-commerce-amendment-act-2018.md#LMS25525) of the Commerce Amendment Act 2018 (2018 No 42).
+- Section 48 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5999,11 +6000,11 @@ as the case may be, to which the application relates, will in all the circumstan
 
 This section and [sections 65AA to 65AD](#LMS348997) are repealed immediately after the expiry of the 6-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-25
+2021-12-21
 
 [Commerce Act 1986](#DLM87622)
 
-Sections 65AA to 65AE are repealed six month after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (25 June 2020, UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006))
+Sections 65AA to 65AE are repealed six months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) (21 June 2021 (renewed by https://gazette.govt.nz/notice/id/2021-go935), UNLESS an earlier expiry or revocation date is notified; OR the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006))
 
 <details><summary>Amendment history</summary>
 
@@ -9114,6 +9115,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
