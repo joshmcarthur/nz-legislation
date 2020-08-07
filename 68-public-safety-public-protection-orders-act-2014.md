@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 11 December 2014
 
@@ -1039,7 +1039,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
 
-(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 must take all practicable steps to ensure that every recording of a resident call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings (or no further proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+(3) The Commissioner of Police or, as the case may be, the chief executive or board of a public service agency must take all practicable steps to ensure that every recording of a resident call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings (or no further proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
 (4) Nothing in subsections (1) and (3) applies to any record of any information adduced in proceedings in any court or tribunal.
 
@@ -1052,7 +1052,19 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (7) Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
 
+(8) For the purpose of subsection (3),—
+
+- (a) **public service agency** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
+- (b) if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
+
 2004 No 50 [s 120](../2004/50-corrections-act-2004.md#DLM296092)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 59(8): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4751183"></a>
 
@@ -2157,7 +2169,7 @@ For the purposes of any review under [section 15](#DLM4751108) or [87](#DLM47512
 
 #### 115 Appointment of residence manager
 
-(1) For every residence that is not subject to a residence management contract, the chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
+(1) For every residence that is not subject to a residence management contract, the chief executive must appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)—
 
 - (a) a suitable person as the residence manager; and
 - (b) a suitable person as the deputy residence manager; and
@@ -2170,6 +2182,12 @@ For the purposes of any review under [section 15](#DLM4751108) or [87](#DLM47512
 - (c) as many other suitable persons as are required as employees for the purposes of the residence.
 
 (3) A person must not perform any functions under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) while that person is a residence manager or an employee for the purposes of the residence.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4751248"></a>
 
@@ -2346,9 +2364,15 @@ For the purposes of any review under [section 15](#DLM4751108) or [87](#DLM47512
 
 (2) Every other member of the review panel must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies.
 
-(3) A person is not employed in the service of the Crown, for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), merely as a result of being a member of the review panel.
+(3) A person is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), merely as a result of being a member of the review panel.
 
 2002 No 10 [s 122](../2002/10-parole-act-2002.md#DLM140114)
+
+<details><summary>Amendment history</summary>
+
+- Section 125(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4751259"></a>
 
@@ -2440,20 +2464,32 @@ Nothing in this Act limits the operation of [Part 2](../1989/106-crimes-of-tortu
 - (b) the requirements of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), as if the residence were a residence managed by the department; and
 - (c) the requirements of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528), as if records relating to the residence and to residents in the residence were records created or received by the department; and
 - (d) all relevant international obligations and standards; and
-- (e) the requirements of [sections 56(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract residence.
+- (e) the requirements of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74(2)](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract residence.
 
 2004 No 50 [s 199](../2004/50-corrections-act-2004.md#DLM297119)
+
+<details><summary>Amendment history</summary>
+
+- Section 131(2)(e): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4751268"></a>
 
 #### 132 Delegation of powers and functions of contractor
 
-Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, those sections of that Act apply in relation to a contract residence as if—
+Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, those sections of that Act apply in relation to a contract residence as if—
 
 - (a) the contractor were the chief executive of the department; and
 - (b) each staff member of the residence were an employee of the department.
 
 2004 No 50 [s 199A](../2004/50-corrections-act-2004.md#DLM2633812)
+
+<details><summary>Amendment history</summary>
+
+- Section 132: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4751269"></a>
 
@@ -2699,6 +2735,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
