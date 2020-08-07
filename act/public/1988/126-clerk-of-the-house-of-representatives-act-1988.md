@@ -9,9 +9,9 @@ assent: "1988-07-29"
 
 # Clerk of the House of Representatives Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/126/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 29 July 1988
 
@@ -227,25 +227,27 @@ The Clerk of the House of Representatives shall be responsible to the Speaker of
 
 <a id="DLM135683"></a>
 
-#### 17 Functions of State Services Commissioner in relation to Office
+#### 17 Functions of Public Service Commissioner in relation to Office
 
-(1) The State Services Commissioner may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the State Services Commissioner by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(1) The Public Service Commissioner may from time to time, at the request of the Speaker of the House of Representatives, exercise in respect of the Office of the Clerk of the House of Representatives any of the functions conferred on the Public Service Commissioner by [section 44](../2020/40-public-service-act-2020.md#LMS356898) of the Public Service Act 2020.
 
-(1A) The State Services Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Office of the Clerk of the House of Representatives and its separation from the executive government.
+(1A) The Public Service Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Office of the Clerk of the House of Representatives and its separation from the executive government.
 
-(2) For the purposes of this section, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 shall apply with all necessary modifications and as if the Office of the Clerk of the House of Representatives were a department within the meaning of that Act and as if the Clerk of the House of Representatives were the chief executive of that department.
+(2) For the purposes of this section, [section 44](../2020/40-public-service-act-2020.md#LMS356898) of the Public Service Act 2020 shall apply with all necessary modifications and as if the Office of the Clerk of the House of Representatives were a department within the meaning of that Act and as if the Clerk of the House of Representatives were the chief executive of that department.
 
-(3) The Clerk of the House of Representatives must consult the State Services Commissioner before issuing any code of conduct in the exercise of his or her functions under [section 3(d)](#DLM135661).
+(3) *\[Repealed\]*
 
-(4) The State Services Commissioner may advise the Speaker of the House of Representatives on any matter concerning ethics, values, and standards in relation to the Office of the Clerk.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 17 heading: amended, on 18 July 2013, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 17(1): amended, on 18 July 2013, by [section 63(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 17 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 17(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 17(1A): inserted, on 18 July 2013, by [section 63(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
-- Section 17(3): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 17(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Section 17(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 17(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 17(3): repealed, on 7 August 2020, by [section 107](../2020/40-public-service-act-2020.md#LMS359105) of the Public Service Act 2020 (2020 No 40).
+- Section 17(4): repealed, on 7 August 2020, by [section 107](../2020/40-public-service-act-2020.md#LMS359105) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -279,11 +281,18 @@ The Clerk of the House of Representatives shall notify the members of the staff 
 
 #### 22 Review of appointments
 
-(1) The Clerk of the House of Representatives shall establish, after consultation with the State Services Commission, a procedure for reviewing appointments made under [section 18](#DLM135686) that are the subject of any complaint by a member of the staff of the Office of the Clerk of the House of Representatives.
+(1) The Clerk of the House of Representatives shall establish a procedure for reviewing appointments made under [section 18](#DLM135686) that are the subject of any complaint by a member of the staff of the Office of the Clerk of the House of Representatives.
 
 (2) The procedure shall be approved by the Speaker of the House of Representatives before being established.
 
-(3) The Clerk of the House of Representatives may from time to time, after consultation with the State Services Commission and with the approval of the Speaker of the House of Representatives, amend or replace any procedure established under this section.
+(3) The Clerk of the House of Representatives may from time to time, with the approval of the Speaker of the House of Representatives, amend or replace any procedure established under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1): amended, on 7 August 2020, by [section 108(1)](../2020/40-public-service-act-2020.md#LMS359106) of the Public Service Act 2020 (2020 No 40).
+- Section 22(3): amended, on 7 August 2020, by [section 108(2)](../2020/40-public-service-act-2020.md#LMS359106) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM135691"></a>
 
@@ -295,7 +304,13 @@ The Clerk of the House of Representatives may, subject to any conditions of empl
 
 #### 24 Employment principles
 
-The Clerk of the House of Representatives shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if he or she were the chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+The Clerk of the House of Representatives shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if he or she were the chief executive of a department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 24: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Employment relations
 
@@ -323,16 +338,14 @@ Except as otherwise provided in [section 26](#DLM135699), the [Employment Relati
 
 (1) The Clerk of the House of Representatives must negotiate under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) every collective agreement applicable to employees appointed under [section 18](#DLM135686).
 
-(2) The Clerk of the House of Representatives must conduct the negotiations—
-
-- (a) with a union of which employees are members; and
-- (b) in consultation with the State Services Commissioner.
+(2) The Clerk of the House of Representatives must conduct the negotiations with a union of which employees are members.
 
 (3) In this section, **union** has the meaning given to that term by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
 - Section 26: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 26(2): replaced, on 7 August 2020, by [section 109](../2020/40-public-service-act-2020.md#LMS359107) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -369,7 +382,13 @@ Except as otherwise provided in [section 26](#DLM135699), the [Employment Relati
 - (a) the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000):
 - (b) entitlement to leave of absence.
 
-(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of that person's appointment under this Act as an officer of the House of Representatives.
+(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of that person's appointment under this Act as an officer of the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Financial provisions
 
@@ -487,11 +506,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [sections 107–109](../2020/40-public-service-act-2020.md#LMS359105), [135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69): [Part 1](../2019/69-parliamentary-agencies-delegations-legislation-act-2019.md#LMS234677)
 
 State Sector Amendment Act 2013 (2013 No 49): [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md)
-
-State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
 
 Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54): [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443)
 
