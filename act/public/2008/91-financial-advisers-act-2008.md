@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 27 September 2008
 
@@ -403,7 +403,7 @@ In this Act, unless the context otherwise requires,—
 
 **standard conditions** means standard terms and conditions for the time being approved by the FMA under [section 147A](#DLM3084536) or [147C](#DLM3084538) and in force under [section 147D](#DLM3084539)
 
-**State services** has the meaning given to it in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**State services** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **State services employee** means an employee or chief executive in any part of the State services, whether paid by salary, wages, or otherwise
 
@@ -530,6 +530,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **security**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **standard conditions**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **standard conditions**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 5 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5 **statutory officer**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **tax agent**: amended, on 18 March 2019, by [section 367](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55708) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 5 **teaching position**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -5916,6 +5917,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
