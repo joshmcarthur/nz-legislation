@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # New Zealand Railways Corporation Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/119-new-zealand-railways-corporation-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/119/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 23 October 1981
 
@@ -183,7 +183,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 
 (8) The powers of the Corporation shall not be affected by any vacancy in its membership.
 
-(9) No person shall be deemed to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), or in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), by reason only of his being a director of the Corporation.
+(9) No person shall be deemed to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), or in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), by reason only of his being a director of the Corporation.
 
 (10) The Corporation shall be a body corporate with perpetual succession and a common seal and, subject to this Act, is capable of acquiring, holding, and disposing of real and personal property, and of suing and being sued, and of doing and suffering all other acts and things that bodies corporate may do and suffer.
 
@@ -197,7 +197,7 @@ The Corporation shall not be an instrument of the Executive Government of New Ze
 - Section 4(3): amended, on 6 August 2010, by [section 6(1)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(6): substituted, on 6 August 2010, by [section 6(2)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
 - Section 4(7): substituted, on 6 August 2010, by [section 6(3)](../2010/100-new-zealand-railways-corporation-amendment-act-2010.md#DLM2925012) of the New Zealand Railways Corporation Amendment Act 2010 (2010 No 100).
-- Section 4(9): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 4(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2657,6 +2657,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
@@ -2716,8 +2718,6 @@ Telecommunications Amendment Act 1988 (1988 No 164): section 25(2)
 Rating Powers Act 1988 (1988 No 97): section 209(1)
 
 New Zealand Railways Corporation Amendment Act 1988 (1988 No 76)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 New Zealand Railways Corporation Amendment Act 1987 (1987 No 80)
 
