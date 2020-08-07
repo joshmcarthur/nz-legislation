@@ -9,9 +9,9 @@ assent: "2000-04-03"
 
 # Protected Disclosures Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/7-protected-disclosures-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/7/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 3 April 2000
 
@@ -52,7 +52,7 @@ This Act comes into force on 1 January 2001.
   - (vi) the Parliamentary Commissioner for the Environment:
   - (vii) the Independent Police Conduct Authority:
   - (viii) the Solicitor-General:
-  - (ix) the State Services Commissioner:
+  - (ix) the Public Service Commissioner:
   - (x) the Health and Disability Commissioner; and
 - (b) includes the head of every public sector organisation, whether or not mentioned in paragraph (a); and
 - (c) includes a private sector body which comprises members of a particular profession or calling and which has power to discipline its members; but
@@ -121,6 +121,7 @@ whether the wrongdoing occurs before or after the commencement of this Act
 <details><summary>Amendment history</summary>
 
 - Section 3(1) **appropriate authority** paragraph (a)(vii): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 3(1) **appropriate authority** paragraph (a)(ix): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(1) **classified information**: inserted, on 28 September 2017, by [section 319](../2017/10-intelligence-and-security-act-2017.md#DLM6921451) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 3(1) **employee** paragraph (b): substituted, on 2 October 2000, by [section 240](24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 3(1) **employee** paragraph (e): amended, on 6 May 2009, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/11-protected-disclosures-amendment-act-2009.md) of the Protected Disclosures Amendment Act 2009 (2009 No 11).
@@ -719,6 +720,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Intelligence and Security Act 2017 (2017 No 10): [sections 319](../2017/10-intelligence-and-security-act-2017.md#DLM6921451), [320](../2017/10-intelligence-and-security-act-2017.md#DLM6921454), [335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
