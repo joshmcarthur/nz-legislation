@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 10 July 2017
 
@@ -4425,12 +4425,12 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 
 #### 231 Registrar-General of Land
 
-(1) There must be a Registrar-General of Land appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) There must be a Registrar-General of Land appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) Unless the person is a barrister and solicitor of the High Court, no person may be—
 
 - (a) appointed Registrar-General of Land; or
-- (b) directed under [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to exercise or perform a power or duty of the Registrar-General.
+- (b) directed under [clause 2(1)](../2020/40-public-service-act-2020.md#LMS219507) of Schedule 8 of the Public Service Act 2020 to exercise or perform a power or duty of the Registrar-General.
 
 (3) In exercising or performing the powers and duties of the Registrar, the Registrar and every delegate of the Registrar must have regard to the following objectives:
 
@@ -4440,6 +4440,13 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 - (d) to ensure the maintenance of the integrity of the register and the right to claim compensation under [subpart 3](#DLM6731188) of Part 2.
 
 1952 No 52 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 231(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 231(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6731452"></a>
 
@@ -4474,7 +4481,7 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 - (b) specific; or
 - (c) limited to performing a duty or exercising a power in relation to a particular activity or operation or class of activity or operation.
 
-(4) A delegation may be made to a person whether or not that person is an employee of the department or of any other department or ministry of the Public Service.
+(4) A delegation may be made to a person whether or not that person is an employee of the department or of any other department or ministry of the public service.
 
 (5) A delegation—
 
@@ -4493,6 +4500,12 @@ This section is repealed on the expiry of 3 years after the date on which sectio
 (9) A person to whom a duty or power is delegated who is not an employee of the department must, if requested to do so, produce evidence of the delegation.
 
 1952 No 52 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 233(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6731454"></a>
 
@@ -9717,6 +9730,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 131–133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479)
 
