@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 19 December 1989
 
@@ -215,7 +215,7 @@ This Act binds the Crown.
 - (a) a Registrar of Radio Frequencies; and
 - (b) 1 or more Deputy Registrars of Radio Frequencies.
 
-(2) Each Registrar and Deputy Registrar must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by the Secretary.
+(2) Each Registrar and Deputy Registrar must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by the Secretary.
 
 (3) Subject to the control of the Registrar, a Deputy Registrar has and may exercise or perform all the powers, duties, and functions of the Registrar.
 
@@ -224,6 +224,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 4: substituted, on 20 September 2007, by [section 5](../2007/75-radiocommunications-amendment-act-2007.md#DLM968490) of the Radiocommunications Amendment Act 2007 (2007 No 75).
+- Section 4(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2842,7 +2843,7 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 #### 130 Approval of radio engineers
 
-(1) The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57D](#DLM196963).
+(1) The Secretary may from time to time, on application made on the form provided for the purpose by the Secretary, grant to an applicant an approval authorising the applicant to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57D](#DLM196972).
 
 (2) The Secretary shall not approve a person under subsection (1) unless the person is, by reason of his or her qualifications and experience in radio engineering, a suitable person to give certificates for the purposes of [sections 25](#DLM196550), [39](#DLM196908), [40](#DLM196910), and [57D](#DLM196972).
 
@@ -4504,7 +4505,7 @@ This Act comes into force on a date to be fixed by the Governor-General by Order
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Radiocommunications Amendment Act 2000 brought into force, on 12 October 2001, by the [Radiocommunications Amendment Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71504) (SR 2001/239).
+- Section 2: Radiocommunications Amendment Act 2000 brought into force, on 12 October 2001, by [clause 2](../../../secondary-legislation/pco-drafted/2001/239-radiocommunications-amendment-act-commencement-order-2001.md#DLM71509) of the Radiocommunications Amendment Act Commencement Order 2001 (SR 2001/239).
 
 </details>
 
@@ -4564,6 +4565,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
@@ -4629,7 +4632,7 @@ Radiocommunications Amendment Act 1994 (1994 No 57)
 
 Radiocommunications Amendment Act (No 2) 1990 (1990 No 104)
 
-Commerce Amendment Act 1990 (1990 No 41): [section 47](../1990/41-commerce-amendment-act-1990.md#DLM210495)
+Commerce Amendment Act 1990 (1990 No 41): [section 47](../1990/41-commerce-amendment-act-1990.md#DLM210901)
 
 Radiocommunications Amendment Act 1990 (1990 No 22)
 
