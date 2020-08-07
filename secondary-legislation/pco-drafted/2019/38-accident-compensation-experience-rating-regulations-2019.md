@@ -10,9 +10,9 @@ gazetted: "2019-02-28"
 
 # Accident Compensation (Experience Rating) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/38-accident-compensation-experience-rating-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -103,11 +103,14 @@ These regulations come into force on 1 April 2019.
 These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101870) levies and the self-employed and shareholder-employee levies that are payable for—
 
 - (a) *\[Revoked\]*
-- (b) the tax year starting on 1 April 2020 and ending on 31 March 2021.
+- (b) the tax year starting on 1 April 2020 and ending on 31 March 2021; and
+- (c) the tax year starting on 1 April 2021 and ending on 31 March 2022.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 5(a): revoked, on 1 April 2020, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
+- Regulation 5(b): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 5(c): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -124,7 +127,8 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 **applicable levy year** means whichever of the following is the levy year in relation to which the levy payer’s adjustment is to be assessed:
 
 - (a) *\[Revoked\]*
-- (b) the 2020/21 levy year
+- (b) the 2020/21 levy year:
+- (c) the 2021/22 levy year
 
 **arrangement** has the meaning given to it by [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -141,7 +145,11 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - (b) in relation to the levy year starting on 1 April 2020 and ending on the close of 31 March 2021, means the period consisting of—
   - (i) the tax year starting on 1 April 2018 and ending on the close of 31 March 2019 (*see* [Schedule 2](#LMS158441)); and
   - (ii) the tax year starting on 1 April 2017 and ending on the close of 31 March 2018 (*see* [Schedule 2](#LMS158441)); and
-  - (iii) the tax year starting on 1 April 2016 and ending on the close of 31 March 2017 (*see* [Schedule 3](#LMS158443))
+  - (iii) the tax year starting on 1 April 2016 and ending on the close of 31 March 2017 (*see* [Schedule 3](#LMS158443)); and
+- (c) in relation to the levy year starting on 1 April 2021 and ending on the close of 31 March 2022, means the period consisting of—
+  - (i) the tax year starting on 1 April 2019 and ending on the close of 31 March 2020 (*see* [Schedule 2](#LMS158441)); and
+  - (ii) the tax year starting on 1 April 2018 and ending on the close of 31 March 2019 (*see* [Schedule 2](#LMS158441)); and
+  - (iii) the tax year starting on 1 April 2017 and ending on the close of 31 March 2018 (*see* [Schedule 2](#LMS158441))
 
 **levy payer**,—
 
@@ -173,7 +181,11 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 - (b) in relation to the tax years that form part of the experience period for the applicable levy year starting on 1 April 2020 and ending on the close of 31 March 2021, are as follows:
   - (i) for the tax year starting on 1 April 2018 and ending on the close of 31 March 2019, $32,760:
   - (ii) for the tax year starting on 1 April 2017 and ending on the close of 31 March 2018, $31,720:
-  - (iii) for the tax year starting on 1 April 2016 and ending on the close of 31 March 2017, $30,680
+  - (iii) for the tax year starting on 1 April 2016 and ending on the close of 31 March 2017, $30,680; and
+- (c) in relation to the tax years that form part of the experience period for the applicable levy year starting on 1 April 2021 and ending on the close of 31 March 2022, are as follows:
+  - (i) for the tax year starting on 1 April 2019 and ending on the close of 31 March 2020, $32,760:
+  - (ii) for the tax year starting on 1 April 2018 and ending on the close of 31 March 2019, $32,760:
+  - (iii) for the tax year starting on 1 April 2017 and ending on the close of 31 March 2018, $31,720
 
 **qualifying claim**,—
 
@@ -260,12 +272,18 @@ These regulations apply to the [section 167(4)(a)](../../../act/public/2001/49-i
 <details><summary>Amendment history</summary>
 
 - Regulation 6(1) **applicable levy year** paragraph (a): revoked, on 1 April 2020, by [regulation 6(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
+- Regulation 6(1) **applicable levy year** paragraph (b): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 6(1) **applicable levy year** paragraph (c): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Regulation 6(1) **experience period** paragraph (a): revoked, on 1 April 2020, by [regulation 6(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
+- Regulation 6(1) **experience period** paragraph (b)(iii): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 6(1) **experience period** paragraph (c): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Regulation 6(1) **experience rating modification**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **industry peer group**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **industry size modification**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **LRG modifier**: inserted, on 1 April 2020, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **minimum liable earnings** paragraph (a): revoked, on 1 April 2020, by [regulation 6(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
+- Regulation 6(1) **minimum liable earnings** paragraph (b)(iii): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 6(1) **minimum liable earnings** paragraph (c): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Regulation 6(1) **non-industry peer group**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **qualifying claim**: replaced, on 1 April 2020, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
 - Regulation 6(1) **whole group**: revoked, on 1 April 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
@@ -634,21 +652,33 @@ The Corporation must determine the credibility weightings referred to in [regula
 
 #### 15E Calculation of experience period modifier
 
-For the purposes of [regulation 12(5)](#LMS158351), the Corporation must calculate the levy payer’s experience period modifier using the following formula:
+(1) For the purposes of [regulation 12(5)](#LMS158351), the Corporation must calculate the levy payer’s experience period modifier using the following formula:
 
 (year 1 tax year modifier × 40 ÷ 210) + (year 2 tax year modifier × 70 ÷ 210) + (year 3 tax year modifier × 100 ÷ 210)
 
-*where—*
+(2) In subclause (1),—
 
-**year 1 tax year modifier**, in relation to the levy year starting on 1 April 2020 and ending on the close of 31 March 2021, means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2016 and ending on the close of 31 March 2017
+- (a) in relation to the levy year starting on 1 April 2020 and ending at the close of 31 March 2021,—
 
-**year 2 tax year modifier**, in relation to the levy year starting on 1 April 2020 and ending on the close of 31 March 2021, means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2017 and ending on the close of 31 March 2018
+  **year 1 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2016 and ending at the close of 31 March 2017
 
-**year 3 tax year modifier**, in relation to the levy year starting on 1 April 2020 and ending on the close of 31 March 2021, means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2018 and ending on the close of 31 March 2019.
+  **year 2 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2017 and ending at the close of 31 March 2018
+
+  **year 3 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2018 and ending at the close of 31 March 2019; and
+
+- (b) in relation to the levy year starting on 1 April 2021 and ending at the close of 31 March 2022,—
+
+  **year 1 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2017 and ending at the close of 31 March 2018
+
+  **year 2 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2018 and ending at the close of 31 March 2019
+
+  **year 3 tax year modifier** means the tax year modifier calculated in accordance with [regulation 15D](#LMS330702) for the tax year starting on 1 April 2019 and ending at the close of 31 March 2020.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 15E: inserted, on 1 April 2020, by [regulation 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/24-accident-compensation-experience-rating-amendment-regulations-2020.md) of the Accident Compensation (Experience Rating) Amendment Regulations 2020 (LI 2020/24).
+- Regulation 15E(1): amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Regulation 15E(2): inserted, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -1418,9 +1448,15 @@ If the Corporation’s exercise of its grouping power in [regulation 18](#LMS158
 
 <a id="LMS158441"></a>
 
-## Schedule 2 Levy risk groups for experience period tax years 1 April 2017 to 31 March 2018, and 1 April 2018 to 31 March 2019
+## Schedule 2 Levy risk groups for experience period tax years 1 April 2017 to 31 March 2018, 1 April 2018 to 31 March 2019, and 1 April 2019 to 31 March 2020
 
 [r 6](#LMS158324)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 heading: amended, on 7 August 2020, by [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
 
 | **LRG** | **LRG description** |  | **Classification unit number** |  | **Classification unit** |
 | --- | --- | --- | --- | --- | --- |
@@ -2557,6 +2593,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../../../act/public/2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
