@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 November 1994
 
@@ -5995,7 +5995,7 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 
 #### 193 Power to appoint agents to collect maritime levies
 
-(1) The Director may appoint the chief executive of the New Zealand Customs Service or the holder for the time being of any office (whether or not within the Public Service) or any other person to be the agent of the Director for the purpose of collecting maritime levies or any class of maritime levies.
+(1) The Director may appoint the chief executive of the New Zealand Customs Service or the holder for the time being of any office (whether or not within the public service) or any other person to be the agent of the Director for the purpose of collecting maritime levies or any class of maritime levies.
 
 (2) Any appointment under subsection (1) may—
 
@@ -6008,6 +6008,7 @@ whether or not persons levied use, or the ship in respect of which the levy aris
 <details><summary>Amendment history</summary>
 
 - Section 193 heading: amended, on 23 October 2013, by [section 36(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 193(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 193(1): amended, on 23 October 2013, by [section 36(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 193(1): amended, on 23 October 2013, by [section 36(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698849) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 193(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -12336,7 +12337,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (7) So far as the bylaws of any local authority are inconsistent with or repugnant to any rule in force in the same locality, the bylaws shall be construed subject to the rule.
 
-(8) Notwithstanding [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister shall not delegate his or her power to make rules under this Act.
+(8) Notwithstanding [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister shall not delegate his or her power to make rules under this Act.
 
 1990 No 98 [s 28(2)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -12349,6 +12350,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - Section 451(5): amended, on 9 June 1999, by [section 36(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30589) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 451(5A): repealed, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
 - Section 451(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 451(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -15649,6 +15651,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Maritime Transport (Offshore Installations) Amendment Act 2019](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212410) (2019 No 80)
 
