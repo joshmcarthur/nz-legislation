@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -3629,9 +3629,15 @@ Before or after the end of the period for completing the application (as defined
 
 **NZSL user** means a person whose first or preferred language is NZSL
 
-**State services** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+**State services** has the meaning given to it by [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 SR 2007/229 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 171(3) **State services**: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS96687"></a>
 
@@ -6687,7 +6693,7 @@ In this schedule, unless the context otherwise requires,—
 **Crown** means all or any of the following:
 
 - (a) the Sovereign in right of New Zealand:
-- (b) all Ministers of the Crown, and all departments of the Public Service specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) all Ministers of the Crown, and all public service agencies as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) Crown entities as defined in [section 7(1)](../../../act/public/2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004 (for example, DHBs):
 - (d) every other instrument of the Crown in respect of the Government of New Zealand, whether the instrument is or was an agency, corporation, department, division, enterprise, service, or otherwise (for example, every predecessor in title of a DHB)
 
@@ -6702,6 +6708,12 @@ In this schedule, unless the context otherwise requires,—
 **predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993.
 
 SR 2011/287 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 5 **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS97019"></a>
 
@@ -7640,6 +7652,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
