@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 6 September 2006
 
@@ -438,7 +438,7 @@ This Act is the KiwiSaver Act 2006.
 
 (1) This Act applies to an employee or other natural person only if, at the time when the person becomes subject to the automatic enrolment rules or opts in, the person—
 
-- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)) who is—
+- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)) who is—
   - (i) serving outside New Zealand; and
   - (ii) employed on New Zealand terms and conditions; and
   - (iii) serving in a jurisdiction where offers of KiwiSaver scheme membership are lawful; and
@@ -454,6 +454,7 @@ This Act is the KiwiSaver Act 2006.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(1)(a): amended, on 1 April 2008, by [section 29(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107214) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 6(1)(a): amended, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
 - Section 6(1)(a)(i): added, on 21 May 2007, by [section 59](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408515) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
@@ -7269,6 +7270,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 1](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217766)
 
