@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 7 August 2014
 
@@ -2693,7 +2693,7 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 (2) Subsection (1) applies to any of the functions, duties, and powers that are the general manager's functions, duties, and powers in accordance with section [201](#DLM5538065).
 
-(3) [Sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to a delegation under subsection (1) as if the delegation were made under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act.
+(3) [Clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 apply to a delegation under subsection (1) as if the delegation were made under [clause 2](../2020/40-public-service-act-2020.md#LMS356992) of that schedule.
 
 1954 No 54 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
@@ -2701,6 +2701,7 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 - Section 160(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 160(1)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 160(3): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3601,14 +3602,22 @@ Every function, duty, and power of VANZ under this Act is a function, duty, or p
 
 (1) The general manager may delegate any of his or her functions, duties, and powers under this Act,—
 
-- (a) with the written approval of the Chief of Defence Force, to a person described in [section 41(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
-- (b) with the written approval of the Chief of Defence Force and the Minister, to a person described in [section 41(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (a) with the written approval of the Chief of Defence Force, to a person described in [clause 2(4)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020:
+- (b) with the written approval of the Chief of Defence Force and the Minister, to a person described in [clause 2(5)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020.
 
-(2) [Sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply, with any necessary modifications, to a delegation under subsection (1), as if the general manager were a Public Service chief executive.
+(2) [Clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 apply, with any necessary modifications, to a delegation under subsection (1) as if the general manager were a public service chief executive.
 
 (3) This section does not limit section [160](#DLM5538022).
 
 1988 No 20 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 203(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 203(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 203(2): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5538067"></a>
 
@@ -7398,6 +7407,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
