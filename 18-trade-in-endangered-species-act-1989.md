@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2020-01-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 April 1989
 
@@ -654,12 +654,13 @@ The Director-General may, after (if necessary) consultation with the appropriate
 
 (1) Every inspector appointed under the Ministry of Agriculture and Fisheries Act 1953 or the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) and every Customs officer shall be an Endangered Species Officer for the purposes of this Act.
 
-(2) Notwithstanding subsection (1), there may from time to time be appointed pursuant to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such other persons to be Endangered Species Officers as may be required for the purposes of this Act.
+(2) Notwithstanding subsection (1), there may from time to time be appointed pursuant to the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such other persons to be Endangered Species Officers as may be required for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1): substituted, on 1 October 1993, by [section 168(1)](../1993/95-biosecurity-act-1993.md#DLM316769) of the Biosecurity Act 1993 (1993 No 95).
 - Section 35(1): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 35(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3275,6 +3276,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Trade in Endangered Species Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) (LI 2019/313)
 
