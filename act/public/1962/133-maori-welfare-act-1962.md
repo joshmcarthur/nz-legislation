@@ -2,16 +2,16 @@
 title: "Maori Community Development Act 1962"
 work: "act/public/1962/133"
 number: "1962 No 133"
-assent: "1962-12-14"
+assent: "1962-12-13"
 ---
 
 <a id="DLM341044"></a>
 
 # Maori Community Development Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/133-maori-welfare-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/133-maori-welfare-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/133-maori-welfare-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/133/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 7 August 2020
 
 **Former title:** Maori Welfare Act 1962
 
@@ -92,13 +92,13 @@ This Act shall be administered by the Minister of Maori Affairs, and the powers 
 
 #### 4 Community Officers
 
-For the purposes of this Act there shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as officers of the Public Service (whether as permanent or temporary officers) and as officers of the Ministry of Maori Development, such Community Officers as may be necessary.
+For the purposes of this Act there shall be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as officers of the public service (whether as permanent or temporary officers) and as officers of the Ministry of Maori Development, such Community Officers as may be necessary.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 heading: replaced, on 8 November 1974, by [section 8(1)](../1974/144-maori-purposes-act-1974.md#DLM430438) of the Maori Purposes Act 1974 (1974 No 144).
+- Section 4: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4: amended, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Section 4: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 4: amended, on 8 November 1974, by [section 8(1)](../1974/144-maori-purposes-act-1974.md#DLM430438) of the Maori Purposes Act 1974 (1974 No 144).
 
 </details>
@@ -554,7 +554,7 @@ With respect to all money received by a Maori Association, the following provisi
 
 (3) The auditor's report must comply with the requirements of all applicable auditing and assurance standards.
 
-(4) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632950) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to the audit under subsection (1)(e)).
+(4) *See* [sections 37 to 39](../2013/101-financial-reporting-act-2013.md#DLM4632947) of the Financial Reporting Act 2013 (which provide for the appointment of a partnership and access to information in relation to the audit under subsection (1)(e)).
 
 (5) In this section,—
 
@@ -916,6 +916,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
@@ -935,8 +937,6 @@ Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1)](../1991/145
 Maori Affairs Restructuring Act 1989 (1989 No 68): [section 10](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170435)
 
 Sale of Liquor Act 1989 (1989 No 63): [section 230(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Maori Purposes Act 1981 (1981 No 112): [section 9](../1981/112-maori-purposes-act-1981.md#DLM53345)
 
