@@ -9,9 +9,9 @@ assent: "2013-12-17"
 
 # Auctioneers Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2018-09-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/148-auctioneers-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/148-auctioneers-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/148-auctioneers-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/148/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 September 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 17 December 2013
 
@@ -353,7 +353,7 @@ A registered auctioneer ceases to be registered on the date, determined by the R
 
 #### 19 Registrar of Auctioneers
 
-(1) The chief executive must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Auctioneers.
+(1) The chief executive must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Registrar of Auctioneers.
 
 (2) The person holding office as the Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) immediately before the commencement of this Act must be treated as if that person had been appointed as the Registrar of Auctioneers in accordance with this section.
 
@@ -374,6 +374,12 @@ A registered auctioneer ceases to be registered on the date, determined by the R
 (7) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
 2003 No 12 [ss 60](../2003/12-motor-vehicle-sales-act-2003.md#DLM188824), [61](../2003/12-motor-vehicle-sales-act-2003.md#DLM188825), [62](../2003/12-motor-vehicle-sales-act-2003.md#DLM188826)
+
+<details><summary>Amendment history</summary>
+
+- Section 19(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5788545"></a>
 
@@ -689,6 +695,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2018 (2018 No 27): [section 87(2)](../2018/27-statutes-amendment-act-2018.md#DLM7227214)
 
