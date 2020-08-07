@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Wild Animal Control Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/111-wild-animal-control-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/111-wild-animal-control-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/111/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 23 December 1977
 
@@ -932,10 +932,11 @@ provided that no person shall be obliged to contribute more than half of the cos
 
 #### 19 Tenancies
 
-Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), the Minister may grant tenancies or occupancies of dwellings on Crown-owned land for the purposes of this Act to officers or employees of the Department at such rent and upon such terms and conditions as may be approved by the State Services Commission, or to any other person under such circumstances, at such rent, and upon such terms and conditions, as the Minister determines.
+Subject to the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277), the Minister may grant tenancies or occupancies of dwellings on Crown-owned land for the purposes of this Act to officers or employees of the Department at such rent and upon such terms and conditions as may be approved by the Public Service Commission, or to any other person under such circumstances, at such rent, and upon such terms and conditions, as the Minister determines.
 
 <details><summary>Amendment history</summary>
 
+- Section 19: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19: amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 19: amended, on 1 February 1987, pursuant to [section 144(1)](../1986/120-residential-tenancies-act-1986.md#DLM96427) of the Residential Tenancies Act 1986 (1986 No 120).
 
@@ -1875,6 +1876,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 7](../2018/61-conservation-infringement-system-act-2018.md#DLM7116339)
 
