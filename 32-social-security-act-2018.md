@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 September 2018
 
@@ -7772,11 +7772,17 @@ The Governor-General may, by Order in Council, make regulations for the purposes
 
 (6) The Minister must not recommend the making of an Order in Council referred to in subsection (5) unless satisfied adequate consultation about the privacy and security of the information to be contained in the microchip has taken place (to ensure privacy and personal information are fully protected) with—
 
-- (a) the State Services Commission; and
+- (a) the Public Service Commission; and
 - (b) the Privacy Commissioner; and
 - (c) any other State agency, department, or organisation the Minister thinks relevant.
 
 1964 No 136 [s 132A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 437(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6784010"></a>
 
@@ -7793,7 +7799,7 @@ The Governor-General may, by Order in Council, make regulations for the purposes
 - (c) allow MSD to extend those prescribed deadlines:
 - (d) provide for lapse of an application, or prohibit grant of a benefit, or both, unless those prescribed deadlines (if applicable, as they are extended by MSD under the regulations) are met:
 - (e) provide for a duly completed and timely application to be taken for commencement of benefit purposes and stand-down period purposes to have been received on the date of first contact by or on behalf of the applicant:
-- (f) provide for all reasonable help in te reo Māori to be given by an employee of the State Services (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988), without fee or other consideration, in connection with an application for a benefit, if—
+- (f) provide for all reasonable help in te reo Māori to be given by an employee of the State services (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), without fee or other consideration, in connection with an application for a benefit, if—
   - (i) the applicant is a Maori (within the meaning of [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of the Maori Land Act 1993), and asks for help of that kind; and
   - (ii) the employee has the necessary knowledge of te reo Māori:
 - (g) provide that an application need not refer to a particular kind of benefit:
@@ -7806,6 +7812,12 @@ The Governor-General may, by Order in Council, make regulations for the purposes
 - (n) provide for receipt and deadline requirements for claims for refunds, and allow MSD to extend the deadline in any special circumstances.
 
 1964 No 136 [s 11D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); SR 2007/229 [r 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 438(2)(f): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6784011"></a>
 
@@ -9597,7 +9609,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a person who is or becomes liable to pay a sum of money to the debtor:
 - (b) the Accident Compensation Corporation (continued by [section 259](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103134) of the Accident Compensation Act 2001) or an accredited employer (as defined in [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of that Act) in respect of weekly compensation payable to the debtor under that Act:
-- (c) a department (of the Public Service) specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in respect of salary or wages payable to the debtor as an employee of the department
+- (c) a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
 
 **de facto partner** and **de facto relationship** have the same meanings as in [sections 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) and [29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
 
@@ -9848,7 +9860,7 @@ In this Act, unless the context otherwise requires,—
 - (a) means the responsible department (as defined in this schedule); but
 - (b) for a duty, function, or power that MSD must or may perform or exercise, means—
   - (i) the chief executive of the responsible department; or
-  - (ii) a Public Service employee, or other person, acting under a delegation (direct or indirect) from that chief executive; and
+  - (ii) a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive; and
 - (c) in [clause 2](#DLM6784901) of Schedule 6 (power to obtain information by notice), includes (*see* clause 2(2) of Schedule 6) an MSD employee who is identified in a notice given under that clause
 
 **MSD employee** means an employee—
@@ -10033,7 +10045,7 @@ In this Act, unless the context otherwise requires,—
 **responsible department**, for the provisions of this Act, means—
 
 - (a) the department of State (for example, a service of the department of State) that, with the Prime Minister’s authority, is for the time being responsible for the administration of those provisions; or
-- (b) a departmental agency that, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), is part of that department of State, and has duties, functions, or powers relating to that administration
+- (b) a departmental agency that, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), is part of that department of State, and has duties, functions, or powers relating to that administration
 
 **rest home** means premises used to provide rest home care—
 
@@ -10254,6 +10266,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **COVID-19 income relief payment**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
 - Schedule 2 **COVID-19 Income Relief Payment Programme**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+- Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **full-time student** paragraph (a)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -10267,7 +10280,9 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -11830,10 +11845,16 @@ Every benefits review committee must consist of—
 
 (4) The member is not, just because of membership of the committee, to be treated as employed in the service of the Crown for the purposes of—
 
-- (a) the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (a) the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (b) the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 1964 No 136 [s 10A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 3(4)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6784946"></a>
 
@@ -12258,10 +12279,16 @@ The following information must be published on an Internet site maintained by or
 
 (3) No member is, just because of membership of a board, to be treated as employed in the service of the Crown for the purposes of—
 
-- (a) the State Sector Act 1988; or
+- (a) the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (b) the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 1964 No 136 [s 10A(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 2(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6784970"></a>
 
@@ -14695,6 +14722,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
