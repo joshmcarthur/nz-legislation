@@ -10,9 +10,9 @@ gazetted: "1981-09-22"
 
 # Family Proceedings Rules 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1981/261/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 7 August 2020
 
 David Beattie, Governor-General
 
@@ -1012,7 +1012,7 @@ SR 1969/262 r 26
 
 (1) A document that must be served personally may be served by—
 
-- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (a) a Registrar, a bailiff, or any other employee appointed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the court:
 - (b) an individual who is authorised by the Secretary for Justice to serve documents under either of the Acts:
 - (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under either of the Acts:
 - (d) a constable:
@@ -1025,6 +1025,7 @@ SR 1969/262 r 26
 <details><summary>Amendment history</summary>
 
 - Rule 41: replaced, on 1 September 2017, by [rule 4](../2017/190-family-proceedings-amendment-rules-2017.md#DLM7379508) of the Family Proceedings Amendment Rules 2017 (LI 2017/190).
+- Rule 41(1)(a): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4312,6 +4313,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Family Proceedings (Family Violence) Amendment Rules 2019](../2019/95-family-proceedings-family-violence-amendment-rules-2019.md#LMS193900) (LI 2019/95)
 
