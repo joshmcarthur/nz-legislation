@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 7 August 2020
 
 **Former title:** Family Courts Act 1980
 
@@ -182,20 +182,20 @@ The District Court has a division known as the Family Court.
 
 #### 8 Counselling supervisors, counsellors, and other officers
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), as an officer of the Ministry of Justice, a person whose principal responsibility shall be to perform such duties as the chief executive of the Ministry of Justice may direct to facilitate the proper functioning of the Family Court and of counselling and related services.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), as an officer of the Ministry of Justice, a person whose principal responsibility shall be to perform such duties as the chief executive of the Ministry of Justice may direct to facilitate the proper functioning of the Family Court and of counselling and related services.
 
-(2) Without limiting subsection (1), there may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such counselling supervisors, counsellors, and other officers as may be necessary to enable the Family Court to perform any function conferred on it by any enactment.
+(2) Without limiting subsection (1), there may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such counselling supervisors, counsellors, and other officers as may be necessary to enable the Family Court to perform any function conferred on it by any enactment.
 
 (3) Every such counselling supervisor, counsellor, and other officer, while performing any duty under the auspices of the Family Court, is for the purposes of the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) an officer of that court.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 8(1): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 8(1): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Section 8(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 8(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
-- Section 8(2): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 8(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -412,7 +412,7 @@ The District Court has a division known as the Family Court.
 (4) However, subsection (3) does not apply to—
 
 - (a) a report of proceedings in a publication that—
-  - (i) is genuinely of a professional or technical nature (including a publication that is intended for circulation among members of the legal or medical professions, officers of the Public Service, psychologists, counsellors, mediators, or social workers); and
+  - (i) is genuinely of a professional or technical nature (including a publication that is intended for circulation among members of the legal or medical professions, officers of the public service, psychologists, counsellors, mediators, or social workers); and
   - (ii) does not include the name of—
     - (A) any person under the age of 18 years who is the subject of the proceedings, or who is referred to in the proceedings:
     - (B) any vulnerable person who is the subject of the proceedings:
@@ -436,6 +436,7 @@ The District Court has a division known as the Family Court.
 - Section 11B: inserted, on 18 May 2009, by [section 7](../2008/78-family-courts-amendment-act-2008.md#DLM1302212) of the Family Courts Amendment Act 2008 (2008 No 78).
 - Section 11B(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 11B(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 11B(4)(a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 11B(4)(a)(ii)(D): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 11B(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -959,6 +960,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22): [sections 31](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25394), [32](../2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25404)
@@ -998,5 +1001,3 @@ Child Support Act 1991 (1991 No 142): [section 247](../1991/142-child-support-ac
 Family Courts Amendment Act 1991 (1991 No 66): section 2(1)
 
 Children, Young Persons, and Their Families Act 1989 (1989 No 24): [section 449](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155091)
-
-State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
