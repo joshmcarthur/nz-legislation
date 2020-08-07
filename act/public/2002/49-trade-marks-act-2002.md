@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 4 December 2002
 
@@ -4134,7 +4134,7 @@ The decision to which an appeal under this Act relates remains in full force pen
 
 #### 175 Commissioner and Assistant Commissioners of Trade Marks
 
-(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md),—
+(1) The chief executive of the Ministry must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157),—
 
 - (a) the Commissioner of Trade Marks; and
 - (b) as many Assistant Commissioners of Trade Marks as may be necessary for the purposes of this Act.
@@ -4144,6 +4144,7 @@ The decision to which an appeal under this Act relates remains in full force pen
 <details><summary>Amendment history</summary>
 
 - Section 175: replaced, on 16 September 2011, by [section 24](../2011/71-trade-marks-amendment-act-2011.md#DLM2353613) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 175(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4965,6 +4966,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 13](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85770)
 
