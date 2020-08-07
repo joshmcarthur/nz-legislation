@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 18 December 2006
 
@@ -2152,7 +2152,7 @@ The chair of the tribunal is responsible for making such arrangements as are pra
 
 #### 108 Registrar and other staff of tribunal
 
-(1) A Registrar of the tribunal may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to enable it to perform its functions, and exercise its jurisdiction, effectively.
+(1) A Registrar of the tribunal may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to enable it to perform its functions, and exercise its jurisdiction, effectively.
 
 (2) The Secretary may designate as many employees of the Ministry to act as other officers of the tribunal as may be required for that purpose.
 
@@ -2163,6 +2163,12 @@ The chair of the tribunal is responsible for making such arrangements as are pra
 (5) Any person appointed as Registrar under subsection (1) may hold that position either separately or in conjunction with any other office or position in the Ministry.
 
 (6) An employee designated under subsection (2) or provided under subsection (4) may also hold any other office or position in the Ministry.
+
+<details><summary>Amendment history</summary>
+
+- Section 108(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Tribunal's powers, etc, relating to adjudication proceedings
 
@@ -3663,9 +3669,15 @@ In [section 166](#DLM6786335), **affected claimant** means a person to whom the 
 
 (1) Every member takes office from the date stated in the notice of appointment.
 
-(2) A person is not an employee (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) as a result of being appointed as a member.
+(2) A person is not an employee (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) as a result of being appointed as a member.
 
 (3) A person appointed as a member may hold that office concurrently with any other office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 1(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM404434"></a>
 
@@ -3970,7 +3982,7 @@ see section 2
 
 #### 1 Title
 
-This Act is the Weathertight Homes Resolution Services (Remedies) Amendment Act 2007.
+This Act is the [Weathertight Homes Resolution Services (Remedies) Amendment Act 2007](../2007/33-weathertight-homes-resolution-services-remedies-amendment-act-2007.md#DLM967849).
 
 <a id="LMS3747"></a>
 
@@ -3986,7 +3998,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 #### 5 Claims affected by amendments made by Part 2
 
-(1) The amendments made by [Part 2](#DLM404180) apply only to the following claims:
+(1) The amendments made by Part 2 apply only to the following claims:
 
 - (a) claims brought under the principal Act after the commencement of this Act; and
 - (b) claims brought under the principal Act, but not withdrawn, terminated, or otherwise disposed of (for example, through resolution by a settlement agreement, or by a determination by the tribunal), before the commencement of this Act; and
@@ -4007,7 +4019,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 (4) A claim disposed of through resolution by a determination of the tribunal, an adjudicator, or a person specified in [section 149(1)](#DLM404412) of the principal Act is disposed of for the purposes of subsection (1) even if that determination is or may be subject to an appeal, a review proceeding, or both.
 
-(5) If, under subsection (1), the amendments made by [Part 2](#DLM404180) apply or (as the case requires) do not apply to a claim, they apply or (as the case requires) do not apply to it both—
+(5) If, under subsection (1), the amendments made by Part 2 apply or (as the case requires) do not apply to a claim, they apply or (as the case requires) do not apply to it both—
 
 - (a) on adjudication at first instance by the tribunal, an adjudicator, or a person specified in [section 149(1)](#DLM404412) of the principal Act; and
 - (b) on any appeal or rehearing, and for the purposes of any review proceeding.
@@ -4055,6 +4067,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 22](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374697)
 
