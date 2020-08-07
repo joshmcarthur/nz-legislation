@@ -9,9 +9,9 @@ assent: "1975-04-24"
 
 # Statistics Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/1-statistics-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/1-statistics-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/1/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 24 April 1975
 
@@ -243,7 +243,7 @@ It shall be the duty of all persons who undertake to collect or compile official
 
 <details><summary>Amendment history</summary>
 
-- Part 2  heading: replaced, on 15 December 1994, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
+- Part 2 heading: replaced, on 15 December 1994, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 
 </details>
 
@@ -265,12 +265,13 @@ It shall be the duty of all persons who undertake to collect or compile official
 
 #### 13 Office of Government Statistician
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) an officer to be called the Government Statistician, who shall be the administrative head of, and control, the department and have such functions, duties, and powers as are conferred or imposed on him by this Act or any other Act.
+There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) an officer to be called the Government Statistician, who shall be the administrative head of, and control, the department and have such functions, duties, and powers as are conferred or imposed on him by this Act or any other Act.
 
 1955 No 45 s 4
 
 <details><summary>Amendment history</summary>
 
+- Section 13: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13: amended, on 15 December 1994, by [section 2(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 13: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
@@ -327,7 +328,7 @@ The duties of the Statistician shall be:
 
 #### 17 Deputy Government Statisticians
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many Deputy Government Statisticians as may be necessary for the effective and efficient carrying out of the functions and duties of the department.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as many Deputy Government Statisticians as may be necessary for the effective and efficient carrying out of the functions and duties of the department.
 
 (2) Subject to the control of the Statistician, each Deputy Government Statistician shall perform such general official duties (including the exercise of functions, duties, and powers of the Statistician) as are for the time being assigned to him by the Statistician.
 
@@ -338,6 +339,7 @@ The duties of the Statistician shall be:
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 19 October 1978, by section 2 of the Statistics Amendment Act 1978 (1978 No 126).
+- Section 17(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 17(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
@@ -346,12 +348,13 @@ The duties of the Statistician shall be:
 
 #### 18 Appointment of other employees
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such other employees of the department as may be required for the purpose of carrying out the provisions of this Act.
+There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such other employees of the department as may be required for the purpose of carrying out the provisions of this Act.
 
 1955 No 45 s 6
 
 <details><summary>Amendment history</summary>
 
+- Section 18: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
@@ -367,12 +370,13 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 (2) The duties of the persons appointed under subsection (1) shall be such as the Statistician determines.
 
-(3) No person shall be deemed by reason only of his employment under this section to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(3) No person shall be deemed by reason only of his employment under this section to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
 - Section 19: replaced, on 14 August 1985, by section 3 of the Statistics Amendment Act 1985 (1985 No 119).
 - Section 19(1)(b): amended, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/86-statistics-amendment-act-2010.md) of the Statistics Amendment Act 2010 (2010 No 86).
+- Section 19(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): amended, on 1 April 1988, pursuant to section 90(a) of the State Sector Act 1988 (1988 No 20).
 - Section 19(3): amended, on 14 August 1985, pursuant to section 3(3) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -1206,6 +1210,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
