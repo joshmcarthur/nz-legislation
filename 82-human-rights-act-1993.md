@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 10 August 1993
 
@@ -514,7 +514,7 @@ The Chief Commissioner has the following functions:
 - (a) to chair the Commission, and lead discussions of the Commission except when it is the function of a Commissioner to do so under [section 16(1)(a)](#DLM304415):
 - (b) to ensure that activities undertaken in the performance of the Commission's functions are consistent with the strategic direction and other determinations of the Commission under [section 7](#DLM304284):
 - (c) to ensure that the Commission is effective and efficient in carrying out its functions:
-- (d) to ensure that the Commission meets its obligations under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), and the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (d) to ensure that the Commission meets its obligations under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), and the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (e) to allocate spheres of responsibility (including responsibility for priority areas designated under [section 8(1B)](#DLM304289)) among the Commissioners, and to determine the extent to which Commissioners engage in activities undertaken in the performance of the Commission's functions (except for those stated in [section 76](#DLM304679)), but in each case only after consultation with the Minister:
 - (f) to supervise and liaise with the general manager on matters of administration in relation to the Commission and on the activities undertaken in the performance of the Commission's functions:
 - (g) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
@@ -522,6 +522,7 @@ The Chief Commissioner has the following functions:
 <details><summary>Amendment history</summary>
 
 - Section 15: replaced, on 15 June 2016, by [section 12](../2016/28-human-rights-amendment-act-2016.md#DLM4097524) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 15(d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5523,6 +5524,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
