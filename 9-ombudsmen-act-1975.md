@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 26 June 1975
 
@@ -49,6 +49,11 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 
 **Ombudsman**, in relation to any function, power, or duty under this Act, means the Ombudsman for the time being investigating the complaint in respect of which the function, power, or duty is being exercised
 
+**public service agencies** means the departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures named in [Parts 1 to 1C](#LMS323922) of Schedule 1, and **public service agency** means any one of those agencies, but for the purposes of this Act—
+
+- (a) a departmental agency listed in the first column of the table in [Part 1A](#LMS399489) of Schedule 1 is part of its host department listed in the second column of that table:
+- (b) an interdepartmental executive board listed in the first column of the table in [Part 1B](#LMS399493) of Schedule 1 is to be treated as part of its servicing department listed in the second column of that table
+
 **State enterprise** means—
 
 - (a) an organisation that is a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 and that is named in [Part 2](#DLM431296) of Schedule 1 of this Act:
@@ -69,6 +74,7 @@ An Act to consolidate and amend the Parliamentary Commissioner (Ombudsman) Act 1
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 10 April 1992, by section 2 of the Ombudsmen Amendment Act 1992 (1992 No 25).
+- section 2(1) **public service agencies**: inserted, on 7 August 2020, by [section 113](../2020/40-public-service-act-2020.md#LMS359111) of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(3): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(4): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -98,7 +104,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 (2) Subject to the provisions of [section 7](#DLM431110), each Ombudsman shall be appointed by the Governor-General on the recommendation of the House of Representatives.
 
-(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his appointment as an Ombudsman.
+(3) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his appointment as an Ombudsman.
 
 (4) One of the Ombudsmen shall be so appointed as Chief Ombudsman, and shall be responsible for the administration of the office, and the co-ordination and allocation of the work between the Ombudsmen.
 
@@ -110,7 +116,7 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <details><summary>Amendment history</summary>
 
-- Section 3(3): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 3(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(3): amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
 </details>
@@ -227,11 +233,12 @@ provided that if the vacancy occurs less than 2 months before the close of that 
 
 (3) The Chief Ombudsman shall operate a personnel policy that complies with the principle of being a good employer.
 
-(4) No person appointed under subsection (1) shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
+(4) No person appointed under subsection (1) shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of that person's appointment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 2 September 1996, by section 2 of the Ombudsmen Amendment Act 1996 (1996 No 137).
+- Section 11(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -254,9 +261,9 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 #### 13 Functions of Ombudsmen
 
-(1) Subject to [section 14](#DLM431126), it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the departments or organisations named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in [Part 3](#DLM431685) of Schedule 1, or by any officer, employee, or member of any such department or organisation in his capacity as such officer, employee, or member.
+(1) Subject to [section 14](#DLM431126), it shall be a function of the Ombudsmen to investigate any decision or recommendation made, or any act done or omitted, whether before or after the passing of this Act, relating to a matter of administration and affecting any person or body of persons in his or its personal capacity, in or by any of the public service agencies or organisations named in [Parts 1 to 1C](#DLM431205) and [2](#DLM431296) of Schedule 1, or by any committee (other than a committee of the whole) or subcommittee of any organisation named or specified in [Part 3](#DLM431685) of Schedule 1, or by any officer, employee, or member of any such public service agency or organisation in his capacity as such officer, employee, or member.
 
-(2) Subject to [section 14](#DLM431126), and without limiting the generality of subsection (1), it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such department, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in [Part 3](#DLM431685) of Schedule 1, as the case may be.
+(2) Subject to [section 14](#DLM431126), and without limiting the generality of subsection (1), it is hereby declared that the power conferred by that subsection includes the power to investigate a recommendation made, whether before or after the passing of this Act, by any such public service agency, organisation, committee, subcommittee, officer, employee, or member to a Minister of the Crown or to any organisation named or specified in [Part 3](#DLM431685) of Schedule 1, as the case may be.
 
 (3) Each Ombudsman may make any such investigation either on a complaint made to an Ombudsman by any person or of his own motion; and where a complaint is made he may investigate any decision, recommendation, act, or omission to which the foregoing provisions of this section relate, notwithstanding that the complaint may not appear to relate to that decision, recommendation, act, or omission.
 
@@ -287,6 +294,9 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
 <details><summary>Amendment history</summary>
 
+- Section 13(1): amended, on 7 August 2020, by [section 114(1)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
+- Section 13(1): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
+- Section 13(2): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
 - Section 13(7)(d): replaced, on 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -305,7 +315,7 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 (1) The House of Representatives may from time to time, if it thinks fit, make general rules for the guidance of the Ombudsmen in the exercise of their functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), and may at any time in like manner revoke or vary any such rules.
 
-(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or department or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
+(2) Any such rules may authorise an Ombudsman from time to time, in the public interest or in the interests of any person or public service agency or organisation, to publish reports relating generally to the exercise of his functions under this Act or under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or under the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241) or under the [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) or to any particular case or cases investigated by him, whether or not the matters to be dealt with in any such report have been the subject of a report to the House of Representatives under this Act.
 
 (3) All rules made under this section must be published under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) as if they were legislative instruments, but they are not disallowable instruments for the purposes of that Act and do not have to be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -316,6 +326,7 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 - Section 15(1): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 15(1): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(1): amended, on 1 July 1983, by section 2(1) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
+- Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(2): amended, on 22 October 2003, by [section 3](../2003/91-ombudsmen-amendment-act-2003.md#DLM218158) of the Ombudsmen Amendment Act 2003 (2003 No 91).
 - Section 15(2): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(2): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
@@ -421,19 +432,19 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 #### 18 Proceedings of Ombudsmen
 
-(1) Before investigating any matter under this Act, an Ombudsman shall inform the chief executive of the department affected, or, as the case may require, the chief executive of the organisation affected, of his intention to make the investigation.
+(1) Before investigating any matter under this Act, an Ombudsman shall inform the chief executive of the department (for the department and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of the interdepartmental venture affected, or, as the case may require, the chief executive of the organisation affected, of his intention to make the investigation.
 
 (2) Every investigation by an Ombudsman under this Act shall be conducted in private.
 
 (3) An Ombudsman may hear or obtain information from such persons as he thinks fit, and may make such inquiries as he thinks fit. It shall not be necessary for an Ombudsman to hold any hearing, and no person shall be entitled as of right to be heard by an Ombudsman:
 
-provided that if at any time during the course of an investigation it appears to an Ombudsman that there may be sufficient grounds for his making any report or recommendation that may adversely affect any department or organisation or person, he shall give to that department or organisation or person an opportunity to be heard.
+provided that if at any time during the course of an investigation it appears to an Ombudsman that there may be sufficient grounds for his making any report or recommendation that may adversely affect any public service agency or organisation or person, he shall give to that public service agency or organisation or person an opportunity to be heard.
 
-(4) In the case of an investigation relating to a department or organisation named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1, an Ombudsman may in his discretion at any time during or after the investigation consult a Minister who is concerned in the matter of the investigation, and an Ombudsman shall consult any Minister who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection (1) or subsection (2) of [section 22](#DLM431166).
+(4) In the case of an investigation relating to a public service agency or organisation named in [Schedule 1](#DLM431204), an Ombudsman may in his discretion at any time during or after the investigation consult a Minister who is concerned in the matter of the investigation, and an Ombudsman shall consult any Minister who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection (1) or subsection (2) of [section 22](#DLM431166).
 
 (5) In the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1, an Ombudsman may in his discretion at any time during or after the investigation consult the mayor or chairperson of the organisation concerned, and an Ombudsman shall consult the mayor or chairperson of the organisation who so requests or to whom a recommendation which is the subject of the investigation has been made, after the Ombudsman has made the investigation and before he has formed a final opinion on any of the matters referred to in subsection (1) or subsection (2) of [section 22](#DLM431166).
 
-(6) If, during or after any investigation, an Ombudsman is of opinion that there is substantial evidence of any significant breach of duty or misconduct on the part of any officer or employee of any department or organisation, he shall refer the matter to the appropriate authority.
+(6) If, during or after any investigation, an Ombudsman is of opinion that there is substantial evidence of any significant breach of duty or misconduct on the part of any officer or employee of any public service agency or organisation, he shall refer the matter to the appropriate authority.
 
 (7) Subject to the provisions of this Act and of any rules made for the guidance of Ombudsmen by the House of Representatives and for the time being in force, an Ombudsman may regulate his procedure in such manner as he thinks fit.
 
@@ -441,9 +452,13 @@ provided that if at any time during the course of an investigation it appears to
 
 <details><summary>Amendment history</summary>
 
+- Section 18(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(1): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 18(1): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 18(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 18(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(6): amended, on 23 November 1982, by section 2 of the Ombudsmen Amendment Act 1982 (1982 No 89).
 
 </details>
@@ -452,11 +467,11 @@ provided that if at any time during the course of an investigation it appears to
 
 #### 19 Evidence
 
-(1) Subject to the provisions of this section and of [section 20](#DLM431156), an Ombudsman may from time to time require any person who in his opinion is able to give any information relating to any matter that is being investigated by the Ombudsman to furnish to him any such information, and to produce any documents or papers or things which in the Ombudsman's opinion relate to any such matter as aforesaid and which may be in the possession or under the control of that person. This subsection shall apply whether or not the person is an officer, employee, or member of any department or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any department or organisation.
+(1) Subject to the provisions of this section and of [section 20](#DLM431156), an Ombudsman may from time to time require any person who in his opinion is able to give any information relating to any matter that is being investigated by the Ombudsman to furnish to him any such information, and to produce any documents or papers or things which in the Ombudsman's opinion relate to any such matter as aforesaid and which may be in the possession or under the control of that person. This subsection shall apply whether or not the person is an officer, employee, or member of any public service agency or organisation, and whether or not such documents, papers, or things are in the custody or under the control of any public service agency or organisation.
 
 (2) An Ombudsman may summon before him and examine on oath—
 
-- (a) any person who is an officer or employee or member of any department or organisation named or specified in [Schedule 1](#DLM431204) and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
+- (a) any person who is an officer or employee or member of any public service agency or organisation named or specified in [Schedule 1](#DLM431204) and who in the Ombudsman's opinion is able to give any such information as aforesaid; or
 - (b) any complainant; or
 - (c) with the prior approval of the Attorney-General in each case, any other person who in the Ombudsman's opinion is able to give any such information—
 
@@ -494,6 +509,8 @@ for the purpose of determining whether the information, document, paper, or thin
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 19(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 19(4): replaced, on 1 April 1987, by [section 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(5A): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsman Amendment Act 1997 (1997 No 72).
@@ -629,11 +646,11 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 - (f) that reasons should have been given for the decision; or
 - (g) that any other steps should be taken—
 
-the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate department or organisation, and may make such recommendations as he thinks fit. In any such case he may request the department or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations. The Ombudsman shall also, in the case of an investigation relating to a department or organisation named or specified in [Parts 1](#DLM431205) and [2](#DLM431296) of Schedule 1, send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1, send a copy of his report or recommendations to the mayor or chairperson of the organisation concerned.
+the Ombudsman shall report his opinion, and his reasons therefor, to the appropriate department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or organisation, and may make such recommendations as he thinks fit. In any such case he may request the department or venture or organisation to notify him, within a specified time, of the steps (if any) that it proposes to take to give effect to his recommendations. The Ombudsman shall also, in the case of an investigation relating to a department or venture or organisation named or specified in [Schedule 1](#DLM431204), send a copy of his report or recommendations to the Minister concerned, and, in the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1, send a copy of his report or recommendations to the mayor or chairperson of the organisation concerned.
 
-(4) If within a reasonable time after the report is made no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any department or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
+(4) If within a reasonable time after the report is made no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any public service agency or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
 
-(5) The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the department or organisation affected.
+(5) The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the public service agency or organisation affected.
 
 (6) Subsections (4) and (5) shall not apply in the case of an investigation relating to an organisation named or specified in [Part 3](#DLM431685) of Schedule 1.
 
@@ -643,8 +660,11 @@ the Ombudsman shall report his opinion, and his reasons therefor, to the appropr
 
 <details><summary>Amendment history</summary>
 
+- Section 22(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(3): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 22(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(4): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
+- Section 22(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -728,9 +748,9 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 #### 27 Power of entry on premises
 
-(1) For the purposes of this Act, but subject to the provisions of this section, an Ombudsman may at any time enter upon any premises occupied by any of the departments or organisations named or specified in [Schedule 1](#DLM431204) and inspect the premises and, subject to the provisions of [sections 19](#DLM431148) and [20](#DLM431156), carry out therein any investigation that is within his jurisdiction.
+(1) For the purposes of this Act, but subject to the provisions of this section, an Ombudsman may at any time enter upon any premises occupied by any of the public service agencies or organisations named or specified in [Schedule 1](#DLM431204) and inspect the premises and, subject to the provisions of [sections 19](#DLM431148) and [20](#DLM431156), carry out therein any investigation that is within his jurisdiction.
 
-(2) Before entering upon any such premises an Ombudsman shall notify the chief executive of the department or, as the case may require, the chief executive of the organisation by which the premises are occupied.
+(2) Before entering upon any such premises an Ombudsman shall notify the chief executive of the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of an interdepartmental venture or, as the case may require, the chief executive of the organisation by which the premises are occupied.
 
 (3) The Attorney-General may from time to time by notice to the Chief Ombudsman exclude the application of subsection (1) to any specified premises or class of premises, if he is satisfied that the exercise of the power conferred by this section might prejudice the security, defence, or international relations of New Zealand, including New Zealand's relations with the government of any other country or with any international organisation.
 
@@ -738,6 +758,8 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 27(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 27(2): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 27(2): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
@@ -779,7 +801,7 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 
 (2) The Minister may only give permission under subsection (1)(c) to—
 
-- (a) a department named in [Part 1](#DLM431205) of Schedule 1:
+- (a) a department named in [Part 1](#DLM431205) of Schedule 1 or an interdepartmental venture named in [Part 1C](#LMS399496) of Schedule 1:
 - (b) an organisation named in [Part 2](#DLM431296) of Schedule 1.
 
 (3) A person who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $1,000.
@@ -789,6 +811,7 @@ No proceeding of an Ombudsman shall be held bad for want of form, and, except on
 <details><summary>Amendment history</summary>
 
 - Section 28A: replaced, on 11 March 2020, by [section 5](../2020/3-ombudsmen-protection-of-name-amendment-act-2020.md#LMS190598) of the Ombudsmen (Protection of Name) Amendment Act 2020 (2020 No 3).
+- Section 28A(2)(a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -855,7 +878,13 @@ Except as otherwise provided in this Act, all salaries and allowances and other 
 
 #### 32 Power to amend Schedule 1 by Order in Council
 
-(1) Where any department or organisation named or specified in [Schedule 1](#DLM431204) is abolished, or its name is altered, or where any new department of State is created, the Governor-General may, by Order in Council, make such amendments to the said schedule as may be necessary to give effect to the abolition or alteration, or to include the name of the new department therein.
+(1) If a public service agency or an organisation named in [Schedule 1](#DLM431204) is abolished, or its name is altered, or if a new public service agency is created, or if a host or servicing department is changed, or if the name of a host or servicing department is changed, the Governor-General may, by Order in Council, amend the relevant Part of that schedule as may be necessary to—
+
+- (a) reflect the abolition or alteration, or include the name of the new public service agency in that Part:
+- (b) in the case of a departmental agency, make a corresponding amendment to include, remove, or alter a reference to its host department in the table in [Part 1A](#LMS399489) of Schedule 1:
+- (c) in the case of an interdepartmental executive board, make a corresponding amendment to include, remove, or alter a reference to its servicing department in the table in [Part 1B](#LMS399493) of Schedule 1.
+
+(1A) An order relating to the establishment of an interdepartmental executive board or an interdepartmental venture for the first time may also delete the words immediately below the table in [Part 1B](#LMS399493) of Schedule 1 or in [Part 1C](#LMS399496) of Schedule 1.
 
 (2) The Governor-General may from time to time, by Order in Council, amend [Part 2](#DLM431296) or [Part 3](#DLM431685) of Schedule 1 by—
 
@@ -863,6 +892,13 @@ Except as otherwise provided in this Act, all salaries and allowances and other 
 - (b) omitting from the said [Part 2](#DLM431296) or [Part 3](#DLM431685) the name of any local organisation or other organisation or the description of any class of local organisations or other organisations, whether that name or description appeared in that Part as initially enacted or was included therein by any other Act or any Order in Council.
 
 1962 No 10 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): replaced, on 7 August 2020, by [section 115](../2020/40-public-service-act-2020.md#LMS359113) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1A): inserted, on 7 August 2020, by [section 115](../2020/40-public-service-act-2020.md#LMS359113) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM431200"></a>
 
@@ -972,9 +1008,15 @@ Despite the enactment of the Amendment Act, the entity known as Insurance & Fina
 
 <a id="DLM431204"></a>
 
-## Schedule 1 Departments and organisations to which this Act applies
+## Schedule 1 Public service agencies and organisations to which this Act applies
 
 [s 13](#DLM431123)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 7 August 2020, by [section 116(1)](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM431205"></a>
 
@@ -1034,9 +1076,9 @@ Oranga Tamariki—Ministry for Children
 
 Parliamentary Counsel Office
 
-Serious Fraud Office
+Public Service Commission
 
-State Services Commission
+Serious Fraud Office
 
 Statistics New Zealand
 
@@ -1136,17 +1178,63 @@ Treasury
 - Schedule 1 Part 1 Police Department: repealed, on 19 December 1989, by section 18 of the Police Amendment Act 1989 (1989 No 138).
 - Schedule 1 Part 1 Post Office: repealed, on 21 December 1989, by [clause 2(7)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 1 Prime Minister's Department: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
+- Schedule 1 Part 1 Public Service Commission: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Part 1 Public Trust Office: repealed, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Schedule 1 Part 1 Rural Banking and Finance Corporation of New Zealand: repealed, on 31 October 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/81-rural-banking-and-finance-corporation-of-new-zealand-act-1989.md) of the Rural Banking and Finance Corporation of New Zealand Act 1989 (1989 No 81).
 - Schedule 1 Part 1 Serious Fraud Office: inserted, on 21 December 1989, by [clause 2(8)](../../../secondary-legislation/pco-drafted/1989/406-ombudsmen-act-first-schedule-order-1989.md#DLM134797) of the Ombudsmen Act Schedule 1 Order 1989 (SR 1989/406).
 - Schedule 1 Part 1 State Insurance Office: repealed, on 28 June 1990, by [section 21(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
-- Schedule 1 Part 1 State Services Commission: inserted, on 24 October 2019, by [section 102(1)(e)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 Part 1 State Services Commission: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Part 1 Statistics New Zealand: inserted, on 15 December 1994, by [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Schedule 1 Part 1 Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency: inserted, on 31 January 2018, by [clause 3](../../../secondary-legislation/pco-drafted/2017/293-ombudsmen-act-schedule-1te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery.md#DLM7495512) of the Ombudsmen Act (Schedule 1—Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017 (LI 2017/293).
 - Schedule 1 Part 1 Tourist and Publicity Department: repealed, on 1 November 1991, by [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395) of the New Zealand Tourism Board Act 1991 (1991 No 110).
 - Schedule 1 Part 1 Valuation Department: repealed, on 1 July 1998, by [section 14(1)(a)](../1998/70-valuation-department-restructuring-act-1998.md#DLM427790) of the Valuation Department (Restructuring) Act 1998 (1998 No 70).
 
 </details>
+
+<a id="LMS399489"></a>
+
+### Part 1A Departmental agencies and host departments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1A: inserted, on 7 August 2020, by [section 116(2)](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+| **Departmental agency** | **Host department** |
+| --- | --- |
+| Cancer Control Agency | Ministry of Health |
+| National Emergency Management Agency | Department of the Prime Minister and Cabinet |
+| Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
+| Social Wellbeing Agency | Public Service Commission |
+
+<a id="LMS399493"></a>
+
+### Part 1B Interdepartmental executive boards and servicing departments
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1B: inserted, on 7 August 2020, by [section 116(2)](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Interdepartmental executive board** | **Servicing department** |
+
+No interdepartmental executive boards have been established as at the date on which this schedule was inserted into this Act by [section 116](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020.
+
+<a id="LMS399496"></a>
+
+### Part 1C Interdepartmental ventures
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1C: inserted, on 7 August 2020, by [section 116(2)](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+No interdepartmental ventures have been established as at the date on which this schedule was inserted into this Act by [section 116](../2020/40-public-service-act-2020.md#LMS359120) of the Public Service Act 2020.
 
 <a id="DLM431296"></a>
 
@@ -1397,6 +1485,8 @@ Retirement Commissioner
 Social Workers Registration Board
 
 Sport and Recreation New Zealand
+
+SPVs (special purpose vehicles) within the meaning of [section 7(1)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020, in their role under that Act and under a levy order made under that Act
 
 Takeovers Panel
 
@@ -1709,6 +1799,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Specialist Education Services Board: repealed, on 25 October 2001, by [section 94(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Schedule 1 Part 2 Sponsors (within the meaning of section 2(1) of the Education Act 1989) when performing a standing-down, suspension, exclusion, or expulsion function: repealed, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
+- Schedule 1 Part 2 SPVs (special purpose vehicles): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 State Insurance Investment Board: repealed, on 28 June 1990, by [section 21(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md) of the State Insurance Act 1990 (1990 No 36).
 - Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by [section 102(2)(g)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -2057,6 +2148,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Public Service Act 2020 (2020 No 40): [sections 113–116](../2020/40-public-service-act-2020.md#LMS359111), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
