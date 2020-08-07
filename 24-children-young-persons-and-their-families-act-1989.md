@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -139,14 +139,16 @@ Title
 **enforcement agency** means—
 
 - (a) the New Zealand Police:
-- (b) any department (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+- (b) any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, including any departmental agency hosted by the department:
+- (ba) any interdepartmental venture as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) a local authority
 
 **enforcement agency office** means—
 
 - (a) a Police station:
 - (b) any premises occupied by—
-  - (i) any department (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+  - (i) any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, including any departmental agency hosted by the department:
+  - (ia) any interdepartmental venture as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
   - (ii) any local authority
 
 **enforcement officer** means—
@@ -154,7 +156,7 @@ Title
 - (a) any constable:
 - (b) an enforcement officer (as defined in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998):
 - (c) any person acting in the course of their official duties (being duties that consist of or include the detection, investigation, or prosecution of offences) as an officer or employee of—
-  - (i) the Public Service (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
+  - (i) the public service as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 (other than an officer or employee of the public service performing the functions of an agency referred to in [section 10(a)(iii)](../2020/40-public-service-act-2020.md#LMS223340) of that Act; or
   - (ii) a local authority
 
 *ex parte* **application** means an application made without notice to the respondent to the application
@@ -233,7 +235,7 @@ Title
 
 **secure care**, in relation to a child or young person in a residence established under [section 364](#DLM154320), means containment in that residence within a locked room or enclosure with visible physical barriers
 
-**social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
+**social worker** means a person employed in the department as a social worker
 
 **special guardian** means a guardian of a child or young person appointed under [section 110](#DLM150441) who is appointed as a special guardian under [section 113A](#DLM6890569)
 
@@ -318,9 +320,14 @@ but nothing in this subsection shall—
 - Section 2(1) **department**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **DHB**: inserted, on 1 July 2019, by [section 7(1)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064524) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2(1) **Director-General**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **enforcement agency** paragraph (b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **enforcement agency** paragraph (ba): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **enforcement agency office** paragraph (b)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **enforcement agency office** paragraph (b)(ia): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): replaced, on 1 March 1999, by [section 215(1)](../1998/110-land-transport-act-1998.md#DLM435656)of the Land Transport Act 1998 (1998 No 110).
 - Section 2(1) **enforcement officer** paragraph (c): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 2(1) **enforcement officer** paragraph (c)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **family group conference** paragraph (b): amended, on 8 January 1995, by [section 2(4)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343894) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 2(1) **guardianship**: amended, on 1 July 2014, by [section 6(2)](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706) of the KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42).
 - Section 2(1) **guardianship**: amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
@@ -353,6 +360,7 @@ but nothing in this subsection shall—
 - Section 2(1) **Schedule 1A offence**: inserted, on 1 July 2019, by [section 4](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS201475) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **social worker**: replaced, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 2(1) **social worker**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **special guardian**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **subsequent child**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
@@ -612,7 +620,7 @@ This Act binds the Crown.
   - (ii) adopt a common approach to evaluating the set of outcomes sought and, where possible, determining the return on investment by the Government in those services and activities; and
   - (iii) are available to meet the needs of children and young persons of different ages and at different developmental stages, and include processes to support children and young persons to move between services and activities as they get older and develop:
 - (bac) comply with regulations (relating to standards of care) made under [section 447(1)(fa)](#DLM155080):
-- (bad) establish, amend, or replace, after consulting the State Services Commissioner, 1 or more complaints mechanisms to enable children and young persons, their parents, whānau, families, and caregivers—
+- (bad) establish, amend, or replace, after consulting the Public Service Commissioner, 1 or more complaints mechanisms to enable children and young persons, their parents, whānau, families, and caregivers—
   - (i) to complain about actions or omissions under this Act or regulations made under this Act in relation to those children and young persons by the chief executive, the chief executive’s delegates, and employees of the department; and
   - (ii) to receive responses to those complaints that are—
     - (A) timely and fair; and
@@ -672,6 +680,7 @@ This Act binds the Crown.
 - Section 7(2)(bab): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bac): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bad): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7(2)(bad): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)(bae): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(baf): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 7(2)(bag): inserted, on 1 July 2019, by [section 13(5)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064558) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -720,30 +729,35 @@ This Act binds the Crown.
 
 <a id="DLM7220900"></a>
 
-#### 7A Delegations made under section 41 of State Sector Act 1988 to social workers
+#### 7A Delegations made under clauses 2 and 3 of Schedule 6 of Public Service Act 2020 to social workers
 
-(1) A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the chief executive of any of the functions or powers in the Act to a social worker is subject to this section.
+(1) A delegation made under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 by the chief executive of any of the functions or powers in the Act to a social worker is subject to this section.
 
-(2) Despite [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, a social worker may not subdelegate any functions or powers delegated to them.
+(2) Despite [clause 2(3)](../2020/40-public-service-act-2020.md#LMS356992) of that schedule, a social worker may not subdelegate any functions or powers delegated to them.
 
 (3) [Section 7F](#DLM7220905) applies to any delegation made to a social worker.
 
 <details><summary>Amendment history</summary>
 
 - Section 7A: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7A heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 7A(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 7A(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7A(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM7220901"></a>
 
-#### 7B Delegations made under section 41 of State Sector Act 1988 to persons who are not social workers
+#### 7B Delegations made under clauses 2 and 3 of Schedule 6 of Public Service Act 2020 to persons who are not social workers
 
-A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the chief executive of any of the functions or powers in the Act to a person who is not a social worker is subject to [section 7D](#DLM7220903), and [sections 7F](#DLM7220905) and [7G](#DLM7220906) apply to the delegation.
+A delegation made under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 by the chief executive of any of the functions or powers in the Act to a person who is not a social worker is subject to [section 7D](#DLM7220903), and [sections 7F](#DLM7220905) and [7G](#DLM7220906) apply to the delegation.
 
 <details><summary>Amendment history</summary>
 
 - Section 7B: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7B heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 7B: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -755,7 +769,7 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 
 (2) The following apply to a delegation referred to in this section:
 
-- (a) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, as if the delegation were made under that section; and
+- (a) [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, as if the delegation were made under that section; and
 - (b) if the delegation is to a social worker, [sections 7A](#DLM7220900) and [7F](#DLM7220905); and
 - (c) if the delegation is to a person who is not a social worker, [sections 7B](#DLM7220901), [7D](#DLM7220903), [7F](#DLM7220905), and [7G](#DLM7220906).
 
@@ -763,6 +777,7 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 
 - Section 7C: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 7C(1): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 7C(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -772,7 +787,7 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 
 (1) This section applies to a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902).
 
-(2) Before making a delegation to a person who is not a social worker, the chief executive must be satisfied that, in addition to any relevant requirements of [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 being met,—
+(2) Before making a delegation to a person who is not a social worker, the chief executive must be satisfied that, in addition to any relevant requirements of [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 being met,—
 
 - (a) the person is appropriately qualified to perform the function or exercise the power, taking into account the person’s training, experience, and interpersonal skills; and
 - (b) if the person is outside the State services, the person will be bound by contractual obligations that are sufficient to support the appropriate exercise of the delegation.
@@ -785,6 +800,7 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 <details><summary>Amendment history</summary>
 
 - Section 7D: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7D(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -797,13 +813,14 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 - (a) for the sole purpose of subdelegation (*see* [section 7D(3)](#DLM7220903)); or
 - (b) to whom the chief executive otherwise gives approval to subdelegate.
 
-(2) A subdelegation by the delegate of a function or power under [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 is subject to subsection (3).
+(2) A subdelegation by the delegate of a function or power under [clause 2(3)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 is subject to subsection (3).
 
 (3) Before subdelegating any function or power to a person, the delegate must be satisfied that the person is a social worker or meets the requirement in [section 7D(2)(a)](#DLM7220903).
 
 <details><summary>Amendment history</summary>
 
 - Section 7E: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7E(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -829,13 +846,13 @@ A delegation made under [section 41](https://github.com/joshmcarthur/nz-legislat
 
 <a id="DLM7220906"></a>
 
-#### 7G Immunity for delegates outside Public Service
+#### 7G Immunity for delegations outside public service
 
-[Section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies to a person outside the Public Service acting under a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902) as if the person were a Public Service employee.
+[Section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020 applies to a person outside the public service acting under a delegation referred to in [section 7B](#DLM7220901) or [7C](#DLM7220902) as if the person were a public service employee.
 
 <details><summary>Amendment history</summary>
 
-- Section 7G: inserted, on 1 April 2017, by [section 7](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856719) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 7G: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -7166,7 +7183,7 @@ Where, in respect of any offence alleged or admitted or proved to have been comm
 
 - (a) where that enforcement officer is a constable, to the Commissioner of Police:
 - (b) where that enforcement officer is a traffic officer who is a Police employee who is not a constable, to the Commissioner of Police:
-- (c) where that enforcement officer is an officer or employee of the Public Service, to the chief executive of the department of which that person is an officer or employee:
+- (c) where that enforcement officer is an officer or employee of the public service, to the chief executive of the department of which that person is an officer or employee:
 - (d) where that enforcement officer is an officer of a local authority, to the chief executive of that local authority.
 
 (4) Every report furnished pursuant to subsection (3) in respect of the arrest of any child or young person shall state the reason why the child or young person was arrested without warrant.
@@ -7183,6 +7200,7 @@ Children's Services Ordinance 1986 s 31 (Australian Capital Territory)
 - Section 214(3)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 214(3)(b): replaced, on 1 July 1992, by section 36 of the Transport Amendment Act (No 2) 1992 (1992 No 67).
 - Section 214(3)(b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 214(3)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 214(3)(d): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -9991,7 +10009,7 @@ If a young person is placed under the supervision of the chief executive by an o
 
 (5) The chief executive may from time to time, either generally or particularly, with the agreement of the Commissioner of Police delegate to that Commissioner all or any of the chief executive's functions or powers under this Act relating to implementation of electronic monitoring conditions imposed under [section 296J(6)](#DLM3275491).
 
-(6) [Section 41(3), (5), and (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply with all necessary modifications to a delegation under subsection (5); but nothing in this section limits or affects [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act or its application to the functions or powers that may be delegated under subsection (5).
+(6) [Clause 2(10), (13), and (15)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 applies with all necessary modifications to a delegation under subsection (5); but nothing in this section limits or affects [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 or its application to the functions or powers that may be delegated under subsection (5).
 
 (7) Functions or powers delegated under subsection (5) must be regarded as functions or powers of the Commissioner of Police for the purposes of [section 17(1)](../2008/72-policing-act-2008.md#DLM1102196) of the Policing Act 2008.
 
@@ -10000,6 +10018,7 @@ If a young person is placed under the supervision of the chief executive by an o
 <details><summary>Amendment history</summary>
 
 - Section 296K: inserted, on 1 October 2010, by [section 29](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837963) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 296K(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -13638,7 +13657,7 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 (1A) Care and protection co-ordinators may—
 
-- (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (a) be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (b) be employees of an **approved service**, which in this section and [sections 425](#DLM155030) and [427](#DLM155033) means any of the following:
   - (i) an iwi social service:
   - (ii) a cultural social service:
@@ -13659,6 +13678,7 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 - Section 423(1): replaced, on 30 June 2016, by [section 40(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 423(1A): inserted, on 30 June 2016, by [section 40(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 423(1A)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 423(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 423(3): inserted, on 30 June 2016, by [section 40(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 423(3)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -13690,7 +13710,7 @@ The duties of a care and protection co-ordinator are as follows:
 
 (1A) Youth justice co-ordinators may—
 
-- (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (a) be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (b) be employees of an approved service (as defined in [section 423(1A)(b)](#DLM155027)).
 
 (2) A person shall not be appointed to be a youth justice co-ordinator unless that person is, by reason of their personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a youth justice co-ordinator by or under this Act.
@@ -13707,6 +13727,7 @@ The duties of a care and protection co-ordinator are as follows:
 
 - Section 425(1): replaced, on 30 June 2016, by [section 41(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 425(1A): inserted, on 30 June 2016, by [section 41(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 425(1A)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 425(2): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 425(3): inserted, on 30 June 2016, by [section 41(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 425(3)(b): amended, on 14 July 2017, by [section 137](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287367) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -13985,7 +14006,7 @@ The District Court has a division known as the Youth Court.
 
 - (a) any report in any publication that—
   - (i) is of a bona fide professional or technical nature; and
-  - (ii) is intended for circulation among members of the legal, medical, or teaching professions, officers of the Public Service, psychologists, counsellors carrying out duties under this Act, counsellors and mediators carrying out duties under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), or social workers, or other delegates of the chief executive or subdelegates:
+  - (ii) is intended for circulation among members of the legal, medical, or teaching professions, officers of the public service, psychologists, counsellors carrying out duties under this Act, counsellors and mediators carrying out duties under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) or the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722), or social workers, or other delegates of the chief executive or subdelegates:
 - (b) statistical information relating to proceedings under this Act:
 - (c) the results of any bona fide research relating to proceedings under this Act.
 
@@ -14012,6 +14033,7 @@ The District Court has a division known as the Youth Court.
 
 - Section 438 heading: replaced, on 18 May 2009, by [section 9(1)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(1): amended, on 18 May 2009, by [section 9(2)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
+- Section 438(2)(a)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 438(2)(a)(ii): amended, on 1 April 2017, by [section 10](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856732) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(a)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
 - Section 438(2)(a)(ii): amended, on 18 May 2009, by [section 9(3)(b)](../2008/76-children-young-persons-and-their-families-amendment-act-2008.md#DLM1301913) of the Children, Young Persons, and Their Families Amendment Act 2008 (2008 No 76).
@@ -15712,6 +15734,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
