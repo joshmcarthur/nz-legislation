@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 24 December 2002
 
@@ -70,11 +70,14 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 (1) In this Act, unless the context otherwise requires,—
 
-**activity** means a good or service provided by, or on behalf of, a local authority or a council-controlled organisation; and includes—
+**activity**—
 
-- (a) the provision of facilities and amenities; and
-- (b) the making of grants; and
-- (c) the performance of regulatory and other governmental functions
+- (a) means goods or a service provided by, or on behalf of, a local authority or a council-controlled organisation; and
+- (b) includes—
+  - (i) the provision of facilities and amenities; and
+  - (ii) the making of grants; and
+  - (iii) the performance of regulatory and other governmental functions; and
+- (c) also includes, in [section 106](#DLM172364), [subpart 5](#DLM173498) of Part 8, and [Schedule 13](#DLM176090), the construction of eligible infrastructure that has been, or is intended to be, transferred by a responsible SPV to a responsible infrastructure authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020
 
 **affected**,—
 
@@ -127,6 +130,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **enforcement officer** means a person appointed by a local authority to exercise the powers of an enforcement officer in relation to offences against, and infringement offences under, this Act, including enforcement of the bylaws of the local authority
 
+**eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
+
 **equity security** has the same meaning as in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **financial year** means a period of 12 months ending on 30 June
@@ -149,6 +154,10 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **Internet site**, in relation to a local authority or other person or entity, means an Internet site that is maintained by, or on behalf of, the local authority, person, or entity and to which the public has free access
 
 **land value** has the meaning set out in [section 2](../1998/69-rating-valuations-act-1998.md#DLM427402) of the Rating Valuations Act 1998
+
+**levy area** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
+
+**levy order** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
 
 **local authority** means a regional council or territorial authority
 
@@ -204,6 +213,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 **permanent committee** means a committee of 1 or more local authorities that is established or continued by an enactment and that cannot be disestablished or discharged by the local authority or local authorities
 
+**protected Māori land** has the same meaning as in [section 11](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
+
 **public notice**, in relation to a notice given by a local authority, means one that—
 
 - (a) is made publicly available, until any opportunity for review or appeal in relation to the matter notified has lapsed, on the local authority’s Internet site; and
@@ -243,6 +254,8 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 **significant**, in relation to any issue, proposal, decision, or other matter, means that the issue, proposal, decision, or other matter has a high degree of significance
 
 **special consultative procedure** means the procedure set out in [section 83](#DLM172328)
+
+**SPV** means a responsible SPV that is identified by a levy order made under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) as having responsibility for the construction of eligible infrastructure
 
 **statutory obligation** means any responsibility, duty, or legal obligation conferred by or under any Act, and includes any powers associated with that responsibility, duty, or legal obligation
 
@@ -307,6 +320,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 <details><summary>Amendment history</summary>
 
+- Section 5(1) **activity**: replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **affected**: replaced, on 8 August 2014, by [section 4(2)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **affected area**: inserted, on 5 December 2012, by [section 5(9)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **bylaw**: inserted, on 28 June 2006, by [section 4(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373916) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
@@ -320,12 +334,15 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **development contribution**: amended, on 5 December 2012, by [section 5(5)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **development contribution policy**: amended, on 5 December 2012, by [section 5(6)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **discretionary function**: inserted, on 22 October 2019, by [section 4(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 5(1) **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **equity security**: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **good-quality**: replaced, on 14 May 2019, by [section 5(2)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
 - Section 5(1) **governing body**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **Internet site**: inserted, on 21 March 2019, by [section 14(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(1) **land value**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 5(1) **levy area**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 5(1) **levy order**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **local board**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **local board agreement**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **local board area**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -339,6 +356,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **network assets of Watercare Services Limited**: repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 5(1) **network infrastructure**: amended, on 5 December 2012, by [section 5(7)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499213) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 5(1) **permanent committee**: inserted, on 22 October 2019, by [section 4(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 5(1) **protected Māori land**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **public notice**: replaced, on 21 March 2019, by [section 14(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49060) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 5(1) **publicly available**: amended, on 8 August 2014, by [section 4(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **rating unit**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -350,6 +368,7 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 - Section 5(1) **reserve fund**: inserted, on 27 November 2010, by [section 4(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922414) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 5(1) **resource consent**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **significance** paragraph (a): replaced, on 14 May 2019, by [section 5(3)](../2019/17-local-government-community-well-being-amendment-act-2019.md#LMS30986) of the Local Government (Community Well-being) Amendment Act 2019 (2019 No 17).
+- Section 5(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 5(1) **statutory obligation**: inserted, on 8 August 2014, by [section 4(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **strategic asset** paragraph (a): amended, on 8 August 2014, by [section 4(6)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706814) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 5(1) **unitary authority**: amended, on 22 October 2019, by [section 4(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868116) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
@@ -1454,7 +1473,7 @@ There continues to be a Local Government Commission.
 
 (3) The powers of the Commission are not affected by any vacancy in its membership.
 
-(4) No person is to be treated as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) because the person is a member of the Commission.
+(4) No person is to be treated as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) because the person is a member of the Commission.
 
 (5) In this section, **tikanga Māori** means Māori custom and practice.
 
@@ -1465,6 +1484,7 @@ There continues to be a Local Government Commission.
 - Section 33(1): amended, on 22 October 2019, by [section 18(1)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868176) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 33(2): replaced, on 22 October 2019, by [section 18(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868176) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 - Section 33(2A): inserted, on 22 October 2019, by [section 18(2)](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868176) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 33(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1477,11 +1497,12 @@ There continues to be a Local Government Commission.
 - (a) has the powers of the District Court exercising its civil jurisdiction in respect of citing parties and conducting and maintaining order at any meeting or hearing; and
 - (b) is to be treated as an inquiry for the purposes of [sections 14](../2013/60-inquiries-act-2013.md#DLM1566149), [19 to 27](../2013/60-inquiries-act-2013.md#DLM1566159), [29](../2013/60-inquiries-act-2013.md#DLM1566174), [30](../2013/60-inquiries-act-2013.md#DLM1566175), and [34](../2013/60-inquiries-act-2013.md#DLM1566183) of the Inquiries Act 2013.
 
-(2) The chairperson of the Commission, or any other person (being a member of the Commission or an officer of the Public Service) acting by direction or with the authority of the chairperson, may do any act preliminary or incidental to the investigation or consideration of any matter by the Commission.
+(2) The chairperson of the Commission, or any other person (being a member of the Commission or an officer of the public service) acting by direction or with the authority of the chairperson, may do any act preliminary or incidental to the investigation or consideration of any matter by the Commission.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 22 October 2019, by [section 19](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290908) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
+- Section 34(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2699,6 +2720,26 @@ A local authority must not lend money, or provide any other financial accommodat
 
 </details>
 
+<a id="LMS400392"></a>
+
+#### 67A Extension of time limit for 2019/20 financial year annual reports: COVID-19
+
+(1) Despite the time limit in [section 67(1)](#DLM171897), in relation to the financial year ending with 30 June 2020 the board of a council-controlled organisation must comply with section 67(1)(a), (b), and (c) before the close of 30 November 2020.
+
+(2) This section is repealed on 1 February 2021.
+
+2021-02-01
+
+[Local Government Act 2002](#DLM170872)
+
+section 67A is repealed on 1 February 2021
+
+<details><summary>Amendment history</summary>
+
+- Section 67A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
+
 <a id="DLM171899"></a>
 
 #### 68 Content of reports on operations of council-controlled organisations
@@ -3794,6 +3835,26 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 </details>
 
+<a id="LMS402327"></a>
+
+#### 98A Extension of time limit for 2019/20 financial year annual reports: COVID-19
+
+(1) Despite the time limit in [section 98(3)](#DLM172354), in relation to the financial year ending with 30 June 2020 a local authority must complete and adopt its annual report before the close of 31 December 2020.
+
+(2) This section is repealed on 1 February 2021.
+
+2021-02-01
+
+[Local Government Act 2002](#DLM170872)
+
+Section 98A is repealed on 1 February 2021.
+
+<details><summary>Amendment history</summary>
+
+- Section 98A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
+
 <a id="DLM172355"></a>
 
 #### 99 Audit of information in annual report and summary
@@ -4149,6 +4210,8 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 
 (6) A policy adopted under [section 102(1)](#DLM172359) must be reviewed at least once every 3 years using a consultation process that gives effect to the requirements of [section 82](#DLM172327).
 
+(7) In this section, **capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 106(2): amended, on 27 November 2010, by [section 23(1)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922445) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
@@ -4162,6 +4225,7 @@ A policy adopted under [section 102(1)](#DLM172359) must state the local authori
 - Section 106(2B): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(2C): inserted, on 8 August 2014, by [section 38(4)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 106(6): replaced, on 8 August 2014, by [section 38(5)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707224) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 106(7): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -4722,9 +4786,17 @@ A local government organisation may only transfer a water service under [section
 
 (3) This section does not limit contracts in relation to water services that are entered into solely between local government organisations.
 
+(4) A contract entered into by a local government organisation is not a contract to which subsection (1) applies merely because the local government organisation agrees to any 1 or more of the following:
+
+- (a) to propose the use of a levy under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) to support the construction of eligible infrastructure:
+- (b) to carry out any aspect of the administration of a levy under that Act:
+- (c) the vesting of eligible infrastructure under that Act:
+- (d) to contribute to the construction costs of the eligible infrastructure.
+
 <details><summary>Amendment history</summary>
 
 - Section 136: substituted, on 27 November 2010, by [section 32](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922454) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 136(4): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -4770,6 +4842,13 @@ A local government organisation may only transfer a water service under [section
   - (i) incidental to the joint arrangement; and
   - (ii) desirable for the success of the joint arrangement.
 
+(4A) An arrangement entered into by a local government organisation is not a joint arrangement or a joint local government arrangement to which this section applies merely because the arrangement includes doing any 1 or more of the following:
+
+- (a) proposing the use of a levy under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) to support the construction of eligible infrastructure:
+- (b) carrying out any aspect of the administration of a levy under that Act:
+- (c) the vesting of eligible infrastructure under that Act:
+- (d) contributing to the costs of the construction of the eligible infrastructure.
+
 (5) In this section, **concession or other franchise agreement** means an agreement under which a person other than the local government organisation is entitled to receive a payment from any person other than the local government organisation for the supply of the water service.
 
 <details><summary>Amendment history</summary>
@@ -4783,6 +4862,7 @@ A local government organisation may only transfer a water service under [section
 - Section 137(3)(b): amended, on 27 November 2010, by [section 33(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922456) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 137(3)(c): repealed, on 27 November 2010, by [section 33(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922456) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 137(4): substituted, on 27 November 2010, by [section 33(4)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922456) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
+- Section 137(4A): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 137(5): added, on 27 November 2010, by [section 33(4)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922456) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 
 </details>
@@ -5994,11 +6074,14 @@ Section 160B repealed
 
 (2) The provisions of [Part 4](../2012/24-search-and-surveillance-act-2012.md#DLM2136770) of the Search and Surveillance Act 2012 (except [subparts 2](../2012/24-search-and-surveillance-act-2012.md#DLM4355336) and [3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781), and [sections 118](../2012/24-search-and-surveillance-act-2012.md#DLM2136813) and [119](../2012/24-search-and-surveillance-act-2012.md#DLM2136815)) apply.
 
+(3) A local authority may also use the powers in subsection (1) for the purpose of accessing eligible infrastructure under the control of an SPV under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092).
+
 1974 No 66 [s 708A(3)](../1974/66-local-government-act-1974.md#DLM425087)
 
 <details><summary>Amendment history</summary>
 
 - Section 173(2): replaced, on 1 October 2012, by [section 271(7)](../2012/24-search-and-surveillance-act-2012.md#DLM2137017) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 173(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -6426,7 +6509,7 @@ The purpose of the development contributions provisions in this Act is to enable
 
 #### 197AB Development contributions principles
 
-All persons exercising duties and functions under this subpart must take into account the following principles when preparing a development contributions policy under [section 106](#DLM172364) or requiring development contributions under [section 198](#DLM173823):
+(1) All persons exercising duties and functions under this subpart must take into account the following principles when preparing a development contributions policy under [section 106](#DLM172364) or requiring development contributions under [section 198](#DLM173823):
 
 - (a) development contributions should only be required if the effects or cumulative effects of developments will create or have created a requirement for the territorial authority to provide or to have provided new or additional assets or assets of increased capacity:
 - (b) development contributions should be determined in a manner that is generally consistent with the capacity life of the assets for which they are intended to be used and in a way that avoids over-recovery of costs allocated to development contribution funding:
@@ -6440,9 +6523,12 @@ All persons exercising duties and functions under this subpart must take into ac
   - (i) the grouping is done in a manner that balances practical and administrative efficiencies with considerations of fairness and equity; and
   - (ii) grouping by geographic area avoids grouping across an entire district wherever practical.
 
+(2) In subsection (1)(a), **assets** includes eligible infrastructure that has been, or is intended to be, transferred by a responsible SPV to a responsible infrastructure authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 197AB: inserted, on 8 August 2014, by [section 50](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707244) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 197AB(2): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -6453,6 +6539,8 @@ All persons exercising duties and functions under this subpart must take into ac
 (1) In this subpart and [Schedule 13](#DLM176090),—
 
 **allotment** has the meaning given to it in [section 218(2)](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991
+
+**capital expenditure** includes any funding provided by a responsible levy authority to contribute to the construction costs of eligible infrastructure that has been, or is intended to be, transferred to the authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020
 
 **development** means—
 
@@ -6502,6 +6590,7 @@ All persons exercising duties and functions under this subpart must take into ac
 <details><summary>Amendment history</summary>
 
 - Section 197(1): amended, on 28 June 2006, by [section 22(1)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373953) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
+- Section 197(1) **capital expenditure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 197(1) **community facilities**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **community infrastructure**: repealed, on 5 December 2012, by [section 30(1)](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4900734) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 197(1) **development** paragraph (a): amended, on 8 August 2014, by [section 51(1)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707247) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
@@ -6545,6 +6634,10 @@ All persons exercising duties and functions under this subpart must take into ac
 
 (4A) If a development contribution policy provides for a development contribution under subsection (1)(b), the territorial authority may require that development contribution to be made when granting a certificate of acceptance under [section 98](../2004/72-building-act-2004.md#DLM306857) of the Building Act 2004 if a development contribution would have been required had a building consent been granted for the building work in respect of which the certificate is granted.
 
+(4B) Subsection (4C) applies if Kāinga Ora–Homes and Communities is responsible for granting the consent, authorisation, or certificate referred to in subsection (1) or (4A).
+
+(4C) Kāinga Ora–Homes and Communities may, as appropriate and by agreement with the local authority, exercise the power under the relevant subsection on the local authority's behalf.
+
 (5) In this section,—
 
 **building consent authority** means a person whose name is entered in the register referred to in [section 273(1)(a)](../2004/72-building-act-2004.md#DLM308255) of the Building Act 2004
@@ -6562,6 +6655,8 @@ All persons exercising duties and functions under this subpart must take into ac
 - Section 198(3): substituted, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(4): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 - Section 198(4A): inserted, on 8 August 2014, by [section 52(3)](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707262) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 198(4B): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 198(4C): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 198(5): added, on 28 June 2006, by [section 23(3)](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373956) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
 
 </details>
@@ -6980,7 +7075,8 @@ A territorial authority must supply all secretarial and administrative services 
 - (a) each new asset, additional asset, asset of increased capacity, or programme of works for which the development contributions requirements set out in the development contributions policy are intended to be used or have already been used; and
 - (b) the estimated capital cost of each asset described in paragraph (a); and
 - (c) the proportion of the capital cost that the territorial authority proposes to recover through development contributions; and
-- (d) the proportion of the capital cost that the territorial authority proposes to recover from other sources.
+- (d) the proportion of the capital cost that the territorial authority proposes to recover from other sources; and
+- (e) if the asset is eligible infrastructure that has been, or is intended to be, transferred by a responsible SPV to a responsible infrastructure authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020, the proportion of the capital cost to be funded by a levy under that Act and from other sources.
 
 (2) For the purposes of subsection (1), assets for which development contributions are required can be grouped together into logical and appropriate groups of assets that reflect the intended or completed programmes of works or capacity expansion.
 
@@ -7006,6 +7102,7 @@ A territorial authority must supply all secretarial and administrative services 
 <details><summary>Amendment history</summary>
 
 - Section 201A: inserted, on 8 August 2014, by [section 57](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707282) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 201A(1)(e): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -7295,7 +7392,7 @@ Despite [sections 197AB(d)](#DLM6240117) and [205](#DLM173845), if the territori
 
 #### 208 Powers of territorial authority if development contributions not paid or made
 
-Until a development contribution required in relation to a development has been paid or made under [section 198](#DLM173823), a territorial authority may,—
+(1) Until a development contribution required in relation to a development has been paid or made under [section 198](#DLM173823), a territorial authority may,—
 
 - (a) in the case of a development contribution required under [section 198(1)(a)](#DLM173823),—
   - (i) withhold a certificate under [section 224(c)](../1991/69-resource-management-act-1991.md#DLM237221) of the Resource Management Act 1991:
@@ -7305,11 +7402,17 @@ Until a development contribution required in relation to a development has been 
 - (c) in the case of a development contribution required under [section 198(1)(c)](#DLM173823), withhold a service connection to the development:
 - (d) in each case, register the development contribution under [subpart 5](../2017/30-land-transfer-act-2017.md#DLM6731268) of Part 3 of the Land Transfer Act 2017, as a charge on the title of the land in respect of which the development contribution was required.
 
+(2) Subsection (3) applies if Kāinga Ora–Homes and Communities is responsible for granting the consent, authorisation, or certificate to which an action described in any of paragraphs (a) to (c) of subsection (1) relates.
+
+(3) Kāinga Ora–Homes and Communities may, as appropriate and by agreement with the local authority, exercise the power under the relevant paragraph on the local authority's behalf.
+
 <details><summary>Amendment history</summary>
 
-- Section 208(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
-- Section 208(ba): inserted, on 8 August 2014, by [section 63](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707297) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
-- Section 208(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(1)(b): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 208(1)(ba): inserted, on 8 August 2014, by [section 63](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707297) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 208(1)(d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 208(2): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 208(3): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -12963,13 +13066,19 @@ The Commission must appoint the times and places for all its ordinary meetings.
 
 #### 16 Specialist advice
 
-(1) The Commission may invite any officer of the Public Service or any other person or a representative of any body who or that, in the opinion of the Commission, has specialist knowledge that is likely to be of assistance to the Commission to attend any meeting or discussion held by the Commission and to take part in the proceedings.
+(1) The Commission may invite any officer of the public service or any other person or a representative of any body who or that, in the opinion of the Commission, has specialist knowledge that is likely to be of assistance to the Commission to attend any meeting or discussion held by the Commission and to take part in the proceedings.
 
 (2) The Commission may engage any consultants that it thinks necessary or desirable to assist it to carry out its functions.
 
 (3) The Commission may pay to a person engaged under subclause (2), for services rendered by the person, the fees or commissions or both that it thinks fit, and may reimburse the person for expenses reasonably incurred in rendering services for the Commission.
 
 1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cls 5, 6
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 16(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Interested members
 
@@ -13105,11 +13214,18 @@ A delegation—
 
 #### 29 Chief Executive Officer
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Chief Executive Officer of the Commission to enable the Commission to carry out and exercise its functions, responsibilities, duties, and powers.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Chief Executive Officer of the Commission to enable the Commission to carry out and exercise its functions, responsibilities, duties, and powers.
 
-(2) A person may hold office under this clause in conjunction with any other office in the Public Service.
+(2) A person may hold office under this clause in conjunction with any other office in the public service.
 
 1974 No 66 [Schedule 3A](../1974/66-local-government-act-1974.md#DLM425456) cl 7
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 29(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 4 clause 29(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM175620"></a>
 
@@ -14181,11 +14297,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by go-2681) now expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020-go4143) now expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -20985,6 +21101,14 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
