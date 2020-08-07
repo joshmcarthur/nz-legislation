@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 7 May 2010
 
@@ -113,7 +113,7 @@ This Act comes into force as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 2(b): Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 24 September 2010, by the [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165314) (SR 2010/266).
+- Section 2(b): Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (except sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 24 September 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/266-waikato-tainui-raupatu-claims-waikato-river-settlement-act-commencement-order.md#DLM3165319) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act Commencement Order 2010 (SR 2010/266).
 - Section 2(b): sections 22–34, 88–91, and 96 and Schedules 4–6 and 8 brought into force, on 25 November 2010, by [clause 2(a)](../../../secondary-legislation/pco-drafted/2010/379-waikato-tainui-raupatu-claims-waikato-river-settlement-act-and-ngati-tuwharetoa.md#DLM3298405) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act and Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act Commencement Order 2010 (SR 2010/379).
 
 </details>
@@ -228,7 +228,7 @@ The purpose of this Act is to—
 
 **Crown entity** has the meaning given to it by the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)
 
-**department** has the meaning given to it by the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**department** has the meaning given to it by the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
 
 **financial year** has the meaning given to it by the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
@@ -247,7 +247,7 @@ The purpose of this Act is to—
   - (ii) does not include the Auckland Council:
 - (d) for the purposes of any other provisions of this Act, has the meaning given to it by the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
-**memorialised lands** means the land described in [Schedule 2](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM369892) of the 1995 Act
+**memorialised lands** means the land described in [Schedule 2](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370637) of the 1995 Act
 
 **mixed ownership model company** has the meaning given to it by [section 45P](../1989/44-public-finance-act-1989.md#DLM4576341) of the Public Finance Act 1989
 
@@ -340,6 +340,7 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 6(3) **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 6(3) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(3) **mixed ownership model company**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 
 </details>
@@ -582,7 +583,7 @@ This Act binds the Crown.
 - (b) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191):
 - (c) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625):
 - (d) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
-- (e) [Heritage New Zealand Pouhere Taonga Act 2014:](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402)
+- (e) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
 - (f) [Land Drainage Act 1908](../1908/96-land-drainage-act-1908.md#DLM160976):
 - (g) [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
 - (h) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
@@ -1240,7 +1241,7 @@ The provisions of this Act relating to joint management agreements do not preclu
 - (a) [sections 9 to 17](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991:
 - (b) a rule in a regional or district plan:
 - (c) a navigation bylaw:
-- (d) a requirement for a permit or authorisation under the [Reserves Act 1977](../1991/69-resource-management-act-1991.md#DLM230264):
+- (d) a requirement for a permit or authorisation under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (e) a requirement for a permit or authorisation under any other enactment, with the following qualifications:
   - (i) a requirement for a permit or authorisation in an enactment relating to health and safety must be observed, unless the enactment is described in any of paragraphs (a) to (d):
   - (ii) a requirement for a permit or authorisation in an enactment about the safety of traditional whitebait stands or eel weirs must be observed.
@@ -1316,7 +1317,7 @@ The provisions of this Act relating to joint management agreements do not preclu
 
 - (a) [sections 9 to 17](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991:
 - (b) a rule in a regional or district plan:
-- (c) the requirement for a permit or authorisation under the [Reserves Act 1977](../1991/69-resource-management-act-1991.md#DLM230264):
+- (c) the requirement for a permit or authorisation under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
 - (d) a navigation bylaw:
 - (e) a requirement for a permit or authorisation under any other enactment, with the following qualifications:
   - (i) a requirement for a permit or authorisation in an enactment relating to health and safety must be observed, unless the enactment is described in any of paragraphs (a) to (d):
@@ -1369,7 +1370,7 @@ The provisions of this Act relating to joint management agreements do not preclu
 
 (6) There must be a process for the participation of the Trust in the development, review, and amendment of the navigation bylaws relating to the Waikato River.
 
-(7) There must be a process for the participation of the Trust in the development, review, and amendment of a management plan for a reserve under the [Reserves Act 1977](../1991/69-resource-management-act-1991.md#DLM230264) covering part of the Waikato River, if the local authority is the administering body of the reserve.
+(7) There must be a process for the participation of the Trust in the development, review, and amendment of a management plan for a reserve under the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) covering part of the Waikato River, if the local authority is the administering body of the reserve.
 
 (8) There must be a process to discuss the carrying out by the local authority or the Trust of activities or initiatives directed to the restoration or enhancement of the Waikato River, including but not limited to riparian planting, pest control, and wetland restoration.
 
@@ -1658,7 +1659,7 @@ In [sections 66 to 80](#DLM2833906),—
 
 (5) In relation to the Reserves Act 1977, [section 16(10)](../1977/66-reserves-act-1977.md#DLM444492) does not apply to the reserve created by [section 66(3)](#DLM2833906) of this Act.
 
-(6) In relation to the Resource Management Act 1991, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM231927) do not apply to—
+(6) In relation to the Resource Management Act 1991, [section 11](../1991/69-resource-management-act-1991.md#DLM231942) and [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) do not apply to—
 
 - (a) a vesting under [section 66](#DLM2833906) of this Act; or
 - (b) a matter incidental to the vesting or required for the purpose of it.
@@ -1674,7 +1675,7 @@ In [sections 66 to 80](#DLM2833906),—
 (2) If the whole or part of the reservation of land as a reserve under [section 66(3)](#DLM2833906) is revoked under [section 24](../1977/66-reserves-act-1977.md#DLM444632) of the Reserves Act 1977,—
 
 - (a) [section 25(2)](../1977/66-reserves-act-1977.md#DLM444648) of the Reserves Act 1977 applies to the revocation but no other provision of section 25 applies:
-- (b) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987, except section 24(2A), applies to the land to which the revocation applies and sections [24A](../1987/65-conservation-act-1987.md#DLM104910) and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the land to which the revocation applies.
+- (b) [section 24](../1987/65-conservation-act-1987.md#DLM104699) of the Conservation Act 1987, except section 24(2A), applies to the land to which the revocation applies and [sections 24A](../1987/65-conservation-act-1987.md#DLM104910) and [24AA](../1987/65-conservation-act-1987.md#DLM104914) of that Act do not apply to the land to which the revocation applies.
 
 (3) The Registrar-General must record the effect of subsections (1) and (2) on the computer freehold register for the reserve sites.
 
@@ -3369,6 +3370,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
