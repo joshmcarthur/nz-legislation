@@ -9,9 +9,9 @@ assent: "1990-04-01"
 
 # Defence Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/28-defence-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/28-defence-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/28-defence-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/28/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 1 April 1990
 
@@ -686,7 +686,7 @@ A member of one Service may, with that member’s written consent, be transferre
 
 (1) The chief executive of the Ministry of Defence shall be known as the Secretary of Defence.
 
-(2) In addition to the functions imposed on the Secretary of Defence by or under this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or any other enactment, the Secretary shall have the following functions:
+(2) In addition to the functions imposed on the Secretary of Defence by or under this Act or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or any other enactment, the Secretary shall have the following functions:
 
 - (a) to be the principal civilian adviser to the Minister and other Ministers:
 - (b) to formulate advice, in consultation with the Chief of Defence Force, on defence policy:
@@ -710,6 +710,7 @@ A member of one Service may, with that member’s written consent, be transferre
 
 <details><summary>Amendment history</summary>
 
+- Section 24(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 24(2)(e)(iv): amended, on 28 July 1997, by [section 4](../1997/41-defence-amendment-act-1997.md#DLM410304) of the Defence Amendment Act 1997 (1997 No 41).
 
 </details>
@@ -1175,7 +1176,7 @@ No person serving in the Armed Forces who is under 18 years is liable for active
   - (ii) to the taxpayer; and
 - (c) the need to recruit and retain competent persons.
 
-(3) The Chief of Defence Force shall consult with the State Services Commission when prescribing conditions of service of members of the Armed Forces under this section. The State Services Commission may at any time, either before or during the prescribing of such conditions of service, indicate to the Chief of Defence Force that it wishes to participate with the Chief of Defence Force in prescribing those conditions of service, and the Chief of Defence Force shall allow the State Services Commission to participate accordingly.
+(3) The Chief of Defence Force shall consult with the Public Service Commission when prescribing conditions of service of members of the Armed Forces under this section. The Public Service Commission may at any time, either before or during the prescribing of such conditions of service, indicate to the Chief of Defence Force that it wishes to participate with the Chief of Defence Force in prescribing those conditions of service, and the Chief of Defence Force shall allow the Public Service Commission to participate accordingly.
 
 (4) The remuneration of members holding the positions of—
 
@@ -1196,6 +1197,7 @@ shall be determined from time to time by the Remuneration Authority.
 
 - Section 45(1): amended, on 28 July 1997, by [section 7(a)](../1997/41-defence-amendment-act-1997.md#DLM410308) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(2): amended, on 28 July 1997, by [section 7(b)](../1997/41-defence-amendment-act-1997.md#DLM410308) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 45(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 45(3): amended, on 28 July 1997, by [section 7(b)](../1997/41-defence-amendment-act-1997.md#DLM410308) of the Defence Amendment Act 1997 (1997 No 41).
 - Section 45(4): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 45(4)(b): substituted, on 17 May 2005, by [section 6](../2005/49-defence-amendment-act-2005.md#DLM347661) of the Defence Amendment Act 2005 (2005 No 49).
@@ -1685,13 +1687,14 @@ The Chief of Defence Force shall notify to the members of the Civil Staff every 
 
 (1) The Chief of Defence Force shall put into place for the Civil Staff a procedure for reviewing those appointments made to positions in the Civil Staff that are the subject of any complaint by a member of the Civil Staff.
 
-(2) The procedure shall be approved by the State Services Commission and shall comply with guidelines prescribed by the Commission for such review procedures.
+(2) The procedure shall be approved by the Public Service Commission and shall comply with guidelines prescribed by the Commission for such review procedures.
 
 (3) Nothing in this section relates to an acting appointment.
 
 <details><summary>Amendment history</summary>
 
 - Section 67(1): amended, on 28 July 1997, by [section 16](../1997/41-defence-amendment-act-1997.md#DLM410317) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 67(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1740,13 +1743,15 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 
 (1) The Chief of Defence Force is responsible for negotiating, under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), every collective agreement applicable to employees in the Civil Staff.
 
-(2) The Chief of Defence Force must consult with the State Services Commissioner when negotiating any collective agreements under this section.
+(2) The Chief of Defence Force must consult with the Public Service Commissioner when negotiating any collective agreements under this section.
 
-(3) The State Services Commissioner may at any time either before or during the negotiation of such collective agreements indicate to the Chief of Defence Force that the State Services Commissioner wishes to participate with the Chief of Defence Force in negotiating those collective agreements, and the Chief of Defence Force must allow the State Services Commissioner to participate accordingly.
+(3) The Public Service Commissioner may at any time either before or during the negotiation of such collective agreements indicate to the Chief of Defence Force that the Public Service Commissioner wishes to participate with the Chief of Defence Force in negotiating those collective agreements, and the Chief of Defence Force must allow the Public Service Commissioner to participate accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 70: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 70(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 70(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1757,11 +1762,12 @@ Except as otherwise provided in this Act, the [Employment Relations Act 2000](..
 Despite the provisions of [sections 61A](#DLM206425) and [70](#DLM206446),—
 
 - (a) in relation to a personal grievance, the employer is the Chief of Defence Force; and
-- (b) in relation to a dispute about the interpretation, application, or operation of any collective agreement, the employer is the Chief of Defence Force acting, if the State Services Commissioner so requires, together with or in consultation with the State Services Commissioner.
+- (b) in relation to a dispute about the interpretation, application, or operation of any collective agreement, the employer is the Chief of Defence Force acting, if the Public Service Commissioner so requires, together with or in consultation with the Public Service Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 71: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 71(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1992,7 +1998,7 @@ The cadet forces shall have the following functions:
 
 (3) The terms and conditions of service of cadet officers and other members of the cadet forces determined by the Chief of Defence Force under subsection (1) shall be promulgated in such a manner as the Chief of Defence Force directs.
 
-(4) Nothing in [Part 4](#DLM206033) or [Part 5](#DLM206420) or in the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall apply in respect of any member of the cadet forces.
+(4) Nothing in [Part 4](#DLM206033) or [Part 5](#DLM206420) or in the [Armed Forces Discipline Act 1971](../1971/53-armed-forces-discipline-act-1971.md#DLM401062), the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) shall apply in respect of any member of the cadet forces.
 
 1971 No 52 s 61
 
@@ -2007,6 +2013,7 @@ The cadet forces shall have the following functions:
 - Section 78(2): amended, on 15 November 2000, by [section 5(a)](../2000/59-defence-amendment-act-2000.md#DLM76217) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(2): amended, on 15 November 2000, by [section 5(c)](../2000/59-defence-amendment-act-2000.md#DLM76217) of the Defence Amendment Act 2000 (2000 No 59).
 - Section 78(3): amended, on 28 July 1997, by [section 19(c)](../1997/41-defence-amendment-act-1997.md#DLM410320) of the Defence Amendment Act 1997 (1997 No 41).
+- Section 78(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2638,7 +2645,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Defence Amendment Act (No 2) 2007 brought into force, on 1 July 2009, by the [Defence Amendment Act (No 2) 2007 Commencement Order 2008](../../../secondary-legislation/pco-drafted/2008/235-defence-amendment-act-no-2-2007-commencement-order-2008.md#DLM1474800) (SR 2008/235).
+- Section 2: Defence Amendment Act (No 2) 2007 brought into force, on 1 July 2009, by [clause 2](../../../secondary-legislation/pco-drafted/2008/235-defence-amendment-act-no-2-2007-commencement-order-2008.md#DLM1474805) of the Defence Amendment Act (No 2) 2007 Commencement Order 2008 (SR 2008/235).
 
 </details>
 
@@ -2667,6 +2674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
