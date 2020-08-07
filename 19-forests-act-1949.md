@@ -9,9 +9,9 @@ assent: "1949-10-10"
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 11 October 1949
 
@@ -348,7 +348,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 
 #### 10 Appointment of other officers
 
-(1) There may from time to time be appointed as officers or employees of the Public Service such other officers and employees as may be necessary for the administration of this Act.
+(1) There may from time to time be appointed as officers or employees of the public service such other officers and employees as may be necessary for the administration of this Act.
 
 (2) *\[Repealed\]*
 
@@ -356,6 +356,7 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10(2): repealed, on 1 April 1987, by [section 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437) of the State-Owned Enterprises Act 1986 (1986 No 124).
 
 </details>
@@ -364,15 +365,17 @@ and **salvaged stump** and **salvaged root** have corresponding meanings
 
 #### 11 Forestry officers
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such forestry officers as may be required for the purposes of this Act.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such forestry officers as may be required for the purposes of this Act.
 
 (2) The Minister may from time to time appoint as a forestry officer for the purposes of this Act any person employed in a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or in a Crown Research Institute within the meaning of the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291), and may prescribe the functions and powers of a person so appointed.
 
-(3) No person is to be treated as employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), by reason only of the person's appointment under subsection (2).
+(3) No person is to be treated as employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), by reason only of the person's appointment under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 11: replaced, on 11 November 1998, by [section 9(2)](../1998/106-ministry-of-agriculture-and-forestry-restructuring-act-1998.md#DLM433428) of the Ministry of Agriculture and Forestry (Restructuring) Act 1998 (1998 No 106).
+- Section 11(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 11(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3106,6 +3109,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
