@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2019-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 29 September 2008
 
@@ -321,7 +321,7 @@ In this Act, **in the business of providing a financial service** means carrying
 (2) None of the following persons are in the business of providing a financial service for the purposes of this Act to the extent this subsection applies to them:
 
 - (a) a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
-- (b) a government department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) the Reserve Bank of New Zealand (and any subsidiaries):
 - (d) the statutory entities listed in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004 (other than Public Trust):
 - (e) a person engaged in terminating the business of a financial service provider after that provider has been deregistered:
@@ -340,6 +340,7 @@ In this Act, **in the business of providing a financial service** means carrying
 
 - Section 7: replaced, on 1 July 2010, by [section 9](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053640) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 7(2)(a): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 7(2)(b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(g): repealed, on 1 July 2014, by [section 8](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109823) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 7(2)(j): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1053,11 +1054,17 @@ A person who searches a public register for personal information for a purpose t
 
 #### 35 Appointment of Registrar
 
-(1) The chief executive must appoint a Registrar of Financial Service Providers under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The chief executive must appoint a Registrar of Financial Service Providers under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) The person holding office as Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), immediately before the commencement of this Act, is deemed to have been appointed as the first Registrar of Financial Service Providers in accordance with this section.
 
 1999 No 126 [s 136](../1999/126-personal-property-securities-act-1999.md#DLM47152)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1109542"></a>
 
@@ -2473,6 +2480,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [sections 88](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605), [94](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS50860), and [95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620)
 
