@@ -10,7 +10,9 @@ gazetted: "2000-08-24"
 
 # State Sector Order 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/157/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/157/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -20,7 +22,17 @@ At Wellington this 21st day of August 2000
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-PURSUANT to [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This order is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Order 2000: revoked, on 7 August 2020 by [section 134](../../../act/public/2020/40-public-service-act-2020.md#LMS356963) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+PURSUANT to [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -54,8 +66,20 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 This order, which comes into force on 1 October 2000, adds the name of Archives New Zealand to [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988. That schedule lists the Departments of the Public Service.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 August 2000.
 
-This order is administered by the State Services Commission.
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the State Sector Order 2000 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments in orporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 134](../../../act/public/2020/40-public-service-act-2020.md#LMS356963)
