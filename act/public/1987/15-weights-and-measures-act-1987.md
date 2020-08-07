@@ -9,9 +9,9 @@ assent: "1987-03-16"
 
 # Weights and Measures Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/15-weights-and-measures-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/15-weights-and-measures-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/15/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 16 March 1987
 
@@ -693,11 +693,11 @@ Nothing in [section 20](#DLM102580) and [section 21](#DLM102582) shall apply to 
 
 #### 26 Inspectors of Weights and Measures
 
-(1) Subject to subsection (2), there shall be appointed from time to time under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such number of persons to be Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
+(1) Subject to subsection (2), there shall be appointed from time to time under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such number of persons to be Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
 
 (2) No person shall be appointed to be an Inspector unless that person has passed such examinations to test that person's knowledge of the provisions of this Act and any regulations made under this Act and the powers, duties, and functions of Inspectors as the Secretary requires.
 
-(3) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), for periods not exceeding 2 years from the date of their appointment, such number of persons to be trainee Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
+(3) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), for periods not exceeding 2 years from the date of their appointment, such number of persons to be trainee Inspectors of Weights and Measures as may be necessary for the purposes of this Act.
 
 (4) It shall not be necessary for any person to pass the examinations referred to in subsection (2) to be appointed to be a trainee Inspector.
 
@@ -711,9 +711,9 @@ Nothing in [section 20](#DLM102580) and [section 21](#DLM102582) shall apply to 
 
 <details><summary>Amendment history</summary>
 
-- Section 26(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 26(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 26(2): amended, on 1 July 1991, by section 10(a) of the Weights and Measures Amendment Act 1991 (1991 No 9).
-- Section 26(3): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 26(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 26(7): repealed, on 1 July 1991, by section 10(b) of the Weights and Measures Amendment Act 1991 (1991 No 9).
 
 </details>
@@ -1066,11 +1066,12 @@ The Secretary may, at any time, revoke, amend, or add to any condition imposed u
 
 #### 30J Application of certain Acts to accredited persons
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's accreditation under [section 30A](#DLM102908) as an accredited person.
+No person shall be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's accreditation under [section 30A](#DLM102908) as an accredited person.
 
 <details><summary>Amendment history</summary>
 
 - Section 30J: inserted, on 1 July 1991, by section 13 of the Weights and Measures Amendment Act 1991 (1991 No 9).
+- Section 30J: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1793,6 +1794,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 14](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85774)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -1826,5 +1829,3 @@ Weights and Measures Amendment Act 1991 (1991 No 9)
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
 
 Trade and Industry Act Repeal Act 1988 (1988 No 156): [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/156-trade-and-industry-act-repeal-act-1988.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
