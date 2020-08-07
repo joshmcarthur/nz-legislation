@@ -9,9 +9,9 @@ assent: "2019-09-23"
 
 # Kāinga Ora–Homes and Communities Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 23 September 2019
 
@@ -77,11 +77,13 @@ In order to recognise and respect the Crown's responsibility to consider and pro
 
 **commencement date** means 1 October 2019
 
-**development** includes all or any of the following:
+**development**—
 
-- (a) acquiring land for development:
-- (b) delivering a development project:
-- (c) selling, leasing, disposing of, managing, or otherwise dealing with land and improvements
+- (a) includes all or any of the following:
+  - (i) acquiring land for development:
+  - (ii) delivering a development project:
+  - (iii) selling, leasing, disposing of, managing, or otherwise dealing with land and improvements:
+- (b) does not include maintaining or upgrading Kāinga Ora housing within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Public and Community Housing Management Act 1992
 
 **GPS** means a government policy statement on housing and urban development issued by the Ministers under [Part 2](#LMS191119)
 
@@ -97,13 +99,34 @@ In order to recognise and respect the Crown's responsibility to consider and pro
   - financial assistance such as a grant, loan, or insurance or underwriting policy; but
 - (b) does not include income-related rent within the meaning of section 2(1) of the Public and Community Housing Management Act 1992
 
-**Kāinga Ora–Homes and Communities** means Kāinga Ora–Homes and Communities established by [section 8](#LMS191160)
+**Kāinga Ora–Homes and Communities**—
+
+- (a) means Kāinga Ora–Homes and Communities established by [section 8](#LMS191160); and
+- (b) for the purposes of the definition of **public housing**, includes a Crown entity subsidiary of Kāinga Ora–Homes and Communities
 
 **Ministers** means the Minister of Finance and the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
 **Ministry** means the Ministry responsible for the administration of this Act.
 
+**public housing**—
+
+- (a) includes any premises (whether owned by the Crown, Kāinga Ora–Homes and Communities, or any other person) that—
+  - (i) are let by or on behalf of Kāinga Ora–Homes and Communities under a residential tenancy that was granted before 14 April 2014; or
+  - (ii) are, or are intended to be, let by or on behalf of Kāinga Ora–Homes and Communities under a residential tenancy to a tenant who is assessed under the [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) as eligible for social housing within the meaning of [section 2(1)](../1992/76-housing-restructuring-act-1992.md#DLM269435) of that Act; or
+  - (iii) are, or are intended to be, let by the Crown or Kāinga Ora–Homes and Communities to a community organisation or other provider for use as—
+    - (A) transitional or emergency accommodation for people in need while they seek, or are assisted in finding, more permanent accommodation:
+    - (B) supported housing (for example, housing for people who experience disability or mental illness):
+- (b) includes any premises that are located together with public housing for the purpose of providing support services to the people who live or stay in the housing.
+
 (2) The Ministers, acting jointly, are the **responsible Minister** for the purpose of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **development**: replaced, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 5(1) **Kāinga Ora–Homes and Communities**: replaced, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 5(1) **public housing**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="LMS169193"></a>
 
@@ -143,7 +166,7 @@ Kāinga Ora–Homes and Communities is established.
 
 (2) The Ministers must appoint members to the board who, collectively, have knowledge and experience of, and capability in,—
 
-- (a) New Zealand’s housing and urban development system, including public housing, urban planning and design, infrastructure, construction, and regeneration; and
+- (a) New Zealand’s housing and urban development system, including public housing and community housing, urban planning and design, infrastructure, construction, and regeneration; and
 - (b) perspectives of Māori; and
 - (c) the Treaty of Waitangi (Te Tiriti o Waitangi) and its principles and [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881); and
 - (d) perspectives of public housing tenants; and
@@ -151,6 +174,12 @@ Kāinga Ora–Homes and Communities is established.
 - (f) perspectives of local government; and
 - (g) business generally; and
 - (h) public sector governance and government processes.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2)(a): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="LMS191163"></a>
 
@@ -206,7 +235,7 @@ Kāinga Ora–Homes and Communities is established.
 **Urban development**
 
 - (f) to initiate, facilitate, or undertake any urban development, whether on its own account, in partnership, or on behalf of other persons, including—
-  - (i) development of housing, including public housing, affordable housing, homes for first-home buyers, and market housing:
+  - (i) development of housing, including public housing and community housing, affordable housing, homes for first-home buyers, and market housing:
   - (ii) development and renewal of urban environments, whether or not this includes housing development:
   - (iii) development of related commercial, industrial, community, or other amenities, infrastructure, facilities, services, or works:
 - (g) to provide a leadership or co-ordination role in relation to urban development, including by—
@@ -227,6 +256,12 @@ Kāinga Ora–Homes and Communities is established.
   - (i) authorised by regulations made, or an approval given by the Ministers, for the purpose of the restrictions in [sections 161 to 164](../2004/115-crown-entities-act-2004.md#DLM330566) of the Crown Entities Act 2004; or
   - (ii) not of a type to which those restrictions apply.
 
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(f)(i): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
+
 <a id="LMS196215"></a>
 
 #### 14 Operating principles
@@ -246,7 +281,7 @@ Kāinga Ora–Homes and Communities is established.
 **Housing supply meets needs**
 
 - (e) managing its housing stock prudently, including upgrading and managing its housing to ensure it remains fit for purpose:
-- (f) ensuring that the housing it develops is appropriately mixed (with public, affordable, and market housing) and is of good quality:
+- (f) ensuring that the housing it develops is appropriately mixed (with public housing or community housing, affordable housing, and market housing) and is of good quality:
 
 **Well-functioning urban environments**
 
@@ -264,12 +299,19 @@ Kāinga Ora–Homes and Communities is established.
 
 - (k) partnering and having early and meaningful engagement with Māori and offering Māori opportunities to participate in urban development:
 - (l) partnering and engaging meaningfully with other persons and organisations, including—
-  - (i) having early and meaningful engagement with communities affected, or to be affected, by housing and urban development:
+  - (i) having early and meaningful engagement with communities affected, or to be affected, by urban development:
   - (ii) in order to help grow capability across the housing and urban development sector:
   - (iii) in order to help people into home ownership:
 - (m) maximising alignment and synergies through its multiple functions in order to support inclusive, integrated housing and urban development.
 
 (2) Kāinga Ora–Homes and Communities must ensure, to the extent that it is reasonably able to do so, that each of its Crown entity subsidiaries also acts consistently with subsection (1) to the extent it is applicable to the subsidiary.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(f): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 14(1)(l)(i): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="LMS196224"></a>
 
@@ -363,7 +405,7 @@ The following provisions of the Public and Community Housing Management Act 1992
 
 #### 20 Restriction on disposal of RFR land
 
-Kāinga Ora–Homes and Communities may not exercise the powers conferred on Housing New Zealand Corporation or its subsidiaries in any of the following provisions or in any deed of settlement to which those provisions relate:
+(1) Kāinga Ora–Homes and Communities may not exercise the powers conferred on Housing New Zealand Corporation or its subsidiaries in any of the following provisions or in any deed of settlement to which those provisions relate:
 
 - (a) [section 115](../2018/28-iwi-and-hapu-of-te-rohe-o-te-wairoa-claims-settlement-act-2018.md#DLM7072688) of the Iwi and Hapū of Te Rohe o Te Wairoa Claims Settlement Act 2018:
 - (b) [section 136](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322710) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014:
@@ -381,6 +423,14 @@ Kāinga Ora–Homes and Communities may not exercise the powers conferred on Hou
 - (n) [section 130](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055665) of the Te Kawerau ā Maki Claims Settlement Act 2015:
 - (o) [section 200](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6578060) of the Te Rarawa Claims Settlement Act 2015:
 - (p) any other Treaty of Waitangi settlement legislation or deed of settlement that provides for Housing New Zealand Corporation or its subsidiaries to dispose of RFR land to any person if the Corporation or subsidiary has given notice to the trustees of the 1 or more offer trusts that, in the Corporation’s or subsidiary’s opinion, the disposal is to give effect to, or to assist in giving effect to, the Crown’s social objectives in relation to housing or services related to housing.
+
+(2) Kāinga Ora–Homes and Communities and Housing New Zealand Limited may not use the exception in [section 11(1)(c)(i)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370561) of the Waikato Raupatu Claims Settlement Act 1995.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(2): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="LMS196223"></a>
 
@@ -1770,4 +1820,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Urban Development Act 2020 (2020 No 42): [section 299(3)](../2020/42-urban-development-act-2020.md#LMS291479)
+Urban Development Act 2020 (2020 No 42): [sections 299(3)](../2020/42-urban-development-act-2020.md#LMS291479), [300](../2020/42-urban-development-act-2020.md#LMS291480)
