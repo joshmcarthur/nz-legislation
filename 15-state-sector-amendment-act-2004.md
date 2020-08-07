@@ -9,9 +9,21 @@ assent: "2004-04-05"
 
 # State Sector Amendment Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/15-state-sector-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/15-state-sector-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/15-state-sector-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/15/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/15-state-sector-amendment-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/15-state-sector-amendment-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/15-state-sector-amendment-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/15/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 5 April 2004
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Amendment Act 2004: repealed, on 7 August 2020, pursuant to [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,7 +65,7 @@ The purposes of this Act are—
 
 <a id="DLM241084"></a>
 
-#### 4 New sections [74AA to 74AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) inserted
+#### 4 New sections 74AA to 74AD inserted
 
 The principal Act is amended by inserting, after section [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the following sections:
 
@@ -133,7 +145,7 @@ The principal Act is amended by inserting, after section [74](https://github.com
 
 <a id="DLM241090"></a>
 
-#### 5 New sections [77HA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [77HB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) inserted
+#### 5 New sections 77HA and 77HB inserted
 
 The principal Act is amended by inserting, after section [77H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the following sections:
 
@@ -171,18 +183,22 @@ The principal Act is amended by inserting, after section [77H](https://github.co
 
 <a id="DLM241095"></a>
 
-#### 6 Amendment to section [65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+#### 6 Amendment to section 65A of Education Act 1989
 
-Section [65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting, after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), the following subsection:
+Section [65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) is amended by inserting, after subsection (2), the following subsection:
 
 > (2A) If, because of a strike or lockout, a school is not open for instruction on any half-day, the school is, for the purposes of subsection (2), deemed to be open for instruction on that half-day.
 
-**Legislative history**
+**Reprint notes**
 
-3 December 2003 Introduction (Bill 100-1)
+### 1 General
 
-10 December 2003 First reading and referral to Education and Science Committee
+This is a reprint of the State Sector Amendment Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-19 March 2004 Report from Education and Science Committee (Bill 100-2)
+### 2 About this reprint
 
-30 March 2004 Second reading, committee of the whole House, third reading
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958)
