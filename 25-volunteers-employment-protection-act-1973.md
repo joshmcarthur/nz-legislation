@@ -9,9 +9,9 @@ assent: "1973-10-02"
 
 # Volunteers Employment Protection Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/25-volunteers-employment-protection-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/25/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 2 October 1973
 
@@ -71,11 +71,11 @@ This Act may be cited as the Volunteers Employment Protection Act 1973.
 
 **State employee** means—
 
-- (a) every person whose rate of remuneration is determined under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (a) every person whose rate of remuneration is determined under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) every person whose rate of remuneration is determined under any of the provisions of [Part 4](../2008/72-policing-act-2008.md#DLM1102257) of the Policing Act 2008:
 - (c) every person employed in the State services whose remuneration is determined by the Remuneration Authority
 
-**State services** has the meaning given to that term by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**State services** has the meaning given to that term by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **territorial forces** has the meaning given to that term by [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
 
@@ -102,7 +102,9 @@ the provisions of that schedule apply.
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 1 April 2004, by [section 4](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240284) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 2(1) **State employee** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **State employee** paragraph (b): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -322,7 +324,7 @@ Where any employee who is employed by any employer performs or undergoes any pro
 
 (1) Where any employee volunteers for any protected voluntary service or training in the Armed Forces, the employer may apply to a person appointed by the chief executive under subsection (2) for a postponement of that service or training upon the ground that the employee's volunteering for that service or training will cause undue hardship to the employer.
 
-(2) The chief executive may from time to time appoint such person or persons as he thinks fit, whether or not an officer or officers of the department, for the purpose of determining applications for postponement under this section. Any such person who holds no other appointment as an officer or employee of the State services within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) may be paid, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if he were a member of a statutory board within the meaning of that Act.
+(2) The chief executive may from time to time appoint such person or persons as he thinks fit, whether or not an officer or officers of the department, for the purpose of determining applications for postponement under this section. Any such person who holds no other appointment as an officer or employee of the State services within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) may be paid, out of money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if he were a member of a statutory board within the meaning of that Act.
 
 (3) The person to whom any application for postponement is made under subsection (1) may, after considering any statement of fact or any documentary or other evidence supplied to him or obtained by him,—
 
@@ -338,9 +340,9 @@ Where any employee who is employed by any employer performs or undergoes any pro
 - Section 12(1): amended, on 1 April 2004, by [section 5(1)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240720) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 12(1): amended, on 1 April 2004, by [section 5(2)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240720) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 12(1): amended, on 1 April 2004, by [section 11(a)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240730) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
+- Section 12(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 12(2): amended, on 1 April 2004, by [section 11(a)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240730) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
 - Section 12(2): amended, on 1 April 2004, by [section 11(b)](../2004/12-volunteers-employment-protection-amendment-act-2004.md#DLM240730) of the Volunteers Employment Protection Amendment Act 2004 (2004 No 12).
-- Section 12(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -1586,6 +1588,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
@@ -1599,7 +1603,5 @@ Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.m
 Holidays Act 2003 (2003 No 129): [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502)
 
 Defence Amendment Act (No 2) 1988 (1988 No 88): section 10(2)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Labour Department Amendment Act 1979 (1979 No 95): section 2(3)
