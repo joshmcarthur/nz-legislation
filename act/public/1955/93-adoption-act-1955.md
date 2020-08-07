@@ -9,9 +9,9 @@ assent: "1955-10-26"
 
 # Adoption Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/93-adoption-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/93-adoption-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/93-adoption-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 27 October 1955
 
@@ -77,10 +77,10 @@ In this Act, unless the context otherwise requires,—
 **social worker**—
 
 - (a) In relation to any application or proposed application by a Maori, whether jointly or singly, for an adoption order in respect of a Maori child, means—
-  - (i) any Maori person employed as a social worker under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department; or
+  - (i) any Maori person employed as a social worker in the department; or
   - (ii) any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption:
 - (b) in relation to any other application or proposed application for an adoption order, means—
-  - (i) any person employed as a social worker under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department; or
+  - (i) any person employed as a social worker in the department; or
   - (ii) if the court so directs, any member of the Maori community nominated, after consultation with the Maori community, by the chief executive to carry out the duties of a social worker under this Act in respect of the adoption.
 
 1908 No 86 s 15; 1939 No 39 [s 34](../1939/39-statutes-amendment-act-1939.md#DLM228623)
@@ -103,8 +103,10 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **Registrar**: amended (with effect on 27 October 1955), on 24 September 1965, by section 2(2) of the Adoption Amendment Act 1965 (1965 No 32).
 - Section 2 **relative**: replaced, on 1 January 1970, by [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030) of the Status of Children Act 1969 (1969 No 18).
 - Section 2 **social worker**: replaced, on 23 March 1995, by [section 2(2)](../1995/4-adoption-amendment-act-1995.md#DLM359344) of the Adoption Amendment Act 1995 (1995 No 4).
+- Section 2 **social worker** paragraph (a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker** paragraph (a)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **social worker** paragraph (a)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2 **social worker** paragraph (b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker** paragraph (b)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **social worker** paragraph (b)(ii): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **Superintendent of Child Welfare**: repealed, on 1 April 1972, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of the Department of Social Welfare Act 1971 (1971 No 60).
@@ -1161,6 +1163,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
