@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # State Sector Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/49/en/2015-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/49-state-sector-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/49/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2015
+**Version as at:** 7 August 2020
 
 **Assent:** 17 July 2013
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Amendment Act 2013: repealed, on 7 August 2020, pursuant to [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -44,7 +50,7 @@ This Act is the State Sector Amendment Act 2013.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1)(a): section 60 and the Schedule brought into force, on 1 February 2015, by the [State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) (LI 2014/371).
+- Section 2(1)(a): section 60 and the Schedule brought into force, on 1 February 2015, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) of the State Sector Amendment Act 2013 Commencement Order 2014 (LI 2014/371).
 
 </details>
 
@@ -105,19 +111,13 @@ After [section 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 
 > - (aa) in relation to a departmental agency, means the person holding office under section 31 as the chief executive of the departmental agency:
 
-.
-
 (3) In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), replace the definition of **Crown entity** with:
 
 > **Crown entity** has the meaning given to it by section 7 of the Crown Entities Act 2004
 
-.
-
 (4) In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), replace the definition of **department** with:
 
 > **department** has the meaning given to it by section 27A
-
-.
 
 (5) In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), definition of **employee**, paragraph (b),—
 
@@ -127,8 +127,6 @@ After [section 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 (6) In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), definition of **State services**, after paragraph (ab), insert:
 
 > - (aba) organisations named or described in Schedule 4, and companies named in Schedule 4A, of the Public Finance Act 1989; and
-
-.
 
 (7) In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), insert in their appropriate alphabetical order:
 
@@ -157,8 +155,6 @@ After [section 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 > - (b) includes a change in that state or condition
 >
 > **stewardship** means active planning and management of medium- and long-term interests, along with associated advice
-
-.
 
 <a id="DLM4598827"></a>
 
@@ -751,8 +747,6 @@ Replace the [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 > ## Part 5 Government workforce policy and personnel provisions
 
-.
-
 <a id="DLM4598876"></a>
 
 #### 44 New subpart 1 of Part 5 and subpart 2 of Part 5 heading inserted
@@ -815,8 +809,6 @@ After the [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 >
 > ### Subpart 2 Personnel provisions
 
-.
-
 <a id="DLM4598881"></a>
 
 #### 45 Section 56 amended (General principles)
@@ -833,8 +825,6 @@ In [section 56(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 > - (ba) companies named in Schedule 4A of the Public Finance Act 1989:
 
-.
-
 (3) Replace [section 57(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) with:
 
 > (3) The Commissioner may apply a code to any agency or agencies referred to in subsection (1), or to any particular persons or groups of persons undertaking particular functions in such an agency or agencies, with any variations that the Commissioner thinks appropriate in light of the legal, commercial, or operational context of the agency or agencies or of the persons or groups of persons.
@@ -844,8 +834,6 @@ In [section 56(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (4) After [section 57(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), insert:
 
 > 1988 No 20 ss 6(ha), 57C(2)
-
-.
 
 <a id="DLM4598883"></a>
 
@@ -872,8 +860,6 @@ Repeal [section 57C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guid
 (3) After [section 58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), insert:
 
 > 1988 No 20 s 6(g)
-
-.
 
 <a id="DLM4598887"></a>
 
@@ -958,8 +944,6 @@ Replace [sections 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide
 >
 > 1988 No 20 s 30D
 
-.
-
 <a id="DLM5307502"></a>
 
 #### 52 Section 61C amended (Union coverage where department ceases to be part of Public Service)
@@ -991,8 +975,6 @@ After [section 61C](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 > (5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
 >
 > 1988 No 20 s 30G
-
-.
 
 <a id="DLM4598897"></a>
 
@@ -1170,5 +1152,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958)
 
 [State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) (LI 2014/371)
