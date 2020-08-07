@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Civil Defence Emergency Management Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2020-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/33-civil-defence-emergency-management-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/33/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 October 2002
 
@@ -100,7 +100,7 @@ In this Act, unless the context otherwise requires,—
 
 **Controller** means the person who is the National Controller in accordance with [section 10](#DLM150593), or a Group Controller appointed under [section 26](#DLM150721)
 
-**department** means a department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** means a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Director** means the Director of Civil Defence Emergency Management appointed under [section 8](#DLM150590)
 
@@ -197,7 +197,7 @@ In this Act, unless the context otherwise requires,—
 
 **state of national emergency** means a state of national emergency declared under [section 66](#DLM150776)
 
-**State services** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**State services** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](84-local-government-act-2002.md#DLM170872)
 
@@ -218,6 +218,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **chief executive officer**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **civil defence emergency management** paragraph (a)(ii): amended, at 9.59 pm on 29 November 2016, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **constable**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 4 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **district**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **emergency services**: amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 4 **emergency services**: amended, at 9.59 pm on 29 November 2016, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
@@ -238,6 +239,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Recovery Manager**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **region**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **regional council**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 4 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **territorial authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **transition period**: inserted, at 9.59 pm on 29 November 2016, by [section 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 - Section 4 **unitary authority**: substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -289,7 +291,7 @@ All persons exercising functions in relation to the development and implementati
 
 #### 8 Appointment and functions of Director of Civil Defence Emergency Management
 
-(1) The chief executive of the responsible department may appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a suitably qualified and experienced person as the Director of Civil Defence Emergency Management.
+(1) The chief executive of the responsible department may appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a suitably qualified and experienced person as the Director of Civil Defence Emergency Management.
 
 (2) The functions of the Director are to—
 
@@ -308,6 +310,7 @@ All persons exercising functions in relation to the development and implementati
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8(2)(h): amended, at 9.59 pm on 29 November 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
 
 </details>
@@ -387,7 +390,13 @@ All persons exercising functions in relation to the development and implementati
 
 (4) A delegation under [section 10](#DLM150593), until revoked, continues in force according to its tenor even if the Director by whom it was made has ceased to hold office.
 
-(5) No person is employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 10](#DLM150593).
+(5) No person is employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 10](#DLM150593).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### National Recovery Manager
 
@@ -427,11 +436,12 @@ All persons exercising functions in relation to the development and implementati
 
 (4) A delegation under [section 11A](#DLM7053502), until revoked, continues in force according to its tenor even if the Director who made the delegation has ceased to hold office.
 
-(5) A person is not employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 11A](#DLM7053502).
+(5) A person is not employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) merely because functions and powers are delegated to that person under [section 11A](#DLM7053502).
 
 <details><summary>Amendment history</summary>
 
 - Section 11B: inserted, at 9.59 pm on 29 November 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/88-civil-defence-emergency-management-amendment-act-2016.md) of the Civil Defence Emergency Management Amendment Act 2016 (2016 No 88).
+- Section 11B(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1226,7 +1236,7 @@ A civil defence emergency management group plan—
 
 <a id="DLM150762"></a>
 
-#### 58 Departments to prepare plans to continue functioning during and after emergency
+#### 58 Departments and interdepartmental ventures to prepare plans to continue functioning during and after emergency
 
 Every department must—
 
@@ -1234,6 +1244,12 @@ Every department must—
 - (b) make available to the Director in writing, on request, its plan for functioning during and after an emergency.
 
 1983 No 46 s 43
+
+<details><summary>Amendment history</summary>
+
+- Section 58 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM150763"></a>
 
@@ -2698,9 +2714,16 @@ A person who commits an offence against this Act is liable on conviction,—
 
 (3) No direction or appointment under this section, and no acts done by a person acting under the direction or appointment, may in proceedings be questioned on the ground that the occasion for the direction or appointment had not arisen or had ceased, or on the ground that the person has not been appointed to the position of Director.
 
-(4) If a person appointed under this section is an employee within the meaning of that term in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), nothing in [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act applies.
+(4) If a person appointed under this section is an employee within the meaning of that term in the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), nothing in [clause 2](../2020/40-public-service-act-2020.md#LMS219507) of Schedule 8 of that Act applies.
 
-(5) Except as provided in subsection (4), this section does not limit or affect the application of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(5) Except as provided in subsection (4), this section does not limit or affect the application of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
+
+<details><summary>Amendment history</summary>
+
+- Section 106(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 106(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM151423"></a>
 
@@ -3386,6 +3409,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Public Health Response Act 2020 (2020 No 12): [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
