@@ -9,9 +9,9 @@ assent: "1953-11-25"
 
 # Court Martial Appeals Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2018-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/100-courts-martial-appeals-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/100-courts-martial-appeals-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/100/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 26 November 1953
 
@@ -233,7 +233,7 @@ Courts-Martial (Appeals) Act 1951 s 2 (UK)
 
 #### 5 Registrar and officers of court
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of the court and such other officers of the court as may be required. Any such office may be held either separately or in conjunction with any other office in the Public Service.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Registrar of the court and such other officers of the court as may be required. Any such office may be held either separately or in conjunction with any other office in the public service.
 
 (2) Unless any other person is appointed under subsection (1) to hold office as the Registrar of the court, the person who for the time being holds office as the Registrar of the High Court at Wellington shall, without further appointment, be deemed to have been appointed under this section to be also the Registrar of the Court Martial Appeal Court.
 
@@ -241,7 +241,7 @@ Courts-Martial (Appeals) Act 1951 s 1(4) (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 5(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(2): amended, on 1 July 2009, by [section 9](../2007/99-court-martial-appeals-amendment-act-2007.md#DLM1001818) of the Court Martial Appeals Amendment Act 2007 (2007 No 99).
 - Section 5(2): amended, on 28 July 1997, by [section 3](../1997/39-courts-martial-appeals-amendment-act-1997.md#DLM409990) of the Courts Martial Appeals Amendment Act 1997 (1997 No 39).
 
@@ -1178,6 +1178,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Military Justice Legislation Amendment Act 2018 (2018 No 36) : [Part 3](../2018/36-military-justice-legislation-amendment-act-2018.md#DLM7398612)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -1207,8 +1209,6 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(1)
 Defence Act 1990 (1990 No 28): [section 105(1)](../1990/28-defence-act-1990.md#DLM206946)
 
 Armed Forces Discipline Amendment Act 1988 (1988 No 89): section 22
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Courts Martial Appeals Amendment Act 1985 (1985 No 200)
 
