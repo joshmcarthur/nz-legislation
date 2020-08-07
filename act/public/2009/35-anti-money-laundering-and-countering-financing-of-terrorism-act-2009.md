@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 16 October 2009
 
@@ -202,7 +202,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
     - (A) a reporting entity resident in New Zealand; or
     - (B) a person that is resident in a country that has sufficient AML/CFT systems and is supervised or regulated for AML/CFT purposes; or
   - (ii) providing a service under a joint venture agreement to which each member of the group is a party; or
-  - (iii) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), or a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
+  - (iii) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376), or a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
   - (iv) related to 1 or more of the entities referred to in subparagraph (iii) through the provision of common products or services; or
   - (v) a body corporate that is—
     - (A) either a company (within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993) or an overseas company within the meaning of that section; and
@@ -295,7 +295,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **government agency** means—
 
-- (a) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+- (a) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; or
 - (b) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; or
 - (c) the Reserve Bank, the Parliamentary Counsel Office, and the New Zealand Police; or
 - (d) any overseas country's counterpart of any of the entities in paragraphs (a) to (c)
@@ -558,6 +558,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **customer** paragraph (b)(ii): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 5(1) **designated business group**: replaced, on 11 August 2017, by [section 5(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **designated business group** paragraph (d)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **designated non-financial business or profession**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **domestic physical cash transaction**: inserted, on 1 July 2017, by [section 5(1)](../2015/96-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2015.md#DLM6602209) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2015 (2015 No 96).
 - Section 5(1) **existing customer**: replaced, on 11 August 2017, by [section 5(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -565,6 +566,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **facility holder** paragraph (c): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(1) **financial institution** paragraph (a)(vii): amended, on 11 August 2017, by [section 5(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **financial institution** paragraph (a)(xii): substituted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 5(1) **government agency** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **government agency** paragraph (c): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 5(1) **government agency** paragraph (d): replaced, on 5 December 2013, by [section 4](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621507) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 5(1) **high-value dealer**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -863,7 +865,7 @@ A reporting entity must also obtain—
 (2) The following are customers for the purposes of subsection (1):
 
 - (a) a listed issuer (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013) that is the issuer of quoted voting products (within the meaning of that Act):
-- (b) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) a local authority, as defined in [section 5(2)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
 - (d) the New Zealand Police:
 - (e) a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986) and a new State enterprise (as listed in [Schedule 2](../1986/124-state-owned-enterprises-act-1986.md#DLM98602) of that Act):
@@ -877,7 +879,7 @@ A reporting entity must also obtain—
 - (k) an organisation named in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) of the Public Finance Act 1989:
 - (l) a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989:
 - (m) a government body that—
-  - (i) corresponds to a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
+  - (i) corresponds to a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; and
   - (ii) is located in an overseas jurisdiction that has sufficient AML/CFT systems:
 - (n) a registered bank within the meaning of [section 2(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989:
 - (o) a licensed insurer within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010:
@@ -900,7 +902,9 @@ A reporting entity must also obtain—
 - Section 18(1)(b): amended, on 11 August 2017, by [section 68](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340644) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 18(1)(c): amended, on 5 December 2013, by [section 6](../2013/106-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2013.md#DLM5621510) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2013 (2013 No 106).
 - Section 18(2): replaced, on 11 August 2017, by [section 12(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161280) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 18(2)(b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(2)(g): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 18(2)(m)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(3A): inserted, on 11 August 2017, by [section 12(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161280) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
@@ -4393,6 +4397,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
