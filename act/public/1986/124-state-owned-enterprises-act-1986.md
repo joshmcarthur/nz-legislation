@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 18 December 1986
 
@@ -160,7 +160,7 @@ Where the Crown wishes a State enterprise to provide goods or services to any pe
 
 (1) Except as otherwise provided in this Act, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) applies in relation to every State enterprise.
 
-(2) Before entering into any collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), every State enterprise to which this subsection applies must consult with the State Services Commissioner over the conditions of employment to be included in the collective agreement.
+(2) Before entering into any collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), every State enterprise to which this subsection applies must consult with the Public Service Commissioner over the conditions of employment to be included in the collective agreement.
 
 (3) The Governor-General may, by Order in Council, apply subsection (2) to any State enterprise named in [Schedule 2](#DLM98602).
 
@@ -170,6 +170,7 @@ Where the Crown wishes a State enterprise to provide goods or services to any pe
 
 - Section 8: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 8(2): substituted, on 25 January 2005, by [section 3](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333208) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 8(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8(3): added, on 25 January 2005, by [section 3](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333208) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 - Section 8(4): added, on 25 January 2005, by [section 3](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333208) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
 
@@ -380,6 +381,26 @@ S 14A repealed by s 14A(4).
 
 - Section 15 heading: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 15(1)(b): replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+
+</details>
+
+<a id="LMS399116"></a>
+
+#### 15A Extension of time limit for 2019/20 financial year reports and audits: COVID-19
+
+(1) Despite the time limit in [section 15(1)](#DLM98052), in relation to the financial year ending with 30 June 2020, the information specified in section 15(1) must be delivered to the shareholding Ministers before the close of 30 November 2020.
+
+(2) This section is repealed at the close of 30 June 2021.
+
+2021-07-01
+
+[State-Owned Enterprises Act 1986](#DLM97376)
+
+See s 15A(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 7 August 2020, by Schedule 4 [clause 9](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS365047) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -2385,6 +2406,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): Schedule 4 [Part 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS365048)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 42](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS341001)
 
