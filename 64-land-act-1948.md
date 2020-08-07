@@ -9,9 +9,9 @@ assent: "1948-12-01"
 
 # Land Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/64-land-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/64-land-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/64-land-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/64/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 2 December 1948
 
@@ -537,7 +537,7 @@ the Southland Land District.
 
 #### 24AA Commissioner of Crown Lands
 
-(1) A person must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to hold office as the Commissioner of Crown Lands.
+(1) A person must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to hold office as the Commissioner of Crown Lands.
 
 (2) The Commissioner must report directly to the Minister on the exercise and performance of the Commissioner's statutory powers and functions.
 
@@ -546,6 +546,7 @@ the Southland Land District.
 <details><summary>Amendment history</summary>
 
 - Section 24AA: inserted, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 24AA(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -553,7 +554,7 @@ the Southland Land District.
 
 #### 24AB Delegation of Commissioner's functions, duties, and powers
 
-The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, delegate to the employees of the department, in the same manner and to the same extent as if the Commissioner were the chief executive of the department, any power—
+The Commissioner may, under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, delegate to the employees of the department, in the same manner and to the same extent as if the Commissioner were the chief executive of the department, any power—
 
 - (a) conferred by statute on the Commissioner; or
 - (b) delegated under statute to the Commissioner by a Minister of the Crown.
@@ -563,6 +564,7 @@ The Commissioner may, under [section 41](https://github.com/joshmcarthur/nz-legi
 <details><summary>Amendment history</summary>
 
 - Section 24AB: inserted, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Section 24AB: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4803,6 +4805,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
