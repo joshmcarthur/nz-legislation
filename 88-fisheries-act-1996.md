@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-06-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 June 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 13 August 1996
 
@@ -2766,7 +2766,7 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 - (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
 - (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
 - (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316):
-- (h) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* section 20C of the Overseas Investment Act 2005).
+- (h) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](../2005/82-overseas-investment-act-2005.md#LMS357521) of the Overseas Investment Act 2005).
 
 (2) *See* [section 57I](#DLM396318) in relation to subsection (1)(d) and (e).
 
@@ -9199,7 +9199,7 @@ For the purpose of this Act, any person in possession of any fish, aquatic life,
 
 #### 196 Appointment of fishery officers
 
-(1) Such fishery officers and other officers as may be required for the purposes of the enforcement and administration of this Act shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) Such fishery officers and other officers as may be required for the purposes of the enforcement and administration of this Act shall be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) For the purpose of this Act—
 
@@ -9214,6 +9214,7 @@ shall be deemed to be a fishery officer and may, without warrant, exercise the p
 
 <details><summary>Amendment history</summary>
 
+- Section 196(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 196(2)(b): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -9802,11 +9803,17 @@ The production by a fishery officer, honorary fishery officer, or examiner of a 
 
 (1) The chief executive may appoint any person to be an examiner to assist in the enforcement and administration of [Part 10](#DLM398370), and of regulations referred to in that Part, by examining and verifying the keeping and contents of accounts, records, returns, and information required to be kept, or made, under that Part or regulations.
 
-(2) Any appointment under subsection (1) may, but is not required to, be made under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) Any appointment under subsection (1) may, but is not required to, be made under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) Each examiner appointed under this section shall be issued with a warrant under [section 198](#DLM398603).
 
 1983 No 14 [s 67B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 13(1); 1990 No 29 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 222(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM398666"></a>
 
@@ -13397,13 +13404,19 @@ A provision of any regulation made under this Act, or of any notice made under [
 
 #### 331 Savings relating to fishery officers, examiners, and observers
 
-(1) Every person who, immediately before the commencement of [section 196](#DLM398601), held office as a fishery officer appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) pursuant to [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is hereby deemed to be a fishery officer appointed under the State Sector Act 1988 pursuant to section 196(1).
+(1) Every person who, immediately before the commencement of [section 196](#DLM398601), held office as a fishery officer appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) pursuant to [section 76(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is hereby deemed to be a fishery officer appointed under the Public Service Act 2020 pursuant to section 196(1).
 
 (2) Every person who, immediately before the commencement of [section 197](#DLM398602), held office as an honorary fishery officer under [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is hereby deemed to be appointed as an honorary fishery officer under section 197.
 
 (3) Every person who, immediately before the commencement of [section 222](#DLM398665), held office as an examiner under [section 67B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is hereby deemed to be appointed as an examiner under section 222.
 
 (4) Every person who, immediately before the commencement of [section 223](#DLM398667), held office as a scientific observer under [section 67D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1983 is hereby deemed to be appointed as an observer under section 223.
+
+<details><summary>Amendment history</summary>
+
+- Section 331(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM399995"></a>
 
@@ -19021,6 +19034,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 2](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342584)
 
