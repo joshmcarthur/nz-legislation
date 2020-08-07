@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2017-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 February 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 20 April 2005
 
@@ -41,15 +41,15 @@ This Act is the Charities Act 2005.
 
 OIC Charities 2008-07-01
 
-[s 64–68 and s 72](#DLM344367)
+[Charities Act 2005](#DLM344367)
 
 SR 2006/300
 
 <details><summary>Amendment history</summary>
 
-- Section 2(3): sections 69–71 brought into force, on 1 November 2006, by the [Charities Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410920) (SR 2006/300).
-- Section 2(3): Part 2 (except section 42), and sections 74 and 75 brought into force, on 1 February 2007, by the [Charities Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410920) (SR 2006/300).
-- Section 2(3): sections 64–68, and 72 brought into force, on 1 July 2008, by the [Charities Act Commencement Order 2006](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410920) (SR 2006/300).
+- Section 2(3): sections 69–71 brought into force, on 1 November 2006, by [clause 2](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410927) of the Charities Act Commencement Order 2006 (SR 2006/300).
+- Section 2(3): Part 2 (except section 42), and sections 74 and 75 brought into force, on 1 February 2007, by [clause 3](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410928) of the Charities Act Commencement Order 2006 (SR 2006/300).
+- Section 2(3): sections 64–68, and 72 brought into force, on 1 July 2008, by [clause 4](../../../secondary-legislation/pco-drafted/2006/300-charities-act-commencement-order-2006.md#DLM410929) of the Charities Act Commencement Order 2006 (SR 2006/300).
 
 </details>
 
@@ -276,7 +276,7 @@ This Act binds the Crown.
 (2) If functions, duties, or powers are delegated to the chief executive under subsection (1),—
 
 - (a) the chief executive is not responsible to the Minister for the performance or exercise of those functions, duties, or powers but must act independently in exercising his or her professional judgement; and
-- (b) the chief executive may delegate those functions or powers to employees or holders of specified offices in the department under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (b) the chief executive may delegate those functions or powers to employees or holders of specified offices in the department under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020.
 
 (3) No delegation under subsection (1) or (2)(b) affects the responsibility of the Board for the actions of any person acting under the delegation.
 
@@ -287,6 +287,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 July 2012, by [section 7](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484630) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
+- Section 9(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1893,7 +1894,7 @@ In this subpart, the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-le
 
 OIC Income 2008-07-01
 
-[Section CW 34(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM345503"></a>
 
@@ -1903,7 +1904,7 @@ OIC Income 2008-07-01
 
 OIC Income 2008-07-01
 
-[Section CW 35(1)(ab)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM345504"></a>
 
@@ -1913,7 +1914,7 @@ OIC Income 2008-07-01
 
 OIC Income 2008-07-01
 
-[Section CW 36(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
+[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM345505"></a>
 
@@ -1923,7 +1924,7 @@ OIC Income 2008-07-01
 
 OIC Income 2008-07-01
 
-Section OB 1 of the Income Tax Act 2004
+[Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <a id="DLM345508"></a>
 
@@ -1959,7 +1960,7 @@ In this subpart, the [Tax Administration Act 1994](../1994/166-tax-administratio
 
 OIC Estate 2008-07-01
 
-[Section 73(1)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387126) of the Estate and Gift Duties Act 1968
+[Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591)
 
 <a id="DLM345516"></a>
 
@@ -2476,11 +2477,15 @@ In [clauses 23 to 25](#DLM4572475),—
 
 see section A 2
 
+<a id="LMS167763"></a>
+
 #### A 1 Title
 
 This Act is the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 2004 No 35 s A 1
+
+<a id="LMS167765"></a>
 
 #### A 2 Commencement
 
@@ -2502,13 +2507,19 @@ income year, tax
 
 see section 2
 
+<a id="LMS167766"></a>
+
 #### 1 Title
 
 This Act is the [Charities Amendment Act 2012](../2012/4-charities-amendment-act-2012.md#DLM4013602).
 
+<a id="LMS167767"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS167768"></a>
 
 #### 16 Transitional provision for officers
 
@@ -2538,6 +2549,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 </details>
 
+<a id="LMS167769"></a>
+
 #### 17 Transitional provision for information or documentation received
 
 (1) This section applies if, before the commencement of this Act, the Commission received any information or documentation that complied with the principal Act's requirements when it was received.
@@ -2549,6 +2562,8 @@ This Act comes into force on the day after the date on which it receives the Roy
 - Section 17(2): amended, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 
 </details>
+
+<a id="LMS167770"></a>
 
 #### 18 Transitional provision for Commission prescribing form or requirement
 
@@ -2566,13 +2581,19 @@ The Commission or the chief executive, as the case may be, may satisfy the requi
 
 see section 2
 
+<a id="LMS167771"></a>
+
 #### 1 Title
 
 This Act is the [Charities Amendment Act (No 2) 2012](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484613).
 
+<a id="LMS167772"></a>
+
 #### 2 Commencement
 
 This Act comes into force on 1 July 2012.
+
+<a id="LMS167773"></a>
 
 #### 3 Principal Act amended
 
@@ -2580,13 +2601,19 @@ This Act amends the Charities Act 2005.
 
 ### Provisions relating to disestablishment of Charities Commission
 
+<a id="LMS167775"></a>
+
 #### 9 Disestablishment of Charities Commission
 
 The Charities Commission is disestablished.
 
+<a id="LMS167776"></a>
+
 #### 10 Compensation
 
 No member of the Charities Commission is entitled to compensation for loss of office resulting from the disestablishment of the Commission.
+
+<a id="LMS167777"></a>
 
 #### 11 Transfer of property and liabilities of Commission
 
@@ -2595,6 +2622,8 @@ On the commencement of this section,—
 - (a) all real and personal property of the Charities Commission and all rights and liabilities of the Commission vest in the Crown; and
 - (b) all proceedings pending by or against the Commission may be continued, completed, or enforced by or against the Crown; and
 - (c) the Commission's work in progress may be carried on and completed by the chief executive or the Board.
+
+<a id="LMS167779"></a>
 
 #### 12 Restriction of compensation for technical redundancy
 
@@ -2614,6 +2643,8 @@ On the commencement of this section,—
 
 (3) This section overrides Part 6A of the Employment Relations Act 2000.
 
+<a id="LMS167780"></a>
+
 #### 13 Application of collective agreements to employees
 
 (1) This section limits which employees may be bound by a collective agreement that binds the chief executive of the Charities Commission before a transfer of functions from the Commission to the chief executive of the department and that, as a consequence of section 11, binds the chief executive of the department after that transfer of functions.
@@ -2626,6 +2657,8 @@ On the commencement of this section,—
 
 (5) This section does not apply to a collective agreement to the extent that the parties agree otherwise.
 
+<a id="LMS167781"></a>
+
 #### 14 Superannuation
 
 (1) Any employee of the Charities Commission who, immediately before becoming an employee of the department, is a contributor to the Government Superannuation Fund under Part 2 or 2A of the Government Superannuation Fund Act 1956 is deemed, for the purpose of that Act, to be employed in the Government service so long as he or she continues to be an employee of the department.
@@ -2633,6 +2666,8 @@ On the commencement of this section,—
 (2) Subsection (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
 (3) For the purpose of applying the Government Superannuation Fund Act 1956, the chief executive of the department is the controlling authority.
+
+<a id="LMS167782"></a>
 
 #### 15 Other savings and transitional matters
 
@@ -2704,6 +2739,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Charities Amendment Act 2017](../2017/1-charities-amendment-act-2017.md#DLM6873200) (2017 No 1)
 
