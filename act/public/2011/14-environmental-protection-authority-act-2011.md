@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2017-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 17 May 2011
 
@@ -45,7 +45,7 @@ This Act is the Environmental Protection Authority Act 2011.
 
 - Section 2(2): Part 3 (except sections 44–49) brought into force, on 1 July 2011, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md#DLM3755005) of the Environmental Protection Authority Act Commencement Order 2011 (SR 2011/193).
 - Section 2(2): Part 4 (except section 53(2)) brought into force, on 1 July 2011, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2011/193-environmental-protection-authority-act-commencement-order-2011.md#DLM3755005) of the Environmental Protection Authority Act Commencement Order 2011 (SR 2011/193).
-- Section 2(2): sections 44 to 49 and 53(2) brought into force, on 5 December 2011, by the [Environmental Protection Authority Act Commencement Order (No 2) 2011](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955432) (SR 2011/321).
+- Section 2(2): sections 44 to 49 and 53(2) brought into force, on 5 December 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/321-environmental-protection-authority-act-commencement-order-no-2-2011.md#DLM3995005) of the Environmental Protection Authority Act Commencement Order (No 2) 2011 (SR 2011/321).
 
 </details>
 
@@ -206,11 +206,13 @@ The functions of the EPA are—
   - (i) to provide technical advice to the Government and Crown entities on any matter related to its functions under an environmental Act:
   - (ii) to provide administrative assistance (including secretarial services) to a person or group of people appointed by the Minister to provide advice or report on any matter related to its functions under an environmental Act:
   - (iia) to provide secretarial and support services to a person appointed under an Act to make a decision requiring the application of provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) as applied or modified by the Act under which the person is appointed:
+  - (iib) to provide support services to an IHP established under [Schedule 3](../2020/42-urban-development-act-2020.md#LMS291541) of the Urban Development Act 2020:
   - (iii) to contribute to and co-operate with international forums and carry out international obligations related to its functions under an environmental Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 13(c)(iia): inserted, on 19 April 2017, by [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 13(c)(iib): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -340,13 +342,20 @@ A member of the Māori Advisory Committee is entitled, in accordance with the fe
 
 In this Part,—
 
-**collective agreement** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**collective agreement** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **employee** does not include a chief executive
 
-**employment agreement** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**employment agreement** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **former EPA** means the Environmental Protection Authority established by [section 42B](../1991/69-resource-management-act-1991.md#DLM2412724) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 **collective agreement**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 22 **employment agreement**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3366879"></a>
 
@@ -710,7 +719,7 @@ Despite the amendments made to [section 93](../2002/40-climate-change-response-a
 
 #### 50 Consequences of transfer of functions under Imports and Exports (Restrictions) Act 1988 and Ozone Layer Protection Act 1996 to EPA
 
-(1) This section applies to a function of a Minister under the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587) or the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) that is transferred to the EPA as a consequence of the amendment of either Act by the [Imports and Exports (Restrictions) Amendment Act 2011](17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) or the [Ozone Layer Protection Amendment Act 2011](17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) respectively.
+(1) This section applies to a function of a Minister under the [Imports and Exports (Restrictions) Act 1988](../1988/157-import-control-act-1988.md#DLM137587) or the [Ozone Layer Protection Act 1996](../1996/40-ozone-layer-protection-act-1996.md#DLM391468) that is transferred to the EPA as a consequence of the amendment of either Act by the [Imports and Exports (Restrictions) Amendment Act 2011](17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) or the [Ozone Layer Protection Amendment Act 2011](18-ozone-layer-protection-amendment-act-2011.md#DLM3719302) respectively.
 
 (2) On and from the commencement of the [Imports and Exports (Restrictions) Amendment Act 2011](17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) or the [Ozone Layer Protection Amendment Act 2011](18-ozone-layer-protection-amendment-act-2011.md#DLM3719302) (as applicable),—
 
@@ -771,7 +780,7 @@ Despite the amendments made to [section 93](../2002/40-climate-change-response-a
 
 OIC SR 2011/193 2011-07-01
 
-[Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM315250) [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
+[Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md)
 
 OIC (SR 2011/321) 2011-12-05
 
@@ -813,13 +822,13 @@ Section 54 may be brought into force on a date appointed by the Governor-General
 
 <a id="DLM3367006"></a>
 
-#### [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (1997 No 87)
+#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
 
 [Section 13(1)(b)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415077): omit “Environmental Risk Management Authority” and substitute “Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
 <a id="DLM3367007"></a>
 
-#### [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM315250) (1993 No 95)
+#### Biosecurity Act 1993 (1993 No 95)
 
 Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DLM314629): repeal and substitute:
 
@@ -827,7 +836,7 @@ Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DL
 
 <a id="DLM3367011"></a>
 
-#### [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) (1990 No 98)
+#### Civil Aviation Act 1990 (1990 No 98)
 
 [Section 34(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md): repeal and substitute:
 
@@ -835,7 +844,7 @@ Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DL
 
 <a id="DLM3367012"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: insert in its appropriate alphabetical order:
 
@@ -848,7 +857,7 @@ Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DL
 
 <a id="DLM3367014"></a>
 
-#### [Fire Service Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) (1975 No 42)
+#### Fire Service Act 1975 (1975 No 42)
 
 [Section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md): omit “Environmental Risk Management Authority” and substitute “Environmental Protection Authority”.
 
@@ -858,25 +867,25 @@ Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DL
 
 <a id="DLM3367015"></a>
 
-#### [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) (1981 No 45)
+#### Food Act 1981 (1981 No 45)
 
 [Section 42(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md): omit “shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996” and substitute “must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
 <a id="DLM3367016"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 [Section 54(6)](../1992/124-gas-act-1992.md#DLM286529): omit “shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996” and substitute “must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
 <a id="DLM3367017"></a>
 
-#### [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (1956 No 65)
+#### Health Act 1956 (1956 No 65)
 
 [Section 122(6)](../1956/65-health-act-1956.md#DLM308445): omit “shall consult with the Environmental Risk Management Authority established under that Act” and substitute “must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
 <a id="DLM3367018"></a>
 
-#### [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (1992 No 96)
+#### Health and Safety in Employment Act 1992 (1992 No 96)
 
 [Section 20(12)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md): omit “Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996” and substitute “Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
@@ -884,7 +893,7 @@ Definition of **Authority** in [section 2](../1993/95-biosecurity-act-1993.md#DL
 
 <a id="DLM3367019"></a>
 
-#### [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) (1981 No 118)
+#### Medicines Act 1981 (1981 No 118)
 
 Definition of **ERMA** in [section 2](../1981/118-medicines-act-1981.md#DLM53795): repeal and substitute:
 
@@ -898,19 +907,19 @@ Definition of **ERMA** in [section 2](../1981/118-medicines-act-1981.md#DLM53795
 
 <a id="DLM3367023"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2: omit “The Environmental Risk Management Authority” and substitute “The Environmental Protection Authority”.
 
 <a id="DLM3367024"></a>
 
-#### [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) (1965 No 23)
+#### Radiation Protection Act 1965 (1965 No 23)
 
 [Section 12(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md): omit “shall be given to the Environmental Risk Management Authority established under that Act” and substitute “must be given to the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
 <a id="DLM3367025"></a>
 
-#### [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) (2002 No 34)
+#### Terrorism Suppression Act 2002 (2002 No 34)
 
 Definition of **duly authorised military device** in [section 4](../2002/34-terrorism-suppression-act-2002.md#DLM152400): omit “Environmental Risk Management Authority” and substitute “Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
@@ -918,7 +927,7 @@ Definition of **duly authorised military device** in [section 4](../2002/34-terr
 
 <a id="DLM3367027"></a>
 
-#### [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md) (1962 No 135)
+#### Transport Act 1962 (1962 No 135)
 
 [Section 199(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md): omit “shall consult with the Environmental Risk Management Authority established under the Hazardous Substances and New Organisms Act 1996” and substitute “must consult the Environmental Protection Authority established by section 7 of the Environmental Protection Authority Act 2011”.
 
@@ -930,13 +939,13 @@ Definition of **duly authorised military device** in [section 4](../2002/34-terr
 
 <a id="DLM3367029"></a>
 
-#### [Climate Change (Agriculture Sector) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) (SR 2010/335)
+#### Climate Change (Agriculture Sector) Regulations 2010 (SR 2010/335)
 
 [Regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/335-climate-change-agriculture-sector-regulations-2010.md) and the heading to regulation 4: omit “chief executive” in each place where it appears and substitute in each case “EPA”.
 
 <a id="DLM3367030"></a>
 
-#### [Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md#DLM3087505) (SR 2010/213)
+#### Climate Change (Emissions Rulings: Fees and Charges) Regulations 2010 (SR 2010/213)
 
 [Regulation 6](../../../secondary-legislation/pco-drafted/2010/213-climate-change-emissions-rulings-fees-and-charges-regulations-2010.md#DLM3087520): omit “chief executive” in each place where it appears and substitute in each case “EPA”.
 
@@ -950,7 +959,7 @@ Definition of **duly authorised military device** in [section 4](../2002/34-terr
 
 <a id="DLM3367031"></a>
 
-#### [Climate Change (Forestry Sector) Regulations 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) (SR 2008/355)
+#### Climate Change (Forestry Sector) Regulations 2008 (SR 2008/355)
 
 [Regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md): omit “chief executive” and substitute “EPA”.
 
@@ -970,7 +979,7 @@ Heading to [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 <a id="DLM3367032"></a>
 
-#### [Climate Change (Liquid Fossil Fuels) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635600) (SR 2008/356)
+#### Climate Change (Liquid Fossil Fuels) Regulations 2008 (SR 2008/356)
 
 Definition of **unique emissions factor** in [regulation 3(1)](../../../secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md#DLM1635606): omit “chief executive” and substitute “EPA”.
 
@@ -978,7 +987,7 @@ Definition of **unique emissions factor** in [regulation 3(1)](../../../secondar
 
 <a id="DLM3367034"></a>
 
-#### [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) (SR 2009/285)
+#### Climate Change (Stationary Energy and Industrial Processes) Regulations 2009 (SR 2009/285)
 
 Definition of **chief executive** in [regulation 3(1)](../../../secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2393488): revoke.
 
@@ -990,7 +999,7 @@ Definition of **unique emissions factor** in [regulation 3(1)](../../../secondar
 
 <a id="DLM3367037"></a>
 
-#### [Climate Change (Unique Emissions Factors) Regulations 2009](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378400) (SR 2009/286)
+#### Climate Change (Unique Emissions Factors) Regulations 2009 (SR 2009/286)
 
 Definition of **chief executive** in [clause 3(1)](../../../secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md#DLM2378407): revoke.
 
@@ -1032,7 +1041,7 @@ Definition of **chief executive** in [clause 3(1)](../../../secondary-legislatio
 
 <a id="DLM3367039"></a>
 
-#### [Climate Change (Unit Register) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md#DLM1634226) (SR 2008/357)
+#### Climate Change (Unit Register) Regulations 2008 (SR 2008/357)
 
 [Regulation 6A(1) and (3)](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md#DLM2647513): omit “chief executive” and substitute in each case “EPA”.
 
@@ -1042,7 +1051,7 @@ Heading to [regulation 13](../../../secondary-legislation/pco-drafted/2008/357-c
 
 <a id="DLM3367040"></a>
 
-#### [Climate Change (Waste) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md#DLM3249507) (SR 2010/338)
+#### Climate Change (Waste) Regulations 2010 (SR 2010/338)
 
 [Regulation 5(1)](../../../secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md#DLM3249525): omit “chief executive” in each place where it appears and substitute in each case “EPA”.
 
@@ -1054,7 +1063,7 @@ Heading to [regulation 13](../../../secondary-legislation/pco-drafted/2008/357-c
 
 <a id="DLM3367042"></a>
 
-#### [Hazardous Substances and New Organisms (Methodology) Order 1998](../../../secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md#DLM254555) (SR 1998/217)
+#### Hazardous Substances and New Organisms (Methodology) Order 1998 (SR 1998/217)
 
 Clause 1 of Schedule: omit “under clause 43 of Schedule 1 of the Act” and substitute “by the Authority”.
 
@@ -1065,7 +1074,7 @@ Clause 6 of Schedule: revoke and substitute:
 
 <a id="DLM3367044"></a>
 
-#### [Hazardous Substances (Compressed Gases) Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md) (SR 2004/43)
+#### Hazardous Substances (Compressed Gases) Regulations 2004 (SR 2004/43)
 
 Definition of **Authority** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/43-hazardous-substances-compressed-gases-regulations-2004.md): omit and substitute:
 
@@ -1073,7 +1082,7 @@ Definition of **Authority** in [regulation 3](https://github.com/joshmcarthur/nz
 
 <a id="DLM3367048"></a>
 
-#### [Hazardous Substances (Emergency Management) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md) (SR 2001/123)
+#### Hazardous Substances (Emergency Management) Regulations 2001 (SR 2001/123)
 
 Definition of **Authority** in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/123-hazardous-substances-emergency-management-regulations-2001.md): omit and substitute:
 
@@ -1081,7 +1090,7 @@ Definition of **Authority** in [regulation 3(1)](https://github.com/joshmcarthur
 
 <a id="DLM3367052"></a>
 
-#### [Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md) (SR 2003/176)
+#### Hazardous Substances (Fireworks, Safety Ammunition, and Other Explosives Transfer) Regulations 2003 (SR 2003/176)
 
 Definition of **Authority** in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/176-hazardous-substances-fireworks-safety-ammunition-and-other-explosives-transfer.md): omit and substitute:
 
@@ -1095,7 +1104,7 @@ Definition of **Authority** in [regulation 3](https://github.com/joshmcarthur/nz
 
 <a id="DLM3616302"></a>
 
-#### [Regulation 4](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271707)
+#### Regulation 4
 
 Insert in its appropriate alphabetical order:
 
@@ -1105,7 +1114,7 @@ Definition of **Minister**: revoke.
 
 <a id="DLM3616306"></a>
 
-#### [Regulation 7](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271754)
+#### Regulation 7
 
 Revoke and substitute:
 
@@ -1124,7 +1133,7 @@ Revoke and substitute:
 
 <a id="DLM3616308"></a>
 
-#### [Regulation 9](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271756)
+#### Regulation 9
 
 Subclauses (1) and (3): omit “Minister has consented to” and substitute “EPA grants a permit authorising”.
 
@@ -1136,7 +1145,7 @@ Add:
 
 <a id="DLM3616309"></a>
 
-#### [Regulation 10](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271757)
+#### Regulation 10
 
 Subclause (1): omit “Minister has consented to” and substitute “EPA grants a permit authorising”.
 
@@ -1148,7 +1157,7 @@ Add:
 
 <a id="DLM3616310"></a>
 
-#### [Regulation 11](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271758)
+#### Regulation 11
 
 Subclause (1): revoke and substitute:
 
@@ -1164,7 +1173,7 @@ Add:
 
 <a id="DLM3616311"></a>
 
-#### [Regulation 13](../../../secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md#DLM271762)
+#### Regulation 13
 
 Subclause (1): revoke and substitute:
 
@@ -1184,7 +1193,7 @@ Add:
 
 <a id="DLM3616313"></a>
 
-#### [Regulation 2](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM217755)
+#### Regulation 2
 
 Insert in its appropriate alphabetical order:
 
@@ -1194,7 +1203,7 @@ Definition of **Minister**: revoke.
 
 <a id="DLM3616317"></a>
 
-#### [Regulation 5](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218239)
+#### Regulation 5
 
 Revoke and substitute:
 
@@ -1209,13 +1218,13 @@ Revoke and substitute:
 
 <a id="DLM3616319"></a>
 
-#### [Regulation 6](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218241)
+#### Regulation 6
 
 Revoke.
 
 <a id="DLM3616320"></a>
 
-#### [Regulation 7](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218245)
+#### Regulation 7
 
 Subclause (1): revoke and substitute:
 
@@ -1227,7 +1236,7 @@ Subclause (4)(b): omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616321"></a>
 
-#### [Regulation 8](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218247)
+#### Regulation 8
 
 Revoke and substitute:
 
@@ -1245,7 +1254,7 @@ Revoke and substitute:
 
 <a id="DLM3616323"></a>
 
-#### [Regulation 9](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218250)
+#### Regulation 9
 
 Subclause (1): revoke and substitute:
 
@@ -1255,7 +1264,7 @@ Subclause (3): omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616324"></a>
 
-#### [Regulation 9A](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218252)
+#### Regulation 9A
 
 Subclause (1): revoke and substitute:
 
@@ -1267,13 +1276,13 @@ Subclause (2)(e): revoke and substitute:
 
 <a id="DLM3616325"></a>
 
-#### [Regulation 10](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218257)
+#### Regulation 10
 
 Revoke.
 
 <a id="DLM3616326"></a>
 
-#### [Regulation 11](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218260)
+#### Regulation 11
 
 Subclauses (1) and (2): revoke and substitute:
 
@@ -1287,13 +1296,13 @@ Subclauses (1) and (2): revoke and substitute:
 
 <a id="DLM3616327"></a>
 
-#### [Regulation 12(2)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218262)
+#### Regulation 12(2)
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616328"></a>
 
-#### [Regulation 13](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218264)
+#### Regulation 13
 
 Subclause (1): revoke and substitute:
 
@@ -1303,19 +1312,19 @@ Subclauses (2), (2A), (3), and (4): omit “Minister” and substitute in each c
 
 <a id="DLM3616329"></a>
 
-#### [Regulation 14(2) and (3)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218266)
+#### Regulation 14(2) and (3)
 
 Omit “Minister” and substitute in each case “EPA”.
 
 <a id="DLM3616330"></a>
 
-#### [Regulation 17(1) and (2)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218269)
+#### Regulation 17(1) and (2)
 
 Omit “The Minister may, in his or her discretion,” and substitute in each case “The EPA may”.
 
 <a id="DLM3616331"></a>
 
-#### [Regulation 18](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218270)
+#### Regulation 18
 
 Revoke and substitute:
 
@@ -1329,13 +1338,13 @@ Revoke and substitute:
 
 <a id="DLM3616333"></a>
 
-#### [Regulation 22](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218278)
+#### Regulation 22
 
 Omit “methyl bromide,” and substitute “methyl chloroform,”.
 
 <a id="DLM3616334"></a>
 
-#### [Regulation 23](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218280)
+#### Regulation 23
 
 Subclause (3): revoke and substitute:
 
@@ -1345,31 +1354,31 @@ Subclauses (5) and (6): omit “Minister” and substitute in each case “EPA�
 
 <a id="DLM3616335"></a>
 
-#### [Regulation 28(1)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218293)
+#### Regulation 28(1)
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616336"></a>
 
-#### [Regulation 29](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218295)
+#### Regulation 29
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616337"></a>
 
-#### [Regulation 30](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218297)
+#### Regulation 30
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616338"></a>
 
-#### [Regulation 31](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218298)
+#### Regulation 31
 
 Omit “Minister” in each place where it appears and substitute in each case “EPA”.
 
 <a id="DLM3616339"></a>
 
-#### [Regulation 33](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218401)
+#### Regulation 33
 
 Subclause (1): omit “Every application for an exemption shall be made in writing to the Minister and shall—” and substitute “An application for an exemption must be made to the EPA in the approved form and must—”.
 
@@ -1377,13 +1386,13 @@ Subclauses (1)(d) and (2): omit “Minister” and substitute in each case “EP
 
 <a id="DLM3616340"></a>
 
-#### [Regulation 34(2)(a)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218402)
+#### Regulation 34(2)(a)
 
 Omit “Minister's” and substitute “EPA's”.
 
 <a id="DLM3616341"></a>
 
-#### [Regulation 35(2)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218403)
+#### Regulation 35(2)
 
 Revoke and substitute:
 
@@ -1395,25 +1404,25 @@ Revoke and substitute:
 
 <a id="DLM3616342"></a>
 
-#### [Regulation 37](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218407)
+#### Regulation 37
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616343"></a>
 
-#### [Regulation 38(3)(b)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218408)
+#### Regulation 38(3)(b)
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616344"></a>
 
-#### [Regulation 39](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218410)
+#### Regulation 39
 
 Omit “for the Environment”.
 
 <a id="DLM3616345"></a>
 
-#### [Regulation 40](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218412)
+#### Regulation 40
 
 Omit “Minister” in each place where it appears and substitute in each case “EPA”.
 
@@ -1421,19 +1430,19 @@ Subclause (4)(b)(i): omit “Minister's” and substitute “EPA's”.
 
 <a id="DLM3616346"></a>
 
-#### [Regulation 41(1)](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218414)
+#### Regulation 41(1)
 
 Omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616347"></a>
 
-#### [Regulation 42](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218415)
+#### Regulation 42
 
 Subclause (2)(a) and (b): omit “Minister” and substitute “EPA”.
 
 <a id="DLM3616348"></a>
 
-#### [Regulation 43](../../../secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md#DLM218416)
+#### Regulation 43
 
 Heading: omit “**Minister**” and substitute “**EPA**”.
 
@@ -1454,6 +1463,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [sections 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356), [285](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132790)
 
