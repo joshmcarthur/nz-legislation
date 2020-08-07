@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 March 2017
 
@@ -89,8 +89,9 @@ In this Act, unless the context otherwise requires,—
 
 **department**—
 
-- (a) means a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
-- (b) includes a departmental agency as defined in [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+- (a) means a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; and
+- (b) includes a departmental agency (as defined in that section) hosted by the department; and
+- (c) includes an interdepartmental executive board (as defined in that section) serviced by the department
 
 **Deputy Inspector-General** means the Deputy Inspector-General of Intelligence and Security appointed under [section 164](#DLM6921180)
 
@@ -149,6 +150,8 @@ In this Act, unless the context otherwise requires,—
 
 **intelligence warrant** has the meaning given to it by [section 47](#DLM6921004)
 
+**interdepartmental venture** means an interdepartmental venture as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **ministerial policy statement** means a ministerial policy statement issued under [section 206](#DLM6921230), [207](#DLM6921231), or [208](#DLM6921232), and includes any amendments made to a statement under [section 212](#DLM6921235)
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in—
@@ -190,6 +193,8 @@ In this Act, unless the context otherwise requires,—
 - (b) a local authority or public body named or specified in [Schedule 1](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123616) of the Local Government Official Information and Meetings Act 1987; and
 - (c) a foreign public agency
 
+**Public Service Commissioner** means the Public Service Commissioner appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
+
 **security records**—
 
 - (a) means papers, documents, and records of any kind, and whether bearing a security classification or not, that are officially made or received—
@@ -200,11 +205,18 @@ In this Act, unless the context otherwise requires,—
 
 **signals intelligence** means intelligence gathered or derived from communications and information infrastructures
 
-**State Services Commissioner** means the State Services Commissioner appointed under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
-
 **Type 1 intelligence warrant** has the meaning given to it by [section 47](#DLM6921004)
 
 **Type 2 intelligence warrant** has the meaning given to it by [section 47](#DLM6921004).
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **interdepartmental venture**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **Public Service Commissioner**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **State Services Commissioner**: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6920919"></a>
 
@@ -525,8 +537,9 @@ The purpose of this subpart is to enable an employee of an intelligence and secu
 
 **government agency** means—
 
-- (a) a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
-- (b) a department
+- (a) a Crown entity within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004:
+- (b) a department:
+- (c) an interdepartmental venture
 
 **maintain**, in relation to an assumed identity, includes taking steps towards maintaining the identity
 
@@ -541,6 +554,14 @@ The purpose of this subpart is to enable an employee of an intelligence and secu
 
 - (a) a record is **publicly available** if an agency, in the ordinary course of its activities, makes the record available to the public for inspection or searching; but
 - (b) a record is not to be treated as publicly available merely because it is or may be required to be made available under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 22(1) **government agency** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 22(1) **government agency** paragraph (b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 22(1) **government agency** paragraph (c): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6920969"></a>
 
@@ -746,6 +767,8 @@ The purpose of this subpart is to enable an intelligence and security agency to 
 
 - (a) the chief executive of a department:
 - (b) a department:
+- (ba) the board of an interdepartmental venture:
+- (bb) an interdepartmental venture:
 - (c) a Registrar or Deputy Registrar appointed under, or in accordance with, any enactment:
 - (d) a Board established under [section 8](../2005/39-charities-act-2005.md#DLM345011) of the Charities Act 2005:
 - (e) a regulatory authority
@@ -773,6 +796,13 @@ The purpose of this subpart is to enable an intelligence and security agency to 
 
 - (a) a record is **publicly available** if an agency, in the ordinary course of its activities, makes the record available to the public for inspection or searching; but
 - (b) a record is not to be treated as publicly available merely because it is or may be required to be made available under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1) **agency** paragraph (ba): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 34(1) **agency** paragraph (bb): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6920991"></a>
 
@@ -925,7 +955,7 @@ Compliance with a request made under [section 35](#DLM6920991), [37](#DLM6920993
 
 - (a) by—
   - (i) the agency responsible for ensuring compliance with, or enforcing, that requirement or duty; or
-  - (ii) the agency that is the department responsible for the administration of the enactment referred to in subsection (1); and
+  - (ii) the agency that is the department or interdepartmental venture responsible for the administration of the enactment referred to in subsection (1); and
 - (b) on a request made by the Director-General of an intelligence and security agency.
 
 (3) An agency may grant an exemption only if the agency is satisfied that granting the exemption—
@@ -953,6 +983,12 @@ Compliance with a request made under [section 35](#DLM6920991), [37](#DLM6920993
 
 - (a) a director within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
 - (b) a person who is not a director but who occupies a position that allows the person to exercise significant influence over the management or administration of the entity (for example, a chief executive or a chief financial officer).
+
+<details><summary>Amendment history</summary>
+
+- Section 42(2)(a)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6920999"></a>
 
@@ -1188,11 +1224,18 @@ The Director-General of an intelligence and security agency must take all reason
 
 (3) A person who assists is subject to the control of the Director-General of the intelligence and security agency and may exercise the same powers as the intelligence and security agency.
 
-(4) A person who assists has the same immunities as an employee of an intelligence and security agency (*see* [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 and [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of this Act).
+(4) A person who assists has the same immunities as an employee of an intelligence and security agency (*see* [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020 and [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of this Act).
 
-(5) In this section, **organisation** includes a body corporate, an unincorporated body, an association of persons, a department, and a Crown entity or other instrument of the Crown.
+(5) In this section, **organisation** includes a body corporate, an unincorporated body, an association of persons, a department, an interdepartmental venture, and a Crown entity or other instrument of the Crown.
 
 1969 No 24 [s 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 51(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921055"></a>
 
@@ -2148,7 +2191,7 @@ In this Part, unless the context otherwise requires,—
 **agency**—
 
 - (a) means any person, whether in the public sector or the private sector; and
-- (b) includes a department
+- (b) includes a department and an interdepartmental venture
 
 **database**—
 
@@ -2174,6 +2217,12 @@ In this Part, unless the context otherwise requires,—
 - (b) in relation to the intelligence and security agencies, means—
   - (i) the Minister responsible for the intelligence and security agencies, if the same Minister is responsible for each agency; and
   - (ii) the Ministers responsible for the intelligence and security agencies, if a different Minister is responsible for each agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 118 **agency** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921140"></a>
 
@@ -2849,11 +2898,18 @@ This subpart does not prevent or limit the disclosure of business records to an 
 - (c) the Privacy Commissioner:
 - (d) a Human Rights Commissioner:
 - (e) the Independent Police Conduct Authority:
-- (f) the State Services Commissioner.
+- (f) the Public Service Commissioner.
 
-(4) Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, or the State Services Commissioner under any enactment.
+(4) Nothing in this section limits the functions, duties, or powers of the Auditor-General, an Ombudsman, the Privacy Commissioner, a Human Rights Commissioner, the Independent Police Conduct Authority, or the Public Service Commissioner under any enactment.
 
 1996 No 47 [ss 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md), [15(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 161(3)(f): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 161(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921177"></a>
 
@@ -3077,11 +3133,17 @@ There continues to be an advisory panel.
 
 (3) The Inspector-General must allow a complainant to be heard, to be represented by counsel or any other person, and to have any other persons testify to the complainant’s record, reliability, and character.
 
-(4) If, at any time during an inquiry, it appears to the Inspector-General that there may be sufficient grounds for making any report or recommendation that may adversely affect an intelligence and security agency, any employee of an intelligence and security agency, or any other department or person, the Inspector-General must give that agency, employee, or person an opportunity to be heard.
+(4) If, at any time during an inquiry, it appears to the Inspector-General that there may be sufficient grounds for making any report or recommendation that may adversely affect an intelligence and security agency, any employee of an intelligence and security agency, or any other department, interdepartmental venture, or person, the Inspector-General must give that agency, employee, or person an opportunity to be heard.
 
 (5) Subject to the provisions of this Act, the Inspector-General may regulate his or her procedure in the manner that he or she thinks fit.
 
 1996 No 47 [s 19(4)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 176(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921198"></a>
 
@@ -3868,11 +3930,17 @@ A ministerial policy statement is—
 
 (7) In this section,—
 
-**equal employment opportunities programme** has the meaning given to it by [section 58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**equal employment opportunities programme** has the meaning given to it by [section 74(2)](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020
 
 **working day** has the meaning given to it by [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 1969 No 24 [s 4J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/24-new-zealand-security-intelligence-service-act-1969.md); 1989 No 44 [ss 44(4)](../1989/44-public-finance-act-1989.md#DLM162468), [45E(1)(c)(ii)](../1989/44-public-finance-act-1989.md#DLM162700); 2003 No 9 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/9-government-communications-security-bureau-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 221(7) **equal employment opportunities programme**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921260"></a>
 
@@ -4036,11 +4104,18 @@ A ministerial policy statement is—
 - (f) the Leader of the Opposition:
 - (g) an Office of Parliament (as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989):
 - (h) a chief executive of a department:
+- (ha) the board of an interdepartmental venture:
 - (i) the Chief of Defence Force:
 - (j) the Commissioner of Police:
 - (k) the Privacy Commissioner:
 - (l) a Human Rights Commissioner:
 - (m) the Independent Police Conduct Authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 228(3)(ha): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921271"></a>
 
@@ -4108,6 +4183,7 @@ A ministerial policy statement is—
 - (a) providing intelligence assessments on events and developments of significance to New Zealand’s national security, international relations and well-being, and economic well-being to—
   - (i) Ministers; and
   - (ii) departments; and
+  - (iia) interdepartmental ventures; and
   - (iii) any other person who the Chief Executive of the DPMC considers appropriate; and
 - (b) advising Ministers on the setting of priorities for intelligence collection and analysis; and
 - (c) advising departments on best practice in relation to the assessment of intelligence.
@@ -4117,6 +4193,12 @@ A ministerial policy statement is—
 (3) The Chief Executive of the DPMC may at any time revoke a designation made under subsection (2) and designate an employee of the DPMC to carry out the functions specified in that subsection.
 
 (4) In this section and in [section 234](#DLM6921279), **DPMC** means the Department of the Prime Minister and Cabinet.
+
+<details><summary>Amendment history</summary>
+
+- Section 233(1)(a)(iia): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6921279"></a>
 
@@ -6562,6 +6644,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
