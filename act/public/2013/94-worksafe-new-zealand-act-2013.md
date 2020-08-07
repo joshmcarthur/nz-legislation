@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # WorkSafe New Zealand Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 18 November 2013
 
@@ -51,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of MBIE
 
-**collective agreement** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**collective agreement** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
@@ -75,6 +75,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 3 **collective agreement**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3 **EPA**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **PCBU**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
 - Section 3 **relevant health and safety legislation**: replaced, on 4 April 2016, by [section 4(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
@@ -341,7 +342,7 @@ The employment of a transferred employee by WorkSafe New Zealand is to be treate
 
 (1) This section applies to—
 
-- (a) a collective agreement to which WorkSafe New Zealand has become a party under [section 13](#DLM5302064); and
+- (a) a collective agreement to which WorkSafe New Zealand has become a party under [section 13](#DLM5302061); and
 - (b) a contract transferred to WorkSafe New Zealand under [section 15](#DLM5302064).
 
 (2) On and after the commencement of this Act,—
@@ -421,7 +422,7 @@ Amend the enactments specified in the [Schedule](#DLM5302295) as set out in that
 
 <a id="DLM5302297"></a>
 
-#### [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) (2001 No 49)
+#### Accident Compensation Act 2001 (2001 No 49)
 
 In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103), insert in its appropriate alphabetical order:
 
@@ -458,7 +459,7 @@ After [section 286(5)(l)](../2001/49-injury-prevention-rehabilitation-and-compen
 
 <a id="DLM5302300"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 In [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113), Part 1, insert in its appropriate alphabetical order:
 
@@ -470,7 +471,7 @@ In [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113), Part 1, inser
 
 <a id="DLM5302302"></a>
 
-#### [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) (1991 No 70)
+#### Crown Minerals Act 1991 (1991 No 70)
 
 In [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543), repeal the definition of **Health and Safety Regulator**.
 
@@ -504,7 +505,7 @@ In [section 90E(1)(b)](../1991/70-crown-minerals-act-1991.md#DLM5231040), replac
 
 <a id="DLM5302307"></a>
 
-#### [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122)
+#### Electricity Act 1992 (1992 No 122)
 
 In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), replace the definition of **Minister** with:
 
@@ -614,7 +615,7 @@ In [section 169(3)](../1992/122-electricity-act-1992.md#DLM283361), replace “t
 
 <a id="DLM5302328"></a>
 
-#### [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753) (1989 No 140)
+#### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
 
 In [section 1B](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100), insert in its appropriate alphabetical order:
 
@@ -636,7 +637,7 @@ Replace [section 30](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195
 
 <a id="DLM5302332"></a>
 
-#### [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) (1992 No 124)
+#### Gas Act 1992 (1992 No 124)
 
 In [section 2(1)](../1992/124-gas-act-1992.md#DLM285420), replace the definition of **Secretary** with:
 
@@ -730,7 +731,7 @@ In [section 54(4)](../1992/124-gas-act-1992.md#DLM286529), replace “the Secret
 
 <a id="DLM5302347"></a>
 
-#### [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (1996 No 30)
+#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
 
 In [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228), insert in its appropriate alphabetical order:
 
@@ -750,7 +751,7 @@ In [section 97B(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.m
 
 <a id="DLM5302351"></a>
 
-#### [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (1992 No 96)
+#### Health and Safety in Employment Act 1992 (1992 No 96)
 
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), repeal the definition of **departmental medical practitioner**.
 
@@ -822,7 +823,7 @@ In [section 56G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/p
 
 <a id="DLM5302352"></a>
 
-#### [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) (1950 No 52)
+#### Machinery Act 1950 (1950 No 52)
 
 In [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md), repeal the definition of **Secretary**.
 
@@ -854,7 +855,7 @@ Repeal [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 <a id="DLM5302356"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in its appropriate alphabetical order:
 
@@ -862,7 +863,7 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in it
 
 <a id="DLM5302357"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), definition of **specified agency**, insert after paragraph (i):
 
@@ -881,7 +882,7 @@ In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 <a id="DLM5649434"></a>
 
-#### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
+#### Railways Act 2005 (2005 No 37)
 
 In [section 4(1)](../2005/37-railways-act-2005.md#DLM341575), insert in its appropriate alphabetical order:
 
@@ -897,19 +898,19 @@ Repeal [section 8(3)](../2005/37-railways-act-2005.md#DLM342269).
 
 <a id="DLM5302362"></a>
 
-#### [Amusement Devices Regulations 1978](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md#DLM64224) (SR 1978/294)
+#### Amusement Devices Regulations 1978 (SR 1978/294)
 
 In [Schedule 1](../../../secondary-legislation/pco-drafted/1978/294-amusement-devices-regulations-1978.md#DLM64270), forms 1 and 6, replace “the Department of Labour” with “WorkSafe”.
 
 <a id="DLM5302363"></a>
 
-#### [Electricity (Hazards from Trees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233404) (SR 2003/375)
+#### Electricity (Hazards from Trees) Regulations 2003 (SR 2003/375)
 
 In [regulation 32(6)](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233484), replace “the secretary” with “WorkSafe”.
 
 <a id="DLM5302364"></a>
 
-#### [Electricity (Safety) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763500) (SR 2010/36)
+#### Electricity (Safety) Regulations 2010 (SR 2010/36)
 
 In the headings to [regulations 19](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763642), [85](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763726), and [86](../../../secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md#DLM2763727), replace “**Secretary**” with “**WorkSafe**”.
 
@@ -927,7 +928,7 @@ In the heading to [Schedule 5](../../../secondary-legislation/pco-drafted/2010/3
 
 <a id="DLM5302365"></a>
 
-#### [Gas (Safety and Measurement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359500) (SR 2010/76)
+#### Gas (Safety and Measurement) Regulations 2010 (SR 2010/76)
 
 In [regulations 3](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359507), [10](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359575), [31](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359661), [37](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2369602), [38](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359667), [39](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2369603), [52G](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM5389977), [52H](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM5389979), [52I](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM5389980), [54](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2816539), [55](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659020), [57](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659021), [59](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659022), [60](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659024), [61](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2695404), [62](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2695405), [63](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659025), [64](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2659027), [65](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359600), [67](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359603), [69](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359605), [73](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359612), [79](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359617), [82](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359620), [85](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359636), [85D](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM5389991), [85E](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM5389992), [86](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359638), [87](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359639), and [88](../../../secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md#DLM2359640), replace “the Secretary” with “WorkSafe” in each place.
 
@@ -939,7 +940,7 @@ In the heading to [regulation 85](../../../secondary-legislation/pco-drafted/201
 
 <a id="DLM5302366"></a>
 
-#### [Geothermal Energy Regulations 1961](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15784) (SR 1961/124)
+#### Geothermal Energy Regulations 1961 (SR 1961/124)
 
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16227), revoke the definition of **Secretary**.
 
@@ -961,13 +962,13 @@ In [regulations 11](../../../secondary-legislation/pco-drafted/1961/124-geotherm
 
 <a id="DLM5302371"></a>
 
-#### [Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) (SR 2001/117)
+#### Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001 (SR 2001/117)
 
 In [regulation 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md), replace “the chief executive of the department that is for the time being responsible for the administration of the Health and Safety in Employment Act 1992” with “WorkSafe New Zealand”.
 
 <a id="DLM5302372"></a>
 
-#### [Health and Safety in Employment (Adventure Activities) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md) (SR 2011/367)
+#### Health and Safety in Employment (Adventure Activities) Regulations 2011 (SR 2011/367)
 
 In [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/367-health-and-safety-in-employment-adventure-activities-regulations-2011.md), revoke the definition of **Secretary**.
 
@@ -998,7 +999,7 @@ In [regulations 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM5649435"></a>
 
-#### [Health and Safety in Employment (Asbestos) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md)(SR 1998/443)
+#### Health and Safety in Employment (Asbestos) Regulations 1998(SR 1998/443)
 
 In [regulations 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), and [31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md), replace “the Secretary” with “WorkSafe” in each place.
 
@@ -1008,7 +1009,7 @@ In the headings to [regulations 20](https://github.com/joshmcarthur/nz-legislati
 
 <a id="DLM5302378"></a>
 
-#### [Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) (SR 2013/208)
+#### Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013 (SR 2013/208)
 
 In [regulations 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [40](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [48](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [49](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [56](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [72](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [74](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [78](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [79](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), and [85](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) and [Schedules 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), replace “the Secretary” with “WorkSafe” in each place.
 
@@ -1022,7 +1023,7 @@ In [regulation 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <a id="DLM5302379"></a>
 
-#### [Health and Safety in Employment (Pipelines) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298847) (SR 1999/350)
+#### Health and Safety in Employment (Pipelines) Regulations 1999 (SR 1999/350)
 
 In regulations 2, [9](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298892), [11](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299606), [12](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299609), [13](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299610), and [17](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299615), replace “the Secretary” with “WorkSafe” in each place.
 
@@ -1036,7 +1037,7 @@ In [Schedule 2](../../../secondary-legislation/pco-drafted/1999/350-health-and-s
 
 <a id="DLM5302380"></a>
 
-#### [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284451) (SR 1999/128)
+#### Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999 (SR 1999/128)
 
 In [regulations 5](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284462), [6](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284463), [17](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284481), [22](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284493), [23](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284495), [25](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284498), [29](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284805), and [35](../../../secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM284815), replace “The Secretary” with “WorkSafe” in each place.
 
@@ -1044,7 +1045,7 @@ In [regulations 5](../../../secondary-legislation/pco-drafted/1999/128-health-an
 
 <a id="DLM5302381"></a>
 
-#### [Health and Safety in Employment Regulations 1995](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202256) (SR 1995/167)
+#### Health and Safety in Employment Regulations 1995 (SR 1995/167)
 
 In the headings to [regulations 28](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202771), [29](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202772), [36](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202781), [38](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202783), and [39](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202784), replace “**Secretary**” with “**WorkSafe**”.
 
@@ -1157,5 +1158,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [WorkSafe New Zealand Amendment Act 2015](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565402) (2015 No 74)
