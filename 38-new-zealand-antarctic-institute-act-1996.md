@@ -9,9 +9,9 @@ assent: "1996-06-24"
 
 # New Zealand Antarctic Institute Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/38/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/38-new-zealand-antarctic-institute-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 August 2020
 
 **Assent:** 24 June 1996
 
@@ -216,9 +216,15 @@ for such consideration, and on such terms and conditions, as the Minister may ag
 
 #### 14 Power to transfer employees of Ministry
 
-(1) Notwithstanding anything in [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, where the Secretary of Foreign Affairs and Trade finds, in respect of any duties being carried out by the Ministry of Foreign Affairs and Trade, that those duties are no longer to be carried out by the Ministry and are to be carried out (in whole or in part) by the Institute, the Secretary may, subject to the relevant employment contract and to subsection (2), transfer from the Ministry to the Institute all or any of the employees of the Ministry who are carrying out those duties.
+(1) Notwithstanding anything in [section 88](../2020/40-public-service-act-2020.md#LMS356922) of the Public Service Act 2020, where the Secretary of Foreign Affairs and Trade finds, in respect of any duties being carried out by the Ministry of Foreign Affairs and Trade, that those duties are no longer to be carried out by the Ministry and are to be carried out (in whole or in part) by the Institute, the Secretary may, subject to the relevant employment contract and to subsection (2), transfer from the Ministry to the Institute all or any of the employees of the Ministry who are carrying out those duties.
 
 (2) Before transferring any employee under this section, the Secretary shall consult with the employee about the proposed transfer.
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM391304"></a>
 
@@ -607,6 +613,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
