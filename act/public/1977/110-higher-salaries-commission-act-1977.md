@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -148,7 +148,7 @@ SR 1974/143 r 17(1)
 
 (3) The Authority may from time to time appoint one of the other members of the Authority to be the Deputy Chairman of the Authority.
 
-(4) No member of the Authority shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Authority.
+(4) No member of the Authority shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the Authority.
 
 SR 1974/143 r 17(2), (3), (6)
 
@@ -158,8 +158,8 @@ SR 1974/143 r 17(2), (3), (6)
 - Section 5(1): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 5(2): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 5(3): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Section 5(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(4): amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
-- Section 5(4): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -1340,6 +1340,8 @@ The Principal Tenancy Adjudicator and the Deputy Principal Tenancy Adjudicator
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
+The Public Service Commissioner and Deputy Public Service Commissioners appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
+
 The Registrar of the Court Martial
 
 The Registrar of the Summary Appeal Court of New Zealand
@@ -1348,11 +1350,10 @@ The Retirement Commissioner
 
 The Solicitor-General
 
-The State Services Commissioner and other Commissioners of the State Services Commission
-
 <details><summary>Amendment history</summary>
 
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 4: amended, on 13 January 2020, by [section 10(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83688) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Schedule 4: amended, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 4: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
@@ -1470,11 +1471,17 @@ The Parliamentary Commissioner for the Environment
 
 The Privacy Commissioner and the Deputy Privacy Commissioner
 
+The Public Service Commissioner and the Deputy Public Service Commissioners
+
 The Retirement Commissioner
 
 The Solicitor-General
 
-The State Services Commissioner and the Deputy State Services Commissioner
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3566701"></a>
 
@@ -1606,6 +1613,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
 [Remuneration Authority (COVID-19 Measures) Amendment Act 2020](../2020/18-remuneration-authority-covid-19-measures-amendment-act-2020.md#LMS345148) (2020 No 18)
@@ -1713,8 +1722,6 @@ Treaty of Waitangi Amendment Act 1988 (1988 No 233): section 9
 [Higher Salaries Commission (Jurisdiction) Order 1988](../../../secondary-legislation/pco-drafted/1988/78-higher-salaries-commission-jurisdiction-order-1988.md#DLM123881) (SR 1988/78)
 
 Higher Salaries Commission Amendment 1988 (1988 No 24)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Economic Stabilisation Act Repeal Act 1987 (1987 No 126): [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/126-economic-stabilisation-act-repeal-act-1987.md)
 
