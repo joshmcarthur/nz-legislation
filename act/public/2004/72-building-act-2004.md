@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 24 August 2004
 
@@ -10057,13 +10057,14 @@ The register of building consent authorities referred to in [section 273(1)(a)](
 
 (2) Despite [section 273(2)](#DLM308255), the chief executive need not make the prescribed information available for public inspection, or include the prescribed information in a copy of all or part of the register supplied to a person under that section, unless the regulations require the information to be made available for public inspection.
 
-(3) However, the chief executive may supply any prescribed information contained in the EPB register to an entity in the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)) if the chief executive is satisfied that it is necessary or desirable for the entity to have the information to assist in the exercise of its powers or the performance of its functions under any enactment.
+(3) However, the chief executive may supply any prescribed information contained in the EPB register to an entity in the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)) if the chief executive is satisfied that it is necessary or desirable for the entity to have the information to assist in the exercise of its powers or the performance of its functions under any enactment.
 
 (4) This section does not limit the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 <details><summary>Amendment history</summary>
 
 - Section 275B: inserted, on 1 July 2017, by [section 36](../2016/22-building-earthquake-prone-buildings-amendment-act-2016.md#DLM5616159) of the Building (Earthquake-prone Buildings) Amendment Act 2016 (2016 No 22).
+- Section 275B(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -10821,7 +10822,13 @@ A search of the register for personal information that has not been carried out 
 
 #### 310 Appointment of Registrar of Licensed Building Practitioners
 
-The chief executive must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Licensed Building Practitioners.
+The chief executive must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Registrar of Licensed Building Practitioners.
+
+<details><summary>Amendment history</summary>
+
+- Section 310: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM308632"></a>
 
@@ -15522,6 +15529,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
