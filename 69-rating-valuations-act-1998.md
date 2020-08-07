@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Rating Valuations Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/69-rating-valuations-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/69-rating-valuations-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/69-rating-valuations-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 23 June 1998
 
@@ -157,11 +157,17 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Valuer-General
 
-(1) There is from time to time to be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Valuer-General.
+(1) There is from time to time to be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Valuer-General.
 
 (2) The Valuer-General reports directly to the Minister on the exercise of his or her functions and powers under this Act.
 
 1951 No 19 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM427490"></a>
 
@@ -1127,12 +1133,18 @@ where—
 
 #### 47 Delegation of Valuer-General's functions and powers
 
-The Valuer-General may under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 delegate to employees of the department, in the same manner and to the same extent as if the Valuer-General were its chief executive,—
+The Valuer-General may under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 delegate to employees of the department, in the same manner and to the same extent as if the Valuer-General were its chief executive,—
 
 - (a) any power conferred on the Valuer-General by statute, other than the power to make rules under [section 5](#DLM427492):
 - (b) any power delegated to the Valuer-General by a Minister of the Crown.
 
 1951 No 19 s 5A
+
+<details><summary>Amendment history</summary>
+
+- Section 47: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM427707"></a>
 
@@ -1687,6 +1699,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
