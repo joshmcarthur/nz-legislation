@@ -9,9 +9,9 @@ assent: "2020-06-30"
 
 # Privacy Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/31-privacy-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/31-privacy-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/31-privacy-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/31/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 30 June 2020
 
@@ -140,10 +140,14 @@ This Act binds the Crown.
 
 **country** includes a self-governing State, province, or territory
 
-**department**—
+**department** means—
 
-- (a) means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#LMS323922) of Schedule 1 of the Ombudsmen Act 1975; and
-- (b) includes a departmental agency
+- (a) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
+- (b) an interdepartmental venture:
+- (c) a departmental agency hosted by a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
+- (d) an interdepartmental executive board serviced by a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975 (*see also* [section 201A](#LMS401564))
+
+**departmental agency** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Deputy Commissioner** means the Deputy Privacy Commissioner appointed under [section 14](#LMS23323)
 
@@ -183,6 +187,10 @@ This Act binds the Crown.
 
 - (a) the New Zealand Security Intelligence Service; and
 - (b) the Government Communications Security Bureau
+
+**interdepartmental executive board** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**interdepartmental venture** has the meaning given in [section 5](40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation, and includes the Commonwealth Secretariat
 
@@ -291,6 +299,15 @@ This Act binds the Crown.
 
 1993 No 28 [s 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1) **department**: replaced, on 7 August 2020, by [section 125(1)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
+- Section 7(1) **departmental agency**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
+- Section 7(1) **interdepartmental executive board**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
+- Section 7(1) **interdepartmental venture**: inserted, on 7 August 2020, by [section 125(2)](40-public-service-act-2020.md#LMS369825) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS272745"></a>
 
 #### 8 Meaning of New Zealand agency
@@ -340,7 +357,15 @@ In this Act, **overseas agency** means an overseas person, body corporate, or un
   - (i) the information is held only because of the person’s connection with another agency (whether a public sector agency or private sector agency); and
   - (ii) that connection is not in the person’s capacity as an officer, an employee, or a member of B.
 
+(3) Despite subsection (1), information that is held by an employee of a department carrying out the functions of a departmental agency must be treated for the purposes of this Act as held by the departmental agency.
+
 1993 No 28 [s 3(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): inserted, on 7 August 2020, by [section 126](40-public-service-act-2020.md#LMS375493) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS23318"></a>
 
@@ -559,13 +584,10 @@ The information privacy principles are as follows:
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-|  |  |  |  |
 | Information privacy principle 1 |  |  |  |
 | *Purpose of collection of personal information* |  |  |  |
 | (1) | Personal information must not be collected by an agency unless—<br>- (a) the information is collected for a lawful purpose connected with a function or an activity of the agency; and<br>- (b) the collection of the information is necessary for that purpose. |  |  |
 | (2) | If the lawful purpose for which personal information about an individual is collected does not require the collection of an individual’s identifying information, the agency may not require the individual’s identifying information. |  |  |
-|  |  |  |  |
-|  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 2 |  |  |  |
 | *Source of personal information* |  |  |  |
@@ -650,7 +672,6 @@ The information privacy principles are as follows:
 | Information privacy principle 8 |  |  |  |
 | *Accuracy, etc, of personal information to be checked before use or disclosure* |  |  |  |
 | An agency that holds personal information must not use or disclose that information without taking any steps that are, in the circumstances, reasonable to ensure that the information is accurate, up to date, complete, relevant, and not misleading. |  |  |  |
-|  |  |  |  |
 |  |  |  |  |
 | Information privacy principle 9 |  |  |  |
 | *Agency not to keep personal information for longer than necessary* |  |  |  |
@@ -2907,10 +2928,15 @@ In this subpart, unless the context otherwise requires,—
 
 **approved information sharing agreement** means an information sharing agreement approved by an Order in Council that is for the time being in force
 
-**department** has the meaning given to it in [section 7](#LMS23312) and also includes—
+**department**—
 
-- (a) the New Zealand Police:
-- (b) the New Zealand Transport Agency
+- (a) means—
+  - (i) a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975:
+  - (ii) an interdepartmental venture:
+  - (iii) a departmental agency hosted by a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975; and
+- (b) includes—
+  - (i) the New Zealand Police:
+  - (ii) the New Zealand Transport Agency
 
 **information sharing agreement** or **agreement** means an agreement between or within agencies that enables the sharing of personal information (whether or not the sharing also includes information that is not personal information) to facilitate the provision of a public service
 
@@ -2965,6 +2991,12 @@ In this subpart, unless the context otherwise requires,—
 - (j) WorkSafe New Zealand.
 
 1993 No 28 [s 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 138 **department**: replaced, on 7 August 2020, by [section 127](40-public-service-act-2020.md#LMS375535) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS23569"></a>
 
@@ -4033,7 +4065,29 @@ The Governor-General may, by Order in Council,—
 
 (2) Subsection (1) does not apply to an agency that is an individual who is collecting and holding personal information solely for the purposes of, or in connection with, the individual’s personal or domestic affairs.
 
+(3) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+
 1993 No 28 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 201(3): inserted, on 7 August 2020, by [section 128](40-public-service-act-2020.md#LMS375497) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
+<a id="LMS401564"></a>
+
+#### 201A Responsibility under Parts 4 to 6 for interdepartmental executive board
+
+(1) The department that is the servicing department for an interdepartmental executive board is responsible for dealing with all matters arising under [Parts 4 to 6](#LMS23421) in relation to personal information held by that board.
+
+(2) This section applies despite the definition of department in [section 7(1)](#LMS23312).
+
+<details><summary>Amendment history</summary>
+
+- Section 201A: inserted, on 7 August 2020, by [section 129](40-public-service-act-2020.md#LMS375531) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS23684"></a>
 
@@ -6650,5 +6704,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [sections 125–129](40-public-service-act-2020.md#LMS369825)
 
 Education and Training Act 2020 (2020 No 38): [section 668](38-education-and-training-act-2020.md#LMS367713)
