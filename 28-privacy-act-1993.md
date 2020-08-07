@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 May 1993
 
@@ -76,7 +76,14 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 **correct**, in relation to personal information, means to alter that information by way of correction, deletion, or addition; and **correction** has a corresponding meaning
 
-**department** means a government department named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1 of the Ombudsmen Act 1975
+**department** means—
+
+- (a) a government department named in Part 1 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975:
+- (b) an interdepartmental venture:
+- (c) a departmental agency hosted by a government department named in Part 1 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975:
+- (d) an interdepartmental executive board serviced by a government department named in Part 1 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975 (*see also* [section 120A](#LMS401489))
+
+**departmental agency** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Deputy Commissioner** means the Deputy Privacy Commissioner appointed under [section 15](#DLM297059)
 
@@ -111,6 +118,10 @@ An Act to promote and protect individual privacy in general accordance with the 
 
 - (a) the New Zealand Security Intelligence Service:
 - (b) the Government Communications Security Bureau
+
+**interdepartmental executive board** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**interdepartmental venture** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **international organisation** means any organisation of States or Governments of States or any organ or agency of any such organisation; and includes the Commonwealth Secretariat
 
@@ -205,11 +216,15 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 - Section 2(1) **agency** paragraph (b)(xiv): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) **Commissioner**: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **Complaints Review Tribunal** or **Tribunal**: repealed, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) **department**: replaced, on 7 August 2020, by [section 119(1)](../2020/40-public-service-act-2020.md#LMS376771) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **departmental agency**: inserted, on 7 August 2020, by [section 119(2)](../2020/40-public-service-act-2020.md#LMS376771) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **Director of Human Rights Proceedings**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **enactment** paragraph (b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **intelligence and security agency**: inserted, on 28 September 2017, by [section 313(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **intelligence organisation**: repealed, on 28 September 2017, by [section 313(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 2(1) **interdepartmental executive board**: inserted, on 7 August 2020, by [section 119(2)](../2020/40-public-service-act-2020.md#LMS376771) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **interdepartmental venture**: inserted, on 7 August 2020, by [section 119(2)](../2020/40-public-service-act-2020.md#LMS376771) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **news medium**: amended, on 5 July 1996, by [section 2](../1995/53-radio-new-zealand-act-no-2-1995.md#DLM368674) of the Radio New Zealand Act (No 2) 1995 (1995 No 53).
 - Section 2(1) **organisation** paragraph (b)(ii): replaced, on 28 September 2017, by [section 313(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119082) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -240,7 +255,15 @@ but, for the avoidance of doubt, does not include an individual's name used to i
 
 and does not use or disclose the information for its own purposes, the information shall be deemed to be held by the agency on whose behalf that information is so held or, as the case may be, is so processed.
 
+(5) Despite subsection (1), information that is held by an employee of a department carrying out the functions of a departmental agency must be treated for the purposes of this Act as held by the departmental agency.
+
 1982 No 156 [s 2(2)–(4)](../1982/156-official-information-act-1982.md#DLM64790)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(5): inserted, on 7 August 2020, by [section 120](../2020/40-public-service-act-2020.md#LMS376772) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM297035"></a>
 
@@ -749,12 +772,20 @@ the Commissioner may, from time to time, require any agency to supply to the Com
 
 #### 23 Privacy officers
 
-It shall be the responsibility of each agency to ensure that there are, within that agency, 1 or more individuals whose responsibilities include—
+(1) It shall be the responsibility of each agency to ensure that there are, within that agency, 1 or more individuals whose responsibilities include—
 
 - (a) the encouragement of compliance, by the agency, with the information privacy principles:
 - (b) dealing with requests made to the agency pursuant to this Act:
 - (c) working with the Commissioner in relation to investigations conducted pursuant to [Part 8](#DLM297439) in relation to the agency:
 - (d) otherwise ensuring compliance by the agency with the provisions of this Act.
+
+(2) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): inserted, on 7 August 2020, by [section 121](../2020/40-public-service-act-2020.md#LMS375496) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM297075"></a>
 
@@ -2302,10 +2333,15 @@ In this Part, unless the context otherwise requires,—
 
 **code of practice** means a code of practice issued under [section 46](#DLM297408)
 
-**department** has the meaning given to it by [section 2(1)](#DLM296645) and also includes—
+**department**—
 
-- (a) the New Zealand Police:
-- (b) the New Zealand Transport Agency
+- (a) means—
+  - (i) a government department named in Part 1 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975:
+  - (ii) an interdepartmental venture:
+  - (iii) a departmental agency hosted by a government department named in Part 1 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975; and
+- (b) includes—
+  - (i) the New Zealand Police:
+  - (ii) the New Zealand Transport Agency
 
 **information sharing agreement** or **agreement** means an agreement between or within agencies that enables the sharing of personal information (whether or not the sharing also includes information that is not personal information) to facilitate the provision of a public service
 
@@ -2347,6 +2383,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 96C: inserted, on 27 February 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 96C **department**: replaced, on 7 August 2020, by [section 122](../2020/40-public-service-act-2020.md#LMS376776) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3911,6 +3948,20 @@ The Commissioner shall not, in any report or statement made pursuant to this Act
 
 </details>
 
+<a id="LMS401489"></a>
+
+#### 120A Responsibility under Parts 5 and 8 for interdepartmental executive board
+
+(1) The department that is the servicing department for an interdepartmental executive board is responsible for dealing with all matters arising under [Parts 5](#DLM297092) and [8](#DLM297439) in relation to personal information held by that board.
+
+(2) This section applies despite the definition of department in [section 2(1)](#DLM296645).
+
+<details><summary>Amendment history</summary>
+
+- Section 120A: inserted, on 7 August 2020, by [section 123](../2020/40-public-service-act-2020.md#LMS375529) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 ### Delegations
 
 <a id="DLM298425"></a>
@@ -5067,6 +5118,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [sections 119–123](../2020/40-public-service-act-2020.md#LMS376771)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
