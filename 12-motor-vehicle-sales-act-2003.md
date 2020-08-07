@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 9 April 2003
 
@@ -1174,9 +1174,15 @@ A search of the register for personal information that has not been carried out 
 
 #### 60 Appointment of Registrar of Motor Vehicle Traders
 
-(1) The chief executive of the Ministry must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Registrar of Motor Vehicle Traders.
+(1) The chief executive of the Ministry must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Registrar of Motor Vehicle Traders.
 
 (2) The person holding office as Registrar of Companies under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) immediately before the commencement of this Act must be treated as if that person had been appointed as the Registrar of Motor Vehicle Traders in accordance with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 60(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM188825"></a>
 
@@ -1591,7 +1597,13 @@ A search of the list for personal information that has not been carried out in a
 
 (1) Every adjudicator must be appointed by the Governor-General on the joint recommendation of the Minister and the Minister of Justice.
 
-(2) No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as an adjudicator.
+(2) No person is to be treated as being employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as an adjudicator.
+
+<details><summary>Amendment history</summary>
+
+- Section 83(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM188859"></a>
 
@@ -2934,15 +2946,17 @@ An adjudicator is responsible for making any arrangements that are practicable t
 (1) The Chief Executive of the Ministry of Justice must—
 
 - (a) provide secretarial, recording, and any other services that may be necessary to enable each Disputes Tribunal to exercise its functions and powers; and
-- (b) appoint secretaries of the Disputes Tribunal under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) in the numbers that may be required.
+- (b) appoint secretaries of the Disputes Tribunal under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) in the numbers that may be required.
 
 (2) One person may be appointed secretary of 2 or more Disputes Tribunals under subclause (1)(b).
 
-(3) The office of secretary may be held either separately or in conjunction with any other office in the Public Service.
+(3) The office of secretary may be held either separately or in conjunction with any other office in the public service.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 3(1): amended, on 15 December 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 clause 3(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 3(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3488,6 +3502,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 24](../2019/56-statutes-amendment-act-2019.md#LMS59018)
 
