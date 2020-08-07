@@ -9,9 +9,9 @@ assent: "2007-05-04"
 
 # Immigration Advisers Licensing Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/15-immigration-advisers-licensing-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/15/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 4 May 2007
 
@@ -579,8 +579,14 @@ If no application for the renewal of a licence is made on or before the date on 
 
 (2) The Authority consists of—
 
-- (a) a Registrar of Immigration Advisers, appointed by the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (a) a Registrar of Immigration Advisers, appointed by the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (b) such number of other persons as the chief executive appoints to the Authority under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM407340"></a>
 
@@ -1581,7 +1587,13 @@ The Registrar may at any time make any amendments to the register that are neces
 
 #### 87 Power of Registrar to delegate
 
-The Registrar may, under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, delegate to any employee, in the same manner and to the same extent as if the Registrar were the chief executive, any of the Registrar's functions, duties, and powers, except this power of delegation.
+The Registrar may, under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, delegate to any employee, in the same manner and to the same extent as if the Registrar were the chief executive, any of the Registrar's functions, duties, and powers, except this power of delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 87: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM407602"></a>
 
@@ -1867,7 +1879,13 @@ The chair and other members of the Tribunal are to be paid, out of public money,
 
 #### 5 Members of Tribunal
 
-No person holding office as a member of the Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+No person holding office as a member of the Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM407625"></a>
 
@@ -2052,6 +2070,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 21](../2019/56-statutes-amendment-act-2019.md#LMS148861)
 
