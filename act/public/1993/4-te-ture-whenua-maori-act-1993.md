@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 7 August 2020
 
 **Other title:** Maori Land Act 1993
 
@@ -147,6 +147,8 @@ In this Act, unless the context otherwise requires,—
 
 **Judge** means a Judge of the Maori Land Court; and includes the Chief Judge and the Deputy Chief Judge
 
+**Kāinga Ora–Homes and Communities** means the Crown entity established under [section 8](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191160) of the Kāinga Ora–Homes and Communities Act 2019
+
 **kaitiaki** means guardian
 
 **land**—
@@ -221,6 +223,10 @@ In this Act, unless the context otherwise requires,—
 
 **road** has the same meaning as in [section 315](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974
 
+**roading powers**, in relation to a specified development project (or a road within one), has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020
+
+**specified development project** has the same meaning as in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020
+
 **State Loan Department** means—
 
 - (a) Public Trust:
@@ -263,6 +269,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **forestry right**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **General land owned by Maori**: amended, on 1 July 2002, by [section 5(3)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **Kāinga Ora–Homes and Communities**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 4 **kaitiaki**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **land**: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **land** paragraph (b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -276,6 +283,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **order** paragraph (a)(iv): added, on 26 September 2004, by [section 5(1)](../2004/79-te-ture-whenua-maori-amendment-act-no-2-2004.md#DLM314832) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
 - Section 4 **order** paragraph (a)(iv): amended, on 1 January 2005, by [section 5(1)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
 - Section 4 **Registrar**: amended, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 4 **roading powers**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 4 **specified development project**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 4 **specified not-for-profit entity**: repealed, on 12 May 2017, by [section 19(3)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 **State Loan Department** paragraph (b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -6329,7 +6338,7 @@ by making an order vesting that land or that part of that interest in land in th
 
 #### 242 Orders for payment of money held in trust
 
-(1) The court, on the application of any person interested or of its own motion, may order that any money held in trust for any Maori, or any money derived from any Maori land and held in trust, by any trustee, government department, officer of the Public Service, corporation, solicitor, or accountant be paid to the person or persons beneficially entitled to the money, or to any other person, as the court may direct, on behalf of the person or persons so entitled.
+(1) The court, on the application of any person interested or of its own motion, may order that any money held in trust for any Maori, or any money derived from any Maori land and held in trust, by any trustee, government department, officer of the public service, corporation, solicitor, or accountant be paid to the person or persons beneficially entitled to the money, or to any other person, as the court may direct, on behalf of the person or persons so entitled.
 
 (2) Notwithstanding anything in subsection (1), in respect of any money to which that subsection applies, the court may direct that it be applied wholly or partly in or towards any of the following purposes:
 
@@ -6338,6 +6347,12 @@ by making an order vesting that land or that part of that interest in land in th
 - (c) the payment of any legal costs, survey costs, funeral expenses, tangi expenses, costs of headstones, or other disbursements, or the reimbursement of any person who has already paid any such costs, expenses, or disbursements.
 
 (3) The court may exercise any powers conferred on it by this section in respect of any money to which subsection (1) will apply when it is received by any person or body specified in that subsection; but no such order shall have effect until that money is so received.
+
+<details><summary>Amendment history</summary>
+
+- Section 242(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM292138"></a>
 
@@ -8082,6 +8097,8 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (7) Notwithstanding anything in subsections (5) and (6), where a roadway is laid off as part of a partition to which [section 301](#DLM292570) applies, a separate consent to the laying out of the roadway shall not be required from the territorial authority for the district in which the land to be partitioned is situated.
 
+(8) In subsection (6), **territorial authority** means Kāinga Ora–Homes and Communities to the extent that the connection is to a public road in a project area for a specified development project and Kāinga Ora–Homes and Communities has roading powers in relation to that project.
+
 1953 No 94 ss 415(3), 418(2), 419, 420; 1967 No 124 s 22; 1972 No 135 [s 4(1)](../1972/135-maori-purposes-act-1972.md#DLM408885); 1975 No 135 [s 16(1)](../1975/135-maori-purposes-act-1975.md#DLM437772); 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
 
 <details><summary>Amendment history</summary>
@@ -8089,6 +8106,7 @@ the court may not exercise the power conferred on the court by subsection (5) un
 - Section 317(4): amended, on 1 July 2002, by [section 50](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144337) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 317(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 317(7): substituted, on 28 September 1993, by section 15 of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
+- Section 317(8): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -8143,11 +8161,14 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (6) The provisions of [section 57](../1981/35-public-works-act-1981.md#DLM46327) of the Public Works Act 1981 shall, as far as they are applicable and with any necessary modifications, apply to any Proclamation issued under this section.
 
+(7) In subsection (4), **territorial authority for the district** means Kāinga Ora–Homes and Communities to the extent that the land, road, or proposed road is situated in a project area for a specified development project and Kāinga Ora–Homes and Communities has roading powers in relation to that project.
+
 1953 No 94 s 421; 1953 No 118 ss 2(1), 43(3); 1954 No 76 s 413(6); 1972 No 132 s 8(1); 1972 No 135 [s 10(2)](../1972/135-maori-purposes-act-1972.md#DLM409101); 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
 
 <details><summary>Amendment history</summary>
 
 - Section 320(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 320(7): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -8231,11 +8252,14 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (5) Unless the court otherwise orders, any land that is vested in any Maori pursuant to this section shall thereupon become Maori freehold land.
 
+(6) In subsection (1), **territorial authority having control of the road at the time of closure** means Kāinga Ora–Homes and Communities to the extent that Kāinga Ora had roading powers in relation to the road at the time of closure.
+
 1953 No 94 s 426; 1964 No 46 [s 11(1)](../1964/46-maori-purposes-act-1964.md#DLM353428); 1975 No 135 [s 16](../1975/135-maori-purposes-act-1975.md#DLM437772); 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
 
 <details><summary>Amendment history</summary>
 
 - Section 325(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 325(6): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 42).
 
 </details>
 
@@ -9510,6 +9534,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
