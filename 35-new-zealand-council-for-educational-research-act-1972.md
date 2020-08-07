@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # New Zealand Council for Educational Research Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/35/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/35-new-zealand-council-for-educational-research-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/35/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2016
+**Version as at:** 7 August 2020
 
 **Assent:** 20 October 1972
 
@@ -322,9 +322,9 @@ The Council shall have all such powers as may be reasonably necessary or expedie
 
 #### 15 Power to appoint employees
 
-(1) The Council may from time to time appoint, and may determine the appointment of, such employees, including acting, temporary, or casual employees, as it thinks necessary for the efficient exercise of its functions and powers under this Act, and may pay them remuneration and allowances at such rates as it may from time to time determine after consultation with the State Services Commission.
+(1) The Council may from time to time appoint, and may determine the appointment of, such employees, including acting, temporary, or casual employees, as it thinks necessary for the efficient exercise of its functions and powers under this Act, and may pay them remuneration and allowances at such rates as it may from time to time determine after consultation with the Public Service Commission.
 
-(1A) Notwithstanding anything in subsection (1), the remuneration payable to the chief executive officer of the Council shall be determined from time to time by the State Services Commission.
+(1A) Notwithstanding anything in subsection (1), the remuneration payable to the chief executive officer of the Council shall be determined from time to time by the Public Service Commission.
 
 (2) For the purpose of providing superannuation or retiring allowances for its employees, the Council may, out of its own funds, make payments to subsidise or contribute to any retirement scheme (within the meaning of [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013).
 
@@ -333,8 +333,10 @@ The Council shall have all such powers as may be reasonably necessary or expedie
 <details><summary>Amendment history</summary>
 
 - Section 15 heading: amended, on 29 October 2016, by [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 15(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(1): amended, on 29 October 2016, by [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 15(1A): inserted, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 15(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(2): replaced, on 1 April 1991, by [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616) of the National Provident Fund Restructuring Act 1990 (1990 No 126).
 - Section 15(2): amended, on 29 October 2016, by [section 54(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 15(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -696,6 +698,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education Legislation Act 2016 (2016 No 72): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
