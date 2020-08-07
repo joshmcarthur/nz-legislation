@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 19 August 2000
 
@@ -7064,8 +7064,8 @@ The chief executive or a Labour Inspector may recover in the District Court as a
   - (iiia) an enforceable undertaking that [section 223C(1)](#DLM3641391) provides may be enforced by compliance order; or
   - (iiib) an improvement notice that [section 223D(6)](#DLM3641367) provides may be enforced by compliance order; or
   - (iv) a demand notice that [section 225(4)](#DLM61450) provides may be enforced by compliance order; or
-  - (v) [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
-  - (vi) [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+  - (v) [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 and [sections 597](../2020/38-education-and-training-act-2020.md#LMS242159) and [600](../2020/38-education-and-training-act-2020.md#LMS267849) of the Education and Training Act 2020; or
+  - (vi) [sections 76 to 80](../2020/40-public-service-act-2020.md#LMS219488) of the Public Service Act 2020 and [sections 585 to 596](../2020/38-education-and-training-act-2020.md#LMS242157) and [660](../2020/38-education-and-training-act-2020.md#LMS267863) of the Education and Training Act 2020; or
   - (vii) section 11(3)(c) of the Health and Disability Services Act 1993; or
   - (viii) [clauses 5](../1989/25-broadcasting-act-1989.md#DLM158958) and [6](../1989/25-broadcasting-act-1989.md#DLM158960) of Schedule 1 of the Broadcasting Act 1989; or
   - (ix) [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), and [83B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
@@ -7092,8 +7092,8 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 137(1)(a)(v): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 137(1)(a)(vi): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 137(1)(a)(v): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 137(1)(a)(vi): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 137(1)(a)(x): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 137(1)(a)(xi): inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -8143,7 +8143,7 @@ must keep confidential any statement, admission, or document created or made for
 
 (2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's entitlements specified in subsection (3).
 
-(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902), or the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103).
+(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902), or the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103).
 
 <details><summary>Amendment history</summary>
 
@@ -8152,6 +8152,7 @@ must keep confidential any statement, admission, or document created or made for
 - Section 148A(1): amended, on 1 April 2016, by [section 20(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(2): amended, on 1 April 2016, by [section 20(3)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 148A(3): inserted, on 1 April 2016, by [section 20(4)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 148A(3): amended, on 7 August 2020, by [section 23(2)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 148A(3): amended, on 1 July 2017, by [section 20(2)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 
 </details>
@@ -8517,7 +8518,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (m) actions for the recovery of penalties—
   - (i) under this Act for a breach of an employment agreement:
   - (ii) under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the Authority):
-  - (iia) under the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
+  - (iia) under the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
   - (iii) under [section 76](../2003/129-holidays-act-2003.md#DLM237184) of the Holidays Act 2003:
   - (iiia) under [section 25](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601000) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016:
   - (iv) under [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983:
@@ -8555,6 +8556,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
+- Section 161(1)(m)(iia): amended, on 7 August 2020, by [section 23(2)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
@@ -9500,11 +9502,11 @@ The provisions of [Schedule 3](#DLM61794) have effect in relation to the court a
 - (g) the chief executive; or
 - (h) any other person—
 
-of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or [subpart 4](../2020/38-education-and-training-act-2020.md#LMS240416) of Part 6 of the Education and Training Act 2020, the provisions of subsections (2) to (4) of this section apply.
+of a statutory power or statutory power of decision (as defined by [section 4](../2016/50-judicial-review-procedure-act-2016.md#DLM6942109) of the Judicial Review Procedure Act 2016) conferred by or under this Act or any of the provisions of [sections 17 to 21](../2020/40-public-service-act-2020.md#LMS356879), [subpart 4 of Part 3](../2020/40-public-service-act-2020.md#LMS219504), [Part 4](../2020/40-public-service-act-2020.md#LMS219476), and [clauses 1 to 5](../2020/40-public-service-act-2020.md#LMS219506) and [7 to 11](../2020/40-public-service-act-2020.md#LMS359132) of Schedule 8 of the Public Service Act 2020 or [subpart 4](../2020/38-education-and-training-act-2020.md#LMS240416) of Part 6 of the Education and Training Act 2020, the provisions of subsections (2) to (4) of this section apply.
 
 (2) Despite any other Act or rule of law, but subject to [section 184(1A)](#DLM60977), the court has full and exclusive jurisdiction to hear and determine any application or proceedings of the type referred to in subsection (1) and all such applications or proceedings must be made to or brought in the court.
 
-(3) Where a right of appeal (which includes, for the purposes of this subsection, the right to make an election under [section 179](#DLM60967)) is conferred on any person under this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) in respect of any matter, that person may not make an application under subsection (1) in respect of that matter unless any appeal brought by that person in the exercise of that right of appeal has first been determined.
+(3) Where a right of appeal (which includes, for the purposes of this subsection, the right to make an election under [section 179](#DLM60967)) is conferred on any person under this Act or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) in respect of any matter, that person may not make an application under subsection (1) in respect of that matter unless any appeal brought by that person in the exercise of that right of appeal has first been determined.
 
 (4) A Judge may at any time and after hearing such persons, if any, as the Judge thinks fit, give such directions prescribing the procedure to be followed in any particular case under this section as the Judge deems expedient having regard to the exigencies of the case and the interests of justice.
 
@@ -9512,9 +9514,11 @@ of a statutory power or statutory power of decision (as defined by [section 4](.
 
 <details><summary>Amendment history</summary>
 
+- Section 194(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 194(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 194(1): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 194(2): amended, on 1 December 2004, by [section 64](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316464) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 194(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 194(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -10287,7 +10291,7 @@ The functions of the chief executive under this Act are—
 (1) The chief executive may designate as Labour Inspectors such employees of the department as the chief executive from time to time considers necessary for the purposes of—
 
 - (a) this Act; and
-- (ab) the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103); and
+- (ab) the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103); and
 - (b) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); and
 - (c) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
 - (ca) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902); and
@@ -10303,6 +10307,7 @@ The functions of the chief executive under this Act are—
 <details><summary>Amendment history</summary>
 
 - Section 223(1)(ab): inserted, on 1 July 2017, by [section 20(4)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
+- Section 223(1)(ab): amended, on 7 August 2020, by [section 23(2)(c)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 223(1)(c): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 223(1)(ca): inserted, on 25 February 2016, by [section 31(4)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 223(1)(da): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -10946,7 +10951,7 @@ that employer may choose any other person to represent that employer for the pur
 
 - (a) this Act:
 - (b) the Accident Compensation Act 2001:
-- (ba) the [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
+- (ba) the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
 - (c) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (da) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902):
@@ -10954,7 +10959,7 @@ that employer may choose any other person to represent that employer for the pur
 - (f) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
 - (g) the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
 - (h) the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100):
-- (i) the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (i) the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (j) the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807).
 
 <details><summary>Amendment history</summary>
@@ -10962,9 +10967,11 @@ that employer may choose any other person to represent that employer for the pur
 - Section 236(4)(b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 236(4)(b): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 236(4)(ba): inserted, on 1 July 2017, by [section 20(5)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
+- Section 236(4)(ba): amended, on 7 August 2020, by [section 23(2)(d)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 236(4)(d): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 236(4)(da): inserted, on 25 February 2016, by [section 31(5)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 236(4)(h): amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
+- Section 236(4)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -11893,12 +11900,13 @@ Employees who provide the following services in the specified sectors, facilitie
 - (a) cleaning services, food catering services, caretaking, or laundry services for the education sector (being the public and private pre-school, primary, secondary, and tertiary educational institutions):
 - (b) cleaning services, food catering services, orderly services, or laundry services for the health sector (being any hospital, as defined by the Hospitals Act 1957 and any hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)):
 - (c) cleaning services, food catering services, orderly services, or laundry services in the age-related residential care sector:
-- (d) cleaning services or food catering services in the public service (as defined in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) or local government sector:
+- (d) cleaning services or food catering services in the public service (as defined in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020) or local government sector:
 - (e) cleaning services or food catering services in relation to any airport facility or for the aviation sector:
 - (f) cleaning services or food catering services in relation to any other workplace.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A paragraph (d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1A paragraph (f): amended, on 4 April 2016, by [section 12](../2015/73-employment-relations-amendment-act-2015.md#DLM6565321) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
@@ -13876,6 +13884,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50): [section 23](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
