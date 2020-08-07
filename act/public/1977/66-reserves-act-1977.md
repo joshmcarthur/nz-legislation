@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Reserves Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/66-reserves-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/66-reserves-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/66-reserves-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/66/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 23 December 1977
 
@@ -403,13 +403,13 @@ that has been commenced but not completed before the commencement of this Act, s
 
 #### 7 Director of Reserves
 
-There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a suitable person to be the Director of Reserves, who shall carry out such directions and perform such duties for the administration of this Act as may from time to time be given or assigned to him or her by the Director-General.
+There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a suitable person to be the Director of Reserves, who shall carry out such directions and perform such duties for the administration of this Act as may from time to time be given or assigned to him or her by the Director-General.
 
 1953 No 69 s 4
 
 <details><summary>Amendment history</summary>
 
-- Section 7: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 7: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -417,7 +417,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 #### 8 Rangers
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) suitable persons to be rangers for the purposes of this Act.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) suitable persons to be rangers for the purposes of this Act.
 
 (2) The Minister may from time to time appoint—
 
@@ -434,7 +434,7 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (7) Any ranger appointed under subsection (2) may at any time be removed from office by the Minister for incapacity, neglect of duty, or misconduct, or may at any time resign his or her office by writing addressed to the Director-General.
 
-(8) No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(8) No person appointed under subsection (2) to be a ranger shall by virtue of that appointment be deemed to be employed in the service of the Sovereign for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (9) The administering body of any reserve may from time to time appoint any officer or servant of that body, or, if the administering body is a local authority, then any suitable person, whether an officer or servant of that body or not, to be a ranger for the purposes of this Act to exercise his or her duties in that reserve, and with respect to every such ranger the following provisions shall apply:
 
@@ -456,8 +456,8 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 8(8): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 8(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 8(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8(9)(a): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 8(9)(b): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 8(9)(c): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -511,11 +511,11 @@ There may from time to time be appointed under the [State Sector Act 1988](https
 
 (1) With the consent of the Minister, the Department may from time to time on behalf of the Crown enter into any contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for any purpose of this Act as the Department may require.
 
-(2) No person shall, by reason only of his or her entering into a contract with the Department under subsection (1), be regarded as being employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(2) No person shall, by reason only of his or her entering into a contract with the Department under subsection (1), be regarded as being employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
-- Section 11(2): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 11(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4627,6 +4627,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 5](../2018/61-conservation-infringement-system-act-2018.md#DLM7116270)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -4712,8 +4714,6 @@ Public Finance Act 1989 (1989 No 44): [sections 65R(3)](../1989/44-public-financ
 Reserves Amendment Act 1988 (1988 No 137)
 
 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): [section 52(1)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131677)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
