@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 11 December 2012
 
@@ -862,7 +862,7 @@ The purpose of this Part is to help New Zealand meet its international transpare
 
 **central government entity** means any of the following (or a decision-making person or body in or related to, or acting through or for, any of the following):
 
-- (a) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, including any departmental agency that, under [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, is part of that department:
+- (a) a government department named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020, including any departmental agency that is part of that department (*see* [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of that Act):
 - (b) a Crown entity (as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding a school board and a tertiary education institution):
 - (c) the Reserve Bank of New Zealand:
 - (d) any other instrument of the Crown prescribed, for the purposes of this paragraph, by an order made under subsection (3)
@@ -889,6 +889,8 @@ The purpose of this Part is to help New Zealand meet its international transpare
 <details><summary>Amendment history</summary>
 
 - Section 36C: inserted, on 30 December 2018, by [section 63](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838303) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
+- Section 36C(2) **central government entity** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+-
 - Section 36C(2) **central government entity** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -1879,19 +1881,31 @@ The Chief Parliamentary Counsel has all the rights, duties, and powers of an emp
 (1) The Chief Parliamentary Counsel must conduct any negotiations for a collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)—
 
 - (a) with a union of which employees are members; and
-- (b) in consultation with the State Services Commissioner.
+- (b) in consultation with the Public Service Commissioner.
 
 (2) In this section, **union** has the meaning given to that term by [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
 
 1988 No 126 [ss 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 72(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM2998629"></a>
 
 #### 73 Employment principles
 
-The Chief Parliamentary Counsel must operate a personnel policy that complies with the principle of being a good employer by following, as if he or she were the chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+The Chief Parliamentary Counsel must operate a personnel policy that complies with the principle of being a good employer by following, as if he or she were the chief executive of a department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 2008 No 72 [s 58](../2008/72-policing-act-2008.md#DLM1102271)
+
+<details><summary>Amendment history</summary>
+
+- Section 73: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM2998630"></a>
 
@@ -1917,13 +1931,14 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 #### 75A Secondments from elsewhere in State services for developing senior leadership and management capability
 
-[Sections 74](#DLM2998630) and [75](#DLM2998631) do not apply to any secondment arranged under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+[Sections 74](#DLM2998630) and [75](#DLM2998631) do not apply to any secondment arranged under [section 64](../2020/40-public-service-act-2020.md#LMS356911) of the Public Service Act 2020.
 
 1988 No 20 [s 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 29 October 2019, by [section 3](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265603) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 75A: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4454,6 +4469,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
