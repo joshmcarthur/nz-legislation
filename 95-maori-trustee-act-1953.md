@@ -2,24 +2,24 @@
 title: "Māori Trustee Act 1953"
 work: "act/public/1953/95"
 number: "1953 No 95"
-assent: "1953-11-26"
+assent: "1953-11-25"
 ---
 
 <a id="DLM282037"></a>
 
 # Māori Trustee Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2009-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2009
+**Version as at:** 7 August 2020
 
 **Assent:** 26 November 1953
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -255,12 +255,14 @@ Despite [section 6](#DLM282054), the person holding office as the Maori Trustee 
 
 (2) The Governor-General may, by Order in Council, provide that the Māori Trustee must not, in relation to any or all employees (including the Deputy Māori Trustee), agree to terms and conditions of employment in a collective employment agreement, or an amendment to those terms and conditions, without—
 
-- (a) consulting the State Services Commissioner; and
-- (b) having regard to the recommendations that the State Services Commissioner may make to the Māori Trustee within a reasonable time of being consulted.
+- (a) consulting the Public Service Commissioner; and
+- (b) having regard to the recommendations that the Public Service Commissioner may make to the Māori Trustee within a reasonable time of being consulted.
 
 <details><summary>Amendment history</summary>
 
 - Section 6D: inserted, on 1 July 2009, by [section 5](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583819) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 6D(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 6D(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2067,21 +2069,31 @@ The Governor-General may, by Order in Council, on the recommendation of the Mini
 
 see section 2
 
+<a id="LMS169808"></a>
+
 #### 1 Title
 
 This Act is the [Māori Trustee Amendment Act 2009](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583800).
+
+<a id="LMS169809"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 July 2009.
 
+<a id="LMS169810"></a>
+
 #### 3 Principal Act amended
 
 This Act amends the Maori Trustee Act 1953.
 
+<a id="LMS169844"></a>
+
 ## Part 2 Transitional provisions and consequential amendments
 
 ### Transitional matters
+
+<a id="LMS169826"></a>
 
 #### 16 Interpretation
 
@@ -2106,6 +2118,8 @@ In this section and sections 17 to 30, unless the context otherwise requires,—
 
 **old Maori Trustee** means the Maori Trustee within the meaning of the principal Act immediately before the commencement of this Act.
 
+<a id="LMS169827"></a>
+
 #### 17 New Māori Trustee succeeds to existing undertaking
 
 On and from the commencement of this Act, the new Māori Trustee succeeds to—
@@ -2113,9 +2127,13 @@ On and from the commencement of this Act, the new Māori Trustee succeeds to—
 - (a) the existing undertaking, which is binding on the new Māori Trustee; and
 - (b) the fiduciary rights and liabilities, which bind the new Māori Trustee.
 
+<a id="LMS169828"></a>
+
 #### 18 Dissolution of Maori Trust Office
 
 On and from the commencement of this Act, the Maori Trust Office is dissolved.
+
+<a id="LMS169830"></a>
 
 #### 19 Contracts and other instruments
 
@@ -2127,6 +2145,8 @@ On and from the commencement of this Act, the Maori Trust Office is dissolved.
 
 (4) The contracts and other instruments referred to in subsection (3) are binding on, and enforceable by, against, or in favour of, the new Māori Trustee as if the new Māori Trustee, rather than the old Maori Trustee, the Maori Trust Office, or the chief executive of Te Puni Kōkiri had been the person or entity by whom they were entered into, with whom they were made, or to or by whom they were given or addressed.
 
+<a id="LMS169831"></a>
+
 #### 20 Status of existing securities
 
 (1) A security held by the old Maori Trustee or the Maori Trust Office as security for a debt or other liability to the old Maori Trustee or the Maori Trust Office incurred before the commencement of this Act—
@@ -2136,11 +2156,15 @@ On and from the commencement of this Act, the Maori Trust Office is dissolved.
 
 (2) The new Māori Trustee is entitled to the same rights and priorities, and is subject to the same liabilities, in relation to the security as the old Maori Trustee or the Maori Trust Office would be if this Act had not been passed.
 
+<a id="LMS169832"></a>
+
 #### 21 Continuation of proceedings
 
 (1) An action, arbitration, proceeding, or cause of action that was pending or that existed by, against, or in favour of the old Maori Trustee or the Maori Trust Office, or to which the old Maori Trustee or the Maori Trust Office was a party, before the commencement of this Act may be continued and enforced by, against, or in favour of the new Māori Trustee.
 
 (2) It is not necessary to amend a pleading, writ, or other document to continue the action, arbitration, proceeding, or other cause of action.
+
+<a id="LMS169833"></a>
 
 #### 22 Effect of Act
 
@@ -2154,6 +2178,8 @@ On and from the commencement of this Act, the Maori Trust Office is dissolved.
 
 (2) A document, matter, or thing that would have been admissible in evidence for or against the old Maori Trustee or the Maori Trust Office is, on and after the commencement of this Act, admissible in evidence for or against the new Māori Trustee.
 
+<a id="LMS169834"></a>
+
 #### 23 Registers
 
 (1) A Registrar of Deeds, the Registrar-General of Land, or any other person charged with keeping books or registers is not required to change the name of the old Maori Trustee or the Maori Trust Office to the new Māori Trustee in the books or registers, or in a document, solely because of the provisions of this Act.
@@ -2166,11 +2192,15 @@ On and from the commencement of this Act, the Maori Trust Office is dissolved.
 - (b) relate to property held by the old Maori Trustee or the Maori Trust Office immediately before the commencement of this Act; and
 - (c) be accompanied by a certificate by the new Māori Trustee that the property became vested in the new Māori Trustee by virtue of the provisions of this Act.
 
+<a id="LMS169836"></a>
+
 #### 24 Transfer of employees
 
 (1) On and from the commencement of this Act, every person employed in the Maori Trust Office immediately before that date ceases to be employed in the Maori Trust Office and becomes an employee of the new Māori Trustee (**transferred employee**).
 
 (2) However, subsection (1) does not apply to the old Maori Trustee in his capacity as the general manager of the Maori Trust Office immediately before the commencement of this Act and the old Maori Trustee is not entitled to compensation or other payment or benefit relating to his ceasing to be the general manager of the Maori Trust Office.
+
+<a id="LMS169837"></a>
 
 #### 25 Protection of employment conditions
 
@@ -2183,6 +2213,8 @@ On and from the commencement of this Act, the Maori Trust Office is dissolved.
 - (a) continue to apply to the terms and conditions of employment of a transferred employee until those terms and conditions are varied by agreement between the transferred employee (or his or her representative) and the new Māori Trustee; but
 - (b) do not apply to a transferred employee who receives any subsequent appointment with the new Māori Trustee.
 
+<a id="LMS169838"></a>
+
 #### 26 Continuity of employment
 
 For the purposes of every enactment, law, contract, and agreement relating to the employment of a transferred employee,—
@@ -2191,9 +2223,13 @@ For the purposes of every enactment, law, contract, and agreement relating to th
 - (b) a reference to the chief executive of Te Puni Kōkiri in the contract of employment of a transferred employee must be read as a reference to the new Māori Trustee; and
 - (c) the person’s period of service in the Maori Trust Office is to be treated as a period of service with the new Māori Trustee under this Act.
 
+<a id="LMS169839"></a>
+
 #### 27 No compensation for redundancy
 
 A transferred employee is not entitled to compensation for redundancy by reason only of the person ceasing to be an employee in the Maori Trust Office.
+
+<a id="LMS169840"></a>
 
 #### 28 Membership of Government Superannuation Fund
 
@@ -2205,6 +2241,8 @@ A transferred employee is not entitled to compensation for redundancy by reason 
 (2) For the purposes of this section, subsection (1) applies to the new Māori Trustee as if the new Māori Trustee were a transferred employee.
 
 ### Taxation and other duties
+
+<a id="LMS169843"></a>
 
 #### 29 Taxes and duties
 
@@ -2223,50 +2261,23 @@ A transferred employee is not entitled to compensation for redundancy by reason 
 
 </details>
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Maori Trustee Act 1953. The reprint incorporates all the amendments to the Act as at 16 November 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Māori Trustee Act 1953 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Māori Trustee Amendment Act 2009](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583800) (2009 No 12)
 
