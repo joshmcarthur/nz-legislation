@@ -9,9 +9,9 @@ assent: "1989-09-25"
 
 # Maori Affairs Restructuring Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/68-maori-affairs-restructuring-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/68/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 25 September 1989
 
@@ -51,7 +51,7 @@ An Act to provide for the restructuring of the Department of Maori Affairs to fo
 
 **Minister** means the Minister of Maori Affairs
 
-**Ministry** means the Ministry of Maori Development that, by virtue of the [State Sector Order 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md), becomes, on 1 January 1992, a department of the Public Service
+**Ministry** means the Ministry of Maori Development that, by virtue of the [State Sector Order 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md), becomes, on 1 January 1992, a department of the public service
 
 **operative date** means 1 October 1989
 
@@ -68,6 +68,7 @@ An Act to provide for the restructuring of the Department of Maori Affairs to fo
 - Section 2(1) **improvements effected by a lessee**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 2(1) **Iwi Transition Agency**: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 2(1) **Ministry**: inserted, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 2(1) **Ministry**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 
 </details>
@@ -1294,12 +1295,13 @@ Without prejudice to any provision of this Part, the chief executive may from ti
 
 (1) The chief executive may from time to time employ or engage any person as an adviser to give advice and instruction to Maori who are engaged in the development, improvement, or farming of any land that is subject to this Part. Any such adviser may be required by the chief executive to make recommendations for the more efficient and economic development, improvement, farming, or settlement of any such land.
 
-(2) There may be paid to advisers employed or engaged under this section (not being officers of the Public Service) such remuneration and such travelling and other allowances and expenses as the chief executive may approve.
+(2) There may be paid to advisers employed or engaged under this section (not being officers of the public service) such remuneration and such travelling and other allowances and expenses as the chief executive may approve.
 
 <details><summary>Amendment history</summary>
 
 - Section 67 heading: amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Section 67(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 67(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 67(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
 </details>
@@ -1400,12 +1402,13 @@ Where in the opinion of the chief executive it would be advisable to use any lan
 
 (1) The chief executive may from time to time authorise such surveys as the chief executive considers necessary or expedient of any land that is subject to this Part. Nothing in [Part 16](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292873) of Te Ture Whenua Maori Act 1993 shall apply with respect to surveys under this section.
 
-(2) Surveys under this section shall be carried out, in accordance with the directions of the chief executive, by licensed cadastral surveyors (whether or not they are officers of the Public Service).
+(2) Surveys under this section shall be carried out, in accordance with the directions of the chief executive, by licensed cadastral surveyors (whether or not they are officers of the public service).
 
 <details><summary>Amendment history</summary>
 
 - Section 73(1): amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
 - Section 73(1): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
+- Section 73(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 73(2): amended, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 73(2): amended, on 1 January 1992, pursuant to [section 9(2)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 
@@ -1929,6 +1932,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
