@@ -9,9 +9,9 @@ assent: "1987-02-21"
 
 # Plant Variety Rights Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/5-plant-variety-rights-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/5/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 21 February 1987
 
@@ -697,7 +697,7 @@ Where any person has appealed against any decision of the Commissioner, the oper
 
 #### 30 Commissioner, Assistant Commissioners, and officers
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)—
 
 - (a) a Commissioner of Plant Variety Rights:
 - (b) 1 or more Assistant Commissioners of Plant Variety Rights, who shall be under the control and direction of the Commissioner.
@@ -710,7 +710,7 @@ Where any person has appealed against any decision of the Commissioner, the oper
 
 <details><summary>Amendment history</summary>
 
-- Section 30(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 30(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 30(3): amended, on 1 August 1990, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
 
 </details>
@@ -731,7 +731,7 @@ Where any person has appealed against any decision of the Commissioner, the oper
 
 (1) The Secretary may from time to time appoint advisory or technical committees of 1 or more persons as the Secretary thinks fit to advise or assist the Commissioner for such purposes and during such periods as the Secretary thinks desirable.
 
-(2) A person may be appointed to be a member of any committee appointed under this section whether or not that person is an officer or employee of the Ministry or otherwise holds an appointment under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) A person may be appointed to be a member of any committee appointed under this section whether or not that person is an officer or employee of the Ministry or otherwise holds an appointment under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) Any person appointed under subsection (1) who has an interest directly or indirectly connected with any application or matter to be considered by the committee of which that person is a member shall, as soon as is possible after the relevant facts have come to that person's knowledge, disclose the nature of that interest to the Commissioner and, except as otherwise allowed by the Commissioner, shall not take part after the disclosure in any deliberation or decision relating to that application or matter.
 
@@ -744,7 +744,7 @@ Where any person has appealed against any decision of the Commissioner, the oper
 <details><summary>Amendment history</summary>
 
 - Section 32(1): amended, on 1 August 1990, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
-- Section 32(2): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 32(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 32(4): amended, on 1 August 1990, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
 - Section 32(5): amended, on 1 August 1990, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/82-plant-variety-rights-amendment-act-1990.md) of the Plant Variety Rights Amendment Act 1990 (1990 No 82).
 
@@ -958,6 +958,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 112](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85722), [113](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85723)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
@@ -981,5 +983,3 @@ Ministry of Agriculture and Fisheries Amendment Act 1990 (1990 No 53): section 2
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
 [Plant Variety Rights (Commencement) Order 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1988/111-plant-variety-rights-commencement-order-1988.md) (SR 1988/111)
-
-State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
