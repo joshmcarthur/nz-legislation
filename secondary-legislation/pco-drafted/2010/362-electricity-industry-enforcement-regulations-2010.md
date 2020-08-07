@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 7 August 2020
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -1607,7 +1607,7 @@ SR 2003/374 [r 175E](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (1) If the Governor-General, by Order in Council, requires it, the Rulings Panel must not agree to the terms and conditions of employment, or an amendment to those terms and conditions, for an employee without—
 
-- (a) consulting the State Services Commissioner; and
+- (a) consulting the Public Service Commissioner; and
 - (b) having regard to the recommendations that the Commissioner makes to the Rulings Panel within a reasonable time of being consulted.
 
 (2) The Order in Council may relate to all employees or classes of employees.
@@ -1616,13 +1616,25 @@ SR 2003/374 [r 175E](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 SR 2003/374 [r 175F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 109(1)(a): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM3285479"></a>
 
 #### 110 Application of Acts to members and employees
 
-No person is, by reason only of that person’s appointment as a member of, or employment by, the Rulings Panel, deemed to be employed in the State services for the purposes of the State Sector Act 1988 or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
+No person is, by reason only of that person’s appointment as a member of, or employment by, the Rulings Panel, deemed to be employed in the State services for the purposes of the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or in the Government service for the purposes of the Government Superannuation Fund Act 1956.
 
 SR 2003/374 [r 175G](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/374-electricity-governance-regulations-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 110: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Liability and insurance
 
@@ -1762,6 +1774,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Interest on Money Claims Act 2016 (2016 No 51): [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370)
 
