@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 3 June 2004
 
@@ -149,7 +149,7 @@ This Act is the Corrections Act 2004.
 **enforcement officer**—
 
 - (a) means a person who is a constable, or who—
-  - (i) is an officer or employee of the Public Service (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) or a local authority; and
+  - (i) is an officer or employee of the public service (as defined in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020) or a local authority; and
   - (ii) is acting in the course of his or her official duties (being duties consisting of or including the detection, investigation, or prosecution of offences); but
 - (b) does not include an officer (as defined in this subsection)
 
@@ -417,6 +417,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **drug** paragraph (c): inserted, on 28 April 2020, by [section 4(1)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **electronic communication device**: inserted, on 3 April 2009, by [section 4(1)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 3(1) **enforcement officer** paragraph (a)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3(1) **escort duty** paragraph (a)(iii): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 3(1) **family** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 3(1) **health centre manager**: inserted, on 4 June 2013, by [section 4(5)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
@@ -595,7 +596,7 @@ The Commissioner of Police has, in relation to every Police jail and every priso
 
 #### 10 Delegation of powers and functions of chief executive
 
-Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or in any other provision of this Act or of any other enactment, the chief executive must not delegate to any staff member of a prison—
+Despite anything in [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 or in any other provision of this Act or of any other enactment, the chief executive must not delegate to any staff member of a prison—
 
 - (a) the power to make an application under [section 60(1)](../2002/10-parole-act-2002.md#DLM138882) of the Parole Act 2002 (which relates to the recall of offenders); or
 - (b) the power to make an application under [section 107](../2002/10-parole-act-2002.md#DLM139395) of the Parole Act 2002 (which relates to orders that offenders not be released); or
@@ -616,6 +617,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 
 <details><summary>Amendment history</summary>
 
+- Section 10: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10(ea): inserted, on 4 June 2013, by [section 5(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(g): replaced, on 4 June 2013, by [section 5(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035936) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 10(gaa): inserted, on 29 October 2019, by [section 5](../2019/57-corrections-amendment-act-2019.md#LMS23118) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -630,7 +632,7 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 
 #### 11 Prison manager and other staff of prisons
 
-(1) For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)—
+(1) For every prison (not being a contract prison or a Police jail), the chief executive must appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)—
 
 - (a) a suitable person as prison manager; and
 - (b) as many other suitable persons as are required as employees.
@@ -659,6 +661,12 @@ Despite anything in [sections 41](https://github.com/joshmcarthur/nz-legislation
 (6) Every prison must have the number of staff members of each gender that is sufficient to ensure that all duties required by this Act or by any regulations made under this Act to be carried out in the prison by staff members, are able to be carried out in that prison.
 
 1954 No 51 s 6
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM295410"></a>
 
@@ -739,11 +747,17 @@ A hearing adjudicator has the following powers and functions:
 
 #### 17 Appointment or engagement of security officers
 
-(1) The chief executive may appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many suitable persons as security officers as are required by the chief executive.
+(1) The chief executive may appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as many suitable persons as security officers as are required by the chief executive.
 
 (2) Every security contractor must, subject to the terms of the security contract, appoint or engage as many suitable persons as security officers as are required to carry out the obligations of the security contractor.
 
 1954 No 51 s 36I(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM295416"></a>
 
@@ -817,7 +831,7 @@ A hearing adjudicator has the following powers and functions:
 
 #### 19A Health centre managers
 
-(1) For every prison (not being a contract prison or Police jail), the chief executive must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a health centre manager.
+(1) For every prison (not being a contract prison or Police jail), the chief executive must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a health centre manager.
 
 (2) A contractor must appoint a health centre manager for every contract prison managed by that contractor.
 
@@ -828,6 +842,7 @@ A hearing adjudicator has the following powers and functions:
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 4 June 2013, by [section 7](../2013/5-corrections-amendment-act-2013.md#DLM4035938) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 19A(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -929,7 +944,7 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 
 #### 24 Probation officers
 
-(1) The chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many probation officers as are required for the purposes of this Act or any other enactment.
+(1) The chief executive must appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as many probation officers as are required for the purposes of this Act or any other enactment.
 
 (2) Despite anything in subsection (1), the chief executive may appoint any person, or the holder for the time being of any office or appointment, to act as a part-time probation officer, with all the powers and functions of a probation officer, if there are insufficient duties to justify the appointment of a full-time probation officer under that subsection.
 
@@ -944,6 +959,12 @@ If, in accordance with [section 9](../1990/28-defence-act-1990.md#DLM205887) of 
 (7) In this section and in [sections 25](#DLM295424) and [27](#DLM295428), probation area has the same meaning as in [section 4(1)](../2002/9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002.
 
 1985 No 120 [s 124](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM295424"></a>
 
@@ -998,7 +1019,7 @@ A probation officer may delegate, in writing, to any suitably trained employee o
 
 #### 27 Controlling officer of probation area
 
-(1) The chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a controlling officer for each probation area.
+(1) The chief executive must appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a controlling officer for each probation area.
 
 (2) A controlling officer must oversee the administration of all community-based sentences or sentences of home detention imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002 being served in his or her probation area and is responsible for probation officers and community work centres in that area.
 
@@ -1014,6 +1035,7 @@ A probation officer may delegate, in writing, to any suitably trained employee o
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 27(2): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
 </details>
@@ -3923,7 +3945,7 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
 
-(3) The Commissioner of Police or, as the case may be, the chief executive of a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (except an intelligence and security agency) must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
+(3) The Commissioner of Police or, as the case may be, the chief executive or board of a public service agency (except an intelligence or security agency) must take all practicable steps to ensure that every recording of a prisoner call held by the Police or that department that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as it appears that no proceedings or disciplinary proceedings (or no further proceedings or disciplinary proceedings) will be taken in which any information contained in it would be likely to be required to be produced in evidence.
 
 (3A) The Director-General of an intelligence and security agency must ensure that every recording of a prisoner call held by the agency that was obtained by the monitoring of the call under this Act is destroyed, or completely erased, as soon as practicable if the recording is not required, or is no longer required, by the agency for the purpose of its functions.
 
@@ -3938,15 +3960,22 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 (7) Any copy made in accordance with subsection (6) is admissible in evidence to the same extent that the destroyed recording it is a copy of would have been.
 
+(8) For the purpose of subsection (3),—
+
+- (a) **public service agency** has the meaning given to it in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
+- (b) if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
+
 1954 No 51 s 21W
 
 <details><summary>Amendment history</summary>
 
 - Section 120(1): replaced, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 120(1A): inserted, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 120(3): amended, on 29 October 2019, by [section 31(1)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(3A): inserted, on 29 October 2019, by [section 31(2)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(4): amended, on 29 October 2019, by [section 31(3)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
+- Section 120(8): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4381,11 +4410,11 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 (5) This section is repealed on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Corrections Act 2004](#DLM294848)
 
-See s 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+Section 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 was renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is further renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -4974,7 +5003,7 @@ SR 2000/81 r 37
 
 - (a) comply with the requirements of this Act, any regulations made under this Act, and any instructions issued under [section 196](#DLM297114) in so far as those requirements are applicable to the services to be provided by the security contractor under the contract, and take into account any guidelines issued under section 196; and
 - (b) comply with the requirements of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), as if the security contractor and any security officers employed by the security contractor were employees of the chief executive; and
-- (c) comply with the requirements of [sections 56(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58(1) and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the security contractor were the chief executive of a department within the meaning of that Act.
+- (c) comply with the requirements of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 (which relate to good employer and equal employment policies), as if the security contractor were the chief executive of a department within the meaning of that Act.
 
 (4) A security contract may contain any other provision that is agreed between the chief executive and the security contractor that is not inconsistent with—
 
@@ -4982,6 +5011,12 @@ SR 2000/81 r 37
 - (b) any regulations made under this Act.
 
 1954 No 51 s 36H
+
+<details><summary>Amendment history</summary>
+
+- Section 167(3)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM296558"></a>
 
@@ -5046,7 +5081,7 @@ SR 2000/81 r 37
 
 #### 172 Security monitors
 
-(1) The chief executive must appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as many persons as security monitors as are required for the purposes of this Act and each person appointed as a security monitor must be appointed in respect of a particular security contractor.
+(1) The chief executive must appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as many persons as security monitors as are required for the purposes of this Act and each person appointed as a security monitor must be appointed in respect of a particular security contractor.
 
 (2) The security monitor appointed in respect of that security contractor—
 
@@ -5060,6 +5095,12 @@ SR 2000/81 r 37
 (4) The office of security monitor may be combined with any other office, appointment, or position if the chief executive is satisfied that the duties of that other office, appointment, or position are not incompatible with the duties of a security monitor.
 
 1954 No 51 s 36ZD
+
+<details><summary>Amendment history</summary>
+
+- Section 172(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM296563"></a>
 
@@ -5137,7 +5178,7 @@ For the purposes of [Part 8](../1991/69-resource-management-act-1991.md#DLM23620
 
 #### 179 Application of certain Acts to various office holders
 
-No person is deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only—
+No person is deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only—
 
 - (a) of that person's appointment or engagement under [section 11(2) or (4)](#DLM295408), [section 17(2)](#DLM295415), or [section 24(2)](#DLM295423); or
 - (b) that the person has entered into a prison management contract; or
@@ -5147,6 +5188,7 @@ No person is deemed to be employed in the service of the Crown for the purposes 
 
 <details><summary>Amendment history</summary>
 
+- Section 179: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 179(b): amended, on 8 December 2009, by [section 8(1)](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888329) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
 
 </details>
@@ -5309,12 +5351,13 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 (6) Nothing in this section—
 
 - (a) prevents the Crown from making any *ex gratia* payment it considers justifiable on the basis of hardship or fairness:
-- (b) limits the operation of [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) limits the operation of [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020:
 - (c) affects any cause of action relating to unlawful arrest or detention.
 
 <details><summary>Amendment history</summary>
 
 - Section 179E: inserted, on 3 April 2009, by [section 30](../2009/3-corrections-amendment-act-2009.md#DLM1098351) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 179E(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6191,7 +6234,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 - (b) the requirements of the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), as if the prison were a prison managed by the department; and
 - (c) the requirements of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528), as if records relating to the prison and to prisoners in the prison were records created or received by the department; and
 - (d) all relevant international obligations and standards; and
-- (e) the requirements of [sections 56(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract prison.
+- (e) the requirements of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74(2)](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 (which relate to good employer and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act and as if those requirements applied, not only in respect of employees of a contractor, but in respect of all staff members of a contract prison.
 
 (3) A prison management contract may contain other provisions, as agreed between the chief executive and the contractor, that are not inconsistent with—
 
@@ -6204,6 +6247,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 <details><summary>Amendment history</summary>
 
 - Section 199: replaced, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199(2)(e): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6211,7 +6255,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 #### 199AA Delegation of powers and functions of chief executive to contractor
 
-(1) Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a contractor or an employee of a contractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
+(1) Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a contractor or an employee of a contractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
 
 (2) Subject to any general or special directions given or conditions imposed by the chief executive, a contractor or an employee of a contractor to whom any functions or powers are delegated may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
@@ -6226,6 +6270,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 <details><summary>Amendment history</summary>
 
 - Section 199AA: inserted, on 5 March 2013, by [section 42](../2013/5-corrections-amendment-act-2013.md#DLM4035983) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199AA(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6233,7 +6278,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 #### 199AB Delegation of powers and functions of chief executive to subcontractor
 
-(1) Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a subcontractor referred to in [section 199C](#DLM2633814) or an employee of that subcontractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
+(1) Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, but subject to [section 10](#DLM295406) of this Act, the chief executive may delegate to a subcontractor referred to in [section 199C](#DLM2633814) or an employee of that subcontractor, either generally or particularly, any of the functions or powers of the chief executive under this Act.
 
 (2) Subject to any general or special directions given or conditions imposed by the chief executive, a subcontractor or employee of that subcontractor to whom the functions or powers are delegated may perform those functions or exercise those powers in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
 
@@ -6246,6 +6291,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 <details><summary>Amendment history</summary>
 
 - Section 199AB: inserted, on 5 March 2013, by [section 42](../2013/5-corrections-amendment-act-2013.md#DLM4035983) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 199AB(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6253,7 +6299,7 @@ Nothing in this Act limits or affects in any way the Royal prerogative of mercy.
 
 #### 199A Delegation of powers and functions of contractor
 
-Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, but subject to [section 10](#DLM295406) of this Act, those sections of that Act apply in relation to a contract prison as if—
+Without limiting [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020, but subject to [section 10](#DLM295406) of this Act, those sections of that Act apply in relation to a contract prison as if—
 
 - (a) the contractor were the chief executive of the department; and
 - (b) each staff member of the prison were an employee of the department.
@@ -6263,6 +6309,7 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Section 199A: inserted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199A: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6363,10 +6410,10 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 
 (1) The chief executive—
 
-- (a) must appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), 1 monitor in respect of each contract prison; and
-- (b) may appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), 1 or more additional monitors in respect of a contract prison, to assist the monitor appointed under paragraph (a).
+- (a) must appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), 1 monitor in respect of each contract prison; and
+- (b) may appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), 1 or more additional monitors in respect of a contract prison, to assist the monitor appointed under paragraph (a).
 
-(2) The chief executive may appoint, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), 1 or more monitors for particular purposes specified by the chief executive.
+(2) The chief executive may appoint, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), 1 or more monitors for particular purposes specified by the chief executive.
 
 (3) The monitor appointed under subsection (1)(a) in respect of a contract prison—
 
@@ -6388,6 +6435,9 @@ Without limiting [sections 41](https://github.com/joshmcarthur/nz-legislation/bl
 <details><summary>Amendment history</summary>
 
 - Section 199E: inserted, on 8 December 2009, by [section 5](../2009/59-corrections-contract-management-of-prisons-amendment-act-2009.md#DLM1888320) of the Corrections (Contract Management of Prisons) Amendment Act 2009 (2009 No 59).
+- Section 199E(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 199E(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 199E(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -7642,6 +7692,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
