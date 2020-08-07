@@ -9,9 +9,9 @@ assent: "2013-11-27"
 
 # Game Animal Council Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 27 November 2013
 
@@ -98,7 +98,7 @@ The purposes of this Act are—
 - (a) payable for the export of a game trophy; and
 - (b) imposed by regulations made under [section 34](#DLM4939814)
 
-**government department** means a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**government department** means a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **herd of special interest** means a species of game animals in a specified area designated by the Minister as a herd of special interest under [section 16](#DLM4105078)
 
@@ -142,6 +142,7 @@ The purposes of this Act are—
 
 - Section 4(1) **Customs**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 4(1) **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 4(1) **government department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -855,7 +856,7 @@ This Act does not affect the exercise of the Minister's, or the Director-General
 - (a) has authorised the officer to incur expenses up to a specified amount; and
 - (b) subsequently approves those expenses.
 
-(4) An honorary enforcement officer is not to be treated as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or for any other purpose, just because he or she is an honorary enforcement officer.
+(4) An honorary enforcement officer is not to be treated as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or for any other purpose, just because he or she is an honorary enforcement officer.
 
 (5) The Director-General must issue to an honorary enforcement officer a written warrant—
 
@@ -865,6 +866,12 @@ This Act does not affect the exercise of the Minister's, or the Director-General
   - (ii) the officer may exercise the powers in relation to a defined area or defined areas.
 
 (6) The Council may recommend to the Director-General persons to be appointed as honorary enforcement officers in respect of herds for which the Minister has delegated powers to the Council under [section 20](#DLM4105082).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4105507"></a>
 
@@ -1042,6 +1049,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
