@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 December 1986
 
@@ -3556,7 +3556,7 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 - (a) *\[Repealed\]*
 - (b) there will be sufficient Tenancy Adjudicators who have a required qualification to ensure the efficient and expeditious dispatch of those cases that are directed by the Principal Tenancy Adjudicator, under [section 84(3)](#DLM95588), to be heard and determined by a Tenancy Adjudicator who has a required qualification, whether sitting alone or with any other Tenancy Adjudicator.
 
-(7) The office of Tenancy Adjudicator shall not be held in conjunction with any office or employment in the Public Service, nor with any other office or employment that, in the opinion of the Minister of Justice and the Minister, is inconsistent with the office of Tenancy Adjudicator.
+(7) The office of Tenancy Adjudicator shall not be held in conjunction with any office or employment in the public service, nor with any other office or employment that, in the opinion of the Minister of Justice and the Minister, is inconsistent with the office of Tenancy Adjudicator.
 
 (8) The duties, functions, and powers of the Tribunal shall not be affected by any vacancy in its membership.
 
@@ -3577,6 +3577,7 @@ A boarding house tenancy terminates 48 hours after the death of a sole tenant un
 - Section 67(6): amended, on 1 October 2010, by [section 50(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 67(6): amended, on 1 May 1996, by [section 28(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 67(6)(a): repealed, on 1 October 2010, by [section 50(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 67(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 67(7): amended, on 1 October 2010, by [section 50(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991394) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 67(7): amended, on 1 May 1996, by [section 28(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373678) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
@@ -3811,7 +3812,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 (1A) For the purposes of subsection (1), the chief executive may appoint 1 or more of the following:
 
-- (a) natural persons under the State Sector Act 1988:
+- (a) natural persons under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) natural persons otherwise than under that Act on terms and conditions determined by the chief executive:
 - (c) bodies corporate on terms and conditions determined by the chief executive.
 
@@ -3856,6 +3857,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 - Section 76(1): replaced, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 76(1A): inserted, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(1A)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 76(1B): inserted, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 76(2): repealed, on 1 July 2016, by [section 23(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 76(3): repealed, on 1 July 2016, by [section 23(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -7443,6 +7445,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
