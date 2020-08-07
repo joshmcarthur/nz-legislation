@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 13 September 2013
 
@@ -2847,7 +2847,7 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 
 (2) The New Zealand criteria are that the person, at the time of becoming a scheme participant,—
 
-- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)) who is—
+- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)) who is—
   - (i) serving outside New Zealand; and
   - (ii) employed on New Zealand terms and conditions; and
   - (iii) serving in a jurisdiction where offers of superannuation scheme membership are lawful; and
@@ -2864,6 +2864,12 @@ SR 2009/230 Schedule 15 [cl 3(3)](https://github.com/joshmcarthur/nz-legislation
 - (b) at least 1 of the trustees or 1 of the directors of the corporate trustee of the scheme must be a New Zealand resident for tax purposes.
 
 2006 No 40 [s 116](../2006/40-kiwisaver-act-2006.md#DLM379126)
+
+<details><summary>Amendment history</summary>
+
+- Section 128(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4091114"></a>
 
@@ -12404,12 +12410,18 @@ A person is a **wholesale investor**,—
 
 A **government agency** is any of the following:
 
-- (a) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (b) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM331140) of the Crown Entities Act 2004:
 - (c) a local authority:
 - (d) a State enterprise (within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986):
 - (e) the Reserve Bank:
 - (f) the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563) (and a company appointed under [clause 3(1)(b)](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226640) of Schedule 4 of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40(a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4092479"></a>
 
@@ -12859,11 +12871,17 @@ The FMA may, by written notice to the trustees of a scheme,—
 
 (2) The New Zealand criteria are that the person, at the time of becoming a participant,—
 
-- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the State Sector Act 1988) who is—
+- (a) is, or normally is, living in New Zealand, or is an employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)) who is—
   - (i) serving outside New Zealand; and
   - (ii) employed on New Zealand terms and conditions; and
   - (iii) serving in a jurisdiction where offers of superannuation scheme membership are lawful; and
 - (b) is a New Zealand citizen or is entitled, in terms of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), to be in New Zealand indefinitely.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 3(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4092526"></a>
 
@@ -14270,6 +14288,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
