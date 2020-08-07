@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2017-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 18 December 2012
 
@@ -229,7 +229,7 @@ In this Act, unless the context otherwise requires,—
 - (b) an offence against any other enactment involving the use of an electronic identity credential:
 - (c) an offence against any other enactment involving a computer system on which the operation of the Service database relies
 
-**State services** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**State services** has the meaning given to it by [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **status**, in relation to an electronic identity credential, means the currency, expiry, amendment, cancellation, suspension, or revocation of the electronic identity credential
 
@@ -257,6 +257,7 @@ In this Act, unless the context otherwise requires,—
 - Section 7 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 **electronic identity photograph**: inserted, on 16 December 2017, by [section 28(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 **record of usage history**: amended, on 16 December 2017, by [section 28(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7 **usage history** paragraph (a): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 **usage history** paragraph (b): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
@@ -1125,7 +1126,13 @@ The functions of the chief executive under this Act are the following:
 
 (6) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
-(7) This section does not limit or affect the chief executive's power of delegation under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(7) This section does not limit or affect the chief executive's power of delegation under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3967939"></a>
 
@@ -1874,7 +1881,7 @@ The chief executive must publish a list of agencies that are party to a confirma
 
 <a id="DLM4529017"></a>
 
-#### [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) (2011 No 81)
+#### Criminal Procedure Act 2011 (2011 No 81)
 
 [Schedule 3](../2011/81-criminal-procedure-act-2011.md#DLM3360935): insert:
 
@@ -1892,7 +1899,7 @@ The chief executive must publish a list of agencies that are party to a confirma
 
 <a id="DLM2013600"></a>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+#### Privacy Act 1993 (1993 No 28)
 
 [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): insert in its appropriate alphabetical order:
 
@@ -1902,7 +1909,7 @@ The chief executive must publish a list of agencies that are party to a confirma
 
 <a id="DLM4529020"></a>
 
-#### [Search and Surveillance Act 2012](24-search-and-surveillance-act-2012.md#DLM2136500) (2012 No 24)
+#### Search and Surveillance Act 2012 (2012 No 24)
 
 New section 239A: insert:
 
@@ -1914,7 +1921,7 @@ New section 239A: insert:
 
 <a id="DLM2013602"></a>
 
-#### [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) (1957 No 87)
+#### Summary Proceedings Act 1957 (1957 No 87)
 
 [Part 2](../1957/87-summary-proceedings-act-1957.md#DLM311185) of Schedule 1: insert in its appropriate alphabetical order:
 
@@ -1931,7 +1938,7 @@ New section 239A: insert:
 
 <a id="DLM3967957"></a>
 
-#### [Customs and Excise Regulations 1996](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM220030) (SR 1996/232)
+#### Customs and Excise Regulations 1996 (SR 1996/232)
 
 [Regulation 74(3)(b)](../../../secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md#DLM221275): revoke and substitute:
 
@@ -1941,7 +1948,7 @@ New section 239A: insert:
 >   - (iii) a current electronic identity credential issued to the applicant (if applicable in terms of the Electronic Identity Verification Act 2012):
 >   - (iv) any other form of official identification bearing a photo of the applicant that is acceptable to the chief executive as a comparable form of official identification.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
@@ -1956,6 +1963,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962149)
 
