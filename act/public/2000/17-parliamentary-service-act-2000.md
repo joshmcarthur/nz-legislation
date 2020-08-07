@@ -9,9 +9,9 @@ assent: "2000-06-27"
 
 # Parliamentary Service Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2019-11-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/17-parliamentary-service-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 November 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 27 June 2000
 
@@ -60,7 +60,7 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Executive** means the Chief Executive of the Parliamentary Service
 
-**department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Deputy Speaker** means—
 
@@ -93,7 +93,7 @@ In this Act, unless the context otherwise requires,—
 
 **Parliamentary Service Commission** or **Commission** means the Parliamentary Service Commission established by [section 13](#DLM55894)
 
-**Public Service** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**public service** has the same meaning as in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
 
 **qualifying electoral candidate** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013
 
@@ -119,11 +119,13 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 3 **Chief Executive**: inserted, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 3 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3 **election advertisement**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **electioneering**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **funding entitlements for parliamentary purposes**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **General Manager**: repealed, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 3 **government initiated referendum**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
+- Section 3 **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 3 **qualifying electoral candidate**: inserted, on 16 December 2013, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Section 3 **referendum advertisement**: inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
 - Section 3 **regulated period** (in relation to a general election): inserted, on 1 January 2011, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/138-parliamentary-service-amendment-act-2010.md) of the Parliamentary Service Amendment Act 2010 (2010 No 138).
@@ -216,7 +218,7 @@ In [sections 3B](#DLM3519017) and [3C](#DLM3519020), **publish**, in relation to
 (2) If this section applies,—
 
 - (a) the expenses for the publication of the advertisement must be apportioned so that only a fair proportion of the expenses is attributed to the publication of the advertisement during the regulated period; and
-- (b) only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under section [3B(2)(b) and (c)](#DLM3519017); and
+- (b) only expenses attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a) are excluded from funding entitlements for parliamentary purposes under [section 3B(2)(b) and (c)](#DLM3519017); and
 - (c) expenditure under Vote Parliamentary Service in respect of the publication of the advertisement is invalid only to the extent, and from the date, that expenses are attributed to the publication of the advertisement during the regulated period in accordance with paragraph (a).
 
 <details><summary>Amendment history</summary>
@@ -923,7 +925,7 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 - (a) the Speaker, who chairs the committee constituted under this clause:
 - (b) a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the House:
 - (c) a member of the Parliamentary Service Commission appointed for the purpose by the Leader of the Opposition:
-- (d) the State Services Commissioner:
+- (d) *\[Repealed\]*
 - (e) not more than 2 additional members appointed by the members specified in paragraphs (a) to (d), if those members decide, in a particular case, that the exercise of the power conferred by this paragraph is appropriate.
 
 (2) The committee may examine applicants and seek advice from any sources it considers relevant.
@@ -944,6 +946,7 @@ When there is a vacancy in the office of Speaker or when the Speaker is (for wha
 
 - Schedule 1 clause 1 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 1(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 1(1)(d): repealed, on 7 August 2020, by [section 117(2)](../2020/40-public-service-act-2020.md#LMS359122) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -967,7 +970,7 @@ No person may be appointed as the Chief Executive of the Parliamentary Service u
 
 (1) The remuneration of the Chief Executive is determined from time to time by the Remuneration Authority under the [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636).
 
-(2) The terms and conditions of employment of the Chief Executive (other than remuneration) are determined from time to time by the State Services Commissioner with the agreement of the Speaker.
+(2) The terms and conditions of employment of the Chief Executive (other than remuneration) are determined from time to time by the Speaker.
 
 1988 No 126 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
 
@@ -975,6 +978,7 @@ No person may be appointed as the Chief Executive of the Parliamentary Service u
 
 - Schedule 1 clause 3(1): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 clause 3(1): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 1 clause 3(2): amended, on 7 August 2020, by [section 117(3)](../2020/40-public-service-act-2020.md#LMS359122) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 3(2): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1003,13 +1007,14 @@ No person may be appointed as the Chief Executive of the Parliamentary Service u
 
 #### 5 Removal of Chief Executive from office
 
-The State Services Commissioner may, with the agreement of the Speaker, for just cause or excuse, remove the Chief Executive from office.
+The Speaker may, for just cause or excuse, remove the Chief Executive from office.
 
 1985 No 128 s 36B
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 5 heading: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 5: amended, on 7 August 2020, by [section 117(4)](../2020/40-public-service-act-2020.md#LMS359122) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 5: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1039,25 +1044,29 @@ The State Services Commissioner may, with the agreement of the Speaker, for just
 
 <a id="DLM56340"></a>
 
-#### 7 Application of State Sector Act 1988
+#### 7 Application of Public Service Act 2020
 
-(1) The provisions of [Parts 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and [8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply in respect of employment within the Parliamentary Service as if—
+(1) The provisions of [sections 65 to 80](../2020/40-public-service-act-2020.md#LMS261330), [85](../2020/40-public-service-act-2020.md#LMS219499), [88](../2020/40-public-service-act-2020.md#LMS356922), [89](../2020/40-public-service-act-2020.md#LMS356923), [103](../2020/40-public-service-act-2020.md#LMS356943), and [104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020 apply in respect of employment within the Parliamentary Service as if—
 
 - (a) the Service were a department; and
 - (b) the Chief Executive of the Service were the chief executive of that department.
 
-(2) Nothing in any other Part of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) applies in respect of the Service or persons employed in the Service.
+(2) No other provision of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) applies in respect of the Service or persons employed in the Service.
 
 (3) Subclause (2) is subject to [clause 15](#DLM56352).
 
-(4) Despite [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Chief Executive is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the Chief Executive must consult with the State Services Commissioner about the conditions of employment to be included in the collective agreement.
+(4) Despite [sections 78](../2020/40-public-service-act-2020.md#LMS219491) and [79](../2020/40-public-service-act-2020.md#LMS252534) of the Public Service Act 2020, the Chief Executive is responsible for negotiating a collective agreement under the [Employment Relations Act 2000](24-employment-relations-act-2000.md#DLM58316) and the Chief Executive must consult with the Public Service Commissioner about the conditions of employment to be included in the collective agreement.
 
 1985 No 128 s 39
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 7 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 7(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 7(1)(b): replaced, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
+- Schedule 1 clause 7(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 7(4): added, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
+- Schedule 1 clause 7(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 7(4): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1195,13 +1204,13 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 
 <a id="DLM56352"></a>
 
-#### 15 Functions of State Services Commissioner in relation to Parliamentary Service
+#### 15 Functions of Public Service Commissioner in relation to Parliamentary Service
 
-(1) The State Services Commissioner may from time to time, at the request of the Speaker, exercise in respect of the Parliamentary Service any of the functions conferred on the State Services Commissioner by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(1) The Public Service Commissioner may from time to time, at the request of the Speaker, exercise in respect of the Parliamentary Service any of the functions conferred on the Public Service Commissioner by [section 44](../2020/40-public-service-act-2020.md#LMS356898) of the Public Service Act 2020.
 
-(1A) The State Services Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Parliamentary Service and its separation from the executive government.
+(1A) The Public Service Commissioner must exercise functions requested by the Speaker in accordance with subsection (1) consistently with the role of the Parliamentary Service and its separation from the executive government.
 
-(2) For the purposes of this clause, [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies, with all necessary modifications, as if—
+(2) For the purposes of this clause, [section 44](../2020/40-public-service-act-2020.md#LMS356898) of the Public Service Act 2020 applies, with all necessary modifications, as if—
 
 - (a) the Service were a department; and
 - (b) the Chief Executive of the Service were the chief executive of that department.
@@ -1210,7 +1219,11 @@ The Parliamentary Service Commission is a public entity as defined in [section 4
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 15 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 15(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 15(1A): inserted, on 18 July 2013, by [section 64(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Schedule 1 clause 15(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 clause 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 clause 15(2)(b): amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1587,6 +1600,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [sections 117](../2020/40-public-service-act-2020.md#LMS359122), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Parliamentary Agencies Delegations Legislation Act 2019 (2019 No 69): [Part 2](../2019/69-parliamentary-agencies-delegations-legislation-act-2019.md#LMS234680)
 
