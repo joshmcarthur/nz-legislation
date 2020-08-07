@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 4 September 2015
 
@@ -3234,8 +3234,8 @@ Model Work Health and Safety Act (Aust) s 244(1)
 
 (1) The regulator may, by notice in writing, appoint any of the following as an inspector:
 
-- (a) an employee of a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)):
-- (b) an employee of the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)):
+- (a) a public service employee as defined in [section 65](../2020/40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020:
+- (b) an employee of the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)):
 - (c) a statutory officer:
 - (d) a prescribed person:
 - (e) an employee of the regulator:
@@ -3248,6 +3248,13 @@ Model Work Health and Safety Act (Aust) s 244(1)
 (3) However, the exercise of a compliance power by an inspector is not invalid merely because it did not comply with the conditions specified in the notice of the inspector's appointment.
 
 Model Work Health and Safety Act (Aust) ss 156, 161
+
+<details><summary>Amendment history</summary>
+
+- Section 163(1)(a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 163(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5977148"></a>
 
@@ -3735,7 +3742,7 @@ Model Work Health and Safety Act (Aust) ss 152, 153(2)
 
 (3) The agencies are—
 
-- (a) the chief executive of a department or departmental agency (within the meaning of [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+- (a) the chief executive of a department or departmental agency (within the meaning of [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020):
 - (b) a Crown entity (within the meaning of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004):
 - (c) the Commissioner of Police:
 - (d) the Chief of Defence Force.
@@ -3743,6 +3750,12 @@ Model Work Health and Safety Act (Aust) ss 152, 153(2)
 (4) A designation under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1992 No 96 [s 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 191(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5977184"></a>
 
@@ -5949,13 +5962,15 @@ In this schedule,—
 - (a) the New Zealand Defence Force:
 - (b) the New Zealand Police:
 - (c) *\[Repealed\]*
-- (d) a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (d) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (d): amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4 clause 2 **security, intelligence, or law enforcement agency** paragraph (e): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4 clause 2 **specified agency** paragraph (c): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
+- Schedule 4 clause 2 **specified agency** paragraph (d): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+-
 
 </details>
 
@@ -7050,6 +7065,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
