@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Public Lending Right for New Zealand Authors Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 7 August 2020
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Department of Internal Affairs.
 
-Pursuant to [section 16](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376069) of the Public Lending Right for New Zealand Authors Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 16](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376069) of the [Public Lending Right for New Zealand Authors Act 2008](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376039), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -103,9 +103,15 @@ In these regulations, unless the context requires another meaning,—
 For the purposes of [section 8(b)](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1600329) of the Act, the library must not be—
 
 - (a) a school library; or
-- (b) a special library in a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+- (b) a special library in a public service agency as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; or
 - (c) a special library in a science or technology body; or
 - (d) a private library.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1702423"></a>
 
@@ -340,6 +346,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Public Lending Right for New Zealand Authors Amendment Regulations 2015](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616434) (LI 2015/263)
 
