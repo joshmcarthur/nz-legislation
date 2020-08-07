@@ -9,9 +9,9 @@ assent: "1938-09-16"
 
 # Maori Housing Amendment Act 1938
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1938/17-native-housing-amendment-act-1938.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1938/17-native-housing-amendment-act-1938.md) · [Official version](https://www.legislation.govt.nz/act/public/1938/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 16 September 1938
 
@@ -118,7 +118,7 @@ This Act may be cited as the Maori Housing Amendment Act 1938, and shall be read
 
 (2) Every young Maori who desires to receive any such employment and training shall execute an agreement with the chief executive setting out the conditions and terms under which the training shall be given, and any such agreement shall be binding upon the parties notwithstanding that any party to the agreement may be under the age of 20 years.
 
-(3) Nothing in the Apprenticeship Act 1983 or in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), or in the Post Office Act 1959 shall apply to any such agreement.
+(3) Nothing in the Apprenticeship Act 1983 or in the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or in the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), or in the Post Office Act 1959 shall apply to any such agreement.
 
 <details><summary>Amendment history</summary>
 
@@ -128,10 +128,10 @@ This Act may be cited as the Maori Housing Amendment Act 1938, and shall be read
 - Subsection (2) was amended, as from 1 January 1971, by [section 6](../1970/137-age-of-majority-act-1970.md#DLM396805) Age of Majority Act 1970 (1970 No 137) by substituting the expression “20” for the words “twenty-one”.
 - Subsection (2) was further amended, as from 1 October 1989, by [section 3(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170420) Maori Affairs Restructuring Act 1989 (1989 No 68) by substituting the words “General Manager” for the word “Board”.
 - Subsection (2) was further amended, as from 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) Ministry of Maori Development Act 1991 (1991 No 145) by substituting the words “chief executive” for the words “General Manager”.
+- Section 4A(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Subsection (3) was amended, as from 24 November 1967, by [section 7](../1967/145-maori-purposes-act-1967.md#DLM385504) Maori Purposes Act 1967 (1967 No 145) by substituting the words “the State Services Act 1962 or in the Government Railways Act 1949 or in the Post Office Act 1959” for the words “the Master and Apprentice Act 1908 or in section 39 of the War Legislation and Statute Law Amendment Act 1918”.
 - In subsection (3) the reference to the New Zealand Railways Corporation Act 1981 was substituted, as from 1 April 1982 for a reference to the Government Railways Act 1949 by [section 120(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58277) New Zealand Railways Corporation Act 1981 (1981 No 119).
 - In subsection (3) the reference to the Apprenticeship Act 1983 was substituted, as from 1 November 1983, for a reference to the Apprentices Act 1948 by section 58(2) Apprenticeship Act 1983 (1983 No 16).
-- In subsection (3) the reference to the State Sector Act 1988 was substituted, as from 1 April 1988, for a reference to the State Services Act 1962 pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) State Sector Act 1988 (1988 No 20).
 - In subsection (2) the Post Office Act 1959 referred to in subsection (3) was repealed, as from 1 January 1988 by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/115-post-office-act-repeal-act-1987.md) Post Office Act Repeal Act 1987 (1987 No 115).
 
 </details>
@@ -688,6 +688,8 @@ This is a reprint of the Maori Housing Amendment Act 1938 that incorporates all 
 This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
