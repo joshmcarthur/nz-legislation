@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2018-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 14 December 2000
 
@@ -155,7 +155,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **DHB** means an organisation established as a DHB by or under [section 19](#DLM80802)
 
-**Director-General** means the chief executive or acting chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Ministry of Health
+**Director-General** means the chief executive or acting chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health
 
 **disability support advisory committee** means a committee established under [section 35](#DLM80839)
 
@@ -191,7 +191,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **Minister** means the Minister of Health
 
-**Ministry of Health** means the department of the Public Service referred to by that name
+**Ministry of Health** means the department of the public service referred to by that name
 
 **monitor**, in relation to a Crown funding agreement and in relation to the functions specified in [section 23(1)(i)](#DLM80810) and in [section 25](#DLM80814),—
 
@@ -275,6 +275,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **conflict of interest** paragraph (c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 6(1) **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(1) **district strategic plan**: repealed, on 24 February 2011, by [section 5(1)](../2004/115-crown-entities-act-2004.md#DLM329639) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **eligible people**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **good employer**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -282,6 +283,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **health professional body**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **HPA**: inserted, on 1 July 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **HQSC**: inserted, on 9 November 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 6(1) **Ministry of Health**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 6(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
@@ -3970,7 +3972,7 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 #### 44 Employees of DHBs
 
-(1) The terms and conditions of employment of a chief executive of a DHB appointed by its board are to be determined by agreement between the board and the chief executive, except that the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the State Services Commissioner.
+(1) The terms and conditions of employment of a chief executive of a DHB appointed by its board are to be determined by agreement between the board and the chief executive, except that the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the Public Service Commissioner.
 
 (2) The individual for the time being acting in the position of chief executive of a DHB may enter into a collective agreement on behalf of the DHB with any or all employees of the DHB, except that that individual must not finalise any such collective agreement without first consulting the Director-General on the terms and conditions of any such collective agreement.
 
@@ -3989,6 +3991,7 @@ The following provisions apply when all or any part of a meeting of a board is r
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 44(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 3 clause 44(5): replaced, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 3 clause 44(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -5489,7 +5492,7 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 
 (1) *\[Repealed\]*
 
-(2) The terms and conditions of employment of a chief executive appointed by an organisation are determined by agreement between the board of the organisation and the chief executive, but the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the State Services Commissioner.
+(2) The terms and conditions of employment of a chief executive appointed by an organisation are determined by agreement between the board of the organisation and the chief executive, but the board must not finalise those terms and conditions, or agree to any amendments to any or all of those terms and conditions once they have been finalised, without first obtaining the consent of the Public Service Commissioner.
 
 (3) The individual for the time being acting in the position of chief executive of an organisation may enter into a collective agreement on behalf of the organisation with any or all employees of the organisation, except that that individual must not finalise any such collective agreement without first consulting the Director-General on the terms and conditions of any such collective agreement.
 
@@ -5507,6 +5510,7 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 29(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 6 clause 29(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 6 clause 29(5): replaced, on 31 October 2018, by [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Schedule 6 clause 29(6): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -6313,6 +6317,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223)
 
