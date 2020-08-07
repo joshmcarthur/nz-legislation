@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 26 August 1993
 
@@ -87,7 +87,7 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 
 **border infringement offence** means an infringement offence specified as a border infringement offence by regulations made under this Act
 
-**chief executive** means the head of a department; and includes a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**chief executive** means the head of a department; and includes a chief executive appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
 
 **chief technical officer** means a person appointed a chief technical officer under [section 101](#DLM316050)
 
@@ -120,7 +120,7 @@ An Act to restate and reform the law relating to the exclusion, eradication, and
 
 **craft risk management standard** means a standard issued under [section 24G](#DLM4757522)
 
-**department** has the same meaning as in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**department** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Director-General** means the chief executive of the Ministry
 
@@ -401,12 +401,14 @@ and includes an acting chief executive
 - Section 2(1) **biosecurity database**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **biosecurity law**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **border infringement offence**: inserted, on 22 April 2010, by [section 4](../2009/66-biosecurity-amendment-act-2009.md#DLM2307008) of the Biosecurity Amendment Act 2009 (2009 No 66).
+- Section 2(1) **chief executive**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **compliance order**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **confine**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **containment facility**: replaced, on 26 November 1997, by [section 2(2)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **craft**: replaced, on 18 September 2012, by [section 4(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **craft risk management plan**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **craft risk management standard**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 2(1) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **designated port of entry**: repealed, on 26 November 1997, by [section 2(1)](../1997/89-biosecurity-amendment-act-1997.md#DLM415490) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 2(1) **EEZ**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2(1) **effects**: inserted, on 18 September 2012, by [section 4(16)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388111) of the Biosecurity Law Reform Act 2012 (2012 No 73).
@@ -6374,7 +6376,7 @@ This Order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 (2) The chief executive of a department recognised by the responsible Minister as having responsibilities for natural and physical resources or human health that could be adversely affected by an organism may appoint chief technical officers for the purposes of this Act, being in each case a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
 
-(2A) A person appointed as a chief technical officer must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2A) A person appointed as a chief technical officer must be employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) A chief technical officer appointed under subsection (2) may exercise all the powers and perform all the functions and duties conferred on a chief technical officer by this Act except those powers conferred under [sections 103(1)](#DLM316059), [116](#DLM316315), [126](#DLM316337), and [127](#DLM316341).
 
@@ -6386,6 +6388,7 @@ This Order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 - Section 101(2): replaced, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 101(2A): inserted, on 8 July 2003, by [section 11](../2003/38-biosecurity-amendment-act-2003.md#DLM199743) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 101(2A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 101(3): inserted, on 26 November 1997, by [section 66](../1997/89-biosecurity-amendment-act-1997.md#DLM416548) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 101(4): inserted, on 15 December 2005, by [section 3](../2005/91-biosecurity-amendment-act-2005.md#DLM361113) of the Biosecurity Amendment Act 2005 (2005 No 91).
 
@@ -6397,7 +6400,7 @@ This Order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 (1) The Director-General and the chief executive of any other department may appoint, in respect of any chief technical officer appointed by the Director-General or that chief executive, 1 or more deputy chief technical officers who must in each case be a person with appropriate experience, technical competence, and qualifications relevant to the area of responsibilities allocated by the chief executive to that person.
 
-(lA) A person appointed as a deputy chief technical officer must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1A) A person appointed as a deputy chief technical officer must be employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) Subject to the direction of the chief technical officer concerned, a deputy chief technical officer shall have and may exercise all of the powers, duties, and functions of a chief technical officer under this Act, including the power to appoint inspectors, authorised persons, and accredited persons.
 
@@ -6407,6 +6410,7 @@ This Order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 - Section 102(1): replaced, on 26 November 1997, by [section 67](../1997/89-biosecurity-amendment-act-1997.md#DLM416549) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 102(1A): inserted, on 8 July 2003, by [section 12](../2003/38-biosecurity-amendment-act-2003.md#DLM199744) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 102(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 102(2): amended, on 27 March 2008, by [section 4](../2008/6-biosecurity-amendment-act-2008.md#DLM1207823) of the Biosecurity Amendment Act 2008 (2008 No 6).
 - Section 102(3): inserted, on 15 December 2005, by [section 4](../2005/91-biosecurity-amendment-act-2005.md#DLM361114) of the Biosecurity Amendment Act 2005 (2005 No 91).
 
@@ -6430,7 +6434,7 @@ This Order deemed revoked on close of 31 December 2021 unless confirmed prior to
 
 (4) A person shall not be appointed as an inspector or an authorised person unless the person has appropriate experience, technical competence, and qualifications relevant to the area of responsibilities proposed to be allocated to that person.
 
-(5) Inspectors or authorised persons appointed under this section may, but need not, be persons who are employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or by a regional council.
+(5) Inspectors or authorised persons appointed under this section may, but need not, be persons who are employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or by a regional council.
 
 (6) Inspectors and authorised persons may be authorised on their appointment to exercise all of the powers conferred on inspectors and authorised persons under this Act, or the regulations, or only such of those powers as are specified in their instruments of appointment or subsequently by written notice.
 
@@ -6454,6 +6458,7 @@ but may not accredit a person for a particular function unless satisfied that th
 - Section 103(3): amended, on 18 September 2012, by [section 40(3)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388401) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 103(3): amended, on 26 November 1997, by [section 68(2)(a)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(4): amended, on 8 July 2003, by [section 13(1)(a)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
+- Section 103(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 103(5): amended, on 8 July 2003, by [section 13(1)(b)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
 - Section 103(6): amended, on 26 November 1997, by [section 68(2)(b)](../1997/89-biosecurity-amendment-act-1997.md#DLM416550) of the Biosecurity Amendment Act 1997 (1997 No 89).
 - Section 103(7): replaced, on 8 July 2003, by [section 13(2)](../2003/38-biosecurity-amendment-act-2003.md#DLM199745) of the Biosecurity Amendment Act 2003 (2003 No 38).
@@ -6558,11 +6563,12 @@ but may not accredit a person for a particular function unless satisfied that th
 
 (2) The Director-General may appoint as auditors only those persons who have appropriate experience, technical competence, and qualifications relevant to the audits.
 
-(3) Auditors may, but need not, be persons who are employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or by a regional council.
+(3) Auditors may, but need not, be persons who are employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or by a regional council.
 
 <details><summary>Amendment history</summary>
 
 - Section 105B: inserted, on 18 September 2012, by [section 41](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388402) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 105B(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -7540,11 +7546,11 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Biosecurity Act 1993](#DLM314622)
 
-Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. . Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -9969,7 +9975,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - (f) a certificate purporting to be signed by the principal officer of a regional council stating that a person specified in the certificate is—
   - (i) an authorised person appointed under [section 103(3)](#DLM316059) in relation to a regional pest management plan or a regional pathway management plan or a small-scale management programme specified or described in, or attached to, the certificate; or
   - (ii) a person accredited for a particular function under [section 103(7)](#DLM316059):
-- (g) a certificate purporting to be signed by any person authorised by this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
+- (g) a certificate purporting to be signed by any person authorised by this Act, the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) to delegate to any person (or people of any kind or description) the exercise or performance of any power or function under this Act stating that—
   - (i) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to the person specified in the certificate; or
   - (ii) the person has delegated the exercise or performance of the power or function under this Act specified in the certificate to people of a kind or description specified in the certificate, and that a person specified in the certificate is a person of that kind or description:
 - (h) a certificate purporting to be signed by the Director-General stating that a place specified in the certificate is—
@@ -10007,6 +10013,7 @@ Where it is proved in any proceeding under this Act or the regulations that a pe
 - Section 161(2)(e)(ii): amended, on 18 September 2012, by [section 72(4)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 161(2)(e)(iii): inserted, on 26 March 2015, by [section 8(5)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
 - Section 161(2)(f): replaced, on 26 March 2015, by [section 8(6)](../2015/8-biosecurity-amendment-act-2015.md#DLM6403213) of the Biosecurity Amendment Act 2015 (2015 No 8).
+- Section 161(2)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 161(2)(g): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 161(2)(j): inserted, on 18 September 2012, by [section 72(6)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388487) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
@@ -11881,6 +11888,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
