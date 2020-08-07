@@ -9,9 +9,9 @@ assent: "2010-10-26"
 
 # Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2017-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/119/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 26 October 2010
 
@@ -135,7 +135,7 @@ This Act—
 
 - (a) in [sections 10](#DLM2922904), [17](#DLM2922912), and [18](#DLM2922913) and [Schedule 1](#DLM2922967), means the areas marked “A” and “B” on SO plan 409144:
 - (b) in [sections 36(3)](#DLM2922939), [37(5)](#DLM2922940), [42(4)](#DLM2922947), [44(1) and (2)(a)(i)](#DLM2922950), and [47](#DLM2922953), means the area marked “B” on SO plan 409144:
-- (c) in [sections 44(2)(a)(ii)](#DLM2922947) and [47](#DLM2922953), includes the area marked “C” on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)(a)(ii)
+- (c) in [sections 44(2)(a)(ii)](#DLM2922950) and [47](#DLM2922953), includes the area marked “C” on SO plan 409144 to the extent to which activities are included in a joint management agreement through the application of section 44(2)(a)(ii)
 
 **commencement date** means,—
 
@@ -159,7 +159,7 @@ This Act—
 - (b) for Raukawa, the deed in relation to a co-management framework for the Waikato River between the Crown and Raukawa and the trustees of the Raukawa Settlement Trust dated 17 December 2009:
 - (c) for Te Arawa River Iwi, the deed in relation to a co-management framework for the Waikato River between the Crown and Te Arawa River Iwi and the trustees of Te Arawa River Iwi Trust dated 9 March 2010
 
-**department** has the meaning given to it by the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**department** has the meaning given to it by the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
 
 **financial year** has the meaning given to it by the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808)
 
@@ -253,6 +253,7 @@ This Act—
 <details><summary>Amendment history</summary>
 
 - Section 7(2) **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 7(2) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2) **Te Arawa Lakes**: inserted, on 20 March 2014, by [section 138(2)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) **Waikato River** paragraph (a)(iii): inserted, on 20 March 2014, by [section 138(3)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
 - Section 7(2) **Waikato River** paragraph (a)(iv): inserted, on 20 March 2014, by [section 138(3)](../2014/7-raukawa-claims-settlement-act-2014.md#DLM5323821) of the Raukawa Claims Settlement Act 2014 (2014 No 7).
@@ -354,7 +355,7 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 (2) The local authority must begin the process—
 
 - (a) no later than 6 months after the completion of the review under [section 19](#DLM2922915):
-- (b) no later than 12 months after the completion of each review under [section 20](#DLM2922915).
+- (b) no later than 12 months after the completion of each review under [section 20](#DLM2922916).
 
 (3) The Council must—
 
@@ -395,7 +396,7 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 (1) This section applies to a person who prepares or changes any of the following documents:
 
 - (a) a conservation management strategy or conservation management plan under the—
-  - (i) [Conservation Act 1987](../1991/69-resource-management-act-1991.md#DLM236282):
+  - (i) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609):
   - (ii) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962):
   - (iii) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
   - (iv) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
@@ -498,7 +499,7 @@ The matters provided for in [sections 10 to 35](#DLM2922904) are also provided f
 - (k) [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800):
 - (l) [River Boards Act 1908](../1908/165-river-boards-act-1908.md#DLM172771):
 - (m) [Soil Conservation and Rivers Control Act 1941](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364):
-- (n) [Walking Access Act 2008](../1941/12-soil-conservation-and-rivers-control-act-1941.md#DLM230364).
+- (n) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000).
 
 <details><summary>Amendment history</summary>
 
@@ -2249,6 +2250,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
