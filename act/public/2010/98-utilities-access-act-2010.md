@@ -9,9 +9,9 @@ assent: "2010-08-05"
 
 # Utilities Access Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/98-utilities-access-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/98-utilities-access-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/98-utilities-access-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/98/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 5 August 2010
 
@@ -63,6 +63,8 @@ In this Act, unless the context otherwise requires,—
 - (b) in relation to a motorway (as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989), the New Zealand Transport Agency:
 - (c) in relation to railway land, the licensed access provider who controls access to the land
 
+**eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
@@ -71,6 +73,8 @@ In this Act, unless the context otherwise requires,—
 
 **related Ministers** means the Ministers of the Crown who are responsible for the administration of the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857), the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Telecommunications Act 2001](../2001/103-telecommunications-act-2001.md#DLM124960), and the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567)
 
+**SPV** means a responsible SPV that is identified by a levy order made under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) as having responsibility for the construction of eligible infrastructure
+
 **transport corridor** means any road (as defined in [section 315(1)](../1974/66-local-government-act-1974.md#DLM420326) of the Local Government Act 1974), motorway (as defined in [section 2(1)](../1989/75-transit-new-zealand-act-1989.md#DLM173374) of the Government Roading Powers Act 1989), or railway land
 
 **utility operator** means,—
@@ -78,8 +82,19 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to electricity infrastructure, an electricity operator as defined in [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866) of the Electricity Act 1992:
 - (b) in relation to gas infrastructure, a gas operator as defined in [section 2(1)](../1992/124-gas-act-1992.md#DLM285420) of the Gas Act 1992:
 - (c) in relation to telecommunications infrastructure, a network operator as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Telecommunications Act 2001:
-- (d) in relation to water and wastewater infrastructure, a local authority as defined in [section 5](../2001/103-telecommunications-act-2001.md#DLM124974) of the Local Government Act 2002 or any person acting on behalf of a local authority in relation to that infrastructure:
+- (d) in relation to water and wastewater infrastructure,—
+  - (i) a local authority as defined in [section 5](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002; or
+  - (ii) a person acting on behalf of a local authority in relation to that infrastructure; or
+  - (iii) a responsible SPV that is responsible for the construction of eligible infrastructure under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092):
 - (e) in relation to public letterboxes, a postal operator as defined in [section 2(1)](../1998/2-postal-services-act-1998.md#DLM423264) of the Postal Services Act 1998.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 4 **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 4 **utility operator** paragraph (d): replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
 
 <a id="DLM2248948"></a>
 
@@ -430,6 +445,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
