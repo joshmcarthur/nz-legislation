@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 October 2016
 
@@ -543,9 +543,15 @@ An oath, affidavit, or affirmation administered or taken by a Commissioner has t
 
 #### 33 Appointment of Registrars, Deputy Registrars, and other officers of High Court
 
-Registrars, Deputy Registrars, and other officers may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the High Court.
+Registrars, Deputy Registrars, and other officers may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the High Court.
 
 1908 No 89 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5759343"></a>
 
@@ -568,11 +574,17 @@ Registrars, Deputy Registrars, and other officers may be appointed under the [St
 
 (1) A Registrar is also a Sheriff for New Zealand.
 
-(2) Deputy Sheriffs may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for offices of the High Court.
+(2) Deputy Sheriffs may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for offices of the High Court.
 
 (3) In the absence of the Sheriff or when acting for the Sheriff, a Deputy Sheriff has the same duties and powers as a Sheriff.
 
 1908 No 89 [s 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5759345"></a>
 
@@ -1043,13 +1055,14 @@ A judgment, an order, or a decree of the Court of Appeal may be enforced by the 
 
 #### 63 Appointment of Registrar, Deputy Registrars, and other officers of Court of Appeal
 
-A Registrar, Deputy Registrars, and other officers may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the Court of Appeal.
+A Registrar, Deputy Registrars, and other officers may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the Court of Appeal.
 
 1908 No 89 [s 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 63 heading: amended, on 1 July 2020, by [section 139(1)](../2019/56-statutes-amendment-act-2019.md#LMS264157) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 63: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 63: amended, on 1 July 2020, by [section 139(2)](../2019/56-statutes-amendment-act-2019.md#LMS264157) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -1422,11 +1435,17 @@ A judgment, decree, or order of the Supreme Court may be enforced by the High Co
 
 #### 87 Appointment of Registrar, Deputy Registrar, and other officers of Supreme Court
 
-(1) A Registrar of the Supreme Court must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) A Registrar of the Supreme Court must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) There may also be appointed under that Act Deputy Registrars of the Supreme Court, and any other officers required for the conduct of the court's business.
 
 2003 No 53 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 87(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5759429"></a>
 
@@ -4847,6 +4866,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 39](../2019/56-statutes-amendment-act-2019.md#LMS59105)
 
