@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 30 March 2002
 
@@ -525,6 +525,40 @@ For the purposes of [section 16(3)(b) and (4)(b)](#DLM132224), categories of rat
 
 </details>
 
+<a id="LMS391734"></a>
+
+#### 19A Rates not to overlap with targeted rates under Urban Development Act 2020
+
+(1) This section applies if an Order in Council under [section 186](../2020/42-urban-development-act-2020.md#LMS291313) of the Urban Development Act 2020 authorises Kāinga Ora–Homes and Communities (**Kāinga Ora**) to set targeted rates under that Act for a project area within a local authority’s district.
+
+(2) The local authority may set a rate to fund activities or groups of activities only to the extent that the order does not authorise Kāinga Ora to set targeted rates to fund those activities or groups of activities.
+
+**Example**
+
+**Examples**
+
+*Example 1*
+
+The order authorises Kāinga Ora to set a targeted rate to fund roading within a project area.
+
+The local authority for the district in which the project area is located may set its own targeted rate to fund roading in a part of its district that is outside the project area.
+
+*Example 2*
+
+A wastewater system serves the entire district of a local authority.
+
+The order authorises Kāinga Ora to set a targeted rate to fund the upgrade of the part of the wastewater system that serves the project area.
+
+The local authority may set its general rate at a level that enables it to fund the general maintenance and operation of the wastewater system across its entire district, including the part of the system that serves the project area.
+
+(3) If an example in this section is inconsistent with subsection (2), subsection (2) prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
+
 <a id="DLM132233"></a>
 
 #### 20 Rating units in common ownership
@@ -688,7 +722,8 @@ A report complies with this section if—
   - (i) determine the category (if any) to which the unit belongs for setting a general rate in accordance with [section 13(2)(b)](#DLM132218); or
   - (ii) determine the category (if any) to which the unit belongs for setting a targeted rate in accordance with [section 16(3)(b) or (4)(b)](#DLM132224); or
   - (iii) calculate the amount of liability for a targeted rate under [section 18](#DLM132229); and
-- (c) any information required under [section 117K(1)](#DLM133153) that relates to the unit.
+- (c) any information required under [section 117K(1)](#DLM133153) that relates to the unit; and
+- (d) if the unit is subject to targeted rates under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), the information required under [section 212](../2020/42-urban-development-act-2020.md#LMS291340) of that Act.
 
 (5) The information in subsection (4) may be recorded separately for different parts of a rating unit if separate records are necessary because of different rating treatment of each part resulting from:
 
@@ -713,6 +748,7 @@ A report complies with this section if—
 
 - Section 27(4)(b)(iii): amended, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)(c): added, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 27(4)(d): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -966,7 +1002,8 @@ The name of a person who is entered as a ratepayer in the rating information dat
 (1) A local authority must keep and maintain a rates record for each rating unit in its district that clearly shows—
 
 - (a) the amount of the ratepayer’s liability for rates in respect of that unit; and
-- (b) any information required under [section 117K(2)](#DLM133153) that relates to the unit.
+- (b) any information required under [section 117K(2)](#DLM133153) that relates to the unit; and
+- (c) if the unit is subject to targeted rates under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), the information required under [section 213](../2020/42-urban-development-act-2020.md#LMS291341) of that Act.
 
 (2) Rates records may be kept and maintained in written or electronic form, or both.
 
@@ -977,6 +1014,7 @@ The name of a person who is entered as a ratepayer in the rating information dat
 <details><summary>Amendment history</summary>
 
 - Section 37(1): substituted, on 28 June 2006, by [section 7](../2006/28-local-government-rating-amendment-act-2006.md#DLM374310) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 37(1)(c): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -1143,7 +1181,15 @@ where—
 
 (2) A ratepayer is liable for rates on a rating unit when the local authority delivers the rates assessment for that unit to the ratepayer.
 
+(3) *See* [section 201](../2020/42-urban-development-act-2020.md#LMS291327) of the Urban Development Act 2020 if the rating unit is also subject to targeted rates under that Act.
+
 1988 No 97 s 122(1), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="DLM132294"></a>
 
@@ -1188,12 +1234,15 @@ where—
 - (a) the information required under subsection (1) must be given for each part of the assessment as if each part were a separate assessment; and
 - (b) each part must state that it is part of the rates assessment for the rating unit and identify the number of other parts that are included in the assessment.
 
+(5) *See* [section 202](../2020/42-urban-development-act-2020.md#LMS291328) of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
+
 1988 No 97 s 122(1)
 
 <details><summary>Amendment history</summary>
 
 - Section 45(1)(g): substituted, on 1 July 2003, by [section 262](84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 45(1A): inserted, on 28 June 2006, by [section 9](../2006/28-local-government-rating-amendment-act-2006.md#DLM374313) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
+- Section 45(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -1227,6 +1276,14 @@ where—
 - (a) set out the matters required by subsection (2); and
 - (b) specify the rate covered by the invoice; and
 - (c) if the invoice covers a rate set under [section 43(1)(c)](#DLM132291), the invoice must specify the basis of that assessment and the period for which the assessment applies.
+
+(6) *See* [section 203](../2020/42-urban-development-act-2020.md#LMS291329) of the Urban Development Act 2020 if a rating unit is also subject to targeted rates under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(6): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="DLM132298"></a>
 
@@ -1741,6 +1798,64 @@ The proceeds of a sale or lease under [section 71](#DLM132732) or [section 72](#
 
 </details>
 
+### Legal proceedings to recover unpaid levies with unpaid rates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
+<a id="LMS391652"></a>
+
+#### 75A Unpaid levy under Infrastructure Funding and Financing Act 2020
+
+(1) This section applies if rates and a levy remain unpaid 4 months after the due date for payment.
+
+(2) [Sections 63 to 76](#DLM132722) (other than [section 75](#DLM132736)) apply to the recovery of both debts in the same legal proceedings—
+
+- (a) as if any reference in those sections to—
+  - (i) the local authority included a reference to the responsible levy authority; and
+  - (ii) rates included a reference to a levy; and
+  - (iii) a ratepayer included a reference to a levypayer; and
+- (b) with all other necessary modifications.
+
+(3) [Section 75B](#LMS391653) applies instead of [section 75](#DLM132736).
+
+(4) In this section and [section 75B](#LMS391653), **levy**, **levy order**, **levypayer**, and **responsible levy authority** have the same meanings as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
+<a id="LMS391653"></a>
+
+#### 75B Application of proceeds of rating sale or lease that involves levy
+
+(1) The proceeds of a sale or lease under [section 70](#DLM132731) or [71](#DLM132732) that relates to a levy as well as rates must be applied in the following order:
+
+- (a) the Registrar’s fee (unless the fee has already been paid):
+- (b) the judgment, and any interest, costs, and disbursements:
+- (c) any other unsatisfied judgment for rates for the same rating unit, with any interest, costs, and disbursements:
+- (d) any other unsatisfied judgment for a levy for the same rating unit, with any interest, costs, and disbursements:
+- (e) any other rates due at the date of the sale or lease of the same rating unit, whether or not those rates are still recoverable under [section 65](#DLM132724) (including, in the case of a lease, the rates (if any) that are or become due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
+- (f) any other levy due at the date of the sale or lease of the same rating unit, whether or not that levy is still recoverable under [section 65](#DLM132724) (including, in the case of a lease, the levy (if any) that is or becomes due on the unit from the person on whose behalf the unit was leased while the Registrar received rents from it):
+- (g) any encumbrance on the rating unit:
+- (h) any other unsatisfied judgment for rates on other rating units in the district (if the person against whom the judgment is entered is the ratepayer of other rating units), with any interest, costs, and disbursements:
+- (i) any other unsatisfied judgment for a levy on other rating units in the district (if the person against whom the judgment is entered is the levypayer of other rating units), with any interest, costs, and disbursements:
+- (j) any other rates due at the date of the sale or lease for other rating units owned by that person, whether or not the other rates are outside the period of limitation specified in [section 65](#DLM132724):
+- (k) any other levy due at the date of the sale or lease for other rating units owned by that person, whether or not the other levy is outside the period of limitation specified in [section 65](#DLM132724).
+
+(2) For the purposes of subsection (1)(f), if levies are imposed under more than 1 levy order under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), the proceeds of sale that are applied to a levy must be applied in the order in which those orders were made.
+
+<details><summary>Amendment history</summary>
+
+- Section 75B: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
 <a id="DLM132739"></a>
 
 #### 76 Application of balance of proceeds
@@ -1872,6 +1987,46 @@ An instrument executed under [section 73](#DLM132734) or [80](#DLM132746) may be
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+<a id="LMS391664"></a>
+
+#### 83A Unpaid levy under Infrastructure Funding and Financing Act 2020
+
+(1) This section applies if the abandoned land is a rating unit for which a levy as well as rates have not been paid for 3 years or more.
+
+(2) [Sections 77 to 83](#DLM132741) (other than [section 82](#DLM132748)) apply to the abandoned land—
+
+- (a) as if any reference in those sections to—
+  - (i) the local authority included a reference to the responsible levy authority; and
+  - (ii) rates included a reference to a levy; and
+  - (iii) a ratepayer included a reference to a levypayer; and
+- (b) with all other necessary modifications.
+
+(3) [Section 83B](#LMS391669) applies instead of [section 82](#DLM132748).
+
+(4) In this section and [section 83B](#LMS391669), **levy**, **levypayer**, and **responsible levy authority** have the same meanings as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 83A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
+<a id="LMS391669"></a>
+
+#### 83B Application of proceeds of sale or lease
+
+(1) [Sections 75B](#LMS391653) and [76](#DLM132739) apply, with the necessary modifications, to the application of the proceeds of every sale or lease of abandoned land to which [section 83A](#LMS391664) applies.
+
+(2) For the purposes of this section, **expenses** includes all expenses incurred by the responsible levy authority in connection with the sale or lease.
+
+(3) If the proceeds of the sale or lease are not sufficient to meet the rates, levy, interest, costs, and expenses, the responsible levy authority may write off the deficiency.
+
+<details><summary>Amendment history</summary>
+
+- Section 83B: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -4784,6 +4939,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
