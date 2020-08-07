@@ -9,9 +9,9 @@ assent: "1990-07-03"
 
 # Serious Fraud Office Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2020-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/51-serious-fraud-office-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/51-serious-fraud-office-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/51/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 March 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 3 July 1990
 
@@ -518,13 +518,25 @@ No person shall be excused from answering any question, supplying any informatio
 
 ## Part 4 Miscellaneous provisions
 
-### Provisions relating to State Sector Act 1988 and other matters
+### Provisions relating to Public Service Act 2020 and other matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM211464"></a>
 
 #### 29 Responsible Minister
 
-For the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the Attorney-General shall be responsible for the Serious Fraud Office.
+For the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), the Attorney-General shall be responsible for the Serious Fraud Office.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM211465"></a>
 
@@ -550,7 +562,7 @@ Judicial notice shall be taken of the signature of the Director and of the fact 
 
 #### 33 Delegation of functions or powers
 
-(1) The provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) relating to the delegation of functions or powers shall apply in all respects to the Serious Fraud Office:
+(1) The provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) relating to the delegation of functions or powers shall apply in all respects to the Serious Fraud Office:
 
 provided that no delegation of—
 
@@ -559,7 +571,14 @@ provided that no delegation of—
 
 shall be valid unless it is to a designated member and is in writing.
 
-(2) For the purposes of the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) relating to the delegation of functions or powers, any person who is seconded to the Serious Fraud Office shall be treated as if that person were an employee of the Serious Fraud Office.
+(2) For the purposes of the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) relating to the delegation of functions or powers, any person who is seconded to the Serious Fraud Office shall be treated as if that person were an employee of the Serious Fraud Office.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 33(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM211469"></a>
 
@@ -987,6 +1006,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 277](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS296231)
 
