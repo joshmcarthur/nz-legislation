@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 12 November 2018
 
@@ -219,7 +219,7 @@ In this Act, unless the context otherwise requires,—
 
 **government organisation** means—
 
-- (a) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+- (a) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; or
 - (b) a Crown entity (as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004)
 
 **ill-treat**, in relation to an animal, has the same meaning as in [section 2(1)](../1999/142-animal-welfare-act-1999.md#DLM49669) of the Animal Welfare Act 1999
@@ -324,6 +324,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 8 **government organisation** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 8 **weapon**: amended, on 12 April 2019, by [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
 
 </details>
@@ -1239,11 +1240,17 @@ Any application for a protection order may seek—
 (3) On receipt of a request to provide such brief written advice, the advice must be provided by—
 
 - (a) the chief executive; or
-- (b) a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in that department as a social worker.
+- (b) a person employed in that department as a social worker.
 
 (4) The Registrar must refer advice received (from the chief executive or a social worker of that kind) to the Judge who is considering the application.
 
 2004 No 90 [s 131A](../2004/90-care-of-children-act-2004.md#DLM6027885)
+
+<details><summary>Amendment history</summary>
+
+- Section 65(3)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS113111"></a>
 
@@ -1255,12 +1262,18 @@ Any application for a protection order may seek—
 
 (3) The Registrar must, if directed by the court to do so, supply to the chief executive a copy of the application.
 
-(4) If the Registrar supplies to the chief executive a copy of the application, the chief executive, or a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) as a social worker,—
+(4) If the Registrar supplies to the chief executive a copy of the application, the chief executive, or a person employed in the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) as a social worker,—
 
 - (a) must report on the application; and
 - (b) may appear on the application personally or by a lawyer.
 
 2004 No 90 [s 132](../2004/90-care-of-children-act-2004.md#DLM317962)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Applications: on behalf of people unable to apply personally
 
@@ -5491,6 +5504,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
