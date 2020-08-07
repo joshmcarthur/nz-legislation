@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2019-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 April 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 14 October 1999
 
@@ -209,7 +209,7 @@ In this Act, unless the context otherwise requires,—
 
 (1) The chief executive may provide court security officers by doing one or both of the following:
 
-- (a) appointing persons as court security officers from time to time under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (a) appointing persons as court security officers from time to time under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) making court security contracts from time to time.
 
 (2) The chief executive has no duty to provide—
@@ -218,13 +218,25 @@ In this Act, unless the context otherwise requires,—
 - (b) any particular number of court security officers; or
 - (c) any court security officers at any particular court.
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM43413"></a>
 
 #### 5 Appointment of court security officers
 
-(1) The chief executive must appoint suitable persons when appointing court security officers under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The chief executive must appoint suitable persons when appointing court security officers under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) An appointed court security officer is an employee of the department.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM43414"></a>
 
@@ -234,7 +246,13 @@ In this Act, unless the context otherwise requires,—
 
 (2) The chief executive acts in the name and on behalf of the Crown when making a court security contract.
 
-(3) A contracted court security officer is not employed in the service of the Crown, for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), just because he or she is a contracted court security officer.
+(3) A contracted court security officer is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), just because he or she is a contracted court security officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM43415"></a>
 
@@ -246,7 +264,7 @@ In this Act, unless the context otherwise requires,—
 - (b) specify the term of the contract; and
 - (c) specify each court to which the contract applies; and
 - (d) require the contractor to employ a sufficient number of suitable persons as contracted court security officers; and
-- (e) require the contractor to comply with [sections 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), 56(2), [58(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and 58(3) of the State Sector Act 1988 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act; and
+- (e) require the contractor to comply with [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74(2)](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 (which relate to personnel and equal employment policies), as if the contractor were the chief executive of a department within the meaning of that Act; and
 - (f) require the contractor to ensure that contracted court security officers, when exercising any of the powers and duties in [sections 12 to 23](#DLM43421) or [26](#DLM43437) or [28](#DLM43440), comply with—
   - (i) this Act and any regulations made under this Act; and
   - (ii) the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), as if the contractor and the contracted court security officers were employees of the department; and
@@ -262,6 +280,12 @@ In this Act, unless the context otherwise requires,—
 - (l) provide for the termination of the contract for breach of contract.
 
 (2) A court security contract may make any other provision that the chief executive and the contractor agree on, as long as the provision is not inconsistent with this Act or any regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(e): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM43416"></a>
 
@@ -986,6 +1010,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Courts Matters Act 2018 (2018 No 50): [Part 1](../2018/50-courts-matters-act-2018.md#DLM7371538)
 
