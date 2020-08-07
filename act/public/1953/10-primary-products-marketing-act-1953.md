@@ -9,9 +9,9 @@ assent: "1953-04-30"
 
 # Primary Products Marketing Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/10-primary-products-marketing-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/10-primary-products-marketing-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 7 August 2020
 
 **Assent:** 30 April 1953
 
@@ -249,13 +249,12 @@ Every Marketing Authority is a body corporate, with perpetual succession and a c
 
 (2) Any person in the service of the Crown may be appointed to be an officer of a Marketing Authority, but no person shall be entitled to hold office concurrently as an officer of a Marketing Authority and as a servant of the Crown except—
 
-- (a) in the case of a person subject to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), with the consent of the State Services Commissioner; and
+- (a) in the case of a person subject to the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), with the consent of the Public Service Commissioner; and
 - (b) in any other case, with the consent of the Minister of the Crown to whose control he is subject.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2)(a): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Section 7(2)(a): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 7(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -391,6 +390,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -404,8 +405,6 @@ Primary Products Marketing Amendment Act 1993 (1993 No 152)
 State Sector Amendment Act (No 2) 1989 (1989 No 136): [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
 
 Land Tax Amendment Act 1989 (1989 No 50): section 10
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Primary Products Marketing Amendment Act 1987 (1987 No 48)
 
