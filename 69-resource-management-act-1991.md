@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 22 July 1991
 
@@ -2119,7 +2119,7 @@ The Minister of Aquaculture has the following functions under this Act:
 
 #### 29 Delegation of functions by Ministers
 
-(1) Any Minister of the Crown may, either generally or particularly, delegate to the chief executive of that Minister's department in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, any of that Minister's functions, powers, or duties under this Act other than the following:
+(1) Any Minister of the Crown may, either generally or particularly, delegate to the chief executive of that Minister's department in accordance with [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, any of that Minister's functions, powers, or duties under this Act other than the following:
 
 - (a) certifying any work or activity under [section 4](#DLM231900):
 - (b) appointing persons to exercise powers or perform functions or duties in place of a local authority under [section 25](#DLM232541):
@@ -2146,9 +2146,9 @@ The Minister of Aquaculture has the following functions under this Act:
 - (p) *\[Repealed\]*
 - (q) this power of delegation.
 
-(2) A chief executive may, in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, subdelegate any function, power, or duty delegated to him or her by a Minister under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act.
+(2) A chief executive may, in accordance with [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, subdelegate any function, power, or duty delegated to him or her by a Minister under [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of that schedule.
 
-(3) Any delegation or subdelegation made under this section may be revoked in accordance with [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, as the case may be.
+(3) Any delegation or subdelegation made under this section may be revoked in accordance with [clause 4](../2020/40-public-service-act-2020.md#LMS175231) or [6](../2020/40-public-service-act-2020.md#LMS175507) of Schedule 6 of the Public Service Act 2020, as the case may be.
 
 (4) The Minister may, in writing, delegate to the Environmental Protection Authority his or her functions, powers, and duties under [section 24(f)](#DLM232535), [Part 6AA](#DLM2418625), and [sections 357B to 357D](#DLM239358) except the following:
 
@@ -2180,6 +2180,7 @@ The Minister of Aquaculture has the following functions under this Act:
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 29(1)(a): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(b): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(c): replaced, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -2200,6 +2201,8 @@ The Minister of Aquaculture has the following functions under this Act:
 - Section 29(1)(o): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(1)(p): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 29(1)(q): inserted, on 1 October 2009, by [section 27(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 29(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 29(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 29(4): inserted, on 1 October 2009, by [section 27(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218510) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 29(4): amended, on 1 July 2011, by [section 5](../2011/19-resource-management-amendment-act-2011.md#DLM3719712) of the Resource Management Amendment Act 2011 (2011 No 19).
 - Section 29(4A): inserted, on 4 September 2013, by [section 5(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463504) of the Resource Management Amendment Act 2013 (2013 No 63).
@@ -5560,6 +5563,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
   - (iia) relevant entry on the New Zealand Heritage List/Rārangi Kōrero required by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
   - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing); and
   - (iv) *\[Repealed\]*
+  - (v) relevant project area and project objectives (as those terms are defined in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020), if [section 98](../2020/42-urban-development-act-2020.md#LMS291156) of that Act applies,—
 
   to the extent that their content has a bearing on resource management issues of the region; and
 
@@ -5587,6 +5591,7 @@ whether or not a coastal occupation charging regime applying to persons who occu
 - Section 66(2)(c)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 66(2)(c)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
 - Section 66(2)(c)(iv): repealed, on 1 August 2003, by [section 27(1)](../2003/23-resource-management-amendment-act-2003.md#DLM195979) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 66(2)(c)(v): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 66(2)(d): amended, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 66(2)(e): inserted, on 28 June 2013, by [section 176(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956370) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 66(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
@@ -5914,7 +5919,8 @@ The purpose of the preparation, implementation, and administration of district p
   - (i) management plans and strategies prepared under other Acts; and
   - (ii) *\[Repealed\]*
   - (iia) relevant entry on the New Zealand Heritage List/Rārangi Kōrero required by the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402); and
-  - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing),—
+  - (iii) regulations relating to ensuring sustainability, or the conservation, management, or sustainability of fisheries resources (including regulations or bylaws relating to taiapure, mahinga mataitai, or other non-commercial Maori customary fishing); and
+  - (iv) relevant project area and project objectives (as those terms are defined in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of the Urban Development Act 2020), if [section 98](../2020/42-urban-development-act-2020.md#LMS291156) of that Act applies,—
 
   to the extent that their content has a bearing on resource management issues of the district; and
 
@@ -5934,6 +5940,7 @@ The purpose of the preparation, implementation, and administration of district p
 - Section 74(2)(b)(iia): inserted, on 1 July 1993, by [section 118(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (1993 No 38).
 - Section 74(2)(b)(iia): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Section 74(2)(b)(iii): replaced, on 1 October 1996, by [section 316(1)](../1996/88-fisheries-act-1996.md#DLM399975) of the Fisheries Act 1996 (1996 No 88).
+- Section 74(2)(b)(iv): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 74(2A): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 74(3): inserted, on 17 December 1997, by [section 15(2)](../1997/104-resource-management-amendment-act-1997.md#DLM421717) of the Resource Management Amendment Act 1997 (1997 No 104).
 - Section 74(3): amended, on 1 October 2009, by [section 58](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218584) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -7000,7 +7007,7 @@ This Part applies subject to [Part 6A](#DLM235427).
 
 <details><summary>Amendment history</summary>
 
-- Section 87AAC: inserted, on 18 October 2017, by [section 134](#DLM235262) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 87AAC: inserted, on 18 October 2017, by [section 134](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669398) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 87AAC(1): replaced, on 1 July 2020, by [section 24](../2020/30-resource-management-amendment-act-2020.md#LMS259120) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
@@ -7025,7 +7032,7 @@ This Part applies subject to [Part 6A](#DLM235427).
 
 <details><summary>Amendment history</summary>
 
-- Section 87AAD: inserted, on 18 October 2017, by [section 134](#DLM235262) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 87AAD: inserted, on 18 October 2017, by [section 134](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669398) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7497,9 +7504,12 @@ The consent authority that would have determined the application had the Environ
 | [Section 115(3)](#DLM234861) (which relates to the time limit for notification of the decision on a non-notified application for which no hearing is held) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
 | [Section 115(4)](#DLM234861) (which relates to the time limit for notification of the decision on a notified application for which no hearing is held) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88D(2), (4), or (6)](#DLM2416138)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
 
+(4) *See also* [section 103(4) and (5)](../2020/42-urban-development-act-2020.md#LMS291162) of the Urban Development Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 88B: replaced, on 3 March 2015, by [section 93](../2013/63-resource-management-amendment-act-2013.md#DLM5463720) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88B(4): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -7696,6 +7706,18 @@ The consent authority that would have determined the application had the Environ
 - Section 88F: inserted, on 1 October 2011, by [section 22](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959745) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88F heading: replaced, on 3 March 2015, by [section 97(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88F(2): amended, on 3 March 2015, by [section 97(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="LMS399205"></a>
+
+#### 88I Excluded time periods under Urban Development Act 2020
+
+The period described in [section 103(4)](../2020/42-urban-development-act-2020.md#LMS291162) of the Urban Development Act 2020 is excluded from any time limits under this Act relating to a consent application received by a local authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 88I: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -8674,6 +8696,8 @@ and any consent shall be issued by the relevant consent authority accordingly.
   - (v) [section 55(2)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213366) of the Marine and Coastal Area (Takutai Moana) Act 2011:
 - (d) grant a resource consent if the application should have been notified and was not.
 
+(3A) *See also* [section 103(3)](../2020/42-urban-development-act-2020.md#LMS291162) of the Urban Development Act 2020 (which relates to resource consents in project areas in transitional periods for specified development projects (as those terms are defined in [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of that Act)).
+
 (4) A consent authority considering an application must ignore subsection (3)(a)(ii) if the person withdraws the approval in a written notice received by the consent authority before the date of the hearing, if there is one, or, if there is not, before the application is determined.
 
 (5) A consent authority may grant a resource consent on the basis that the activity is a controlled activity, a restricted discretionary activity, a discretionary activity, or a non-complying activity, regardless of what type of activity the application was expressed to be for.
@@ -8702,6 +8726,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 - Section 104(3)(c)(iv): replaced, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(c)(v): inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 104(3)(d): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 104(3A): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 104(4): replaced, on 1 October 2009, by [section 83(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(6): inserted, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 104(7): inserted, on 1 October 2009, by [section 83(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218654) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -14532,11 +14557,13 @@ The regional council must make and publicly notify its decision on the concurren
 
 <a id="DLM236206"></a>
 
-#### 166 Meaning of designation, network utility operator, and requiring authority
+#### 166 Definitions
 
 In this Act—
 
 **designation** means a provision made in a district plan to give effect to a requirement made by a requiring authority under [section 168](#DLM236221) or [section 168A](#DLM236227) or [clause 4](#DLM241208) of Schedule 1
+
+**eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
 
 **network utility operator** means a person who—
 
@@ -14550,22 +14577,46 @@ In this Act—
 - (f) constructs, operates, or proposes to construct or operate, a road or railway line; or
 - (g) is an airport authority as defined by the [Airport Authorities Act 1966](../1966/51-airport-authorities-act-1966.md#DLM379823) for the purposes of operating an airport as defined by that Act; or
 - (h) is a provider of any approach control service within the meaning of the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
+- (ha) is a responsible SPV that is constructing or proposing to construct eligible infrastructure; or
 - (i) undertakes or proposes to undertake a project or work prescribed as a network utility operation for the purposes of this definition by regulations made under this Act,—
 
 and the words **network utility operation** have a corresponding meaning
+
+**public work** includes work that relates to the construction of eligible infrastructure
 
 **requiring authority** means—
 
 - (a) a Minister of the Crown; or
 - (b) a local authority; or
-- (c) a network utility operator approved as a requiring authority under [section 167](#DLM236219).
+- (c) a network utility operator approved as a requiring authority under [section 167](#DLM236219)
+
+**responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
+
+**responsible SPV** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
+
+**SPV** means a responsible SPV that is identified by a levy order made under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) as having responsibility for the construction of eligible infrastructure.
+
+(2) In this Part, work **relates to the construction of eligible infrastructure** if the work—
+
+- (a) involves such construction for which an SPV has financial responsibility; or
+- (b) is work—
+  - (i) that is required to facilitate the future construction of eligible infrastructure; and
+  - (ii) for which the local authority or the territorial authority giving notice of its requirement for a designation (under [section 168](#DLM236221) or [168A](#DLM236227)) has financial responsibility.
 
 <details><summary>Amendment history</summary>
 
-- Section 166 **designation**: amended, on 7 July 1993, by [section 83(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 166 **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 166 **network utility operator** paragraph (b): replaced, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
-- Section 166 **network utility operator** paragraph (c): replaced, on 7 July 1993, by [section 83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 166 heading: replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **designation**: amended, on 7 July 1993, by [section 83(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 166(1) **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **network utility operator** paragraph (a): amended, on 1 October 2008, by [section 17](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382846) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
+- Section 166(1) **network utility operator** paragraph (b): replaced, on 20 December 2001, by [section 158](../2001/103-telecommunications-act-2001.md#DLM127740) of the Telecommunications Act 2001 (2001 No 103).
+- Section 166(1) **network utility operator** paragraph (c): replaced, on 7 July 1993, by [section 83(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303505) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 166(1) **network utility operator** paragraph (ha): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **public work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **responsible SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(1) **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 166(2): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -14589,6 +14640,8 @@ on such terms and conditions (including provision of a bond) as are specified in
 - (a) the approval of the applicant as a requiring authority is appropriate for the purposes of carrying on the project, work, or network utility operation; and
 - (b) the applicant is likely to satisfactorily carry out all the responsibilities (including financial responsibilities) of a requiring authority under this Act and will give proper regard to the interests of those affected and to the interests of the environment.
 
+(4A) If the applicant is a network utility operator described in paragraph (ha) of the definition of that term in [section 166(1)](#DLM236206), the applicant need not have financial responsibility for the construction work for the purpose of the Minister being satisfied of the matters in subsection (4)(b).
+
 (5) Where the Minister is satisfied that—
 
 - (a) a requiring authority is unlikely to undertake or complete a project, work, or network utility operation for which approval as a requiring authority was given; or
@@ -14602,6 +14655,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 <details><summary>Amendment history</summary>
 
 - Section 167: replaced, on 7 July 1993, by [section 84](../1993/65-resource-management-amendment-act-1993.md#DLM303506) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 167(4A): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -14619,6 +14673,8 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - (a) for a project or work; or
 - (b) in respect of any land, water, subsoil, or airspace where a restriction is reasonably necessary for the safe or efficient functioning or operation of such a project or work.
 
+(3) In addition, a local authority may at any time give notice in the prescribed form to a territorial authority of its requirement for a designation for a work that relates to the construction of eligible infrastructure for which the local authority is a responsible infrastructure authority.
+
 (3) *\[Repealed\]*
 
 (4) A requiring authority may at any time withdraw a requirement by giving notice in writing to the territorial authority affected.
@@ -14634,6 +14690,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 - Section 168(2): amended, on 1 August 2003, by [section 60(2)](../2003/23-resource-management-amendment-act-2003.md#DLM196346) of the Resource Management Amendment Act 2003 (2003 No 23).
 - Section 168(2): amended, on 7 July 1993, by [section 85(a)](../1993/65-resource-management-amendment-act-1993.md#DLM303507) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 168(2)(a): replaced, on 7 July 1993, by [section 85(b)](../1993/65-resource-management-amendment-act-1993.md#DLM303507) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Section 168(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 168(3): repealed, on 1 August 2003, by [section 60(3)](../2003/23-resource-management-amendment-act-2003.md#DLM196346) of the Resource Management Amendment Act 2003 (2003 No 23).
 
 </details>
@@ -14645,6 +14702,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 (1) This section applies if a territorial authority decides to issue a notice of requirement for a designation—
 
 - (a) for a public work within its district and for which it has financial responsibility; or
+- (ab) for work within its district that relates to the construction of eligible infrastructure for which the territorial authority is a responsible infrastructure authority; or
 - (b) in respect of any land, water, subsoil, or airspace where a restriction is necessary for the safe or efficient functioning or operation of a public work.
 
 (1A) The territorial authority must decide whether to notify the notice of requirement under—
@@ -14713,6 +14771,7 @@ the Minister shall, by notice in the *Gazette*, revoke the relevant approval giv
 
 - Section 168A: inserted, on 7 July 1993, by [section 86](../1993/65-resource-management-amendment-act-1993.md#DLM303508) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 168A(1): replaced, on 1 October 2009, by [section 102](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218725) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 168A(1)(ab): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 168A(1A): replaced, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(1AA): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 168A(1AB): inserted, on 18 October 2017, by [section 157(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132714) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -15128,6 +15187,32 @@ and may confirm or reverse the decision appealed against or modify the decision 
 
 </details>
 
+<a id="LMS399252"></a>
+
+#### 180A When financial responsibility is transferred to responsible SPV
+
+(1) This section applies if—
+
+- (a) a local authority or territorial authority holds a designation for work that relates to the construction of eligible infrastructure within the meaning of paragraph (b) of the definition of relates to the construction of eligible infrastructure in [section 166(2)](#DLM236206); and
+- (b) a responsible SPV has taken over, or proposes to take over, the construction; and
+- (c) a designation continues to be required for the construction; and
+- (d) the responsible SPV is not a requiring authority; and
+- (e) the authority is the responsible infrastructure authority in relation to the construction.
+
+(2) The designation continues to apply to the construction work.
+
+(3) The responsible infrastructure authority may, by written notice, delegate to the responsible SPV those functions, duties, and powers in relation to the designation that relate to the construction of eligible infrastructure.
+
+(4) The responsible SPV must perform those delegated functions and duties and exercise those delegated powers in accordance with any conditions attached to the designation.
+
+(5) A delegation does not affect the performance or exercise of any function, duty, or power by the responsible infrastructure authority.
+
+<details><summary>Amendment history</summary>
+
+- Section 180A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
 <a id="DLM236282"></a>
 
 #### 181 Alteration of designation
@@ -15301,11 +15386,17 @@ and [sections 168 to 179](#DLM236221) and [198AA to 198AD](#DLM6398659) shall no
 
 (7) [Sections 40](../1981/35-public-works-act-1981.md#DLM46055) and [41](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981 shall apply to land acquired or taken in accordance with this section as if the network utility operator concerned were the Crown.
 
+(7A) This section does not apply if—
+
+- (a) the network utility operator is a responsible SPV; and
+- (b) the land is protected Māori land.
+
 (8) For the purposes of this section, an interest in land, including a leasehold interest, may be acquired or taken as if references to land were references to an interest in land.
 
 <details><summary>Amendment history</summary>
 
 - Section 186(1): replaced, on 1 August 2003, by [section 67](../2003/23-resource-management-amendment-act-2003.md#DLM196356) of the Resource Management Amendment Act 2003 (2003 No 23).
+- Section 186(7A): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -18774,12 +18865,12 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 
 (2) The Registrar, a Deputy Registrar, and every other person assisting the court shall—
 
-- (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (a) be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (b) be officers of the court.
 
 (2A) A Deputy Registrar has all the powers, functions, duties, and immunity of the Registrar subject to the control of the Registrar.
 
-(3) An officer of the court may also hold another office or employment in the Public Service.
+(3) An officer of the court may also hold another office or employment in the public service.
 
 <details><summary>Amendment history</summary>
 
@@ -18787,8 +18878,10 @@ An Environment Judge, alternate Environment Judge, Environment Commissioner, or 
 - Section 260(1)(aa): inserted, on 10 August 2005, by [section 96(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360184) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 260(2): amended, on 10 August 2005, by [section 96(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360184) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 260(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 260(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 260(2)(b): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 260(2A): inserted, on 10 August 2005, by [section 96(3)](../2005/87-resource-management-amendment-act-2005.md#DLM360184) of the Resource Management Amendment Act 2005 (2005 No 87).
+- Section 260(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 260(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -22191,7 +22284,7 @@ The EPA may perform any of the following enforcement functions if satisfied that
 
 (1A) Nothing in subsection (1) overrides the provisions of the [Electronic Courts and Tribunals Act 2016](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943505).
 
-(2) Where a notice or other document is to be served on a Minister of the Crown for the purposes of this Act, service on the chief executive of the appropriate department of the Public Service in accordance with subsection (1) shall be deemed to be service on the Minister.
+(2) Where a notice or other document is to be served on a Minister of the Crown for the purposes of this Act, service on the chief executive of the appropriate department of the public service in accordance with subsection (1) shall be deemed to be service on the Minister.
 
 (3) Where a notice or other document is to be served on a body (whether incorporated or not) for the purposes of this Act, service on an officer of the body, or on the registered office of the body, in accordance with subsection (1) shall be deemed to be service on the body.
 
@@ -22210,6 +22303,7 @@ The EPA may perform any of the following enforcement functions if satisfied that
 - Section 352(1): replaced, on 18 October 2017, by [section 165(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 352(1AA): inserted, on 18 October 2017, by [section 165(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 352(1A): inserted, on 1 March 2017, by [section 36(2)](../2016/52-electronic-courts-and-tribunals-act-2016.md#DLM6943563) of the Electronic Courts and Tribunals Act 2016 (2016 No 52).
+- Section 352(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 352(4A): inserted, on 1 October 2009, by [section 141(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218786) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 352(4A)(b): amended, on 18 October 2017, by [section 165(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 352(5): amended, on 18 October 2017, by [section 165(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669458) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -26184,6 +26278,8 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (3) Every approval under this clause shall be effected by affixing the seal of the local authority to the proposed policy statement or plan.
 
+(4) *See also* [section 99](../2020/42-urban-development-act-2020.md#LMS291157) of the Urban Development Act 2020 (which requires notice of plan changes, at least 20 working days before approval, to Kāinga Ora–Homes and Communities, in certain circumstances).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 17(1): amended, on 7 July 1993, by [section 216(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303749) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -26192,6 +26288,7 @@ Where submissions are made but no person indicates they wish to be heard, or the
 - Schedule 1 clause 17(2): amended, on 10 August 2005, by [section 129(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360635) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Schedule 1 clause 17(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Schedule 1 clause 17(3): replaced, on 7 July 1993, by [section 216(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303749) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 17(4): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -26207,12 +26304,15 @@ Where submissions are made but no person indicates they wish to be heard, or the
 
 (4) A regional council may adopt part of a proposed regional coastal plan if all submissions or inquiries relating to that part have been disposed of.
 
+(5) *See also* [section 99](../2020/42-urban-development-act-2020.md#LMS291157) of the Urban Development Act 2020 (which requires notice of plan changes, at least 20 working days before adopting them, to Kāinga Ora–Homes and Communities, in certain circumstances).
+
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 18(1): amended, on 7 July 1993, by [section 217(1)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 18(2): replaced, on 7 July 1993, by [section 217(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 18(3): amended, on 7 July 1993, by [section 217(3)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Schedule 1 clause 18(4): inserted, on 7 July 1993, by [section 217(4)](../1993/65-resource-management-amendment-act-1993.md#DLM303750) of the Resource Management Amendment Act 1993 (1993 No 65).
+- Schedule 1 clause 18(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -27996,11 +28096,14 @@ An application to a Minister for a direction under [section 80C](#DLM7236574) to
 
 (2) However, the territorial authority must consult the relevant requiring authority or heritage protection authority on the recommendations before it submits to the Minister information required by subclause (1)(a) that relates to a requirement, designation, or heritage order.
 
+(2A) *See also* [section 99](../2020/42-urban-development-act-2020.md#LMS291157) of the Urban Development Act 2020 (which requires notice of plan changes, at least 20 working days before submitting, to Kāinga Ora–Homes and Communities, in certain circumstances).
+
 (3) The local authority may provide any further information in addition to the requirements of subclause (1).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 83: inserted, on 19 April 2017, by [section 119](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669350) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Schedule 1 clause 83(2A): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -30931,6 +31034,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Resource Management Amendment Act 2020 (2020 No 30): [Part 1](../2020/30-resource-management-amendment-act-2020.md#LMS259272)
 
