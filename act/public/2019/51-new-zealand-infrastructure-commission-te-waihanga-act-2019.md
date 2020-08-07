@@ -9,11 +9,19 @@ assent: "2019-09-25"
 
 # New Zealand Infrastructure Commission/Te Waihanga Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2019-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 25 September 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -289,10 +297,10 @@ The Commission must publish every report that is provided to the Minister under 
 
 (6) A request may be made to 1 or more of the following entities:
 
-- (a) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, other than—
+- (a) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, other than—
   - (i) the Government Communications Security Bureau; and
   - (ii) the New Zealand Security Intelligence Service:
-- (b) a departmental agency named in [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a departmental agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) a statutory entity named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (d) the New Zealand Defence Force:
 - (e) a local authority, as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
@@ -306,6 +314,13 @@ The Commission must publish every report that is provided to the Minister under 
 - (c) information that a revenue officer must keep confidential under [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994.
 
 1989 No 44 [s 19](../1989/44-public-finance-act-1989.md#DLM161631)
+
+<details><summary>Amendment history</summary>
+
+- Section 23(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 23(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS170142"></a>
 
@@ -387,9 +402,15 @@ Amend the enactments specified in [Schedule 2](#LMS155626) as set out in that sc
 
 (2) An employee who is identified under subclause (1) must be offered an alternative position by the Commission.
 
-(3) In this clause, **alternative position** means a position with the Commission that satisfies the requirements set out in [section 61A(1)(b)(i) to (v)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(3) In this clause, **alternative position** means a position with the Commission that satisfies the requirements set out in [section 88(1)(b)](../2020/40-public-service-act-2020.md#LMS356922) of the Public Service Act 2020.
 
 2012 No 94 [s 17](../2012/94-callaghan-innovation-act-2012.md#DLM4732758)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS167673"></a>
 
@@ -461,20 +482,20 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in it
 
 > New Zealand Infrastructure Commission/Te Waihanga
 
-**Legislative history**
+**Reprints notes**
 
-2019-04-08 Introduction (Bill 130–1)
+### 1 General
 
-2019-04-11 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the New Zealand Infrastructure Commission/Te Waihanga Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-08-23 Reported from Finance and Expenditure Committee (Bill 130–2)
+### 2 Legal status
 
-2019-09-10 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-09-18 Committee of the whole House
+### 3 Editorial and format changes
 
-2019-09-24 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-09-25 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Treasury.
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
