@@ -9,11 +9,21 @@ assent: "1989-09-25"
 
 # State Sector Amendment Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/67-state-sector-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/67-state-sector-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/67/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/67-state-sector-amendment-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/67-state-sector-amendment-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/67-state-sector-amendment-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/67/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 25 September 1989
 
-This Act is administered in the Office of the State Services Commission.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Amendment Act 1989: repealed, on 7 August 2020, pursuant to [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 An Act to amend the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
@@ -41,8 +51,8 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subsection (1) was repealed, as from 19 December 1989, by section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
-- Subsection (2) was repealed, as from 19 December 1989, by section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Subsection (1) was repealed, as from 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Subsection (2) was repealed, as from 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Subsection (3) was repealed, as from 15 May 1991, by section 2(2)(a) State Sector Amendment Act 1991 (1991 No 31).
 - Subsection (4) was repealed, as from 15 May 1991, by section 2(2)(a) State Sector Amendment Act 1991 (1991 No 31).
 
@@ -58,7 +68,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
-- Section 4 was repealed, as from 19 December 1989, by section [32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 4 was repealed, as from 19 December 1989, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) State Sector Amendment Act (No 2) 1989 (1989 No 136).
 
 </details>
 
@@ -98,7 +108,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 <details><summary>Amendment history</summary>
 
-- Subsection (3) was repealed, as from 1 January 1992, by section [35(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136).
+- Subsection (3) was repealed, as from 1 January 1992, by [section 35(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) Education Amendment Act (No 4) 1991 (1991 No 136).
 
 </details>
 
@@ -114,7 +124,7 @@ BE IT ENACTED by the Parliament of New Zealand as follows:
 
 (2) Nothing in sections [77G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [77J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the principal Act (as enacted by section [3](#DLM169957) of this Act) shall apply to an appointment made under this section.
 
-(3) Until such time as the conditions of employment have been agreed upon, under subsection [(1)](#DLM169967) of this section, between the person appointed and the employer, the person appointed shall continue to be employed on conditions of employment identical to those conditions of employment that applied in relation to that person immediately before the 1st day of October 1989 except to the extent that any such conditions of employment are specifically repealed or revoked by this Act or are inconsistent with any of the provisions of this Act in which case the provisions of this Act shall prevail.
+(3) Until such time as the conditions of employment have been agreed upon, under subsection (1) of this section, between the person appointed and the employer, the person appointed shall continue to be employed on conditions of employment identical to those conditions of employment that applied in relation to that person immediately before the 1st day of October 1989 except to the extent that any such conditions of employment are specifically repealed or revoked by this Act or are inconsistent with any of the provisions of this Act in which case the provisions of this Act shall prevail.
 
 <a id="DLM169968"></a>
 
@@ -136,7 +146,7 @@ Every award and every agreement relating to the terms and conditions of employme
 
 (2) The terms and conditions of employment of every person who commences employment in the Education service on or after the 1st day of October 1989 shall, until varied, be identical with the terms and conditions of employment of persons who were employed in the Education service immediately before the 1st day of October 1989.
 
-(3) Notwithstanding anything in subsection [(1)](#DLM169970) or subsection [(2)](#DLM169970) of this section, the provisions of any repealed Act, or of any regulation that has been revoked by this Act, shall continue to apply for the purposes of this Act only to the extent that they are expressly referred to and expressly applied by this Act or any other Act.
+(3) Notwithstanding anything in subsection (1) or subsection (2) of this section, the provisions of any repealed Act, or of any regulation that has been revoked by this Act, shall continue to apply for the purposes of this Act only to the extent that they are expressly referred to and expressly applied by this Act or any other Act.
 
 <a id="DLM169971"></a>
 
@@ -144,7 +154,7 @@ Every award and every agreement relating to the terms and conditions of employme
 
 (1) Notwithstanding anything in this Act, if, immediately before the commencement of this Act, any person has an appeal pending under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) or any regulations made under that Act against an appointment to a position as a teacher, or against any disciplinary action in respect of that person, or if there is a right to such an appeal, the provisions of the Act or of the regulations, so far as those provisions are applicable, shall continue to apply to that appeal as if the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) had not been repealed and the regulations had not been revoked.
 
-(2) The decision on any appeal to which subsection [(1)](#DLM169971) of this section applies shall be binding on both the employee and the employer and shall be implemented as far as practicable in the same manner as if the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the regulations made under it were still in force.
+(2) The decision on any appeal to which subsection (1) of this section applies shall be binding on both the employee and the employer and shall be implemented as far as practicable in the same manner as if the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the regulations made under it were still in force.
 
 <a id="DLM169972"></a>
 
@@ -152,7 +162,7 @@ Every award and every agreement relating to the terms and conditions of employme
 
 (1) Any disciplinary proceedings commenced under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) against any employee shall continue to be dealt with under that Act as if the disciplinary provisions of that Act had not been repealed.
 
-(2) The decision in any proceedings to which subsection [(1)](#DLM169972) of this section applies shall be binding on both the employee and the employer and shall be implemented as far as practicable in the same manner as if the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the regulations made under it were still in force.
+(2) The decision in any proceedings to which subsection (1) of this section applies shall be binding on both the employee and the employer and shall be implemented as far as practicable in the same manner as if the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and the regulations made under it were still in force.
 
 <a id="DLM169973"></a>
 
@@ -172,7 +182,7 @@ Every award and every agreement relating to the terms and conditions of employme
 
 <a id="DLM169975"></a>
 
-#### 16 Application of [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)
+#### 16 Application of Wages Protection Act 1983
 
 For the avoidance of doubt, employment in the Education service is hereby declared to be employment by the Crown for the purposes of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807).
 
@@ -182,7 +192,7 @@ For the avoidance of doubt, employment in the Education service is hereby declar
 
 Section [8(1)](#DLM169964)
 
-- 1964, No 135—The [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md): Sections [61(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [70(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [137 to 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [150 to 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [165AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [167 to 173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [203(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) and [(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md). (Reprinted 1975, Vol 3, p 1699.)
+- 1964, No 135—The [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md): Sections [61(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [70(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [137 to 147](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [150 to 155](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [165AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [167 to 173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md), [203(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md). (Reprinted 1975, Vol 3, p 1699.)
 - 1968, No 11—The Education Amendment Act 1968: Section 17. (Reprinted 1975, Vol 3, p 1881.)
 - 1975, No 129—The [Private Schools Conditional Integration Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md): Section [61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/129-private-schools-conditional-integration-act-1975.md).
 - 1975, No 130—The Education Amendment Act (No 2) 1975: (Reprinted 1975, Vol 3, p 1896.)
@@ -233,3 +243,17 @@ Section [8(2)](#DLM169964)
 | The Education (Assessment, Classification, and Appointment) Regulations 1976, Amendment No 19 | 1987/398 |
 | The Education (Assessment, Classification, and Appointment) Regulations 1976, Amendment No 20 | 1988/212 |
 | The Education (Assessment, Classification, and Appointment) Regulations 1976, Amendment No 21 | 1988/240 |
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the State Sector Amendment Act 1989 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 132(1)](../2020/40-public-service-act-2020.md#LMS176958)
