@@ -2,16 +2,16 @@
 title: "Crown Proceedings Act 1950"
 work: "act/public/1950/54"
 number: "1950 No 54"
-assent: "1950-11-22"
+assent: "1950-11-23"
 ---
 
 <a id="DLM261466"></a>
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 23 November 1950
 
@@ -163,11 +163,11 @@ provided that no proceedings shall lie against the Crown by virtue of paragraph 
 
 (4) Except as provided in subsection (4A) or (4B), any enactment which negatives or limits the amount of the liability of any government department or officer of the Crown in respect of any tort committed by that department or officer shall, in the case of proceedings against the Crown under this section in respect of a tort committed by that department or officer, apply in relation to the Crown as it would have applied in relation to that department or officer if the proceedings against the Crown had been proceedings against that department or officer.
 
-(4A) Despite certain Crown servants being immune from liability under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988,—
+(4A) Despite certain Crown servants being immune from liability under [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020,—
 
 - (a) a court may find the Crown itself liable in tort in respect of the actions or omissions of those servants; and
-- (ab) in relation to delegates performing functions or exercising powers of the chief executive under the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), a court may find the Crown liable in tort for the actions or omissions of those delegates; and
-- (b) for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+- (ab) in relation to delegates performing functions or exercising powers of the chief executive under the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), a court may find the Crown liable in tort for the actions or omissions of those delegates; and
+- (b) for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020.
 
 (4B) Despite specified persons being immune from liability under [section 351](../2014/32-food-act-2014.md#DLM2996493) of the Food Act 2014,—
 
@@ -185,7 +185,9 @@ provided that no proceedings shall lie against the Crown by virtue of paragraph 
 - Section 6(4): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 6(4): amended, on 18 July 2013, by [section 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 6(4A): inserted, on 18 July 2013, by [section 62(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(4A)(ab): inserted, on 1 April 2017, by [section 11](../2016/98-children-young-persons-and-their-families-advocacy-workforce-and-age-settings.md#DLM6856733) of the Children, Young Persons, and Their Families (Advocacy, Workforce, and Age Settings) Amendment Act 2016 (2016 No 98).
+- Section 6(4A)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6(4B): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
@@ -974,6 +976,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
