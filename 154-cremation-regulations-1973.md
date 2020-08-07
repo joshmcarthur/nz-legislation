@@ -10,9 +10,9 @@ gazetted: "1973-06-21"
 
 # Cremation Regulations 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2018-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1973/154/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 March 2018
+**Version as at:** 7 August 2020
 
 Denis Blundell, Governor-General
 
@@ -116,7 +116,7 @@ In these regulations, unless the context otherwise requires—
 
 (3) In relation to cremation elsewhere than in an approved crematorium, a Medical Officer of Health shall in respect of the cremation have all the powers, duties, and discretions conferred on a Medical Referee by [regulation 7](#DLM39806) so far as the same are applicable.
 
-(4) In the case of a body that has been buried for not less than 1 year, the Minister, or any person to whom the powers conferred on the Minister by [section 51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act have been delegated under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, may, in any licence authorising the disinterment of the body, authorise the cremation of the body without the permission of the Medical Referee or the Medical Officer of Health and may impose such conditions as he sees fit with respect to that cremation, and, in any such case, the provisions of these regulations shall be read subject to any such authority or conditions.
+(4) In the case of a body that has been buried for not less than 1 year, the Minister, or any person to whom the powers conferred on the Minister by [section 51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act have been delegated under [clause 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, may, in any licence authorising the disinterment of the body, authorise the cremation of the body without the permission of the Medical Referee or the Medical Officer of Health and may impose such conditions as he sees fit with respect to that cremation, and, in any such case, the provisions of these regulations shall be read subject to any such authority or conditions.
 
 (5) Except as provided in subclause (4), nothing in these regulations shall affect or derogate from the provisions of [section 51](../../../act/public/1964/75-burial-and-cremation-act-1964.md#DLM355861) of the Act.
 
@@ -124,7 +124,7 @@ In these regulations, unless the context otherwise requires—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(4): amended, on 20 November 2008, by [regulation 5(1)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689119) of the Cremation Amendment Regulations 2008 (SR 2008/410).
+- Regulation 4(4): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Regulation 4(6): amended, on 25 January 2009, by [regulation 5(3)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689119) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 - Regulation 4(6): amended, on 20 November 2008, by [regulation 5(2)](../2008/410-cremation-amendment-regulations-2008.md#DLM1689119) of the Cremation Amendment Regulations 2008 (SR 2008/410).
 
@@ -727,6 +727,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Cremation Amendment Regulations 2018](../2018/47-cremation-amendment-regulations-2018.md#LMS14401) (LI 2018/47)
 
