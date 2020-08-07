@@ -10,9 +10,9 @@ gazetted: "1996-12-05"
 
 # Oranga Tamariki (Residential Care) Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/354/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Former title:** Children, Young Persons, and Their Families (Residential Care) Regulations 1996
 
@@ -122,7 +122,7 @@ In these regulations, unless the context otherwise requires,—
 
 **security management plan** means a plan relating to security of a residence prepared in accordance with [regulation 32](#DLM226439)
 
-**social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the responsible department as a social worker.
+**social worker** means a person employed  by the responsible department as a social worker.
 
 <details><summary>Amendment history</summary>
 
@@ -139,6 +139,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 2 **responsible department**: inserted, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **scanner search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **school age**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2 **social worker**: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Regulation 2 **social worker**: amended, on 1 October 1999, pursuant to [section 11(6)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Regulation 2 **strip search**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
 - Regulation 2 **unauthorised item**: revoked, on 18 July 2002, by [regulation 3](../2002/171-children-young-persons-and-their-families-residential-care-amendment.md#DLM131705) of the Children, Young Persons, and Their Families (Residential Care) Amendment Regulations 2002 (SR 2002/171).
@@ -824,9 +825,15 @@ It shall be the duty of the chief executive to provide—
 - (a) shall hold office at the Minister's pleasure; and
 - (b) may be paid, out of the department's Bank Account from money appropriated by Parliament for the purpose, remuneration by way of fees, salary, or allowances, and travelling allowances and expenses, in accordance with the [Fees and Travelling Allowances Act 1951](../../../act/public/1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and that Act shall apply accordingly.
 
-(2) No person who is appointed to be a member of a grievance panel shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
+(2) No person who is appointed to be a member of a grievance panel shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
 
 (3) The powers of a grievance panel are not affected by any vacancy in its membership.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM226436"></a>
 
@@ -1597,6 +1604,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
