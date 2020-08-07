@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2019-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 August 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 10 October 1975
 
@@ -544,7 +544,7 @@ A temporary class drug order is a disallowable instrument but not a legislative 
   - (iii) drug and alcohol treatment:
   - (iv) psychology:
   - (v) community medicine; and
-- (b) up to 3 people employed in the Public Service (as defined in [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) who between them have appropriate expertise in—
+- (b) up to 3 people employed in the public service (as defined in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020) who between them have appropriate expertise in—
   - (i) public health:
   - (ii) the appropriateness and safety of pharmaceuticals and their availability to the public:
   - (iii) border control; and
@@ -561,6 +561,7 @@ A temporary class drug order is a disallowable instrument but not a legislative 
 - Section 5AA: inserted, on 15 November 2000, by [section 5](../2000/47-misuse-of-drugs-amendment-act-2000.md#DLM73869) of the Misuse of Drugs Amendment Act 2000 (2000 No 47).
 - Section 5AA(2)(b)(ii): replaced, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 5AA(2)(b)(iii): inserted, on 22 June 2005, by [section 7(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 5AA(3)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5AA(3)(c): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5AA(3)(ca): inserted, on 22 June 2005, by [section 7(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356234) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
@@ -4489,6 +4490,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Misuse of Drugs Amendment Act 2019](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167546) (2019 No 42)
 
