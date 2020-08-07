@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 21 December 2004
 
@@ -60,11 +60,17 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 - (a) this Act applies generally to Crown entities:
 - (b) a statutory entity is established by or under the entity's Act, and the entity's Act may supplement, or expressly modify or negate, the provisions of this Act for that entity and its Crown entity subsidiaries:
 - (c) a Crown entity company is incorporated under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) and may also have an entity's Act, and the entity's Act (if any) may supplement, or expressly modify or negate, the provisions of this Act for that company and its Crown entity subsidiaries:
-- (d) other Acts (for example, some provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)) also apply.
+- (d) other Acts (for example, some provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)) also apply.
 
 (2) This Act applies to a Crown entity, and prevails over the entity's Act, except to the extent that the entity's Act expressly provides otherwise.
 
 (3) Subsection (2) is subject to [sections 5](#DLM329639) and [6](#DLM329640).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM329639"></a>
 
@@ -621,7 +627,7 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 
 (2) This section does not limit another Minister's relationship with the statutory entity under any other authority.
 
-(3) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the responsible Minister may not delegate any power under this Act except as provided in subsection (4).
+(3) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the responsible Minister may not delegate any power under this Act except as provided in subsection (4).
 
 (4) The responsible Minister may delegate the power in [section 133](#DLM330501) to request information to the chief executive of a monitor (who may subdelegate this delegation to an employee of the monitor or to an individual working for the monitor as a contractor in relation to a function, duty, or power of the monitor).
 
@@ -630,6 +636,7 @@ In [sections 15 to 23](#DLM329929), unless the context otherwise requires,—
 - Section 27(1): amended, on 18 July 2013, by [section 9(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(1)(f): replaced, on 1 July 2014, by [section 43](../2013/51-crown-entities-amendment-act-2013.md#DLM5326979) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 27(3): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 27(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 27(4): inserted, on 18 July 2013, by [section 9(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326936) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -1496,7 +1503,7 @@ A shareholding Minister of a Crown entity company must present the constitution 
 
 (3) This section does not limit another Minister's relationship with the Crown entity company under any other authority.
 
-(4) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the shareholding Ministers may not delegate any power under this Act except as provided in subsection (5).
+(4) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the shareholding Ministers may not delegate any power under this Act except as provided in subsection (5).
 
 (5) The shareholding Ministers may delegate the power in [section 133](#DLM330501) to request information to the chief executive of a monitor (who may subdelegate this delegation to an employee of the monitor or to an individual working for the monitor as a contractor in relation to a function, duty, or power of the monitor).
 
@@ -1504,6 +1511,7 @@ A shareholding Minister of a Crown entity company must present the constitution 
 
 - Section 88(1)(d): replaced, on 1 July 2014, by [section 45](../2013/51-crown-entities-amendment-act-2013.md#DLM5326981) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 88(4): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 88(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 88(5): inserted, on 18 July 2013, by [section 16](../2013/51-crown-entities-amendment-act-2013.md#DLM5326946) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -2029,7 +2037,7 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 
 (1) If the Governor-General, by Order in Council, requires it, a Crown entity to which the order applies must not agree to terms and conditions of employment in a collective employment agreement, or an amendment to those terms and conditions, without—
 
-- (a) consulting the State Services Commissioner; and
+- (a) consulting the Public Service Commissioner; and
 - (b) having regard to the recommendations the Commissioner makes to the Crown entity within a reasonable time of being consulted.
 
 (2) An Order in Council may relate to—
@@ -2041,6 +2049,12 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 
 (4) This section does not limit [section 117](#DLM330367).
 
+<details><summary>Amendment history</summary>
+
+- Section 116(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM330367"></a>
 
 #### 117 Employment of chief executive
@@ -2049,12 +2063,12 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 
 (2) The terms and conditions of employment of a chief executive of a statutory entity appointed by its board must be determined by agreement between the board and the chief executive.
 
-(2A) However, the board must obtain the written consent of the State Services Commissioner before—
+(2A) However, the board must obtain the written consent of the Public Service Commissioner before—
 
 - (a) finalising the terms and conditions; or
 - (b) amending any or all of the terms and conditions once they have been finalised.
 
-(2B) When considering the terms and conditions of a chief executive, the State Services Commissioner must have regard to the following (among any other relevant factors):
+(2B) When considering the terms and conditions of a chief executive, the Public Service Commissioner must have regard to the following (among any other relevant factors):
 
 - (a) the legal, commercial, and operational context of the entity:
 - (b) any information provided by the board, which might include, for example, the board’s advice about a person's knowledge, skills, experience, and performance:
@@ -2062,9 +2076,9 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 - (d) Government expectations:
 - (e) relevant market information.
 
-(2C) The State Services Commissioner must provide reasons for refusing consent to any proposed terms and conditions.
+(2C) The Public Service Commissioner must provide reasons for refusing consent to any proposed terms and conditions.
 
-(2D) The State Services Commissioner must provide the boards of statutory entities with advice and guidance on the terms and conditions of employment of chief executives of entities.
+(2D) The Public Service Commissioner must provide the boards of statutory entities with advice and guidance on the terms and conditions of employment of chief executives of entities.
 
 (3) A failure to comply with this section does not invalidate the acts of a chief executive of an entity.
 
@@ -2073,9 +2087,13 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 - Section 117(1): replaced, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 117(2): replaced, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
 - Section 117(2A): inserted, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 117(2A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 117(2B): inserted, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 117(2B): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 117(2C): inserted, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 117(2C): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 117(2D): inserted, on 31 October 2018, by [section 5](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11205) of the State Sector and Crown Entities Reform Act 2018 (2018 No 31).
+- Section 117(2D): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2107,11 +2125,19 @@ A direction under [section 107](#DLM330355) comes into force 15 sitting days aft
 
 <a id="DLM330369"></a>
 
-#### 119 Application of sections 84 to 84B of the State Sector Act 1988
+#### 119 Application of clauses 12 to 14 of Schedule 8 of the Public Service Act 2020
 
-(1) Each Crown entity is an employer in the State services for the purposes of [sections 84 to 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(1) Each Crown entity is an employer in the State services for the purposes of [clauses 12 to 14](../2020/40-public-service-act-2020.md#LMS219531) of Schedule 8 of the Public Service Act 2020.
 
-(2) [Sections 84 to 84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to the officers and employees of a Crown entity.
+(2) [Clauses 12 to 14](../2020/40-public-service-act-2020.md#LMS219531) of Schedule 8 of the Public Service Act 2020 apply to the officers and employees of a Crown entity.
+
+<details><summary>Amendment history</summary>
+
+- Section 119 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 119(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 119(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM330370"></a>
 
@@ -2263,7 +2289,7 @@ The address for service in respect of a statutory entity is the address of the h
 
 (1) A responsible Minister may review the operations and performance of a Crown entity at any time.
 
-(2) This section does not limit powers of review in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) or under any other Act.
+(2) This section does not limit powers of review in the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) or under any other Act.
 
 (3) Before a Minister undertakes a review under this section, he or she must—
 
@@ -2271,6 +2297,12 @@ The address for service in respect of a statutory entity is the address of the h
 - (b) consider any submissions made by the entity on the proposed review.
 
 (4) The entity must take all reasonable steps to co-operate with the review.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM330501"></a>
 
@@ -3338,9 +3370,27 @@ The statement of responsibility must—
 - (a) audit the statements and information referred to in subsection (1)(a); and
 - (b) provide an audit report to the Crown entity within 4 months after the end of each financial year.
 
+**Extension of time limits for 2019/20 financial year reports and audits: COVID-19**
+
+(3) Despite the time limits in subsections (1)(a) and (2)(b), in relation to the financial year ending with 30 June 2020,—
+
+- (a) the information specified in subsection (1)(a) must be forwarded to the Auditor-General no later than the close of 20 November 2020; and
+- (b) the audit report referred to in subsection (2)(b) must be provided by the Auditor-General no later than the close of 18 December 2020.
+
+(4) Subsection (3), the heading above it, and this subsection are repealed at the close of 30 June 2021.
+
+2021-07-01
+
+[Crown Entities Act 2004](#DLM329630)
+
+See s 156(4)
+
 <details><summary>Amendment history</summary>
 
 - Section 156: replaced, on 1 July 2014, by [section 66](../2013/51-crown-entities-amendment-act-2013.md#DLM5327140) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 156(3) heading: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 156(3): inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 156(4): inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -3892,9 +3942,15 @@ The Archives Act 1957 applies to a Crown entity that is a government office for 
 
 #### 181 Administration of Crown entity provisions
 
-(1) [Parts 1](#DLM329636), [2](#DLM329924), [3](#DLM330348), and [5](#DLM330584) are administered in the State Services Commission.
+(1) [Parts 1](#DLM329636), [2](#DLM329924), [3](#DLM330348), and [5](#DLM330584) are administered in the Public Service Commission.
 
 (2) [Part 4](#DLM330504) is administered in the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Section 181(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Transitional and savings provisions
 
@@ -3946,10 +4002,11 @@ Every chairperson and deputy chairperson of a statutory entity (other than an ex
 
 (1) Every committee that exists at the commencement of this section continues in existence under this Act until it is disestablished under this Act.
 
-(2) Every member of the committee (other than a member who holds office because the person is a representative of any part of the Public Service) who is in office at that date continues in office under this Act until the person is removed under this Act or his or her term of office expires.
+(2) Every member of the committee (other than a member who holds office because the person is a representative of any part of the public service) who is in office at that date continues in office under this Act until the person is removed under this Act or his or her term of office expires.
 
 <details><summary>Amendment history</summary>
 
+- Section 186(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 186(2): amended, on 24 October 2019, by [section 41](../2019/56-statutes-amendment-act-2019.md#LMS58942) of the Statutes Amendment Act 2019 (2019 No 56).
 
 </details>
@@ -4404,7 +4461,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | [Section 113](#DLM330361) | Safeguarding independence of Crown entities |
 | [Section 114](#DLM330363) | Crown entity must comply with directions given under statutory power of direction |
 | [Section 115](#DLM330364) | Procedure for all Ministerial directions |
-| [Section 119](#DLM330369) | Cross reference to [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [ss 84–84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) |
+| [Section 119](#DLM330369) | Cross reference to Public Service Act 2020, [clauses 12 to 14](../2020/40-public-service-act-2020.md#LMS219531) of Schedule 8 |
 | [Section 131(2)](#DLM330399) | Application of [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) |
 | [Section 133](#DLM330501) | Minister's power to request information |
 | [Section 134](#DLM330502) | Reasons for refusing to supply information |
@@ -4428,6 +4485,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 <details><summary>Amendment history</summary>
 
 - Schedule 3 heading: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 3: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 3: amended, on 18 July 2013, by [section 40](../2013/51-crown-entities-amendment-act-2013.md#DLM5326975) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
@@ -4453,7 +4511,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 | --- | --- |
 | [Section 3 to 8](#DLM329637) | Crown entities and categories |
 | [Section 10](#DLM329649) | Interpretation |
-| [Section 119](#DLM330369) | Cross reference to [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [ss 84–84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) |
+| [Section 119](#DLM330369) | Cross reference to Public Service Act 2020, [clauses 12 to 14](../2020/40-public-service-act-2020.md#LMS219531) of Schedule 8 |
 | [Section 131(2)](#DLM330399) | Application of [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) |
 | [Section 135](#DLM330503) (but only in respect of office holders and employees of tertiary education institutions and Crown entity subsidiaries) | Officials for the purposes of sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) |
 | [Section 136](#DLM330506) | Interpretation for [Part 4](#DLM330504) |
@@ -4475,6 +4533,7 @@ Note: A tick alongside the name of a Crown entity company means that the Crown e
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 4 Part 1: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1: amended, on 29 October 2016, by [section 109(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
@@ -5177,6 +5236,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
