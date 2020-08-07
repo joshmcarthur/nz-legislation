@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 20 December 1989
 
@@ -1161,7 +1161,7 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 - (a) is a member of Parliament; or
 - (b) is a director or an employee of a registered bank or of a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) or of a licensed insurer; or
 - (c) *\[Repealed\]*
-- (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (d) is a chief executive of a Government department or an employee of a Government department, appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (e) is an undischarged bankrupt; or
 - (f) is a person who is convicted of any offence punishable by imprisonment for a term of 2 years or more; or
 - (g) is a person who is convicted of any offence punishable by imprisonment for a term of less than 2 years and is sentenced to imprisonment for that offence; or
@@ -1184,6 +1184,7 @@ The appointment of a person as the Governor under [section 40](#DLM200031) or [4
 - Section 46(1)(b): amended, on 1 May 2014, by [section 92(1)](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3919128) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 46(1)(b): amended, on 8 September 2010, by [section 241(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 46(1)(c): repealed, on 1 April 2019, by [section 35](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65534) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Section 46(1)(d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 46(1)(d): amended, on 25 January 2005, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
 - Section 46(1)(e): replaced, on 1 April 2019, by [section 14(3)](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65487) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
 - Section 46(1)(h): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
@@ -9156,7 +9157,7 @@ The Board must consult the Governor before making a recommendation under [clause
   - (i) a registered bank; or
   - (ii) a licensed NBDT as defined in the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902); or
   - (iii) a licensed insurer; or
-- (c) a chief executive of a Government department or an employee of a Government department, appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (c) a chief executive of a Government department or an employee of a Government department, appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (d) a member of the Board; or
 - (e) subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
 - (f) an undischarged bankrupt; or
@@ -9169,6 +9170,7 @@ The Board must consult the Governor before making a recommendation under [clause
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 11: inserted, on 1 April 2019, by [section 37](../2018/59-reserve-bank-of-new-zealand-monetary-policy-amendment-act-2018.md#LMS65536) of the Reserve Bank of New Zealand (Monetary Policy) Amendment Act 2018 (2018 No 59).
+- Schedule 2 clause 11(2)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -10002,6 +10004,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 1](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158556)
 
