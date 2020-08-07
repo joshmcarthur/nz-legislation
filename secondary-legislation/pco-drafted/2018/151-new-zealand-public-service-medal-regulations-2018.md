@@ -10,11 +10,19 @@ gazetted: "2018-08-27"
 
 # New Zealand Public Service Medal Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/151/en/2018-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/151/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 Patsy Reddy, Governor-General
 
 At Wellington this 20th day of August 2018
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the State Services Commission.
 
 These regulations are made in accordance with the Royal Warrant (LI 2018/134) dated 19 July 2018 instituting and creating The New Zealand Public Service Medal and on the advice of the Prime Minister.
 
@@ -38,15 +46,13 @@ These regulations come into force on the 28th day after the date of their notifi
 
 In these regulations, unless the context otherwise requires,—
 
-**department** means a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
-
-**departmental agency** means a departmental agency specified in [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
-
 **medal** means The New Zealand Public Service Medal
 
-**Public Service** means departments (and any departmental agencies that are part of those departments)
+**public service** means the public service agencies listed in [Schedule 2](../../../act/public/2020/40-public-service-act-2020.md#LMS207451) of the Public Service Act 2020
 
-**Public Service employee** means an employee or a chief executive of a department or departmental agency
+**Public Service Commissioner** means the Public Service Commissioner appointed under [section 42](../../../act/public/2020/40-public-service-act-2020.md#LMS106181) of the Public Service Act 2020
+
+**public service employee** means a public service employee as defined in [section 65](../../../act/public/2020/40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020
 
 **service** includes—
 
@@ -54,33 +60,57 @@ In these regulations, unless the context otherwise requires,—
 - (b) a series of acts or a course of conduct over time:
 - (c) acts and conduct in different roles or in the performance of different tasks
 
-**State Services Commissioner** means the State Services Commissioner appointed under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **department**: revoked, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 3 **departmental agency**: revoked, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 3 **public service**: replaced, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 3 **Public Service Commissioner**: inserted, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 3 **public service employee**: replaced, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 3 **State Services Commissioner**: revoked, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS43064"></a>
 
 #### 4 Eligibility for medal
 
-(1) A person is eligible for the medal if the person performs meritorious service for New Zealand or the Public Service while the person is a Public Service employee.
+(1) A person is eligible for the medal if the person performs meritorious service for New Zealand or the public service while the person is a public service employee.
 
-(2) In this regulation, **meritorious service** means service by a person in their capacity as a Public Service employee that, in the opinion of the State Services Commissioner,—
+(2) In this regulation, **meritorious service** means service by a person in their capacity as a public service employee that, in the opinion of the Public Service Commissioner,—
 
 - (a) demonstrates an outstanding commitment to New Zealand and New Zealanders; or
-- (b) is exemplary, or a model for other employees of the Public Service; or
-- (c) brings significant benefit to New Zealand or the Public Service; or
+- (b) is exemplary, or a model for other employees of the public service; or
+- (c) brings significant benefit to New Zealand or the public service; or
 - (d) is exceptional and otherwise worthy of recognition.
 
-<a id="LMS43066"></a>
+<details><summary>Amendment history</summary>
 
-## Explanatory note
+- Regulation 4(1): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 4(2): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 4(2)(b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Regulation 4(2)(c): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on the 28th day after the date of their notification in the *Gazette*, are made under the Royal Warrant (LI 2018/134) dated 19 July 2018. The regulations set out the criteria for the conferral of The New Zealand Public Service Medal (the **medal**).
-
-The Minister of State Services may, under the Royal Warrant, confer the medal on any Public Service employee who performs meritorious service for New Zealand or the Public Service.
+</details>
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 August 2018.
 
-These regulations are administered by the State Services Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the New Zealand Public Service Medal Regulations 2018 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
