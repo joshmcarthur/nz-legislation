@@ -9,11 +9,19 @@ assent: "2020-06-30"
 
 # Mental Health and Wellbeing Commission Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/32-mental-health-and-wellbeing-commission-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 30 June 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -224,15 +232,22 @@ The Commission has the power to—
 
 (6) A request may be made to 1 or more of the following entities:
 
-- (a) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, other than—
+- (a) a department named in [Part 1](40-public-service-act-2020.md#LMS106222) of Schedule 2 of the Public Service Act 2020, other than—
   - (i) the Government Communications Security Bureau; and
   - (ii) the New Zealand Security Intelligence Service:
-- (b) a departmental agency named in [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a departmental agency named in [Part 2](40-public-service-act-2020.md#LMS220528) of Schedule 2 of the Public Service Act 2020:
 - (c) a statutory entity named in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004:
 - (d) the New Zealand Defence Force:
 - (e) the New Zealand Police.
 
 2019 No 51 [s 23](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS169795)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(6)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 14(6)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS281190"></a>
 
@@ -393,20 +408,20 @@ In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), in
 >
 > The members of the Mental Health and Wellbeing Commission
 
-**Legislative history**
+**Reprints notes**
 
-2019-11-14 Introduction (Bill 188–1)
+### 1 General
 
-2019-11-19 First reading and referral to Health Committee
+This is a reprint of the Mental Health and Wellbeing Commission Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-03-24 Reported from Health Committee (Bill 188–2)
+### 2 Legal status
 
-2020-05-27 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-03 Committee of the whole House
+### 3 Editorial and format changes
 
-2020-06-24 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-06-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
