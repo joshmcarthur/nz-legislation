@@ -2,16 +2,16 @@
 title: "Burial and Cremation Act 1964"
 work: "act/public/1964/75"
 number: "1964 No 75"
-assent: "1964-11-17"
+assent: "1964-11-18"
 ---
 
 <a id="DLM355078"></a>
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 18 November 1964
 
@@ -1253,7 +1253,7 @@ provided that the Minister may, if he thinks fit, in any case waive payment of t
 
 #### 52 Inspection of cemeteries
 
-(1) An employee of the Public Service appointed by the Minister for the purpose, or any person designated as a Health Protection Officer under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), may inspect any cemetery or any portion of a cemetery exclusively set apart for any denomination in order to—
+(1) An employee of the public service appointed by the Minister for the purpose, or any person designated as a Health Protection Officer under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839), may inspect any cemetery or any portion of a cemetery exclusively set apart for any denomination in order to—
 
 - (a) ascertain the state and condition of it; and
 - (b) examine the accounts of receipts and expenditure in relation to it; and
@@ -1268,6 +1268,7 @@ provided that the Minister may, if he thinks fit, in any case waive payment of t
 <details><summary>Amendment history</summary>
 
 - Section 52(1) substituted, on 22 October 2003, by [section 4](../2003/63-burial-and-cremation-amendment-act-2003.md#DLM216532) of the Burial and Cremation Amendment Act 2003 (2003 No 63).
+- Section 52(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 52(3): amended, on 1 January 1969, by section 2 of the Burial and Cremation Amendment Act 1968 (1968 No 71).
 
 </details>
@@ -1574,6 +1575,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 4](../2019/56-statutes-amendment-act-2019.md#LMS58896)
 
