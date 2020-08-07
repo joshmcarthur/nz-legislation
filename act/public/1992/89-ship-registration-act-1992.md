@@ -9,9 +9,9 @@ assent: "1992-10-01"
 
 # Ship Registration Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/89-ship-registration-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/89-ship-registration-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/89-ship-registration-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/89/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 1 October 1992
 
@@ -1534,7 +1534,7 @@ Shipping Registration Act 1981 s 29 (Aust)
 
 #### 61 Registrar of Ships
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of Ships.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Registrar of Ships.
 
 (2) The Registrar shall be responsible for maintaining the New Zealand Register of Ships, and shall have such functions, responsibilities, and duties as are conferred on the Registrar by this Act or any other enactment.
 
@@ -1542,17 +1542,29 @@ Shipping Registration Act 1981 s 29 (Aust)
 
 1952 No 49 s 383; Shipping Registration Act 1981 ss 48(1), 50 (Aust)
 
+<details><summary>Amendment history</summary>
+
+- Section 61(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM276631"></a>
 
 #### 62 Deputy Registrars of Ships
 
-(1) There may also from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) suitable persons to be Deputy Registrars of Ships.
+(1) There may also from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) suitable persons to be Deputy Registrars of Ships.
 
 (2) Unless the Registrar otherwise directs in the case of any Deputy Registrar, every Deputy Registrar shall have and may exercise all the functions, duties, and powers of the Registrar.
 
 (3) A Deputy Registrar performing or exercising any of the Registrar's functions, duties, or powers shall be presumed to be acting within the terms of his or her authority, in the absence of proof to the contrary.
 
 1952 No 49 s 383A; Shipping Registration Act 1981 ss 48(2), 50 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM276632"></a>
 
@@ -2270,6 +2282,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
