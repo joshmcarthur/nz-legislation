@@ -9,9 +9,9 @@ assent: "1981-10-03"
 
 # Public Works Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/35-public-works-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/35-public-works-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/35-public-works-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/35/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 3 October 1981
 
@@ -61,6 +61,8 @@ In this Act, unless the context otherwise requires,—
 
 **drain** means a passage, channel, or pipe on, over, or under the ground for the reception and discharge of stormwater or pollutants, whether continuously or intermittently
 
+**eligible infrastructure** has the same meaning as in [section 8](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235115) of the Infrastructure Funding and Financing Act 2020
+
 **Environment Court** means the Environment Court constituted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
 
 **Government work** means a work or an intended work that is to be constructed, undertaken, established, managed, operated, or maintained by or under the control of the Crown or any Minister of the Crown for any public purpose; and includes land held or to be acquired for the purposes of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) or any of the Acts specified in [Schedule 1](../1987/65-conservation-act-1987.md#DLM107200) of that Act (except the common marine and coastal area), even where the purpose of holding or acquiring the land is to ensure that it remains in an undeveloped state
@@ -80,11 +82,21 @@ In this Act, unless the context otherwise requires,—
 - (c) an airport authority:
 - (d) any other person or body (however designated) having authority, under any Act, to undertake the construction or execution of any public work
 
-**local work** means a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority
+**local SPV work** means eligible infrastructure—
+
+- (a) that is constructed or intended to be constructed by or under the control of an SPV, or for the time being under the control of an SPV; and
+- (b) for which a local authority is the responsible infrastructure authority
+
+**local work** means—
+
+- (a) a work constructed or intended to be constructed by or under the control of a local authority, or for the time being under the control of a local authority; and
+- (b) a local SPV work
 
 **motorway** means a motorway declared as such by the Governor-General in Council under [section 138](#DLM47389); and includes all bridges, drains, culverts, or other structures or works forming part of any motorway so declared; but does not include any local road, access way, or service lane (or the supports of any such road, way, or lane) that crosses over or under a motorway on a different level
 
 **notice** means a statement conveying the general effect of a matter or thing done or intended to be done
+
+**protected Māori land** has the same meaning as in [section 11](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284320) of the Infrastructure Funding and Financing Act 2020
 
 **public notice** means a notice published in a newspaper circulating in the area in which the subject matter of the notice arises, or to which it relates; and, if there is no such newspaper, then by a printed or written placard posted in some conspicuous place on the land or works affected by such notice or to which it relates; and **publicly notified** has a corresponding meaning
 
@@ -106,7 +118,11 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar-General of Land** means the Registrar-General of Land referred to in [section 231](../2017/30-land-transfer-act-2017.md#DLM6731451) of the Land Transfer Act 2017, and includes the Registrar of Deeds
 
+**responsible infrastructure authority** has the same meaning as in [section 7](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235113) of the Infrastructure Funding and Financing Act 2020
+
 **road** means a road as defined in [section 121](#DLM47338)
+
+**SPV** means an SPV that is identified by a levy order made under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092) as having responsibility for the construction of eligible infrastructure
 
 **State highway** means a State highway declared as such under [section 103](../2003/118-land-transport-management-act-2003.md#DLM228055) of the Land Transport Management Act 2003
 
@@ -129,6 +145,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **airport authority**: inserted, on 18 December 1986, by section 9 of the Airport Authorities Amendment Act 1986 (1986 No 128).
 - Section 2 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 2 **eligible infrastructure**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **Environment Court**: inserted, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2 **essential work**: repealed, on 31 March 1987, by section 2(1) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Government work**: substituted, on 31 March 1987, by section 2(2) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
@@ -141,16 +158,21 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **intellectual property**: amended, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
 - Section 2 **intellectual property**: amended, on 16 June 1988, pursuant to [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) of the Plant Variety Rights Act 1987 (1987 No 5).
 - Section 2 **local authority**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 2 **local SPV work**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 2 **local work**: replaced, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **Minister**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **Ministry**: repealed, on 1 April 1988, by section 2(1) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 2 **National Roads Board**: repealed, on 1 October 1989, by [section 116(4)](../1989/75-transit-new-zealand-act-1989.md#DLM175926) of the Government Roading Powers Act 1989 (1989 No 75).
 - Section 2 **Planning Tribunal**: repealed, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 2 **protected Māori land**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **public foreshore and seabed**: repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2 **public work** and **work**: substituted, on 31 March 1987, by section 2(5) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **public work** and **work** paragraph (b): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **public work** and **work** paragraph (c): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2 **railway** paragraph (b): substituted, on 31 March 1987, by section 2(6) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 2 **Registrar-General of Land**: inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 2 **responsible infrastructure authority**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 2 **SPV**: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 - Section 2 **State highway**: amended, on 13 June 2013, by [section 72](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663359) of the Land Transport Management Amendment act 2013 (2013 No 35).
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **Transit New Zealand**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -456,7 +478,15 @@ In this Part, unless the context otherwise requires, **Minister** means the Mini
 
 (2) Every local authority is hereby empowered to acquire under this Act any land required for a local work for which it has financial responsibility.
 
+(3) In addition, a local authority is empowered to acquire under this Act any land required for a local SPV work for which it is the responsible infrastructure authority.
+
 1928 No 21 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
 
 ### Acquisition by agreement
 
@@ -664,6 +694,8 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
   - (iv) a period within which objections, other than objections by persons who are served with a copy of the notice under subsection (1)(c), may be made; and
 - (c) serve a notice on the owner of, and persons with a registered interest in, the land of the intention to take the land in the form set out in [Schedule 1](#DLM48607).
 
+(1A) If the land to be taken is within a project area under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), the Minister or local authority must not do anything described in subsection (1) without the consent of the responsible Minister within the meaning of [section 9](../2020/42-urban-development-act-2020.md#LMS291011) of that Act.
+
 (2) The provisions of this section requiring the names of the owners of the land to be shown on the plan of the land shall have no application in respect of any Maori land unless title to the land is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), but instead the plan shall be endorsed with the advice that the names of the owners may be obtained at the appropriate Maori Land Court.
 
 (2A) For the purposes of subsection (2), land that is registered with a qualified record of title is not land that is registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
@@ -684,18 +716,22 @@ Any notifying authority, as defined in [section 59](#DLM46331), may acquire any 
 
 (8) Any notice under this section may be withdrawn by the Minister or local authority and, if it is withdrawn, a notice to that effect shall be lodged with the Registrar-General of Land who shall register it without fee against the title to the land.
 
+(9) No power in this section may be used to take protected Māori land for the purposes of a local SPV work.
+
 1928 No 21 s 22
 
 <details><summary>Amendment history</summary>
 
 - Section 23(1): amended, on 31 March 1987, by section 2(7) of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
 - Section 23(1)(b)(iii): amended, on 31 March 1987, by section 7 of the Public Works Amendment Act (No 2) 1987 (1987 No 67).
+- Section 23(1A): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 23(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(2A): inserted, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 23(4)(c): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 23(7): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 23(8): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 23(9): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -873,6 +909,38 @@ An Environment Judge or alternate Environment Judge, sitting alone or with any o
 - Section 27(5): amended, on 1 April 1988, by section 9(2) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(5)(g): substituted, on 1 April 1988, by section 9(3) of the Public Works Amendment Act 1988 (1988 No 43).
 - Section 27(8): substituted, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
+
+</details>
+
+### Land required under Infrastructure Funding and Financing Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
+
+<a id="LMS399365"></a>
+
+#### 27A Transfer of land taken for construction of eligible infrastructure
+
+(1) This section applies to land acquired under this Part by a local authority—
+
+- (a) using the power conferred by [section 16(3)](#DLM45776); or
+- (b) using the power conferred by [section 16(2)](#DLM45776) in relation to land that is later required for the purpose set out in section 16(3).
+
+(2) The local authority (that is a responsible infrastructure authority) may transfer the land to the responsible SPV for the purpose of a local SPV work.
+
+(3) [Sections 40 to 42A](#DLM46055) do not apply to—
+
+- (a) a transfer under subsection (2); or
+- (b) a transfer of the land back to the local authority under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of the Infrastructure Funding and Financing Act 2020.
+
+(4) If the local authority or the SPV that owns the acquired land no longer requires any of that land for eligible infrastructure, the authority or SPV must dispose of the land in accordance with [sections 40 to 42A](#DLM46055).
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -1113,7 +1181,7 @@ shall offer to sell the land by private contract to the person from whom it was 
 
 #### 41 Disposal of former Maori land when no longer required
 
-Notwithstanding anything in [sections 40](#DLM46055) and [42](#DLM46073), where any land to which section 40(2) applies was, immediately before its taking or acquisition,—
+(1) Notwithstanding anything in [sections 40](#DLM46055) and [42](#DLM46073), where any land to which section 40(2) applies was, immediately before its taking or acquisition,—
 
 - (a) Maori freehold land or General land owned by Maori (as those terms are defined in [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993); and
 - (b) beneficially owned by more than 4 persons; and
@@ -1124,11 +1192,14 @@ the chief executive of the department within the meaning of section 2 of the Sur
 - (d) comply with the requirements of [section 40](#DLM46055); or
 - (e) apply to the Maori Land Court for the district in which the land is situated for an order under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993.
 
+(2) This section is subject to [subpart 5](../2020/42-urban-development-act-2020.md#LMS291446) of Part 5 of the Urban Development Act 2020 (transfer or disposal of former Māori land).
+
 <details><summary>Amendment history</summary>
 
-- Section 41: amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
-- Section 41(a): substituted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
-- Section 41(e): amended, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(1): amended, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 41(1)(a): substituted, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(1)(e): amended, on 1 July 1993, by [section 362(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 41(2): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -6515,6 +6586,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
