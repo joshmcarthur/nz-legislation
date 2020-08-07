@@ -10,9 +10,9 @@ gazetted: "2003-11-20"
 
 # Medicines (Database of Medical Devices) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/325/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/325/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 7 August 2020
 
 Silvia Cartwright, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Health.
 
-Pursuant to [section 105](../../../act/public/1981/118-medicines-act-1981.md#DLM56564) of the Medicines Act 1981, Her Excellency the Governor-General, acting on the advice of the Minister of Health tendered after consultation with the organisations and bodies appearing to the Minister to be representative of persons likely to be substantially affected by them, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 105](../../../act/public/1981/118-medicines-act-1981.md#DLM56564) of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789), Her Excellency the Governor-General, acting on the advice of the Minister of Health tendered after consultation with the organisations and bodies appearing to the Minister to be representative of persons likely to be substantially affected by them, and acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -107,9 +107,9 @@ In these regulations, unless the context otherwise requires,—
 
 **invasive medical device** means a medical device that is intended by the manufacturer to be used, in whole or in part, to penetrate the human body through a body orifice or through the surface of the body
 
-**medical device** has the same meaning as it has in section 3A of the Act
+**medical device** has the same meaning as it has in [section 3A](../../../act/public/1981/118-medicines-act-1981.md#DLM6186051) of the Act
 
-**Ministry of Health** means the department of the Public Service referred to by that name
+**Ministry of Health** means the department of the public service referred to by that name
 
 **reusable surgical instrument** means a medical device that is intended by the manufacturer—
 
@@ -136,6 +136,7 @@ In these regulations, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Regulation 3 **medical device**: amended, on 1 July 2014, by [section 50](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096219) of the Medicines Amendment Act 2013 (2013 No 141).
+- Regulation 3 **Ministry of Health**: amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -602,7 +603,7 @@ A medical device that is a mammary implant is classified as Class III.
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 November 2003.
 
@@ -621,6 +622,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Medicines Amendment Act 2013 (2013 No 141): [section 50](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096219)
 
