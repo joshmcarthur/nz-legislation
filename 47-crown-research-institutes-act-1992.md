@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 15 June 1992
 
@@ -464,6 +464,26 @@ and any board to whom such a notice is given shall comply with the notice.
 
 </details>
 
+<a id="LMS402228"></a>
+
+#### 17A Extension of time limit for 2019/20 financial year reports and audits: COVID-19
+
+(1) Despite the time limit in [section 17(1)](#DLM265189), in relation to the financial year ending with 30 June 2020, the information specified in section 17(1) must be delivered to the shareholding Ministers before the close of 30 November 2020.
+
+(2) This section is repealed on 1 December 2020.
+
+2020-12-01
+
+[Crown Research Institutes Act 1992](#DLM264291)
+
+Section 17A is repealed on 1 December 2020
+
+<details><summary>Amendment history</summary>
+
+- Section 17A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
+
 <a id="DLM265197"></a>
 
 #### 18 Half-yearly reports
@@ -894,13 +914,19 @@ The provisions of Part 2 of the Land Settlement Promotion and Land Acquisition A
 
 #### 39 Transfer of employees
 
-(1) Notwithstanding anything in [section 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, where the chief executive of a government department finds, in respect of any duties being carried out by the department, that those duties are no longer to be carried out by the department and are to be carried out (in whole or in part) by a Crown Research Institute, that chief executive and the chief executive of that Crown Research Institute may, subject to subsection (3), agree to the transfer, from that department to that Crown Research Institute, of all or any of the employees of that department who are carrying out those duties.
+(1) Notwithstanding anything in [section 88](../2020/40-public-service-act-2020.md#LMS356922) of the Public Service Act 2020, where the chief executive of a government department finds, in respect of any duties being carried out by the department, that those duties are no longer to be carried out by the department and are to be carried out (in whole or in part) by a Crown Research Institute, that chief executive and the chief executive of that Crown Research Institute may, subject to subsection (3), agree to the transfer, from that department to that Crown Research Institute, of all or any of the employees of that department who are carrying out those duties.
 
 (2) Before transferring any employee under subsection (1), the respective chief executives of the government department and the Crown Research Institute shall consult with the employee about the proposed transfer.
 
 (3) The power conferred by this section to transfer any employee is subject to the employment contract applying to that employee.
 
 1988 No 20 [s 61A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); 1989 No 136 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM265651"></a>
 
@@ -1257,6 +1283,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
