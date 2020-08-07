@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 31 March 1987
 
@@ -920,7 +920,7 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 
 (8) The appointment of any person by the Minister to be a member of a Board shall be made by notice published in the *Gazette*, and shall take effect from the date of such notice or such later date as may be specified in the notice.
 
-(9) No person employed by the Department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) shall be eligible to be a member of any Board.
+(9) No person employed by the Department under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) shall be eligible to be a member of any Board.
 
 1980 No 66 [s 32](../1980/66-national-parks-act-1980.md#DLM37966)
 
@@ -941,6 +941,7 @@ As soon as practicable after 30 June in every year, every Board shall furnish th
 - Section 6P(7B): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7C): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 6P(7D): inserted, on 22 October 1998, by [section 273(1)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430143) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 6P(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3547,11 +3548,12 @@ Subject to this Act and the terms of the warrant of appointment of any fish and 
 
 #### 26G Employment principles
 
-The New Zealand Fish and Game Council shall operate a personnel policy that complies with the principle of being a good employer by following, as closely as possible and as if it were a chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+The New Zealand Fish and Game Council shall operate a personnel policy that complies with the principle of being a good employer by following, as closely as possible and as if it were a chief executive of a department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 26G: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26G: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3900,11 +3902,12 @@ Except as otherwise provided by this Act or any regulations made under it, no me
 
 (1) Without limiting [section 26S](#DLM105740), a Fish and Game Council may appoint a manager and other staff for the efficient and economic administration of the affairs of the Council.
 
-(2) Every Fish and Game Council shall operate a personnel policy that complies with the principle of being a good employer by following, as closely as possible and as if it were a chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) Every Fish and Game Council shall operate a personnel policy that complies with the principle of being a good employer by following, as closely as possible and as if it were a chief executive of a department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 26T: inserted, on 10 April 1990, by [section 17](../1990/31-conservation-law-reform-act-1990.md#DLM208363) of the Conservation Law Reform Act 1990 (1990 No 31).
+- Section 26T(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6745,11 +6748,11 @@ A person who commits an infringement offence is liable on conviction to—
 
 #### 52 Director-General of Conservation
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Director-General of Conservation who, subject to the control of the Minister, shall be the administrative head of the Department.
+There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Director-General of Conservation who, subject to the control of the Minister, shall be the administrative head of the Department.
 
 <details><summary>Amendment history</summary>
 
-- Section 52: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 52: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6810,14 +6813,14 @@ There shall from time to time be appointed under the [State Sector Act 1988](htt
 
 #### 54 Deputy Directors-General of Conservation
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) 1 or more Deputy Directors-General of Conservation, as may be necessary or desirable for the effective and efficient carrying out of the functions of the Department.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) 1 or more Deputy Directors-General of Conservation, as may be necessary or desirable for the effective and efficient carrying out of the functions of the Department.
 
 (2) Subject to the control of the Director-General, a Deputy Director-General shall have and may exercise all of the powers, duties, and functions of the Director-General (including any powers delegated by the Minister under [section 57](#DLM106934)) and shall perform any other duties the Director-General thinks fit.
 
 (3) On the occurrence from any cause of a vacancy in the office of Director-General (whether by reason of death or resignation, or otherwise), or in the case of absence (from whatever cause arising) of the Director-General, and for so long as the vacancy or absence continues,—
 
 - (a) the Deputy Director-General if there is only 1; or
-- (b) a Deputy Director-General authorised in writing in that behalf by the State Services Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
+- (b) a Deputy Director-General authorised in writing in that behalf by the Public Service Commission (before, on, or after the occurrence of the vacancy or absence) in every other case,—
 
 shall have and may exercise and perform all the powers, functions, and duties of the Director-General (including any powers delegated by the Minister under [section 57](#DLM106934)).
 
@@ -6825,7 +6828,8 @@ shall have and may exercise and perform all the powers, functions, and duties of
 
 <details><summary>Amendment history</summary>
 
-- Section 54(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 54(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 54(3)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6833,11 +6837,11 @@ shall have and may exercise and perform all the powers, functions, and duties of
 
 #### 55 Other officers and employees of Department
 
-There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such other officers and employees of the Department as are necessary for the effective and efficient performance of the functions of the Department.
+There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such other officers and employees of the Department as are necessary for the effective and efficient performance of the functions of the Department.
 
 <details><summary>Amendment history</summary>
 
-- Section 55: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 55: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6873,9 +6877,9 @@ the Director-General, the Authority, or the Board, as the case may be, may exerc
 
 - (a) if the Minister by whom it was made ceases to hold office it shall continue to have effect as if made by the Minister for the time being:
 - (b) subject to paragraph (c), if the Director-General to whom it was made ceases to hold office, it shall continue to have effect as if made to the Director-General for the time being:
-- (c) if there is no Director-General for the time being, or if the Director-General is absent from duty, it shall continue to have effect as if made to the person for the time being directed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to act in place of the Director-General or to a Deputy Director-General (as the case requires).
+- (c) if there is no Director-General for the time being, or if the Director-General is absent from duty, it shall continue to have effect as if made to the person for the time being directed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to act in place of the Director-General or to a Deputy Director-General (as the case requires).
 
-(4) In the absence of proof to the contrary, where the Director-General, a Deputy Director-General, or any person directed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to act in place of the Director-General purports to act pursuant to a delegation under subsection (1), the action concerned shall be presumed to be in accordance with the delegation.
+(4) In the absence of proof to the contrary, where the Director-General, a Deputy Director-General, or any person directed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to act in place of the Director-General purports to act pursuant to a delegation under subsection (1), the action concerned shall be presumed to be in accordance with the delegation.
 
 (5) No delegation under subsection (1) shall affect or prevent the exercise of any power by the Minister.
 
@@ -6884,8 +6888,8 @@ the Director-General, the Authority, or the Board, as the case may be, may exerc
 - Section 57(1): substituted (with effect on 1 April 1987), on 10 April 1990, by [section 30(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208741) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(1A): inserted (with effect on 1 April 1987), on 10 April 1990, by [section 30(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208741) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 57(2): amended (with effect on 1 April 1987), on 10 April 1990, by [section 30(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208741) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 57(3)(c): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 57(4): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 57(3)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 57(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6901,7 +6905,7 @@ the Director-General, the Authority, or the Board, as the case may be, may exerc
 
 - (a) delegate the power of delegation conferred on the Director-General by subsection (1); or
 - (b) without the written consent of the Minister delegate any power delegated to the Director-General by the Minister; or
-- (c) without the written consent of the State Services Commission, delegate any power delegated to the Director-General under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+- (c) without the written consent of the Public Service Commission, delegate any power delegated to the Director-General under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (4) Subject to—
 
@@ -6920,7 +6924,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 (6) Every delegation under subsection (1) shall be revocable at will but its revocation shall not take effect until it has been communicated to the delegate, and until revoked it shall continue in force according to its tenor; and if the Director-General by whom it was made ceases to hold office, it shall continue to have effect as if made—
 
 - (a) by the Director-General for the time being; or
-- (b) if there is no Director-General for the time being, by the person for the time being directed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to act in place of the Director-General, or by a Deputy Director-General (as the case requires).
+- (b) if there is no Director-General for the time being, by the person for the time being directed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to act in place of the Director-General, or by a Deputy Director-General (as the case requires).
 
 (7) Where the Director-General or a delegate of the Director-General uses a written document to inform any other person of an action taken by a delegate of the Director-General, the document—
 
@@ -6934,8 +6938,8 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 <details><summary>Amendment history</summary>
 
-- Section 58(3)(c): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 58(6)(b): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 58(3)(c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 58(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6943,7 +6947,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 #### 59 Warranted officers
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) suitable persons to be warranted officers for the purposes of this Act.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) suitable persons to be warranted officers for the purposes of this Act.
 
 (2) The Director-General may from time to time appoint suitable persons to be warranted officers in an honorary capacity for the purposes of this Act; and every person so appointed shall be deemed to be a warranted officer for the purposes of this Act having the powers specified in the warrant issued to the person.
 
@@ -6957,7 +6961,7 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 (6) Every person shall, on ceasing to be a warranted officer, surrender to the Director-General the warrant of appointment, and any badge of office, issued to the person.
 
-(7) No warranted officer appointed under subsection (2) shall, by virtue of the appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(7) No warranted officer appointed under subsection (2) shall, by virtue of the appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (8) The Director-General shall give every warranted officer a written warrant, signed by or on behalf of the Director-General, evidencing the appointment; and the production of the warrant shall, in the absence of proof to the contrary, be conclusive evidence of the appointment.
 
@@ -6967,9 +6971,9 @@ every person to whom any powers are delegated under subsection (1) may exercise 
 
 <details><summary>Amendment history</summary>
 
-- Section 59(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 59(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 59(3A): inserted, on 10 April 1990, by[section 31(1)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 59(7): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 59(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 59(9): amended, on 13 March 2017, by [section 12(2)](../2017/2-wildlife-powers-amendment-act-2017.md#DLM6972514) of the Wildlife (Powers) Amendment Act 2017 (2017 No 2).
 - Section 59(9): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 59(9): amended, on 10 April 1990, by [section 31(2)](../1990/31-conservation-law-reform-act-1990.md#DLM208742) of the Conservation Law Reform Act 1990 (1990 No 31).
@@ -8304,6 +8308,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 [Conservation (Indigenous Freshwater Fish) Amendment Act 2019](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73105) (2019 No 55)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 1](../2018/61-conservation-infringement-system-act-2018.md#DLM7116129)
@@ -8465,7 +8471,5 @@ Trade in Endangered Species Act 1989 (1989 No 18): [section 55](../1989/18-trade
 Conservation Amendment Act (No 2) 1988 (1988 No 237)
 
 Conservation Amendment Act 1988 (1988 No 131)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
