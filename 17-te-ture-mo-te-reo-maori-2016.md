@@ -9,9 +9,9 @@ assent: "2016-04-29"
 
 # Te Ture mō Te Reo Māori 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Other title:** Māori Language Act 2016
 
@@ -287,11 +287,17 @@ ko **Te Reo Whakapuaki Irirangi** te hinonga Karauna whai mana motuhake, e mōhi
 
 ko te **rōpū kōwhiri** (*selection group)* tētahi rōpū ka whakawhāitihia e ai ki te [rārangi 1](#DLM6747302) o te Āpitihanga 5 hei kopou tangata hei mema mō Te Mātāwai
 
-ko te **tari Kāwanatanga** (*department of State*) tētahi tari Kāwanatanga ka whakahuatia i roto i te [Āpitihanga 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) o te State Sector Act 1988
+ko te **tari Kāwanatanga** (*department of State*) tētahi tari Kāwanatanga ka whakahuatia i roto i te [Te Wāhanga 1](../2020/40-public-service-act-2020.md#LMS207452) o Āpitihanga 2 o te Public Service Act 2020
 
 ko **Te Taura Whiri i te Reo Māori** me **Te Taura Whiri** te hinonga Karauna whai mana motuhake, ka tū tonu i te [wehenga 37](#DLM6747204)
 
 ko te **tohu whakatau i te mōhio** (*certificate of competency*) me te **tohu** (*certificate*) tētahi tohu whakatau i te mōhio ki te reo Māori ka tukuna i raro i tēnei Ture e Te Taura Whiri.
+
+<details><summary>Amendment history</summary>
+
+- Wehenga 13 **tari Kāwanatanga**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6747168"></a>
 
@@ -1064,7 +1070,7 @@ In this Act, unless the context otherwise requires,—
 
 **certificate of competency** (*tohu whakatau i te mōhio ki te reo Māori*) and **certificate** (*tohu*) mean a certificate of competency in the Māori language issued under this Act by Te Taura Whiri
 
-**department of State** (*tari Kāwanatanga*) means a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department of State** (*tari Kāwanatanga*) means a department named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020
 
 **iwi and Māori** (*ngā iwi me ngāi Māori*) means either or both of the following:
 
@@ -1100,6 +1106,12 @@ In this Act, unless the context otherwise requires,—
 **Te Reo Whakapuaki Irirangi** means the autonomous Crown entity, also known as Te Māngai Pāho, continued by [section 38](#DLM6747268)
 
 **Te Taura Whiri i te Reo Māori** and **Te Taura Whiri** mean the autonomous Crown entity continued by [section 37](#DLM6747267).
+
+<details><summary>Amendment history</summary>
+
+- Section 13 **department of State**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6747249"></a>
 
@@ -1271,8 +1283,14 @@ The purpose of Te Mātāwai is to act on behalf of iwi and Māori—
 
 (3) Te Mātāwai—
 
-- (a) must determine the chief executive’s terms and conditions of employment, in consultation with the State Services Commission:
+- (a) must determine the chief executive’s terms and conditions of employment, in consultation with the Public Service Commission:
 - (b) must operate a good employer personnel policy as provided for in [clause 33](#DLM6174648) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Reporting requirements
 
@@ -3756,7 +3774,7 @@ In [clauses 28 to 30](#DLM6139690),—
 - (b) make that policy (including the equal employment opportunities programme) available to its employees; and
 - (c) comply with that policy (including its equal employment opportunities programme) and report in its annual report on the extent of its compliance.
 
-(2) Te Mātāwai must, after consulting with the State Services Commissioner, set the terms and conditions of employment for its chief executive.
+(2) Te Mātāwai must, after consulting with the Public Service Commissioner, set the terms and conditions of employment for its chief executive.
 
 (3) For the purposes of this clause, a **good employer** is an employer who operates a personnel policy containing provisions generally accepted as necessary for the fair and proper treatment of employees in all aspects of their employment, including provisions requiring—
 
@@ -3772,6 +3790,12 @@ In [clauses 28 to 30](#DLM6139690),—
 - (h) recognition of the employment requirements of persons with disabilities.
 
 (4) For the purposes of this clause, an equal **employment opportunities programme** means a programme that is aimed at the identification and elimination of all aspects of policies, procedures, and other institutional barriers that cause or perpetuate, or tend to cause or perpetuate, inequality in respect of the employment of any persons or group of persons.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 33(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6174651"></a>
 
@@ -4159,7 +4183,7 @@ In Schedule 2, [form 4](../../../secondary-legislation/pco-drafted/2014/179-dist
 
 ### 1 General
 
-This is a reprint of Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture mō Te Reo Māori 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -4170,5 +4194,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 District Court Act 2016 (2016 No 49): [section 261](49-district-court-act-2016.md#DLM6942680)
