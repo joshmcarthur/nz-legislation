@@ -9,9 +9,9 @@ assent: "1948-11-26"
 
 # Land Valuation Proceedings Act 1948
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1948/50-land-valuation-court-act-1948.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1948/50-land-valuation-court-act-1948.md) · [Official version](https://www.legislation.govt.nz/act/public/1948/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Former title:** Land Valuation Court Act 1948
 
@@ -837,12 +837,12 @@ For the purpose of enforcing any order of a Land Valuation Tribunal (other than 
 
 #### 39 Members of court or of Land Valuation Tribunals not to be deemed to be public servants
 
-No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the court or of any Land Valuation Tribunal.
+No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his being a member of the court or of any Land Valuation Tribunal.
 
 <details><summary>Amendment history</summary>
 
 - Section 39 heading: amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
-- Section 39: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 39: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 39: amended, on 1 September 1977, by [section 6(1)](../1977/15-land-valuation-proceedings-amendment-act-1977.md#DLM442575) of the Land Valuation Proceedings Amendment Act 1977 (1977 No 15).
 - Section 39: amended, on 1 November 1976, pursuant to [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -953,6 +953,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564)
@@ -966,8 +968,6 @@ Arbitration Act 1996 (1996 No 99): [section 18](../1996/99-arbitration-act-1996.
 Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md)
 
 Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Public Works Act 1981 (1981 No 35): [section 248(1)](../1981/35-public-works-act-1981.md#DLM48604)
 
