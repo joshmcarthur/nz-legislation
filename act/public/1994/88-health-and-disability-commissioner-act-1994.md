@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 20 October 1994
 
@@ -152,7 +152,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 **Minister** means the Minister of Health
 
-**Ministry** means the Ministry of Health, being the department of the Public Service referred to by that name
+**Ministry** means the Ministry of Health, being the department of the public service referred to by that name
 
 **services** means health services and disability services or both
 
@@ -184,6 +184,8 @@ An Act to promote and protect the rights of health consumers and disability serv
 - Section 2(1) **health services** paragraph (b)(iv): repealed, on 24 March 2020, by [section 17](../2020/6-abortion-legislation-act-2020.md#LMS237623) of the Abortion Legislation Act 2020 (2020 No 6).
 - Section 2(1) **health treatment**: inserted, on 1 November 2008, by [section 90(2)](../2008/28-human-tissue-act-2008.md#DLM1154304) of the Human Tissue Act 2008 (2008 No 28).
 - Section 2(1) **Human Rights Review Tribunal** or **Tribunal**: inserted, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 2(1) **Ministry**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+-
 - Section 2(1) **purchaser**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **registered health professional**: repealed, on 18 September 2004, by [section 3(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206868) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 2(2): added, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
@@ -1478,7 +1480,7 @@ fees, allowances, and expenses as if the parties or their representatives and th
 
 (1) Except as provided in [section 64(2)](#DLM334139), every person shall have the same privileges in relation to the giving of information to, the answering of questions put by, and the production of documents and things to the Commissioner or any employee of the Commissioner, as witnesses have in any court.
 
-(2) No person shall be required to supply any information to or to answer any question put by the Commissioner or any employee of the Commissioner in relation to any matter, or to produce to the Commissioner or any employee of the Commissioner any document or thing relating to any matter, in any case where compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on that person by the provisions of any Act or regulations, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) No person shall be required to supply any information to or to answer any question put by the Commissioner or any employee of the Commissioner in relation to any matter, or to produce to the Commissioner or any employee of the Commissioner any document or thing relating to any matter, in any case where compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on that person by the provisions of any Act or regulations, other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) No person shall be liable to prosecution for an offence against any enactment, other than [section 73](#DLM334169), by reason of that person’s compliance with any requirement of the Commissioner or any employee of the Commissioner under [section 62](#DLM334137).
 
@@ -1491,6 +1493,7 @@ fees, allowances, and expenses as if the parties or their representatives and th
 
 <details><summary>Amendment history</summary>
 
+- Section 63(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 63(4)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2050,6 +2053,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 3](../2020/6-abortion-legislation-act-2020.md#LMS237624)
 
