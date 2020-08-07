@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 20 April 2005
 
@@ -166,7 +166,8 @@ In this Act, unless the context otherwise requires,—
 - (a) means the legislative, executive, and judicial branches of the Government of New Zealand; and
 - (b) means the agencies or instruments of those branches of government; and
 - (c) includes (without limiting the agencies or instruments)—
-  - (i) departments as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; and
+  - (i) departments as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 including a departmental agency (as defined in that section) hosted by a department and an interdepartmental executive board (as defined in that section) serviced by a department; and
+  - (ia) interdepartmental ventures as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; and
   - (ii) Offices of Parliament as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989; and
   - (iii) State enterprises as defined in [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986; and
   - (iv) Crown entities as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
@@ -223,6 +224,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **chief executive**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 **department**: inserted, on 1 February 2011, by [section 4(3)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 - Section 4 **Minister**: substituted, on 1 February 2011, by [section 4(2)](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431110) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 4 **public office** paragraph (c)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **public office** paragraph (c)(ia): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **public office** paragraph (c)(x): repealed, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 4 **public office** paragraph (c)(xa): inserted, on 21 November 2016, by [section 28](../2015/63-harmful-digital-communications-act-2015.md#DLM6124419) of the Harmful Digital Communications Act 2015 (2015 No 63).
 
@@ -335,13 +338,14 @@ This Act binds the Crown.
 
 (1) There is an office of the Chief Archivist.
 
-(2) The Chief Archivist is the person for the time being appointed to that office by the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) The Chief Archivist is the person for the time being appointed to that office by the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 10(2): substituted, on 1 February 2011, by [section 6](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431122) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 10(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10(3): repealed, on 1 February 2011, by [section 6](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431122) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
 
 </details>
@@ -798,9 +802,15 @@ The Chief Archivist may give notice in writing directing the administrative head
 
 (1) The Chief Archivist must make an annual report to the Minister on the state of recordkeeping within public offices.
 
-(2) This report may be included in the annual report given to the Minister under [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(2) *\[Repealed\]*
 
 (3) The Minister must present the report of the Chief Archivist to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM345754"></a>
 
@@ -1555,15 +1565,21 @@ The following enactments are repealed:
 
 see section 2
 
+<a id="LMS168628"></a>
+
 #### 1 Title
 
 This Act is the [Public Records Amendment Act (No 2) 2010](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431105).
+
+<a id="LMS168629"></a>
 
 #### 2 Commencement
 
 This Act comes into force on 1 February 2011.
 
 ### Transfer of employees of Archives New Zealand and related matters
+
+<a id="LMS168631"></a>
 
 #### 18 Transfer of Archives New Zealand employees to department
 
@@ -1586,6 +1602,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
