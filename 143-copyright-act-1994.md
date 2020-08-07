@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 15 December 1994
 
@@ -8485,7 +8485,7 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 
 (3) The other persons shall be appointed as members of the Tribunal by the Governor-General on the recommendation of the Minister.
 
-(4) No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by virtue merely of his or her appointment to the Tribunal.
+(4) No person shall be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by virtue merely of his or her appointment to the Tribunal.
 
 (5) For the purposes of this Part, except for the reference in subsection (3), a reference to a **member** or **members** includes the chairperson.
 
@@ -8497,6 +8497,7 @@ The Tribunal constituted by section 30 of the Copyright Act 1962 and known as th
 - Section 206(1): amended, on 14 November 2018, by [section 8(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374143) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 - Section 206(2)(a): substituted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 206(3): amended, on 26 March 2015, by [section 4(2)](../2015/11-copyright-amendment-act-2015.md#DLM6402508) of the Copyright Amendment Act 2015 (2015 No 11).
+- Section 206(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 206(5): inserted, on 14 November 2018, by [section 8(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374143) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -10663,6 +10664,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
