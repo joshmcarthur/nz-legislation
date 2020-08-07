@@ -9,9 +9,9 @@ assent: "1965-09-17"
 
 # Building Societies Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/22-building-societies-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/22-building-societies-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/22-building-societies-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/22/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 September 1965
 
@@ -176,13 +176,13 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM
 
 #### 3 Registrar of Building Societies
 
-For the purposes of this Act, there shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar of Building Societies.
+For the purposes of this Act, there shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Registrar of Building Societies.
 
 1908 No 18 s 4; 1955 No 97 s 3(1)
 
 <details><summary>Amendment history</summary>
 
-- Section 3: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 3: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -190,7 +190,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 
 #### 4 Deputy Registrars of Building Societies
 
-(1) There may also be 1 or more Deputy Registrars of Building Societies appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) There may also be 1 or more Deputy Registrars of Building Societies appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) A Deputy Registrar has and may exercise the powers, duties, and functions of the Registrar under this Act (subject to the control of the Registrar).
 
@@ -199,6 +199,7 @@ For the purposes of this Act, there shall from time to time be appointed under t
 <details><summary>Amendment history</summary>
 
 - Section 4: replaced, on 20 September 2007, by [section 4](../2007/43-building-societies-amendment-act-2007.md#DLM968052) of the Building Societies Amendment Act 2007 (2007 No 43).
+- Section 4(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4264,6 +4265,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 1](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85573)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -4307,8 +4310,6 @@ Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16): [section 2](
 Building Societies Amendment Act 1989 (1989 No 111)
 
 Trustee Amendment Act 1988 (1988 No 119): [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 [Building Societies Amendment Act 1987](../1987/175-building-societies-amendment-act-1987.md#DLM123660) (1987 No 175)
 
