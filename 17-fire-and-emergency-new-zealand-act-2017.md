@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 11 May 2017
 
@@ -700,9 +700,15 @@ FENZ must prepare and issue a fire plan for each local area, including policies 
 
 (6) [Sections 73(1) to (3)](../2004/115-crown-entities-act-2004.md#DLM330308), [74(1)](../2004/115-crown-entities-act-2004.md#DLM330309), and [76(2)](../2004/115-crown-entities-act-2004.md#DLM330311) of the Crown Entities Act 2004 do not apply to any delegations or subdelegations made under this section.
 
-(7) In this section, **private sector** means any person or organisation outside the State services as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(7) In this section, **private sector** means any person or organisation outside the State services as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 1975 No 42 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 24(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6678694"></a>
 
@@ -760,11 +766,17 @@ The board must notify the FENZ personnel of every appointment (other than that o
 
 (1) The board must put in place for FENZ a procedure for reviewing appointments made within FENZ that are the subject of any complaint by FENZ personnel.
 
-(2) The procedure must comply with the guidelines prescribed by the State Services Commission for such review procedures.
+(2) The procedure must comply with the guidelines prescribed by the Public Service Commission for such review procedures.
 
 (3) Nothing in this section relates to an acting appointment.
 
 1975 No 42 [s 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7141304"></a>
 
@@ -1170,11 +1182,11 @@ The authorised person may, instead of acting personally, direct any personnel to
 
 1977 No 52 [ss 20(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), [21(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
-2020-09-24
+2020-12-23
 
 [Fire and Emergency New Zealand Act 2017](#DLM6712700)
 
-Subsections (2A) and (2B) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+Subsections (2A) and (2B) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 was renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is further renewed under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -3238,8 +3250,8 @@ In this subpart, unless the context otherwise requires,—
 (1) FENZ may, by notice in writing, appoint any of the following as a FENZ inspector:
 
 - (a) FENZ personnel:
-- (b) an employee of a department (within the meaning of the State Sector Act 1988):
-- (c) an employee of the State services (within the meaning of the State Sector Act 1988):
+- (b) an employee of a department (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)):
+- (c) a public service employee as defined in [section 65](../2020/40-public-service-act-2020.md#LMS261330) of the Public Service Act 2020:
 - (d) a statutory officer:
 - (e) a prescribed person:
 - (f) any other person who FENZ is satisfied—
@@ -3256,6 +3268,13 @@ In this subpart, unless the context otherwise requires,—
 - (b) performs duties expressly conferred on the person because of his or her office by an enactment.
 
 2015 No 70 [s 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147)
+
+<details><summary>Amendment history</summary>
+
+- Section 166(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 166(1)(c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS153397"></a>
 
@@ -5202,6 +5221,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
