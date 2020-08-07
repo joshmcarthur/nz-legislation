@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 16 May 2002
 
@@ -133,9 +133,9 @@ In this Act, unless the context otherwise requires,—
 
 #### 5 Surveyor-General
 
-(1) A person must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to hold office as the Surveyor-General.
+(1) A person must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to hold office as the Surveyor-General.
 
-(2) No person may be appointed to hold office as Surveyor-General, and no person may be directed under [section 62(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to exercise or perform any power, act, or duty of the Surveyor-General, unless the person is or has been—
+(2) No person may be appointed to hold office as Surveyor-General, and no person may be directed under [clause 2(1)](../2020/40-public-service-act-2020.md#LMS219507) of Schedule 8 of the Public Service Act 2020 to exercise or perform any power, act, or duty of the Surveyor-General, unless the person is or has been—
 
 - (a) a licensed cadastral surveyor; or
 - (b) a registered surveyor under the Survey Act 1986; or
@@ -143,15 +143,23 @@ In this Act, unless the context otherwise requires,—
 
 (3) The office of Surveyor-General may be held in conjunction with the office of chief executive.
 
-(4) However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under [section 35(11)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.
+(4) However, a chief executive who has, at any time, been appointed to the office of chief executive in accordance with a direction given under [clause 3(15)(a)](../2020/40-public-service-act-2020.md#LMS173675) of Schedule 7 of the Public Service Act 2020 may not, at any time, hold the office of Surveyor-General in conjunction with the office of chief executive.
 
 1986 No 123 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM142448"></a>
 
 #### 6 Deputy Surveyor-General
 
-(1) A person must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to hold office as the Deputy Surveyor-General.
+(1) A person must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to hold office as the Deputy Surveyor-General.
 
 (2) The Deputy Surveyor-General has and may exercise, subject to the control of the Surveyor-General, all the functions, duties, and powers of the Surveyor-General.
 
@@ -161,6 +169,12 @@ In this Act, unless the context otherwise requires,—
 - (b) the Surveyor-General is absent from duty.
 
 1986 No 123 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM142449"></a>
 
@@ -1586,6 +1600,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
