@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 13 June 1973
 
@@ -221,7 +221,7 @@ whichever amount is smaller.
 
 (2) The ratepayer in respect of any residential property may in any rating year apply to that territorial authority for a rebate in accordance with [section 3](#DLM409673) of the rates due and payable in respect of that property for that rating year.
 
-(3) Every such application shall be made on a form provided for the purpose by the Secretary for Local Government, shall be verified by the declaration of the applicant, and shall be left at the public office of the territorial authority or sent by post addressed to that office.
+(3) Every such application shall be made on a form approved for the purpose by the Secretary for Local Government, shall be verified in writing by the applicant, and shall be left at the public office of the territorial authority or sent by post addressed to that office.
 
 (4) Where the amount of any water charges payable to the territorial authority, or of any rates payable to a local authority other than the territorial authority, in respect of the property for the rating year in which the application is made is not known at the time when the application is made, then, for the purpose of determining the amount of the rebate to which the ratepayer is entitled, the amount of those water charges or rates, as the case may be, payable in respect of the property for the rating year shall be deemed to be the same amount as the amount that was payable for the immediately preceding rating year.
 
@@ -237,7 +237,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 <details><summary>Amendment history</summary>
 
-- Section 5(3): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 5(3): amended, on 7 August 2020, by [section 4(a)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258139) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 5(3): amended, on 7 August 2020, by [section 4(b)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258139) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 5(4): replaced, on 1 April 1979, by [section 4](../1978/35-rates-rebate-amendment-act-1978.md#DLM21214) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 5(5): amended, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 5(5) proviso: amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
@@ -254,8 +255,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 (2) Every application under this section shall—
 
-- (a) be made on a form provided for the purpose by the Secretary for Local Government; and
-- (b) be verified by the declaration of the applicant; and
+- (a) be made on a form approved for the purpose by the Secretary for Local Government; and
+- (b) be verified in writing by the applicant; and
 - (c) be accompanied by the receipts for the rates in respect of which the refund is claimed; and
 - (d) be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority), or sent by post addressed to that office.
 
@@ -266,6 +267,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 <details><summary>Amendment history</summary>
 
 - Section 6: replaced, on 1 April 1979, by [section 5(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
+- Section 6(2)(a): amended, on 7 August 2020, by [section 5(1)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258140) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 6(2)(b): amended, on 7 August 2020, by [section 5(2)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258140) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 6(4): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
 </details>
@@ -281,8 +284,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 (2) Every application under this section shall—
 
-- (a) be made on a form provided for the purpose by the Secretary for Local Government; and
-- (b) be verified by the declaration of the applicant; and
+- (a) be made on a form approved for the purpose by the Secretary for Local Government; and
+- (b) be verified in writing by the applicant; and
 - (c) be accompanied by a certificate in writing signed by the person appearing in the rate records as the occupier of the rateable property of which the owner-occupier flat forms part and specifying—
   - (i) the total amount of the rates payable in respect of that rateable property for the rating year; and
   - (ii) the amount contributed by the applicant in respect of those rates, or, where no part of the annual contribution made by the applicant was specifically made in respect of rates, the amount of that contribution and the total amount of the annual contributions made by all the owners of owner-occupier flats on the property; and
@@ -299,7 +302,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 <details><summary>Amendment history</summary>
 
-- Section 7(2)(b): amended, on 1 April 1977, by section 3(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 7(2)(a): amended, on 7 August 2020, by [section 6(1)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258141) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 7(2)(b): amended, on 7 August 2020, by [section 6(2)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258141) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 7(2)(d): replaced, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 7(5): replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 
@@ -323,8 +327,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 (4) An application for a refund must—
 
-- (a) be made on a form provided for the purpose by the Secretary for Local Government; and
-- (b) be verified by the declaration of the resident; and
+- (a) be made on a form approved for the purpose by the Secretary for Local Government; and
+- (b) be verified in writing by the resident; and
 - (c) be accompanied by a certificate in writing signed by the operator of the retirement village specifying—
   - (i) the total amount of the rates payable in respect of that retirement village for the rating year; and
   - (ii) the amount of the resident’s rates contribution, and if subsection (5) applies, the amount of the resident’s annual contribution and the total amount of the annual contributions made by all residents of the retirement village; and
@@ -353,6 +357,8 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 - Section 7A: inserted (with effect from 1 July 2018), on 3 February 2018, by [section 5](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515106) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 7A(1)(a): replaced, on 21 March 2019, by [section 35](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49096) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
+- Section 7A(4)(a): amended, on 7 August 2020, by [section 7(1)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258142) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
+- Section 7A(4)(b): amended, on 7 August 2020, by [section 7(2)](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258142) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 
 </details>
 
@@ -395,12 +401,13 @@ provided that the amount of a penalty added under [section 57](../2002/6-local-g
 
 #### 9 Refund to territorial authorities of rebates granted
 
-(1) Where any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to [section 8(1)(d)](#DLM409709)) or any person has been granted a refund of rates under [section 6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), the Secretary for Local Government shall, on application made to him by the territorial authority on a form provided by him for the purpose, and being satisfied that the rebate or refund has been properly granted in accordance with [section 5](#DLM409689), [6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), as the case may be, refund the amount of the rebate or refund to the territorial authority out of money appropriated by Parliament.
+(1) Where any ratepayer has been granted a rebate of rates pursuant to [section 5](#DLM409689) (including any payment made to the ratepayer pursuant to [section 8(1)(d)](#DLM409709)) or any person has been granted a refund of rates under [section 6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), the Secretary for Local Government shall, on application made to him by the territorial authority on a form approved by him for the purpose, and being satisfied that the rebate or refund has been properly granted in accordance with [section 5](#DLM409689), [6](#DLM409698), [7](#DLM409702), or [7A](#LMS10174), as the case may be, refund the amount of the rebate or refund to the territorial authority out of money appropriated by Parliament.
 
 (2) The Secretary for Local Government may from time to time pay to any territorial authority, out of money appropriated by Parliament, such amounts as the Secretary thinks fit by way of advances in anticipation of refunds to be made to the territorial authority pursuant to subsection (1).
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1): amended, on 7 August 2020, by [section 8](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258143) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 9(1): amended (with effect from 1 July 2018), on 3 February 2018, by [section 6(a)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515109) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 9(1): amended (with effect from 1 July 2018), on 3 February 2018, by [section 6(b)](../2018/1-rates-rebate-retirement-village-residents-amendment-act-2018.md#DLM7515109) of the Rates Rebate (Retirement Village Residents) Amendment Act 2018 (2018 No 1).
 - Section 9(1): amended, on 1 April 1979, by [section 5(2)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21215) of the Rates Rebate Amendment Act 1978 (1978 No 35).
@@ -478,25 +485,13 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 <a id="DLM409735"></a>
 
-#### 13 Declarations
+#### 13 Form of verification
 
-(1) Any declaration required for the purposes of this Act may be made before any of the following persons:
-
-- (a) a person authorised to receive statutory declarations in accordance with [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957:
-- (b) an officer of a territorial authority authorised for the purpose by that authority:
-- (c) *\[Repealed\]*
-- (d) any person authorised for the purpose by the Minister of Local Government, by notice in the *Gazette*.
-
-(2) An officer authorised to receive declarations pursuant to paragraph (b) of subsection (1) may be an officer authorised by name or as the holder for the time being of any specified office in the service of the territorial authority.
-
-(3) A person authorised to receive declarations pursuant to paragraph (d) of subsection (1) may be a person authorised by name or as the holder for the time being of any specified office or as a person engaged in any specified profession, occupation, or calling.
+An application that is required to be verified in writing for the purposes of this Act must be verified in a manner and form approved by the Secretary for Local Government.
 
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 1 April 1977, by section 3(1) of the Rates Rebate Amendment Act 1976 (1976 No 32).
-- Section 13(1)(c): repealed, on 1 July 1994, by [section 5(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332320) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 13(2): amended, on 1 July 1994, by [section 5(2)(a)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332320) of the Rates Rebate Amendment Act 1994 (1994 No 58).
-- Section 13(2): amended, on 1 July 1994, by [section 5(2)(b)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332320) of the Rates Rebate Amendment Act 1994 (1994 No 58).
+- Section 13: replaced, on 7 August 2020, by [section 9](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258146) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 
 </details>
 
@@ -506,7 +501,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 (1) Every person commits an offence who,—
 
-- (a) for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
+- (a) for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or verification knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 - (b) refuses or fails to comply with any requirement under [section 11](#DLM409729), or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
 
 (2) Every person who commits an offence against this Act is liable on conviction before a District Court Judge to imprisonment for a term not exceeding 12 months or to a fine not exceeding $500, or to both.
@@ -516,6 +511,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 <details><summary>Amendment history</summary>
 
 - Section 14(1): amended, on 1 April 1977, by section 4(1)(a) of the Rates Rebate Amendment Act 1976 (1976 No 32).
+- Section 14(1)(a): amended, on 7 August 2020, by [section 10](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258147) of the Rates Rebate (Statutory Declarations) Amendment Act 2020 (2020 No 44).
 - Section 14(1)(a): amended, on 1 April 1977, by section 4(1)(b) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): replaced, on 1 April 1977, by section 4(2) of the Rates Rebate Amendment Act 1976 (1976 No 32).
 - Section 14(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -539,6 +535,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Rates Rebate (Statutory Declarations) Amendment Act 2020](../2020/44-rates-rebate-statutory-declarations-amendment-act-2020.md#LMS258128) (2020 No 44)
 
 [Rates Rebate (Specified Amounts) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/127-rates-rebate-specified-amounts-order-2020.md) (LI 2020/127)
 
