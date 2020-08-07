@@ -9,9 +9,9 @@ assent: "2014-05-19"
 
 # Heritage New Zealand Pouhere Taonga Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/26/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 19 May 2014
 
@@ -245,7 +245,7 @@ In this Act, unless the context otherwise requires,—
 
 In order to recognise and respect the Crown's responsibility to give effect to the Treaty of Waitangi (Te Tiriti o Waitangi), this Act provides,—
 
-- (a) in section 10, for the appointment, in consultation with the Minister of Māori Affairs, of at least 3 members of the Board of Heritage New Zealand Pouhere Taonga who are qualified for appointment having regard to their knowledge of te ao Māori and tikanga Māori; and
+- (a) in [section 10](#DLM4005509), for the appointment, in consultation with the Minister of Māori Affairs, of at least 3 members of the Board of Heritage New Zealand Pouhere Taonga who are qualified for appointment having regard to their knowledge of te ao Māori and tikanga Māori; and
 - (b) in [sections 13](#DLM4005511) and [14](#DLM4005512), that Heritage New Zealand Pouhere Taonga—
   - (i) has functions that relate to wāhi tūpuna, wāhi tapu, and wāhi tapu areas; and
   - (ii) has the powers to carry out those functions, including the power to be a heritage protection authority under [Part 8](../1991/69-resource-management-act-1991.md#DLM236204) of the Resource Management Act 1991; and
@@ -469,7 +469,7 @@ This Act binds the Crown.
 
 #### 18 Amendments to general policy statements
 
-(1) Heritage New Zealand Pouhere Taonga may amend a statement of general policy adopted under section 17 as necessary to adapt the statement to changing circumstance or in accordance with increased knowledge.
+(1) Heritage New Zealand Pouhere Taonga may amend a statement of general policy adopted under [section 17](#DLM4005518) as necessary to adapt the statement to changing circumstance or in accordance with increased knowledge.
 
 (2) If a statement of general policy is amended, [section 17(2) and (3)](#DLM4005518) apply, unless the Board resolves on reasonable grounds that those provisions need not be followed.
 
@@ -503,7 +503,7 @@ Despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Cr
 
 - (a) enter into a heritage covenant under [section 39](#DLM4005548):
 - (b) declare an archaeological site under [section 43(1)](#DLM5283429):
-- (c) grant an authority under section 48, if the costs of an investigation or scientific investigation are likely to exceed $100,000:
+- (c) grant an authority under [section 48](#DLM4005568), if the costs of an investigation or scientific investigation are likely to exceed $100,000:
 - (d) confirm entries on the New Zealand Heritage List/Rārangi Kōrero under [section 73(1)(a)](#DLM5034924):
 - (e) vary an entry on, or remove an entry from, the New Zealand Heritage List/Rārangi Kōrero under [section 78](#DLM5034931):
 - (f) acquire or dispose of real property:
@@ -929,7 +929,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 - (d) a description of each archaeological site to which the application relates and the location of each site; and
 - (e) a description of the activity for which the authority is sought; and
 - (f) a description of how the proposed activity will modify or destroy each archaeological site; and
-- (g) except in the case of an application made under section 44(b), an assessment of—
+- (g) except in the case of an application made under [section 44(b)](#DLM4005562), an assessment of—
   - (i) the archaeological, Māori, and other relevant values of the archaeological site in the detail that is appropriate to the scale and significance of the proposed activity and the proposed modification or destruction of the archaeological site; and
   - (ii) the effect of the proposed activity on those values; and
 - (h) a statement as to whether consultation with tangata whenua, the owner of the relevant land (if the applicant is not the owner), or any other person likely to be affected—
@@ -952,7 +952,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 #### 47 Processing of applications for authorities
 
-(1) Not later than 5 working days after receiving an application under [section 44](#DLM4005562), Heritage New Zealand Pouhere Taonga must, if it is satisfied that the application includes all of the information required by section 46,—
+(1) Not later than 5 working days after receiving an application under [section 44](#DLM4005562), Heritage New Zealand Pouhere Taonga must, if it is satisfied that the application includes all of the information required by [section 46](#DLM4005564),—
 
 - (a) determine,—
   - (i) in the case of an application for an authority made under [section 44(a) or (c)](#DLM4005562), whether the assessment required by [section 46(2)(g)](#DLM4005564) is adequate:
@@ -1009,7 +1009,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 - (a) 20 working days after the date on which an application is accepted under [section 47(1)(b)](#DLM4005565); or
 - (b) 30 working days after the date on which an application is accepted under [section 47(1)(b)](#DLM4005565), if Heritage New Zealand Pouhere Taonga has decided that it is necessary for it to undertake its own assessment of the Māori values associated with the site to which the application relates; or
-- (c) 40 working days after the date on which an application is accepted under [section 47(1)(b)](#DLM4005565) in any case where, in the opinion of Heritage New Zealand Pouhere Taonga, the complexity of the matter, as established by the assessment required by section 46(2)(g), requires that additional time.
+- (c) 40 working days after the date on which an application is accepted under [section 47(1)(b)](#DLM4005565) in any case where, in the opinion of Heritage New Zealand Pouhere Taonga, the complexity of the matter, as established by the assessment required by [section 46(2)(g)](#DLM4005564), requires that additional time.
 
 (2) An application under [section 44(b)](#DLM4005562) (including for an approval required under [section 45](#DLM5283430)) must be determined and notice given of the determination not later than 20 working days after it is accepted under [section 47(1)(b)(i)](#DLM4005565).
 
@@ -1264,7 +1264,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 (1) This subpart provides a process for obtaining an emergency authority to undertake an activity that will or may modify or destroy an archaeological site or sites located in an area or a district over which a state of emergency is declared, or a transition period is notified, under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
 
-(2) Unless otherwise expressly provided for, this subpart applies instead of subpart 2 if an emergency authority is sought and granted within 12 months after the state of emergency is terminated under [section 72](#DLM5034923), or the transition period is terminated under [section 94E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), of the Civil Defence Emergency Management Act 2002, or such further time as is reasonably necessary in the circumstances.
+(2) Unless otherwise expressly provided for, this subpart applies instead of [subpart 2](#DLM4005557) if an emergency authority is sought and granted within 12 months after the state of emergency is terminated under [section 72](#DLM5034923), or the transition period is terminated under [section 94E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), of the Civil Defence Emergency Management Act 2002, or such further time as is reasonably necessary in the circumstances.
 
 <details><summary>Amendment history</summary>
 
@@ -1367,7 +1367,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 (2) A notice of appeal must—
 
 - (a) set out the matters required by [section 58(3)(a) and (b)](#DLM4005583); and
-- (b) be lodged with the Environment Court not later than 14 days after notice of the decision is given under section 62(6); and
+- (b) be lodged with the Environment Court not later than 14 days after notice of the decision is given under [section 62(6)](#DLM4005588); and
 - (c) be served as required by [section 58(3)(c) and (d)](#DLM4005583), but not later than 3 days after being lodged with the Environment Court.
 
 (3) The provisions of [section 59](#DLM4005584) apply, with the necessary modifications, to an appeal under this section.
@@ -1419,7 +1419,7 @@ The following applications may be made by any person to Heritage New Zealand Pou
 
 (1) Heritage New Zealand Pouhere Taonga may enter any historic place or historic area in the New Zealand Heritage List/Rārangi Kōrero if it is satisfied that the place or area has aesthetic, archaeological, architectural, cultural, historical, scientific, social, spiritual, technological, or traditional significance or value.
 
-(2) Heritage New Zealand Pouhere Taonga may assign the status of Category 1 or Category 2 to any historic place, having regard to the nature of the places to which those categories may be assigned (as described in section 65(4)(a)).
+(2) Heritage New Zealand Pouhere Taonga may assign the status of Category 1 or Category 2 to any historic place, having regard to the nature of the places to which those categories may be assigned (as described in [section 65(4)(a)](#DLM5034912)).
 
 (3) Heritage New Zealand Pouhere Taonga may assign a status under subsection (2) only if it is satisfied that the place has significance or value in relation to 1 or more of the following criteria:
 
@@ -2083,9 +2083,15 @@ In this subpart, **place**—
 (2) In this section, **public body** means—
 
 - (a) a Minister of the Crown:
-- (b) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) a Crown entity described in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004 and any other entity declared to be a Crown entity for the purposes of that section:
 - (d) the Armed Forces as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 97(2)(b): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM4005631"></a>
 
@@ -3707,6 +3713,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
