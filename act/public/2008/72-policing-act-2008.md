@@ -9,15 +9,15 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 16 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -117,8 +117,8 @@ In this Act, unless the context otherwise requires,—
 
 **State services superannuation scheme** means any superannuation scheme to which Police employees may belong or are required to belong, being a superannuation scheme—
 
-- (a) established under [section 84A(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 by the Commissioner; or
-- (b) arranged under [section 84A(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or (c) of the State Sector Act 1988 by the Commissioner
+- (a) established under [clause 13(a)](../2020/40-public-service-act-2020.md#LMS219532) of Schedule 8 of the Public Service Act 2020 by the Commissioner; or
+- (b) arranged under [clause 13(b) or (c)](../2020/40-public-service-act-2020.md#LMS219532) of Schedule 8 of the Public Service Act 2020 by the Commissioner
 
 **supervisor** means, in relation to a Police employee,—
 
@@ -128,6 +128,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **criminal court process**: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **State services superannuation scheme** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **State services superannuation scheme** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -245,10 +247,16 @@ Nothing in [sections 8 to 10](#DLM1102186)—
 
 #### 14 Appointment process
 
-The State Services Commissioner—
+The Public Service Commissioner—
 
 - (a) is responsible for managing the process for the appointment of the Commissioner and any Deputy Commissioners:
 - (b) must provide advice on nominations for Commissioner and any Deputy Commissioners to the Prime Minister and the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1102194"></a>
 
@@ -1125,9 +1133,15 @@ Nothing in [principles 2, 3, or 10](https://github.com/joshmcarthur/nz-legislati
 
 #### 58 Employment principles
 
-Subject to this Act, the Commissioner must operate a personnel policy that complies with the principle of being a good employer by following, as if he or she were the chief executive of a Department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+Subject to this Act, the Commissioner must operate a personnel policy that complies with the principle of being a good employer by following, as if he or she were the chief executive of a Department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 1958 No 109 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 58: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1102272"></a>
 
@@ -1161,9 +1175,15 @@ The Commissioner must notify Police employees of every appointment (other than t
 
 #### 62 Review of appointments
 
-[Section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relates to review of appointments) applies in respect of any appointment made by the Commissioner under [section 18](#DLM1102199) as if the Police were a Department and the Commissioner were the chief executive of that Department.
+[Clause 5](../2020/40-public-service-act-2020.md#LMS356996) of Schedule 8 of the Public Service Act 2020 (which relates to review of appointments) applies in respect of any appointment made by the Commissioner under [section 18](#DLM1102199) as if the Police were a Department and the Commissioner were the chief executive of that Department.
 
 1958 No 109 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 62: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1102276"></a>
 
@@ -1231,15 +1251,24 @@ The Commissioner must notify Police employees of every appointment (other than t
 
 <a id="DLM1102280"></a>
 
-#### 66 Consultation with, and participation by, State Services Commissioner
+#### 66 Consultation with, and participation by, Public Service Commissioner
 
-(1) Before entering into negotiations for terms and conditions of employment of Police employees, the Commissioner must consult with the State Services Commissioner over the terms and conditions of employment to be negotiated.
+(1) Before entering into negotiations for terms and conditions of employment of Police employees, the Commissioner must consult with the Public Service Commissioner over the terms and conditions of employment to be negotiated.
 
-(2) The State Services Commissioner may at any time, either before or during the negotiations, indicate to the Commissioner that he or she wishes to participate with the Commissioner in the negotiation or continued negotiation of the conditions of employment of Police employees.
+(2) The Public Service Commissioner may at any time, either before or during the negotiations, indicate to the Commissioner that he or she wishes to participate with the Commissioner in the negotiation or continued negotiation of the conditions of employment of Police employees.
 
-(3) If the State Services Commissioner indicates that he or she wishes to participate, the Commissioner must allow the State Services Commissioner to participate in the negotiations.
+(3) If the Public Service Commissioner indicates that he or she wishes to participate, the Commissioner must allow the Public Service Commissioner to participate in the negotiations.
 
 1958 No 109 [ss 67(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [75(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 66 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 66(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 66(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 66(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1102281"></a>
 
@@ -1261,15 +1290,22 @@ The Commissioner must notify Police employees of every appointment (other than t
 
 #### 68 State services superannuation schemes
 
-(1) The Commissioner may exercise in respect of Police employees the powers conferred by [section 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (which relates to the establishment of superannuation schemes for employees) on any employer in the State services.
+(1) The Commissioner may exercise in respect of Police employees the powers conferred by [clause 13](../2020/40-public-service-act-2020.md#LMS219532) of Schedule 8 of the Public Service Act 2020 (which relates to the establishment of superannuation schemes for employees) on any employer in the State services.
 
-(2) [Sections 84A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [84B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply accordingly with all necessary modifications.
+(2) [Clauses 13](../2020/40-public-service-act-2020.md#LMS219532) and [14](../2020/40-public-service-act-2020.md#LMS219533) of Schedule 8 of the Public Service Act 2020 apply accordingly with all necessary modifications.
 
 (3) Subsection (4) applies to all constables or any class or description of constables who are not members of the Government Superannuation Fund Police Sub-Scheme.
 
 (4) The Commissioner may make it a condition of employment of employees to whom this subsection applies that those employees contribute to a State services superannuation scheme.
 
 1958 No 109 [ss 26A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md), [67(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 68(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 68(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Strikes and lockouts involving constables
 
@@ -2050,9 +2086,16 @@ In any proceedings,—
 
 <a id="DLM1102338"></a>
 
-#### 100 Scope of review by State Services Commissioner
+#### 100 Scope of review by Public Service Commissioner
 
-If the State Services Commissioner is directed or requested under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 to carry out, under [section 6(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act, a review of the performance of the Police, that review may relate only to the matters referred to in [section 16(1)](#DLM1102195).
+If the Public Service Commissioner is directed or requested under [clause 5](../2020/40-public-service-act-2020.md#LMS170336) of Schedule 3 of the Public Service Act 2020 to carry out, under [section 44(d)(ii)](../2020/40-public-service-act-2020.md#LMS356898) of that Act, a review of the performance of the Police, that review may relate only to the matters referred to in [section 16(1)](#DLM1102195).
+
+<details><summary>Amendment history</summary>
+
+- Section 100 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 100: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1102339"></a>
 
@@ -3524,6 +3567,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 24](../2018/27-statutes-amendment-act-2018.md#DLM7227162)
 
