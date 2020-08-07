@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 July 1987
 
@@ -1135,6 +1135,14 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
   - (ii) if the land is supplied with drinking water by a networked supplier, any conditions that are applicable to that supply:
   - (iii) if the land is supplied with water by the owner of the land, any information the territorial authority has about the supply:
 - (c) information relating to any rates owing in relation to the land:
+- (ca) if the land concerned is located in a levy area that is subject to a levy order under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), information about—
+  - (i) the levy period:
+  - (ii) how liability for a levy on the land is assessed:
+  - (iii) amounts of any unpaid levy:
+- (cb) if the land concerned is located in a project area that is subject to a targeted rates order under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693), information about—
+  - (i) the financial years to which the order applies; and
+  - (ii) how liability for targeted rates under that Act on the land is calculated; and
+  - (iii) amounts of any unpaid targeted rates under that Act:
 - (d) information concerning any consent, certificate, notice, order, or requisition affecting the land or any building on the land previously issued by the territorial authority (whether under the Building Act 1991, the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), or any other Act):
 - (da) the information required to be provided to a territorial authority under [section 362T(2)](../2004/72-building-act-2004.md#DLM6371148) of the Building Act 2004:
 - (e) information concerning any certificate issued by a building certifier pursuant to the Building Act 1991 or the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
@@ -1156,6 +1164,8 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 - Section 44A: inserted, on 1 December 1992, by section 2 of the Local Government Official Information and Meetings Amendment Act (No 2) 1991 (1991 No 151).
 - Section 44A(2)(ba): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 44A(2)(bb): inserted, on 1 July 2008, by [section 18](../2007/92-health-drinking-water-amendment-act-2007.md#DLM970056) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 44A(2)(ca): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+- Section 44A(2)(cb): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 44A(2)(d): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 - Section 44A(2)(da): inserted, on 28 November 2013, by [section 77](../2013/100-building-amendment-act-2013.md#DLM3957686) of the Building Amendment Act 2013 (2013 No 100).
 - Section 44A(2)(e): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1328,11 +1338,11 @@ The only provisions of this Part that apply to the following local authorities a
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1363,11 +1373,11 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1475,11 +1485,11 @@ and shall be dealt with by that local authority accordingly.
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020–go2681) expires on 24 September 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -2078,6 +2088,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
