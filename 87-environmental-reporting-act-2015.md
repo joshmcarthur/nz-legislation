@@ -9,9 +9,9 @@ assent: "2015-09-28"
 
 # Environmental Reporting Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/87-environmental-reporting-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/87/en/2016-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/87-environmental-reporting-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/87-environmental-reporting-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/87/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 June 2016
+**Version as at:** 7 August 2020
 
 **Assent:** 28 September 2015
 
@@ -42,7 +42,7 @@ This Act comes into force on the earlier of the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 2(a): this Act brought into force, on 27 June 2016, by the [Environmental Reporting Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/126-environmental-reporting-act-commencement-order-2016.md#DLM6855100) (LI 2016/126).
+- Section 2(a): this Act brought into force, on 27 June 2016, by [clause 2](../../../secondary-legislation/pco-drafted/2016/126-environmental-reporting-act-commencement-order-2016.md#DLM6855105) of the Environmental Reporting Act Commencement Order 2016 (LI 2016/126).
 
 </details>
 
@@ -91,7 +91,7 @@ In this Act, unless the context otherwise requires,—
 - (b) includes the animals, vegetation, and structures associated with the freshwater domain; and
 - (c) does not include atmospheric water or water that forms part of the marine domain
 
-**Government Statistician** means the Government Statistician appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**Government Statistician** means the Government Statistician appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
 
 **impact category** means the matters that may be impacted upon by the state of the environment or changes to the state of the environment, as listed in [sections 8(1)(c)](#DLM5941155) and [11(1)(c)](#DLM5941159)
 
@@ -129,6 +129,12 @@ In this Act, unless the context otherwise requires,—
 **te ao Māori** means Māori world view
 
 **topic** means a topic prescribed for a synthesis report or a domain report in regulations made under [section 19](#DLM5941170).
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **Government Statistician**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6425318"></a>
 
@@ -369,5 +375,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Environmental Reporting Act Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/126-environmental-reporting-act-commencement-order-2016.md#DLM6855100) (LI 2016/126)
