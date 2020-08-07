@@ -9,9 +9,9 @@ assent: "2004-07-06"
 
 # Secondhand Dealers and Pawnbrokers Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/70/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 6 July 2004
 
@@ -1834,11 +1834,12 @@ A licensed pawnbroker may not dispose of pawned goods on or before the redemptio
 
 (1) All Licensing Authorities and any Deputy Licensing Authority must be paid fees and expenses in accordance with the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies, as if each Licensing Authority were the chairperson of a statutory body and any Deputy Licensing Authority were a member of that body.
 
-(2) For the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), a Licensing Authority or Deputy Licensing Authority is not, by reason merely of that appointment, employed in the service of the Crown.
+(2) For the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) and the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), a Licensing Authority or Deputy Licensing Authority is not, by reason merely of that appointment, employed in the service of the Crown.
 
 <details><summary>Amendment history</summary>
 
 - Section 72(1): replaced, on 14 November 2018, by [section 293](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374626) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Section 72(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2388,6 +2389,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 38](../2019/56-statutes-amendment-act-2019.md#LMS59096)
 
