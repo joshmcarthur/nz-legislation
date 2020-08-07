@@ -9,11 +9,19 @@ assent: "2010-12-20"
 
 # Research, Science, and Technology Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/131-research-science-and-technology-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/131-research-science-and-technology-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/131-research-science-and-technology-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/131/en/2010-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/131-research-science-and-technology-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/131-research-science-and-technology-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/131-research-science-and-technology-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/131/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 20 December 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -51,7 +59,7 @@ In this Act, unless the context otherwise requires,—
 
 **chief executive** means the chief executive of the Ministry
 
-**employee** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**employee** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **former department** means the Ministry of Research, Science, and Technology
 
@@ -72,7 +80,14 @@ In this Act, unless the context otherwise requires,—
 
 **specified RS&T funding** has the meaning set out in [section 5](#DLM3431026)
 
-**State services** has the same meaning as it has in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+**State services** has the same meaning as it has in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **employee**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3431026"></a>
 
@@ -189,7 +204,7 @@ This Act binds the Crown.
 (2) If functions are delegated to the chief executive under subsection (1),—
 
 - (a) the chief executive is not responsible to the Minister for the performance or exercise of those functions but must act independently; and
-- (b) the chief executive may delegate those functions to employees or holders of specified offices in the Ministry under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (b) the chief executive may delegate those functions to employees or holders of specified offices in the Ministry under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020.
 
 (3) A person to whom functions are delegated under subsection (1) or (2)(b) must perform them in accordance with [section 10(5)](#DLM3431034) and (6) and those provisions apply with all necessary modifications as if references to a board were references to that person.
 
@@ -199,6 +214,12 @@ This Act binds the Crown.
 
 - (a) given the nature of the decision to be made by the delegate and the level of funding involved, the delegation will result in a more efficient and effective decision-making process than if the board had made the decision; and
 - (b) if necessary, conditions are imposed upon the delegation that will enable the board to verify that the delegate has complied with the requirements of [section 10](#DLM3431034).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Abolition of Foundation and transfer of assets, liabilities, and employees from Foundation, and employees from former department, to Ministry
 
@@ -652,19 +673,19 @@ In [clauses 25 to 27](#DLM3169179),—
 
 <a id="DLM3169192"></a>
 
-#### [Atomic Energy Act 1945](../1945/41-atomic-energy-act-1945.md#DLM239212) (1945 No 41)
+#### Atomic Energy Act 1945 (1945 No 41)
 
 Definition of **Minister of Research, Science, and Technology** in [section 2](../1945/41-atomic-energy-act-1945.md#DLM239218): omit “the Foundation for Research, Science, and Technology Act 1990” and substitute “the Research, Science, and Technology Act 2010”.
 
 <a id="DLM3169194"></a>
 
-#### [Building Research Levy Act 1969](../1969/23-building-research-levy-act-1969.md#DLM391230) (1969 No 23)
+#### Building Research Levy Act 1969 (1969 No 23)
 
 Definition of **Chief Executive** in [section 2](../1969/23-building-research-levy-act-1969.md#DLM391236): omit “Ministry of Research, Science, and Technology” and substitute “Ministry (within the meaning of the Research, Science, and Technology Act 2010)”.
 
 <a id="DLM3169196"></a>
 
-#### [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) (2004 No 115)
+#### Crown Entities Act 2004 (2004 No 115)
 
 Item relating to the Foundation for Research, Science, and Technology in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1: omit.
 
@@ -672,31 +693,31 @@ Item relating to the Foundation for Research, Science, and Technology Act 1990 i
 
 <a id="DLM3169197"></a>
 
-#### [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291) (1992 No 47)
+#### Crown Research Institutes Act 1992 (1992 No 47)
 
 [Section 20(4)](../1992/47-crown-research-institutes-act-1992.md#DLM265603): repeal.
 
 <a id="DLM3169198"></a>
 
-#### [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) (1989 No 80)
+#### Education Act 1989 (1989 No 80)
 
 [Section 202(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md): repeal.
 
 <a id="DLM3169199"></a>
 
-#### [Finance Act (No 2) 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md) (1994 No 134)
+#### Finance Act (No 2) 1994 (1994 No 134)
 
 [Section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/134-finance-act-no-2-1994.md): repeal.
 
 <a id="DLM3169200"></a>
 
-#### [Heavy Engineering Research Levy Act 1978](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25390) (1978 No 81)
+#### Heavy Engineering Research Levy Act 1978 (1978 No 81)
 
 Definition of **chief executive** in [section 2](../1978/81-heavy-engineering-research-levy-act-1978.md#DLM25974): omit “Ministry of Research, Science, and Technology” and substitute “Ministry (within the meaning of the Research, Science, and Technology Act 2010)”.
 
 <a id="DLM3169202"></a>
 
-#### [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) (2007 No 97)
+#### Income Tax Act 2007 (2007 No 97)
 
 [Section CV 6](../2007/97-income-tax-act-2007.md#DLM1513097): repeal and substitute:
 
@@ -721,17 +742,15 @@ Definition of **chief executive** in [section 2](../1978/81-heavy-engineering-re
 >
 > 2004 No 35 s CV 2
 
-.
-
 <a id="DLM3169206"></a>
 
-#### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
+#### Land Transport Act 1998 (1998 No 110)
 
 Definition of **Science Minister** in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619): omit “the Foundation for Research, Science, and Technology Act 1990” and substitute “the Research, Science, and Technology Act 2010”.
 
 <a id="DLM3169208"></a>
 
-#### [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) (1975 No 9)
+#### Ombudsmen Act 1975 (1975 No 9)
 
 Item relating to the Ministry of Research, Science, and Technology in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) of Schedule 1: omit.
 
@@ -739,20 +758,30 @@ Item relating to the Foundation for Research, Science, and Technology in [Part 2
 
 <a id="DLM3169209"></a>
 
-#### [Public Bodies Contracts Act 1959](../1959/98-public-bodies-contracts-act-1959.md#DLM324218) (1959 No 98)
+#### Public Bodies Contracts Act 1959 (1959 No 98)
 
 Item relating to the Foundation for Research, Science, and Technology in [Part 2](../1959/98-public-bodies-contracts-act-1959.md#DLM324284) of Schedule 1: omit.
 
 <a id="DLM3169210"></a>
 
-#### [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20)
+#### State Sector Act 1988 (1988 No 20)
 
 Item relating to the Ministry of Research, Science, and Technology in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md): omit.
 
-**Legislative history**
+**Reprints notes**
 
-2010-12-09 Divided from State Sector Management Bill (Bill 193–2) by committee of the whole House, third reading
+### 1 General
 
-2010-12-20 Royal assent
+This is a reprint of the Research, Science, and Technology Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Ministry of Science and Innovation.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
