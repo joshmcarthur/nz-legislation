@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Mental Health (Compulsory Assessment and Treatment) Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/46/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 15 June 1992
 
@@ -2582,7 +2582,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 
 #### 91 Director and Deputy Director of Mental Health
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) the following officers in the Ministry of Health:
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) the following officers in the Ministry of Health:
 
 - (a) a Director of Mental Health, who shall be responsible for the general administration of this Act under the direction of the Minister and the Director-General of Health:
 - (b) a Deputy Director of Mental Health, who shall, under the control of the Director, perform such general official duties as the Director may from time to time require.
@@ -2603,6 +2603,7 @@ Wherever practicable, for the purposes of a review by a Review Tribunal of the c
 
 <details><summary>Amendment history</summary>
 
+- Section 91(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 91(1): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
 - Section 91(4): amended, on 31 January 2018, by [section 16](../2016/79-mental-health-compulsory-assessment-and-treatment-amendment-act-2016.md#DLM6984331) of the Mental Health (Compulsory Assessment and Treatment) Amendment Act 2016 (2016 No 79).
 - Section 91(4): amended, on 1 July 1993, pursuant to [section 38(3)(a)](../1993/24-health-amendment-act-1993.md#DLM296637) of the Health Amendment Act 1993 (1993 No 24).
@@ -2885,11 +2886,11 @@ In [section 96(4) and (5)](#DLM263843), “health practitioner” is modified to
 
 (4) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2021-12-19
 
 [Mental Health (Compulsory Assessment and Treatment) Act 1992](#DLM262175)
 
-Section 97A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+Section 97A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -4472,6 +4473,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
