@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Children’s Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Former title:** Vulnerable Children Act 2014
 
@@ -821,7 +821,7 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 
 **specified organisation** has the meaning given in [section 24](#DLM5501704)
 
-**State services** has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**State services** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **work** means work that is—
 
@@ -842,6 +842,7 @@ The purpose of this Part is to reduce the risk of harm to children by requiring 
 <details><summary>Amendment history</summary>
 
 - Section 23(1) **key agency** paragraph (e): inserted, on 14 July 2017, by [section 8](../2017/32-vulnerable-children-amendment-act-2017.md#DLM7329321) of the Vulnerable Children Amendment Act 2017 (2017 No 32).
+- Section 23(1) **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1403,6 +1404,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
