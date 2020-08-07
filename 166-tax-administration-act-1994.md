@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 20 December 1994
 
@@ -1613,11 +1613,12 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 5B Commissioner of Inland Revenue
 
-The person appointed as chief executive of the department under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) is designated the Commissioner of Inland Revenue.
+The person appointed as chief executive of the department under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) is designated the Commissioner of Inland Revenue.
 
 <details><summary>Amendment history</summary>
 
 - Section 5B: inserted, on 26 June 2019, by [section 84](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204566) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 5B: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1692,7 +1693,7 @@ The person appointed as chief executive of the department under the [State Secto
 
 **Order for directions**
 
-(1) The Governor-General may, by Order in Council and with due regard to this subpart and the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
+(1) The Governor-General may, by Order in Council and with due regard to this subpart and the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) and the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), issue directions to the Commissioner in relation to the administration of the Inland Revenue Acts.
 
 **Limitations**
 
@@ -1712,6 +1713,7 @@ The person appointed as chief executive of the department under the [State Secto
 <details><summary>Amendment history</summary>
 
 - Section 6B: replaced, on 26 June 2019, by [section 85](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS204580) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 6B(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2027,24 +2029,28 @@ For the purposes of this subpart, **obvious error** means an error of a type tha
 
 #### 7 Delegation of powers by Commissioner
 
-(1) The Commissioner may delegate in accordance with [sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 any of the Commissioner's functions or powers under this Act or any other Act (including functions or powers delegated to the Commissioner under this Act or any other Act), except that—
+(1) The Commissioner may delegate in accordance with [clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 any of the Commissioner's functions or powers under this Act or any other Act (including functions or powers delegated to the Commissioner under this Act or any other Act), except that—
 
 - (a) the delegation of functions or powers delegated to the Commissioner by a Minister requires the prior written approval of that Minister; and
-- (b) the delegation of functions or powers delegated to the Commissioner by the State Services Commissioner requires the prior written approval of the State Services Commissioner.
+- (b) the delegation of functions or powers delegated to the Commissioner by the Public Service Commissioner requires the prior written approval of the Public Service Commissioner.
 
-(2) However, the Commissioner may not delegate to a person outside the Public Service (as described in [section 41(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) any of the following functions or powers:
+(2) However, the Commissioner may not delegate to a person outside the public service (as described in [clause 2(5)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020) any of the following functions or powers:
 
 - (a) the Commissioner’s functions or powers in relation to obtaining information from and about taxpayers ([sections 16 to 17L](#DLM350182) of this Act); and
 - (b) the Commissioner’s functions or powers in relation to imposing civil and criminal penalties on taxpayers in various circumstances ([Part 9](#DLM356110) of this Act, [subpart 3](../2011/62-student-loan-scheme-act-2011.md#DLM3180329) of Part 4 of the Student Loan Scheme Act 2011, and [Part 12](../1991/142-child-support-act-1991.md#DLM257074) of the Child Support Act 1991); and
 - (c) the Commissioner’s functions or powers in relation to deducting amounts from payments due ([section 157](#DLM356984) of this Act, [section 193](../2011/62-student-loan-scheme-act-2011.md#DLM3180387) of the Student Loan Scheme Act 2011 but in respect only of the powers in section 157 of this Act, and [section 154](../1991/142-child-support-act-1991.md#DLM256562) of the Child Support Act 1991); and
 - (d) the Commissioner’s functions or powers in relation to tax recovery agreements negotiated between the government of a territory outside New Zealand and the Government of New Zealand ([Part 10A](#DLM357923) of this Act).
 
-(3) [Sections 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to delegations under this section as if those delegations were made under section 41(1) of that Act.
+(3) [Clauses 2 to 4](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020 apply to delegations under this section as if those delegations were made under clause 2 of that schedule.
 
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 18 July 2013, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 7(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 7(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 7(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 7(3): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -21893,14 +21899,16 @@ In an action in the District Court for the recovery of tax, if the defendant is 
 
 <a id="DLM357425"></a>
 
-#### 160 Commissioner may appear in legal proceedings by officer of Public Service
+#### 160 Commissioner may appear in legal proceedings by officer of public service
 
-In any action in the District Court for the recovery of tax, the Commissioner may, if the Commissioner thinks fit, appear by some officer in the Public Service, and the statement of any person so appearing that the person is such an officer and that the person appears for the Commissioner shall be sufficient evidence of the facts so stated and of the person's authority in that behalf.
+In any action in the District Court for the recovery of tax, the Commissioner may, if the Commissioner thinks fit, appear by some officer in the public service, and the statement of any person so appearing that the person is such an officer and that the person appears for the Commissioner shall be sufficient evidence of the facts so stated and of the person's authority in that behalf.
 
 1976 No 65 s 403
 
 <details><summary>Amendment history</summary>
 
+- Section 160 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 160: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 160: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 
 </details>
@@ -23437,7 +23445,7 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 
 <a id="LMS335091"></a>
 
-#### 183ABAB Remission for taxpayers affected by COVID-19
+#### 183ABAB Remission of interest for taxpayers affected by COVID-19: general rules
 
 (1) This section applies for a taxpayer if—
 
@@ -23476,8 +23484,41 @@ An amount that is interest under [section 120D](#DLM355139), or a late payment p
 <details><summary>Amendment history</summary>
 
 - Section 183ABAB: inserted, on 25 March 2020, by [section 33](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327225) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Section 183ABAB heading: replaced, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 - Section 183ABAB(1)(c): amended (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(a)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 183ABAB(1)(d): inserted (with effect on 15 April 2020), on 30 April 2020, by [section 22(1)(b)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) (and see [section 22(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340954) for application) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+
+</details>
+
+<a id="LMS407556"></a>
+
+#### 183ABAC Remission of interest on terminal tax for 2020–21 tax year for provisional taxpayers affected by COVID-19
+
+(1) This section applies for a taxpayer who is liable to pay provisional tax for the 2020–21 tax year if—
+
+- (a) the taxpayer, for the 2020–21 tax year,—
+  - (i) makes an estimate under [section RC 7](../2007/97-income-tax-act-2007.md#DLM1519814) of the Income Tax Act 2007 on or before their last instalment date for the 2020–21 tax year; or
+  - (ii) makes an election under [section RC 10(5)](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act; or
+  - (iii) does not make an election under [section RC 10(5)](../2007/97-income-tax-act-2007.md#DLM1519824) of that Act, but meets the criteria set out in [section 120KE(1)(b) to (e)](#DLM355315); and
+- (b) the taxpayer’s residual income tax for the 2020–21 tax year is less than $1 million; and
+- (c) the taxpayer is charged with interest under [Part 7](#DLM354985)—
+  - (i) on an amount of terminal tax payable for the 2020–21 tax year; and
+  - (ii) that begins to accrue before the taxpayer’s terminal tax date for the 2020–21 tax year; and
+- (d) the taxpayer’s ability to make a reasonably accurate forecast, on 1 or more provisional tax instalment dates for the 2020–21 tax year, of their residual income tax for the 2020–21 tax year was significantly adversely affected by COVID-19 and, as a consequence, the taxpayer failed to pay the relevant portions of the amount by the relevant instalment dates; and
+- (e) the requirement to pay the amount does not arise from an election under [section IZ 8](../2007/97-income-tax-act-2007.md#LMS346687) of the Income Tax Act 2007 by the taxpayer, or by a company in the same group of companies as the taxpayer.
+
+(2) The taxpayer may ask the Commissioner to remit interest accrued between 31 March 2020 and the taxpayer’s terminal tax date for the 2020–21 tax year, both dates inclusive (the **interest**), on the amount.
+
+(3) The Commissioner may remit the interest if the Commissioner is satisfied that the taxpayer—
+
+- (a) asked for the relief as soon as practicable; and
+- (b) has paid their terminal tax for the 2020–21 tax year.
+
+(4) This section does not limit [section 183ABAB](#LMS335091).
+
+<details><summary>Amendment history</summary>
+
+- Section 183ABAC: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -26477,7 +26518,7 @@ This schedule contains the following parts:
 
 (6) In this clause, **government agency** means—
 
-- (a) a department named in [schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) a department named in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020:
 - (b) the New Zealand Police:
 - (c) the Accident Compensation Corporation:
 - (d) Kāinga Ora–Homes and Communities:
@@ -26486,6 +26527,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 23B: inserted (with effect on 17 March 2020), on 25 March 2020, by [section 34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327228) of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8).
+- Schedule 7 clause 23B(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 7 clause 23B(6)(e): inserted (with effect on 1 July 2020), on 6 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
@@ -28304,6 +28346,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
