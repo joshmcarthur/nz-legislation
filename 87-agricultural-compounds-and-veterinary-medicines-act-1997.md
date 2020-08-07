@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 21 November 1997
 
@@ -648,13 +648,14 @@ the Director-General must make all reasonable efforts to contact and notify imme
 
 - (a) the Minister; and
 - (b) the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011; and
-- (c) those departments listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 that have notified the Director-General that they have an interest in applications made under this Act.
+- (c) those departments defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 that have notified the Director-General that they have an interest in applications made under this Act.
 
 (2) The Director-General must supply further information to any person notified under this section, if requested to do so by that person, unless that information is protected in accordance with [section 74A](#DLM7027986).
 
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(b): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
+- Section 13(1)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13(2): amended, on 8 November 2016, by [section 10](../2016/82-agricultural-compounds-and-veterinary-medicines-amendment-act-2016.md#DLM6554463) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82).
 
 </details>
@@ -1620,7 +1621,7 @@ In this Part,—
 (1) The Director-General may, without receiving an application under [section 44C(1)](#DLM4724154), recognise any of the following, or any group of persons within each of the following, as an agency that is responsible for the management and carrying out of specified functions and activities:
 
 - (a) the Ministry:
-- (b) a department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) a Crown entity:
 - (d) a State enterprise:
 - (e) a territorial authority (as defined in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002).
@@ -1630,6 +1631,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 44D: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44D(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1667,7 +1669,7 @@ In this Part,—
 (1) The Director-General may, without receiving an application under [section 44E(1)](#DLM4724156), recognise any of the following natural persons to carry out specified functions and activities:
 
 - (a) any officer or employee of the Ministry:
-- (b) any officer or employee of any department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) any officer or employee of any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) any officer or employee of a Crown entity or a State enterprise.
 
 (2) [Section 44E(2)](#DLM4724156) and (3) apply to subsection (1) accordingly, with all necessary modifications.
@@ -1675,6 +1677,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 44F: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44F(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2217,7 +2220,7 @@ A suspension under [section 44Y](#DLM4724181) or an extension of a suspension un
 - (d) the agency or person has ceased to operate as a recognised agency or a recognised person; or
 - (e) the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in [section 44Y(1)(d)](#DLM4724181); or
 - (f) the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
-- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 (2) However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with [section 44ZM](#DLM4724700) about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
@@ -2229,6 +2232,7 @@ A suspension under [section 44Y](#DLM4724181) or an extension of a suspension un
 <details><summary>Amendment history</summary>
 
 - Section 44ZC: inserted, on 31 August 2012, by [section 11](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453048) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
+- Section 44ZC(1)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2856,7 +2860,7 @@ Where any body corporate is convicted of an offence against this Act, every dire
 
 (2) An ACVM officer may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on ACVM officers under this Act, or only those powers and functions specified in his or her instrument of appointment, or subsequently by written notice to the ACVM officer.
 
-(3) ACVM officers must be persons employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(3) ACVM officers must be persons employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (4) The Director-General may from time to time establish performance standards and technical standards for ACVM officers; and every ACVM officer, when performing his or her functions, powers, or duties under this Act, must use his or her best endeavours to comply with and give effect to the relevant performance standards or technical standards.
 
@@ -2868,6 +2872,7 @@ Where any body corporate is convicted of an offence against this Act, every dire
 - Section 60(1): amended, on 18 October 2007, by [section 34(1)(b)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(2): amended, on 18 October 2007, by [section 34(1)(c)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(2): amended, on 15 November 2000, by [section 6](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75706) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2000 (2000 No 50).
+- Section 60(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 60(3): amended, on 18 October 2007, by [section 34(1)(d)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 - Section 60(4): amended, on 18 October 2007, by [section 34(1)(e)](#DLM970143) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
 
@@ -4830,6 +4835,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
