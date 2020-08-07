@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 22 September 2009
 
@@ -755,7 +755,7 @@ No person may be a member of more than 1 local board at the same time.
   - (ii) the performance measures that the Auckland Council considers will enable the public to assess the level of service for major aspects of an activity for which performance measures have not been specified under subparagraph (i); and
   - (iii) the performance target or targets set by the Auckland Council for each performance measure; and
   - (iv) any intended changes to the level of service that was provided in the year before the year to which the agreement relates and the reasons for the change; and
-- (b) a funding impact statement in the form prescribed under the Local Government Act 2002 for inclusion in an annual plan under [clause 20(2)](../2002/84-local-government-act-2002.md#DLM3419246) of Schedule 10; and
+- (b) a funding impact statement in the form prescribed under the Local Government Act 2002 for inclusion in an annual plan under [clause 20(2)](../2002/84-local-government-act-2002.md#DLM3419230) of Schedule 10; and
 - (c) a statement of how any expenses in excess of the local board's estimated funding allocation under [section 19A](#DLM3337903) of this Act are to be met (including estimated revenue levels and the other sources of funding).
 
 <details><summary>Amendment history</summary>
@@ -1578,9 +1578,16 @@ Auckland Transport must not borrow any funds without the written agreement of th
 
 (2) However, subsection (1)(b) does not prevent an Auckland water organisation from making a taxable bonus issue (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007).
 
+(3) An Auckland water organisation does not breach its obligation under subsection (1)(a) merely by—
+
+- (a) giving an infrastructure endorsement under [section 20](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS244664) of the Infrastructure Funding and Financing Act 2020; or
+- (b) accepting a transfer of eligible infrastructure under [section 90](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS240369) of that Act; or
+- (c) contributing funding to the construction of eligible infrastructure that has been, or is intended to be, transferred to that organisation under that section.
+
 <details><summary>Amendment history</summary>
 
 - Section 57: added, on 1 November 2010, by [section 31](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016073) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 57(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
 
 </details>
 
@@ -3345,6 +3352,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
