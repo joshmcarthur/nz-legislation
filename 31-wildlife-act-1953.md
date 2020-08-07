@@ -9,9 +9,9 @@ assent: "1953-10-30"
 
 # Wildlife Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2019-08-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/31-wildlife-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/31-wildlife-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/31-wildlife-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/31/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 August 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 31 October 1953
 
@@ -1481,11 +1481,11 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 #### 38 Rangers
 
-(1) There may from time to time be appointed under the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) suitable persons to be rangers for the purposes of this Act.
+(1) There may from time to time be appointed under the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) suitable persons to be rangers for the purposes of this Act.
 
 (2) The Director-General may from time to time appoint—
 
-- (a) any suitable person (not being an employee of the Public Service) to be a ranger in a part-time capacity for the purposes of this Act:
+- (a) any suitable person (not being an employee of the public service) to be a ranger in a part-time capacity for the purposes of this Act:
 - (b) any suitable person to be a ranger in an honorary capacity for the purposes of this Act:
 - (c) any servant of a Fish and Game Council to be a ranger for the purposes of this Act.
 
@@ -1499,7 +1499,7 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 (7) Any ranger appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-(8) No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(8) No person appointed by the Director-General under this section to be a ranger shall by virtue of that appointment be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (9) Every person (not being a constable) who at the commencement of this Act holds an appointment as a ranger under section 35 of the Animals Protection and Game Act 1921–22 shall be deemed to have ceased to hold that appointment as from the commencement of this Act.
 
@@ -1507,15 +1507,16 @@ provided that it shall be lawful for any person, pursuant to the prior written a
 
 <details><summary>Amendment history</summary>
 
-- Section 38(1): amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 38(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 38(2): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
+- Section 38(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 38(2)(c): amended, on 10 April 1990, by [section 76(1)](../1990/31-conservation-law-reform-act-1990.md#DLM209124) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 38(4): amended, on 10 April 1990, by [section 76(2)](../1990/31-conservation-law-reform-act-1990.md#DLM209124) of the Conservation Law Reform Act 1990 (1990 No 31).
 - Section 38(4): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(5): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(6): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 38(8): amended, on 1 April 1988, pursuant to [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 38(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 38(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 38(8): amended, on 1 November 1976, by [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001) of the Government Superannuation Fund Amendment Act 1976 (1976 No 30).
 
@@ -1773,14 +1774,14 @@ A ranger to whom [section 39A](#DLM7188903) applies may seize any evidential mat
 
 #### 43 Tenancies
 
-Subject to the Tenancy Act 1955, the Minister may grant tenancies or occupancies of dwellings on land held by the Crown for the purposes of this Act to employees of the Department at such rent and upon such terms and conditions as may be approved by the State Services Commission, or to any Fish and Game Council or to any other person under such circumstances, at such rent, and upon such terms and conditions as the Minister determines.
+Subject to the Tenancy Act 1955, the Minister may grant tenancies or occupancies of dwellings on land held by the Crown for the purposes of this Act to employees of the Department at such rent and upon such terms and conditions as may be approved by the Public Service Commission, or to any Fish and Game Council or to any other person under such circumstances, at such rent, and upon such terms and conditions as the Minister determines.
 
 1921–1922 No 57 s 7(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 43: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 43: amended, on 10 April 1990, by [section 78](../1990/31-conservation-law-reform-act-1990.md#DLM209126) of the Conservation Law Reform Act 1990 (1990 No 31).
-- Section 43: amended, on 1 January 1963, pursuant to section 3(10) of the State Services Act 1962 (1962 No 132).
 - Section 43: amended, on 21 October 1955, pursuant to section 59(1) of the Tenancy Act 1955 (1955 No 50).
 
 </details>
@@ -4616,6 +4617,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 [Wildlife Order 2019](../../../secondary-legislation/pco-drafted/2019/154-wildlife-order-2019.md#LMS210152) (LI 2019/154)
 
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 8](../2018/61-conservation-infringement-system-act-2018.md#DLM7116379)
@@ -4692,8 +4695,6 @@ Regulations (Disallowance) Act 1989 (1989 No 143): [section 11](https://github.c
 
 Public Finance Act 1989 (1989 No 44): [section 83(7)](../1989/44-public-finance-act-1989.md#DLM163167)
 
-State Sector Act 1988 (1988 No 20): [section 88(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
-
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
 Wildlife Order (No 2) 1986 (SR 1986/330)
@@ -4743,8 +4744,6 @@ Mining Act 1971 (1971 No 25): section 247(1)
 Wildlife Amendment Act 1968 (1968 No 120)
 
 Wildlife Amendment Act 1964 (1964 No 63)
-
-State Services Act 1962 (1962 No 132): section 3(10)
 
 Animals Protection Act 1960 (1960 No 30): section 21(1)
 
