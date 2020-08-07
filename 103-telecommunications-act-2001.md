@@ -9,9 +9,9 @@ assent: "2001-12-19"
 
 # Telecommunications Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2020-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/103-telecommunications-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/103-telecommunications-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/103-telecommunications-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/103/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 19 December 2001
 
@@ -5594,7 +5594,13 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 - (a) any repairs and any other activities for the purpose of maintaining, or that have the effect of maintaining, lines or works; and
 - (b) the carrying out of any replacement or upgrade of lines or works as long as the land will not be injuriously affected as a result of the replacement or upgrade.
 
-(2) Subsection (1) does not have the effect of making an activity of a kind referred to in that subsection a permitted use under a district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) if the activity would not have otherwise been a permitted use.
+(2) Subsection (1) does not have the effect of making an activity of a kind referred to in that subsection a permitted use under a district plan or regional plan under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693) if the activity would not have otherwise been a permitted use.
+
+<details><summary>Amendment history</summary>
+
+- Section 117(2): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+
+</details>
 
 <a id="DLM127421"></a>
 
@@ -5644,10 +5650,13 @@ In this subpart, **evidence of authority**, in relation to an officer, employee,
 
 (4) If the cost to the network operator of complying with a condition referred to in subsection (3) is higher than it would have been if there were not a requirement to increase amenity values, then the person imposing the condition must pay that increase in cost.
 
+(5) In subsection (3), a reference to a district plan includes a reference to a development plan under the [Urban Development Act 2020](../2020/42-urban-development-act-2020.md#LMS290693).
+
 <details><summary>Amendment history</summary>
 
 - Section 119(3): added, on 6 August 2010, by [section 5](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924910) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 119(4): added, on 6 August 2010, by [section 5](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924910) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
+- Section 119(5): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
 
@@ -14569,6 +14578,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 [Telecommunications (New Regulatory Framework) Amendment Act 2018](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111299) (2018 No 48)
 
