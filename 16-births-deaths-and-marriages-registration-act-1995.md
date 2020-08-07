@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2018-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2018
+**Version as at:** 7 August 2020
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -2839,7 +2839,7 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 #### 79 Registrar-General
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a Registrar-General.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) a Registrar-General.
 
 (2) The Registrar-General is charged with the general administration of this Act.
 
@@ -2847,11 +2847,17 @@ In [sections 78H](#DLM1806413) and [78I](#DLM1806414), **historical information*
 
 1951 No 22 s 3
 
+<details><summary>Amendment history</summary>
+
+- Section 79(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM364758"></a>
 
 #### 80 Deputy Registrar-General
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) 1 or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) 1 or more Deputy Registrars-General as may be desirable for the effective and efficient administration of this Act.
 
 (2) Subject to the control of the Registrar-General, a Deputy Registrar-General has and may exercise and perform any of the powers, functions, and duties of the Registrar-General.
 
@@ -2868,6 +2874,7 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 <details><summary>Amendment history</summary>
 
+- Section 80(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 80(3)(b): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -2880,7 +2887,7 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 
 (2) Appointments under subsection (1) shall,—
 
-- (a) in the case of persons who on their appointment will become employed in the Public Service, be in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (a) in the case of persons who on their appointment will become employed in the public service, be in accordance with the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (b) in every other case, be in writing under the hand of the Registrar-General, specifying either—
   - (i) the name of the person appointed; or
   - (ii) an office whose holder for the time being is to hold the appointment; and
@@ -2891,6 +2898,7 @@ has and may exercise and perform all the powers, functions, and duties of the Re
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 24 January 2009, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 81(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 81(2)(c): amended, on 24 January 2009, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -3568,6 +3576,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [sections 33](../2018/47-family-violence-amendments-act-2018.md#LMS113499), [34](../2018/47-family-violence-amendments-act-2018.md#LMS113501)
 
