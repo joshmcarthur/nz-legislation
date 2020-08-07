@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 23 October 1981
 
@@ -178,7 +178,7 @@ on or at any time after the importation of those goods and before they have ceas
 **licensing authority**—
 
 - (a) means the Director-General; and
-- (b) to avoid doubt, includes any person or persons acting as the Director-General's delegate as a consequence of a delegation under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+- (b) to avoid doubt, includes any person or persons acting as the Director-General's delegate as a consequence of a delegation under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020
 
 **manufacture**, in relation to a medicine, includes any process carried out in the course of making the medicine; but does not include—
 
@@ -314,6 +314,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **licensing authority**: substituted, on 18 September 2004, by [section 3(3)](../2003/50-medicines-amendment-act-2003.md#DLM207432) of the Medicines Amendment Act 2003 (2003 No 50).
+- Section 2(1) **licensing authority** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **medical device**: replaced, on 1 July 2014, by [section 4(3)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **Medical Officer of Health**: amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 2(1) **medical practitioner**: substituted, on 18 September 2004, by [section 3(3)](../2003/50-medicines-amendment-act-2003.md#DLM207432) of the Medicines Amendment Act 2003 (2003 No 50).
@@ -697,25 +698,26 @@ The Minister shall provide every committee appointed under [section 8](#DLM55016
 
 #### 15 Appointment of officers
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such officers as are required for the purposes of this Act.
+(1) There may from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such officers as are required for the purposes of this Act.
 
-(2) The Director-General may from time to time appoint any person, not being an officer of the Public Service, as an officer, either in a part- or full-time capacity, for the purposes of this Act.
+(2) The Director-General may from time to time appoint any person, not being an officer of the public service, as an officer, either in a part- or full-time capacity, for the purposes of this Act.
 
 (3) Any appointment under subsection (2) may be made either generally for the purposes of this Act or for any specified purpose, or for the exercise of any specified power or function of an officer under this Act, or for any specified period; and may be made in respect of New Zealand generally or in respect of any specified area or areas.
 
 (4) There may be paid out of money appropriated by Parliament for the purpose to any person appointed under subsection (2) such remuneration as may be fixed by the Director-General.
 
-(5) No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of Her Majesty the Queen for the purposes of the State Sector Act 1988 or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(5) No person appointed under subsection (2) shall be deemed by reason of that appointment to be employed in the service of Her Majesty the Queen for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 1960 No 97 s 7; 1969 No 7 s 19; 1979 No 27 s 9
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(1): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 15(1): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 15(2): substituted, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
+- Section 15(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(4): amended, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
-- Section 15(5): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 15(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4319,6 +4321,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -4400,8 +4404,6 @@ Medicines Amendment Act 1990 (1990 No 69)
 Health Research Council Act 1990 (1990 No 68): [section 57](../1990/68-health-research-council-act-1990.md#DLM213347)
 
 Broadcasting Act 1989 (1989 No 25): [section 89(1)](../1989/25-broadcasting-act-1989.md#DLM158931)
-
-State Sector Act 1988 (1988 No 20): [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Medicines Amendment Act 1987 (1987 No 9)
 
