@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Nga Wai o Maniapoto (Waipa River) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 7 August 2020
 
 **Assent:** 5 April 2012
 
@@ -251,7 +251,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 **deed** means the deed in relation to co-governance and co-management of the Waipa River between the Crown and Maniapoto and the Maniapoto Maori Trust Board dated 27 September 2010
 
-**department** has the meaning given to it by the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+**department** has the meaning given to it by the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)
 
 **effective date** means the date that is 20 business days after the commencement date
 
@@ -312,6 +312,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 <details><summary>Amendment history</summary>
 
 - Section 5(2) **business day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5(2) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -434,7 +435,7 @@ This Act binds the Crown.
 - (a) the co-governance entity must consult with the Trust about who should be appointed:
 - (b) the co-governance entity must include in its proposed appointees 1 or more appointees identified by the Trust, unless good reason exists to do otherwise:
 - (c) if the co-governance entity fails to comply with paragraphs (a) and (b) for an appointee, the appointment cannot be questioned on the ground of the failure:
-- (d) having to comply with paragraphs (a) and (b) does not excuse the co-governance entity from complying with the timeframe in [section 29(4)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833852) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and s[ection 30(4)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922930) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010.
+- (d) having to comply with paragraphs (a) and (b) does not excuse the co-governance entity from complying with the timeframe in [section 29(4)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM2833852) of the Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 and [section 30(4)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2922930) of the Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010.
 
 **Operation of Clean-up Trust**
 
@@ -1104,5 +1105,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
