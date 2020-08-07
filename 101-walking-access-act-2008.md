@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Walking Access Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/101-walking-access-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/101-walking-access-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/101-walking-access-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/101/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 29 September 2008
 
@@ -73,7 +73,7 @@ In this Act, unless the context otherwise requires,—
 
 **Crown** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
-**department** means a department of State specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** means a public service agency defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **enforcement officer**—
 
@@ -178,6 +178,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **register**: replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **Registrar-General**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 
@@ -762,7 +763,13 @@ If a walkway over private land is revoked under [section 40](#DLM1244153), the C
 - (b) may be removed from office by the Commission, by written notice, for inability to perform the functions of the office, legal incapacity, neglect of duty, or misconduct, proved to the satisfaction of the Commission:
 - (c) may at any time resign office by written notice to the Commission.
 
-(3) An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) just because the person is an enforcement officer.
+(3) An enforcement officer appointed under subsection (1) is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) just because the person is an enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1244160"></a>
 
@@ -790,7 +797,13 @@ The following persons are, by right of office, also enforcement officers for the
 - (a) has authorised the officer to incur expenses up to a specified amount; and
 - (b) has subsequently approved those expenses.
 
-(4) An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) just because the person is an honorary enforcement officer.
+(4) An honorary enforcement officer is not to be regarded as employed in the service of the Crown for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) just because the person is an honorary enforcement officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM1244162"></a>
 
@@ -1435,6 +1448,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
