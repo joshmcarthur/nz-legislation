@@ -9,9 +9,9 @@ assent: "2002-05-31"
 
 # Chartered Professional Engineers of New Zealand Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2019-10-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 31 May 2002
 
@@ -1584,7 +1584,13 @@ The board may, by resolution and written notice to a member, to an employee, or 
 
 #### 39 Application of Acts to members and employees
 
-No person is, by reason only of that person's appointment as a member of, or employment by, the Council, deemed to be employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+No person is, by reason only of that person's appointment as a member of, or employment by, the Council, deemed to be employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Financial provisions
 
@@ -1777,6 +1783,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 5](../2019/56-statutes-amendment-act-2019.md#LMS58904)
 
