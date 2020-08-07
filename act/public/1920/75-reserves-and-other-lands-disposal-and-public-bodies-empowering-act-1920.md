@@ -2,16 +2,20 @@
 title: "Reserves and other Lands Disposal and Public Bodies Empowering Act 1920"
 work: "act/public/1920/75"
 number: "1920 No 75"
-assent: "1920-11-11"
+assent: "1920-11-10"
 ---
 
 <a id="DLM192413"></a>
 
 # Reserves and other Lands Disposal and Public Bodies Empowering Act 1920
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/75/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md) · [Official version](https://www.legislation.govt.nz/act/public/1920/75/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 11 November 1920
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 An Act to provide for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, Endowments, and other Lands, to validate certain Transactions, and to confer certain Powers on certain Public Bodies.
 
@@ -985,7 +989,7 @@ All that area in the Southland Land District, containing by admeasurement eleven
 
 <a id="DLM192927"></a>
 
-#### 78 Reservation over lands described in Schedule [1](#DLM192999) cancelled, and lands declared Crown lands
+#### 78 Reservation over lands described in Schedule 1 cancelled, and lands declared Crown lands
 
 The reservation over the several parcels of land described in Schedule [1](#DLM192999) hereto for the several purposes specified in that Schedule is hereby cancelled, and the said lands are hereby declared to be Crown lands available for disposal under the Land Act 1908.
 
@@ -1080,7 +1084,7 @@ Whereas the Whangarei Borough Council (hereinafter referred to as the Council) h
 
 <a id="DLM192938"></a>
 
-#### 85 Section [26](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM188782) of [Reserves and other Lands Disposal and Public Bodies Empowering Act 1916](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM188737), amended
+#### 85 Section 26 of Reserves and other Lands Disposal and Public Bodies Empowering Act 1916, amended
 
 Section [twenty-six](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM188782) of the [Reserves and other Lands Disposal and Public Bodies Empowering Act 1916](../1916/14-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1916.md#DLM188737), is hereby amended by the addition thereto of the words “in accordance with the provisions of sections fifty-six to seventy-eight of the Rating Act 1908, and shall be deemed to be charged on the capital value of the land in respect of which the said water rates or charges are payable.”
 
@@ -1499,7 +1503,7 @@ Whereas it is expedient to enable the Wellington Hospital and Charitable Aid Boa
 
 <a id="DLM192973"></a>
 
-#### 112 Special provisions respecting lands comprised in Schedule [3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) to [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)
+#### 112 Special provisions respecting lands comprised in Schedule 3 to Westland and Nelson Coal Fields Administration Act 1877
 
 On and after the passing of this Act, and notwithstanding anything to the contrary in section forty-four of the Mining Act 1908, or section four of the Coal-mines Act 1908 \[*Repealed*\], the following provisions shall apply to lands in Schedule [3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550):—
 
@@ -1514,7 +1518,7 @@ On and after the passing of this Act, and notwithstanding anything to the contra
 
 <a id="DLM192975"></a>
 
-#### 113 Validating certain grants, titles, or interests in respect of certain lands mentioned in [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550)
+#### 113 Validating certain grants, titles, or interests in respect of certain lands mentioned in Westland and Nelson Coal Fields Administration Act 1877
 
 Whereas by section two of the Mining Act Amendment Act 1892, it was enacted that, subject to the provisions of section three of the Coal-mines Act 1891, the lands described in Schedules [2](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13751) and [3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) to the [Westland and Nelson Coal Fields Administration Act 1877](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13550) (hereinafter referred to as the said Act), were to be subject to the provisions of the Mining Act 1891, as being Crown lands within mining districts: And whereas by the said section two of the Mining Act Amendment Act 1892, all powers, authorities, and functions conferred upon the Minister of Lands or a Land Board or Commissioner of Crown Lands by or in virtue of section [eight](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13584) of the said Act to dispose of the aforesaid lands were transferred to the Warden and the Minister of Mines, to be exercised under the provisions of the Mining Act 1891, subject, however, as herein first mentioned: And whereas the said provisions have been re-enacted successively by section forty-four of the Mining Act 1898, section forty-five of the Mining Act 1905, and section forty-four of the Mining Act 1908: And whereas, notwithstanding the said provisions, the Westland Land Board has inadvertently granted a license to occupy twenty acres of the land described in the aforesaid Second Schedule to the said Act, and the Nelson Land Board has continued through inadvertence to administer the lands described in Schedule [3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) to the said Act, and to grant rights, titles, and interests in, on, and over the lands in the said Schedule [3](../../local/1877/73-westland-and-nelson-coal-fields-administration-act-1877.md#DLM13752) after the eleventh day of October, eighteen hundred and ninety-two, the date of the coming into force of the Mining Act Amendment Act 1892: And whereas it is deemed expedient to validate all the said grants, titles, or interests made, granted, or created irregularly as aforesaid: Be it therefore enacted as follows:—
 
@@ -1650,11 +1654,17 @@ The District Land Registrar for the Land Registration District of Otago shall, o
 
 #### 124 Changing purpose of reservation over Section 2, Block VI, Town of Lumsden
 
-The reservation as an endowment for primary education over Section 2, Block VI, Town of Lumsden, is hereby cancelled, and the said land is hereby declared to be reserved as a site for buildings required in the administration of the Public Service.
+The reservation as an endowment for primary education over Section 2, Block VI, Town of Lumsden, is hereby cancelled, and the said land is hereby declared to be reserved as a site for buildings required in the administration of the public service.
+
+<details><summary>Amendment history</summary>
+
+- Section 124: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM192991"></a>
 
-#### 125 Section [97](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM181569), [Reserves and other Lands Disposal and Public Bodies Empowering Act 1914](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM180921), amended
+#### 125 Section 97, Reserves and other Lands Disposal and Public Bodies Empowering Act 1914, amended
 
 Whereas by section [ninety-seven](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM181569) of the [Reserves and other Lands Disposal and Public Bodies Empowering Act 1914](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM180921), the agreement between the Minister of Justice for the Dominion of New Zealand and the Corporation of the Borough of Invercargill therein set out is validated, and it is provided that the piece of land described in subsection [two](../1914/70-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1914.md#DLM181569) thereof shall be transferred to the Crown: And whereas the said piece of land has since been surveyed, and the boundaries thereof adjusted, with the result that the boundaries have been slightly varied, and the land to be transferred to the Crown as aforesaid is more properly described as that piece of land, containing six hundred and fifty-one acres three roods sixteen perches, be the same a little more or less, being Lot 7 on the plan of subdivision of part of Section 19, Block XXI, and parts of Sections 10 and 158, Block XV, Invercargill Hundred, deposited in the office of the Chief Surveyor at Invercargill as No 93: And whereas it is desired to authorize the Invercargill Borough Council to lease to His Majesty the King an area hereinafter described, containing one thousand five hundred and ninety-nine acres three roods five and one-tenth perches, more or less: Be it therefore enacted as follows:—
 
@@ -1709,11 +1719,10 @@ It shall be lawful for the Waitemata County Council to sell to the Manukau Count
 
 ## Schedule 1
 
-Section [78](#DLM192927).
+[Section 78](#DLM192927).
 
-| RESERVES MADE AVAILABLE FOR DISPOSAL UNDER THE LAND ACT 1908. |  |  |
+| RESERVES MADE AVAILABLE FOR DISPOSAL UNDER THE LAND ACT 1908.<br>**Description of Lands.** | **Purposes for which Lands reserved.** | **Instrument of Reservation.** |
 | --- | --- | --- |
-| Description of Lands. | Purposes for which Lands reserved. | Instrument of Reservation. |
 | Section 36, Block XII, Pakiri Survey District, in the North Auckland Land District, containing 99 acres, more or less | Rifle-range purpose | Notice in *Gazette*, 23rd January, 1914. |
 | Section 14, Block VI, Maungamangero Survey District, in the Auckland Land District, containing 55 acres | Cattle-camping ground | Notice in *Gazette*, 21st May, 1903. |
 | Sections 1 and 2, Village of Pahi, in the North Auckland Land District, containing 1 acre and 6 perches | Public purposes (post-office site) | Transfer to Crown, dated 20th March, 1879. |
@@ -1744,9 +1753,8 @@ Section [78](#DLM192927).
 
 Section [101](#DLM192958).
 
-| First Column. | Second Column. |
+| **First Column.**<br>**Original Reserves: Description.** | **Second Column.**<br>**Substituted Reserves: Description.** |
 | --- | --- |
-| Original Reserves: Description. | Substituted Reserves: Description. |
 | Part of Allotment 9 of Section 37, Town of Hawera, as shown on DP 2082 in the Land Transfer Office, New Plymouth. Area: 2 roods 39.6 perches. Purpose: Site for Post and Telegraph purposes. Reserved by section [25](../1912/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1912.md#DLM179803) of the [Reserves and other Lands Disposal and Public Bodies Empowering Act 1912](../1912/46-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1912.md#DLM178562). | Allotments 59 and 61 of Section 37, Town of Hawera. Area: 2 roods 32 perches. Purpose: Site for Post and Telegraph purposes. |
 | Parts of Allotments 4, 6, 7, of Section 37, Town of Hawera, as shown on plan No 1959 in the Land Transfer Office, New Plymouth. Area: 3 acres 3 roods 39.7 perches. Reserved for the use of the of the Department of Agriculture by notice published in *Gazette* of 29th August, 1901. | Allotments 88, 89, 90, 91, 93, 94, 95, 96, 98, of Section 37, Town of Hawera. Area: 2 acres 3 roods 31 perches, more or less. Reserved for the use of the of the Department of Agriculture. |
 | Part of Allotment 4 of Section 37, Town of Hawera, as shown on DP No 1959, in the Land Transfer Office, New Plymouth. Area: 4 acres. Set apart as a site for a blockhouse by Order in Council published in *Gazette* of 26th September, 1901. | Allotments 97, 99, 100, 101, 102, 103, 104, 105, 106, of Section 37, Town of Hawera. Area: 2 acres 3 roods 22 perches, more or less. Set apart as a site for police purposes. |
@@ -1757,7 +1765,20 @@ Section [101](#DLM192958).
 
 Section [101](#DLM192958).
 
-| First Column. | Second Column. |
+| **First Column.**<br>**Original Setting-apart.** | **Second Column.**<br>**Substituted Setting-apart.** |
 | --- | --- |
-| Original Setting-apart. | Substituted Setting-apart. |
 | Part of Allotments 1 and 2 and Allotments 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, and area of 2 roods 5 perches of Section 37, Town of Hawera, shown as road on Plan No 5046, deposited in the District Lands and Survey Office, New Plymouth, containing an area of 5 acres and 32.8 perches, more or less; as set apart for the purposes of the Workers' Dwellings Act 1910 \[*Repealed*\], by Order in Council published in the *Gazette* of the 29th June, 1916, and described in Schedule thereto. | Allotments 2, 3, 4, 5, 6, 17, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, of Section 37, Town of Hawera. Area: 4 acres 2 roods 33 perches. Set apart as sites for dwellings under the Housing Act 1919. As all of the above in this column are shown on plan marked L and S 6/1/117, and deposited at the Head Office, Department of Lands and Survey, at Wellington. |
+
+**Reprint notes**
+
+### 1 General
+
+This is a reprint of the Reserves and other Lands Disposal and Public Bodies Empowering Act 1920 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
