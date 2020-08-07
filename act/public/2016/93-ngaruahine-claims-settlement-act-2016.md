@@ -9,9 +9,9 @@ assent: "2016-12-05"
 
 # Ngāruahine Claims Settlement Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/93/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/93-ngaruahine-claims-settlement-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 5 December 2016
 
@@ -1460,9 +1460,15 @@ In this subpart,—
 
 **kaitiaki plan** means a plan prepared by the trustees of Te Korowai o Ngāruahine for the purpose set out in [section 77](#DLM6536981)
 
-**relevant department** means a department (as defined in [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) that has a role in the management of land and natural resources
+**relevant department** means a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) that has a role in the management of land and natural resources
 
 **relevant local authority**, for a kaitiaki area, means a local authority with jurisdiction within the kaitiaki area.
+
+<details><summary>Amendment history</summary>
+
+- Section 76 **relevant department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6536981"></a>
 
@@ -2844,6 +2850,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
