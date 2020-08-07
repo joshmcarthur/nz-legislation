@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2019-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 13 September 2013
 
@@ -1572,7 +1572,7 @@ Subject to the provisions in this Act, the chief executive is a consent authorit
 
 #### 86 Delegation of functions and powers of chief executive
 
-(1) In addition to any delegation under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the chief executive may delegate 1 or more of the chief executive's functions or powers as an authorised agency under this Part to—
+(1) In addition to any delegation under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, the chief executive may delegate 1 or more of the chief executive's functions or powers as an authorised agency under this Part to—
 
 - (a) a local authority; or
 - (b) the Environmental Protection Authority.
@@ -1590,6 +1590,12 @@ Subject to the provisions in this Act, the chief executive is a consent authorit
 (5) A person purporting to act under a delegation under this section is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
 
 (6) No delegation under this section affects or prevents the performance or exercise of any function or power by the chief executive or affects the responsibility of the chief executive for the actions of the entity acting under the delegation.
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM5204871"></a>
 
@@ -1845,6 +1851,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Housing Accords and Special Housing Areas (Schedule 1) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/257-housing-accords-and-special-housing-areas-schedule-1-order-2017.md) (LI 2017/257)
 
