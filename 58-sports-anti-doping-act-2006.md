@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Sports Anti-Doping Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/58-sports-anti-doping-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/58-sports-anti-doping-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 7 November 2006
 
@@ -411,7 +411,13 @@ A Police employee, a Customs officer, or any other person may provide evidence o
 
 (3) In recommending a person for appointment as a member of the Tribunal, the Minister must have regard to the person’s personal attributes, qualifications, and skills.
 
-(4) A member is not employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) only because the person is a member of the Tribunal.
+(4) A member is not employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) only because the person is a member of the Tribunal.
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM390165"></a>
 
@@ -838,6 +844,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
