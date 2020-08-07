@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 21 January 1981
 
@@ -158,7 +158,7 @@ where the law of the country in which each of the parties is domiciled at the ti
 
 **social worker** means—
 
-- (a) a social worker employed as such under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
+- (a) a social worker employed as such in the department for the time being responsible for the administration of the [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (b) a community officer appointed under [section 4](../1962/133-maori-welfare-act-1962.md#DLM341079) of the Maori Community Development Act 1962; or
 - (c) an honorary community officer appointed under [section 5](../1962/133-maori-welfare-act-1962.md#DLM341082) of the Maori Community Development Act 1962.
 
@@ -204,6 +204,7 @@ where the law of the country in which each of the parties is domiciled at the ti
 - Section 2 **Secretary**: inserted, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 **Secretary**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2 **social worker** paragraph (a): replaced, on 1 April 1990, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
+- Section 2 **social worker** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker** paragraph (a): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 2 **social worker** paragraph (a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -4952,6 +4953,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 7](../2018/50-courts-matters-act-2018.md#DLM7371848)
 
