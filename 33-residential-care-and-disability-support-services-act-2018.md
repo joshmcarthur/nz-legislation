@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Residential Care and Disability Support Services Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/33-residential-care-and-disability-support-services-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/33/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 28 September 2018
 
@@ -130,7 +130,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 - (a) means the responsible department; but
 - (b) for a duty, function, or power that MSD must or may perform or exercise, means—
   - (i) the chief executive of the responsible department; or
-  - (ii) a Public Service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
+  - (ii) a public service employee, or other person, acting under a delegation (direct or indirect) from that chief executive
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or de facto partner
 
@@ -146,7 +146,7 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 **responsible department**, for the provisions of this Act, means—
 
 - (a) the department of State that, with the Prime Minister’s authority, is for the time being responsible for the administration of this Act; or
-- (b) a departmental agency that, under the State Sector Act 1988, is part of that department of State, and has duties, functions, or powers relating to that administration
+- (b) a departmental agency that, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), is part of that department of State, and has duties, functions, or powers relating to that administration
 
 **rest home** means premises used to provide rest home care—
 
@@ -170,6 +170,14 @@ In this Act and in [Schedules 1 to 3](#LMS41699), unless the context otherwise r
 **spouse**, of a person, means the person’s husband or wife.
 
 1964 No 136 [s 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 5 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+-
+
+</details>
 
 <a id="LMS41533"></a>
 
@@ -1534,5 +1542,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Residential Care and Disability Support Services (Annual Adjustment of Applicable Asset Thresholds and Income-from-assets Exemption) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/93-residential-care-and-disability-support-services-annual-adjustment-of.md#LMS343104) (LI 2020/93)
