@@ -9,9 +9,9 @@ assent: "1994-12-06"
 
 # Antarctica (Environmental Protection) Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2018-06-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/119-antarctica-environmental-protection-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/119/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 June 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 6 December 1994
 
@@ -673,9 +673,15 @@ shall not be an offence under [section 10](#DLM343241) or [section 24](#DLM34325
 
 (5) Any inspector shall, on the expiration of the term of the appointment, or on removal from office, surrender his or her warrant to the Minister.
 
-(6) No inspector shall, by virtue of appointment as an inspector under this Act, be deemed to be employed in the service of Her Majesty for the purpose of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(6) No inspector shall, by virtue of appointment as an inspector under this Act, be deemed to be employed in the service of Her Majesty for the purpose of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 1981 No 53 [s 8(2)–(5)](../1981/53-antarctic-marine-living-resources-act-1981.md#DLM52890)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM343297"></a>
 
@@ -2233,6 +2239,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Antarctica (Environmental Protection) Act (Schedule 2) Order 2018 (LI 2018/85): [clause 3](../../../secondary-legislation/pco-drafted/2018/85-antarctica-environmental-protection-act-schedule-2-order-2018.md#LMS40471)
 
