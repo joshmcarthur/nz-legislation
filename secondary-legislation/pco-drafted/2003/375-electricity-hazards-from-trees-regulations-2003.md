@@ -10,9 +10,9 @@ gazetted: "2003-12-18"
 
 # Electricity (Hazards from Trees) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/375/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 7 August 2020
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,13 +22,13 @@ At Wellington this 15th day of December 2003
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the Electricity Act 1992, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -330,7 +330,7 @@ In order to permit the safe repair or operation of an underground conductor, a w
 
 (6) If an owner or occupier wishes to give a no-interest tree notice and the owner or occupier has received a cut or trim notice in respect of the tree to which the no-interest tree notice relates, the owner or occupier must give the no-interest tree notice no later than 10 working days after the date on which the tree owner received that cut or trim notice.
 
-(7) A no-interest tree notice must be in writing and be given in the manner required by [regulation 23](#DLM233470).
+(7) A no-interest tree notice must be in writing and be given in the manner required by [regulation 24](#DLM233471).
 
 <a id="DLM233460"></a>
 
@@ -398,7 +398,7 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 - (a) if the tree owner is given a hazard warning notice but has not been given a cut or trim notice, may be made at any time; and
 - (b) if the tree owner is given a cut or trim notice, must be made no later than 5 working days after the date on which the tree owner received that notice.
 
-(4) An application for a dispensation must be in writing and be given in the manner required by [regulation 23](#DLM233470).
+(4) An application for a dispensation must be in writing and be given in the manner required by [regulation 24](#DLM233471).
 
 <a id="DLM233465"></a>
 
@@ -621,9 +621,15 @@ the owner or occupier who gave the notice is not liable for the costs of remedyi
 
 (4) An arbitrator may at any time hold any other office or engage in any other employment or calling unless the Minister considers that the proper discharge of the functions of an arbitrator will be impaired by holding that other office or engaging in that other employment or calling.
 
-(5) No person appointed as an arbitrator under this regulation is, by virtue of that appointment, to be treated as being employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
+(5) No person appointed as an arbitrator under this regulation is, by virtue of that appointment, to be treated as being employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000).
 
 (6) An arbitrator, while acting as an arbitrator, is an employee employed by the Crown for the purposes of the Accident Rehabilitation and Compensation Insurance Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(5): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 ### Functions, duties, and powers
 
@@ -872,6 +878,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
