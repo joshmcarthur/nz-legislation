@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2018-12-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 10 June 1996
 
@@ -114,7 +114,7 @@ An Act to restate and reform the law relating to the management of hazardous sub
 
 **Customs place** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
-**department** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**department** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **develop**,—
 
@@ -418,6 +418,7 @@ and **explosion** has a corresponding meaning
 - Section 2(1) **Customs officer**: amended, on 1 October 1996, pursuant to [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **Customs place**: inserted, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 2(1) **department**: inserted, on 9 April 2008, by [section 4(2)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
+- Section 2(1) **department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **develop**: substituted, on 9 April 2008, by [section 4(1)](../2008/22-hazardous-substances-and-new-organisms-amendment-act-2008.md#DLM1229907) of the Hazardous Substances and New Organisms Amendment Act 2008 (2008 No 22).
 - Section 2(1) **document**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 2(1) **ecotoxic control**: inserted, on 1 December 2017, by [section 4(1)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564908) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -1318,7 +1319,7 @@ otherwise than in accordance with an approval issued under this Act or in accord
 (5) Before issuing a determination under this section, the Authority must have regard to—
 
 - (a) any information held by the Authority; and
-- (b) any information held by any department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 and any Crown entity; and
+- (b) any information held by any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 and any Crown entity; and
 - (c) any information provided by the applicant.
 
 (6) The Authority may revoke or reissue a determination issued by it under this section if it receives further information.
@@ -1326,6 +1327,7 @@ otherwise than in accordance with an approval issued under this Act or in accord
 <details><summary>Amendment history</summary>
 
 - Section 26: replaced, on 1 July 2016, by [section 10](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564949) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 26(5)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2427,7 +2429,7 @@ In [sections 49B to 49K](#DLM384019),—
 
 **government agency** means—
 
-- (a) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (b) a Crown entity specified in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544) or [4A](../1989/44-public-finance-act-1989.md#DLM5466801) of the Public Finance Act 1989
 
 **interested government agency** means a government agency that, in the opinion of the Authority, is likely to have an interest in the approval of an agricultural compound or medicine in a special emergency
@@ -2449,6 +2451,7 @@ In [sections 49B to 49K](#DLM384019),—
 <details><summary>Amendment history</summary>
 
 - Section 49A: inserted, on 30 October 2003, by [section 29](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215448) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 49A **government agency** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 49A **government agency** paragraph (b): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -2787,7 +2790,7 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 (4) The Authority shall, upon receipt of the application, notify—
 
 - (a) the Minister; and
-- (b) any department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 and any Crown entity which, in the opinion of the Authority, is likely to have an interest in the application; and
+- (b) any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020 and any Crown entity which, in the opinion of the Authority, is likely to have an interest in the application; and
 - (c) if the application is an application for approval of a new organism,—
   - (i) the Department of Conservation; and
   - (ii) any local authority (within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)) if, in the opinion of the Authority, the local authority is likely to have an interest in the application; and
@@ -2805,6 +2808,7 @@ On the expiry of an approval under [section 49F](#DLM384027) that relates to a h
 - Section 53(2): substituted, on 20 April 2010, by [section 14(3)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2852897) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 - Section 53(3)(b): amended, on 7 May 1999, by [section 5](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23984) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
 - Section 53(3)(c)(ii): amended, on 7 May 1999, by [section 15(b)](../1999/35-hazardous-substances-and-new-organisms-amendment-act-1999.md#DLM23994) of the Hazardous Substances and New Organisms Amendment Act 1999 (1999 No 35).
+- Section 53(4)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 53(4)(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 53(4)(c)(ii): substituted, on 30 October 2003, by [section 32(5)](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215477) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
 - Section 53(4)(c)(ii): amended, on 5 September 2015, by [section 12(3)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564952) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -4692,7 +4696,7 @@ An inspector appointed under [section 163](../2015/70-health-and-safety-at-work-
 
 - (a) appoint enforcement officers to enforce the provisions of this Act in such premises as the Authority thinks fit:
 - (b) authorise the chief executive of—
-  - (i) any department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+  - (i) any department defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
   - (ii) any Crown entity:
   - (iii) any local authority—
 
@@ -4703,6 +4707,7 @@ to appoint enforcement officers to enforce the provisions of this Act in or on a
 <details><summary>Amendment history</summary>
 
 - Section 99(1): amended, on 30 October 2003, by [section 48](../2003/54-hazardous-substances-and-new-organisms-amendment-act-2003.md#DLM215800) of the Hazardous Substances and New Organisms Amendment Act 2003 (2003 No 54).
+- Section 99(3)(b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 99(3)(b)(ii): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 99(4): added, on 24 March 2004, by [section 13](../2004/7-hazardous-substances-and-new-organisms-transitional-provisions-and-controls.md#DLM239419) of the Hazardous Substances and New Organisms (Transitional Provisions and Controls) Amendment Act 2004 (2004 No 7).
 - Section 99(4): amended, on 1 December 2017, by [section 40](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564997) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
@@ -10171,6 +10176,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133822) (LI 2018/256)
 
