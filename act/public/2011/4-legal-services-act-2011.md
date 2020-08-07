@@ -9,9 +9,9 @@ assent: "2011-04-11"
 
 # Legal Services Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/4-legal-services-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/4-legal-services-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/4-legal-services-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 11 April 2011
 
@@ -1318,13 +1318,14 @@ In this section and in [sections 41B to 41J](#DLM5588338), unless the context ot
 
 #### 41C Issue of deduction notice to State sector employer
 
-In any case where an aided person is employed within a department (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)), a deduction notice may be issued to the chief executive of that department in respect of any salary or wages payable to the aided person.
+In any case where an aided person is employed within a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), a deduction notice may be issued to the chief executive of that department in respect of any salary or wages payable to the aided person.
 
 1964 No 136 [s 86B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 2 September 2013, by [section 14](../2013/43-legal-services-amendment-act-2013.md#DLM4841668) of the Legal Services Amendment Act 2013 (2013 No 43).
+- Section 41C: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2091,13 +2092,19 @@ Without limiting [section 68(2)(c)](#DLM3142900), the methods of delivery of leg
 
 #### 70 Legal Services Commissioner
 
-(1) A person must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to hold office as Legal Services Commissioner.
+(1) A person must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to hold office as Legal Services Commissioner.
 
 (2) The person to be appointed Commissioner must be an existing employee of the Ministry or be appointed an employee of the Ministry when appointed Commissioner.
 
 (3) The Commissioner must, except to the extent that [section 71(2)](#DLM3142904) applies, act under the direction of the Minister and the Secretary.
 
 2000 No 42 [s 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 70(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3142904"></a>
 
@@ -3871,7 +3878,13 @@ Civil proceedings may not be brought against any person who supplies information
 
 #### 14 Members not in service of the Crown
 
-A person is not employed in the service of the Crown, for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the Government Superannuation Fund Act 1956, merely as a result of being a member of a committee.
+A person is not employed in the service of the Crown, for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the Government Superannuation Fund Act 1956, merely as a result of being a member of a committee.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3143056"></a>
 
@@ -4178,6 +4191,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17): [Part 2](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344724)
 
