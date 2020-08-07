@@ -9,9 +9,9 @@ assent: "1978-10-19"
 
 # Marine Mammals Protection Act 1978
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/80-marine-mammals-protection-act-1978.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1978/80-marine-mammals-protection-act-1978.md) · [Official version](https://www.legislation.govt.nz/act/public/1978/80/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 20 October 1978
 
@@ -501,7 +501,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 (5) Any person appointed under subsection (2) shall, on the expiration of the term of his appointment, or on the sooner expiry of his appointment by removal from office or resignation, surrender to the Director-General his warrant of appointment.
 
-(6) No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(6) No person appointed under subsection (2) shall, by virtue of that appointment, be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (7) Every person declared to be an officer under subsection (1) shall have and may exercise, in respect of supervising, administering, and enforcing the provisions of this Act, all the powers that a warranted officer has in relation to supervising, administering, and enforcing the provisions of the [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609).
 
@@ -515,7 +515,7 @@ The Minister, in his discretion, may grant a permit under this Act or refuse to 
 
 - Section 11(1): amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
 - Section 11(1): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
-- Section 11(6): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)of the State Sector Act 1988 (1988 No 20).
+- Section 11(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 11(7): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 11(8): amended, on 1 April 1987, by [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995) of the Conservation Act 1987 (1987 No 65).
 - Section 11(10): amended, on 1 October 2001, pursuant to [section 314(1)(v)](../1996/88-fisheries-act-1996.md#DLM399971) of the Fisheries Act 1996 (1996 No 88).
@@ -1175,6 +1175,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Conservation (Infringement System) Act 2018 (2018 No 61): [Part 2](../2018/61-conservation-infringement-system-act-2018.md#DLM7116186)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -1206,8 +1208,6 @@ Marine Mammals Protection Amendment Act 1994 (1994 No 111)
 Maritime Transport Act 1994 (1994 No 104): [section 203](../1994/104-maritime-transport-act-1994.md#DLM336920)
 
 Conservation Law Reform Act 1990 (1990 No 31): [sections 106](../1990/31-conservation-law-reform-act-1990.md#DLM209173), [107](../1990/31-conservation-law-reform-act-1990.md#DLM209182)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 State-Owned Enterprises Amendment Act 1987 (1987 No 117): section 11(1)
 
