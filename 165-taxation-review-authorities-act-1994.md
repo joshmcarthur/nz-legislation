@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Taxation Review Authorities Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/165-taxation-review-authorities-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/165-taxation-review-authorities-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/165/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 20 December 1994
 
@@ -114,9 +114,15 @@ The transitional, savings, and related provisions set out in the [Schedule](#LMS
 
 (4) Every Authority shall be appointed by the Governor-General on the recommendation of the Minister of Justice.
 
-(5) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of the person being an Authority.
+(5) No person shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of the person being an Authority.
 
 1974 No 133 s 23
+
+<details><summary>Amendment history</summary>
+
+- Section 5(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS138565"></a>
 
@@ -204,19 +210,32 @@ No person appointed as an Authority shall be personally liable for any act done 
 
 #### 10 Employee of Crown appointed as an Authority
 
-If any employee of the Crown is appointed as an Authority, that employee’s service as an Authority shall, for the purpose of determining the employee’s existing and accruing rights under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), the Post Office Act 1959, or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), be deemed to be Government service in New Zealand.
+If any employee of the Crown is appointed as an Authority, that employee’s service as an Authority shall, for the purpose of determining the employee’s existing and accruing rights under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), the Post Office Act 1959, or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), be deemed to be Government service in New Zealand.
 
 1974 No 133 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 10: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM347475"></a>
 
 #### 11 Registrars and other officers of an Authority
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such Registrars, Deputy Registrars, clerks, and other officers of an Authority as may be required, and one person may be appointed Registrar or Deputy Registrar or clerk or officer of 2 or more Authorities.
+(1) There shall from time to time be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such Registrars, Deputy Registrars, clerks, and other officers of an Authority as may be required, and one person may be appointed Registrar or Deputy Registrar or clerk or officer of 2 or more Authorities.
 
-(2) The office of Registrar or Deputy Registrar or any other office may be held either separately or in conjunction with any other office in the Public Service.
+(2) The office of Registrar or Deputy Registrar or any other office may be held either separately or in conjunction with any other office in the public service.
 
 1974 No 133 s 29
+
+<details><summary>Amendment history</summary>
+
+- Section 11(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 11(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM347476"></a>
 
@@ -844,6 +863,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 372](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55715)
 
