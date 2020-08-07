@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 7 November 2006
 
@@ -6478,7 +6478,7 @@ Nothing in this Act invalidates any payment made, or any act or thing done, in g
 
 #### 399 Appointment of Official Assignee for New Zealand and others
 
-(1) Suitable persons must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to the following positions under this Act:
+(1) Suitable persons must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to the following positions under this Act:
 
 - (a) the Official Assignee for New Zealand:
 - (b) the Deputy Official Assignee for New Zealand:
@@ -6494,6 +6494,12 @@ Nothing in this Act invalidates any payment made, or any act or thing done, in g
 (5) Nothing in this section affects [section 59](#DLM385945) or [section 404(3)](#DLM387779).
 
 1967 No 54 [s 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 399(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM387774"></a>
 
@@ -6546,11 +6552,18 @@ The Assignee, in addition to rights and remedies under this Act, has the rights 
 
 (1) An Assignee must vacate his or her office if he or she is adjudicated bankrupt.
 
-(2) An Assignee is eligible, subject to the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), to be reappointed an Assignee when discharged from bankruptcy.
+(2) An Assignee is eligible, subject to the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), to be reappointed an Assignee when discharged from bankruptcy.
 
-(3) This section does not affect the question of the employment of an Assignee who is adjudicated bankrupt whilst in any other position in the Public Service.
+(3) This section does not affect the question of the employment of an Assignee who is adjudicated bankrupt whilst in any other position in the public service.
 
 1967 No 54 [s 18(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 404(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 404(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM387780"></a>
 
@@ -8613,6 +8626,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
