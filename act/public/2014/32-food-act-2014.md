@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 6 June 2014
 
@@ -2838,11 +2838,17 @@ This subpart—
 (1) The chief executive may, without receiving an application under [section 135(1)](#DLM6087026), recognise any of the following, or any group of persons within each of the following, as an agency that is responsible for the management and carrying out of specified functions and activities:
 
 - (a) the Ministry:
-- (b) a department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (b) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 (2) [Section 135(2) and (3)](#DLM6087026) apply to subsection (1) accordingly, with all necessary modifications.
 
 (3) This section is subject to [section 137(5)](#DLM6087028).
+
+<details><summary>Amendment history</summary>
+
+- Section 136(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6087028"></a>
 
@@ -2903,10 +2909,16 @@ As soon as practicable after the expiry of the Act's introductory period (as def
 (1) The chief executive may, without receiving an application under [section 139(1)](#DLM6087030), recognise any of the following natural persons to carry out specified functions and activities:
 
 - (a) any officer or employee of the Ministry:
-- (b) any officer or employee of any department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (b) any officer or employee of any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) any officer or employee of a territorial authority.
 
 (2) [Section 139(2) and (3)](#DLM6087030) apply to subsection (1) accordingly, with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 140(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6087032"></a>
 
@@ -3294,7 +3306,7 @@ A suspension under [section 158](#DLM6087054) or an extension of a suspension un
 - (d) the agency or person has ceased to operate as a recognised agency or a recognised person; or
 - (e) the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in [section 158(1)(d)](#DLM6087054); or
 - (f) the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
-- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 (2) However, before withdrawing recognition, the chief executive must consult the agency or person in accordance with [section 169](#DLM6087070) about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
@@ -3302,6 +3314,12 @@ A suspension under [section 158](#DLM6087054) or an extension of a suspension un
 
 - (a) specify the grounds for the proposed withdrawal; and
 - (b) include a copy (or an adequate summary) of all material information the chief executive relies on in proposing to withdraw the recognition.
+
+<details><summary>Amendment history</summary>
+
+- Section 162(1)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6087061"></a>
 
@@ -3460,9 +3478,15 @@ If the chief executive is required to consult a person or a category or class of
 
 - (a) the Ministry, or a group of persons within the Ministry, and granted recognition as a recognised agency under [section 136](#DLM6087027); or
 - (b) an officer or employee of the Ministry who is granted recognition as a recognised person under [section 140](#DLM6087031); or
-- (c) a department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, a group of persons within a department who are recognised as a recognised agency under [section 136](#DLM6087027), or an officer or employee of a department who is recognised as a recognised person under [section 140](#DLM6087031).
+- (c) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020, a group of persons within a department who are recognised as a recognised agency under [section 136](#DLM6087027), or an officer or employee of a department who is recognised as a recognised person under [section 140](#DLM6087031).
 
 (3) A person recognised as a recognised person under [section 139](#DLM6087030) may not be treated as an employee of the Ministry only by reason of that appointment.
+
+<details><summary>Amendment history</summary>
+
+- Section 172(2)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM2996276"></a>
 
@@ -5365,12 +5389,18 @@ A court may make an order under any of [sections 269 to 273](#DLM2996390) in add
 
 (5) Food safety officers must not delegate any of their functions, duties, or powers.
 
-(6) A person appointed as a food safety officer who is not already a State sector employee does not become a State sector employee for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) only because of the appointment.
+(6) A person appointed as a food safety officer who is not already a State sector employee does not become a State sector employee for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) only because of the appointment.
 
 (7) If a food safety officer who is not employed in the State sector or by a territorial authority receives information in the course of performing his or her functions or duties under this Act, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies in relation to—
 
 - (a) the organisation that employs the food safety officer as if it were an organisation listed in [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) of that Act; and
 - (b) the information as if it were held by the organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 276(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM2996403"></a>
 
@@ -7120,12 +7150,13 @@ Before recommending the making of regulations under [section 345](#DLM2996484), 
 
 #### 353 Chief executive may delegate
 
-(1) The chief executive may delegate under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 all or any of his or her functions, duties, and powers under this Act.
+(1) The chief executive may delegate under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 all or any of his or her functions, duties, and powers under this Act.
 
 (2) Subsection (1) does not apply to the chief executive's power in [section 410](#DLM2996557).
 
 <details><summary>Amendment history</summary>
 
+- Section 353(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 353(2): amended, on 2 March 2018, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
@@ -8407,7 +8438,13 @@ The purpose of [sections 397 to 402](#DLM2996541) is to give effect to New Zeala
 
 #### 401 Minister must not delegate power to adopt joint food standards
 
-Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister must not delegate to any other person the power under [section 397](#DLM2996541) to adopt joint food standards.
+Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister must not delegate to any other person the power under [section 397](#DLM2996541) to adopt joint food standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 401: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM2996547"></a>
 
@@ -10829,11 +10866,11 @@ In this schedule, unless the context otherwise requires,—
 
 (7) This clause is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-08-25
+2021-02-23
 
 [Food Act 2014](#DLM2995802)
 
-Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked (gazette notice 2020-go1368).
+Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires or is revoked. Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020.
 
 <details><summary>Amendment history</summary>
 
@@ -12033,6 +12070,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
