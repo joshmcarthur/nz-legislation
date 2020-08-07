@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 26 July 1989
 
@@ -68,7 +68,7 @@ Title
   - (ii) the Government's management of its assets and liabilities; and
 - (b) establishes lines of responsibility for effective and efficient management of public financial resources; and
 - (c) specifies the principles for responsible fiscal management in the conduct of fiscal policy and requires regular reporting on the extent to which the Government's fiscal policy is consistent with those principles; and
-- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies; and
+- (d) specifies the minimum financial and non-financial reporting obligations of Ministers, departments (including departmental agencies, interdepartmental executive boards, and interdepartmental ventures), Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies; and
 - (e) provides for the application of financial management incentives and for the accountability of Schedule 4 organisations and Schedule 4A companies; and
 - (ea) places limits on the ownership of the companies named in [Schedule 5](#DLM163652); and
 - (f) safeguards public assets by providing statutory authority and control for the—
@@ -82,7 +82,7 @@ Title
 <details><summary>Amendment history</summary>
 
 - Section 1A: inserted, on 25 January 2005, by [section 4](../2004/113-public-finance-amendment-act-2004.md#DLM327276) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 1A(2)(d): amended, on 18 July 2013, by [section 4(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 1A(2)(d): amended, on 7 August 2020, by [section 4](../2020/41-public-finance-amendment-act-2020.md#LMS378255) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 1A(2)(d): amended, on 18 July 2013, by [section 4(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 1A(2)(e): amended, on 18 July 2013, by [section 4(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326012) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 1A(2)(ea): inserted, on 30 June 2012, by [section 4](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538213) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -140,8 +140,10 @@ Title
 
 **chief executive** means,—
 
-- (a) in the case of a department, the head of the department and includes a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
-- (aa) in the case of a departmental agency, the person holding office under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 as the chief executive of the departmental agency:
+- (a) in the case of a department (other than a department referred to in paragraphs (aa) to (ac)), the chief executive of the department appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
+- (aa) in the case of a departmental agency, the chief executive of the departmental agency appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
+- (ab) in the case of an interdepartmental executive board, the board selected under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
+- (ac) in the case of an interdepartmental venture, the board constituted in accordance with the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) in the case of a Crown entity, the chief executive officer of the Crown entity:
 - (c) in the case of an Office of Parliament, the head of the Office concerned
 
@@ -171,7 +173,10 @@ Title
 **department**—
 
 - (a) means—
-  - (i) a department (as defined in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); or
+  - (i) a department (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020); or
+  - (ia) a departmental agency; or
+  - (ib) an interdepartmental executive board; or
+  - (ic) an interdepartmental venture; or
   - (ii) the New Zealand Defence Force; or
   - (iii) the New Zealand Police; or
   - (iv) *\[Repealed\]*
@@ -187,7 +192,7 @@ Title
 - (a) in relation to expenses, means expenses incurred by a department or an Office of Parliament; and
 - (b) in relation to capital expenditure, means capital expenditure incurred by a department or an Office of Parliament
 
-**departmental agency** has the meaning given in [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (*see also* [section 27B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of that Act)
+**departmental agency** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **Departmental Bank Account** means any of the bank accounts opened, maintained, and operated under [section 65S](#DLM162945)
 
@@ -215,6 +220,8 @@ Title
 - (d) any other forecast financial statement required by generally accepted accounting practice; and
 - (e) any other forecast financial statement required for a reporting entity by any regulations made, or instructions issued, under this or any other Act
 
+**functional chief executive** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **generally accepted accounting practice** has the same meaning as in [section 8](../2013/101-financial-reporting-act-2013.md#DLM4632894) of the Financial Reporting Act 2013
 
 **Government** means the Executive Government of New Zealand
@@ -224,12 +231,16 @@ Title
 - (a) the Sovereign in right of New Zealand; and
 - (b) the legislative, executive, and judicial branches of the Government of New Zealand
 
-**host department**, in relation to a departmental agency, has the meaning given in [section 27A(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**host department**, in relation to a departmental agency, means the host department specified for the departmental agency in [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020
 
 **intelligence and security department** means—
 
 - (a) the New Zealand Security Intelligence Service; or
 - (b) the Government Communications Security Bureau
+
+**interdepartmental executive board** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**interdepartmental venture** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **lend money**—
 
@@ -287,6 +298,11 @@ Title
 
 **public security** means any security issued under [section 63](#DLM162787) or any provision of any other Act; and includes any loan or credit agreement, guarantee, indemnity, bond, note, debenture, bill of exchange, Treasury bill, Government stock, and any other security representing part of the public debt of New Zealand
 
+**relevant department** means,—
+
+- (a) in relation to an interdepartmental venture, a relevant department specified for the venture in [Part 4](../2020/40-public-service-act-2020.md#LMS207455) of Schedule 2 of the Public Service Act 2020:
+- (b) in relation to an interdepartmental executive board, each department listed in the Order in Council made under [section 26](../2020/40-public-service-act-2020.md#LMS356887) of the Public Service Act 2020 for the board for the purposes of subsection (2)(b) of that section
+
 **remeasurements**—
 
 - (a) means revisions of prices or estimates that result from revised expectations of future economic benefits or obligations that change the carrying amounts of assets or liabilities; but
@@ -314,6 +330,14 @@ Title
 - (a) the Speaker of the House of Representatives; or
 - (b) on the dissolution or expiration of Parliament until the first meeting of the new Parliament, the person holding the office of Speaker of the House of Representatives at the time of the dissolution or expiration, or, if there was at that time a vacancy in the office of Speaker of the House of Representatives or if the person holding that office at that time dies, the person holding the office of Deputy Speaker at the time of the dissolution or expiration
 
+**specified agency** means any of the following:
+
+- (a) a departmental agency:
+- (b) an interdepartmental executive board:
+- (c) an interdepartmental venture
+
+**specified date**, in [Part 4](#DLM162077), has the meaning given in [section 44(6)](#DLM162468)
+
 **subsidiary** has the same meaning as in [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993
 
 **Supplementary Estimates** means a statement in any form that—
@@ -333,7 +357,7 @@ Title
 
 **Vote** means an appropriation or a grouping of appropriations that is—
 
-- (a) the responsibility of a designated Minister or Ministers and administered by 1 department; or
+- (a) the responsibility of a designated Minister or Ministers and administered by 1 department (*but see* subsection (2)); or
 - (b) the responsibility of the Speaker and administered by—
   - (i) an Office of Parliament; or
   - (ii) the Office of the Clerk of the House of Representatives; or
@@ -345,6 +369,10 @@ Title
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed as anniversary day in Wellington; and
 - (c) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
+
+(2) The reference to department in paragraph (a) of the definition of Vote in subsection (1) includes a specified agency only if the Minister has approved the specified agency’s administration of a Vote.
+
+(3) [Section 6](../2020/40-public-service-act-2020.md#LMS372103) of the Public Service Act 2020 does not apply in relation to this Act.
 
 (2) *\[Repealed\]*
 
@@ -372,7 +400,10 @@ Title
 - Section 2(1) **capital expenditure**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **carrying amount**: inserted, on 25 January 2005, by [section 5(4)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **category**: inserted, on 18 July 2013, by [section 5(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 2(1) **chief executive** paragraph (aa): inserted, on 18 July 2013, by [section 5(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **chief executive** paragraph (a): replaced, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **chief executive** paragraph (aa): replaced, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **chief executive** paragraph (ab): inserted, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **chief executive** paragraph (ac): inserted, on 7 August 2020, by [section 5(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **contingent liability**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **cost**: repealed, on 25 January 2005, by [section 5(5)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -390,20 +421,29 @@ Title
 - Section 2(1) **Crown entity group**: repealed, on 25 January 2005, by [section 5(8)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **department**: substituted, on 25 January 2005, by [section 5(9)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **department** paragraph (a): replaced, on 18 July 2013, by [section 5(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **department** paragraph (a)(i): replaced, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **department** paragraph (a)(ia): inserted, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **department** paragraph (a)(ib): inserted, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **department** paragraph (a)(ic): inserted, on 7 August 2020, by [section 5(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **department** paragraph (a)(iv): repealed, on 28 September 2017, by [section 322](../2017/10-intelligence-and-security-act-2017.md#DLM6921459) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 2(1) **departmental**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **departmental agency**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **departmental agency**: amended, on 7 August 2020, by [section 5(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **Departmental Bank Account**: substituted, on 25 January 2005, by [section 5(10)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **derivative**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **derivative transaction**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **Estimates**: substituted, on 25 January 2005, by [section 5(12)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **Estimates** paragraph (a): amended, on 1 July 2014, by [section 58(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **forecast financial statements**: inserted, on 25 January 2005, by [section 5(13)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **functional chief executive**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **Government reporting entity**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **host department**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **host department**: amended, on 7 August 2020, by [section 5(5)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **impact**: repealed, on 1 July 2014, by [section 58(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **intelligence and security department**: inserted, on 25 January 2005, by [section 5(14)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **interdepartmental executive board**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **interdepartmental venture**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **lend money**: inserted, on 18 July 2013, by [section 5(6)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **liability**: substituted, on 25 January 2005, by [section 5(15)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
@@ -430,19 +470,25 @@ Title
 - Section 2(1) **public security**: amended, on 25 January 2005, by [section 5(21)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **purchased**: repealed, on 25 January 2005, by [section 5(22)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **raising a loan**: repealed, on 25 January 2005, by [section 5(22)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **relevant department**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **remeasurements**: inserted, on 25 January 2005, by [section 5(23)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **responsible Minister**: replaced, on 18 July 2013, by [section 5(8)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4 organisation**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Schedule 4A company**: inserted, on 18 July 2013, by [section 5(9)](../2013/50-public-finance-amendment-act-2013.md#DLM5326013) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 2(1) **specified agency**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 2(1) **specified date**: inserted, on 7 August 2020, by [section 5(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **subsidiary**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **Supplementary Estimates**: substituted, on 25 January 2005, by [section 5(25)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **trading revenue**: repealed, on 25 January 2005, by [section 5(26)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **type**: inserted, on 25 January 2005, by [section 5(27)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **type**: amended, on 1 July 2014, by [section 58(7)](../2013/50-public-finance-amendment-act-2013.md#DLM5328546) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 2(1) **Vote**: substituted, on 25 January 2005, by [section 5(28)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(1) **Vote**: amended, on 7 August 2020, by [section 5(6)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(1) **working day**: added, on 25 January 2005, by [section 5(29)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 2(2): inserted, on 7 August 2020, by [section 5(7)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(2): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 2(3): inserted, on 7 August 2020, by [section 5(7)](../2020/41-public-finance-amendment-act-2020.md#LMS378273) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 2(3): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 2(4): repealed, on 25 January 2005, by [section 5(30)](../2004/113-public-finance-amendment-act-2004.md#DLM327278) of the Public Finance Amendment Act 2004 (2004 No 113).
 
@@ -742,9 +788,12 @@ A multi-category appropriation described in [section 7A(1)(g)](#DLM6183316)—
 - (a) the Speaker is responsible for the appropriation; and
 - (b) the appropriation must be administered by that Office of Parliament.
 
+(5) The reference to department in subsection (2)(b) does not include a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, is not empowered to manage assets or liabilities.
+
 <details><summary>Amendment history</summary>
 
 - Section 7C: inserted, on 18 July 2013, by [section 10](../2013/50-public-finance-amendment-act-2013.md#DLM5326056) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 7C(5): inserted, on 7 August 2020, by [section 6](../2020/41-public-finance-amendment-act-2020.md#LMS378274) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -930,6 +979,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 - (a) the Vote to which the appropriation relates; and
 - (b) the appropriation Minister; and
 - (c) the appropriation administrator; and
+- (ca) if the appropriation administrator is a specified agency and the Vote is not administered by the specified agency, the department administering the Vote; and
 - (d) the type of the appropriation (in terms of [section 7A(1)](#DLM6183316)); and
 - (e) in the case of a multi-category appropriation, the overarching purpose of the appropriation (in terms of [section 7B(b)](#DLM6183317)); and
 - (f) the amount authorised by the appropriation (in terms of [section 8](#DLM161271)); and
@@ -952,6 +1002,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 14(1)(ca): inserted, on 7 August 2020, by [section 7](../2020/41-public-finance-amendment-act-2020.md#LMS378275) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -1058,15 +1109,17 @@ Except as otherwise provided by a resolution of the House of Representatives, th
   - (ii) by a department if, in accordance with a direction under [section 7C(2)(c)(i)](#DLM5467903), the resources from that appropriation are used by that department only; or
   - (iii) by the appropriation administrator, in any other case; and
 - (b) for an appropriation described in subsection (3), by the appropriation Minister; and
-- (c) for any other appropriation, by a department, a departmental agency, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
+- (c) for any other appropriation, by a department, a functional chief executive, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
-(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
+(3) Subsection (2)(b) applies in respect of an appropriation for non-departmental expenses, or non-departmental capital expenditure, from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, a Crown entity, a Schedule 4 organisation (but not including a Reserves Board (as described in [Schedule 4](#DLM163544))), or a Schedule 4A company.
 
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 15C(2)(a): replaced, on 24 October 2019, by [section 114](../2019/56-statutes-amendment-act-2019.md#LMS59058) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 15C(2)(c): amended, on 7 August 2020, by [section 8(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378276) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15C(2)(c): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 15C(3): amended, on 7 August 2020, by [section 8(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378276) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 15C(3): amended, on 8 September 2018, by [section 81](../2018/27-statutes-amendment-act-2018.md#DLM7227174) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -1079,7 +1132,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 
 (2) The Minister may grant an exemption from the end-of-year performance information requirements in respect of an appropriation for non-departmental expenses or non-departmental capital expenditure, or a category of non-departmental expenses or non-departmental capital expenditure within a multi-category appropriation, if the Minister is satisfied that—
 
-- (a) the appropriation or category is one from which resources will be provided to a person or an entity other than a department, a departmental agency, an Office of Parliament, or a Crown entity; and
+- (a) the appropriation or category is one from which resources will be provided to a person or an entity other than a department, a functional chief executive, an Office of Parliament, or a Crown entity; and
 - (b) 1 of the following applies:
   - (i) key performance information relevant to the appropriation or category will be otherwise readily available to the House of Representatives:
   - (ii) end-of-year performance information for the appropriation or category is not likely to be informative in the light of the nature of the transaction or causal event giving rise to the expenses or capital expenditure:
@@ -1098,6 +1151,7 @@ Except as otherwise provided by a resolution of the House of Representatives, th
 <details><summary>Amendment history</summary>
 
 - Section 15D: inserted, on 1 July 2014, by [section 64](../2013/50-public-finance-amendment-act-2013.md#DLM5328573) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 15D(2)(a): amended, on 7 August 2020, by [section 9](../2020/41-public-finance-amendment-act-2020.md#LMS378277) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -1280,7 +1334,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 #### 19 Power of Secretary to obtain information
 
-(1) The Secretary may request a department, a departmental agency, or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
+(1) The Secretary may request a department, a functional chief executive, or an entity referred to in [section 27(3)(a) to (f)](#DLM162017), or an entity that manages an asset or liability of the Crown, to supply to the Secretary any information that is necessary to enable the preparation of—
 
 - (a) the Estimates; or
 - (b) the supporting information for a main Appropriation Bill (*see* [sections 15 to 15EA](#DLM161617)); or
@@ -1297,11 +1351,12 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 - (a) the Estimates and the supporting information for a main Appropriation Bill (*see* [section 13](#DLM161607)); and
 - (b) the Supplementary Estimates and the supporting information for a supplementary Appropriation Bill (*see* [section 16](#DLM161621)).
 
-(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
+(4) A department, a functional chief executive, or an entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 19: substituted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 19(1): amended, on 7 August 2020, by [section 10(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378278) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 19(1): amended, on 18 July 2013, by [section 12(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(1)(a): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(1)(b): replaced, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -1310,6 +1365,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 - Section 19(1)(d): inserted, on 1 July 2014, by [section 68(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(3)(a): replaced, on 1 July 2014, by [section 68(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 19(3)(b): replaced, on 1 July 2014, by [section 68(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328605) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19(4): amended, on 7 August 2020, by [section 10(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378278) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 19(4): amended, on 18 July 2013, by [section 12(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326061) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -1326,7 +1382,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 #### 19A Provision of end-of-year performance information other than by Ministers
 
-(1) This section applies to the department, departmental agency, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
+(1) This section applies to the department, functional chief executive, Office of Parliament, Crown entity, Schedule 4 organisation, or Schedule 4A company (**performance reporter**) most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year.
 
 (2) As soon as practicable after the end of each financial year, the performance reporter must prepare the information that is required by [section 19C](#DLM6184290).
 
@@ -1343,6 +1399,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 <details><summary>Amendment history</summary>
 
 - Section 19A: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 19A(1): amended, on 7 August 2020, by [section 11](../2020/41-public-finance-amendment-act-2020.md#LMS378279) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 19A(1): amended, on 8 September 2018, by [section 82](../2018/27-statutes-amendment-act-2018.md#DLM7227175) of the Statutes Amendment Act 2018 (2018 No 27).
 
 </details>
@@ -1365,6 +1422,30 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 <details><summary>Amendment history</summary>
 
 - Section 19B: inserted, on 1 July 2014, by [section 69](../2013/50-public-finance-amendment-act-2013.md#DLM5328606) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="LMS401992"></a>
+
+#### 19BA Extension of time limits for 2019/20 financial year information: COVID-19
+
+(1) Despite the time limits in [section 19B](#DLM6184289), in relation to the financial year ending with 30 June 2020, the information specified in section 19B(2) must be—
+
+- (a) prepared as required by [section 19B(2)(a)](#DLM6184289) no later than the close of 21 December 2020; and
+- (b) presented as required by [section 19B(2)(b)](#DLM6184289) no later than the close of 21 December 2020 or a later date allowed under section 19B(3); and
+- (c) published as required by [section 19B(4)](#DLM6184289) as soon as practicable after it is presented, or, if section 19(3) applies, not later than the close of 21 December 2020.
+
+(2) This section is repealed at the close of 30 June 2021.
+
+2021-07-01
+
+[Public Finance Act 1989](#DLM160808)
+
+Section 19BA is repealed at the close of 30 June 2021
+
+<details><summary>Amendment history</summary>
+
+- Section 19BA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -2000,6 +2081,31 @@ The fiscal strategy report must—
 
 </details>
 
+<a id="LMS401995"></a>
+
+#### 26NAAA Extension of time limit for 2020 statement: COVID-19
+
+(1) This section applies in relation to the statement on the long-term fiscal position that, but for this section, would be required to be prepared and presented under [section 26N](#DLM161685) before 22 November 2020 (the **2020 statement**).
+
+(2) Despite [section 26N](#DLM161685), the 2020 statement—
+
+- (a) must be prepared and presented not later than the close of 30 September 2021; and
+- (b) must relate to a period commencing with the 2020/21 financial year (even if it is prepared or presented after the end of that year).
+
+(3) This section is repealed on 1 October 2021.
+
+2021-10-01
+
+[Public Finance Act 1989](#DLM160808)
+
+Section 26NAAA is repealed on 1 October 2021
+
+<details><summary>Amendment history</summary>
+
+- Section 26NAAA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+
+</details>
+
 ### Investment statement
 
 <details><summary>Amendment history</summary>
@@ -2382,7 +2488,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 26Z Power of Secretary to obtain information
 
-(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26NA](#DLM5602016), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
+(1) The Secretary may request any department, any functional chief executive, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government, to supply to the Secretary any information that is necessary to enable the preparation of any fiscal forecasts and projections referred to in [sections 26L](#DLM161679), [26N](#DLM161685), [26NA](#DLM5602016), [26O](#DLM161688), [26Q](#DLM161692), [26S](#DLM161696), and [26T](#DLM161698).
 
 (2) A request under subsection (1)—
 
@@ -2391,13 +2497,15 @@ The Minister may arrange for the following to be published in advance of their b
 
 (3) If a date is stated under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the report or update for which the information is being requested.
 
-(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
+(4) A department, a functional chief executive, or an entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 26Z: inserted, on 25 January 2005, by [section 7](../2004/113-public-finance-amendment-act-2004.md#DLM328140) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26Z(1): amended, on 7 August 2020, by [section 12(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378280) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 26Z(1): amended, on 4 September 2013, by [section 11](../2013/67-public-finance-fiscal-responsibility-amendment-act-2013.md#DLM4681523) of the Public Finance (Fiscal Responsibility) Amendment Act 2013 (2013 No 67).
 - Section 26Z(1): amended, on 18 July 2013, by [section 15(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 26Z(4): amended, on 7 August 2020, by [section 12(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378280) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 26Z(4): amended, on 18 July 2013, by [section 15(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326064) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -2496,7 +2604,7 @@ The Minister may arrange for the following to be published in advance of their b
 
 #### 29A Power of Secretary to obtain information
 
-(1) The Secretary may request any department, any departmental agency, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government reporting entity that is included in the annual financial statements referred to in section 27, to supply to the Secretary any information that is necessary to enable—
+(1) The Secretary may request any department, any functional chief executive, or any entity referred to in [section 27(3)(a) to (f)](#DLM162017), or any entity that manages an asset or liability of the Government reporting entity that is included in the annual financial statements referred to in section 27, to supply to the Secretary any information that is necessary to enable—
 
 - (a) the preparation of those financial statements and the monthly financial statements referred to in [section 31A](#DLM162058); or
 - (b) the Minister or the Secretary to meet their obligations under [section 29](#DLM162030).
@@ -2508,12 +2616,14 @@ The Minister may arrange for the following to be published in advance of their b
 
 (3) If a date is stated under subsection (2)(b), that date must be reasonable having regard to the time limits prescribed by this Act for presenting to the House of Representatives, or for publishing, the annual or monthly financial statements of the Government.
 
-(4) A department, departmental agency, or entity to whom the request is made must comply with the request.
+(4) A department, a functional chief executive, or an entity to whom the request is made must comply with the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: substituted, on 25 January 2005, by [section 11](../2004/113-public-finance-amendment-act-2004.md#DLM328410) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 29A(1): amended, on 7 August 2020, by [section 13(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378281) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 29A(1): amended, on 18 July 2013, by [section 17(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326066) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 29A(4): amended, on 7 August 2020, by [section 13(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378281) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 29A(4): amended, on 18 July 2013, by [section 17(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326066) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -2651,12 +2761,12 @@ For the purposes of this Act, the Government reporting entity is a public entity
 
 <a id="DLM162077"></a>
 
-## Part 4 Reporting by departments and departmental agencies
+## Part 4 Reporting by departments
 
 <details><summary>Amendment history</summary>
 
 - Part 4: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Part 4 heading: amended, on 18 July 2013, by [section 22](../2013/50-public-finance-amendment-act-2013.md#DLM5326071) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Part 4 heading: amended, on 7 August 2020, by [section 14](../2020/41-public-finance-amendment-act-2020.md#LMS378282) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2697,11 +2807,16 @@ In this Part, the following activities, bodies, and statutory offices must be ta
 - (a) is responsible to the appropriation Minister for what is achieved with departmental expenses and departmental capital expenditure under that appropriation; and
 - (b) is responsible for advising the appropriation Minister on the efficiency and effectiveness of any departmental expenses or departmental capital expenditure under that appropriation.
 
-(3) However, if a department other than the appropriation administrator, or any departmental agency, incurs departmental expenses or departmental capital expenditure against the appropriation at the direction of the appropriation Minister (under [section 7C(2)(c)(i)](#DLM5467903)), then the chief executive of that department or departmental agency, rather than the chief executive of the appropriation administrator, has the responsibility specified in subsection (2)(a) in respect of that expenditure.
+(3) However, if a department other than the appropriation administrator, or any functional chief executive, incurs departmental expenses or departmental capital expenditure against the appropriation at the direction of the appropriation Minister (under [section 7C(2)(c)(i)](#DLM5467903)), then the chief executive of that department or that functional chief executive, rather than the chief executive of the appropriation administrator, has the responsibility specified in subsection (2)(a) in respect of that expenditure.
+
+(4) Subsection (1)(a) applies to a specified agency only to the extent that the specified agency manages assets or liabilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 34(3): amended, on 7 August 2020, by [section 15(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 34(3): amended, on 7 August 2020, by [section 15(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 34(4): inserted, on 7 August 2020, by [section 15(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378283) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2740,11 +2855,12 @@ The chief executive of a department is responsible for—
 
 (1) The chief executive of a department is responsible to the responsible Minister for ensuring that the department complies with the reporting requirements imposed on the department by or under this or any other Act.
 
-(2) The chief executive of a departmental agency is responsible, to the Minister for the time being responsible for the performance of the departmental agency, for ensuring that the departmental agency complies with the reporting requirements imposed on the departmental agency by or under this or any other Act.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 36: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 36(2): repealed, on 7 August 2020, by [section 16](../2020/41-public-finance-amendment-act-2020.md#LMS378284) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2760,14 +2876,14 @@ The chief executive of a department is responsible for—
 
 #### 37 Power of chief executives to obtain information
 
-(1) The chief executive of a department or departmental agency may request any specified person to supply to the chief executive any information that is necessary to enable the chief executive to carry out his or her responsibilities in relation to the department or departmental agency (as applicable) under [sections 34 to 36](#DLM162083).
+(1) The chief executive of a department may request any specified person to supply to the chief executive any information that is necessary to enable the chief executive to carry out his or her responsibilities in relation to the department under [sections 34 to 36](#DLM162083).
 
 (2) A request under subsection (1)—
 
 - (a) must be in writing; and
 - (b) may state the date by which, and the manner in which, the information requested must be provided.
 
-(3) If a date is stated under subsection (2)(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department or departmental agency to discharge its reporting obligations.
+(3) If a date is stated under subsection (2)(b), that date must be reasonable, having regard to the time limits prescribed by this Act or any other Act for the department to discharge its reporting obligations.
 
 (4) A specified person to whom the request is made must comply with the request.
 
@@ -2780,7 +2896,9 @@ The chief executive of a department is responsible for—
 - Section 37: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 37 heading: amended, on 18 July 2013, by [section 24(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 37(1): replaced, on 18 July 2013, by [section 24(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 37(3): amended, on 18 July 2013, by [section 24(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326078) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 37(1): amended, on 7 August 2020, by [section 17(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378285) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 37(1): amended, on 7 August 2020, by [section 17(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378285) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 37(3): amended, on 7 August 2020, by [section 17(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378285) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2819,9 +2937,12 @@ The chief executive of a department is responsible for—
 - (a) becomes out of date because of a material change in the department's strategic intentions; or
 - (b) is otherwise false or misleading in a material particular.
 
+(6) This section and [sections 38A to 40](#DLM6184530) do not apply to a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, must operate within the strategic and policy framework of its host department (but *see* [section 40(3)](#DLM162418)).
+
 <details><summary>Amendment history</summary>
 
 - Section 38: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 38(6): inserted, on 7 August 2020, by [section 18](../2020/41-public-finance-amendment-act-2020.md#LMS378286) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2887,15 +3008,19 @@ The chief executive of a department is responsible for—
 (2) The information must also, for the period to which it relates,—
 
 - (a) explain the nature and scope of the department's functions and intended operations; and
-- (b) identify any departmental agencies hosted by the department; and
+- (b) identify any specified agencies for which the department is a host or relevant department (or, if the department is a specified agency, the department’s host or relevant departments); and
 - (c) explain how the department intends to manage its functions and operations to meet its strategic intentions; and
 - (d) set out and explain any other matters that—
   - (i) are reasonably necessary to achieve an understanding of the department's strategic intentions and capability; or
   - (ii) may be specified by the Minister or the responsible Minister for the purposes of subparagraph (i).
 
+(3) If, for the period to which the information relates, a specified agency identified under subsection (2)(b) is not required to provide information on its own strategic intentions (*see* [sections 38(6)](#DLM162408) and [41(3A)](#DLM162420)), the information described in subsections (1) and (2) must also cover that specified agency.
+
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 40(2)(b): amended, on 7 August 2020, by [section 19(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378287) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 40(3): inserted, on 7 August 2020, by [section 19(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378287) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -2909,11 +3034,17 @@ The chief executive of a department is responsible for—
 
 (3) If a department is likely to be disestablished, the Minister may grant the department a waiver of the requirements in [section 38](#DLM162408).
 
+(3A) The Minister may grant a specified agency a waiver of the requirements of section 38 if the Minister is satisfied that, having regard to the functions and operations of the specified agency, it is appropriate for the information required under that section in relation to the specified agency to be provided by the specified agency’s host or relevant departments.
+
+(3B) A waiver granted under subsection (3A) may apply for a period of up to 3 years.
+
 (4) As soon as practicable after granting an extension or a waiver, the Minister must present to the House of Representatives notice of the extension or waiver and the Minister's reasons for granting it.
 
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 1 July 2014, by [section 80](../2013/50-public-finance-amendment-act-2013.md#DLM5328625) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 41(3A): inserted, on 7 August 2020, by [section 20](../2020/41-public-finance-amendment-act-2020.md#LMS378288) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 41(3B): inserted, on 7 August 2020, by [section 20](../2020/41-public-finance-amendment-act-2020.md#LMS378288) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3076,15 +3207,26 @@ The chief executive of a department is responsible for—
 
 #### 43 Departments must prepare annual reports
 
-(1) As soon as practicable after the end of each financial year, each department must prepare a report on the operations of the department for that financial year, excluding operations on which any departmental agency hosted by the department is required to report under [section 43A](#DLM5467966).
+(1) As soon as practicable after the end of each financial year, each department must prepare a report on the operations of the department for that financial year.
 
-(2) Not later than 15 working days after receiving an audit report under [section 45D](#DLM162497), the department must provide the annual report and the audit report to its responsible Minister.
+(1A) The annual report is not required to cover operations—
+
+- (a) of any specified agency for which the department is a host or relevant department; and
+- (b) on which the specified agency is required to report under this Part.
+
+(2) Not later than 15 working days after the specified date, the department must provide the annual report and the audit report (if any)—
+
+- (a) to its responsible Minister; and
+- (b) if the department is a departmental agency, to the responsible Minister for the departmental agency’s host department.
 
 (3) This section does not limit any provision in any other Act that requires the chief executive of a department to provide an annual report, but the chief executive need not provide a separate report under each enactment.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 43(1): amended, on 7 August 2020, by [section 21(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378289) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 43(1A): inserted, on 7 August 2020, by [section 21(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378289) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 43(2): replaced, on 7 August 2020, by [section 21(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378289) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3092,33 +3234,23 @@ The chief executive of a department is responsible for—
 
 #### 43A Departmental agencies must prepare annual reports
 
-(1) As soon as practicable after the end of each financial year, each departmental agency must prepare a report on the operations of the departmental agency for that financial year.
-
-(2) As soon as practicable after the end of the financial year, but not later than 15 working days after the audit date (as defined in [section 44(6)](#DLM162468)), the departmental agency must provide the annual report and any applicable audit report to—
-
-- (a) the Minister for the time being responsible for the performance of the departmental agency; and
-- (b) the responsible Minister for the departmental agency's host department.
-
-(3) This section does not limit any provision in any other Act that requires the chief executive of a departmental agency to provide an annual report, but the chief executive need not provide a separate report under each enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 43A: inserted, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 43A: repealed, on 7 August 2020, by [section 22](../2020/41-public-finance-amendment-act-2020.md#LMS378290) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162468"></a>
 
 #### 44 Obligation to present and publish annual reports
 
-(1) A responsible Minister must present to the House of Representatives—
-
-- (a) the annual report of a department for which he or she is the responsible Minister and any applicable audit report; and
-- (b) the annual report of any departmental agency hosted by a department for which he or she is the responsible Minister and any applicable audit report.
+(1) The responsible Minister of a department must present the annual report of the department, and any applicable audit report, to the House of Representatives.
 
 (2) The responsible Minister (or the Minister referred to in subsection (3)(b), if applicable) must comply with subsection (1)—
 
-- (a) not later than 15 working days after the audit date; or
+- (a) not later than 15 working days after the specified date; or
 - (b) if Parliament is not in session, as soon as possible after the commencement of the next session of Parliament.
 
 (3) A Minister other than the responsible Minister may present an annual report and audit report (if any) to the House of Representatives if—
@@ -3126,27 +3258,54 @@ The chief executive of a department is responsible for—
 - (a) those reports are presented in a document that includes another report or other information (*see* subsection (5)); and
 - (b) that other Minister is responsible for presenting that other report or information.
 
-(4) A department or departmental agency must publish its annual report and any applicable audit report—
+(4) A department must publish its annual report and any applicable audit report—
 
-- (a) as soon as practicable after the annual report has been presented to the House of Representatives, but, if subsection (2)(b) applies, not later than 15 working days after the audit date; and
+- (a) as soon as practicable after the annual report has been presented to the House of Representatives, but, if subsection (2)(b) applies, not later than 15 working days after the specified date; and
 - (b) in accordance with the manner (if any)—
   - (i) prescribed by regulations made under this Act; or
   - (ii) specified in instructions issued by the Minister under [section 80A](#DLM163153).
 
-(5) The annual report of a department or departmental agency may be presented or published in a document that includes any other report or information, whether or not that other report or information relates to the department or departmental agency, but only if each report or set of information is separately identifiable within that document.
+(5) The annual report of a department may be presented or published in a document that includes any other report or information, whether or not that other report or information relates to the department, but only if each report or set of information is separately identifiable within that document.
 
 (6) In this section,—
 
-**audit date** means,—
+**audit report** means an audit report under [section 45D](#DLM162497)
 
-- (a) in the case of a department, the date on which the department receives an audit report; and
-- (b) in the case of a departmental agency, the date on which the departmental agency's host department receives an audit report
+**specified date** means,—
 
-**audit report** means an audit report under [section 45D](#DLM162497).
+- (a) in the case of a department that receives an audit report under [section 45D](#DLM162497), the date on which the department receives the audit report:
+- (b) in the case of any other department, the date that is 2 months after the end of the financial year.
 
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 18 July 2013, by [section 25](../2013/50-public-finance-amendment-act-2013.md#DLM5326080) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 44(1): replaced, on 7 August 2020, by [section 23(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(2)(a): amended, on 7 August 2020, by [section 23(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(4): amended, on 7 August 2020, by [section 23(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(4)(a): amended, on 7 August 2020, by [section 23(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(5): amended, on 7 August 2020, by [section 23(5)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(6) **audit date**: repealed, on 7 August 2020, by [section 23(6)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 44(7) **specified date**: inserted, on 7 August 2020, by [section 23(7)](../2020/41-public-finance-amendment-act-2020.md#LMS378295) of the Public Finance Amendment Act 2020 (2020 No 41).
+
+</details>
+
+<a id="LMS401998"></a>
+
+#### 44A Extension of time limits for 2019/20 financial year: COVID-19
+
+(1) Despite the time limit in paragraph (b) of the definition of specified date in [section 44(6)](#DLM162468), in relation to the financial year ending with 30 June 2020, the specified date for a department to which that paragraph applies is 31 October 2020.
+
+(2) This section is repealed at the close of 30 June 2021.
+
+2021-07-01
+
+[Public Finance Act 1989](#DLM160808)
+
+Section 44A is repealed at the close of 30 June 2021
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -3206,7 +3365,7 @@ The chief executive of a department is responsible for—
 
 (2) The annual report of a department must contain the following information in respect of the financial year to which it relates:
 
-- (a) an assessment of the department's operations (excluding operations on which any departmental agency hosted by the department is required to report under [section 43A](#DLM5467966)); and
+- (a) an assessment of the department's operations (excluding operations on which any specified agency for which the department is a host or relevant department is required to report under this Part); and
 - (b) an assessment of the department's progress in relation to its strategic intentions; and
 - (c) information about the department's management of its organisational health and capability; and
 - (d) statements of expenses and capital expenditure for the department that comply with [section 45A](#DLM162489); and
@@ -3216,37 +3375,69 @@ The chief executive of a department is responsible for—
 
 (3) The annual report of a department must also contain, in respect of the financial year after the financial year to which the annual report relates, forecast financial statements for the department that comply with [section 45BA](#DLM6184551).
 
-(4) The annual report of a department must identify any departmental agencies hosted by the department.
+(4) The annual report of a department must identify any specified agency for which the department is a host or relevant department.
 
-(5) The annual report must be dated and signed on behalf of the department by its chief executive.
+(5) This section does not apply to a specified agency. (*See* [section 45AA](#DLM5467980).)
 
 <details><summary>Amendment history</summary>
 
 - Section 45: replaced, on 1 July 2014, by [section 82](../2013/50-public-finance-amendment-act-2013.md#DLM5328634) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45(2)(a): amended, on 7 August 2020, by [section 24(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378296) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45(4): amended, on 7 August 2020, by [section 24(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378296) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45(5): replaced, on 7 August 2020, by [section 24(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378296) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
 <a id="DLM5467980"></a>
 
-#### 45AA Contents of departmental agency annual report
+#### 45AA Contents of annual report of specified agency
 
-(1) The annual report of a departmental agency must contain the following information in respect of the financial year to which it relates:
+(1) The annual report of a specified agency must provide the information that is necessary to enable an informed assessment to be made of the specified agency’s performance during the financial year, including how well the specified agency is managing the resources it controls.
 
-- (a) an assessment of the departmental agency's operations; and
-- (b) an assessment of the departmental agency's progress in relation to any of the host department's strategic intentions that are relevant to the departmental agency; and
-- (c) information about the departmental agency's management of its organisational health and capability; and
-- (ca) a statement of responsibility that complies with [section 45C](#DLM162495); and
-- (d) any other matters that relate to or affect the departmental agency's operations that the departmental agency is required, has undertaken, or wishes to report on in its annual report.
+(2) The annual report of a specified agency must contain the following information in respect of the financial year to which it relates:
 
-(2) The annual report of a departmental agency must identify the departmental agency's host department.
+- (a) an assessment of the specified agency’s operations; and
+- (b) an assessment of the specified agency’s progress in relation to its strategic intentions or, if the specified agency is not required to provide information on its own strategic intentions under section 38, in relation to,—
+  - (i) in the case of a departmental agency, any of the host department’s strategic intentions that are relevant to the departmental agency:
+  - (ii) in the case of an interdepartmental executive board or an interdepartmental venture, any of its relevant departments’ strategic intentions that are relevant to the specified agency; and
+- (c) information about the specified agency’s management of its organisational health and capability; and
+- (d) if the specified agency administered an appropriation in that financial year, statements of expenses and capital expenditure for the specified agency that comply with section 45A; and
+- (e) if the specified agency managed assets or liabilities in that financial year (and does not have a waiver under [section 45AB](#LMS398888)), annual financial statements for the specified agency that comply with section 45B; and
+- (f) if the specified agency has a waiver under [section 45AB](#LMS398888), information about where financial information about the specified agency’s assets, liabilities, expenditure, and revenue can be found (*see* [section 45B(3)](#DLM162492)); and
+- (g) a statement of responsibility that complies with [section 45CA](#LMS399032); and
+- (h) any other matters that relate to or affect the operations of the specified agency that the specified agency is required, has undertaken, or wishes to report on in its annual report.
 
-(3) The annual report must be dated and signed on behalf of the departmental agency by its chief executive.
+(3) If the annual report must contain annual financial statements under subsection (2)(e), the annual report must also contain, in respect of the financial year after the financial year to which the annual report relates, forecast financial statements for the specified agency that comply with [section 45BA](#DLM6184551).
+
+(4) The annual report must identify the specified agency’s host or relevant departments.
 
 <details><summary>Amendment history</summary>
 
-- Section 45AA: inserted, on 18 July 2013, by [section 27](../2013/50-public-finance-amendment-act-2013.md#DLM5326089) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45AA(1)(b): amended, on 1 July 2014, by [section 83](../2013/50-public-finance-amendment-act-2013.md#DLM5328636) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45AA(1)(c): inserted, on 8 September 2018, by [section 84](../2018/27-statutes-amendment-act-2018.md#DLM7227178) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 45AA: replaced, on 7 August 2020, by [section 25](../2020/41-public-finance-amendment-act-2020.md#LMS378299) of the Public Finance Amendment Act 2020 (2020 No 41).
+
+</details>
+
+<a id="LMS398888"></a>
+
+#### 45AB Waiver from requirement to include financial statements in specified agency’s annual report
+
+(1) The Minister may grant a waiver from the requirements to include the financial statements described in [section 45AA(2)(e) and (3)](#DLM5467980) if the Minister is satisfied that the preparation of separate financial statements by the specified agency is not justified having regard to—
+
+- (a) the functions and operations of the specified agency; and
+- (b) the materiality of the assets, liabilities, expenditure, and revenue of the specified agency.
+
+(2) Before granting a waiver to a specified agency under this section, the Minister must consult—
+
+- (a) the specified agency’s responsible Minister; and
+- (b) if the specified agency is a departmental agency, the host department’s responsible Minister.
+
+(3) A waiver granted under this section may apply for a period of up to 3 years.
+
+(4) As soon as practicable after granting a waiver under this section, the Minister must present to the House of Representatives notice of the waiver and the Minister’s reasons for granting it.
+
+<details><summary>Amendment history</summary>
+
+- Section 45AB: inserted, on 7 August 2020, by [section 25](../2020/41-public-finance-amendment-act-2020.md#LMS378299) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3283,12 +3474,15 @@ A department's annual report must include—
 - (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 
+(3) If a specified agency for which the department is a host or relevant department has a waiver under [section 45AB](#LMS398888), the financial statements must include, and disclose separately from the assets, liabilities, expenditure, and revenue of the department, the department’s share (determined in accordance with generally accepted accounting practice) of the assets, liabilities, expenditure, and revenue of the specified agency.
+
 <details><summary>Amendment history</summary>
 
 - Section 45B: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 45B(2)(b): amended, on 1 July 2014, by [section 85(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45B(2)(c): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45B(2)(d): repealed, on 1 July 2014, by [section 85(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328639) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45B(3): inserted, on 7 August 2020, by [section 26](../2020/41-public-finance-amendment-act-2020.md#LMS378300) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3315,6 +3509,7 @@ A department's annual report must include—
 
 (1) A statement of responsibility relating to the annual report of a department must include—
 
+- (aaa) a statement that, in the opinion of the department’s chief executive, the annual report fairly reflects the operations, progress, and organisational health and capability of the department; and
 - (a) a statement of the responsibility of the department's chief executive for the preparation of the financial statements, and statements of expenses and capital expenditure, and for the judgements expressed in them; and
 - (b) a statement of the responsibility of the department's chief executive for having in place a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
 - (c) a statement of the responsibility of the department's chief executive for ensuring that end-of-year performance information on each appropriation administered by the department is provided in accordance with [sections 19A to 19C](#DLM6184287), whether or not that information is included in the annual report; and
@@ -3323,16 +3518,44 @@ A department's annual report must include—
   - (i) the financial statements fairly reflect the financial position and operations of the department for the reporting period; and
   - (ii) the forecast financial statements fairly reflect the forecast financial position and operations of the department for the financial year to which the forecast financial statements relate.
 
-(2) A statement of responsibility for the annual report of a departmental agency must include—
+(2) *\[Repealed\]*
 
-- (a) a statement that, in the opinion of the chief executive of the departmental agency, the annual report fairly reflects the operations, progress, and organisational health and capability of the departmental agency; and
-- (b) a statement of the responsibility of the departmental agency's chief executive for the accuracy of any end-of-year performance information prepared by the departmental agency (*see* [section 19A](#DLM6184287)), whether or not that information is included in the annual report.
+(3) The statement of responsibility must be signed and dated by the chief executive of the department.
 
-(3) A statement of responsibility must be signed by the chief executive of the department or departmental agency (as applicable).
+(4) This section does not apply to a specified agency. (*See* [section 45CA](#LMS399032).)
 
 <details><summary>Amendment history</summary>
 
 - Section 45C: replaced, on 1 July 2014, by [section 87](../2013/50-public-finance-amendment-act-2013.md#DLM5328642) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45C(1)(aaa): inserted, on 7 August 2020, by [section 27(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378301) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45C(2): repealed, on 7 August 2020, by [section 27(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378301) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45C(3): replaced, on 7 August 2020, by [section 27(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378301) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45C(4): inserted, on 7 August 2020, by [section 27(4)](../2020/41-public-finance-amendment-act-2020.md#LMS378301) of the Public Finance Amendment Act 2020 (2020 No 41).
+
+</details>
+
+<a id="LMS399032"></a>
+
+#### 45CA Statement of responsibility for specified agencies
+
+(1) A statement of responsibility relating to the annual report of a specified agency must include—
+
+- (a) a statement that, in the opinion of the specified agency’s chief executive, the annual report fairly reflects the operations, progress, and organisational health and capability of the specified agency; and
+- (b) if the annual report contains statements of expenses and capital expenditure,—
+  - (i) a statement of the responsibility of the specified agency’s chief executive for the preparation of the statements of expenses and capital expenditure and for the judgements expressed in them; and
+  - (ii) a statement of the responsibility of the specified agency’s chief executive for ensuring that end-of-year performance information on each appropriation administered by the specified department is provided in accordance with [sections 19A to 19C](#DLM6184287), whether or not that information is included in the annual report; and
+- (c) if the annual report contains financial statements,—
+  - (i) a statement of the responsibility of the specified agency’s chief executive for the preparation of the financial statements and for the judgements expressed in them; and
+  - (ii) a statement that, in the opinion of the specified agency’s chief executive, the financial statements fairly reflect the financial position and operations of the specified agency for the reporting period; and
+  - (iii) a statement that, in the opinion of the specified agency’s chief executive, the forecast financial statements fairly reflect the forecast financial position and operations of the specified agency for the financial year to which the forecast financial statements relate; and
+- (d) if the annual report contains statements of expenses and capital expenditure or financial statements (or both), a statement of the responsibility of the specified agency’s chief executive for having in place a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
+- (e) a statement of the responsibility of the specified agency’s chief executive for the accuracy of any end-of-year performance information prepared by the specified agency (*see* [section 19A](#DLM6184287)), whether or not that information is included in the annual report.
+
+(2) The statement of responsibility must be signed and dated by the chief executive of the specified agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 45CA: inserted, on 7 August 2020, by [section 28](../2020/41-public-finance-amendment-act-2020.md#LMS378303) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3343,22 +3566,50 @@ A department's annual report must include—
 (1) A department must forward to the Auditor-General—
 
 - (a) its annual financial statements, statements of expenses and capital expenditure, and any other information that the Auditor-General has agreed, or is required, to audit within 2 months after the end of each financial year; and
-- (b) its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
+- (b) if required to forward statements or any other information under paragraph (a), its annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
 
-(1A) The department or departmental agency most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year must, within 2 months after the end of that financial year, forward that information to the Auditor-General.
+(1A) The department or functional chief executive most recently identified in the supporting information for an Appropriation Act as providing end-of-year performance information on an appropriation for a financial year must, within 2 months after the end of that financial year, forward to the Auditor-General—
+
+- (a) the end-of-year performance information; and
+- (b) the document in which that information will be presented to the House of Representatives and published (if not already provided).
 
 (2) The Auditor-General must—
 
 - (a) audit the statements referred to in subsection (1)(a) and the information referred to in subsections (1)(a) and (1A); and
-- (b) provide an audit report on them to the department or departmental agency (as the case may be) within 3 months after the end of each financial year.
+- (b) provide an audit report on them to the department or functional chief executive within 3 months after the end of each financial year.
 
 <details><summary>Amendment history</summary>
 
 - Section 45D: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 45D(1)(a): amended, on 1 July 2014, by [section 88(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 45D(1A): inserted, on 1 July 2014, by [section 88(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45D(1)(b): amended, on 7 August 2020, by [section 29(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378304) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 45D(1A): replaced, on 7 August 2020, by [section 29(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378304) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 45D(2)(a): amended, on 1 July 2014, by [section 88(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45D(2)(b): amended, on 7 August 2020, by [section 29(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378304) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 45D(2)(b): amended, on 1 July 2014, by [section 88(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5328644) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="LMS402001"></a>
+
+#### 45DA Extension of time limits for 2019/20 financial year reports and audits: COVID-19
+
+(1) Despite the time limits in [section 45D](#DLM162497), in relation to the financial year ending with 30 June 2020,—
+
+- (a) the statements and information specified in [section 45D(1)(a) and (1A)](#DLM162497) must be forwarded to the Auditor-General not later than the close of 31 October 2020; and
+- (b) the audit report referred to in [section 45D(2)(b)](#DLM162497) must be provided by the Auditor-General not later than the close of 30 November 2020.
+
+(2) This section is repealed at the close of 30 June 2021.
+
+2021-07-01
+
+[Public Finance Act 1989](#DLM160808)
+
+Section 45DA is repealed at the close of 30 June 2021
+
+<details><summary>Amendment history</summary>
+
+- Section 45DA: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
 
 </details>
 
@@ -3387,6 +3638,8 @@ A department's annual report must include—
 
 (4) [Section 45A(d) and (e)](#DLM162489) (which requires statements of expenses and capital expenditure to include statements relating to capital injections) does not apply to an intelligence and security department.
 
+(5) *See also* [section 82A](#LMS399072).
+
 <details><summary>Amendment history</summary>
 
 - Section 45E: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -3397,6 +3650,7 @@ A department's annual report must include—
 - Section 45E(2): replaced, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45E(3): inserted, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 45E(4): inserted, on 1 July 2014, by [section 89(5)](../2013/50-public-finance-amendment-act-2013.md#DLM5328645) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45E(5): inserted, on 7 August 2020, by [section 30](../2020/41-public-finance-amendment-act-2020.md#LMS378305) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -3458,7 +3712,7 @@ A department's annual report must include—
 (1) This subpart applies to the following entities:
 
 - (a) a department and any other entity that must provide an annual report that includes audited annual financial statements for presentation to the House of Representatives; and
-- (b) a departmental agency; and
+- (b) *\[Repealed\]*
 - (c) an entity that must provide audited annual financial statements (rather than an annual report) for presentation to the House of Representatives.
 
 (2) For the purposes of subsection (1)(c), this subpart must be read as if, with all necessary modifications, every reference to an annual report were a reference to audited financial statements.
@@ -3473,6 +3727,7 @@ A department's annual report must include—
 
 - Section 45H: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 45H(1): replaced, on 18 July 2013, by [section 28(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 45H(1)(b): repealed, on 7 August 2020, by [section 31](../2020/41-public-finance-amendment-act-2020.md#LMS378306) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 45H(2): amended, on 18 July 2013, by [section 28(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326091) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -4060,11 +4315,12 @@ Except as expressly authorised by any Act, it is not lawful for—
 
 #### 48 Power to borrow must not be delegated
 
-Despite anything in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the Minister must not delegate the Minister's power to borrow money under [section 47](#DLM162733).
+Despite anything in the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), the Minister must not delegate the Minister's power to borrow money under [section 47](#DLM162733).
 
 <details><summary>Amendment history</summary>
 
 - Section 48: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 48: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4410,7 +4666,7 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
 (2) However, subsection (1) applies only if the security has been issued or varied by—
 
 - (a) the Minister; or
-- (b) a person acting in accordance with a delegation under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (b) a person acting in accordance with a delegation under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); or
 - (c) borrowing agents appointed for the purpose under [section 50](#DLM162740).
 
 (3) The fact that a borrowing agent exercises any powers relating to a security is, in the absence of proof to the contrary, conclusive evidence of his or her authority to do so.
@@ -4418,6 +4674,7 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
 <details><summary>Amendment history</summary>
 
 - Section 64: substituted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 64(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4491,7 +4748,7 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
 (1) A security that must be executed by the Sovereign for the purposes of this Act must be executed for and on behalf of the Sovereign by—
 
 - (a) the Minister; or
-- (b) a person acting in accordance with a delegation under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+- (b) a person acting in accordance with a delegation under clause 2 or 5 of [Schedule 6](../2020/40-public-service-act-2020.md#LMS175222) of the Public Service Act 2020; or
 - (c) borrowing agents appointed for the purpose under [section 50](#DLM162740).
 
 (2) For the purposes of this section, it is enough if a facsimile of the signature of a person who is required to execute a security under this section is reproduced on the security.
@@ -4499,6 +4756,7 @@ Except as expressly authorised by any Act, the Crown must not issue securities (
 <details><summary>Amendment history</summary>
 
 - Section 65C: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65C(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4840,9 +5098,12 @@ Any lending under [section 65L](#DLM162928) or [section 65M](#DLM162930) must be
 
 (3) The responsible Minister may give the authority under subsection (2) only if he or she is satisfied that the authority is needed to protect the security interests of the intelligence and security department.
 
+(4) This section does not apply to a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, is not empowered to manage assets or liabilities.
+
 <details><summary>Amendment history</summary>
 
 - Section 65S: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 65S(4): inserted, on 7 August 2020, by [section 32](../2020/41-public-finance-amendment-act-2020.md#LMS378307) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -5125,10 +5386,13 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 
 (5) This section does not limit [section 65ZD](#DLM162971).
 
+(6) This section does not apply to a departmental agency that, under [Part 2](../2020/40-public-service-act-2020.md#LMS207453) of Schedule 2 of the Public Service Act 2020, is not empowered to manage assets or liabilities.
+
 <details><summary>Amendment history</summary>
 
 - Section 65ZE: inserted, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 65ZE(3): replaced, on 18 July 2013, by [section 39](../2013/50-public-finance-amendment-act-2013.md#DLM5326314) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 65ZE(6): inserted, on 7 August 2020, by [section 33](../2020/41-public-finance-amendment-act-2020.md#LMS378308) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -5491,7 +5755,7 @@ and may from time to time sell or convert into money any such securities.
 
 #### 71AA Delegation of Secretary's powers
 
-(1) The Secretary may delegate to the chief executive of a department (whether or not the department is listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) any power—
+(1) The Secretary may delegate to the chief executive of a department (whether or not the department is listed in [Part 1](../2020/40-public-service-act-2020.md#LMS207452) of Schedule 2 of the Public Service Act 2020) any power—
 
 - (a) conferred on the Secretary by this Act; or
 - (b) conferred on the Minister by this Act and delegated to the Secretary by the Minister.
@@ -5504,14 +5768,17 @@ and may from time to time sell or convert into money any such securities.
 - (b) the Governor of the Reserve Bank of New Zealand; or
 - (c) the Deputy Governor of the Reserve Bank of New Zealand.
 
-(4) The Secretary's power to delegate under this section is in addition to the Secretary's powers under [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(4) The Secretary's power to delegate under this section is in addition to the Secretary's powers under [clause 2(1)](../2020/40-public-service-act-2020.md#LMS356992) of Schedule 6 of the Public Service Act 2020.
 
-(5) [Section 41(2) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies in relation to a delegation under this section as if it were a delegation made under section 41(1) of that Act.
+(5) [Clauses 2(3) to (15)](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 apply to a delegation under this section as if it were a delegation made under clause 2(1) of Schedule 6 of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 71AA: inserted, on 25 January 2005, by [section 20](../2004/113-public-finance-amendment-act-2004.md#DLM328843) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 71AA(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 71AA(1)(b): replaced, on 18 July 2013, by [section 41](../2013/50-public-finance-amendment-act-2013.md#DLM5326316) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 71AA(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 71AA(5): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5589,13 +5856,13 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 (1) Where any property or right belongs to the Sovereign as *bona vacantia*, the Minister may from time to time on behalf of the Sovereign, exercise any power, function, and right (including any power of disposal) and undertake and perform any obligation, in respect of or in connection with the property or right that could be exercised, undertaken, or performed by the Sovereign.
 
-(2) If the Minister or any department or departmental agency, on the application of any person, performs an act under subsection (1), the Minister, department, or departmental agency is entitled to charge the person all reasonable fees and costs incurred.
+(2) If the Minister or any department, on the application of any person, performs an act under subsection (1), the Minister or department is entitled to charge the person all reasonable fees and costs incurred.
 
 (3) Nothing in subsection (1) or (2) limits any other enactment or rule of law.
 
-(4) If the Minister, a department, or a departmental agency performs an act under subsection (1) that involves the transfer or disposal of property or a right, that transfer or disposal may be made without further authority than this section.
+(4) If the Minister or department performs an act under subsection (1) that involves the transfer or disposal of property or a right, that transfer or disposal may be made without further authority than this section.
 
-(5) If the Minister, a department, or a departmental agency performs an act under subsection (1) that involves the spending of public money, that money may be paid out of a Crown Bank Account without further authority than this section.
+(5) If the Minister or department performs an act under subsection (1) that involves the spending of public money, that money may be paid out of a Crown Bank Account without further authority than this section.
 
 (6) Subsections (4) and (5) do not affect the validity of anything done before those subsections come into force.
 
@@ -5605,9 +5872,13 @@ provided that, where any money awarded by a court in respect of any loss or dama
 
 - Section 75(1): amended, on 25 January 2005, by [section 23](../2004/113-public-finance-amendment-act-2004.md#DLM328847) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 75(2): replaced, on 18 July 2013, by [section 44(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(2): amended, on 7 August 2020, by [section 34(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378309) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 75(2): amended, on 7 August 2020, by [section 34(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378309) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 75(3): amended, on 18 July 2013, by [section 44(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 75(4): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(4): amended, on 7 August 2020, by [section 34(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378309) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 75(5): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 75(5): amended, on 7 August 2020, by [section 34(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378309) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 75(6): inserted, on 18 July 2013, by [section 44(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326319) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
@@ -5698,12 +5969,11 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 #### 80 Treasury instructions
 
-(1) Subject to the provisions of this Act and of any regulations made under this Act, the Treasury may—
+(1) The Treasury may issue instructions to departments for all or any of the purposes specified in [section 81(1)(a), (ab), (b), (bc), (bd), and (c) to (e)](#DLM163155).
 
-- (a) issue instructions to departments or departmental agencies for the purpose specified in [section 81(1)(a)](#DLM163155); and
-- (b) issue instructions to departments for all or any of the purposes specified in [section 81(1)(ab), (b), (bc), (bd), and (c) to (e)](#DLM163155).
+(1A) Subsection (1) is subject to the provisions of this Act and of any regulations made under this Act.
 
-(2) A chief executive of a department or departmental agency must comply with any instructions issued under this section to the extent that the instructions apply to that department or departmental agency.
+(2) A chief executive of a department must comply with any instructions issued under this section to the extent that the instructions apply to that department.
 
 (3) Despite subsections (1) and (2), the Treasury may issue instructions under this section to an intelligence and security department—
 
@@ -5715,8 +5985,9 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 80: substituted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 80(1): replaced, on 18 July 2013, by [section 46(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326321) of the Public Finance Amendment Act 2013 (2013 No 50).
-- Section 80(2): amended, on 18 July 2013, by [section 46(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326321) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80(1): replaced, on 7 August 2020, by [section 35(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 80(1A): inserted, on 7 August 2020, by [section 35(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 80(2): amended, on 7 August 2020, by [section 35(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378310) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -5736,13 +6007,13 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 - (a) for all or any of the purposes specified in [section 81(1)(ac) or (ba)](#DLM163155), to—
   - (i) a department; or
-  - (ia) a departmental agency; or
+  - (ia) *\[Repealed\]*
   - (ii) an Office of Parliament; or
   - (iii) a Schedule 4 organisation; or
   - (iv) a Schedule 4A company; and
 - (b) for all or any of the purposes specified in [section 81(1)(a), (b), or (c)](#DLM163155), to an entity referred to in [section 27(3)(a) to (f)](#DLM162017).
 
-(4) A chief executive of a department, a departmental agency, an Office of Parliament, a Schedule 4 organisation, a Schedule 4A company, or any other entity referred to in [section 27(3)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, departmental agency, Office, organisation, company, or entity.
+(4) A chief executive of a department, an Office of Parliament, a Schedule 4 organisation, a Schedule 4A company, or any other entity referred to in [section 27(3)](#DLM162017) must comply with any instructions issued under this section to the extent that the instructions apply to that department, Office, organisation, company, or entity.
 
 (5) Any instructions issued under this section for the purposes of [section 81(1)(ba)](#DLM163155) must be consistent, in the opinion of the Minister, with generally accepted accounting practice and any reporting standard imposed by or under any other Act, to the extent that those matters are relevant to those instructions.
 
@@ -5753,10 +6024,12 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 80A: inserted, on 25 January 2005, by [section 25](../2004/113-public-finance-amendment-act-2004.md#DLM328849) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 80A(3)(a)(ia): inserted, on 18 July 2013, by [section 47(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(3)(a)(ia): repealed, on 7 August 2020, by [section 36(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 80A(3)(a)(iii): replaced, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 80A(3)(a)(iv): inserted, on 18 July 2013, by [section 47(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 80A(4): replaced, on 18 July 2013, by [section 47(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326322) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 80A(4): amended, on 7 August 2020, by [section 36(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
+- Section 80A(4): amended, on 7 August 2020, by [section 36(3)](../2020/41-public-finance-amendment-act-2020.md#LMS378311) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 80A(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -5767,11 +6040,11 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister, make regulations for all or any of the following purposes:
 
-- (a) requiring information to be supplied to the Treasury by departments, departmental agencies, and any entities referred to in [section 27(3)(a) to (f)](#DLM162017) to enable the Treasury to properly fulfil the functions imposed on it by the Government or any Act:
+- (a) requiring information to be supplied to the Treasury by departments and any entities referred to in [section 27(3)(a) to (f)](#DLM162017) to enable the Treasury to properly fulfil the functions imposed on it by the Government or any Act:
 - (ab) prescribing the processes and data standards to be used when supplying the information required under paragraph (a):
-- (ac) prescribing minimum requirements concerning the publication of information that departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies must publish under this Act:
+- (ac) prescribing minimum requirements concerning the publication of information that departments, Offices of Parliament, Schedule 4 organisations, and Schedule 4A companies must publish under this Act:
 - (b) prescribing particular accounting policies and financial statement representations that Ministers, departments, Offices of Parliament, Crown entities, Schedule 4 organisations, or Schedule 4A companies must apply in their financial reporting:
-- (ba) prescribing the non-financial reporting standards that Ministers, departments, departmental agencies, Offices of Parliament, Schedule 4 organisations, or Schedule 4A companies must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
+- (ba) prescribing the non-financial reporting standards that Ministers, departments, Offices of Parliament, Schedule 4 organisations, or Schedule 4A companies must apply and the form in which they must provide the information they are required to present to the House of Representatives under this Act:
 - (bb) specifying the types of guarantees or indemnities that may be given by departments on behalf of or in the name of the Crown under [section 65ZE](#DLM162973):
 - (bc) prescribing the terms and conditions that must apply to those guarantees or indemnities referred to in paragraph (bb):
 - (bd) prescribing any other matters relating to those guarantees or indemnities referred to in paragraph (bb):
@@ -5779,7 +6052,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 - (d) regulating the accounting and financial management and control procedures relating to contracts of the Crown:
 - (e) regulating the custody and control by the Crown of public securities and securities representing the investment of public money; and providing for the appointment of custodians of such securities and prescribing their functions, duties, and powers:
 - (f) regulating the issue, registration, transfer, control, and redemption of Government stock or any other public securities issued within New Zealand:
-- (g) regulating the employment of Crown Solicitors (not being members of the Public Service) for the conduct of the legal business of the Crown; and providing for the payment to such Crown Solicitors of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations:
+- (g) regulating the employment of Crown Solicitors (not being members of the public service) for the conduct of the legal business of the Crown; and providing for the payment to such Crown Solicitors of such fees, allowances, and expenses as may be fixed or determined by or in accordance with the regulations:
 - (h) prescribing the fees, allowances, and expenses payable by the Crown to witnesses and interpreters in judicial proceedings; and empowering any specified person or persons to increase the fees in special cases:
 - (i) prescribing offences in respect of the contravention of, or non-compliance with, any regulations made under this Act or any requirement or direction made or given pursuant to any such regulations; and prescribing penalties not exceeding $2,000 in respect of any offences prescribed under this paragraph:
 - (j) providing for such other matters as are contemplated by or necessary for giving full effect to this Act and for the due administration thereof.
@@ -5795,16 +6068,19 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 81(1): amended, on 25 January 2005, by [section 26(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
-- Section 81(1)(a): amended, on 18 July 2013, by [section 48(1)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(a): amended, on 7 August 2020, by [section 37(1)](../2020/41-public-finance-amendment-act-2020.md#LMS378312) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 81(1)(a): amended, on 25 January 2005, by [section 26(2)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(ab): inserted, on 25 January 2005, by [section 26(3)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(ac): replaced, on 18 July 2013, by [section 48(2)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(ac): amended, on 7 August 2020, by [section 37(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378312) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 81(1)(b): substituted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(b): amended, on 18 July 2013, by [section 48(3)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Section 81(1)(ba): replaced, on 18 July 2013, by [section 48(4)](../2013/50-public-finance-amendment-act-2013.md#DLM5326323) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 81(1)(ba): amended, on 7 August 2020, by [section 37(2)](../2020/41-public-finance-amendment-act-2020.md#LMS378312) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 81(1)(bb): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(bc): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 81(1)(bd): inserted, on 25 January 2005, by [section 26(4)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 81(1)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 81(4): added, on 25 January 2005, by [section 26(5)](../2004/113-public-finance-amendment-act-2004.md#DLM328852) of the Public Finance Amendment Act 2004 (2004 No 113).
 
 </details>
@@ -5815,7 +6091,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 (1) This section applies to—
 
-- (a) any regulations that are proposed to be made under [section 81(1)(ba)](#DLM163155) or any instructions that are proposed to be issued by the Minister to departments, departmental agencies, Schedule 4 organisations, or Schedule 4A companies, under [section 80A](#DLM163153), for the purposes of section 81(1)(ba); and
+- (a) any regulations that are proposed to be made under [section 81(1)(ba)](#DLM163155) or any instructions that are proposed to be issued by the Minister to departments, Schedule 4 organisations, or Schedule 4A companies, under [section 80A](#DLM163153), for the purposes of section 81(1)(ba); and
 - (b) any regulations that are proposed to be made under [section 81(1)(ac) or (ba)](#DLM163155) in relation to Offices of Parliament or any instructions that are proposed to be issued by the Minister to Offices of Parliament, under [section 80A](#DLM163153), for the purposes of section 81(1)(ac) or (ba).
 
 (2) The Minister must prepare and submit to the Speaker a draft of any regulations or instructions to which this section applies.
@@ -5833,7 +6109,37 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 <details><summary>Amendment history</summary>
 
 - Section 82: substituted, on 25 January 2005, by [section 27](../2004/113-public-finance-amendment-act-2004.md#DLM328853) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 82(1)(a): amended, on 7 August 2020, by [section 38](../2020/41-public-finance-amendment-act-2020.md#LMS378313) of the Public Finance Amendment Act 2020 (2020 No 41).
 - Section 82(1)(a): amended, on 18 July 2013, by [section 49](../2013/50-public-finance-amendment-act-2013.md#DLM5326324) of the Public Finance Amendment Act 2013 (2013 No 50).
+
+</details>
+
+<a id="LMS399072"></a>
+
+#### 82A Certain specified agencies with intelligence and security aspect treated as intelligence and security departments
+
+(1) This section applies to a specified agency if,—
+
+- (a) in the case of a departmental agency, the specified agency’s host department is an intelligence and security department:
+- (b) in the case of an interdepartmental executive board or an interdepartmental venture,—
+  - (i) all of the specified agency’s relevant departments are intelligence and security departments; or
+  - (ii) 1 or more, but not all, of the specified agency’s relevant departments are intelligence and security departments and the Minister has granted the specified agency a waiver under subsection (4).
+
+(2) [Part 4](#DLM162077) applies, with any necessary modifications, to the specified agency as otherwise provided for in that Part,—
+
+- (a) as if the specified agency were an intelligence and security department; and
+- (b) as modified by [section 45E(1)(a) and (2) to (4)](#DLM162700); and
+- (c) as if [section 221(1), (2)(i), and (4) to (7)](../2017/10-intelligence-and-security-act-2017.md#DLM6921254) of the Intelligence and Security Act 2017 were substituted for [sections 43](#DLM162464) and [44](#DLM162468).
+
+(3) The rest of this Act applies, with any necessary modifications, in relation to the specified agency as if the specified agency were an intelligence and security department.
+
+(4) The Minister may grant a waiver from the requirements that would otherwise apply under this Act to a specified agency described in subsection (1)(b)(ii) if the Minister considers that, having regard to the functions and operations of the specified agency, the waiver is necessary to protect New Zealand’s national security.
+
+(5) As soon as practicable after granting a waiver under this section, the Minister must present to the House of Representatives notice of the waiver and the Minister’s reasons for granting it.
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 7 August 2020, by [section 39](../2020/41-public-finance-amendment-act-2020.md#LMS378315) of the Public Finance Amendment Act 2020 (2020 No 41).
 
 </details>
 
@@ -6405,6 +6711,12 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
+
+[Public Finance Amendment Act 2020](../2020/41-public-finance-amendment-act-2020.md#LMS378248) (2020 No 41)
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Public Finance (Wellbeing) Amendment Act 2020](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254595) (2020 No 29)
 
