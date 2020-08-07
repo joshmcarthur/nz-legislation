@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 20 February 2012
 
@@ -1537,7 +1537,7 @@ The NAIT organisation must establish and publish a complaints procedure for use 
 
 (2) Persons appointed under this section must have the appropriate experience, qualifications, and technical competence relevant to the functions of a NAIT officer or NAIT authorised person, as the case may be.
 
-(3) Persons appointed under this section as NAIT officers or as NAIT authorised persons may (but need not) be employed by the Director-General under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(3) Persons appointed under this section as NAIT officers or as NAIT authorised persons may (but need not) be employed by the Director-General under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (4) Subject to subsection (2), the following may be appointed as a NAIT officer:
 
@@ -1546,7 +1546,14 @@ The NAIT organisation must establish and publish a complaints procedure for use 
 
 (5) Without limiting the discretion of the Director-General under subsection (1), the NAIT organisation may recommend suitable persons for appointment as NAIT authorised persons.
 
-(6) To avoid doubt, if the Director-General delegates the power of appointment of NAIT officers or NAIT authorised persons to another Director-General under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, references in this section to the Director-General must be read as references to the Director-General to whom the power of appointment is delegated.
+(6) To avoid doubt, if the Director-General delegates the power of appointment of NAIT officers or NAIT authorised persons to another Director-General under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020, references in this section to the Director-General must be read as references to the Director-General to whom the power of appointment is delegated.
+
+<details><summary>Amendment history</summary>
+
+- Section 52(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 52(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM3752705"></a>
 
@@ -2811,11 +2818,11 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 (4) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-09-24
+2020-12-23
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
 
-Schedule 2 clause 22A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 renewed (by https://gazette.govt.nz/notice/id/2020-go2681) comes into force on 24 June 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://gazette.govt.nz/notice/id/2020-go2681) under section 7 of that Act.
+Schedule 2 clause 22A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -3171,6 +3178,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
