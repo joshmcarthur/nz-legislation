@@ -10,9 +10,9 @@ gazetted: "1992-03-26"
 
 # Child Support Rules 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 7 August 2020
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [section 234](../../../act/public/1991/142-child-support-act-1991.md#DLM257348) of the Child Support Act 1991, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
+Pursuant to [section 234](../../../act/public/1991/142-child-support-act-1991.md#DLM257348) of the [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following rules.
 
 **Rules**
 
@@ -545,7 +545,7 @@ Where, in relation to any proceedings under the Act,—
 
 [rule 37](../1981/261-family-proceedings-rules-1981.md#DLM76343) of the [Family Proceedings Rules 1981](../1981/261-family-proceedings-rules-1981.md#DLM75493) (SR 1981/261) shall apply with any necessary modifications to that transfer.
 
-[SR 1981/261](../1981/261-family-proceedings-rules-1981.md#DLM75493) [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343)
+SR 1981/261 [r 37](../1981/261-family-proceedings-rules-1981.md#DLM76343)
 
 <details><summary>Amendment history</summary>
 
@@ -632,7 +632,7 @@ Where, in relation to any proceedings under the Act,—
 
 (1) A document that must be served personally may be served by—
 
-- (a) a Registrar, a bailiff, or any other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court:
+- (a) a Registrar, a bailiff, or any other employee appointed under the [Public Service Act 2020](../../../act/public/2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the court:
 - (b) an individual who is authorised by the Secretary for Justice to serve documents under the Act:
 - (c) an officer or employee of a corporation that is authorised by the Secretary for Justice to serve documents under the Act:
 - (d) a constable:
@@ -646,6 +646,7 @@ Where, in relation to any proceedings under the Act,—
 <details><summary>Amendment history</summary>
 
 - Rule 32: replaced, on 1 September 2017, by [rule 4](../2017/185-child-support-amendment-rules-2017.md#DLM7379308) of the Child Support Amendment Rules 2017 (LI 2017/185).
+- Rule 32(1)(a): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -3289,6 +3290,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 [Child Support Amendment Rules 2017](../2017/185-child-support-amendment-rules-2017.md#DLM7379300) (LI 2017/185)
 
