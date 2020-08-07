@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -67,9 +67,9 @@ These regulations come into force on 4 April 2016.
 
 **alluvial mine worker** means a person who works in an alluvial mining operation, either as an employee or as a self-employed person
 
-**alluvial mining operation** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**alluvial mining operation** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
-**Board** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**Board** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **borehole**—
 
@@ -85,7 +85,7 @@ These regulations come into force on 4 April 2016.
 - (a) change or recharge his or her breathing apparatus; or
 - (b) replace a self-contained self-rescuer
 
-**coal** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**coal** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **coal mining operation** means any mining operation associated with the exploration or extraction of coal
 
@@ -155,7 +155,7 @@ and **explosion** has a corresponding meaning
 
 **hot work** means welding, soldering, heating, cutting, grinding, or vulcanising in which the surface temperature of the work or a tool for the work is likely to exceed 150°C
 
-**industry health and safety representative** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**industry health and safety representative** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **licensed cadastral surveyor** has the same meaning as in [section 4](../../../act/public/2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
 
@@ -175,12 +175,12 @@ and **explosion** has a corresponding meaning
 
 **mine operator**—
 
-- (a) has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act; and
+- (a) has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act; and
 - (b) in relation to a particular mining operation, means the mine operator for that mining operation
 
-**mine worker** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**mine worker** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
-**mineral** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act
+**mineral** has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act
 
 **Mines Rescue Trust** means the board recognised under [section 7](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709369) of the Mines Rescue Act 2013
 
@@ -246,7 +246,7 @@ and **explosion** has a corresponding meaning
 
 **site senior executive**—
 
-- (a) has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977398) of Schedule 3 of the Act; and
+- (a) has the meaning given in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Act; and
 - (b) in relation to a particular mining operation, means the site senior executive for that mining operation
 
 **suspended** means,—
@@ -2783,7 +2783,7 @@ SR 2013/483 [r 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (1) This regulation applies to the results of any monitoring of any mine worker or any mining operation undertaken in compliance with the Act or regulations made under the Act if the monitoring was—
 
 - (a) undertaken by or on behalf of a mine operator; or
-- (b) undertaken by or on behalf of a department (within the meaning of the State Sector Act 1988) or WorkSafe and the results have been given to a mine operator.
+- (b) undertaken by or on behalf of a department (as defined in [section 5](../../../act/public/2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020) or WorkSafe and the results have been given to a mine operator.
 
 (2) Subject to subclause (3), a mine operator must ensure that—
 
@@ -2800,6 +2800,12 @@ SR 2013/483 [r 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) for any other person, to a fine not exceeding $50,000.
 
 1992 No 96 [s 12A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 128(1)(b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6733098"></a>
 
@@ -5776,6 +5782,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
