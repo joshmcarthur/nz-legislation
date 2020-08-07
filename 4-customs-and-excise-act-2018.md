@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 29 March 2018
 
@@ -552,7 +552,7 @@ The purposes of this Act are as follows:
 - (a) means goods whose importation is prohibited under [section 95](#DLM7039308), [95A](#LMS373879), or [96](#DLM7039309) (whether conditionally or unconditionally); and
 - (b) includes goods whose importation is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975
 
-**Public Service** has the meaning given to that term in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**public service** has the meaning in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020
 
 **reasonable period** means a period that is not longer than necessary in the circumstances
 
@@ -627,6 +627,7 @@ The purposes of this Act are as follows:
 <details><summary>Amendment history</summary>
 
 - Section 5(1) **prohibited imports** paragraph (a): amended, on 1 July 2020, by [section 5(2)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
+- Section 5(1) **public service**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5(1) **tobacco refuse**: inserted, on 1 July 2020, by [section 5(1)](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344525) of the Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16).
 
 </details>
@@ -7209,7 +7210,7 @@ In this subpart, unless the context otherwise requires,—
 
 **government agency** means—
 
-- (a) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, other than—
+- (a) a public service agency (as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020), other than—
   - (i) the New Zealand Customs Service; and
   - (ii) the Government Communications Security Bureau; and
   - (iii) the New Zealand Security Intelligence Service; and
@@ -7226,6 +7227,12 @@ In this subpart, unless the context otherwise requires,—
 **private sector organisation** means an organisation in the private sector
 
 **terrorist act** has the meaning given to that term in [section 5(1)](../2002/34-terrorism-suppression-act-2002.md#DLM152702) of the Terrorism Suppression Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 304 **government agency** paragraph (a): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7245184"></a>
 
@@ -8309,13 +8316,19 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 
 (1) A Customs Appeal Authority consists of 1 person, being a District Court Judge or a lawyer of not less than 7 years’ practice.
 
-(2) A person is not to be treated as employed by the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person being a Customs Appeal Authority.
+(2) A person is not to be treated as employed by the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person being a Customs Appeal Authority.
 
 (3) Customs Appeal Authorities are administered by the Ministry of Justice.
 
 (4) [Schedule 8](#DLM7040177) applies to Customs Appeal Authorities and appeals from their decisions.
 
 1996 No 27 [s 244(3), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7039804"></a>
 
@@ -13434,11 +13447,18 @@ No person appointed as an Authority and no person appointed under [clause 5(1)](
 
 #### 8 Registrars of Authorities
 
-(1) Any Registrars of the Authorities that are required must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and 1 person may be appointed Registrar of 2 or more Authorities.
+(1) Any Registrars of the Authorities that are required must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) and 1 person may be appointed Registrar of 2 or more Authorities.
 
-(2) To avoid doubt, a Registrar is not precluded from holding any other office in the Public Service.
+(2) To avoid doubt, a Registrar is not precluded from holding any other office in the public service.
 
 1996 No 27 [s 251](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 8(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 8 clause 8(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM7040188"></a>
 
@@ -16053,6 +16073,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
