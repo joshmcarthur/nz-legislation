@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 6 April 2001
 
@@ -71,6 +71,8 @@ In this Act, unless the context otherwise requires,—
 
 **Crown entity** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
+**department** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
+
 **Deputy Auditor-General** means the Deputy Controller and Auditor-General appointed under [section 11](#DLM88589)
 
 **document** means any record of information; and includes—
@@ -104,6 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **approved financial reporting standard**: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 4 **auditing and assurance standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 4 **department**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **financial reporting standard**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **FMC reporting entity**: inserted, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **issuer**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -958,7 +961,7 @@ Council-controlled organisations means council-controlled organisations as defin
 
 Crown entities as defined in [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
 
-Departments of the public service as listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+Departments as defined in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989
 
 Educational bodies funded under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) in respect of 1 or more Rural Education Activities Programmes.
 
@@ -995,6 +998,8 @@ Trustees as defined in [section 2](../1964/75-burial-and-cremation-act-1964.md#D
 - Schedule 1 Council-controlled organisations: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Schedule 1 Crown entities: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Educational bodies: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 1 Departments: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 1 Departments of the public service: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 1 Educational bodies: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 1 Electricity trusts: repealed, on 8 August 2001, by [section 22(1)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 1 Intelligence and security departments: inserted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
@@ -1225,9 +1230,16 @@ Workforce development councils established under [section 363](../2020/38-educat
 
 <a id="DLM89111"></a>
 
-#### 6 State Sector Act 1988 and Government Superannuation Fund Act 1956 not applicable to Auditor-General and Deputy Auditor-General
+#### 6 Public Service Act 2020 and Government Superannuation Fund Act 1956 not applicable to Auditor-General and Deputy Auditor-General
 
-The Auditor-General and Deputy Auditor-General are not employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of their appointment as Auditor-General or Deputy Auditor-General.
+The Auditor-General and Deputy Auditor-General are not employed in the service of the Crown for the purposes of the Public Service Act 2020 or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of their appointment as Auditor-General or Deputy Auditor-General.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 6 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 3 clause 6: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM89112"></a>
 
@@ -1269,13 +1281,19 @@ The Auditor-General must not do any of the following without the written approva
 - (d) recognition of—
   - (i) the aims and aspirations of the Maori people; and
   - (ii) the employment requirements of the Maori people; and
-  - (iii) the need for greater involvement of the Maori people in the Public Service; and
+  - (iii) the need for greater involvement of the Maori people in the public service; and
 - (e) opportunities for the enhancement of the abilities of individual employees; and
 - (f) recognition of the aims and aspirations, and the cultural differences, of ethnic or minority groups; and
 - (g) recognition of the employment requirements of women; and
 - (h) recognition of the employment requirements of persons with disabilities.
 
 (3) In addition to the requirements specified in subclauses (1) and (2), the Auditor-General must ensure that all employees maintain proper standards of integrity, conduct, and concern for the public interest.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(2)(d)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM89118"></a>
 
@@ -1295,11 +1313,18 @@ The Auditor-General must not do any of the following without the written approva
 
 <a id="DLM89119"></a>
 
-#### 11 State Sector Act 1988 and Government Superannuation Fund Act 1956 not applicable to employees of Auditor-General
+#### 11 Public Service Act 2020 and Government Superannuation Fund Act 1956 not applicable to employees of Auditor-General
 
 (1) This clause applies to employees to whom [section 62](#DLM88971) does not apply.
 
-(2) An employee of the Auditor-General is not to be regarded as employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his or her employment as such.
+(2) An employee of the Auditor-General is not to be regarded as employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of his or her employment as such.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 3 clause 11(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM89120"></a>
 
@@ -1934,6 +1959,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
