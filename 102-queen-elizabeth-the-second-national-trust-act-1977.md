@@ -9,9 +9,9 @@ assent: "1977-12-21"
 
 # Queen Elizabeth the Second National Trust Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/102-queen-elizabeth-the-second-national-trust-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/102/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 21 December 1977
 
@@ -426,21 +426,25 @@ remuneration by way of fees and salary in accordance with the [Fees and Travelli
 
 (2) The chief executive officer shall be the chief administrative officer of the Trust and, subject to the other provisions of this Act, shall be responsible to the board for the efficient and economical administration of the affairs of the Trust.
 
-(3) Any office held by any person appointed under subsection (1) may be held in conjunction with any office held in the Public Service.
+(3) Any office held by any person appointed under subsection (1) may be held in conjunction with any office held in the public service.
 
-(4) Any person appointed under subsection (1)(a) shall be employed on such terms and conditions of employment as the board from time to time determines in agreement with the State Services Commission.
+(4) Any person appointed under subsection (1)(a) shall be employed on such terms and conditions of employment as the board from time to time determines in agreement with the Public Service Commission.
 
-(5) The persons appointed under subsection (1)(b) shall be employed on such terms and conditions of employment as the board from time to time determines after consultation with the State Services Commission.
+(5) The persons appointed under subsection (1)(b) shall be employed on such terms and conditions of employment as the board from time to time determines after consultation with the Public Service Commission.
 
 (6) Subject to the rules of the Trust, the board may from time to time enter into contracts with persons, on such terms and conditions as it thinks fit, to provide such services or perform such work for the Trust as the board may require.
 
 (7) Subject to the rules of the Trust, the persons engaged on contract under subsection (6) shall be paid such remuneration as the board may determine.
 
-(8) Except as otherwise provided in this Act, nothing in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) shall apply in relation to any officer or employee of the board, or to any person engaged on contract under subsection (6).
+(8) Except as otherwise provided in this Act, nothing in the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) shall apply in relation to any officer or employee of the board, or to any person engaged on contract under subsection (6).
 
 <details><summary>Amendment history</summary>
 
 - Section 18: substituted, on 12 June 1991, by [section 11](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229591) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 18(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -448,11 +452,12 @@ remuneration by way of fees and salary in accordance with the [Fees and Travelli
 
 #### 18A Employment principles
 
-The board shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if the board were the chief executive of a department, the provisions of [sections 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+The board shall operate a personnel policy that complies with the principle of being a good employer by following, subject to this Act, as closely as possible and as if the board were the chief executive of a department, the provisions of [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 12 June 1991, by [section 11](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229591) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
+- Section 18A: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -460,12 +465,12 @@ The board shall operate a personnel policy that complies with the principle of b
 
 #### 19 Status of directors, members, committees, and persons engaged on contract
 
-No person, by reason only of his being a director, or a member of the Trust, or a member of a committee, or a person engaged on contract under [section 18(6)](#DLM8895), shall be deemed to be employed in the State services for the purpose of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purpose of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+No person, by reason only of his being a director, or a member of the Trust, or a member of a committee, or a person engaged on contract under [section 18(6)](#DLM8895), shall be deemed to be employed in the State services for the purpose of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or in the Government service for the purpose of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
+- Section 19: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19: amended, on 12 June 1991, by [section 12](../1991/37-queen-elizabeth-the-second-national-trust-amendment-act-1991.md#DLM229592) of the Queen Elizabeth the Second National Trust Amendment Act 1991 (1991 No 37).
-- Section 19: amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 
 </details>
 
@@ -804,6 +809,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -831,8 +838,6 @@ Public Finance Amendment Act 1992 (1992 No 142): [section 42](../1992/142-public
 Land Tax Amendment Act 1989 (1989 No 50): section 10
 
 Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
-
-State Sector Act 1988 (1988 No 20): [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Conservation Act 1987 (1987 No 65): [section 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
