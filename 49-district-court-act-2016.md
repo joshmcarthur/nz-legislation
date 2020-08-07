@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 October 2016
 
@@ -119,7 +119,7 @@ In this Act, unless the context otherwise requires,—
 
 **Minister** means the Minister of the Crown who under any warrant or with the authority of the Prime Minister is responsible for the administration of this Act
 
-**officer of the court** means any Registrar, Deputy Registrar, or other employee appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court
+**officer of the court** means any Registrar, Deputy Registrar, or other employee appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the court
 
 **part-time Judge** means a Judge who is authorised under [section 30(1)](#DLM6942311) to sit on a part-time basis
 
@@ -150,6 +150,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 4 **officer of the court**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **prescribed rate**: repealed, on 1 January 2018, by [section 29](51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
 
 </details>
@@ -999,11 +1000,17 @@ For the period that an acting Community Magistrate acts as authorised under [sec
 
 #### 62 Appointment of Registrars, Deputy Registrars, and other officers of court
 
-(1) Registrars, Deputy Registrars, and other officers of the court (other than bailiffs) may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the conduct of the business of the court.
+(1) Registrars, Deputy Registrars, and other officers of the court (other than bailiffs) may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for the conduct of the business of the court.
 
 (2) In any case where a Registrar or Deputy Registrar has died or is prevented by illness or other cause from acting in his or her office, a Judge may appoint a Deputy Registrar to act for such period as the Judge thinks fit, and a Judge may at any time terminate that person's appointment.
 
 1947 No 16 [ss 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [14(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6942355"></a>
 
@@ -1051,7 +1058,7 @@ For the period that an acting Community Magistrate acts as authorised under [sec
 
 #### 66 Appointment of bailiffs
 
-(1) Bailiffs and deputy bailiffs may be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for the exercise of the powers and performance of duties of bailiffs set out in [section 68](#DLM6942360).
+(1) Bailiffs and deputy bailiffs may be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) for the exercise of the powers and performance of duties of bailiffs set out in [section 68](#DLM6942360).
 
 (2) A Judge may authorise a constable or other person to act on a particular occasion as a bailiff.
 
@@ -1066,6 +1073,12 @@ For the period that an acting Community Magistrate acts as authorised under [sec
 “Tēnei au, a \[*ingoa*\], e kī taurangi nei, ka rato pirihonga, urupū hoki ahau i Ia Arikinui \[*tohua te ingoa o te Arikinui kei runga i te torona, pērā ki a Kuini Irahāpeti te Tuarua*\], Kuini (Kīngi *rānei*) o Niu Tīreni, me ōna uri whakaheke, hei kaituku hāmene ki \[*wāhi*\] i roto i te kore tautoko, kore aroha rānei, kore mahi kino, kore whakaaro kino rānei. I te wā ke tēnei tūranga ahau ka pōkaikaha ahau ki te hohou i te rongo me te kaupare atu i nga mahi kotikoti i te rongo, ā, i roto i ōku tino pūkenga me ōku mōhio, ka whakatutuki i ngā mahi kua whakaritea hei mahi mā te kaituku hāmene, e ai ki te ture. Nō reira, āwhina mai i ahau e te Atua.”
 
 1947 No 16 [ss 15(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [17(1)(a), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 66(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM6942359"></a>
 
@@ -9581,6 +9594,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
