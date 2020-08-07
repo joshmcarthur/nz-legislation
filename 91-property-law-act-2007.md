@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 4 October 2007
 
@@ -3849,7 +3849,7 @@ A mortgagee’s or receiver’s power to sell mortgaged land, or to sell mines o
 (2) The amounts are amounts reasonably paid or advanced at any time by the mortgagee—
 
 - (a) for the protection, insurance, maintenance, preservation, or repair of the mortgaged property; or
-- (b) for the payment of rates or other outgoings; or
+- (b) for the payment of rates, a levy under the [Infrastructure Funding and Financing Act 2020](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS235092), or other outgoings; or
 - (c) to meet the expenses of the mortgagee in entering into possession, or in doing anything that a mortgagee in possession is required or entitled to do; or
 - (d) with a view to the realisation of the security (including any additional amount referred to in [section 120(2)](#DLM969291) or [129(2)](#DLM969300)).
 
@@ -3871,6 +3871,12 @@ A mortgagee’s or receiver’s power to sell mortgaged land, or to sell mines o
 - (b) do not apply if [section 104PPA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md) of the Property Law Act 1952 continues to apply under [section 154](#DLM969330).
 
 1952 No 52 [s 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 185(2)(b): amended, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
 
 <a id="DLM969369"></a>
 
@@ -7215,7 +7221,15 @@ The purpose of this subpart is to enable a court to order that property acquired
 - (b) was engaged, or was about to engage, in a business or transaction for which the remaining assets of the debtor were, given the nature of the business or transaction, unreasonably small; or
 - (c) intended to incur, or believed, or reasonably should have believed, that the debtor would incur, debts beyond the debtor’s ability to pay.
 
+(3) However, this subpart does not apply to dispositions to which the limit in [section 142(3)](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS284776) of the Infrastructure Funding and Financing Act 2020 applies under a levy order made under that Act.
+
 1952 No 51 [s 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 346(3): inserted, on 7 August 2020, by [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471) of the Infrastructure Funding and Financing Act 2020 (2020 No 47).
+
+</details>
 
 <a id="DLM969614"></a>
 
@@ -9636,6 +9650,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
