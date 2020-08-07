@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 18 November 2002
 
@@ -2452,7 +2452,7 @@ The Minister must, no later than 6 months after the date on which the Minister r
 
 (8) For the purposes of this section and [section 5ZX](#LMS282069), the following are **reporting organisations**:
 
-- (a) the Public Service, as defined in [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) the public service, as defined in [section 10](../2020/40-public-service-act-2020.md#LMS223340) of the Public Service Act 2020:
 - (b) local authorities, as defined in [section 5(1)](84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002:
 - (c) council-controlled organisations, as defined in [section 6(1)](84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002:
 - (d) Crown entities, as defined in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, but excluding school boards:
@@ -2465,6 +2465,7 @@ The Minister must, no later than 6 months after the date on which the Minister r
 <details><summary>Amendment history</summary>
 
 - Section 5ZW: inserted, on 14 November 2019, by [section 8](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183848) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
+- Section 5ZW(8)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 5ZW(8)(d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -2682,11 +2683,12 @@ The functions of the chief executive are to—
 
 (1) The chief executive may delegate any of his or her functions, duties, and powers under this Act to the EPA.
 
-(2) [Section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 applies to a delegation under this section as if the EPA were an employee of the chief executive.
+(2) [Clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 applies to a delegation under this section as if the EPA were an employee of the chief executive.
 
 <details><summary>Amendment history</summary>
 
 - Section 9B: inserted, on 5 December 2011, by [section 6](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718926) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 9B(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2834,12 +2836,13 @@ The Registrar must give effect to any direction (including for the transfer of u
 
 (6) Every delegation under this section, until revoked, continues in force according to its tenor, even if the Registrar by whom it was made has ceased to hold office.
 
-(7) For the purposes of this section, **State services** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(7) For the purposes of this section, **State services** has the same meaning as in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 8 December 2009, by [section 11](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381669) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 17A(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 17A(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4623,7 +4626,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 
 - (a) *\[Repealed\]*
 - (b) prescribing agencies whose employees may act as inspectors under [section 36](#DLM159585), being—
-  - (i) a Department of the Public Service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+  - (i) a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020; or
   - (ii) a Crown Research Institute within the meaning of the [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291):
 - (c) *\[Repealed\]*
 - (ca) *\[Repealed\]*
@@ -4670,6 +4673,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 <details><summary>Amendment history</summary>
 
 - Section 50(1)(a): repealed, on 26 September 2008, by [section 47(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131119) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 50(1)(b)(i): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 50(1)(c): repealed, on 26 September 2008, by [section 47(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131119) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)(ca): repealed, on 26 September 2008, by [section 47(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131119) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 50(1)(d): repealed, on 26 September 2008, by [section 47(4)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131119) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
@@ -6454,11 +6458,12 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 (2) In all other respects, [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004 applies, except that subsection (1) of that section applies as if paragraph (d) were repealed and the following paragraph substituted:
 
-> - (d) a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:
+> - (d) a person, or an office holder in a department of the public service, approved by the entity's responsible Minister:
 
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 5 December 2011, by [section 13](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718938) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 87A(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6702,7 +6707,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 
 (1) The EPA may appoint 1 or more persons who are employees of the EPA as enforcement officers to exercise 1 or more of the powers and perform the functions conferred on enforcement officers under this Part (which relate to verification and inquiry about compliance with the ETS participant provisions).
 
-(2) If the EPA delegates the power to appoint a person as an enforcement officer to the chief executive of a department of the Public Service, the chief executive of the department may appoint a person as an enforcement officer only if the person is employed by a government department, in which case the chief executive must employ the person under the State Sector Act 1988.
+(2) If the EPA delegates the power to appoint a person as an enforcement officer to the chief executive of a department of the public service, the chief executive of the department may appoint a person as an enforcement officer only if the person is employed by a government department, in which case the chief executive must employ the person under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) The EPA must supply each enforcement officer with a warrant of authorisation that clearly states the powers and functions of the officer.
 
@@ -6721,6 +6726,7 @@ The EPA must apply [section 64A](#LMS366359) as follows:
 - Section 93(1): substituted, on 5 December 2011, by [section 15(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718941) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(1): amended, on 23 June 2020, by [section 100](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257307) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 93(2): substituted, on 5 December 2011, by [section 15(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718941) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 93(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 93(3): substituted, on 5 December 2011, by [section 15(1)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718941) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 93(6): repealed, on 5 December 2011, by [section 15(2)](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718941) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 
@@ -8920,7 +8926,7 @@ where—
 (1) If the Minister appoints a review panel under [section 160](#DLM1662737), the Minister must—
 
 - (a) ensure that there are a minimum of 3 and a maximum of 7 members; and
-- (b) ensure that the majority of the members are not employees under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (b) ensure that the majority of the members are not employees under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (c) consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience to conduct the review, including knowledge, skill, and experience of—
   - (i) this Act; and
   - (ii) international climate change obligations and any other relevant international agreement; and
@@ -8947,6 +8953,7 @@ where—
 - Section 161: substituted, on 8 December 2009, by [section 56](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2381769) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 161(1): amended, on 1 January 2013, by [section 62(1)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677254) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 161(1): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
+- Section 161(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 161(1)(c)(ii): replaced, on 23 June 2020, by [section 134(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257359) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161(1)(c)(iii): amended, on 23 June 2020, by [section 134(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257359) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 161(3): replaced, on 1 January 2013, by [section 62(2)](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677254) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
@@ -13548,7 +13555,7 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 (1) If the Minister appoints an independent panel under [section 269](#DLM4974137), the Minister must—
 
 - (a) ensure that there is no fewer than 3 but not more than 7 members; and
-- (b) ensure that the majority of the members are not employees under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+- (b) ensure that the majority of the members are not employees under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
 - (c) consider whether the members have, in the Minister's opinion, the appropriate knowledge, skill, and experience to conduct the review, including knowledge, skill, and experience of—
   - (i) this Act; and
   - (ii) international climate change obligations and any other relevant international agreement; and
@@ -13575,6 +13582,7 @@ Despite [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of th
 <details><summary>Amendment history</summary>
 
 - Section 270: inserted, on 1 January 2013, by [section 100](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677310) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
+- Section 270(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 270(1)(c)(ii): replaced, on 23 June 2020, by [section 197](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257413) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
@@ -15634,6 +15642,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
