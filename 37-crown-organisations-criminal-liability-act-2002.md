@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2018-12-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 December 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 17 October 2002
 
@@ -69,9 +69,11 @@ In this Act, unless the context otherwise requires,—
 - (a) has the same meaning as in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
 - (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989
 
-**Crown organisation** means a Crown entity, government department, or government-related organisation
+**Crown organisation** means a Crown entity, government department, interdepartmental venture, departmental agency, or government-related organisation
 
-**government department** means a government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988
+**departmental agency** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
+**government department** means a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
 
 **government-related organisation** means—
 
@@ -85,12 +87,18 @@ In this Act, unless the context otherwise requires,—
 - (h) the Parliamentary Counsel Office:
 - (i) the Parliamentary Service
 
+**interdepartmental venture** has the meaning given in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020
+
 **Office of Parliament** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
 
 <details><summary>Amendment history</summary>
 
 - Section 4 **Crown entity**: substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 4 **Crown entity** paragraph (b): amended, on 18 July 2013, by [section 57](../2013/50-public-finance-amendment-act-2013.md#DLM5326333) of the Public Finance Amendment Act 2013 (2013 No 50).
+- Section 4 **Crown organisation**: amended, on 7 August 2020, by [section 110(2)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **departmental agency**: inserted, on 7 August 2020, by [section 110(3)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **government department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **interdepartmental venture**: inserted, on 7 August 2020, by [section 110(3)](../2020/40-public-service-act-2020.md#LMS356952) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -189,7 +197,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
   - (iii) [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
   - (iv) section 26 of the Public Finance Act 1977; or
   - (v) [section 133](../2004/115-crown-entities-act-2004.md#DLM330501) of the Crown Entities Act 2004; or
-  - (vi) [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988; or
+  - (vi) [clauses 3](../2020/40-public-service-act-2020.md#LMS356980) and [4](../2020/40-public-service-act-2020.md#LMS170335) of Schedule 3 of the Public Service Act 2020; or
   - (vii) [section 22](../1991/69-resource-management-act-1991.md#DLM232531) of the Resource Management Act 1991; or
 - (c) a request for official information made in accordance with [section 12](../1982/156-official-information-act-1982.md#DLM65382) of the Official Information Act 1982; or
 - (d) to supply information requested by—
@@ -202,6 +210,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 - Section 10(1)(b)(i): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 10(1)(b)(v): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 10(1)(b)(vi): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10(1)(b)(vii): added, on 1 October 2009, by [section 163(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
@@ -381,6 +390,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [sections 110](../2020/40-public-service-act-2020.md#LMS356952), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
