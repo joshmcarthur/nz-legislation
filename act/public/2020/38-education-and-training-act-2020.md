@@ -9,11 +9,19 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-07-31B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 August 2020
 
 **Assent:** 31 July 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3095,9 +3103,15 @@ Other provisions relating to boards are set out in the following schedules:
 
 #### 128 Staff
 
-A board may, in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), appoint, suspend, and dismiss school staff.
+A board may, in accordance with the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), appoint, suspend, and dismiss school staff.
 
 1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 6
+
+<details><summary>Amendment history</summary>
+
+- Section 128: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS171552"></a>
 
@@ -5769,15 +5783,22 @@ An Order in Council establishing an institution must make provision for determin
 
 The functions of an institution’s council are—
 
-- (a) to appoint a chief executive in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and to monitor and evaluate the chief executive’s performance:
+- (a) to appoint a chief executive in accordance with the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), and to monitor and evaluate the chief executive’s performance:
 - (b) to prepare and submit a proposed plan if the institution is seeking funding under a funding mechanism that provides for funding via plans:
 - (c) if the institution has a plan,—
   - (i) to ensure that the institution is managed in accordance with that plan; and
   - (ii) to determine policies to implement that plan:
-- (d) to determine, subject to the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the policies of the institution in relation to the management of its affairs:
+- (d) to determine, subject to the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), the policies of the institution in relation to the management of its affairs:
 - (e) to undertake planning relating to the institution’s long-term strategic direction.
 
 1989 No 80 [s 180](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 280(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 280(d): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS202320"></a>
 
@@ -5881,7 +5902,7 @@ The functions of an institution’s council are—
 
 #### 284 Statutes
 
-(1) An institution’s council may make statutes, not inconsistent with this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), in relation to any of the following matters:
+(1) An institution’s council may make statutes, not inconsistent with this Act or the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), in relation to any of the following matters:
 
 - (a) the good government and discipline of the institution and the board of an NZIST subsidiary:
 - (b) the imposition, by or on behalf of the council, of penalties upon staff or students of the institution for a contravention of or a failure to comply with a statute with respect to a matter referred to in paragraph (a):
@@ -5898,6 +5919,12 @@ The functions of an institution’s council are—
 (3) If an institution’s council makes a statute under subsection (1)(b) providing for the imposition of penalties upon staff or students of the institution, the statute must provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
 
 1989 No 80 [s 194](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 284(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS202356"></a>
 
@@ -9377,11 +9404,17 @@ The Chief Review Officer must—
 
 - (a) administer reviews, either general or relating to particular matters, of the performance of applicable organisations in relation to the applicable services they provide—
   - (i) when directed by the Minister to do so; or
-  - (ii) on the Chief Review Officer’s own motion (despite [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988); and
+  - (ii) on the Chief Review Officer’s own motion (despite [section 52](40-public-service-act-2020.md#LMS179758) of the Public Service Act 2020); and
 - (b) administer the preparation of reports to the Minister on the undertaking and results of the reviews; and
 - (c) give the Minister any other assistance and advice on the performance of the applicable organisations that the Minister requires.
 
 1989 No 80 [s 325](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 463(a)(ii): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS343407"></a>
 
@@ -9754,8 +9787,8 @@ The Teaching Council may establish advisory committees for specific aspects of i
 
 - (a) must take all reasonable steps—
   - (i) to consult those who are to be bound by it; and
-  - (ii) to consult the State Services Commissioner; and
-- (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the State Services Commissioner sets or issues under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+  - (ii) to consult the Public Service Commissioner; and
+- (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the Public Service Commissioner sets or issues under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020.
 
 (3) The code of conduct must be signed by the chairperson of the Teaching Council, and—
 
@@ -9774,6 +9807,13 @@ The Teaching Council may establish advisory committees for specific aspects of i
 (6) The code of conduct prepared under this section is binding on all teachers who hold a practising certificate and on all authorised persons.
 
 1989 No 80 [s 387](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 485(2)(a)(ii): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 485(2)(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS172221"></a>
 
@@ -11704,16 +11744,16 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 #### 586 Negotiation of conditions of employment
 
-(1) Except as provided in [section 593](#LMS267840), the State Services Commissioner is responsible for negotiating under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) every collective agreement applicable to employees in the education service as if the Commissioner were the employer.
+(1) Except as provided in [section 593](#LMS267840), the Public Service Commissioner is responsible for negotiating under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) every collective agreement applicable to employees in the education service as if the Commissioner were the employer.
 
 (2) Without limiting subsection (1), for the purposes of initiating bargaining for a collective agreement, good-faith bargaining for a collective agreement, and entering into collective agreements,—
 
-- (a) the State Services Commissioner has the same rights, duties, and obligations under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) as the Commissioner would have if the Commissioner were the employer; and
+- (a) the Public Service Commissioner has the same rights, duties, and obligations under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) as the Commissioner would have if the Commissioner were the employer; and
 - (b) employees in the education service are to be treated as if they were all employees of the Commissioner.
 
-(3) Unless otherwise directed in writing by the State Services Commissioner, an employer in the education service may not lock out employees or suspend striking employees in relation to negotiations by the Commissioner for a collective agreement applicable to those employees.
+(3) Unless otherwise directed in writing by the Public Service Commissioner, an employer in the education service may not lock out employees or suspend striking employees in relation to negotiations by the Commissioner for a collective agreement applicable to those employees.
 
-(4) The State Services Commissioner must conduct the negotiations—
+(4) The Public Service Commissioner must conduct the negotiations—
 
 - (a) with a union of which the employees are members; and
 - (b) in consultation with—
@@ -11722,10 +11762,10 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 (5) Every collective agreement must be entered into between—
 
-- (a) the State Services Commissioner; and
+- (a) the Public Service Commissioner; and
 - (b) a union of which the employees to whom the collective agreement is applicable are members.
 
-(6) Every collective agreement entered into between the State Services Commissioner and any union and relating to employees in the education service is binding on—
+(6) Every collective agreement entered into between the Public Service Commissioner and any union and relating to employees in the education service is binding on—
 
 - (a) the employers of the employees to whom the collective agreement is applicable; and
 - (b) the employees in the education service who are, or who become, members of the union.
@@ -11734,20 +11774,31 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 1988 No 20 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 586(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(2)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(5)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 586(6): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267834"></a>
 
-#### 587 State Services Commissioner's powers when collective agreements are negotiated
+#### 587 Public Service Commissioner's powers when collective agreements are negotiated
 
-(1) During the negotiations for a collective agreement that is to bind any employees of a board, the State Services Commissioner has, for the purpose of those negotiations, all the rights, duties, and powers of an employer under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in respect of those employees.
+(1) During the negotiations for a collective agreement that is to bind any employees of a board, the Public Service Commissioner has, for the purpose of those negotiations, all the rights, duties, and powers of an employer under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in respect of those employees.
 
 (2) To avoid doubt and without limiting subsection (1), the powers referred to in that subsection include the power to lock out or suspend employees.
 
-(3) Despite subsection (1), in the case of employees who are members of a union, the State Services Commissioner may, where there is a strike, exercise the power of suspension by advising the union of the class or classes of employees who are, or are to be, suspended, and, if the union is so advised, the suspension takes effect on the date specified for the purpose in the advice, and the Commissioner need not—
+(3) Despite subsection (1), in the case of employees who are members of a union, the Public Service Commissioner may, where there is a strike, exercise the power of suspension by advising the union of the class or classes of employees who are, or are to be, suspended, and, if the union is so advised, the suspension takes effect on the date specified for the purpose in the advice, and the Commissioner need not—
 
 - (a) separately advise any employee who is included in a class; or
 - (b) comply with [section 89](../2000/24-employment-relations-act-2000.md#DLM59983) of the Employment Relations Act 2000.
 
-(4) In any case where the State Services Commissioner has suspended or locked out an employee under this section, the Commissioner may, at the Commissioner’s discretion, give either or both of the following directions:
+(4) In any case where the Public Service Commissioner has suspended or locked out an employee under this section, the Commissioner may, at the Commissioner’s discretion, give either or both of the following directions:
 
 - (a) that the employee is not to be remunerated in respect of the period of the suspension or lockout:
 - (b) that any amount paid to the employee in respect of that period be deducted from any remuneration otherwise payable to the employee.
@@ -11757,7 +11808,7 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 - (a) may be given to any person responsible for effecting payments or transfers of sums of money required for the remuneration of the employee; and
 - (b) must be followed by the person.
 
-(6) The State Services Commissioner may give any notice that, as a result of a direction under subsection (4)(b), is required to be given to an employee under [section 6(3)(b)](../1983/143-wages-protection-act-1983.md#DLM74834) of the Wages Protection Act 1983.
+(6) The Public Service Commissioner may give any notice that, as a result of a direction under subsection (4)(b), is required to be given to an employee under [section 6(3)(b)](../1983/143-wages-protection-act-1983.md#DLM74834) of the Wages Protection Act 1983.
 
 (7) Subsection (1)—
 
@@ -11766,24 +11817,42 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 1988 No 20 [s 74AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 587 heading: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 587(6): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267835"></a>
 
-#### 588 Boards indemnified by State Services Commissioner
+#### 588 Boards indemnified by Public Service Commissioner
 
-(1) If, in any claim or proceedings, a board becomes liable for costs or damages that arise from the exercise or purported exercise of any of the powers conferred on the State Services Commissioner by [section 587](#LMS267834), the Commissioner must, out of money appropriated for the purpose by Parliament, indemnify the board for those costs or damages.
+(1) If, in any claim or proceedings, a board becomes liable for costs or damages that arise from the exercise or purported exercise of any of the powers conferred on the Public Service Commissioner by [section 587](#LMS267834), the Commissioner must, out of money appropriated for the purpose by Parliament, indemnify the board for those costs or damages.
 
-(2) However, a board may not be indemnified for any costs or damages to the extent that those costs or damages arise out of conduct of the board that, in the reasonable opinion of the State Services Commissioner,—
+(2) However, a board may not be indemnified for any costs or damages to the extent that those costs or damages arise out of conduct of the board that, in the reasonable opinion of the Public Service Commissioner,—
 
 - (a) is not in good faith; or
 - (b) is engaged in without reasonable care.
 
 1988 No 20 [s 74AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 588 heading: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 588(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 588(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267836"></a>
 
 #### 589 Strikes in schools to be notified
 
-(1) A strike by employees of any board is not lawful for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) unless the State Services Commissioner and each board are given notice in written or electronic form of the proposed strike 3 days before the commencement of the proposed strike.
+(1) A strike by employees of any board is not lawful for the purposes of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) unless the Public Service Commissioner and each board are given notice in written or electronic form of the proposed strike 3 days before the commencement of the proposed strike.
 
 (2) The notice required by subsection (1) must state—
 
@@ -11799,32 +11868,50 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 
 - (a) the employee's duties are normally performed in a school affected by the strike; and
 - (b) the strike relates to the negotiation of a collective agreement that is to bind the employee; and
-- (c) the employee's name has not been notified to the State Services Commissioner in a current notice given under [section 590](#LMS267837).
+- (c) the employee's name has not been notified to the Public Service Commissioner in a current notice given under [section 590](#LMS267837).
 
-(5) A notice required under subsection (1) may be withdrawn by a representative of the employees' union giving written or electronic notice of the withdrawal to the State Services Commissioner and each board.
+(5) A notice required under subsection (1) may be withdrawn by a representative of the employees' union giving written or electronic notice of the withdrawal to the Public Service Commissioner and each board.
 
 (6) This section is in addition to, and does not limit or affect, the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
 1988 No 20 [s 74AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 589(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 589(4)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 589(5): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267837"></a>
 
-#### 590 Boards to notify State Services Commissioner about participation in strikes
+#### 590 Boards to notify Public Service Commissioner about participation in strikes
 
 (1) As soon as practicable after the commencement of a strike notified under [section 589](#LMS267836), the board of each school to which the notice relates must—
 
-- (a) provide the State Services Commissioner with a list of the names of the employees of the board who are not participating in the strike notified by the notice; and
+- (a) provide the Public Service Commissioner with a list of the names of the employees of the board who are not participating in the strike notified by the notice; and
 - (b) notify each of those employees that they have been included in the list.
 
-(2) A board that has complied, or is to comply, with subsection (1) must, at the written direction of the State Services Commissioner, provide the Commissioner with any information required by the Commissioner about the conduct of the strike to which the notice under [section 589](#LMS267836) relates.
+(2) A board that has complied, or is to comply, with subsection (1) must, at the written direction of the Public Service Commissioner, provide the Commissioner with any information required by the Commissioner about the conduct of the strike to which the notice under [section 589](#LMS267836) relates.
 
 (3) Information under subsection (2) may, without limitation, include, or consist of, information about the number of hours worked by any employee or any class of employee.
 
-(4) The State Services Commissioner may, at the Commissioner's discretion, require a board to inform the Commissioner, by a specified date, about the board’s compliance with this section or any directions given under it.
+(4) The Public Service Commissioner may, at the Commissioner's discretion, require a board to inform the Commissioner, by a specified date, about the board’s compliance with this section or any directions given under it.
 
-(5) If the State Services Commissioner has reasonable grounds for believing that a board has failed to comply with this section or any directions given under it, the Commissioner may report those grounds to the Minister.
+(5) If the Public Service Commissioner has reasonable grounds for believing that a board has failed to comply with this section or any directions given under it, the Commissioner may report those grounds to the Minister.
 
 1988 No 20 [s 74AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 590 heading: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 590(1)(a): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 590(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 590(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 590(5): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS267838"></a>
 
@@ -11833,28 +11920,43 @@ Except as otherwise provided in this subpart, the [Employment Relations Act 2000
 Despite [section 586](#LMS267832),—
 
 - (a) in relation to a personal grievance, the employer is the employer as defined in [section 10(7)](#LMS171311); and
-- (b) in relation to a dispute about the interpretation, application, or operation of any collective agreement, the employer is the employer as defined in [section 10(7)](#LMS171311), acting, if the State Services Commissioner so requires, together or in consultation with the Commissioner; and
+- (b) in relation to a dispute about the interpretation, application, or operation of any collective agreement, the employer is the employer as defined in [section 10(7)](#LMS171311), acting, if the Public Service Commissioner so requires, together or in consultation with the Commissioner; and
 - (c) in relation to any other employment relationship problem (within the meaning of [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000), the employer is the employer as defined in [section 10(7)](#LMS171311).
 
 1988 No 20 [s 74A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 591(b): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267839"></a>
 
-#### 592 Delegation of State Services Commissioner's powers
+#### 592 Delegation of Public Service Commissioner's powers
 
-(1) The State Services Commissioner may delegate, in writing, any of the Commissioner’s powers specified in [section 586](#LMS267832) to—
+(1) The Public Service Commissioner may delegate, in writing, any of the Commissioner’s powers specified in [section 586](#LMS267832) to—
 
 - (a) an employer; or
 - (b) any organisation of employers of persons employed in the education service.
 
-(2) If the State Services Commissioner, acting under subsection (1), delegates to an employer or an organisation of employers the function, under [section 586(1)](#LMS267832), of conducting negotiations with a union of which the employees are members, the employer or organisation of employers must conduct those negotiations in consultation with—
+(2) If the Public Service Commissioner, acting under subsection (1), delegates to an employer or an organisation of employers the function, under [section 586(1)](#LMS267832), of conducting negotiations with a union of which the employees are members, the employer or organisation of employers must conduct those negotiations in consultation with—
 
 - (a) the Commissioner; and
 - (b) the Secretary.
 
-(3) Nothing in this section limits [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(3) Nothing in this section limits [clause 6](40-public-service-act-2020.md#LMS172660) of Schedule 3 of the Public Service Act 2020.
 
 1988 No 20 [s 74B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 592 heading: amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 592(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 592(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 592(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS267840"></a>
 
@@ -11862,40 +11964,62 @@ Despite [section 586](#LMS267832),—
 
 (1) The chief executive of each institution is responsible, individually or jointly through an organisation of employers of persons employed in an institution, for negotiating under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) collective agreements that are applicable to a group of employees in an institution.
 
-(2) Before entering into a collective agreement under the Employment Relations Act 2000, the chief executive of each institution or an organisation of employers representing jointly the chief executives, must consult the State Services Commissioner about the conditions of employment to be included in the collective agreement.
+(2) Before entering into a collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the chief executive of each institution or an organisation of employers representing jointly the chief executives, must consult the Public Service Commissioner about the conditions of employment to be included in the collective agreement.
 
 1988 No 20 [s 74C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 593(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS267842"></a>
 
 #### 594 Senior positions at institutions
 
-(1) The conditions of employment of every person appointed to a senior position at an institution who is not bound by any collective agreement must be determined in each case by agreement between the employer and the person to be appointed, but the employer must consult the State Services Commissioner before finalising the conditions of employment.
+(1) The conditions of employment of every person appointed to a senior position at an institution who is not bound by any collective agreement must be determined in each case by agreement between the employer and the person to be appointed, but the employer must consult the Public Service Commissioner before finalising the conditions of employment.
 
 (2) For the purposes of subsection (1), **senior position** means the position or positions immediately below, in seniority, the position of the chief executive of the institution, and any other positions that the council of the institution may designate as being senior positions within the institution.
 
 1988 No 20 [s 74D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 594(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="LMS267844"></a>
 
 #### 595 Actual conditions of employment
 
-(1) The State Services Commissioner may declare that all or any part of the conditions of employment fixed under a collective agreement for persons employed in the education service are to be the actual conditions of employment.
+(1) The Public Service Commissioner may declare that all or any part of the conditions of employment fixed under a collective agreement for persons employed in the education service are to be the actual conditions of employment.
 
-(2) The State Services Commissioner may, in addition to the actual conditions declared under subsection (1), approve further conditions of employment for an individual employee who is employed in the education service under a collective agreement if the conditions are—
+(2) The Public Service Commissioner may, in addition to the actual conditions declared under subsection (1), approve further conditions of employment for an individual employee who is employed in the education service under a collective agreement if the conditions are—
 
 - (a) mutually agreed by the employee and their employer; and
 - (b) not inconsistent with the conditions of the collective agreement.
 
-(3) The conditions of employment of employees in the education service who are not bound by any collective agreement must be determined in each case by agreement between the employer and the individual employee, but the employer must obtain the written concurrence of the State Services Commissioner to the conditions of employment with that individual employee.
+(3) The conditions of employment of employees in the education service who are not bound by any collective agreement must be determined in each case by agreement between the employer and the individual employee, but the employer must obtain the written concurrence of the Public Service Commissioner to the conditions of employment with that individual employee.
 
-(4) The State Services Commissioner, in carrying out the function under subsection (3), may promulgate in writing to employers, either generally or specifically, the conditions of employment for persons who are to have their conditions of employment determined in accordance with that subsection.
+(4) The Public Service Commissioner, in carrying out the function under subsection (3), may promulgate in writing to employers, either generally or specifically, the conditions of employment for persons who are to have their conditions of employment determined in accordance with that subsection.
 
-(5) Where the conditions of employment agreed between the employer and the person to be appointed comply with the conditions of employment promulgated by the State Services Commissioner, the employer must, without any further action, be treated as having obtained the written concurrence of the Commissioner with those conditions of employment.
+(5) Where the conditions of employment agreed between the employer and the person to be appointed comply with the conditions of employment promulgated by the Public Service Commissioner, the employer must, without any further action, be treated as having obtained the written concurrence of the Commissioner with those conditions of employment.
 
 (6) In this section, **education service** excludes service in the employment of an institution.
 
 1988 No 20 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 595(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 595(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 595(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 595(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 595(5): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS325132"></a>
 
@@ -11953,13 +12077,19 @@ Education service chief executives and employees are not personally liable for a
 
 - (a) representatives of the employers whose employees are to be bound by the code of conduct, which representatives must be employers, or organisations of employers, of persons employed in the education service; and
 - (b) the organisations of employees employed in the education service that represent the employees who are to be bound by the code of conduct; and
-- (c) the State Services Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (c) the Public Service Commissioner, and must have regard to any code of conduct issued by the Commissioner under [section 17](40-public-service-act-2020.md#LMS356879) of the Public Service Act 2020.
 
 (4) Nothing in this section prevents an employer from prescribing standards of integrity or conduct that are to apply to that employer's employees (being standards that are not inconsistent with any code of conduct issued by the Secretary under this section and that apply in relation to employees of that employer).
 
 (5) Nothing in this section applies to any institution.
 
 1988 No 20 [s 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 598(3)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS267847"></a>
 
@@ -12126,9 +12256,15 @@ A council may reappoint its existing chief executive for a further term without 
 
 (2) A chief executive is eligible for reappointment.
 
-(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive must be determined in each case by agreement between the council of the institution and the chief executive, but the council must obtain the written agreement of the State Services Commissioner to the conditions of employment before finalising the conditions of employment with the chief executive or amending any or all of the conditions once they have been finalised.
+(3) Except where specific conditions of employment for a chief executive are provided in this Act, the conditions of employment of a chief executive must be determined in each case by agreement between the council of the institution and the chief executive, but the council must obtain the written agreement of the Public Service Commissioner to the conditions of employment before finalising the conditions of employment with the chief executive or amending any or all of the conditions once they have been finalised.
 
 1988 No 20 [s 77ID](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 611(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS267861"></a>
 
@@ -13647,9 +13783,15 @@ An enrolment scheme that complies with [section 71](#LMS258123) (regardless of w
 
 (2) The terms and conditions of employment of a person to whom subclause (1) applies must remain in force until varied either individually or through a collective agreement.
 
-(3) This clause applies subject to the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) and the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(3) This clause applies subject to the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) and the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157).
 
 1989 No 80 [s 198](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS275890"></a>
 
@@ -15333,11 +15475,17 @@ If a person who proposes to establish a school with the intention that it become
 
 (3) If the Minister and the proprietor agree, the terms of an integration agreement may be varied by a supplementary agreement.
 
-(4) Despite [clause 5(5)](#LMS177857), the Minister’s power to enter into a supplementary agreement may be delegated under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(4) Despite [clause 5(5)](#LMS177857), the Minister’s power to enter into a supplementary agreement may be delegated under [clause 5](40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020.
 
 (5) An integration agreement is, for all purposes, a binding agreement between the proprietor and the Crown.
 
 1989 No 80 [s 423](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 7(4): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS177860"></a>
 
@@ -15842,11 +15990,17 @@ The right of access specified in [clause 39(2)(i)](#LMS176580) does not give a p
 
 #### 46 Requirements in respect of appointments of teachers
 
-(1) The board of a State integrated school must appoint teachers in that school in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The board of a State integrated school must appoint teachers in that school in accordance with the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157).
 
 (2) When a board delegates to a committee the power to appoint a teacher or to recommend the appointment of a teacher, that committee must contain at least 1 of the persons appointed to the board by the proprietor.
 
 1989 No 80 [s 463](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 46(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS177898"></a>
 
@@ -15939,11 +16093,11 @@ In the case of a State integrated primary school, the person to be appointed to 
 
 - (a) the contract of service of every teacher at that school is to be treated as being terminated from the effective date of integration; and
 - (b) each of those teachers, if the teacher so wishes, is to be treated as being in the employment of the board of the State integrated school until the teacher is formally appointed to a teaching position under subclause (4), and subclause (6) applies accordingly from the effective date of integration; and
-- (c) each teaching position at that school must, within 60 days after the effective date of integration, be advertised as required by the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+- (c) each teaching position at that school must, within 60 days after the effective date of integration, be advertised as required by the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157).
 
 (2) The advertisement must state that the teacher appointed to the position as at the effective date of integration, if the teacher so wishes, has an absolute right of appointment to that position irrespective of the qualifications of any other applicant.
 
-(3) The teacher previously appointed to the position advertised under subclause (1) must, if the teacher wishes to continue in that appointment, apply in the manner prescribed by the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) for appointment to that position.
+(3) The teacher previously appointed to the position advertised under subclause (1) must, if the teacher wishes to continue in that appointment, apply in the manner prescribed by the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157) for appointment to that position.
 
 (4) A teacher who applies must be appointed to the position.
 
@@ -15955,6 +16109,13 @@ In the case of a State integrated primary school, the person to be appointed to 
 - (b) continue to be paid no less than the same salary, and to be accorded the same status, as the teacher received or was accorded on the day before the effective date of integration.
 
 1989 No 80 [s 471](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 54(1)(c): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 6 clause 54(3): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS177906"></a>
 
@@ -15991,14 +16152,21 @@ Any obligation or other commitment entered into by the managers of a private sch
 
 #### 58 Relationship between this schedule and other Parts of Act and other enactments
 
-(1) If this schedule deals with the same subject matter as, or similar subject matter to, any other provisions of this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or any regulations made under either of those Acts or under any enactment repealed by either of those Acts,—
+(1) If this schedule deals with the same subject matter as, or similar subject matter to, any other provisions of this Act, the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), or any regulations made under either of those Acts or under any enactment repealed by either of those Acts,—
 
 - (a) express provisions in this schedule prevail in respect of State integrated schools; but
 - (b) this schedule must be interpreted in a way that is consistent with the provisions of this Act or any other enactments concerned whenever this construction is appropriate and reasonable.
 
-(2) Subject to [clauses 1](#LMS177852) and [2](#LMS177855), if any matter concerning State integrated schools is not dealt with by express provision in this schedule, the appropriate provisions of this Act, the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), and any regulations made under any of those provisions or under any enactment repealed by this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) apply.
+(2) Subject to [clauses 1](#LMS177852) and [2](#LMS177855), if any matter concerning State integrated schools is not dealt with by express provision in this schedule, the appropriate provisions of this Act, the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), and any regulations made under any of those provisions or under any enactment repealed by this Act or the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157) apply.
 
 1989 No 80 [s 475](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 58(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 6 clause 58(2): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS182508"></a>
 
@@ -19682,7 +19850,7 @@ The powers of a board are not affected by—
 
 #### 13 Allocation of employees after combined board split
 
-A notice under [clause 8(1)](#LMS177796) must specify one of the boards it establishes as the residual employer of the employees of the combined board to which it relates, and—
+A notice under [clause 10(1)](#LMS177798) must specify one of the boards it establishes as the residual employer of the employees of the combined board to which it relates, and—
 
 - (a) subject to paragraph (b), the people who were, immediately before the day specified in the notice, employees of the combined board on that day become employees of the board specified, and their service in the employment of the combined board is to be treated for all purposes as service in the employment of the board specified; and
 - (b) before that day, the Secretary may, by written notice to any employee of the combined board, specify one of the boards as the board by which the employee is to become employed, and in that case, if the employee is still employed by the combined board immediately before that day,—
@@ -19697,7 +19865,7 @@ A notice under [clause 8(1)](#LMS177796) must specify one of the boards it estab
 
 (1) Subject to [clauses 12](#LMS177800) and [13](#LMS177801),—
 
-- (a) all rights, assets, liabilities, and debts that a combined board split by a notice under [clause 12](#LMS177800) had immediately before the day specified in the notice are to be treated as having become the rights, assets, liabilities, and debts of the boards established by the notice; and
+- (a) all rights, assets, liabilities, and debts that a combined board split by a notice under [clause 10](#LMS177798) had immediately before the day specified in the notice are to be treated as having become the rights, assets, liabilities, and debts of the boards established by the notice; and
 - (b) any property that, immediately before it became an asset of a board under this section, was subject to a trust, vests in the board subject to the trust.
 
 (2) If any dispute arises as to whether any right, asset, liability, or debt has, under subclause (1), become a right, asset, liability, or debt of one board or another, the dispute must be referred to the Secretary, and—
@@ -21204,7 +21372,7 @@ In [section 206(4)(a)](../2014/17-ngati-toa-rangatira-claims-settlement-act-2014
 
 Replace [section 11(1)(d)](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44477) with:
 
-> - (d) sections 568 to 570 of the Education and Training Act 2020:
+> - (d) sections 568 to 570 of the Education and Training Act 2020; or
 
 <a id="LMS288301"></a>
 
@@ -22413,13 +22581,13 @@ In [rule 11(2)(d)](../../../secondary-legislation/pco-drafted/2013/469-education
 
 In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964868), definition of **Act**, replace “Education Act 1989” with “Education and Training Act 2020”.
 
-In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md#DLM5744106), replace the definition of **organisation** with:
+In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964868), replace the definition of **organisation** with:
 
 > **organisation** has the same meaning as **tertiary education organisation** in section 10(1) of the Act
 
-In [regulation 3(2)](../../../secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md#DLM5744106), replace “section 159B” with “section 10(1)”.
+In [regulation 3(2)](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964868), replace “section 159(1)” with “section 10(1)”.
 
-In [regulation 5(1)](../../../secondary-legislation/pco-drafted/2013/469-education-surrender-retention-and-search-rules-2013.md#DLM5744123), replace “section 159(1)” with “section 10(1)”.
+In [regulation 5(1)](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964879), replace “section 159(1)” with “section 10(1)”.
 
 <a id="LMS288409"></a>
 
@@ -22833,20 +23001,20 @@ In [regulation 2](../../../secondary-legislation/pco-drafted/1980/102-united-wor
 
 **[Wanganui Regional Community Polytechnic Disestablishment and Incorporation into Universal College of Learning Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/406-wanganui-regional-community-polytechnic-disestablishment-and-incorporation-into.md) (SR 2001/406)**
 
-**Legislative history**
+**Reprints notes**
 
-2019-12-02 Introduction (Bill 193–1)
+### 1 General
 
-2019-12-05 First reading and referral to Education and Workforce Committee
+This is a reprint of the Education and Training Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-06-08 Reported from Education and Workforce Committee
+### 2 Legal status
 
-(Bill 193–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-24 Second reading
+### 3 Editorial and format changes
 
-2020-07-22 Committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-07-31 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
