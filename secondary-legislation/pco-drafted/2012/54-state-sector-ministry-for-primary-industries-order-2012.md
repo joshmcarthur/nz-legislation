@@ -10,9 +10,9 @@ gazetted: "2012-03-29"
 
 # State Sector (Ministry for Primary Industries) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/54/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/54/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2016
+**Version as at:** 7 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the State Services Commission.
 
-Pursuant to [sections 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Pursuant to [sections 30A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -60,11 +60,11 @@ This order comes into force on 30 April 2012.
 
 #### 4 Application of consequential changes to references provisions
 
-[Sections 30H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 30 April 2012 and ending on 30 June 2020, after the name of the Ministry of Agriculture and Forestry is changed to Ministry for Primary Industries.
+[Sections 30H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [30I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to things coming into force, entered into, or created during the transitional period beginning on 30 April 2012 and ending on 30 June 2025, after the name of the Ministry of Agriculture and Forestry is changed to Ministry for Primary Industries.
 
 <details><summary>Amendment history</summary>
 
-- Clause 4: amended, on 30 June 2016, by [clause 4](../2016/123-state-sector-ministry-for-primary-industries-amendment-order-2016.md#DLM6854914) of the State Sector (Ministry for Primary Industries) Amendment Order 2016 (LI 2016/123).
+- Clause 4: amended, on 7 August 2020, by [section 130(2)](../../../act/public/2020/40-public-service-act-2020.md#LMS378763) (and see Schedule 1 [clause 17](../../../act/public/2020/40-public-service-act-2020.md#LMS378425) for application) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -90,4 +90,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[State Sector (Ministry for Primary Industries) Amendment Order 2016](../2016/123-state-sector-ministry-for-primary-industries-amendment-order-2016.md#DLM6854906) (LI 2016/123)
+Public Service Act 2020 (2020 No 40): [section 130](../../../act/public/2020/40-public-service-act-2020.md#LMS378763)
