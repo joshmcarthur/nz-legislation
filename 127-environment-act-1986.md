@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # Environment Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/127-environment-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/127-environment-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/127-environment-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/127/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 18 December 1986
 
@@ -199,7 +199,7 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 
 (4) The Commissioner shall be entitled to such annual leave, sick leave, and other leave as may be determined by the Speaker of the House of Representatives.
 
-(5) The Commissioner shall not be regarded as being employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of appointment as the Commissioner.
+(5) The Commissioner shall not be regarded as being employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of appointment as the Commissioner.
 
 <details><summary>Amendment history</summary>
 
@@ -207,7 +207,7 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 - Section 9(1)(a): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(1)(b): amended, on 1 April 2003, by [section 4(1)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167443) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
 - Section 9(4): substituted, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 9(5): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 9(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -229,12 +229,13 @@ the vacancy, at any time before the commencement of the next ensuing session of 
 
 (3) The Commissioner shall operate a personnel policy that complies with the principle of being a good employer.
 
-(4) No person so employed shall be deemed to be employed in the service of Her Majesty for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by reason of that person's appointment under this section.
+(4) No person so employed shall be deemed to be employed in the service of Her Majesty for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by reason of that person's appointment under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 11: substituted, on 1 April 1996, by section 2 of the Environment Amendment Act 1996 (1996 No 11).
 - Section 11(2): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 11(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -334,7 +335,7 @@ The Commissioner shall have such powers as may be necessary to enable the Commis
 
 (2) The Commissioner may summon before the Commissioner and examine on oath any person who in the Commissioner's opinion is able to give any such information, and for that purpose may administer an oath. Every such examination by the Commissioner shall be deemed to be a judicial proceeding within the meaning of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury).
 
-(3) Any person who is bound by the provisions of any enactment (other than the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) to maintain secrecy in relation to any matter or not to disclose any matter shall not be required to—
+(3) Any person who is bound by the provisions of any enactment (other than the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)) to maintain secrecy in relation to any matter or not to disclose any matter shall not be required to—
 
 - (a) supply any information to the Commissioner; or
 - (b) answer any question put by the Commissioner; or
@@ -352,7 +353,7 @@ if compliance with the requirement would be in breach of the obligation of secre
 
 <details><summary>Amendment history</summary>
 
-- Section 19(3): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 19(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -538,11 +539,11 @@ Except as otherwise provided in this Part, all salaries and allowances and other
 
 #### 29 Secretary for the Environment
 
-There shall from time to time be appointed, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), a Secretary for the Environment who shall be the administrative head of the Ministry and who shall advise and assist the Minister in the performance of the Minister's functions.
+There shall from time to time be appointed, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), a Secretary for the Environment who shall be the administrative head of the Ministry and who shall advise and assist the Minister in the performance of the Minister's functions.
 
 <details><summary>Amendment history</summary>
 
-- Section 29: amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 29: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -550,11 +551,11 @@ There shall from time to time be appointed, under the [State Sector Act 1988](ht
 
 #### 30 Other officers and employees of Ministry
 
-There shall from time to time be appointed, under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), such other officers and employees of the Ministry as may be necessary for the efficient carrying out of the functions of the Ministry.
+There shall from time to time be appointed, under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), such other officers and employees of the Ministry as may be necessary for the efficient carrying out of the functions of the Ministry.
 
 <details><summary>Amendment history</summary>
 
-- Section 30: amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 30: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -611,11 +612,11 @@ In carrying out the Ministry's functions, every officer and employee of the Mini
 
 and the provisions of that Act shall apply accordingly.
 
-(6) No person shall, by reason only of being a member of a committee, be regarded as being employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(6) No person shall, by reason only of being a member of a committee, be regarded as being employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
-- Section 33(6): amended, on 1 April 1988, pursuant to [section 88(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 33(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -776,6 +777,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
