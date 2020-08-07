@@ -9,9 +9,9 @@ assent: "2006-03-20"
 
 # Lawyers and Conveyancers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/1-lawyers-and-conveyancers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/1/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 20 March 2006
 
@@ -102,7 +102,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) means the chief executive or principal officer (however described) of that organisation; and
 - (b) includes,—
-  - (i) in the case of a department, the head of the department and a chief executive appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); and
+  - (i) in the case of a department, the head of the department and a chief executive appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157); and
   - (ii) in the case of a Crown entity, the chief executive officer of the Crown entity; and
   - (iii) in the case of the Police of New Zealand, the Commissioner of Police; and
   - (iv) in the case of the New Zealand Defence Force, the Chief of Defence Force; and
@@ -430,6 +430,7 @@ whether of New Zealand or any other country
 
 <details><summary>Amendment history</summary>
 
+- Section 6 **chief executive** paragraph (b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 6 **community law centre**: substituted, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 6 **conveyancing** paragraph (d): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 6 **conveyancing** paragraph (f): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
@@ -3983,7 +3984,13 @@ Every counsel appearing before a Standards Committee has the same privileges and
 
 (2) The Legal Complaints Review Officer is to be appointed by the Minister, after consultation with the New Zealand Law Society and the New Zealand Society of Conveyancers.
 
-(3) No person is deemed to be appointed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of the person's appointment as the Legal Complaints Review Officer.
+(3) No person is deemed to be appointed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason of the person's appointment as the Legal Complaints Review Officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 190(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM366738"></a>
 
@@ -4580,7 +4587,7 @@ The purpose of [sections 217 to 221](#DLM366768) is to provide for the recovery 
 
 #### 222 Reports in relation to cost recovery
 
-(1) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) must include, in relation to the financial year to which the report relates, a statement of—
+(1) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) must include, in relation to the financial year to which the report relates, a statement of—
 
 - (a) the amount received from the New Zealand Law Society by way of levy under [section 217](#DLM366768); and
 - (b) the amount received from the New Zealand Law Society by way of levy under [section 219](#DLM366770); and
@@ -4589,7 +4596,14 @@ The purpose of [sections 217 to 221](#DLM366768) is to provide for the recovery 
 - (e) the amount paid under [section 218(5)](#DLM366769) into a Departmental Bank Account operated by the Ministry of Justice; and
 - (f) the amount held in the Legal Complaints Review Officer Trust Account at the end of that financial year.
 
-(2) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) must include a statement of the total amount expended by that Ministry in the financial year to which the report relates in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
+(2) The annual report of the Ministry of Justice prepared in accordance with the provisions of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) must include a statement of the total amount expended by that Ministry in the financial year to which the report relates in meeting the cost to the Crown of the performance of the functions of the Legal Complaints Review Officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 222(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 222(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM366775"></a>
 
@@ -5486,7 +5500,7 @@ The provisions of [Schedule 4](#DLM368163) have effect in relation to the Discip
 
 #### 261 Failure to comply with summons
 
-(1) Every person summoned under [clause 6](#DLM368169) of Schedule 4 to attend a hearing of the Disciplinary Tribunal commits an offence if he or she, without sufficient cause, does any or all of the following:
+(1) Every person summoned under [clause 6](#LMS138270) of Schedule 4 to attend a hearing of the Disciplinary Tribunal commits an offence if he or she, without sufficient cause, does any or all of the following:
 
 - (a) fails to attend in accordance with the summons:
 - (b) does not give evidence when required to do so:
@@ -8352,9 +8366,15 @@ The chairperson of the Disciplinary Tribunal, the deputy chairperson of the Disc
 
 #### 5 Chairperson, deputy chairperson, and lay members not in service of Crown
 
-No person holding office as the chairperson or deputy chairperson of the Disciplinary Tribunal or as a lay member of the Disciplinary Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+No person holding office as the chairperson or deputy chairperson of the Disciplinary Tribunal or as a lay member of the Disciplinary Tribunal is deemed by reason of his or her holding of that office to be employed in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) or in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 1982 No 123 [s 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 5: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="LMS138270"></a>
 
@@ -8567,13 +8587,19 @@ The members of the Council, and the members of any committee appointed by the Co
 
 (3) Subject to subclause (4), employees appointed under subclause (1) are to be employed on such terms and conditions of employment, and are to be paid such salaries and allowances, as the Council from time to time determines.
 
-(4) The terms and conditions of employment of the chief executive and the salary and allowances paid to the chief executive are to be determined by the Council after consultation with the State Services Commission.
+(4) The terms and conditions of employment of the chief executive and the salary and allowances paid to the chief executive are to be determined by the Council after consultation with the Public Service Commission.
 
 (5) Any determination under subclause (3) or subclause (4) takes effect on a day (whether the day it is made or any earlier or later day) specified in it.
 
 (6) If no day is specified, the determination takes effect on the date on which it is made.
 
 1982 No 123 [s 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM368182"></a>
 
@@ -8636,9 +8662,15 @@ The members of the Council, and the members of any committee appointed by the Co
 
 #### 10 Application of certain Acts to members and employees
 
-No person is to be treated as being employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's membership of the Council or by reason only of that person's employment under [clause 6](#DLM368181).
+No person is to be treated as being employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's membership of the Council or by reason only of that person's employment under [clause 6](#DLM368181).
 
 1982 No 123 [s 42E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/123-law-practitioners-act-1982.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 10: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM368188"></a>
 
@@ -9083,6 +9115,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 10](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374340)
 
