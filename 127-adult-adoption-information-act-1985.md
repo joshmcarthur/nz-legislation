@@ -9,9 +9,9 @@ assent: "1985-09-13"
 
 # Adult Adoption Information Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/127-adult-adoption-information-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/127/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/127-adult-adoption-information-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/127-adult-adoption-information-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/127/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 7 August 2020
 
 **Assent:** 13 September 1985
 
@@ -68,7 +68,7 @@ In this Act, unless the context otherwise requires,—
 
 **Registrar-General** means the Registrar-General appointed under the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
-**social worker** means a social worker employed as such under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the Department; and, in relation to any matter undertaken by one social worker, includes any other social worker dealing with that matter.
+**social worker** means a social worker employed in the Department; and, in relation to any matter undertaken by one social worker, includes any other social worker dealing with that matter.
 
 <details><summary>Amendment history</summary>
 
@@ -80,6 +80,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **original birth certificate**: substituted, on 1 September 1995, by [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, and Marriages Registration Act 1995 (1995 No 16).
 - Section 2 **original birth certificate**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **Registrar-General**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **social worker**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2 **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2 **social worker**: amended, on 1 April 1990, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 
@@ -463,6 +464,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
@@ -473,6 +476,6 @@ Department of Child, Youth and Family Services Act 1999 (1999 No 82): [section 1
 
 Births, Deaths, and Marriages Registration Act 1995 (1995 No 16): [section 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)
 
-Adult Adoption Information Amendment Act 1991 (1991 No 94)
+[Adult Adoption Information Amendment Act 1991](../1991/94-adult-adoption-information-amendment-act-1991.md#DLM248753) (1991 No 94)
 
 Social Welfare (Transitional Provisions) Act 1990 (1990 No 26): [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
