@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 8 September 1999
 
@@ -1738,7 +1738,7 @@ The object of this Part is to provide for regulated control schemes which are sp
 
 (8) A Ministerial order may be amended  in the same manner as it was made.
 
-(9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
+(9) Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356868) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
 (10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -1747,6 +1747,7 @@ The object of this Part is to provide for regulated control schemes which are sp
 - Section 41(1)(b)(i): replaced, on 2 March 2018, by [section 92(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(2): amended, on 2 March 2018, by [section 92(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 41(8): amended, on 2 March 2018, by [section 92(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 41(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 41(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1889,7 +1890,7 @@ Standards set under this Part may apply in respect of any class or description o
 
 (8) A Ministerial order may be amended in the same manner as it was made.
 
-(9) Despite anything in [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
+(9) Despite anything in [clause 5](../2020/40-public-service-act-2020.md#LMS356868) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate to any other person the power to make orders under this section, or to extend or revoke such orders.
 
 (10) An order made under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -1901,6 +1902,7 @@ Standards set under this Part may apply in respect of any class or description o
 - Section 46(2): amended, on 2 March 2018, by [section 98(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(7): amended, on 2 March 2018, by [section 98(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 46(8): amended, on 2 March 2018, by [section 98(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 46(9): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 46(10): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -3076,15 +3078,21 @@ A person who is subject to verification requirements under this Act must—
 
 (1) The Director-General may from time to time appoint persons as animal product officers for the purposes of this Act.
 
-(2) Persons appointed under subsection (1) must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(2) Persons appointed under subsection (1) must be employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (3) An animal product officer may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on animal product officers under this Act, or only those powers and functions specified in the officer's instrument of appointment or subsequent written notice from the Director-General to the officer.
+
+<details><summary>Amendment history</summary>
+
+- Section 78(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM35203"></a>
 
 #### 79 Appointment of official assessors
 
-(1) The Director-General may from time to time appoint official assessors for the purpose of carrying out such routine examinations of animal material and products as may be required for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act. Persons appointed under this subsection must be employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+(1) The Director-General may from time to time appoint official assessors for the purpose of carrying out such routine examinations of animal material and products as may be required for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act. Persons appointed under this subsection must be employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
 (2) The Minister may from time to time appoint as official assessors for the purposes of this Act persons employed in a State enterprise within the meaning of the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) or in a Crown entity as defined in the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), for the purpose of carrying out routine examinations of animal material and products for the purposes of this Act, and particularly for the purpose of enabling official assurances to be given under this Act.
 
@@ -3092,14 +3100,16 @@ A person who is subject to verification requirements under this Act must—
 
 (3) An official assessor may be authorised, on his or her appointment, to exercise all of the powers and functions conferred on official assessors under this Act, or only those powers and functions specified in the assessor's instrument of appointment or subsequent written notice from the Director-General to the assessor.
 
-(4) No person is to be treated as employed in the State services for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), by reason only of the person's appointment under subsection (2).
+(4) No person is to be treated as employed in the State services for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or in the Government service for the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), by reason only of the person's appointment under subsection (2).
 
 (5) The Minister may suspend or revoke an appointment made under this section.
 
 <details><summary>Amendment history</summary>
 
+- Section 79(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 79(2): amended, on 26 September 2002, by [section 35](../2002/29-animal-products-amendment-act-2002.md#DLM148065) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 79(2A): inserted, on 2 March 2018, by [section 123(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 79(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 79(5): amended, on 2 March 2018, by [section 123(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
@@ -3339,10 +3349,11 @@ The Director-General may issue notices under [section 167](#DLM36133).
 
 #### 86 Delegation by Director-General
 
-The Director-General may delegate under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 all or any of his or her functions, powers, or duties under this Act.
+The Director-General may delegate under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020 all or any of his or her functions, powers, or duties under this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 86: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 86: amended, on 2 March 2018, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 
 </details>
@@ -3742,10 +3753,11 @@ If this Act requires an animal product officer to hold a particular opinion or b
 
 #### 98 Protection of persons acting under authority of Act, etc
 
-No animal product officer, official assessor, recognised person employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), or any person called on to assist an officer, official assessor, or recognised person who does any act or omits to do any act in pursuance of any of the functions or powers conferred on that officer, assessor, or person by or under this Act is under any civil or criminal liability in respect of that act or omission, unless the officer, assessor, or person has acted, or omitted to act, in bad faith or without reasonable cause.
+No animal product officer, official assessor, recognised person employed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157), or any person called on to assist an officer, official assessor, or recognised person who does any act or omits to do any act in pursuance of any of the functions or powers conferred on that officer, assessor, or person by or under this Act is under any civil or criminal liability in respect of that act or omission, unless the officer, assessor, or person has acted, or omitted to act, in bad faith or without reasonable cause.
 
 <details><summary>Amendment history</summary>
 
+- Section 98: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 98: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 
 </details>
@@ -3895,13 +3907,14 @@ In this Part,—
 (1) The Director-General may, without receiving an application under [section 103(1)](#DLM4715469), recognise any of the following natural persons to carry out specified functions and activities:
 
 - (a) any officer or employee of the Ministry:
-- (b) any officer or employee of any department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (b) any officer or employee of any department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 (2) [Section 103(2)](#DLM4715469) and (3) apply to subsection (1) accordingly, with all necessary modifications.
 
 <details><summary>Amendment history</summary>
 
 - Section 104: replaced, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 104(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -4446,7 +4459,7 @@ A suspension under [section 112J](#DLM4715493) or an extension of a suspension u
 - (d) the agency or person has ceased to operate as a recognised agency or a recognised person; or
 - (e) the agency or person has continued to fail to pay an ongoing recognition fee, charge, or levy after the agency's or person's recognition has been suspended on the ground set out in [section 112J(1)(d)](#DLM4715493); or
 - (f) the agency or person has failed to comply with or maintain any criteria or competencies that led to the recognition of the agency or person; or
-- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department of the public service listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (g) the agency is no longer the appropriate agency to hold the recognition, but only if the agency is, or is within, the Ministry or a department as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 (2) However, before withdrawing recognition, the Director-General must consult the agency or person in accordance with [section 112X](#DLM4716812) about the proposed withdrawal of recognition, unless the agency is, or is within, the Ministry or the person is within the Ministry.
 
@@ -4458,6 +4471,7 @@ A suspension under [section 112J](#DLM4715493) or an extension of a suspension u
 <details><summary>Amendment history</summary>
 
 - Section 112N: inserted, on 31 August 2012, by [section 10](../2012/59-animal-products-amendment-act-2012.md#DLM4443737) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 112N(1)(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -5517,7 +5531,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
   - (x) a specified document was or was not a copy of a notice or direction given under this Act; or
   - (xi) a specified document was a copy of an extract from a register or listing kept under this Act; or
   - (xii) a specified identification, differentiation, or security system or device was or was not specified or approved under [section 158](#DLM35792):
-- (b) a certificate purporting to be signed by any person authorised by this Act or the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) to delegate to any person, or to persons of any kind or description, the exercise or performance of any power or function under this Act, stating that—
+- (b) a certificate purporting to be signed by any person authorised by this Act or the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) to delegate to any person, or to persons of any kind or description, the exercise or performance of any power or function under this Act, stating that—
   - (i) the person has delegated the exercise or performance of the power or function specified in the certificate to the person specified in the certificate; or
   - (ii) the person has delegated the exercise of the power or function specified in the certificate to persons of a kind or description specified in the certificate, and that a named person specified in the certificate is a person of that kind or description:
 - (c) a certificate purporting to be signed by an analyst, a recognised agency, or a recognised person stating the results of an analysis, test, or examination of a sample taken under or for the purposes of this Act:
@@ -5544,6 +5558,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
 - Section 140(1)(a)(i): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)(a)(iia): inserted, on 1 June 2005, by [section 23](../2005/26-animal-products-amendment-act-2005.md#DLM338088) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(vii): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 140(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 140(1)(c): amended, on 31 August 2012, by [section 13(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(d): amended, on 2 March 2018, by [section 153(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
@@ -6739,6 +6754,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
