@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 7 August 2020
 
 **Assent:** 29 November 1988
 
@@ -114,7 +114,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 
 **TPP** means the Trans-Pacific Partnership Agreement done at Auckland on 4 February 2016
 
-**Working Tariff Document** means the document maintained under that name by the person holding office under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) as the Chief Executive of the New Zealand Customs Service.
+**Working Tariff Document** means the document maintained under that name by the person holding office under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) as the Chief Executive of the New Zealand Customs Service.
 
 (2) *\[Repealed\]*
 
@@ -154,6 +154,7 @@ An Act to consolidate and amend the law relating to the imposition of tariff dut
 - Section 2(1) **TPA**: added, on 1 May 2006, by [section 5](../2006/4-tariff-trans-pacific-strategic-economic-partnership-amendment-act-2006.md#DLM370785) of the Tariff (Trans-Pacific Strategic Economic Partnership) Amendment Act 2006 (2006 No 4).
 - Section 2(1) **TPP**: inserted, on 30 December 2018, by [section 79](../2016/90-trans-pacific-partnership-agreement-amendment-act-2016.md#DLM6838396) of the Comprehensive and Progressive Agreement for Trans-Pacific Partnership Amendment Act 2018 (2016 No 90).
 - Section 2(1) **Working Tariff Document**: added, on 8 December 2009, by [section 6(2)](../2009/62-tariff-amendment-act-2009.md#DLM2584117) of the Tariff Amendment Act 2009 (2009 No 62).
+- Section 2(1) **Working Tariff Document**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(2): repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
@@ -1213,6 +1214,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
