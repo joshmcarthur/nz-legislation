@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Government Superannuation Fund Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/47-superannuation-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/47-superannuation-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/47-superannuation-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/47/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Former title:** Superannuation Act 1956
 
@@ -85,8 +85,8 @@ An Act to consolidate and amend the law relating to superannuation
 
 **controlling authority**, in relation to,—
 
-- (a) a contributor employed in the Public Service, means the chief executive of the department concerned:
-- (b) a contributor employed in the education service, means the employer as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (a) a contributor employed in the public service, means the chief executive of the department concerned:
+- (b) a contributor employed in the education service, means the employer as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020:
 - (c) *\[Repealed\]*
 - (ca) a contributor employed by the New Zealand Qualifications Authority continued by [section 430](../2020/38-education-and-training-act-2020.md#LMS172320) of the Education and Training Act 2020, means the chief executive of that Authority:
 - (cb) *\[Repealed\]*
@@ -191,7 +191,9 @@ provided that this subsection shall not apply with respect to any contributor wh
 - Section 2(1) **contributory service**: replaced, on 1 April 1988, by [section 5](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128792) of the Government Superannuation Fund Amendment Act 1988 (1988 No 19).
 - Section 2(1) **contributory service** paragraph (b)(ii): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 - Section 2(1) **controlling authority**: replaced, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) **controlling authority** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **controlling authority** paragraph (b): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **controlling authority** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **controlling authority** paragraph (c): repealed, on 19 December 1989, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 2(1) **controlling authority** paragraph (ca): inserted, on 23 July 1990, by [section 50(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 2(1) **controlling authority** paragraph (ca): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -1517,7 +1519,7 @@ provided also that, except with the consent of the Authority,—
 
 #### 23A Election to contribute in respect of notional service
 
-(1) Every contributor who is an employee in the Public Service within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or who is an education board employee to whom this section applies may elect to contribute to the Fund in respect of a period (in this section referred to as a **period of notional service**) not exceeding—
+(1) Every contributor who is an employee of the public service within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or who is an education board employee to whom this section applies may elect to contribute to the Fund in respect of a period (in this section referred to as a **period of notional service**) not exceeding—
 
 - (a) 5 years in the case of a contributor who will have less than 35 years' contributory service on the date on which he attains the age of 60 years if he makes no election under this section:
 - (b) the period necessary to give the contributor 40 years of contributory service on the date on which he attains the age of 60 years in the case of a contributor who will have 35 years or more contributory service on that date if he makes no election under this section.
@@ -1526,9 +1528,9 @@ provided also that, except with the consent of the Authority,—
 
 (3) Where any contributor who has elected under this section to contribute in respect of notional service subsequently elects to contribute in respect of any other period of service, the period for which he may so elect to contribute in respect of that other service shall be reduced, where necessary, to the extent that the maximum period of notional service specified under subsection (1) would have been reduced under this section had the election to contribute in respect of other service preceded the election to contribute in respect of notional service.
 
-(4) Any election under this section shall be made before the contributor attains the age of 50 years or before the expiration of 3 years from the date of his appointment to the Public Service, whichever is the earlier:
+(4) Any election under this section shall be made before the contributor attains the age of 50 years or before the expiration of 3 years from the date of his appointment to the public service, whichever is the earlier:
 
-provided that, where the contributor's current period of service in the Public Service commenced before 1 August 1964, any election under this section shall be made before the date on which he attains the age of 40 years or 1 August 1967, whichever is the earlier.
+provided that, where the contributor's current period of service in the public service commenced before 1 August 1964, any election under this section shall be made before the date on which he attains the age of 40 years or 1 August 1967, whichever is the earlier.
 
 (4A) An election under this section by an education board employee to whom this section applies shall be made before the contributor attains the age of 50 years or before the expiration of 3 years from the date of the commencement of his current period of employment by an education board, whichever is the earlier:
 
@@ -1547,8 +1549,10 @@ provided that, where any portion of the amount so payable is paid by such instal
 <details><summary>Amendment history</summary>
 
 - Section 23A: inserted, on 4 December 1964, by section 3(1) of the Government Superannuation Fund Amendment Act 1964 (1964 No 125).
-- Section 23A(1): amended, on 1 April 1988, pursuant to [section 90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 23A(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23A(1): amended, on 24 November 1967, by section 4(1) of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
+- Section 23A(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 23A(4) proviso: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23A(4A): inserted, on 24 November 1967, by section 4(2) of the Government Superannuation Fund Amendment Act 1967 (1967 No 141).
 - Section 23A(5): replaced, on 25 December 1986, by [section 8](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100506) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 23A(5): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
@@ -7536,7 +7540,7 @@ Where any contributory service as a contributor under this Part is computed unde
 
 (1) Nothing in this Part shall require any person—
 
-- (a) who is appointed after the commencement of this Act to a position of General Manager (or any other position designated by the chief executive of the Department of Corrections and which is not covered by an award or agreement negotiated under [section 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (as amended by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989)); and
+- (a) who is appointed after the commencement of this Act to a position of General Manager (or any other position designated by the chief executive of the Department of Corrections and which is not covered by an award or agreement negotiated under [sections 78](../2020/40-public-service-act-2020.md#LMS219491) and [79](../2020/40-public-service-act-2020.md#LMS252534) of the Public Service Act 2020); and
 - (b) who was not, immediately before that appointment, a member of the prisons service; and
 - (c) who elects, within 3 months of being so appointed, that this Part shall not apply to him or her,—
 
@@ -7549,6 +7553,7 @@ to contribute to the Fund under this Part.
 <details><summary>Amendment history</summary>
 
 - Section 88NA: inserted, on 1 August 1990, by [section 10](../1990/77-government-superannuation-fund-amendment-act-no-2-1990.md#DLM214621) of the Government Superannuation Fund Amendment Act (No 2) 1990 (1990 No 77).
+- Section 88NA(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 88NA(1)(a): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 88NA(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
@@ -7669,12 +7674,12 @@ this Part shall apply to that person as if his or her service as an employee of 
 - (a) who have attained the age of 50 years; and
 - (b) who have completed not less than 10 years' contributory service; and
 - (c) who have agreed in writing that this section should apply to them; and
-- (d) in respect of whom the State Services Commissioner has agreed in writing that this section should apply to them.
+- (d) in respect of whom the Public Service Commissioner has agreed in writing that this section should apply to them.
 
 <details><summary>Amendment history</summary>
 
 - Section 88S: inserted, on 25 December 1986, by [section 23](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100524) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
-- Section 88S(4)(d): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
+- Section 88S(4)(d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -7816,7 +7821,7 @@ where—
 - (b) in respect of any period during which the contributor was not a permanent full-time employee in the Government service; or
 - (c) who has attained the age of 50 years.
 
-(3) No contributor may contribute under this Part in respect of training or service to which [section 2(2)](#DLM446007) applies or under [section 23A](#DLM446438) in respect of any notional service without the consent of the State Services Commissioner and the Authority which, in the case of the Authority, may be given subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority.
+(3) No contributor may contribute under this Part in respect of training or service to which [section 2(2)](#DLM446007) applies or under [section 23A](#DLM446438) in respect of any notional service without the consent of the Public Service Commissioner and the Authority which, in the case of the Authority, may be given subject to such conditions as it thinks fit, including payment of contributions at such rate or rates as may be determined by the Authority.
 
 (4) The service in respect of which any contributor contributes under this section shall be counted as Government service, but shall not be counted as service as a member of the prisons service unless it was service as a member of the prisons service.
 
@@ -7831,8 +7836,8 @@ whichever is the greater.
 
 - Section 88X: inserted, on 25 December 1986, by [section 23](../1986/132-government-superannuation-fund-amendment-act-1986.md#DLM100524) of the Government Superannuation Fund Amendment Act 1986 (1986 No 132).
 - Section 88X(2): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
+- Section 88X(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 88X(3): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
-- Section 88X(3): amended, on 19 December 1989, pursuant to [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/136-state-sector-amendment-act-no-2-1989.md) of the State Sector Amendment Act (No 2) 1989 (1989 No 136).
 - Section 88X(5): amended, on 2 October 2001, by [section 21](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM98877) of the Government Superannuation Fund Amendment Act 2001 (2001 No 47).
 
 </details>
@@ -12249,6 +12254,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 19](../2019/56-statutes-amendment-act-2019.md#LMS58981)
@@ -12359,7 +12366,7 @@ Public Finance Act 1989 (1989 No 44): [sections 83(7)](../1989/44-public-finance
 
 Government Superannuation Fund Amendment Act 1989 (1989 No 23)
 
-State Sector Act 1988 (1988 No 20): [sections 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), [90(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+State Sector Act 1988 (1988 No 20): [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 [Government Superannuation Fund Amendment Act 1988](../1988/19-government-superannuation-fund-amendment-act-1988.md#DLM128780) (1988 No 19)
 
