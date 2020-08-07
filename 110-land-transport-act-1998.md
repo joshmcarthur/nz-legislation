@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 8 December 1998
 
@@ -9966,7 +9966,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 (7) If a bylaw of a local authority is inconsistent with or repugnant to any ordinary rules in force in the same locality, the rules override the bylaws.
 
-(8) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate his or her power to make ordinary rules under this Act.
+(8) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate his or her power to make ordinary rules under this Act.
 
 1993 No 88 s 4
 
@@ -9975,6 +9975,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 160(4)(a): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 160(5): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 160(6): replaced, on 29 October 2019, by [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604) of the Legislation (Repeals and Amendments) Act 2019 (2019 No 59).
+- Section 160(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -12770,7 +12771,7 @@ An enforcement authority may, in relation to infringement offences against regul
 
 - (a) the New Zealand Police:
 - (b) a statutory entity (within the meaning of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630)):
-- (c) a department specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+- (c) a public service agency as defined in [section 5](../2020/40-public-service-act-2020.md#LMS356868) of the Public Service Act 2020.
 
 1986 No 6 [s 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
 
@@ -12782,6 +12783,7 @@ An enforcement authority may, in relation to infringement offences against regul
 - Section 269(1)(h): replaced, on 11 August 2017, by [section 101(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)(ha): inserted, on 11 August 2017, by [section 101(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960907) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 269(1)(sa): inserted, on 1 December 2009, by [section 36](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2353707) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 269(4)(c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -12884,7 +12886,7 @@ Nothing in this Part prevents the Minister from appointing the Agency to be the 
 
 (1) The Registrar may, either generally or particularly, delegate to specified persons any of the Registrar's functions or powers under this Part.
 
-(2) However, subsection (1) does not permit the Registrar to delegate a function or power to a person or a class of persons not employed in the State services (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)), except with the written consent of the Minister.
+(2) However, subsection (1) does not permit the Registrar to delegate a function or power to a person or a class of persons not employed in the State services (within the meaning of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157)), except with the written consent of the Minister.
 
 (3) If the Registrar delegates functions or powers to a person under this section, that person—
 
@@ -12918,6 +12920,7 @@ Nothing in this Part prevents the Minister from appointing the Agency to be the 
 <details><summary>Amendment history</summary>
 
 - Section 272: added, on 29 June 2009, by [section 32(17)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 272(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -13554,6 +13557,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): [sections 18](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286635), [19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699)
 
