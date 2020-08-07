@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 7 August 2020
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -186,7 +186,13 @@ The orders specified in [Schedule 4](#DLM195095) are hereby revoked.
 
 #### 9 Delegation of powers by Minister or Secretary
 
-Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+Every delegation under section 9 or section 10 of the Ministry of Energy Act 1977 that was in force immediately before the commencement of this section shall continue to have effect according to its tenor as if it had been made on that commencement under [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) or [5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM194773"></a>
 
@@ -1864,6 +1870,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
