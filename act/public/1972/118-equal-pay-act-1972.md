@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Equal Pay Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 20 October 1972
 
@@ -51,7 +51,7 @@ This Act may be cited as the Equal Pay Act 1972.
 
 **employee** has the same meaning as in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316); but does not include—
 
-- (a) any person whose rate of remuneration is fixed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (a) any person whose rate of remuneration is fixed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
 - (b) *\[Repealed\]*
 - (c) any person whose rate of remuneration is fixed under section 52 of the Hospitals Act 1957 (as substituted by section 4(1) of the Hospitals Amendment Act 1976):
 - (d) *\[Repealed\]*
@@ -99,6 +99,7 @@ This Act may be cited as the Equal Pay Act 1972.
 - Section 2(1) **court**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **employee**: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **employee** paragraph (a): replaced, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 2(1) **employee** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **employee** paragraph (b): repealed, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **employee** paragraph (c): amended, on 1 December 1976, pursuant to section 4(1) of the Hospitals Amendment Act 1976 (1976 No 54).
 - Section 2(1) **employee** paragraph (d): repealed, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
@@ -585,6 +586,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
