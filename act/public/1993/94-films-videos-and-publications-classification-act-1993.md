@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Films, Videos, and Publications Classification Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2018-11-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/94-films-videos-and-publications-classification-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/94/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 November 2018
+**Version as at:** 7 August 2020
 
 **Assent:** 26 August 1993
 
@@ -2201,7 +2201,13 @@ Notwithstanding [section 94](#DLM313877), every member of the Board whose term o
 
 #### 98 Application of certain Acts to members
 
-No person shall be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as a member of the Board.
+No person shall be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) by reason only of that person's appointment as a member of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Section 98: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM313883"></a>
 
@@ -2258,7 +2264,7 @@ The Secretary shall arrange for there to be furnished to the Board such secretar
 
 #### 103 Inspectors of Publications
 
-(1) The Secretary may from time to time appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such number of persons to be Inspectors of Publications as are required for the purposes of this Act.
+(1) The Secretary may from time to time appoint under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) such number of persons to be Inspectors of Publications as are required for the purposes of this Act.
 
 (2) Notwithstanding subsection (1), the Secretary may from time to time appoint any suitable person to be an Inspector of Publications for the purposes of this Act.
 
@@ -2268,6 +2274,7 @@ The Secretary shall arrange for there to be furnished to the Board such secretar
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 103(3): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -2281,9 +2288,15 @@ The Secretary shall arrange for there to be furnished to the Board such secretar
 - (a) shall be appointed on such terms and conditions as the Secretary thinks fit:
 - (b) may be paid, out of money appropriated by Parliament for the purpose, such remuneration as the Secretary from time to time determines.
 
-(2) No person appointed under [section 103(2)](#DLM313889) shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
+(2) No person appointed under [section 103(2)](#DLM313889) shall by reason only of that appointment be deemed to be employed in the service of the Crown for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000).
 
 (3) For the purposes of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) and the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), every person who holds office under [section 103(2)](#DLM313889) shall be deemed to be employed in the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM313891"></a>
 
@@ -4492,6 +4505,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Telecommunications (New Regulatory Framework) Amendment Act 2018 (2018 No 48): [section 40](../2018/48-telecommunications-new-regulatory-framework-amendment-act-2018.md#LMS111659)
 
