@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 25 October 1956
 
@@ -58,7 +58,7 @@ An Act to consolidate and amend the law relating to public health
 - (a) by air; or
 - (b) on or under water
 
-**Director-General** means the chief executive under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
+**Director-General** means the chief executive under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) of the Ministry of Health; and, in relation to any power or function delegated by that chief executive, includes any person to whom that chief executive has delegated that power or function
 
 **district health board** means a district health board established by or under [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
@@ -100,7 +100,7 @@ An Act to consolidate and amend the law relating to public health
 
 **Minister** means the Minister of Health
 
-**Ministry of Health** means the department of the Public Service referred to by that name; and **Ministry** has a corresponding meaning
+**Ministry of Health** means the department of the public service referred to by that name; and **Ministry** has a corresponding meaning
 
 **notifiable disease** means any notifiable infectious disease, and any disease for the time being specified in [Schedule 2](#DLM308746)
 
@@ -155,6 +155,8 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **contact**: amended, on 4 January 2017, by [section 4(2)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **craft**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
 - Section 2(1) **Director-General**: replaced, on 1 July 1993, by [section 2(1)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+-
 - Section 2(1) **district health board**: inserted, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 2(1) **educational institution**: inserted, on 4 January 2017, by [section 4(4)](../2016/35-health-protection-amendment-act-2016.md#DLM6223015) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Section 2(1) **educational institution** paragraph (b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -174,6 +176,7 @@ An Act to consolidate and amend the law relating to public health
 - Section 2(1) **medical officer of health**: amended, on 26 November 1982, by section 2(a) of the Health Amendment Act 1982 (1982 No 34).
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **Ministry of Health**: inserted, on 1 July 1993, by [section 2(7)](../1993/24-health-amendment-act-1993.md#DLM295792) of the Health Amendment Act 1993 (1993 No 24).
+- Section 2(1) **Ministry of Health**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **noxious or offensive gas**: repealed, on 1 April 1974, by section 56(1) of the Clean Air Act 1972 (1972 No 31).
 - Section 2(1) **owner**: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 2(1) **passenger**: inserted, on 19 December 2006, by [section 4(1)](../2006/86-health-amendment-act-2006.md#DLM404618) of the Health Amendment Act 2006 (2006 No 86).
@@ -233,7 +236,7 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 
 #### 3B Director of Public Health
 
-(1) There shall be a Director of Public Health, who shall be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) by the Director-General.
+(1) There shall be a Director of Public Health, who shall be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) by the Director-General.
 
 (2) The Director of Public Health shall have the function of advising the Director-General on matters relating to public health, including—
 
@@ -248,6 +251,7 @@ Without limiting any other enactment or rule of law, and without limiting any ot
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 22 January 1996, by [section 13](../1995/84-health-and-disability-services-amendment-act-1995.md#DLM371908) of the Health and Disability Services Amendment Act 1995 (1995 No 84).
+- Section 3B(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -2571,7 +2575,7 @@ In this Part, unless the context otherwise requires,—
 - (b) may contain different provisions for different categories of bulk supplier, networked supplier, or water carrier, or different provisions for each class of drinking-water supplier; but
 - (c) must not include any requirement that fluoride be added to drinking water.
 
-(4) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1).
+(4) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1).
 
 (5) Standards issued or adopted under subsection (1) are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
@@ -2579,6 +2583,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 69O: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
 - Section 69O(3)(b): amended, on 1 August 2019, by [section 21](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53642) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69O(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 69O(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -3134,7 +3139,7 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 
 (3) *\[Repealed\]*
 
-(4) No individual appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the Public Service for the purposes of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or the [Government Superannuation Fund Act 1956](47-superannuation-act-1956.md#DLM446000).
+(4) No individual appointed by the Director-General under subsection (1) to be a drinking-water assessor is, because of that appointment, employed in the public service for the purposes of the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157) or the [Government Superannuation Fund Act 1956](47-superannuation-act-1956.md#DLM446000).
 
 <details><summary>Amendment history</summary>
 
@@ -3144,6 +3149,7 @@ Every drinking-water supplier who receives a complaint about the quality (includ
 - Section 69ZK(2): amended, on 1 August 2019, by [section 13(3)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69ZK(2)(b): repealed, on 1 August 2019, by [section 13(4)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 - Section 69ZK(3): repealed, on 1 August 2019, by [section 13(4)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
+- Section 69ZK(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 69ZK(4): amended, on 1 August 2019, by [section 13(5)](../2019/41-health-drinking-water-amendment-act-2019.md#LMS53624) of the Health (Drinking Water) Amendment Act 2019 (2019 No 41).
 
 </details>
@@ -3560,11 +3566,12 @@ If any thing is seized by a drinking-water assessor or designated officer under 
   - (i) in the *Gazette*; and
   - (ii) in a daily newspaper circulating in the affected area.
 
-(5) Despite [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Minister may not delegate any of the powers conferred by subsection (1) or (2).
+(5) Despite [clause 5](../2020/40-public-service-act-2020.md#LMS356993) of Schedule 6 of the Public Service Act 2020, the Minister may not delegate any of the powers conferred by subsection (1) or (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZA: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZA(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -6891,19 +6898,23 @@ In this Part, unless the context otherwise requires,—
 
 #### 112C Appointment of persons to operate NCSP
 
-(1) All persons appointed to operate the NCSP, and to perform functions in relation to the operation of that programme, must be appointed under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, unless it is not reasonably practicable to do so.
+(1) All persons appointed to operate the NCSP, and to perform functions in relation to the operation of that programme, must be appointed under [section 66](../2020/40-public-service-act-2020.md#LMS241518) of the Public Service Act 2020, unless it is not reasonably practicable to do so.
 
-(2) If the Director-General wishes to appoint a particular person to perform particular functions in relation to the operation of the NCSP, and it is not reasonably practicable to appoint that person under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, the Director-General may appoint that person to perform those functions under this subsection.
+(2) If the Director-General wishes to appoint a particular person to perform particular functions in relation to the operation of the NCSP, and it is not reasonably practicable to appoint that person under [section 66](../2020/40-public-service-act-2020.md#LMS241518) of the Public Service Act 2020, the Director-General may appoint that person to perform those functions under this subsection.
 
-(3) The Director-General may appoint, either under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or under subsection (2), 1 person to be the manager of the NCSP.
+(3) The Director-General may appoint, either under [section 66](../2020/40-public-service-act-2020.md#LMS241518) of the Public Service Act 2020 or under subsection (2), 1 person to be the manager of the NCSP.
 
-(4) The NCSP manager may direct a person appointed under [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 or under subsection (2) in relation to the performance of that person's functions, and that person must comply with the NCSP manager's direction.
+(4) The NCSP manager may direct a person appointed under [section 66](../2020/40-public-service-act-2020.md#LMS241518) of the Public Service Act 2020 or under subsection (2) in relation to the performance of that person's functions, and that person must comply with the NCSP manager's direction.
 
 (5) The Director-General may direct the NCSP manager in relation to the performance of the NCSP manager's functions, and the NCSP manager must comply with the Director-General's direction.
 
 <details><summary>Amendment history</summary>
 
 - Section 112C: inserted, on 1 July 2004, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112C(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 112C(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 112C(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 112C(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -7084,11 +7095,12 @@ The objectives of the NCSP are to—
 
 (7) A delegation under this section does not affect or prevent the performance or exercise of any function or power by the delegator, and does not affect the responsibility of the delegator for the actions of any person acting under that delegation.
 
-(8) Subsection (1) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+(8) Subsection (1) does not limit the Director-General's power to delegate any of his or her functions under this Part in accordance with [clauses 2](../2020/40-public-service-act-2020.md#LMS356992) and [3](../2020/40-public-service-act-2020.md#LMS247061) of Schedule 6 of the Public Service Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 112K: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112K(8): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -9726,6 +9738,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
