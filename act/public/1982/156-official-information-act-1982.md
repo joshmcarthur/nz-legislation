@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 7 August 2020
 
 **Assent:** 17 December 1982
 
@@ -71,11 +71,11 @@ An Act to make official information more freely available, to provide for proper
 **official information**—
 
 - (a) means any information held by—
-  - (i) a department; or
+  - (i) a public service agency; or
   - (ii) a Minister of the Crown in his official capacity; or
   - (iii) an organisation; and
 - (b) includes any information held outside New Zealand by any branch or post of—
-  - (i) a department; or
+  - (i) a public service agency; or
   - (ii) an organisation; and
 - (c) in relation to information held by the Ministry of Justice, includes information held by the Rules Committee appointed under [section 155](../2016/48-senior-courts-act-2016.md#DLM5759511) of the Senior Courts Act 2016; and
 - (d) in relation to information held by a university (including Lincoln University), includes only information held by—
@@ -86,9 +86,9 @@ An Act to make official information more freely available, to provide for proper
   - (v) any examiner, assessor, or moderator in any subject or examination taught or conducted by the university; but
 - (e) does not include information contained in—
   - (i) library or museum material made or acquired and preserved solely for reference or exhibition purposes; or
-  - (ii) material placed in the National Library of New Zealand Te Puna Mātauranga o Aotearoa by or on behalf of persons other than Ministers of the Crown in their official capacity or departments; or
+  - (ii) material placed in the National Library of New Zealand Te Puna Mātauranga o Aotearoa by or on behalf of persons other than Ministers of the Crown in their official capacity or public service agencies; or
   - (iii) any oral history provided to the National Library of New Zealand Te Puna Mātauranga o Aotearoa in accordance with [section 10](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192202) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003; and
-- (f) does not include any information which is held by a department, Minister of the Crown, or organisation solely as an agent or for the sole purpose of safe custody and which is so held on behalf of a person other than a department or a Minister of the Crown in his official capacity or an organisation; and
+- (f) does not include any information which is held by a public service agency, Minister of the Crown, or organisation solely as an agent or for the sole purpose of safe custody and which is so held on behalf of a person other than a public service agency or a Minister of the Crown in his official capacity or an organisation; and
 - (g) does not include any information held by Public Trust or the Māori Trustee—
   - (i) in their capacity as trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
   - (ii) in any other fiduciary capacity; and
@@ -99,8 +99,8 @@ An Act to make official information more freely available, to provide for proper
 - (ha) does not include—
   - (i) any matter subject to an order under [section 15(1)(a)](../2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013; or
   - (ii) documents referred to in [section 32(2)(b)](../2013/60-inquiries-act-2013.md#DLM1566180) of the Inquiries Act 2013; and
-- (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any department or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
-- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any department or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation; and
+- (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any public service agency or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
+- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any public service agency or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation; and
 - (k) does not include information contained in a victim impact statement (as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims' Rights Act 2002); and
 - (l) does not include any evidence, submissions, or other information given or made to—
   - (i) the Judicial Conduct Commissioner, the Deputy Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552); or
@@ -125,6 +125,8 @@ An Act to make official information more freely available, to provide for proper
 
 **personal information** means any official information held about an identifiable person
 
+**public service agencies** and **public service agency** have the same meanings as in [section 2(1)](../1975/9-ombudsmen-act-1975.md#DLM430989) of the Ombudsmen Act 1975 (but for the purposes of this Act do not include the Parliamentary Counsel Office)
+
 **State enterprise** means—
 
 - (a) an organisation that is a State enterprise within the meaning of [section 2](../1986/124-state-owned-enterprises-act-1986.md#DLM97382) of the State-Owned Enterprises Act 1986 and that is named in [Schedule 1](#DLM65921) of this Act:
@@ -145,23 +147,23 @@ An Act to make official information more freely available, to provide for proper
 
 (2) Where information is held by an unincorporated body (being a board, council, committee, subcommittee, or other body, but not being a mortality review committee)—
 
-- (a) which is established for the purpose of assisting or advising, or performing functions connected with, any department or Minister of the Crown or organisation; and
-- (b) which is so established in accordance with the provisions of any enactment or by any department or Minister of the Crown or organisation,—
+- (a) which is established for the purpose of assisting or advising, or performing functions connected with, any public service agency or Minister of the Crown or organisation; and
+- (b) which is so established in accordance with the provisions of any enactment or by any public service agency or Minister of the Crown or organisation,—
 
 that information shall, for the purposes of this Act, be deemed—
 
-- (c) in any case where that body is established in respect of any department or organisation, to be information held by that department or organisation; and
+- (c) in any case where that body is established in respect of any public service agency or organisation, to be information held by that public service agency or organisation; and
 - (d) in any case where that body is established in respect of a Minister of the Crown, to be information held by that Minister.
 
-(3) Where subsection (2) applies in respect of any unincorporated body and that body is established for the purpose of assisting, advising, or performing functions connected with any department or organisation, that unincorporated body shall, for the purposes of this Act, be deemed to be part of that department or organisation.
+(3) Where subsection (2) applies in respect of any unincorporated body and that body is established for the purpose of assisting, advising, or performing functions connected with any public service agency or organisation, that unincorporated body shall, for the purposes of this Act, be deemed to be part of that public service agency or organisation.
 
-(4) Subject to subsection (4A), information held by an officer or employee or member of a department or organisation in that person's capacity as such an officer or employee or member or in that person's capacity as a statutory officer shall, for the purposes of this Act, be deemed to be held by the department or organisation of which that person is an officer or employee or member.
+(4) Subject to subsection (4A), information held by an officer or employee or member of a public service agency or organisation in that person's capacity as such an officer or employee or member or in that person's capacity as a statutory officer shall, for the purposes of this Act, be deemed to be held by the public service agency or organisation of which that person is an officer or employee or member.
 
-(4A) Nothing in subsection (4) applies in respect of any information that any officer or employee or member of a department or organisation would not hold but for that person's membership of, or connection with, a body other than a department or organisation, except where that membership or connection is in that person's capacity as an officer or employee or member of that department or organisation or as a statutory officer.
+(4A) Nothing in subsection (4) applies in respect of any information that any officer or employee or member of a public service agency or organisation would not hold but for that person's membership of, or connection with, a body other than a public service agency or organisation, except where that membership or connection is in that person's capacity as an officer or employee or member of that public service agency or organisation or as a statutory officer.
 
-(5) Any information held by an independent contractor engaged by any department or Minister of the Crown or organisation in his capacity as such contractor shall, for the purposes of this Act, be deemed to be held by the department or Minister of the Crown or organisation.
+(5) Any information held by an independent contractor engaged by any public service agency or Minister of the Crown or organisation in his capacity as such contractor shall, for the purposes of this Act, be deemed to be held by the public service agency or Minister of the Crown or organisation.
 
-(6) For the avoidance of doubt, it is hereby declared that the terms **department** and **organisation** do not include—
+(6) For the avoidance of doubt, it is hereby declared that the terms **public service agency** and **organisation** do not include—
 
 - (a) a court; or
 - (b) in relation to its judicial functions, a tribunal; or
@@ -181,21 +183,27 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **local authority**: inserted, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 2(1) **member**: inserted, on 1 April 1987, by [section 2(1)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **Minister of the Crown**: inserted, on 5 July 2016, by [section 4](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545610) of the Official Information (Parliamentary Under-Secretaries) Amendment Act 2016 (2016 No 34).
+- Section 2(1) **official information** paragraph (a)(i): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **official information** paragraph (b)(i): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **official information** paragraph (c): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 2(1) **official information** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2(1) **official information** paragraph (d): replaced, on 1 April 1987, by [section 2(2)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (d): amended, on 1 January 1990, pursuant to [section 49(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 2(1) **official information** paragraph (e)(ii): amended, on 7 August 2020, by [section 111(4)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (e)(ii): amended, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
 - Section 2(1) **official information** paragraph (e)(ii): amended, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 - Section 2(1) **official information** paragraph (e)(iii): inserted, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
+- Section 2(1) **official information** paragraph (f): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (g): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **official information** paragraph (g): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 2(1) **official information** paragraph (h): amended, on 1 April 1987, by [section 2(3)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (ha): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) **official information** paragraph (i): inserted, on 1 April 1987, by [section 2(4)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1) **official information** paragraph (i): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (i): amended, on 1 July 1993, by [section 2(1)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 2(1) **official information** paragraph (j): inserted, on 1 July 1993, by [section 2(2)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(1) **official information** paragraph (j): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (k): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 2(1) **official information** paragraph (k): amended, on 6 December 2014, by [section 31(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942803) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 2(1) **official information** paragraph (l): inserted, on 1 August 2005, by [section 35(1)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
@@ -203,15 +211,24 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **organisation** paragraph (a): replaced, on 24 October 2018, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md) of the Education Amendment Act 2018 (2018 No 40).
 - Section 2(1) **permanent resident of New Zealand**: replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 2(1) **prohibited immigrant**: repealed, on 1 November 1987, by [section 151(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the Immigration Act 1987 (1987 No 74).
+- Section 2(1) **public service agencies** and **public service agency**: inserted, on 7 August 2020, by [section 111(2)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **State enterprise**: inserted, on 10 April 1992, by section 2(1) of the Official Information Amendment Act 1992 (1992 No 24).
 - Section 2(1) **subsidiary**: repealed, on 1 April 1987, by section 2(5) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **working day**: inserted, on 1 April 1987, by [section 2(5)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1A): replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(2): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 2(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(2)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(3): amended, on 12 December 1983, by section 2 of the Official Information Amendment Act 1983 (1983 No 83).
 - Section 2(4): replaced, on 1 July 1993, by [section 2(3)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(4A): inserted, on 1 July 1993, by [section 2(3)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(4A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 2(6)(ba): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(6)(e): amended, on 1 August 2005, by [section 35(2)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293718) of the Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38).
 - Section 2(6)(ea): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
@@ -334,11 +351,11 @@ Good reason for withholding information exists, for the purpose of [section 5](#
   - (iii) the political neutrality of officials:
   - (iv) the confidentiality of advice tendered by Ministers of the Crown and officials; or
 - (g) maintain the effective conduct of public affairs through—
-  - (i) the free and frank expression of opinions by or between or to Ministers of the Crown or members of an organisation or officers and employees of any department or organisation in the course of their duty; or
+  - (i) the free and frank expression of opinions by or between or to Ministers of the Crown or members of an organisation or officers and employees of any public service agency or organisation in the course of their duty; or
   - (ii) the protection of such Ministers, members of organisations, officers, and employees from improper pressure or harassment; or
 - (h) maintain legal professional privilege; or
-- (i) enable a Minister of the Crown or any department or organisation holding the information to carry out, without prejudice or disadvantage, commercial activities; or
-- (j) enable a Minister of the Crown or any department or organisation holding the information to carry on, without prejudice or disadvantage, negotiations (including commercial and industrial negotiations); or
+- (i) enable a Minister of the Crown or any public service agency or organisation holding the information to carry out, without prejudice or disadvantage, commercial activities; or
+- (j) enable a Minister of the Crown or any public service agency or organisation holding the information to carry on, without prejudice or disadvantage, negotiations (including commercial and industrial negotiations); or
 - (k) prevent the disclosure or use of official information for improper gain or improper advantage.
 
 <details><summary>Amendment history</summary>
@@ -346,10 +363,13 @@ Good reason for withholding information exists, for the purpose of [section 5](#
 - Section 9(2): amended, on 1 April 1987, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(b): replaced, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(ba): inserted, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(g)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 9(2)(g)(i): amended, on 1 April 1987, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(g)(ii): amended, on 1 April 1987, by [section 5(3)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(i): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 9(2)(j): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(j): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -357,10 +377,11 @@ Good reason for withholding information exists, for the purpose of [section 5](#
 
 #### 10 Information concerning existence of certain information
 
-Where a request under this Act relates to information to which [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9(2)(b)](#DLM65371) applies, or would, if it existed, apply, the department or Minister of the Crown or organisation dealing with the request may, if it or he is satisfied that the interest protected by section 6 or section 7 or section 9(2)(b) would be likely to be prejudiced by the disclosure of the existence or non-existence of such information, give notice in writing to the applicant that it or he neither confirms nor denies the existence or non-existence of that information.
+Where a request under this Act relates to information to which [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9(2)(b)](#DLM65371) applies, or would, if it existed, apply, the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation dealing with the request may, if it or he is satisfied that the interest protected by section 6 or section 7 or section 9(2)(b) would be likely to be prejudiced by the disclosure of the existence or non-existence of such information, give notice in writing to the applicant that it or he neither confirms nor denies the existence or non-existence of that information.
 
 <details><summary>Amendment history</summary>
 
+- Section 10: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10: amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -405,7 +426,7 @@ but not so as to give any party any information that he would not, apart from th
 - (d) a body corporate which is incorporated in New Zealand; or
 - (e) a body corporate which is incorporated outside New Zealand but which has a place of business in New Zealand,—
 
-may request a department or Minister of the Crown or organisation to make available to him or it any specified official information.
+may request a department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation to make available to him or it any specified official information.
 
 (1AA) A request under subsection (1)—
 
@@ -418,17 +439,20 @@ may request a department or Minister of the Crown or organisation to make availa
 
 (3) If the person making the request asks that his request be treated as urgent, he shall give his reasons for seeking the information urgently.
 
-(4) A department or Minister of the Crown or organisation to which an oral request is made under subsection (1) may, if written clarification is reasonably necessary, ask the person making the request to put the request in writing to clarify the request.
+(4) A department or venture or Minister of the Crown or organisation to which an oral request is made under subsection (1) may, if written clarification is reasonably necessary, ask the person making the request to put the request in writing to clarify the request.
 
-(5) If the person declines or is unable to put the request in writing, the department or Minister of the Crown or organisation must record its understanding of the request and provide a copy of the record to the person.
+(5) If the person declines or is unable to put the request in writing, the department or venture or Minister of the Crown or organisation must record its understanding of the request and provide a copy of the record to the person.
 
 <details><summary>Amendment history</summary>
 
 - Section 12(1): replaced, on 1 April 1987, by [section 6](../1987/8-official-information-amendment-act-1987.md#DLM101330) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 12(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 12(1AA): inserted, on 26 March 2015, by [section 4(1)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
 - Section 12(1A): inserted, on 1 July 1993, by [section 3](../1993/36-official-information-amendment-act-1993.md#DLM299188) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 12(4): inserted, on 26 March 2015, by [section 4(2)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 12(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 12(5): inserted, on 26 March 2015, by [section 4(2)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 12(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -436,17 +460,19 @@ may request a department or Minister of the Crown or organisation to make availa
 
 #### 13 Assistance
 
-It is the duty of every department, Minister of the Crown, and organisation to give reasonable assistance to a person, who—
+It is the duty of every department or interdepartmental venture, Minister of the Crown, and organisation to give reasonable assistance to a person, who—
 
 - (a) wishes to make a request in accordance with [section 12](#DLM65382); or
 - (b) in making a request under [section 12](#DLM65382), has not made that request in accordance with that section; or
-- (c) has not made his request to the appropriate department or Minister of the Crown or organisation or local authority,—
+- (c) has not made his request to the appropriate department or venture or Minister of the Crown or organisation or local authority,—
 
-to make a request in a manner that is in accordance with that section or to direct his request to the appropriate department or Minister of the Crown or organisation or local authority.
+to make a request in a manner that is in accordance with that section or to direct his request to the appropriate department or venture or Minister of the Crown or organisation or local authority.
 
 <details><summary>Amendment history</summary>
 
+- Section 13: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13: amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 13(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 13(c): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
@@ -457,18 +483,22 @@ to make a request in a manner that is in accordance with that section or to dire
 
 Where—
 
-- (a) a request in accordance with [section 12](#DLM65382) is made to a department or Minister of the Crown or organisation; and
+- (a) a request in accordance with [section 12](#DLM65382) is made to a department or interdepartmental venture or Minister of the Crown or organisation; and
 - (b) the information, or some of the information, to which the request relates—
-  - (i) is not held by the department or Minister of the Crown or organisation but is believed by the person dealing with the request to be held by another department or Minister of the Crown or organisation, or by a local authority; or
-  - (ii) is believed by the person dealing with the request to be more closely connected with the functions of another department or Minister of the Crown or organisation, or of a local authority,—
+  - (i) is not held by the department or venture or Minister of the Crown or organisation but is believed by the person dealing with the request to be held by another department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation, or by a local authority; or
+  - (ii) is believed by the person dealing with the request to be more closely connected with the functions of another department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation, or of a local authority,—
 
-the department or Minister of the Crown or organisation to which the request is made shall promptly, and in any case not later than 10 working days after the day on which the request is received, transfer the request, or relevant part of the request, to the other department or Minister of the Crown or organisation, or to that local authority, and inform the person making the request accordingly.
+the department or venture or Minister of the Crown or organisation to which the request is made shall promptly, and in any case not later than 10 working days after the day on which the request is received, transfer the request, or relevant part of the request, to the other department or interdepartmental venture or Minister of the Crown or organisation, or to that local authority, and inform the person making the request accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 14: replaced, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 14: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 14: amended, on 26 March 2015, by [section 5(b)](../2015/29-official-information-amendment-act-2015.md#DLM6403864) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 14(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 14(b): amended, on 26 March 2015, by [section 5(a)](../2015/29-official-information-amendment-act-2015.md#DLM6403864) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 14(b)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 14(b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -476,39 +506,43 @@ the department or Minister of the Crown or organisation to which the request is 
 
 #### 15 Decisions on requests
 
-(1) Subject to this Act, the department or Minister of the Crown or organisation to whom a request is made in accordance with [section 12](#DLM65382) or is transferred in accordance with [section 14](#DLM65387) of this Act or [section 12](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122295) of the Local Government Official Information and Meetings Act 1987 shall, as soon as reasonably practicable, and in any case not later than 20 working days after the day on which the request is received by that department or Minister of the Crown or organisation,—
+(1) Subject to this Act, the department or interdepartmental venture or Minister of the Crown or organisation to whom a request is made in accordance with [section 12](#DLM65382) or is transferred in accordance with [section 14](#DLM65387) of this Act or [section 12](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122295) of the Local Government Official Information and Meetings Act 1987 shall, as soon as reasonably practicable, and in any case not later than 20 working days after the day on which the request is received by that department or venture or Minister of the Crown or organisation,—
 
 - (a) decide whether the request is to be granted and, if it is to be granted, in what manner and for what charge (if any); and
 - (b) give or post to the person who made the request notice of the decision on the request.
 
-(1AA) If a request (the **original request**) is amended or clarified after the date on which it is received, the department or Minister of the Crown or organisation that receives the request may treat the amended or clarified request as a new request that, for the purposes of subsection (1), replaces the original request.
+(1AA) If a request (the **original request**) is amended or clarified after the date on which it is received, the department or venture or Minister of the Crown or organisation that receives the request may treat the amended or clarified request as a new request that, for the purposes of subsection (1), replaces the original request.
 
 (1AB) However, subsection (1AA) does not apply if—
 
-- (a) the original request is amended or clarified because the department or Minister of the Crown or organisation to which the request was made sought an amendment to, or a clarification of, the request; and
-- (b) the department or Minister of the Crown or organisation did not seek that amendment or clarification within 7 working days after receiving the original request.
+- (a) the original request is amended or clarified because the department or venture or Minister of the Crown or organisation to which the request was made sought an amendment to, or a clarification of, the request; and
+- (b) the department or venture or Minister of the Crown or organisation did not seek that amendment or clarification within 7 working days after receiving the original request.
 
-(1A) Subject to [section 24](#DLM65637), every department or Minister of the Crown or organisation (including an organisation whose activities are funded in whole or in part by another person) may charge for the supply of official information under this Act.
+(1A) Subject to [section 24](#DLM65637), every department or venture or Minister of the Crown or organisation (including an organisation whose activities are funded in whole or in part by another person) may charge for the supply of official information under this Act.
 
 (2) Any charge fixed shall be reasonable and regard may be had to the cost of the labour and materials involved in making the information available and to any costs incurred pursuant to a request of the applicant to make the information available urgently.
 
-(3) The department or Minister of the Crown or organisation may require that the whole or part of any charge be paid in advance.
+(3) The department or venture or Minister of the Crown or organisation may require that the whole or part of any charge be paid in advance.
 
-(4) Where a request in accordance with [section 12](#DLM65382) is made or transferred to a department, the decision on that request shall be made by the chief executive of that department or an officer or employee of that department authorised by that chief executive unless that request is transferred in accordance with [section 14](#DLM65387) to another department or to a Minister of the Crown or to an organisation or to a local authority.
+(4) Where a request in accordance with [section 12](#DLM65382) is made or transferred to a department or an interdepartmental venture, the decision on that request must be made by the chief executive of the department or the board of the venture or an officer or employee of the department or venture authorised by that chief executive or board unless that request is transferred in accordance with [section 14](#DLM65387) to another department or venture, a Minister of the Crown, an organisation, or a local authority.
 
-(5) Nothing in subsection (4) prevents the chief executive of a department or any officer or employee of a department from consulting a Minister of the Crown or any other person in relation to the decision that the chief executive or officer or employee proposes to make on any request made to the department in accordance with [section 12](#DLM65382) of this Act or transferred to the department in accordance with [section 14](#DLM65387) of this Act or [section 12](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122295) of the Local Government Official Information and Meetings Act 1987.
+(5) Nothing in subsection (4) prevents the chief executive or board or officer or employee from consulting a Minister of the Crown or any other person in relation to the decision that the chief executive or board or officer or employee proposes to make on any request made to the department or venture in accordance with [section 12](#DLM65382) of this Act or transferred to the department or venture in accordance with [section 14](#DLM65387) of this Act or [section 12](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122295) of the Local Government Official Information and Meetings Act 1987.
 
 <details><summary>Amendment history</summary>
 
 - Section 15: replaced, on 1 April 1987, by [section 8(1)](../1987/8-official-information-amendment-act-1987.md#DLM101333) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 15(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(1): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 15(1AA): inserted, on 26 March 2015, by [section 6](../2015/29-official-information-amendment-act-2015.md#DLM6403865) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 15(1AA): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(1AB): inserted, on 26 March 2015, by [section 6](../2015/29-official-information-amendment-act-2015.md#DLM6403865) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 15(1AB)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 15(1AB)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 15(1A): inserted, on 1 December 1989, by [section 2](../1989/122-official-information-amendment-act-1989.md#DLM194217) of the Official Information Amendment Act 1989 (1989 No 122).
-- Section 15(4): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 15(4): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
-- Section 15(5): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 15(5): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 15(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 15(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 15(4): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 15(5): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -516,9 +550,9 @@ the department or Minister of the Crown or organisation to which the request is 
 
 #### 15A Extension of time limits
 
-(1) Where a request in accordance with [section 12](#DLM65382) is made or transferred to a department or Minister of the Crown or organisation, the chief executive of that department or an officer or employee of that department authorised by that chief executive or that Minister of the Crown or that organisation may extend the time limit set out in [section 14](#DLM65387) or [section 15(1)](#DLM65390) in respect of the request if—
+(1) Where a request in accordance with [section 12](#DLM65382) is made or transferred to a department or an interdepartmental venture or a Minister of the Crown or an organisation, the chief executive of that department or board of that venture or an officer or employee of that department or venture authorised by that chief executive or board or that Minister of the Crown or that organisation may extend the time limit set out in [section 14](#DLM65387) or [15(1)](#DLM65390) in respect of the request if—
 
-- (a) the request is for a large quantity of official information or necessitates a search through a large quantity of information and meeting the original time limit would unreasonably interfere with the operations of the department or the Minister of the Crown or the organisation; or
+- (a) the request is for a large quantity of official information or necessitates a search through a large quantity of information and meeting the original time limit would unreasonably interfere with the operations of the department or the venture or the Minister of the Crown or the organisation; or
 - (b) consultations necessary to make a decision on the request are such that a proper response to the request cannot reasonably be made within the original time limit.
 
 (2) Any extension under subsection (1) shall be for a reasonable period of time having regard to the circumstances.
@@ -535,7 +569,7 @@ the department or Minister of the Crown or organisation to which the request is 
 <details><summary>Amendment history</summary>
 
 - Section 15A: inserted, on 1 April 1987, by [section 9(1)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 15A(1): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 15A(1): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -554,13 +588,13 @@ the department or Minister of the Crown or organisation to which the request is 
 
 (1A) Subject to subsections (2) and (3), information made available in any of the ways listed under subsection (1) may be made available in electronic form or by electronic means.
 
-(2) Subject to [section 17](#DLM65398), the department or Minister of the Crown or organisation shall make the information available in the way preferred by the person requesting it unless to do so would—
+(2) Subject to [section 17](#DLM65398), the department or interdepartmental venture or Minister of the Crown or organisation shall make the information available in the way preferred by the person requesting it unless to do so would—
 
 - (a) impair efficient administration; or
-- (b) be contrary to any legal duty of the department or Minister of the Crown or organisation in respect of the document; or
+- (b) be contrary to any legal duty of the department or venture or Minister of the Crown or organisation in respect of the document; or
 - (c) prejudice the interests protected by [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9](#DLM65371) and (in the case of the interests protected by section 9) there is no countervailing public interest.
 
-(3) Where the information is not provided in the way preferred by the person requesting it, the department or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to that person—
+(3) Where the information is not provided in the way preferred by the person requesting it, the department or venture or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to that person—
 
 - (a) the reason for not providing the information in that way; and
 - (b) if that person so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9](#DLM65371) and (in the case of the interests protected by section 9) there is no countervailing public interest.
@@ -568,7 +602,10 @@ the department or Minister of the Crown or organisation to which the request is 
 <details><summary>Amendment history</summary>
 
 - Section 16(1A): inserted, on 26 March 2015, by [section 7](../2015/29-official-information-amendment-act-2015.md#DLM6403867) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 16(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 16(2)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 16(2)(c): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 16(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 16(3)(b): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -579,13 +616,14 @@ the department or Minister of the Crown or organisation to which the request is 
 
 (1) Where the information requested is comprised in a document and there is good reason for withholding some of the information contained in that document, the other information in that document may be made available by making a copy of that document available with such deletions or alterations as are necessary.
 
-(2) Where a copy of a document is made available under subsection (1), the department or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to the applicant—
+(2) Where a copy of a document is made available under subsection (1), the department or interdepartmental venture or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to the applicant—
 
 - (a) the reason for withholding the information; and
 - (b) if the applicant so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9](#DLM65371) and (in the case of the interests protected by section 9) there is no countervailing public interest.
 
 <details><summary>Amendment history</summary>
 
+- Section 17(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 17(2)(b): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -597,7 +635,7 @@ the department or Minister of the Crown or organisation to which the request is 
 A request made in accordance with [section 12](#DLM65382) may be refused only for 1 or more of the following reasons, namely:
 
 - (a) that, by virtue of [section 6](#DLM65366) or [section 7](#DLM65368) or [section 9](#DLM65371), there is good reason for withholding the information:
-- (b) that, by virtue of [section 10](#DLM65377), the department or Minister of the Crown or organisation does not confirm or deny the existence or non-existence of the information requested:
+- (b) that, by virtue of [section 10](#DLM65377), the department or interdepartmental venture or Minister of the Crown or organisation does not confirm or deny the existence or non-existence of the information requested:
 - (c) that the making available of the information requested would—
   - (i) be contrary to the provisions of a specified enactment; or
   - (ii) constitute contempt of court or of the House of Representatives:
@@ -607,18 +645,22 @@ A request made in accordance with [section 12](#DLM65382) may be refused only fo
   - (ii) for information that could be sought by the defendant under that Act and that has been disclosed to, or withheld from, the defendant under that Act:
 - (e) that the document alleged to contain the information requested does not exist or, despite reasonable efforts to locate it, cannot be found:
 - (f) that the information requested cannot be made available without substantial collation or research:
-- (g) that the information requested is not held by the department or Minister of the Crown or organisation and the person dealing with the request has no grounds for believing that the information is either—
-  - (i) held by another department or Minister of the Crown or organisation, or by a local authority; or
-  - (ii) connected more closely with the functions of another department or Minister of the Crown or organisation or of a local authority:
+- (g) that the information requested is not held by the department or venture or Minister of the Crown or organisation and the person dealing with the request has no grounds for believing that the information is either—
+  - (i) held by another department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation, or by a local authority; or
+  - (ii) connected more closely with the functions of another department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation or of a local authority:
 - (h) that the request is frivolous or vexatious or that the information requested is trivial.
 
 <details><summary>Amendment history</summary>
 
 - Section 18(a): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 18(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(c)(ii): amended, on 1 April 1987, by [section 10](../1987/8-official-information-amendment-act-1987.md#DLM101335) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 18(da): inserted, on 29 June 2009, by [section 38](../2008/38-criminal-disclosure-act-2008.md#DLM1378898) of the Criminal Disclosure Act 2008 (2008 No 38).
 - Section 18(e): amended, on 26 March 2015, by [section 8](../2015/29-official-information-amendment-act-2015.md#DLM6403868) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 18(g): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18(g)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(g)(i): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
+- Section 18(g)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 18(g)(ii): amended, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 
 </details>
@@ -627,12 +669,12 @@ A request made in accordance with [section 12](#DLM65382) may be refused only fo
 
 #### 18A Requests involving substantial collation or research
 
-(1) In deciding whether to refuse a request under [section 18(f)](#DLM65600), the department, Minister of the Crown, or organisation must consider whether doing either or both of the following would enable the request to be granted:
+(1) In deciding whether to refuse a request under [section 18(f)](#DLM65600), the department or interdepartmental venture, Minister of the Crown, or organisation must consider whether doing either or both of the following would enable the request to be granted:
 
 - (a) fixing a charge under [section 15](#DLM65390):
 - (b) extending the time limit under [section 15A](#DLM65394).
 
-(2) For the purposes of refusing a request under [section 18(f)](#DLM65600), the department, Minister of the Crown, or organisation may treat as a single request 2 or more requests from the same person—
+(2) For the purposes of refusing a request under [section 18(f)](#DLM65600), the department or venture, Minister of the Crown, or organisation may treat as a single request 2 or more requests from the same person—
 
 - (a) that are about the same subject matter or about similar subject matters; and
 - (b) that are received simultaneously or in short succession.
@@ -640,6 +682,8 @@ A request made in accordance with [section 12](#DLM65382) may be refused only fo
 <details><summary>Amendment history</summary>
 
 - Section 18A: inserted, on 22 October 2003, by [section 3](../2003/90-official-information-amendment-act-2003.md#DLM218144) of the Official Information Amendment Act 2003 (2003 No 90).
+- Section 18A(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 18A(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -647,11 +691,12 @@ A request made in accordance with [section 12](#DLM65382) may be refused only fo
 
 #### 18B Duty to consider consulting person if request likely to be refused under section 18(e) or (f)
 
-If a request is likely to be refused under [section 18(e) or (f)](#DLM65600), the department, Minister of the Crown, or organisation must, before that request is refused, consider whether consulting with the person who made the request would assist that person to make the request in a form that would remove the reason for the refusal.
+If a request is likely to be refused under [section 18(e) or (f)](#DLM65600), the department or interdepartmental venture, Minister of the Crown, or organisation must, before that request is refused, consider whether consulting with the person who made the request would assist that person to make the request in a form that would remove the reason for the refusal.
 
 <details><summary>Amendment history</summary>
 
 - Section 18B: inserted, on 22 October 2003, by [section 3](../2003/90-official-information-amendment-act-2003.md#DLM218144) of the Official Information Amendment Act 2003 (2003 No 90).
+- Section 18B: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -659,7 +704,7 @@ If a request is likely to be refused under [section 18(e) or (f)](#DLM65600), th
 
 #### 19 Reason for refusal to be given
 
-Where a request made in accordance with [section 12](#DLM65382) is refused, the department or Minister of the Crown or organisation, shall,—
+Where a request made in accordance with [section 12](#DLM65382) is refused, the department or interdepartmental venture or Minister of the Crown or organisation, shall,—
 
 - (a) subject to [section 10](#DLM65377), give to the applicant—
   - (i) the reason for its refusal; and
@@ -668,6 +713,7 @@ Where a request made in accordance with [section 12](#DLM65382) is refused, the 
 
 <details><summary>Amendment history</summary>
 
+- Section 19: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(a)(ii): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 19(b): amended, on 1 April 1987, by [section 16(2)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
 
@@ -679,20 +725,20 @@ Where a request made in accordance with [section 12](#DLM65382) is refused, the 
 
 <a id="DLM65612"></a>
 
-#### 20 Publication setting out functions of departments and organisations
+#### 20 Publication setting out functions of public service agencies and organisations
 
-(1) The Ministry of Justice shall cause to be published, not later than the end of the year 1989, a publication that includes in respect of each department and each organisation,—
+(1) The Ministry of Justice shall cause to be published, not later than the end of the year 1989, a publication that includes in respect of each public service agency and each organisation,—
 
 - (a) a description of its structure, functions, and responsibilities including those of any of its statutory officers or advisory committees; and
 - (b) a general description of the categories of documents held by it; and
 - (c) a description of all manuals, and similar types of documents which contain policies, principles, rules, or guidelines in accordance with which decisions or recommendations are made in respect of any person or body of persons in his or her or its personal capacity; and
-- (d) a statement of any information that needs to be available to members of the public who wish to obtain official information from the department or organisation, which statement shall include particulars of the officer or officers to whom requests for official information or particular classes of information should be sent.
+- (d) a statement of any information that needs to be available to members of the public who wish to obtain official information from the public service agency or organisation, which statement shall include particulars of the officer or officers to whom requests for official information or particular classes of information should be sent.
 
 (2) The Ministry of Justice shall, at intervals of not more than 2 years, bring the material contained in the publication published under subsection (1) up to date either by publishing a new edition of that publication or by publishing supplementary material.
 
 (2A) In complying with subsection (2), the Ministry of Justice may publish a new edition or supplementary material on an Internet website and in an electronic form that is publicly accessible (at all reasonable times), so long as the Ministry also publishes that edition or material in any other manner and form that is necessary in the light of the need specified in subsection (4).
 
-(3) Each department and each organisation shall assist the Ministry of Justice to comply with subsections (1) and (2) and shall supply to the Ministry of Justice such information as it requires for the purposes of those subsections.
+(3) Each public service agency and each organisation shall assist the Ministry of Justice to comply with subsections (1) and (2) and shall supply to the Ministry of Justice such information as it requires for the purposes of those subsections.
 
 (4) In complying with subsections (1) and (2), the Ministry of Justice shall have regard, among other things, to the need to assist members of the public to obtain official information and to effectively exercise their rights under this Act.
 
@@ -701,9 +747,13 @@ Where a request made in accordance with [section 12](#DLM65382) is refused, the 
 <details><summary>Amendment history</summary>
 
 - Section 20: replaced, on 1 December 1989, by [section 3(1)](../1989/122-official-information-amendment-act-1989.md#DLM194218) of the Official Information Amendment Act 1989 (1989 No 122).
+- Section 20 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 20(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 20(1): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 20(1)(d): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 20(2): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 20(2A): inserted, on 22 October 2003, by [section 4](../2003/90-official-information-amendment-act-2003.md#DLM218147) of the Official Information Amendment Act 2003 (2003 No 90).
+- Section 20(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 20(3): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 20(4): amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -739,7 +789,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 (1) On a request made under this section, a person has a right to, and must be given access to, any document (including a manual) that—
 
-- (a) is held by a department, a Minister of the Crown, or an organisation; and
+- (a) is held by a public service agency, a Minister of the Crown, or an organisation; and
 - (b) contains policies, principles, rules, or guidelines in accordance with which decisions or recommendations are made in respect of any person or body of persons in their personal capacity.
 
 (1A) Subsection (1) is subject to—
@@ -761,12 +811,12 @@ has a right to and shall, on request made under this subsection, be given access
 
 (3) [Sections 12(2) and (3)](#DLM65382), [13 to 15A](#DLM65385), and [19](#DLM65608) shall apply, with all necessary modifications, to a request made under subsection (1).
 
-(4) If there is good reason under subsection (1A)(c), (d), or (e) for withholding some of the information contained in a document referred to in subsection (1), the department, Minister of the Crown, or organisation must, unless it is impracticable to do so,—
+(4) If there is good reason under subsection (1A)(c), (d), or (e) for withholding some of the information contained in a document referred to in subsection (1), the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the interdepartmental venture, Minister of the Crown, or organisation must, unless it is impracticable to do so,—
 
 - (a) make a copy of that document available with any deletions or alterations that are necessary; or
 - (b) provide another document stating the substance and effect of the document except as it relates to the information withheld.
 
-(5) Where a document is made available under subsection (4), the department or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to the applicant—
+(5) Where a document is made available under subsection (4), the department or venture or Minister of the Crown or organisation shall, subject to [section 10](#DLM65377), give to the applicant—
 
 - (a) the reason for withholding the information; and
 - (b) if the applicant so requests, the grounds in support of that reason, unless the giving of those grounds would itself prejudice the interests protected by [section 6(a) to (d)](#DLM65366) or [section 7](#DLM65368) or [section 9(2)(a) or (b) or (ba) or (i) or (j)](#DLM65371) and (in the case of the interests protected by section 9(2)(a) or (b) or (ba) or (i) or (j)) there is no countervailing public interest.
@@ -779,9 +829,12 @@ has a right to and shall, on request made under this subsection, be given access
 <details><summary>Amendment history</summary>
 
 - Section 22(1): replaced, on 24 October 2019, by [section 100(1)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 22(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(1A): inserted, on 24 October 2019, by [section 100(1)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 22(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(4): replaced, on 24 October 2019, by [section 100(2)](../2019/56-statutes-amendment-act-2019.md#LMS59032) of the Statutes Amendment Act 2019 (2019 No 56).
+- Section 22(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 22(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(5)(b): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(6): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
@@ -791,7 +844,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 #### 23 Right of access by person to reasons for decisions affecting that person
 
-(1) Subject to [section 6(a) to (d)](#DLM65366), [section 7](#DLM65368), [section 9(2)(b)](#DLM65371), and [section 10](#DLM65377) and to subsections (2), (4), and (5), where a department or Minister of the Crown or organisation makes, on or after 1 July 1983, a decision or recommendation in respect of any person, being a decision or recommendation in respect of that person in his or its personal capacity, that person has the right to and shall, on request made within a reasonable time of the making of the decision or recommendation, be given a written statement of—
+(1) Subject to [section 6(a) to (d)](#DLM65366), [section 7](#DLM65368), [section 9(2)(b)](#DLM65371), and [section 10](#DLM65377) and to subsections (2), (4), and (5), where a public service agency or Minister of the Crown or organisation makes, on or after 1 July 1983, a decision or recommendation in respect of any person, being a decision or recommendation in respect of that person in his or its personal capacity, that person has the right to and shall, on request made within a reasonable time of the making of the decision or recommendation, be given a written statement of—
 
 - (a) the findings on material issues of fact; and
 - (b) subject to subsection (2A), a reference to the information on which the findings were based; and
@@ -810,7 +863,7 @@ has a right to and shall, on request made under this subsection, be given access
 - (a) the disclosure of the information or of information identifying the person who supplied it, being evaluative material, would breach an express or implied promise—
   - (i) which was made to the person who supplied the information; and
   - (ii) which was to the effect that the information or the identity of the person who supplied it or both would be held in confidence; or
-- (b) after consultation undertaken (where practicable) by or on behalf of the department or Minister of the Crown or organisation with a natural person's medical practitioner, the department or Minister of the Crown or organisation is satisfied that—
+- (b) after consultation undertaken (where practicable) by or on behalf of the public service agency or Minister of the Crown or organisation with a natural person’s medical practitioner, the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation is satisfied that—
   - (i) the information relates to that person; and
   - (ii) the disclosure of the information (being information that relates to the physical or mental health of the person making the request under this section) would be likely to prejudice the physical or mental health of that person; or
 - (c) in the case of a natural person under the age of 16, the disclosure of that information would be contrary to that person's interests; or
@@ -839,9 +892,11 @@ has a right to and shall, on request made under this subsection, be given access
 
 <details><summary>Amendment history</summary>
 
+- Section 23(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(1): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 23(1)(b): amended, on 1 July 1993, by [section 4(1)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 23(2A): inserted, on 1 July 1993, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 23(2A)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(2B): inserted, on 1 July 1993, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 23(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 23(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
@@ -871,7 +926,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 (3A) Where any person is given access to personal information under this section, that person shall be advised of that person's right, under [section 26](#DLM65645), to request the correction of that information.
 
-(4) Nothing in this section requires, or imposes any responsibility on, any department or Minister of the Crown or organisation to compile files or data banks of personal information.
+(4) Nothing in this section requires, or imposes any responsibility on, any public service agency or Minister of the Crown or organisation to compile files or data banks of personal information.
 
 (5) Nothing in this section gives any person the right to be given access to any personal information about the person that is held by Public Trust or the Maori Trustee—
 
@@ -883,6 +938,7 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 24(1): amended, on 1 July 1993, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 24(2): replaced, on 1 July 1993, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 24(3A): inserted, on 1 April 1987, by [section 13](../1987/8-official-information-amendment-act-1987.md#DLM101339) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 24(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 24(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -901,7 +957,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 #### 25 Precautions
 
-Where a request is made under [section 24(1)](#DLM65637), the department or Minister of the Crown or organisation—
+Where a request is made under [section 24(1)](#DLM65637), the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation—
 
 - (a) shall not give access to that information unless it or he is satisfied concerning the identity of the person making the request; and
 - (b) shall ensure, by the adoption of appropriate procedures, that any information intended for a person is received—
@@ -909,24 +965,37 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
   - (ii) where the request is made by an agent of the person, only by that person or his agent; and
 - (c) shall ensure that, where the request is made by an agent of the person, the agent has the written authority of that person to obtain the information or is otherwise properly authorised by that person to obtain the information.
 
+<details><summary>Amendment history</summary>
+
+- Section 25: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
+
 <a id="DLM65645"></a>
 
 #### 26 Correction of information
 
-(1) Every person who is given access under [section 24(1)](#DLM65637) to personal information may, by letter addressed to the department or Minister of the Crown or organisation,—
+(1) Every person who is given access under [section 24(1)](#DLM65637) to personal information may, by letter addressed to the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation,—
 
 - (a) request correction of the personal information where the person believes that the information—
   - (i) is inaccurate; or
   - (ii) is incomplete and gives a misleading impression; and
 - (b) require that a notation be attached to the information indicating the nature of any correction requested but not made.
 
-(2) Where a department or Minister of the Crown or organisation receives a letter pursuant to subsection (1), it or he shall inform the person by whom or by which the letter was sent of the action taken by the department or Minister of the Crown or organisation as a result of the letter.
+(2) Where a department venture or Minister of the Crown or organisation receives a letter pursuant to subsection (1), it or he shall inform the person by whom or by which the letter was sent of the action taken by the department venture or Minister of the Crown or organisation as a result of the letter.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 26(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM65646"></a>
 
 #### 27 Reasons for refusal of requests for personal information
 
-(1) A department or Minister of the Crown or organisation may refuse to disclose any personal information requested under [section 24(1)](#DLM65637) if, and only if,—
+(1) A department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation may refuse to disclose any personal information requested under [section 24(1)](#DLM65637) if, and only if,—
 
 - (a) the disclosure of the information would be likely to prejudice any of the interests protected by [section 6(a) to (d)](#DLM65366) or [section 7](#DLM65368) or [section 9(2)(b)](#DLM65371) and (in the case of the interests protected by section 9(2)(b)) there is no countervailing public interest; or
 - (b) the disclosure of the information would involve the unwarranted disclosure of the affairs of another person or of a deceased person; or
@@ -949,6 +1018,7 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 27(1)(a): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 27(1)(d): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1)(e): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
@@ -968,36 +1038,39 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 
 #### 28 Functions of Ombudsmen
 
-(1) It shall be a function of the Ombudsmen to investigate and review any decision by which a department or Minister of the Crown or organisation—
+(1) It is a function of the Ombudsmen to investigate and review any decision by which a department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation—
 
 - (a) refuses to make official information available to any person in response to a request made by that person in accordance with [section 12](#DLM65382); or
-- (b) decides, in accordance with [section 16](#DLM65396) or [section 17](#DLM65398), in what manner or, in accordance with [section 15](#DLM65390), for what charge a request made in accordance with [section 12](#DLM65382) is to be granted; or
+- (b) decides, in accordance with [section 16](#DLM65396) or [17](#DLM65398), in what manner or, in accordance with [section 15](#DLM65390), for what charge a request made in accordance with [section 12](#DLM65382) is to be granted; or
 - (c) imposes conditions on the use, communication, or publication of information made available pursuant to a request made in accordance with [section 12](#DLM65382); or
 - (d) gives a notice under [section 10](#DLM65377).
 
-(2) It shall be a function of the Ombudsmen to investigate and review any decision by which the chief executive of a department or an officer or an employee of a department authorised by its chief executive or a Minister of the Crown or an organisation extends any time limit under [section 15A](#DLM65394).
+(2) It is a function of the Ombudsmen to investigate and review any decision by which the chief executive of a department (for the department and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of an interdepartmental venture or an officer or an employee of a department or venture authorised by its chief executive or board or a Minister of the Crown or an organisation extends any time limit under [section 15A](#DLM65394).
 
 (3) An investigation and review under subsection (1) or subsection (2) may be made by an Ombudsman only on complaint being made to an Ombudsman in writing or orally.
 
 (3A) A complaint made orally must be put in writing as soon as practicable.
 
-(4) For the purposes of subsection (1)(a), a refusal to make official information available includes, without limitation, a failure by a department or Minister of the Crown or organisation to comply with [section 15(1)](#DLM65390)—
+(4) For the purposes of subsection (1)(a), a refusal to make official information available includes, without limitation, a failure by a department or venture or Minister of the Crown or organisation to comply with [section 15(1)](#DLM65390)—
 
 - (a) as soon as is reasonably practicable, or at the latest within 20 working days, after receiving a request; or
 - (b) within an extended time limit notified under [section 15A(3)](#DLM65394) to the person who requested the information.
 
 (5) Undue delay in making official information available in response to a request for that information, shall be deemed, for the purposes of subsection (1), to be a refusal to make that information available.
 
-(6) If an Ombudsman receives a complaint that a department or Minister of the Crown or organisation has refused to make official information available for any of the reasons specified in [section 18(e) to (g)](#DLM65600), the Ombudsman may notify the Chief Archivist appointed under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+(6) If an Ombudsman receives a complaint that a department or venture or Minister of the Crown or organisation has refused to make official information available for any of the reasons specified in [section 18(e) to (g)](#DLM65600), the Ombudsman may notify the Chief Archivist appointed under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
 <details><summary>Amendment history</summary>
 
 - Section 28: replaced, on 1 April 1987, by [section 16(1)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 28(2): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 28(1): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 28(2): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 28(3): replaced, on 22 October 2003, by [section 5](../2003/90-official-information-amendment-act-2003.md#DLM218148) of the Official Information Amendment Act 2003 (2003 No 90).
 - Section 28(3A): inserted, on 22 October 2003, by [section 5](../2003/90-official-information-amendment-act-2003.md#DLM218148) of the Official Information Amendment Act 2003 (2003 No 90).
 - Section 28(4): replaced, on 26 March 2015, by [section 9(1)](../2015/29-official-information-amendment-act-2015.md#DLM6403869) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 28(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 28(6): inserted, on 26 March 2015, by [section 9(2)](../2015/29-official-information-amendment-act-2015.md#DLM6403869) of the Official Information Amendment Act 2015 (2015 No 29).
+- Section 28(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1013,13 +1086,13 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 
 #### 29A Requirements of Ombudsman to be complied with within certain period
 
-(1) Subject to this section, where, during the course of an investigation, under [section 28](#DLM65654), of any decision of any department or Minister of the Crown or organisation, an Ombudsman, pursuant to any power conferred on that Ombudsman by [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975, requires that department or Minister of the Crown or organisation to furnish or produce to that Ombudsman any information or document or paper or thing which relates to that investigation, that department, Minister of the Crown, or organisation shall, as soon as reasonably practicable, and in no case later than 20 working days after the day on which that requirement is received by that department or Minister of the Crown or organisation, comply with that requirement.
+(1) Subject to this section, where, during the course of an investigation, under [section 28](#DLM65654), of any decision of any department or interdepartmental venture or Minister of the Crown or organisation, an Ombudsman, pursuant to any power conferred on that Ombudsman by [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975, requires that department or venture or Minister of the Crown or organisation to furnish or produce to that Ombudsman any information or document or paper or thing that relates to that investigation, that department, venture, Minister of the Crown, or organisation must, as soon as is reasonably practicable, and in no case later than 20 working days after the day on which that requirement is received by that department or venture or Minister of the Crown or organisation, comply with that requirement.
 
-(2) Where any requirement to which subsection (1) applies is made to any department or Minister of the Crown or organisation, the chief executive of that department or an officer or employee of that department authorised by that chief executive or that Minister of the Crown or that organisation may extend the time limit set out in subsection (1) in respect of that requirement if—
+(2) Where any requirement to which subsection (1) applies is made to any department or interdepartmental venture or Minister of the Crown or organisation, the chief executive of that department or the board of that venture or an officer or employee of that department or venture authorised by that chief executive or that board or that Minister of the Crown or that organisation may extend the time limit set out in subsection (1) in respect of that requirement if—
 
-- (a) the requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or papers or things, and meeting the original time limit would unreasonably interfere with the operations of the department or the Minister of the Crown or the organisation; or
+- (a) the requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or papers or things, and meeting the original time limit would unreasonably interfere with the operations of the department or the venture or the Minister of the Crown or the organisation; or
 - (b) consultations necessary before the requirement can be complied with are such that the requirement cannot reasonably be complied with within the original time limit; or
-- (c) the complexity of the issues raised by the requirement are such that that requirement cannot reasonably be complied with within the original time limit.
+- (c) the complexity of the issues raised by the requirement are such that the requirement cannot reasonably be complied with within the original time limit.
 
 (3) Any extension under subsection (2) shall be for a reasonable period of time having regard to the circumstances.
 
@@ -1031,14 +1104,16 @@ Where a request is made under [section 24(1)](#DLM65637), the department or Mini
 - (b) give the reasons for the extension; and
 - (c) contain such other information as is necessary.
 
-(6) If any department or Minister of the Crown or organisation fails, within the time limit fixed by subsection (1) (or, where that time limit has been extended under subsection (2), within that time limit as so extended) to comply with any requirement to which subsection (1) applies, the Ombudsman may report such failure to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as the Ombudsman thinks fit.
+(6) If any department or venture or Minister of the Crown or organisation fails, within the time limit fixed by subsection (1) (or, where that time limit has been extended under subsection (2), within that time limit as so extended) to comply with any requirement to which subsection (1) applies, the Ombudsman may report such failure to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as the Ombudsman thinks fit.
 
 (7) Notwithstanding anything in this section, an Ombudsman shall not, in any report made under subsection (6), make any comment that is adverse to any person unless the person has first been given an opportunity to be heard.
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 1 April 1987, by [section 17(1)](../1987/8-official-information-amendment-act-1987.md#DLM101344) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 29A(2): amended, on 1 April 1988, pursuant to [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
+- Section 29A(1): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 29A(2): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 29A(6): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1065,7 +1140,7 @@ Where an Ombudsman investigates a complaint made under [section 28](#DLM65654) i
 
 the Ombudsman shall, subject to subsection (3) of this section,—
 
-- (c) report his opinion and his reasons therefor to the appropriate department or Minister of the Crown or organisation; and
+- (c) report his opinion and his reasons therefor to the appropriate department or interdepartmental venture or Minister of the Crown or organisation; and
 - (d) subject to [section 31](#DLM65665), make such recommendations as he thinks fit; and
 - (e) give to the complainant—
   - (i) a copy of his recommendations (if any); and
@@ -1073,7 +1148,7 @@ the Ombudsman shall, subject to subsection (3) of this section,—
 
 (2) The Ombudsman shall also—
 
-- (a) in the case of an investigation relating to a department or organisation named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) or [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975, send a copy of his report and recommendations to the Minister concerned; and
+- (a) in the case of an investigation relating to a public service agency or an organisation named in [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975, send a copy of his report and recommendations to the Minister concerned; and
 - (b) in the case of an organisation named in [Schedule 1](#DLM65921), send a copy of his report and recommendations to such Minister of the Crown as he considers appropriate.
 
 (3) Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this section, make any comment that is adverse to any person unless the person has been given an opportunity to be heard.
@@ -1082,6 +1157,8 @@ the Ombudsman shall, subject to subsection (3) of this section,—
 
 <details><summary>Amendment history</summary>
 
+- Section 30(1)(c): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 30(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 30(4): amended, on 1 April 1987, by [section 16(3)](../1987/8-official-information-amendment-act-1987.md#DLM101343) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -1097,19 +1174,25 @@ Where—
   - (ii) any interest protected by [section 7](#DLM65368); or
 - (b) the Attorney-General certifies that the making available of any information would be likely to prejudice the prevention, investigation, or detection of offences—
 
-an Ombudsman shall not recommend that the information be made available, but may recommend that the making available of the information be given further consideration by the appropriate department or Minister of the Crown or organisation.
+an Ombudsman shall not recommend that the information be made available, but may recommend that the making available of the information be given further consideration by the appropriate department or interdepartmental venture or Minister of the Crown or organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+
+</details>
 
 <a id="DLM65666"></a>
 
-#### 32 Recommendations made to department or Minister of the Crown or organisation
+#### 32 Recommendations made to public service agency or Minister of the Crown or organisation
 
-(1) Where a recommendation is made under [section 30(1)](#DLM65663) to a department or to an organisation named in [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205) or [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296) of Schedule 1 of the Ombudsmen Act 1975,—
+(1) Where a recommendation is made under [section 30(1)](#DLM65663) relating to a public service agency or an organisation named in [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975,—
 
-- (a) a public duty to observe that recommendation shall be imposed on that department or organisation from the commencement of the 21st working day after the day on which that recommendation is made to the department or organisation unless, before that day, the Governor-General, by Order in Council, otherwise directs; and
-- (b) the public duty imposed by paragraph (a) shall be imposed not only on the department or organisation itself but also on—
+- (a) a public duty to observe that recommendation shall be imposed on that public service agency or organisation from the commencement of the 21st working day after the day on which that recommendation is made to the public service agency or organisation unless, before that day, the Governor-General, by Order in Council, otherwise directs; and
+- (b) the public duty imposed by paragraph (a) shall be imposed not only on the public service agency or organisation itself but also on—
   - (i) the members of the organisation; and
-  - (ii) every officer and employee of that department or organisation to whom that recommendation is applicable; and
-  - (iii) every body within that department or organisation to whom that recommendation is applicable; and
+  - (ii) every officer and employee of that public service agency or organisation to whom that recommendation is applicable; and
+  - (iii) every body within that public service agency or organisation to whom that recommendation is applicable; and
   - (iv) every statutory officer to whom that recommendation is applicable.
 
 (2) Where a recommendation is made under [section 30(1)](#DLM65663) to a Minister of the Crown, a public duty to observe that recommendation shall be imposed on that Minister from the commencement of the 21st working day after the day on which that recommendation is made to that Minister unless, before that day, the Governor-General, by Order in Council, otherwise directs.
@@ -1133,6 +1216,12 @@ an Ombudsman shall not recommend that the information be made available, but may
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 1 April 1987, by [section 18](../1987/8-official-information-amendment-act-1987.md#DLM101345) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 32 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1)(b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 32(1)(b)(iii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 32(5)(a): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 - Section 32(5)(b): amended, on 1 March 2017, by [section 24](../2016/50-judicial-review-procedure-act-2016.md#DLM6942157) of the Judicial Review Procedure Act 2016 (2016 No 50).
 
@@ -1236,27 +1325,32 @@ unless a complaint made by that person in respect of that decision has first bee
   - (ii) an organisation named in [Schedule 1](#DLM65921); but
 - (b) not including a decision made under [section 10](#DLM65377) in relation to a request made under [Part 3](#DLM65611) or [Part 4](#DLM65636).
 
-(1A) The provisions of [section 29A](#DLM65659), so far as they are applicable and with the necessary modifications, shall apply in respect of any requirement, made by any Ombudsman in the course of any investigation conducted pursuant to subsection (1), whereby that Ombudsman, pursuant to any power conferred on that Ombudsman by [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975, requires any department or Minister of the Crown or organisation to furnish or produce to that Ombudsman any information or document or paper or thing which relates to that investigation.
+(1A) The provisions of [section 29A](#DLM65659), so far as they are applicable and with the necessary modifications, shall apply in respect of any requirement, made by any Ombudsman in the course of any investigation conducted pursuant to subsection (1), whereby that Ombudsman, pursuant to any power conferred on that Ombudsman by [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975, requires any public service agency or Minister of the Crown or organisation to furnish or produce to that Ombudsman any information or document or paper or thing which relates to that investigation.
 
-(2) Where the Ombudsman, after making his investigation, forms an opinion of the kind described in subsection (1) or subsection (2) or subsection (3) of [section 22](../1975/9-ombudsmen-act-1975.md#DLM431166) of the Ombudsmen Act 1975, he shall, subject to subsection (6) of this section, report his opinion to the appropriate department or Minister of the Crown or organisation, and may make such recommendations as he thinks fit in accordance with section 22(3) of the Ombudsmen Act 1975.
+(2) Where the Ombudsman, after making his investigation, forms an opinion of the kind described in subsection (1) or subsection (2) or subsection (3) of [section 22](../1975/9-ombudsmen-act-1975.md#DLM431166) of the Ombudsmen Act 1975, he shall, subject to subsection (6) of this section, report his opinion to the appropriate department (including in relation to a departmental agency hosted by the department or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation, and may make such recommendations as he thinks fit in accordance with section 22(3) of the Ombudsmen Act 1975.
 
 (3) Where a report is made under subsection (2) to a Minister of the Crown, the Ombudsman shall request the Minister of the Crown to notify the Ombudsman, within a specified time, of the steps (if any) that the Minister proposes to take to give effect to the Ombudsman's recommendations.
 
-(4) If, within a reasonable time after the report is made under [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166) of the Ombudsmen Act 1975 (as applied by subsection (2) of this section), no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any department or Minister of the Crown or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
+(4) If, within a reasonable time after the report is made under [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166) of the Ombudsmen Act 1975 (as applied by subsection (2) of this section), no action is taken which seems to an Ombudsman to be adequate and appropriate, the Ombudsman, in his discretion, after considering the comments (if any) made by or on behalf of any public service agency or Minister of the Crown or organisation affected, may send a copy of the report and recommendations to the Prime Minister, and may thereafter make such report to the House of Representatives on the matter as he thinks fit.
 
-(5) The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the department or Minister of the Crown or organisation affected.
+(5) The Ombudsman shall attach to every report sent or made under subsection (4) a copy of any comments made by or on behalf of the public service agency or Minister of the Crown or organisation affected.
 
 (6) Notwithstanding anything in this section, an Ombudsman shall not, in any report made under this section, make any comment that is adverse to any person unless the person has first been given an opportunity to be heard.
 
-(7) If, in relation to any request for official information made under [Part 3](#DLM65611) or [Part 4](#DLM65636), any department or Minister of the Crown or organisation fails within the time limit fixed by [section 15(1)](#DLM65390) (or, where that time limit has been extended under this Act, within that time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 15(1), that failure shall be deemed, for the purposes of subsection (1), to be a decision made under Part 3 or Part 4.
+(7) If, in relation to any request for official information made under [Part 3](#DLM65611) or [Part 4](#DLM65636), any department or interdepartmental venture or Minister of the Crown or organisation fails within the time limit fixed by [section 15(1)](#DLM65390) (or, where that time limit has been extended under this Act, within that time limit as so extended) to comply with paragraph (a) or paragraph (b) of section 15(1), that failure shall be deemed, for the purposes of subsection (1), to be a decision made under Part 3 or Part 4.
 
 (8) Undue delay in giving any person access to official information in response to a request under [Part 3](#DLM65611) or [Part 4](#DLM65636) for access to that information shall be deemed, for the purposes of subsection (1), to be a decision made under Part 3 or Part 4.
 
 <details><summary>Amendment history</summary>
 
 - Section 35(1A): inserted, on 1 April 1987, by [section 17(2)](../1987/8-official-information-amendment-act-1987.md#DLM101344) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 35(1A): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 35(2): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 35(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 35(4): amended, on 1 April 1987, by [section 19(1)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 35(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 35(7): inserted, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 35(7): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 35(8): inserted, on 1 April 1987, by [section 19(2)](../1987/8-official-information-amendment-act-1987.md#DLM101346) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
@@ -1395,12 +1489,13 @@ Except as expressly provided in this Act, nothing in this Act shall derogate fro
 
 #### 46 Assistance of Ministry of Justice
 
-The Ministry of Justice may, for the purpose of assisting any other department or any organisation to act in accordance with this Act, furnish advice or assistance or both to that other department or that organisation.
+The Ministry of Justice may, for the purpose of assisting any other public service agency or any organisation to act in accordance with this Act, furnish advice or assistance or both to that other public service agency or that organisation.
 
 <details><summary>Amendment history</summary>
 
 - Section 46: replaced, on 1 December 1989, by [section 4](../1989/122-official-information-amendment-act-1989.md#DLM194219) of the Official Information Act 1989 (1989 No 122).
 - Section 46 heading: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
+- Section 46: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 46: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
 </details>
@@ -1430,13 +1525,14 @@ The Governor-General may from time to time, by Order in Council, make regulation
 (1) Where any official information is made available in good faith pursuant to this Act,—
 
 - (a) no proceedings, civil or criminal, shall lie against the Crown or any other person in respect of the making available of that information, or for any consequences that follow from the making available of that information; and
-- (b) no proceedings, civil or criminal, in respect of any publication involved in, or resulting from, the making available of that information shall lie against the author of the information or any other person by reason of that author or other person having supplied the information to a department or Minister of the Crown or organisation.
+- (b) no proceedings, civil or criminal, in respect of any publication involved in, or resulting from, the making available of that information shall lie against the author of the information or any other person by reason of that author or other person having supplied the information to a public service agency or Minister of the Crown or organisation.
 
 (2) The making available of, or the giving of access to, any official information in consequence of a request made under this Act shall not be taken, for the purposes of the law relating to defamation or breach of confidence or infringement of copyright, to constitute an authorisation or approval of the publication of the document or of its contents by the person to whom the information is made available or the access is given.
 
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 1 April 1987, by [section 21](../1987/8-official-information-amendment-act-1987.md#DLM101348) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 48(1)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1516,13 +1612,14 @@ As from the close of 30 June 1988—
 
 <a id="DLM65921"></a>
 
-## Schedule 1 Organisations (additional to those named in Part 1 or Part 2 of Schedule 1 of the Ombudsmen Act 1975) to which this Act applies
+## Schedule 1 Organisations (additional to those named in Schedule 1 of the Ombudsmen Act 1975) to which this Act applies
 
 [s 2(1)](#DLM64790)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 1 April 1987, by [section 23(1)](../1987/8-official-information-amendment-act-1987.md#DLM101350) of the Official Information Amendment Act 1987 (1987 No 8).
+- Schedule 1 heading: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
 </details>
 
@@ -1914,6 +2011,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Public Service Act 2020 (2020 No 40): [sections 111](../2020/40-public-service-act-2020.md#LMS358148), [135](../2020/40-public-service-act-2020.md#LMS176959)
+
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
@@ -2163,8 +2262,6 @@ Finance Act (No 2) 1988 (1988 No 128): [sections 15](https://github.com/joshmcar
 Canterbury Provincial Buildings Vesting Amendment Act 1988 (1988 No 106): section 2(6)
 
 Port Companies Act 1988 (1988 No 91): [section 41(2)](../1988/91-port-companies-act-1988.md#DLM132506)
-
-State Sector Act 1988 (1988 No 20): [section 90(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
 Milk Act 1988 (1988 No 13): section 27(2)
 
