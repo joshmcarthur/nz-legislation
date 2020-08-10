@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 10 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -3813,6 +3813,42 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 
 </details>
 
+<a id="LMS399172"></a>
+
+#### 179B Exemptions from stand down: COVID-19 recovery
+
+(1) This regulation applies to a benefit if the later of the following dates occurs on or after 23 November 2020 and before 25 July 2021:
+
+- (a) the date the applicant became entitled to receive the benefit; and
+- (b) the date the application for the benefit was received.
+
+(2) The benefit commences under subclause (3) only if the application for the benefit was received within 28 days after the date on which the applicant became entitled to receive it and the benefit is—
+
+- (a) sole parent support; or
+- (b) a supported living payment; or
+- (c) jobseeker support granted on the ground of health condition, injury, or disability; or
+- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(1)(e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783167) of the Act (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
+- (e) jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
+- (f) a youth payment; or
+- (g) a young parent payment.
+
+(3) The benefit commences on whichever of the following occurs later:
+
+- (a) the date on which the applicant became entitled to receive it:
+- (b) the day after the date on which the applicant’s employment ceased.
+
+(4) If the benefit does not commence under subclause (3), the benefit commences on whichever of the following occurs last:
+
+- (a) the date on which the applicant became entitled to receive it:
+- (b) the day after the date on which the applicant’s employment ceased:
+- (c) the date on which the application for it was received.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 179B: inserted, on 10 August 2020, by [regulation 4](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379815) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+
+</details>
+
 <a id="LMS96697"></a>
 
 #### 180 Benefit person becomes eligible for while receiving, and granted instead of, other benefit
@@ -4036,7 +4072,12 @@ MSD may, under [section 334](../../../act/public/2018/32-social-security-act-201
 - (b) the beneficiary is in residential disability care or rest home care within the meaning of that section:
 - (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
-- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d).
+- (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d):
+- (f) the beneficiary’s specified benefit expires in the period—
+  - (i) starting on the day that is the earlier of—
+    - (A) the day on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked; and
+    - (B) 24 September 2020; and
+  - (ii) ending on the close of 29 March 2021.
 
 SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
 
@@ -4044,6 +4085,7 @@ SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 189(d): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
 - Regulation 189(e): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
+- Regulation 189(f): inserted, on 10 August 2020, by [regulation 6](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379818) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
 
 </details>
 
@@ -6337,6 +6379,60 @@ In this Part, **Amendment Regulations** means the [Social Security (COVID-19—T
 
 </details>
 
+<a id="LMS399200"></a>
+
+## Part 5 Provisions relating to Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 10 August 2020, by [regulation 8](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379821) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+
+</details>
+
+<a id="LMS399196"></a>
+
+#### 7 Effect of revocation of regulation 179B
+
+The revocation of [regulation 179B](#LMS399172) on 25 July 2021 does not affect the operation of that regulation as in force before that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 10 August 2020, by [regulation 8](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379821) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+
+</details>
+
+<a id="LMS399198"></a>
+
+#### 8 Application of regulation 189(f)
+
+(1) In this clause, **commencement** means the start of the day that is the earlier of—
+
+- (a) the day on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked; and
+- (b) 24 September 2020.
+
+(2) [Regulation 189(f)](#LMS96728) prescribes circumstances in which MSD may, after the commencement, and under [section 334](../../../act/public/2018/32-social-security-act-2018.md#DLM6783816) of the Act, consider an exemption from expiry under [section 332](../../../act/public/2018/32-social-security-act-2018.md#DLM6783814) of the Act for a specified benefit that is—
+
+- (a) a specified benefit granted before the commencement, but the expiry date for which is on or after the commencement; or
+- (b) a specified benefit granted on or after the commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 10 August 2020, by [regulation 8](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379821) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+
+</details>
+
+<a id="LMS399199"></a>
+
+#### 9 Effect of revocation of regulation 189(f)
+
+The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affect the operation of that regulation as in force before that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 10 August 2020, by [regulation 8](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379821) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7654,6 +7750,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
+
+[Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379806) (LI 2020/179)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
