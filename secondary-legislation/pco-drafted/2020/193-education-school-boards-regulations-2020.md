@@ -10,7 +10,7 @@ gazetted: "2020-08-13"
 
 # Education (School Boards) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/193-education-school-boards-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/193/en/2020-08-10B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Patsy Reddy, Governor-General
 
@@ -253,7 +253,7 @@ No business may be transacted at a meeting of the board unless more than half th
 
 #### 16 Casual vacancies
 
-If a casual vacancy occurs, the presiding member, or, or if there is no presiding member, the principal, must fix a place for a meeting of the board to deal with the vacancy on a day that is—
+If a casual vacancy occurs, the presiding member, or, if there is no presiding member, the principal, must fix a place for a meeting of the board to deal with the vacancy on a day that is—
 
 - (a) within 28 days of the vacancy occurring, if it occurs during any period of 6 months commencing on 1 October in a year before an election year; or
 - (b) within 8 weeks of the vacancy occurring, if it occurs at any other time.
