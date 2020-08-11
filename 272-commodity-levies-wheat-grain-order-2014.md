@@ -10,9 +10,9 @@ gazetted: "2014-08-14"
 
 # Commodity Levies (Wheat Grain) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/272/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/272/en/2020-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 11 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Ministry for Primary Industries.
 
-Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General makes the following order, acting—
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Wheat Grain) Order 2014: revoked, on 11 August 2020, pursuant to [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990 (1990 No 127).
+
+</details>
+
+Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), His Excellency the Governor-General makes the following order, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Primary Industries given in accordance with [sections 5](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227327) and [6](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227329) of that Act.
@@ -273,7 +279,7 @@ The records required by [clauses 16](#DLM6234709), [17](#DLM6234711), and [18](#
 (3) However, the organisation may disclose the information—
 
 - (a) for any of the following purposes:
-  - (i) the production of records or accounts under [section 17(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673) of the Act:
+  - (i) the production of records or accounts under [section 17(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227345) of the Act:
   - (ii) the production of a statement under [section 25](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227355) of the Act:
   - (iii) the giving of evidence in legal proceedings taken in relation to this order:
   - (iv) statistical and research purposes that do not involve the disclosure of personal information:
@@ -432,3 +438,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
+
+Commodity Levies Act 1990 (1990 No 127): [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338)
