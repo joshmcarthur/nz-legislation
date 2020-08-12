@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 12 August 2020
 
 **Assent:** 17 December 1986
 
@@ -360,7 +360,12 @@ This Act applies to every tenancy for residential purposes except as specificall
 - (u) if the tenancy has been entered into by a leasing authority under [section 7(1)(e), (f), (g), or (h)](../1969/141-public-bodies-leases-act-1969.md#DLM394879) of the Public Bodies Leases Act 1969:
 - (v) if the Māori Trustee has leased a Māori reserve or township land under [section 26](../1955/38-maori-reserved-land-act-1955.md#DLM290219) of the Maori Reserved Land Act 1955:
 - (w) if the lease provides for a perpetual right of renewal:
-- (x) if the lease is of land on which a dwellinghouse is erected and the lessee is entitled (whether beneficially or as trustee), on or before the termination of the tenancy, to remove the dwellinghouse or to receive compensation in respect of it.
+- (x) if the lease is of land on which a dwellinghouse is erected and the lessee is entitled (whether beneficially or as trustee), on or before the termination of the tenancy, to remove the dwellinghouse or to receive compensation in respect of it:
+- (y) if the premises are used to provide emergency or transitional accommodation and—
+  - (i) the provision of the accommodation is funded wholly or partly by—
+    - (A) emergency housing assistance paid to or for the credit of a person under the Special Needs Grants Programme; or
+    - (B) any other payment made by a government department for the provision of emergency or transitional accommodation to people in need of housing; or
+  - (ii) the provider of the accommodation is a person, or class of person, prescribed by regulations for the purposes of this paragraph.
 
 (2) In subsection (1)(s)(i), **social housing** means housing for—
 
@@ -373,6 +378,8 @@ This Act applies to every tenancy for residential purposes except as specificall
 - (a) is located in a camping-ground subject to regulations under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); and
 - (b) is designed to be relocatable; and
 - (c) comprises a group of rooms occupied or intended to be occupied either permanently or temporarily as the living quarters of a single housekeeping unit (whether consisting of 1 or more persons), which is completely self-contained in respect of domestic equipment and facilities.
+
+(4) In subsection (1)(y), **Special Needs Grants Programme** means the Special Needs Grants Programme approved and established under [section 124(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (and continued under [clause 21](../2018/32-social-security-act-2018.md#DLM6784321) of Schedule 1 of the Social Security Act 2018).
 
 Residential Tenancies Act 1978–1981 s 7 (SA)
 
@@ -398,8 +405,10 @@ Residential Tenancies Act 1978–1981 s 7 (SA)
 - Section 5(1)(v): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(w): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 5(1)(x): inserted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
+- Section 5(1)(y): inserted, on 12 August 2020, by [section 5(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294936) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 5(2): inserted, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 5(3): inserted, on 1 October 2010, by [section 6(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991244) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 5(4): inserted, on 12 August 2020, by [section 5(4)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294936) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -1259,11 +1268,9 @@ the landlord may, notwithstanding subsection (1), deduct from the amount so paid
 - (a) the landlord shall give the tenant notice in writing of the increase; and
 - (b) that notice shall specify the amount of the increased rent and the day upon which the increased rent shall become payable; and
 - (c) the day upon which the increased rent shall become payable shall be not less than 60 days (or, in the case of a boarding house tenancy, not less than 28 days) after the date on which that notice is given; and
-- (d) the rent shall not be increased within 180 days after the date on which the last increase took effect; and
-- (e) in the case of a tenancy which is not subject to annual rent adjustment, the rent shall not be increased within 180 days after the date of the commencement of the tenancy; and
-- (f) in the case of a tenancy which is subject to annual rent adjustment, no rent increase shall take effect—
-  - (i) less than 60 days (or, in the case of a boarding house tenancy, 28 days) after the notice required by paragraph (a) is given; and
-  - (ii) other than on the specified date in any year or with effect on the next day on which any rent is to be paid within 28 days after the specified date in any year; and
+- (d) the rent must not be increased within 12 months after the date of the commencement of the tenancy; and
+- (e) the rent must not be increased within 12 months after the date on which the last increase took effect; and
+- (f) *\[Repealed\]*
 - (g) a landlord under a fixed-term tenancy—
   - (i) may not increase the rent during the term of the tenancy unless permitted by the provisions of the tenancy agreement to do so; and
   - (ii) may do so only in accordance with this section and any such provisions of the tenancy agreement; and
@@ -1271,12 +1278,7 @@ the landlord may, notwithstanding subsection (1), deduct from the amount so paid
 
 (1A) The provisions referred to in subsection (1)(g) may take the form of the provisions set out in [Schedule 1](#DLM96428).
 
-(2) For the purposes of subsection (1), a tenancy is subject to annual rent adjustment where—
-
-- (a) it is the landlord's practice (the proof of which shall lie on the landlord)—
-  - (i) to review the rent annually; and
-  - (ii) to adjust the rent on a specified day in each year; and
-- (b) provision to that effect is included in the tenancy agreement or the tenant is otherwise informed of the practice in writing before the commencement of the tenancy.
+(2) *\[Repealed\]*
 
 (3) A notice of an increase in rent lawfully given under this section shall, unless it is withdrawn by the landlord, have the effect of varying the tenancy agreement in accordance with the terms of the notice.
 
@@ -1299,9 +1301,12 @@ the day fixed in the notice for the increased rent to become payable is in contr
 
 - Section 24: replaced, on 1 May 1996, by [section 12](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373659) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 24(1)(c): amended, on 1 October 2010, by [section 19(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 24(1)(f)(i): amended, on 1 October 2010, by [section 19(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 24(1)(d): replaced, on 12 August 2020, by [section 19(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 24(1)(e): replaced, on 12 August 2020, by [section 19(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 24(1)(f): repealed, on 12 August 2020, by [section 19(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 24(1)(g): replaced, on 1 October 2010, by [section 19(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 24(1A): inserted, on 1 October 2010, by [section 19(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991280) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 24(2): repealed, on 12 August 2020, by [section 19(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -6259,6 +6264,60 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 </details>
 
+<a id="LMS408379"></a>
+
+#### 138E Regulations relating to termination of tenancy for physical assault by tenant
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing all or any of the following matters:
+
+- (a) information to be included in a notice under section 55AA(3)(a):
+- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of section 55AA(6):
+- (c) types of qualifying evidence for the purposes of section 55AA(6).
+
+(2) The Minister must consult the Minister of Justice before recommending the making of regulations under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 138E: inserted, on 12 August 2020, by [section 74](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385783) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408420"></a>
+
+#### 138F Regulations relating to withdrawal from tenancy following family violence
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations prescribing all or any of the following matters:
+
+- (a) information to be included in a notice under section 56B(1)(b):
+- (b) persons, or classes of persons, whose declarations are qualifying evidence for the purposes of section 56B(8):
+- (c) types of qualifying evidence under section 56B(8):
+- (d) PACHMA tenancies, or classes of PACHMA tenancies, in relation to which rent is not to be reduced under section 56B(3)(d) and (5):
+- (e) other tenancies, or other classes of tenancies, in relation to which rent is not to be reduced under section 56B(3)(d) and (5):
+- (f) landlords, or classes of landlords, in relation to whose tenancies rent is not to be reduced under section 56B(3)(d) and (5):
+- (g) types of permitted disclosure, or circumstances in which disclosure is permitted, under section 56E.
+
+(2) The Minister must consult the Minister of Justice before recommending the making of regulations under this section.
+
+(3) The Minister must not recommend the making of regulations under subsection (1)(e) unless satisfied that, following any withdrawal under section 56B from tenancies, or classes of tenancies, prescribed by those regulations,—
+
+- (a) the landlords of those tenancies will reduce the rent for which any remaining tenants under that section are liable; and
+- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under section 56B(3)(d) and (5).
+
+(4) The Minister must not recommend the making of regulations under subsection (1)(f) unless satisfied that, following any withdrawal under section 56B from tenancies of the landlords, or classes of landlords, prescribed by those regulations,—
+
+- (a) those landlords, or classes of landlords, will reduce the rent for which any remaining tenants under that section are liable; and
+- (b) the reduction will be the same or substantially the same as, or greater than, the reduction that would otherwise have applied under section 56B(3)(d) and (5).
+
+(5) Regulations under this section may make different provision for different classes of persons, premises, or tenancies.
+
+(6) In this section, **PACHMA tenancy** has the meaning given to it by section 56B(8).
+
+<details><summary>Amendment history</summary>
+
+- Section 138F: inserted, on 12 August 2020, by [section 74](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385783) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
 <a id="DLM96417"></a>
 
 #### 139 Regulations relating to accommodation brokers
@@ -6279,6 +6338,25 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 </details>
 
+<a id="LMS408387"></a>
+
+#### 139A Regulations relating to infringement offences
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations—
+
+- (a) specifying offences in this Act that are infringement offences, and prescribing infringement fees not exceeding $500 for those offences:
+- (b) specifying offences in regulations made under this Act that are infringement offences, and prescribing infringement fees not exceeding $500 for those offences.
+
+(2) Before making a recommendation for the purposes of subsection (1), the Minister must consult the Minister of Justice in relation to the proposed regulations.
+
+(3) Regulations under this section that prescribe infringement fees may prescribe different infringement fees to apply in respect of different classes of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 12 August 2020, by [section 75](../2020/59-residential-tenancies-amendment-act-2020.md#LMS353366) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
 <a id="DLM96419"></a>
 
 #### 140 Regulations relating to other matters
@@ -6290,7 +6368,8 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (c) requiring the provision of specified information by the landlord to the tenant at the commencement of a tenancy agreement:
 - (d) providing for the payment of bonds by instalments; and providing for a landlord to be indemnified or protected in some other way from any loss arising out of the failure by the tenant to pay all the required instalments:
 - (da) prescribing the method by which payments are to be made to the chief executive:
-- (e) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000 and, where the offence is a continuing one, a further amount not exceeding $100 for every day or part of day during which the offence has continued:
+- (e) prescribing offences in respect of the contravention of or non-compliance with any regulations made under this Act, and the amounts of fines that may be imposed in respect of any such offences, which fines shall be an amount not exceeding $1,000:
+- (eaa) prescribing persons or classes of persons for the purposes of [section 5(1)(y)(ii)](#DLM95000):
 - (ea) prescribing specified databases for the purposes of [section 112C(2)](#DLM3285747):
 - (f) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
@@ -6306,6 +6385,8 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 140(1)(da): inserted, on 1 May 1996, by [section 49(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373699) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 140(1)(e): amended, on 12 August 2020, by [section 76(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300042) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 140(1)(eaa): inserted, on 12 August 2020, by [section 76(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300042) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 140(1)(ea): inserted, on 1 October 2010, by [section 86](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991456) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 140(2): inserted, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 140(3): inserted, on 18 August 1992, by [section 17](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270388) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
@@ -6707,6 +6788,212 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 
 </details>
 
+<a id="LMS408394"></a>
+
+## Part 5 Provisions relating to Residential Tenancies Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 5: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408401"></a>
+
+#### 23 Interpretation
+
+In this Part,—
+
+**2020 Act** means the [Residential Tenancies Amendment Act 2020](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294927)
+
+**amendment** means an amendment to this Act made by a provision of the 2020 Act
+
+**commencement date**, in relation to an amendment, means the date on which the provision of the 2020 Act that makes the amendment comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 23: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408421"></a>
+
+#### 24 Existing tenancies, etc
+
+(1) An amendment applies to a tenancy whether the tenancy commences before, on, or after the commencement date.
+
+(2) This clause is subject to [clauses 25 to 37](#LMS408422).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 24: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408422"></a>
+
+#### 25 New unlawful acts and pecuniary penalties
+
+An amendment that creates a new unlawful act or confers a power to impose pecuniary penalties does not apply to acts or omissions before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 25: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408423"></a>
+
+#### 26 Proceedings that have commenced
+
+An amendment does not apply to proceedings commenced before the Tribunal before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 26: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408424"></a>
+
+#### 27 Notices to terminate, renew, or extend tenancies
+
+(1) An amendment made by any of [sections 4(3)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS295618), [32 to 34](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294938), and [36](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294948) of the 2020 Act does not apply to the termination of a tenancy by notice if the notice is given before the commencement date.
+
+(2) The amendments made by [section 42](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298613) of the 2020 Act do not apply to the exercise of a right to renew or extend a tenancy unless the date on which the tenancy would otherwise expire is 28 or more days after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 27: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408425"></a>
+
+#### 28 Notice to increase rent
+
+(1) An amendment made by [section 19](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298909) or [78](../2020/59-residential-tenancies-amendment-act-2020.md#LMS306829) of the 2020 Act does not apply to an increase of rent by notice given under [section 24](#DLM95057) of this Act if the notice is given before the commencement date for those amendments and relates to an increase with effect on or after 26 September 2020.
+
+(2) *See* [clauses 2](#LMS328952) and [11 to 13](#LMS328965) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 28: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408426"></a>
+
+#### 29 Assignment by tenant
+
+Section 43A of this Act (as inserted by [section 24](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298981) of the 2020 Act) does not apply to a tenancy granted before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 29: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408427"></a>
+
+#### 30 Documents to be retained and produced by landlord
+
+(1) The amendment made by [section 27](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298917) of the 2020 Act applies to any information retained by the landlord on or after the commencement date, whether the information came into the landlord’s possession or control before, on, or after that date.
+
+(2) Any new requirement imposed on a landlord by an amendment made by [section 65](../2020/59-residential-tenancies-amendment-act-2020.md#LMS300037) of the 2020 Act applies to any documents (or copies of them) in the landlord’s possession or control on or after the commencement date, whether the documents (or copies) were created before, on, or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 30: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408428"></a>
+
+#### 31 Termination for physical assault by tenant
+
+The amendment made by [section 37](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385746) of the 2020 Act does not apply in relation to a physical assault that occurred before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 31: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408429"></a>
+
+#### 32 Rent arrears and anti-social behaviour
+
+(1) The amendment made by [section 36](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294948) of the 2020 Act does not apply to rent arrears incurred before the commencement date.
+
+(2) Section 55A of this Act (as inserted by [section 38](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294951) of the 2020 Act) does not apply to anti-social behaviour engaged in before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 32: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408430"></a>
+
+#### 33 Withdrawal following family violence
+
+The amendment made by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the 2020 Act applies whether the family violence occurred before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 33: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408431"></a>
+
+#### 34 Continuation of existing fixed-term tenancies as periodic
+
+The amendment made by [section 41](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294952) of the 2020 Act does not apply to tenancies granted before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 34: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408432"></a>
+
+#### 35 Abandonment of premises
+
+The amendment made by [section 43](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298614) of the 2020 Act does not apply to the abandonment of premises if the date determined by the Tribunal under [section 61(2)](#DLM95530) of this Act in relation to the abandonment is before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 35: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408433"></a>
+
+#### 36 Enforceable undertakings
+
+Sections 126N to 126R of this Act (as inserted by [section 70](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298973) of the 2020 Act) relate to any enforceable undertaking given on or after the commencement date, whether the contravention or alleged contravention to which the undertaking relates occurred or is alleged to have occurred on, before, or after that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 36: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
+<a id="LMS408434"></a>
+
+#### 37 Only 1 penalty type for same conduct
+
+The amendment made by [section 73](../2020/59-residential-tenancies-amendment-act-2020.md#LMS302701) of the 2020 Act applies to conduct whether the conduct is engaged in before, on, or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 37: inserted, on 12 August 2020, by [section 77](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294954) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
+
 <a id="DLM96428"></a>
 
 ## Schedule 1 Clauses for rent increases in fixed-term tenancy agreements
@@ -6725,7 +7012,7 @@ An amendment does not apply to proceedings commenced before the Tribunal before 
 
 ###### Provision A
 
-The landlord may review the rent from time to time and may increase the rent in accordance with [section 24](#DLM95057) of the Residential Tenancies Act 1986. No increase will take effect within 180 days after the date of the commencement of the tenancy or within 180 days after the date on which the last increase took effect.
+The landlord may review the rent from time to time and may increase the rent in accordance with [section 24](#DLM95057) of the Residential Tenancies Act 1986. No increase will take effect within 12 months after the date of the commencement of the tenancy or within 12 months after the date on which the last increase took effect.
 
 <a id="DLM3940801"></a>
 
@@ -6737,7 +7024,13 @@ The rent will be reviewed from time to time and may be increased once in each ye
 
 ###### Provision C
 
-The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at least 180 days after the commencement of the tenancy, and will then increase by the same amount on \[*date*/*dates*\], being \[*a date that is*\] \[*dates that in each case are*\] at least 180 days after the previous rent increase.
+The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at least 12 months after the commencement of the tenancy, and will then increase by the same amount on \[*date*/*dates*\], being \[*a date that is*\] \[*dates that in each case are*\] at least 12 months after the previous rent increase.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 12 August 2020, by [section 78](../2020/59-residential-tenancies-amendment-act-2020.md#LMS306829) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
 
 <a id="DLM3285790"></a>
 
@@ -7212,11 +7505,13 @@ This schedule applies—
 
 #### 14 Application of clause 15
 
-[Clause 15](#LMS328970) applies for a period of 6 months starting on the commencement date.
+(1) [Clause 15(1) and (2)](#LMS328970) applies for a period of 12 months starting on the commencement date (the **12-month period**).
+
+(2) [Clause 15(3) to (6)](#LMS328970) applies for the part (if any) of the 12-month period during which section 56B (as inserted by [section 39](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385764) of the Residential Tenancies Amendment Act 2020) is in force.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5 clause 14: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 14: replaced, on 12 August 2020, by [section 81(1)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -7228,9 +7523,25 @@ This schedule applies—
 
 (2) If the Tribunal decides to hold a hearing, it may hold the hearing in any manner that the Tribunal thinks fit (including by telephone or video conference).
 
+(3) In relation to any proceedings that relate to withdrawal from a tenancy under section 56B, subclauses (1) and (2) are subject to subclauses (4) to (6).
+
+(4) If the Tribunal decides to hold a hearing, it must order that the whole of the hearing be held in private.
+
+(5) The Tribunal must, on the application of any party to the proceedings, permit the party’s evidence to be given remotely if the necessary facilities are available.
+
+(6) If evidence is to be given remotely under subclause (5), the Tenancy Adjudicator conducting the hearing or a Registrar of the Tribunal may determine which 1 or more of the following are to be used:
+
+- (a) telephone:
+- (b) audiovisual link:
+- (c) any other remote access facility that the Tenancy Adjudicator or Registrar considers appropriate.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 5 clause 15: inserted, on 26 March 2020, by [section 15](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327063) of the COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9).
+- Schedule 5 clause 15(3): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 5 clause 15(4): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 5 clause 15(5): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Schedule 5 clause 15(6): inserted, on 12 August 2020, by [section 81(2)](../2020/59-residential-tenancies-amendment-act-2020.md#LMS385791) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -7445,6 +7756,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Tenancies Amendment Act 2020](../2020/59-residential-tenancies-amendment-act-2020.md#LMS294927) (2020 No 59)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
