@@ -10,9 +10,9 @@ gazetted: "1989-10-12"
 
 # Oranga Tamariki Rules 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1989/295/en/2020-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 13 August 2020
 
 **Former title:** Children, Young Persons, and Their Families Rules 1989
 
@@ -168,13 +168,14 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 
 (1) The Registrar of every District Court shall keep the following records:
 
-- (a) Children, Young Persons, and Their Families Records in such form as the chief executive of the Ministry of Justice directs from time to time, in which shall be entered a record of each application made under the Act, and of the decision on the application; and
+- (a) Oranga Tamariki records in such form as the chief executive of the Ministry of Justice directs from time to time, in which shall be entered a record of each application made under the Act, and of the decision on the application; and
 - (b) such other records as the chief executive of the Ministry of Justice directs from time to time.
 
 (2) A minute of the decision on each application shall be signed and dated by the Judge or Registrar making the order.
 
 <details><summary>Amendment history</summary>
 
+- Rule 8(1)(a): amended, on 13 August 2020, by [rule 4](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361620) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 - Rule 8(1)(a): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Rule 8(1)(b): amended, on 1 October 2003, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 
@@ -241,12 +242,18 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 
 (1) Every application, notice, order, summons, warrant, affidavit, or memorandum, and every other document filed by any party (other than a certificate, a report, or any document tendered in evidence), shall bear a proper heading.
 
-(2) The heading, which may be in [form CYPF 1](#DLM132824), shall show—
+(2) The heading, which may be in [form OT 1](#DLM132824), shall show—
 
 - (a) the distinguishing number of the application or other matter; and
 - (b) the full name of the child or young person to whom the application or other matter relates; and
 - (c) the date of birth of that child or young person; and
 - (d) the court in which the matter is proceeding.
+
+<details><summary>Amendment history</summary>
+
+- Rule 12(2): amended, on 13 August 2020, by [rule 5](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361621) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+
+</details>
 
 <a id="DLM132406"></a>
 
@@ -305,7 +312,7 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 
 #### 16 Information sheet
 
-(1) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act must be accompanied by a duly completed information sheet in [form CYPF 5](#DLM132832).
+(1) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act must be accompanied by a duly completed information sheet in [form OT 2](#DLM132832).
 
 (2) *\[Revoked\]*
 
@@ -316,6 +323,7 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 <details><summary>Amendment history</summary>
 
 - Rule 16(1): substituted, on 21 October 2002, by [rule 8(1)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142912) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Rule 16(1): amended, on 13 August 2020, by [rule 6](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361622) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 - Rule 16(2): revoked, on 21 October 2002, by [rule 8(2)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142912) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 
 </details>
@@ -369,7 +377,7 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 
 (1) Subject to subclauses (2) to (4), in any proceedings under the Act, a party may, within 7 days after service on that party of the application and notice, file in the court and serve on the applicant or the applicant's solicitor, and on the barrister or solicitor representing the child or young person to whom the application relates, a notice of intention to appear.
 
-(2) Every notice of intention to appear shall be in [form CYPF 7](#DLM132838).
+(2) Every notice of intention to appear shall be in [form OT 3](#DLM132838).
 
 (3) Where a party resides outside New Zealand, or where there is substituted service, the time after service within which that party may file a notice of intention to appear to the application shall, on application by the applicant, be fixed by the court or a Judge or by a Registrar.
 
@@ -379,6 +387,7 @@ Where any party to any proceedings is not legally represented, the Registrar sha
 
 <details><summary>Amendment history</summary>
 
+- Rule 20(2): amended, on 13 August 2020, by [rule 7](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361623) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 - Rule 20(4): revoked, on 3 August 2009, by [rule 4](../2009/188-children-young-persons-and-their-families-amendment-rules-2009.md#DLM2169011) of the Children, Young Persons, and Their Families Amendment Rules 2009 (SR 2009/188).
 - Rule 20(5): revoked, on 3 August 2009, by [rule 4](../2009/188-children-young-persons-and-their-families-amendment-rules-2009.md#DLM2169011) of the Children, Young Persons, and Their Families Amendment Rules 2009 (SR 2009/188).
 
@@ -497,7 +506,7 @@ Any application in the course of proceedings shall be filed in the court in whic
 
 (2) Subject to subclause (1),—
 
-- (a) the application shall be set down for hearing on the filing of an application for a fixture in [form CYPF 8](#DLM132841) and not otherwise; and
+- (a) the application shall be set down for hearing on the filing of an application for a fixture in [form OT 4](#DLM132841) and not otherwise; and
 - (b) the application for a fixture shall be signed by or on behalf of—
   - (i) the applicant; and
   - (ii) the barrister or solicitor representing the child or young person in respect of whom the application is made; and
@@ -518,6 +527,7 @@ Any application in the course of proceedings shall be filed in the court in whic
 
 - Rule 27(1)(a): revoked, on 21 October 2002, by [rule 11(a)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142915) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 - Rule 27(2): amended, on 21 October 2002, by [rule 11(b)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142915) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Rule 27(2)(a): amended, on 13 August 2020, by [rule 8](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361624) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -542,7 +552,7 @@ In any proceedings under the Act, the Judge may do all or any of the following t
 - (a) the making of any order, or the imposing of any condition, under [Part 4](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152191) of the Act requires the consent of any person or organisation; or
 - (b) *\[Revoked\]*
 
-the filing in the office of the court of a duly completed statement of consent in [form CYPF 9](#DLM132844) shall be sufficient evidence that the person by whom or the organisation by which that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
+the filing in the office of the court of a duly completed statement of consent in [form OT 5](#DLM132844) shall be sufficient evidence that the person by whom or the organisation by which that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
 
 (2) Where—
 
@@ -554,13 +564,15 @@ the filing in the office of the court of a duly completed statement of consent i
 
 the Registrar shall give notice to that person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
 
-(3) Every notice under subclause (2) shall be in [form CYPF 10](#DLM132846).
+(3) Every notice under subclause (2) shall be in [form OT 6](#DLM132846).
 
 <details><summary>Amendment history</summary>
 
+- Rule 29(1): amended, on 13 August 2020, by [rule 9(1)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361625) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 - Rule 29(1)(a): amended, on 21 October 2002, by [rule 12(1)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142916) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 - Rule 29(1)(b): revoked, on 21 October 2002, by [rule 12(2)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142916) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
 - Rule 29(2)(a): amended, on 21 October 2002, by [rule 12(3)](../2002/253-children-young-persons-and-their-families-amendment-rules-2002.md#DLM142916) of the Children, Young Persons, and Their Families Amendment Rules 2002 (SR 2002/253).
+- Rule 29(3): amended, on 13 August 2020, by [rule 9(2)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361625) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -903,10 +915,10 @@ If an address for service given by a party under these rules is the office of a 
 
 (2) However, only in the circumstances stated in subclause (3) may a Registrar direct that an application be made under subclause (1) in respect of an application—
 
-- (a) for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act; or
+- (a) for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act; or
 - (b) for a variation or discharge under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act.
 
-(3) The circumstances are that it appears from the application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) or the application for a variation or discharge under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, and any documents filed with it, or from any other documents held by the court, that a person who is not a party to the proceedings has an interest in the proceedings and should be served.
+(3) The circumstances are that it appears from the application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) or the application for a variation or discharge under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, and any documents filed with it, or from any other documents held by the court, that a person who is not a party to the proceedings has an interest in the proceedings and should be served.
 
 (4) An application under subclause (1) must state the reasons why the person specified in the application should be served.
 
@@ -920,6 +932,8 @@ If an address for service given by a party under these rules is the office of a 
 <details><summary>Amendment history</summary>
 
 - Rule 46: replaced, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Rule 46(2)(a): amended, on 13 August 2020, by [rule 10(1)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361626) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Rule 46(3): amended, on 13 August 2020, by [rule 10(2)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361626) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -955,11 +969,12 @@ If an address for service given by a party under these rules is the office of a 
 - (a) must be treated as having the same effect as personal service; and
 - (b) is sufficient to comply with the service as required by these rules.
 
-(5) If the court makes an order for substituted service requiring that a document be brought to the notice of the person to be served by an advertisement, the advertisement must be in [form CYPF 11](#DLM132848).
+(5) If the court makes an order for substituted service requiring that a document be brought to the notice of the person to be served by an advertisement, the advertisement must be in [form OT 7](#DLM132848).
 
 <details><summary>Amendment history</summary>
 
 - Rule 46A: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Rule 46A(5): amended, on 13 August 2020, by [rule 11](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361627) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -978,7 +993,7 @@ If an address for service given by a party under these rules is the office of a 
 (1) Proof that a document has been served personally on a person may be given by—
 
 - (a) oral evidence given on oath before the court; or
-- (b) an affidavit of service in [form CYPF 12](#DLM132850).
+- (b) an affidavit of service in [form OT 8](#DLM132850).
 
 (2) If the person on whom the document was served is personally known to the person who makes the affidavit of service, that affidavit must set out the circumstances that enable the deponent to state the deponent’s personal knowledge of the person served.
 
@@ -1000,6 +1015,7 @@ If an address for service given by a party under these rules is the office of a 
 <details><summary>Amendment history</summary>
 
 - Rule 46B: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Rule 46B(1)(b): amended, on 13 August 2020, by [rule 12](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361628) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -1007,7 +1023,7 @@ If an address for service given by a party under these rules is the office of a 
 
 #### 46C Proof of substituted service
 
-(1) Proof that a document has been served (by substituted service) by publishing an advertisement in 1 or more newspapers must be given by an affidavit of advertising in [form CYPF 13](#DLM132852).
+(1) Proof that a document has been served (by substituted service) by publishing an advertisement in 1 or more newspapers must be given by an affidavit of advertising in [form OT 9](#DLM132852).
 
 (2) The service of a document by substituted service in any other way may be proved—
 
@@ -1018,6 +1034,7 @@ If an address for service given by a party under these rules is the office of a 
 <details><summary>Amendment history</summary>
 
 - Rule 46C: inserted, on 1 September 2017, by [rule 4](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379207) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Rule 46C(1): amended, on 13 August 2020, by [rule 13](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361629) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
 
 </details>
 
@@ -1459,14 +1476,22 @@ The court may, for the purpose of doing justice between the parties and any othe
 
 #### 69 Applications
 
-(1) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339), [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341), [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352), [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) (other than an application to the High Court), or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Act shall be in [form CYPF 22](#DLM132870).
+(1) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339), [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341), [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352), [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) (other than an application to the High Court), or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Act shall be in [form OT 10](#DLM132870).
 
-(2) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act shall be accompanied by a duly completed information sheet in [form CYPF 5](#DLM132832).
+(2) Every application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act shall be accompanied by a duly completed information sheet in [form OT 2](#DLM132832).
 
 (3) Notice of an application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359) of the Act—
 
-- (a) shall be in [form CYPF 23](#DLM132873); and
+- (a) shall be in [form OT 11](#DLM132873); and
 - (b) shall be accompanied by a copy of the application, which copy shall have endorsed on it the time and place of hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 69(1): amended, on 13 August 2020, by [rule 14(1)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361630) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Rule 69(2): amended, on 13 August 2020, by [rule 14(2)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361630) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Rule 69(3)(a): amended, on 13 August 2020, by [rule 14(3)](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361630) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+
+</details>
 
 <a id="DLM132817"></a>
 
@@ -1548,19 +1573,26 @@ Any notice that is to be given under [section 378](../../../act/public/1989/24-c
 
 <a id="DLM132824"></a>
 
-### CYPF 1 General heading
+### OT 1 General heading
 
 [r 12(2)](#DLM132405)
 
 ###### *\[Where not otherwise provided in these rules\]*
 
-CYPF No:
+FAM No:
 
 In the District Court at \[*place*\]
 
 ###### Child (*or* young person) the application is about
 
 \[*Full name of child or young person the application is about*\], born on \[*date of birth of child or young person*\].
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form OT 1 heading (formerly titled form CYPF 1): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 1 (formerly titled form CYPF 1): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+
+</details>
 
 <a id="DLM132826"></a>
 
@@ -1600,11 +1632,11 @@ In the District Court at \[*place*\]
 
 <a id="DLM132832"></a>
 
-### CYPF 5 Information sheet to accompany applications under Oranga Tamariki Act 1989
+### OT 2 Information sheet to accompany applications under Oranga Tamariki Act 1989
 
 [r 16](#DLM132412)
 
-CYPF No:
+FAM No:
 
 In the District Court at \[*place*\]
 
@@ -1720,9 +1752,11 @@ Date stamp:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 5 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 1 form CYPF 5: amended, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
-- Schedule 1 form CYPF 5: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Schedule 1 form OT 2 heading (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 2 heading (formerly titled form CYPF 5): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 2 (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 2 (formerly titled form CYPF 5): amended, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
+- Schedule 1 form OT 2 (formerly titled form CYPF 5): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
@@ -1740,13 +1774,13 @@ Date stamp:
 
 <a id="DLM132838"></a>
 
-### CYPF 7 Notice of intention to appear
+### OT 3 Notice of intention to appear
 
 [r 20(2)](#DLM132420)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], give notice that I intend to appear at the hearing of the application of \[*name of applicant*\].
 
@@ -1798,19 +1832,21 @@ A copy of this notice must be served on—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 7: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 3 heading (formerly titled form CYPF 7): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 3 (formerly titled form CYPF 7): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 3 (formerly titled form CYPF 7): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132841"></a>
 
-### CYPF 8 Application for fixture
+### OT 4 Application for fixture
 
 [r 27(2)(a)](#DLM132431)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 We (*or* I) apply for a fixture for the hearing of the application.
 
@@ -1886,19 +1922,21 @@ If this application is not signed by all of those persons, a fixture can be made
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 4 heading (formerly titled form CYPF 8): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 4 (formerly titled form CYPF 8): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 4 (formerly titled form CYPF 8): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132844"></a>
 
-### CYPF 9 Statement of consent
+### OT 5 Statement of consent
 
 [r 29(1)](#DLM132435)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\] consent to the making of the following order (*or* the imposing of the following condition) under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
 
@@ -1922,19 +1960,21 @@ Occupation:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 9: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 5 heading (formerly titled form CYPF 9): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 5 (formerly titled form CYPF 9): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 5 (formerly titled form CYPF 9): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132846"></a>
 
-### CYPF 10 Notice of proposal to make order
+### OT 6 Notice of proposal to make order
 
 [r 29(3)](#DLM132435)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 **To**
 
@@ -1946,7 +1986,7 @@ The court proposes to make the following order under the [Oranga Tamariki Act 19
 
 \*The order may not be made unless you have been given the opportunity to appear and be heard.
 
-The court will consider making the order at the time and place stated below. You may make representations to the court about the order then. If you wish to consent to the making of the order, you may file in the court a statement of consent in [form CYPF 9](#DLM132844).
+The court will consider making the order at the time and place stated below. You may make representations to the court about the order then. If you wish to consent to the making of the order, you may file in the court a statement of consent in [form OT 5](#DLM132844).
 
 |  |
 | --- |
@@ -1972,13 +2012,15 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 6 heading (formerly titled form CYPF 10): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 6 (formerly titled form CYPF 10): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 6 (formerly titled form CYPF 10): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132848"></a>
 
-### CYPF 11 Notice by advertisement
+### OT 7 Notice by advertisement
 
 [r 46A(5)](#DLM7438647)
 
@@ -2002,20 +2044,21 @@ Any person knowing the whereabouts of the above-named \[*name*\] is asked to bri
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 11 heading: amended, on 1 September 2017, by [rule 5](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379237) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
-- Schedule 1 form CYPF 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 7 heading (formerly titled form CYPF 11): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 7 heading (formerly titled form CYPF 11): amended, on 1 September 2017, by [rule 5](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379237) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Schedule 1 form OT 7 (formerly titled form CYPF 11): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132850"></a>
 
-### CYPF 12 Affidavit of service
+### OT 8 Affidavit of service
 
 [r 43(1)(b)](#DLM132459)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], swear:
 
@@ -2039,19 +2082,21 @@ Solicitor of the High Court
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 12: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 8 heading (formerly titled form CYPF 12): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 8 (formerly titled form CYPF 12): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 8 (formerly titled form CYPF 12): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132852"></a>
 
-### CYPF 13 Affidavit of advertising
+### OT 9 Affidavit of advertising
 
 [r 46C(1)](#DLM7438650)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], swear as follows:
 
@@ -2070,8 +2115,10 @@ Solicitor of the High Court
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 13 heading: amended, on 1 September 2017, by [rule 6](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379238) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
-- Schedule 1 form CYPF 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 9 heading (formerly titled form CYPF 13): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 9 heading (formerly titled form CYPF 13): amended, on 1 September 2017, by [rule 6](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379238) of the Children, Young Persons, and Their Families Amendment Rules 2017 (LI 2017/184).
+- Schedule 1 form OT 9 (formerly titled form CYPF 13): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 9 (formerly titled form CYPF 13): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2173,13 +2220,13 @@ Solicitor of the High Court
 
 <a id="DLM132870"></a>
 
-### CYPF 22 Application relating to secure care
+### OT 10 Application relating to secure care
 
 [r 69(1)](#DLM132816)
 
 [Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Oranga Tamariki Act 1989
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 I, \[*full name*\], apply—
 
@@ -2234,25 +2281,27 @@ The office of the Family Court is open from \[*time*\] to \[*time*\] on Mondays 
 
 ###### Information sheet
 
-If this is an application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act, a duly completed information sheet (in [form CYPF 5](#DLM132832)) must accompany this application.
+If this is an application under [section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) of the Act, a duly completed information sheet (in [form OT 2](#DLM132832)) must accompany this application.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 22: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 1 form CYPF 22: amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Schedule 1 form CYPF 22: amended, on 1 October 1999, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Schedule 1 form OT 10 heading (formerly titled form CYPF 22): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 10 (formerly titled form CYPF 22): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 10 (formerly titled form CYPF 22): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 10 (formerly titled form CYPF 22): amended, on 1 October 1999, pursuant to [section 11(3)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Schedule 1 form OT 10 (formerly titled form CYPF 22): amended, on 1 October 1999, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
 <a id="DLM132873"></a>
 
-### CYPF 23 Notice of application relating to detention in secure care
+### OT 11 Notice of application relating to detention in secure care
 
 [r 69(3)](#DLM132816)
 
 [Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Oranga Tamariki Act 1989
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 **To**
 
@@ -2270,19 +2319,21 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 23: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 11 heading (formerly titled form CYPF 23): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 11 (formerly titled form CYPF 23): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 11 (formerly titled form CYPF 23): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM132875"></a>
 
-### CYPF 24 Declaration (*or* order)
+### OT 12 Declaration (*or* order)
 
 [r 10](#DLM132403)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (General heading—Form CYPF 1)
+###### (General heading—Form OT 1)
 
 Upon application made to it the court makes the following order (*or* declaration): \[*state the order or declaration made*\].
 
@@ -2300,7 +2351,9 @@ Date:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form CYPF 24: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 1 form OT 12 heading (formerly titled form CYPF 24): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 12 (formerly titled form CYPF 24): amended, on 13 August 2020, by [rule 15](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361631) of the Oranga Tamariki Amendment Rules 2020 (LI 2020/158).
+- Schedule 1 form OT 12 (formerly titled form CYPF 24): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -2341,6 +2394,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
+
+[Oranga Tamariki Amendment Rules 2020](../2020/158-oranga-tamariki-amendment-rules-2020.md#LMS361613) (LI 2020/158)
 
 [Children, Young Persons, and Their Families Amendment Rules 2017](../2017/184-children-young-persons-and-their-families-amendment-rules-2017.md#DLM7379200) (LI 2017/184)
 
