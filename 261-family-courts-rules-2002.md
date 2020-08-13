@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Court Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2020-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 13 August 2020
 
 **Former title:** Family Courts Rules 2002
 
@@ -630,13 +630,14 @@ For the purpose of [rule 20(1)(b)](#DLM144174),—
 - (a) an information sheet filed with an application under either of the following Acts must be in an approved form:
   - (i) the [Care of Children Act 2004](../../../act/public/2004/90-care-of-children-act-2004.md#DLM317232) (*see* [rule 416F(4)(b)](#DLM6024563)):
   - (ii) the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rule 309(1)(a)](#DLM148222)):
-- (b) an information sheet filed with an application under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must be on yellow paper and in [form CYPF 4](#DLM2512558) (in Schedule 4):
+- (b) an information sheet filed with an application under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) must be on yellow paper and in [form OT 4](#DLM2512558) (in Schedule 4):
 - (c) an information sheet filed with an application under the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) must be on yellow paper and in [form PPPR 14](#DLM2512678) (in Schedule 9):
 - (d) an information sheet filed with any other application must be on yellow paper and in [form G 7](#DLM2512085) (in Schedule 1).
 
 <details><summary>Amendment history</summary>
 
 - Rule 20A: inserted, on 1 July 2019, by [rule 8](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193977) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 20A(b): amended, on 13 August 2020, by [rule 4](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362121) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
 
@@ -672,7 +673,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 
 - (a) [Adoption Act 1955](../../../act/public/1955/93-adoption-act-1955.md#DLM292660) (*see* [rule 242](#DLM147528) – evidence of child's identity, and [rule 245](#DLM147531) – other documents):
 - (b) [Child Support Act 1991](../../../act/public/1991/142-child-support-act-1991.md#DLM253150) (*see* [rule 266(2)](#DLM147562) – further information to be filed and served before hearing):
-- (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 279](#DLM147583) – application under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of Act to be accompanied by documents on family group conference, and [rule 289](#DLM147594) – documents filed on family group conference):
+- (c) [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) (*see* [rule 279](#DLM147583) – application under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of Act to be accompanied by documents on family group conference, and [rule 289](#DLM147594) – documents filed on family group conference):
 - (d) [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300) (*see* [rule 308](#DLM148221) (certificate of lawyer to be included in certain applications without notice) and [rule 309](#DLM148222) (documents to be filed to make certain applications)):
 - (e) [Family Proceedings Act 1980](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM39722) (*see* [rule 338](#DLM148275) – separation order or separation agreement, [rule 339](#DLM148277) – marriage or civil union certificate, and [rule 344](#DLM148287) – affidavit of financial means and their sources):
 - (f) [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) (*see* [rule 408(a)](#DLM150113) – medical or other report in support of application to be filed).
@@ -680,6 +681,7 @@ For the purposes of [rule 20(1)(c)](#DLM144174),—
 <details><summary>Amendment history</summary>
 
 - Rule 22: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 22(c): amended, on 13 August 2020, by [rule 5](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362122) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 22(c): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Rule 22(d): replaced, on 1 July 2019, by [rule 10](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193979) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 22(e): amended, on 26 April 2005, by [section 8(1)](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM333798) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -1789,7 +1791,7 @@ SR 1992/109 [r 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (4) The following documents do not need a front page:
 
 - (a) a document tendered in evidence, a certificate, or a report:
-- (b) an information sheet (for example, [form G 7](#DLM2512085) in Schedule 1, [form CYPF 4](#DLM2512558) in Schedule 4, and [form PPPR 14](#DLM2512678) in Schedule 9).
+- (b) an information sheet (for example, [form G 7](#DLM2512085) in Schedule 1, [form OT 4](#DLM2512558) in Schedule 4, and [form PPPR 14](#DLM2512678) in Schedule 9).
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
 
@@ -1803,6 +1805,7 @@ SR 1981/261 [r 13](../1981/261-family-proceedings-rules-1981.md#DLM76046)
 - Rule 72(1)(c): inserted, on 1 July 2019, by [rule 19(2)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 72(4): replaced, on 31 March 2014, by [rule 18](../2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884228) of the Family Courts Amendment Rules (No 2) 2014 (LI 2014/4).
 - Rule 74(4)(b): replaced, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 72(4)(b): amended, on 13 August 2020, by [rule 6](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362123) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 72(4)(c): revoked, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 72(4)(d): revoked, on 1 July 2019, by [rule 19(3)](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS193988) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -6423,7 +6426,7 @@ The forms set out in [Schedule 4](#DLM151262) must be used in proceedings under 
 (1) The following applications may be made without notice:
 
 - (a) an application for the issue of a summons under [section 85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086) of the Act:
-- (b) an application for a restraining order under [section 87](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150095) of the Act (including an application made under [section 88](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150097) of the Act for an interim order under section 87 of the Act, made pending the determination of an application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act), but only if the court is satisfied that the delay that would be caused by proceeding on notice would or might entail—
+- (b) an application for a restraining order under [section 87](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150095) of the Act (including an application made under [section 88](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150097) of the Act for an interim order under section 87 of the Act, made pending the determination of an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act), but only if the court is satisfied that the delay that would be caused by proceeding on notice would or might entail—
   - (i) serious injury or undue hardship; or
   - (ii) risk to the personal safety of the child or young person who is the subject of the proceedings or any person with whom that child or young person is residing:
 - (c) an application for an order, or the issue of a warrant, or both, under [section 205](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151666) of the Act.
@@ -6433,6 +6436,12 @@ The forms set out in [Schedule 4](#DLM151262) must be used in proceedings under 
 (3) If an order is made against a person on an application without notice, under [rule 24(2)](#DLM144181) or subclause (1), the person may apply under [rule 34(c)](#DLM144197) to vary or rescind the order.
 
 SR 1989/295 [rr 54(2)–(6)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132476), [55A(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132485)
+
+<details><summary>Amendment history</summary>
+
+- Rule 276(1)(b): amended, on 13 August 2020, by [rule 7](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362124) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+
+</details>
 
 <a id="DLM147580"></a>
 
@@ -6475,16 +6484,25 @@ SR 1989/295 [rr 55A(3)](../1989/295-children-young-persons-and-their-families-ru
 
 <a id="DLM147583"></a>
 
-#### 279 Application under section 67 of Act to be accompanied by documents on family group conference
+#### 279 Application under section 68 of Act to be accompanied by documents on family group conference
 
-(1) For every application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)) include—
+(1) For every application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act, the documents required to be filed to make the application (*see* [rule 20(1)(d)](#DLM144174)) include—
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM2512557) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
+- (a) a duly completed certificate in [form OT 3](#DLM2512557) (certificate as to holding of family group conference), certifying that a family group conference has been held; and
 - (b) if a family group conference has been held in relation to the matter that forms the ground on which the application is made, a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to that conference.
 
-(2) However, subclause (1) does not apply if, under [section 70(2)(a) or (b) or (ba)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) of the Act, the application may be made without a family group conference having been held.
+(2) However, subclause (1) does not apply if, under [section 70](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150054) of the Act, the application may be made without a family group conference having been held.
 
 SR 1989/295 [r 15(1), (2)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132410)
+
+<details><summary>Amendment history</summary>
+
+- Rule 279 heading: amended, on 13 August 2020, by [rule 8(1)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362125) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 279(1): amended, on 13 August 2020, by [rule 8(2)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362125) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 279(1)(a): amended, on 13 August 2020, by [rule 8(3)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362125) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 279(2): amended, on 13 August 2020, by [rule 8(4)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362125) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+
+</details>
 
 <a id="DLM147584"></a>
 
@@ -6512,7 +6530,7 @@ SR 1989/295 [r 35](../1989/295-children-young-persons-and-their-families-rules-1
 
 #### 281 Who must be served with or given copy of certain other applications under Act
 
-(1) [Sections 152](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151060) and [153](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151065) and [155](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151069) of the Act affect who must be served with or given a copy of an application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act.
+(1) [Sections 152](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151060) and [153](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151065) and [155](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151069) of the Act affect who must be served with or given a copy of an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act.
 
 (2) [Sections 154](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151066) and [155](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151069) of the Act affect who must be served with a copy of an application for variation or discharge of an order under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act.
 
@@ -6521,6 +6539,12 @@ SR 1989/295 [r 35](../1989/295-children-young-persons-and-their-families-rules-1
 (4) [Section 207R](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152141) of the Act affects who must be served with an application by the chief executive for the transfer of protection proceedings under [section 207Q](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152138) of the Act.
 
 (5) [Section 207ZE](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152168) of the Act affects who must be served with an application under [section 207ZD](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152166) of the Act (that is, an application to have revoked the registration of an order under [section 207X](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM152154) of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Rule 281(1): amended, on 13 August 2020, by [rule 9](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362126) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+
+</details>
 
 <a id="DLM147586"></a>
 
@@ -6563,10 +6587,10 @@ SR 1989/295 [r 40](../1989/295-children-young-persons-and-their-families-rules-1
 
 (2) However, only in the circumstances stated in subclause (3) may a Registrar direct that an application be made under subclause (1) in respect of an application—
 
-- (a) for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act; or
+- (a) for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act; or
 - (b) under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act.
 
-(3) The circumstances are that it appears from the application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) or the application under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, and any documents filed with it, or from any other documents held by the court, that a person who is not a party to the proceedings has an interest in the proceedings and should be served.
+(3) The circumstances are that it appears from the application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) or the application under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, and any documents filed with it, or from any other documents held by the court, that a person who is not a party to the proceedings has an interest in the proceedings and should be served.
 
 (4) An application under subclause (1) must state the reasons why the person specified in the application should be served.
 
@@ -6578,6 +6602,13 @@ SR 1989/295 [r 40](../1989/295-children-young-persons-and-their-families-rules-1
 - (b) to such person or persons as the court directs.
 
 SR 1989/295 [r 41](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132455)
+
+<details><summary>Amendment history</summary>
+
+- Rule 284(2)(a): amended, on 13 August 2020, by [rule 10(1)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362127) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 284(3): amended, on 13 August 2020, by [rule 10(2)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362127) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+
+</details>
 
 <a id="DLM147589"></a>
 
@@ -6642,7 +6673,7 @@ SR 1989/295 [r 73](../1989/295-children-young-persons-and-their-families-rules-1
 
 If a family group conference was held in respect of a child or young person who is the subject of proceedings in the court under the Act, the following documents must be filed in the court (*see* [rule 20(1)(d)](#DLM144174)):
 
-- (a) a duly completed certificate in [form CYPF 3](#DLM2512557), certifying that the family group conference has been held; and
+- (a) a duly completed certificate in [form OT 3](#DLM2512557), certifying that the family group conference has been held; and
 - (b) a copy of the written record made under [section 29(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149489) of the Act in relation to the conference.
 
 SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132410)
@@ -6650,6 +6681,7 @@ SR 1989/295 [r 15(3)](../1989/295-children-young-persons-and-their-families-rule
 <details><summary>Amendment history</summary>
 
 - Rule 289: amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 289(a): amended, on 13 August 2020, by [rule 11](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362128) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
 
@@ -6736,7 +6768,7 @@ SR 1989/295 [r 24](../1989/295-children-young-persons-and-their-families-rules-1
 (1) A Registrar must arrange for a judicial conference to be convened if—
 
 - (a) an application is made to the court—
-  - (i) for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act; or
+  - (i) for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act; or
   - (ii) under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act; and
 - (b) the Registrar is satisfied that—
   - (i) all persons on whom a copy of the application is required to be served have been so served; and
@@ -6760,6 +6792,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 <details><summary>Amendment history</summary>
 
 - Rule 294(1): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
+- Rule 294(1)(a)(i): amended, on 13 August 2020, by [rule 12](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362129) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 294(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -6772,7 +6805,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 
 (2) The purpose of a judicial conference is as follows:
 
-- (a) if the conference is convened under [rule 294(1)](#DLM147599) in respect of an application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, to consider—
+- (a) if the conference is convened under [rule 294(1)](#DLM147599) in respect of an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act, to consider—
   - (i) whether a direction should be made under [section 74](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150063) of the Act; and
   - (ii) whether an order should be made under [section 78](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069) or [section 88](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150097) or [section 92](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150405) of the Act pending the determination of the application; and
   - (iii) whether an order of that kind, or any condition of an order of that kind, should be varied, suspended, cancelled, or discharged:
@@ -6784,6 +6817,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 
 <details><summary>Amendment history</summary>
 
+- Rule 295(2)(a): amended, on 13 August 2020, by [rule 13](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362130) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 295(3): revoked, on 1 November 2009, by [rule 25](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374370) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
 
 </details>
@@ -6842,7 +6876,7 @@ SR 1989/295 [r 26(1), (2), (4)](../1989/295-children-young-persons-and-their-fam
 - (a) before a request for the convening of a mediation conference in respect of the application has been disposed of; or
 - (b) before the time for filing a notice of intention to appear (as specified in or under [rule 41(b)](#DLM144708) or [rule 291(2)](#DLM147596)) has expired.
 
-(2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires the court to ensure that an application for a declaration that a child or young person is in need of care or protection is dealt with promptly), and [rule 295](#DLM148200).
+(2) However, subclause (1)(a) is subject to [section 200](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151656) of the Act (which requires the court to ensure that an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act is dealt with promptly), and [rule 295](#DLM148200).
 
 (3) A Registrar must fix a date and time for the hearing of an application under the Act if subclause (1) does not prevent that and there is filed in the court an application for a fixture for the hearing in [form G 17](#DLM2512095) signed by, or on behalf of,—
 
@@ -6865,6 +6899,7 @@ SR 1989/295 [r 27](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
+- Rule 296(2): amended, on 13 August 2020, by [rule 14](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362131) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 296(2): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 296(3): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 296(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
@@ -6884,16 +6919,23 @@ SR 1989/295 [r 27](../1989/295-children-young-persons-and-their-families-rules-1
 - (b) the lawyer representing the child or young person who is the subject of the proceedings; and
 - (c) any lay advocate appointed to appear in support of that child or young person in the proceedings.
 
-(3) If the proceedings are for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, an order under subclause (1) may not be made against a party in those proceedings other than the applicant unless, in the circumstances of the case, the interests of justice require.
+(3) If the proceedings are for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act, an order under subclause (1) may not be made against a party in those proceedings other than the applicant unless, in the circumstances of the case, the interests of justice require.
 
 (4) If a party fails to comply with an order under subclause (1),—
 
 - (a) if the party is the applicant, the court may order that the proceedings be dismissed or stayed until the order is complied with:
 - (b) if the party is not the applicant, the court may order that the party be allowed to appear at the hearing only on terms specified by the court.
 
-(5) Nothing in this rule applies to proceedings for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act on the ground specified in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Act.
+(5) Nothing in this rule applies to proceedings for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act on the ground specified in [section 14(1)(e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149457) of the Act.
 
 SR 1989/295 [r 56](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132492)
+
+<details><summary>Amendment history</summary>
+
+- Rule 297(3): amended, on 13 August 2020, by [rule 15(1)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362132) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 297(5): amended, on 13 August 2020, by [rule 15(2)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362132) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+
+</details>
 
 <a id="DLM148203"></a>
 
@@ -6912,7 +6954,7 @@ SR 1989/295 [r 43(1), (4)](../1989/295-children-young-persons-and-their-families
 
 #### 299 Evidence at hearing of certain proceedings generally to be given orally
 
-(1) At the hearing of proceedings (other than interlocutory proceedings) on an application for a declaration under [section 67](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150051) of the Act, or an application under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, evidence must be given orally.
+(1) At the hearing of proceedings (other than interlocutory proceedings) on an application for a care or protection order under [section 68](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150052) of the Act, or an application under [section 125](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150486) of the Act, evidence must be given orally.
 
 (2) However, the court may, at any stage of the proceedings, order that certain evidence be given by affidavit or in another form that it directs.
 
@@ -6926,6 +6968,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
 
 <details><summary>Amendment history</summary>
 
+- Rule 299(1): amended, on 13 August 2020, by [rule 16](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362133) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 299(3)(b): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 - Rule 299(3)(c): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
@@ -6940,7 +6983,7 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
 - (a) the making of an order, or the imposing of a condition, under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) or [Part 3](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151052) of the Act requires the consent of any person or organisation; or
 - (b) in proceedings under [Part 2](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149452) of the Act, the court is empowered to make an order by the consent of all the parties to the proceedings.
 
-(2) When this subclause applies, a statement of consent, in [form CYPF 6](#DLM2512560), duly completed and filed in the court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
+(2) When this subclause applies, a statement of consent, in [form OT 6](#DLM2512560), duly completed and filed in the court is sufficient evidence that the person by whom, or the organisation by which, that statement is signed or executed consents to the making of the order or, as the case requires, the imposing of the condition.
 
 (3) Subclause (4) applies when—
 
@@ -6950,12 +6993,14 @@ SR 1989/295 [r 58](../1989/295-children-young-persons-and-their-families-rules-1
   - (ii) that order may not be made unless a particular person or organisation has been informed of the proposal or intention to make the order and has been given an opportunity to make representations to the court or to appear and be heard by the court; and
 - (c) that person or organisation has not consented to the making of the order.
 
-(4) When this subclause applies, a Registrar must give notice in [form CYPF 7](#DLM2512561) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
+(4) When this subclause applies, a Registrar must give notice in [form OT 7](#DLM2512561) to the person or organisation specifying the order that the court proposes to make and the time and place at which the person or organisation may make representations to the court.
 
 SR 1989/295 [r 29](../1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132435)
 
 <details><summary>Amendment history</summary>
 
+- Rule 300(2): amended, on 13 August 2020, by [rule 17(1)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362134) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Rule 300(4): amended, on 13 August 2020, by [rule 17(2)](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362134) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 - Rule 300(4): amended, on 1 July 2019, by [rule 74](../2019/94-family-court-family-violence-and-other-matters-amendment-rules-2019.md#LMS194136) of the Family Court (Family Violence and Other Matters) Amendment Rules 2019 (LI 2019/94).
 
 </details>
@@ -14246,13 +14291,13 @@ I am satisfied that—
 
 <a id="DLM2512555"></a>
 
-### CYPF 1 Front page for documents filed in court under Oranga Tamariki Act 1989
+### OT 1 Front page for documents filed in court under Oranga Tamariki Act 1989
 
 [rr 72(1)(a)](#DLM144760), [275](#DLM147578)
 
 |  |  |
 | --- | --- |
-| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | FAM No:  \_\_\_\_ |
 
 ###### Child or young person the application is about
 
@@ -14266,19 +14311,21 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 1 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 1 heading (formerly titled form CYPF 1): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 1 heading (formerly titled form CYPF 1): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 1 (formerly titled form CYPF 1): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
 
 <a id="DLM2512556"></a>
 
-### CYPF 2 Heading of documents issued by court or Registrar under Oranga Tamariki Act 1989
+### OT 2 Heading of documents issued by court or Registrar under Oranga Tamariki Act 1989
 
 [rr 73(1)(a)](#DLM144762), [275](#DLM147578)
 
 |  |  |
 | --- | --- |
-| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | FAM No:  \_\_\_\_ |
 
 ###### Child or young person the application is about
 
@@ -14286,19 +14333,21 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 2 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 2 heading (formerly titled form CYPF 2): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 2 heading (formerly titled form CYPF 2): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 2 (formerly titled form CYPF 2): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
 
 <a id="DLM2512557"></a>
 
-### CYPF 3 Certificate as to holding of family group conference
+### OT 3 Certificate as to holding of family group conference
 
 [r 279(1)(a)](#DLM147583)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 \*I certify that—
 
@@ -14317,19 +14366,21 @@ This document is filed by \[*name and address for service, and, if filed by lawy
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 3: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 3 heading (formerly titled form CYPF 3): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 3 (formerly titled form CYPF 3): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 3 (formerly titled form CYPF 3): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM2512558"></a>
 
-### CYPF 4 Information sheet to accompany applications under Oranga Tamariki Act 1989
+### OT 4 Information sheet to accompany applications under Oranga Tamariki Act 1989
 
 [r 20(1)(b)](#DLM144174)
 
 |  |  |
 | --- | --- |
-| In the Family Court<br>at \[*place*\] | CYPF No:  \_\_\_\_ |
+| In the Family Court<br>at \[*place*\] | FAM No:  \_\_\_\_ |
 
 ###### Particulars of child or young person that the application is about
 
@@ -14470,19 +14521,21 @@ The accompanying applications are filed by \[*full name*\], whose address for se
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 4 heading: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 4 heading (formerly titled form CYPF 4): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 4 heading (formerly titled form CYPF 4): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 4 (formerly titled form CYPF 4): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
 
 </details>
 
 <a id="DLM2512559"></a>
 
-### CYPF 5 Notice of application
+### OT 5 Notice of application
 
 [r 32(2)(b)](#DLM144194)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To**
 
@@ -14544,20 +14597,22 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 5: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 5: amended, on 3 August 2009, by [rule 13](../2009/185-family-courts-amendment-rules-2009.md#DLM2167030) of the Family Courts Amendment Rules 2009 (SR 2009/185).
+- Schedule 4 form OT 5 heading (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 5 (formerly titled form CYPF 5): amended, on 3 August 2009, by [rule 13](../2009/185-family-courts-amendment-rules-2009.md#DLM2167030) of the Family Courts Amendment Rules 2009 (SR 2009/185).
 
 </details>
 
 <a id="DLM2512560"></a>
 
-### CYPF 6 Statement of consent
+### OT 6 Statement of consent
 
 [r 300(2)](#DLM148205)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (Front page—CYPF 1)
+###### (Front page—OT 1)
 
 I, \[*full name*\], of \[*address*\], \[*occupation*\], consent to the making of the following order (*or* the imposing of the following condition) under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087): \[*state order or condition consented to*\].
 
@@ -14581,19 +14636,21 @@ Occupation:  \_\_\_\_
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 6: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 6 heading (formerly titled form CYPF 6): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 6 (formerly titled form CYPF 6): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 6 (formerly titled form CYPF 6): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM2512561"></a>
 
-### CYPF 7 Notice of proposal to make order
+### OT 7 Notice of proposal to make order
 
 [r 300(4)](#DLM148205)
 
 [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087)
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To**
 
@@ -14615,7 +14672,7 @@ The court proposes to make the following order under the [Oranga Tamariki Act 19
 | --- |
 | \*Delete if inapplicable. |
 
-The court will consider making the order at the time and place stated below. You may make representations to the court about the order then. If you wish to consent to the making of the order, you may file in the court a statement of consent in [form CYPF 6](#DLM2512560).
+The court will consider making the order at the time and place stated below. You may make representations to the court about the order then. If you wish to consent to the making of the order, you may file in the court a statement of consent in [form OT 6](#DLM2512560).
 
 ###### Time and place of hearing
 
@@ -14637,19 +14694,21 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 7: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 7 heading (formerly titled form CYPF 7): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 7 (formerly titled form CYPF 7): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 7 (formerly titled form CYPF 7): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM2512562"></a>
 
-### CYPF 8 Summons to attend mediation conference (*or* hearing)
+### OT 8 Summons to attend mediation conference (*or* hearing)
 
 [r 275](#DLM147578)
 
 [Section 156](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071) (or [section 175](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151610)), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** \[*full name*\], of \[*address*\]
 
@@ -14685,19 +14744,21 @@ If, without sufficient cause, you refuse or neglect to attend, you may be prosec
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 8: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 8 heading (formerly titled form CYPF 8): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 8 (formerly titled form CYPF 8): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 8 (formerly titled form CYPF 8): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM2512563"></a>
 
-### CYPF 9 Summons for attendance of child or young person at hearing
+### OT 9 Summons for attendance of child or young person at hearing
 
 [r 275](#DLM147578)
 
 [Section 157](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** \[*full name*\], of \[*address*\]
 
@@ -14711,19 +14772,21 @@ If you fail to take all reasonable steps to ensure that the child (*or* young pe
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 9: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 9 heading (formerly titled form CYPF 9): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 9 (formerly titled form CYPF 9): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 9 (formerly titled form CYPF 9): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
 <a id="DLM2512564"></a>
 
-### CYPF 10 Warrant to arrest party for attendance at hearing
+### OT 10 Warrant to arrest party for attendance at hearing
 
 [r 275](#DLM147578)
 
 [Section 156(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151071), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** every constable
 
@@ -14739,20 +14802,22 @@ I direct you to arrest \[*full name*\] and bring him (*or* her) before the Famil
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 10: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 10: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 4 form OT 10 heading (formerly titled form CYPF 10): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 10 (formerly titled form CYPF 10): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 10 (formerly titled form CYPF 10): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 10 (formerly titled form CYPF 10): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM2512565"></a>
 
-### CYPF 11 Warrant to bring child or young person before court
+### OT 11 Warrant to bring child or young person before court
 
 [r 275](#DLM147578)
 
 [Section 157(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM151074), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** every constable and every social worker
 
@@ -14774,20 +14839,22 @@ For the purpose of executing this warrant, you are authorised by [section 123](.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 11: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 11: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 4 form OT 11 heading (formerly titled form CYPF 11): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 11 (formerly titled form CYPF 11): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 11 (formerly titled form CYPF 11): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 11 (formerly titled form CYPF 11): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM2512566"></a>
 
-### CYPF 12 Warrant to deliver child or young person to person entitled to access
+### OT 12 Warrant to deliver child or young person to person entitled to access
 
 [r 275](#DLM147578)
 
 [Section 122](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150481), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** every constable and every social worker
 
@@ -14807,20 +14874,22 @@ For the purpose of executing this warrant, you are authorised by [section 123](.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 12: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 12: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 4 form OT 12 heading (formerly titled form CYPF 12): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 12 (formerly titled form CYPF 12): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 12 (formerly titled form CYPF 12): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 12 (formerly titled form CYPF 12): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM2512567"></a>
 
-### CYPF 13 Summons, by way of recall, to appear before Family Court
+### OT 13 Summons, by way of recall, to appear before Family Court
 
 [r 275](#DLM147578)
 
 [Section 85](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM150086), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To** \[*full name*\], of \[*address*\], \[*occupation*\]
 
@@ -14848,20 +14917,22 @@ The office of the Family Court is open from 8.30 am to 5 pm on Mondays to Friday
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 13: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 13: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Schedule 4 form OT 13 heading (formerly titled form CYPF 13): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 13 (formerly titled form CYPF 13): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 13 (formerly titled form CYPF 13): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 13 (formerly titled form CYPF 13): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 
 </details>
 
 <a id="DLM2512568"></a>
 
-### CYPF 14 Application relating to secure care
+### OT 14 Application relating to secure care
 
 [r 275](#DLM147578)
 
 [Section 371](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 372(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154341) or [section 377](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 379](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154358) or [section 380](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154359)), Oranga Tamariki Act 1989
 
-###### (Front page—Form CYPF 1)
+###### (Front page—Form OT 1)
 
 I, \[*full name*\], apply—
 
@@ -14918,20 +14989,22 @@ If this is an application under [section 371](../../../act/public/1989/24-childr
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 14: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
-- Schedule 4 form CYPF 14: amended, on 21 October 2002, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Schedule 4 form OT 14 heading (formerly titled form CYPF 14): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 14 (formerly titled form CYPF 14): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 14 (formerly titled form CYPF 14): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 14 (formerly titled form CYPF 14): amended, on 21 October 2002, pursuant to [section 11(5)](../../../act/public/1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31413) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
 
 <a id="DLM2512569"></a>
 
-### CYPF 15 Notice of application relating to detention in secure care
+### OT 15 Notice of application relating to detention in secure care
 
 [r 275](#DLM147578)
 
 [Section 371(2)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154339) (or [section 377(3)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154352) or [section 381](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM154360)), Oranga Tamariki Act 1989
 
-###### (Heading—Form CYPF 2)
+###### (Heading—Form OT 2)
 
 **To**
 
@@ -14957,7 +15030,9 @@ At any hearing of the matter, you are entitled to appear and be heard as a party
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 form CYPF 15: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Schedule 4 form OT 15 heading (formerly titled form CYPF 15): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 15 (formerly titled form CYPF 15): amended, on 13 August 2020, by [rule 18](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362135) of the Family Court Amendment Rules (No 2) 2020 (LI 2020/150).
+- Schedule 4 form OT 15 (formerly titled form CYPF 15): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
 
@@ -22776,6 +22851,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Court Amendment Rules (No 2) 2020](../2020/150-family-court-amendment-rules-no-2-2020.md#LMS362114) (LI 2020/150)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
