@@ -10,9 +10,9 @@ gazetted: "2018-07-05"
 
 # Oranga Tamariki (National Care Standards and Related Matters) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/111-oranga-tamariki-national-care-standards-and-related-matters-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/111/en/2020-08-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 13 August 2020
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -141,7 +141,8 @@ These regulations are the Oranga Tamariki (National Care Standards and Related M
 - (d) their sexual orientation:
 - (e) their needs in relation to any disability that they have:
 - (f) their spirituality or religion:
-- (g) their knowledge and practice of 1 or more languages
+- (g) their knowledge and practice of 1 or more languages:
+- (h) their connection with places (whenua) relevant to their culture and identity (such as their marae)
 
 **need to maintain connections with family, whānau, hapū, iwi, or family group**, in relation to a child or young person, means their need to maintain connections with those persons, taking into account the outcomes of a process conducted by or on behalf of the chief executive under [regulation 12](#LMS56078)
 
@@ -163,6 +164,12 @@ These regulations are the Oranga Tamariki (National Care Standards and Related M
 - (c) who has primary responsibility for the care of the child or young person.
 
 (2) A needs assessment, plan, record, or report may comprise 1 document or 2 or more documents stored in the same or different places.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1) **identity and cultural needs** paragraph (h): inserted, on 13 August 2020, by [regulation 4](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361591) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56069"></a>
 
@@ -311,7 +318,13 @@ The chief executive—
 The purpose of preparing and implementing a plan for a child or young person who enters custody or care is—
 
 - (a) to ensure that their needs (as described in their needs assessment) are met; and
-- (b) to give effect to the purposes of the Act, in particular those set out in [section 4(1)(a), (e), (g), and (h)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438) (as provided in [section 9](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017).
+- (b) to give effect to the purposes of the Act, in particular those set out in [section 4(1)(a), (e), (g), and (h)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(b): amended, on 13 August 2020, by [regulation 5](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361592) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56085"></a>
 
@@ -410,10 +423,16 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 
 (3) The information in a plan must be given to those members of the child’s or young person’s family, whānau, hapū, iwi, and family group identified in accordance with [regulation 12](#LMS56078) as important to or for the child, in a manner and to the extent that the chief executive considers appropriate, taking into account—
 
-- (a) the principles in [section 5(1)(c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) of the Act (as provided for in [section 11](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287325) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017); and
+- (a) the principles in [section 5(1)(c)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149440) of the Act; and
 - (b) the views of the child or young person; and
 - (c) the privacy interests of the child or young person; and
 - (d) any restrictions on the disclosure of information in a plan, agreed to at a family group conference or imposed by a court.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24(3)(a): amended, on 13 August 2020, by [regulation 6](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361593) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56094"></a>
 
@@ -442,8 +461,14 @@ The person undertaking a review under [regulation 22](#LMS56091) must take accou
 The purpose of visits by a visitor to a child or young person in care or custody is to—
 
 - (a) monitor their ongoing safety and well-being; and
-- (b) help ensure compliance with the principles in [section 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298) of the Act (as provided for in [section 10](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064552) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017); and
+- (b) help ensure compliance with the principles in [section 4A](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS216298) of the Act; and
 - (c) ensure that the needs assessment and plan for the child or young person are up to date and that the plan is being implemented.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(b): amended, on 13 August 2020, by [regulation 7](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361594) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56097"></a>
 
@@ -555,10 +580,16 @@ The chief executive must also ensure that the following persons are contacted an
 
 - (a) events of significance to the child or young person and their family (including siblings) (for example, the child’s or young person’s sibling’s birthdays or religious or cultural festivities) and how these can be celebrated or acknowledged for the child or young person:
 - (b) opportunities for the child or young person to gain knowledge of their culture and other matters relevant to their identity:
-- (c) opportunities for the child or young person to travel to, or otherwise connect with, places (whenua) relevant to their culture and identity:
+- (c) opportunities for the child or young person to travel to, or otherwise connect with, places (whenua) relevant to their culture and identity (such as their marae):
 - (d) opportunities for the child or young person to participate in activities and experiences relevant to their culture and identity, including—
   - (i) reasonable opportunities to maintain or improve proficiency in the language or languages of the culture or cultures that the child or young person identifies with (for example, te reo Māori or sign language):
   - (ii) opportunities to develop a sense of belonging through connection with other children and young people in care.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(2)(c): amended, on 13 August 2020, by [regulation 8](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361595) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56109"></a>
 
@@ -653,6 +684,14 @@ The chief executive must ensure that a child or young person in care or custody 
 (1) The chief executive must ensure that a child or young person aged 6 years or over but less than 16 years who is in care or custody is enrolled at a registered school.
 
 (2) If any dispute arises about the enrolment of a child or young person in a particular school, the chief executive must take steps to resolve the dispute, including, where necessary, bringing legal proceedings.
+
+(3) This regulation does not apply if the child or young person is exempted from enrolment under [sections 21 to 22A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(3): inserted, on 13 August 2020, by [regulation 9](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361596) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56118"></a>
 
@@ -920,23 +959,36 @@ After an assessment of a prospective caregiver under [regulation 47](#LMS56132) 
   - (iii) in the case of a prospective caregiver only (and not members of their household), their immigration status; and
   - (iv) any other information that the chief executive considers relevant to an assessment of the person under [regulation 47](#LMS56132); and
 - (b) interview the person for the purpose of obtaining information relevant to an assessment of the person under [regulation 47](#LMS56132); and
-- (c) ensure that a search is undertaken of the records held by Oranga Tamariki—Ministry for Children for information about the person.
+- (c) ensure that a search is undertaken of the relevant records held by Oranga Tamariki—Ministry for Children for information about the person.
 
 (2) The chief executive must contact at least 2 referees named by the person under subclause (1)(a)(ii) to request any information held by, or known to, the referee that is or may be relevant to an assessment of the person under [regulation 47](#LMS56132).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1)(c): amended, on 13 August 2020, by [regulation 10](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361597) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56144"></a>
 
 #### 55 Risk assessment
 
-(1) The chief executive must ensure that the Police vet undertaken under [regulation 53](#LMS56142) is taken into account in assessing—
+(1) The chief executive must ensure that the information provided under [regulation 48](#LMS56136) is taken into account in assessing—
 
 - (a) the suitability of a prospective caregiver to be approved as a caregiver; and
 - (b) whether any member of a prospective caregiver’s household described in [regulation 48(2)(b)](#LMS56136) or a person described in regulation 48(2)(c) poses an undue risk.
 
-(2) The chief executive must assess a person in respect of whom a Police vet is undertaken, or being undertaken, under [regulation 53](#LMS56142) to determine—
+(2) The chief executive must assess a person in respect of whom information under [regulation 48](#LMS56136) is collected, or is being collected, to determine—
 
 - (a) whether the person poses, or would pose, any risk to the safety of children or young persons as a prospective caregiver or as a member of a caregiver’s household, or as a person connected to the prospective caregiver or their household; and
 - (b) if the person does, or would, pose such a risk, the extent of that risk, having regard to whether the person is a prospective caregiver or caregiver, or a member of a caregiver’s household or a person connected to the prospective caregiver or their household.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 55(1): amended, on 13 August 2020, by [regulation 11(1)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361598) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+- Regulation 55(2): amended, on 13 August 2020, by [regulation 11(2)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361598) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56145"></a>
 
@@ -1087,11 +1139,17 @@ The chief executive must provide any support required to enable a caregiver to�
 
 The chief executive must provide any support required to enable the caregiver to—
 
-- (a) promote the identity and culture of the child or young person in their care (for example through access to te reo Māori, cultural competence training, and tikanga training); and
+- (a) promote the identity and culture of the child or young person in their care (for example through access to the marae of the child or young person, te reo Māori, cultural competence training, and tikanga training); and
 - (b) understand and respect the personal choices of the child or young person with respect to their identity and culture, including—
   - (i) what name they wish to be addressed by; and
   - (ii) the appearance of, and clothing worn by, the child or young person (to the extent that freedom of choice is consistent with the child’s or young person’s best interests); and
 - (c) enable the child or young person to attend or participate in cultural events relevant to their culture and identity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(a): amended, on 13 August 2020, by [regulation 12](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361599) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56166"></a>
 
@@ -1199,11 +1257,18 @@ The chief executive must ensure that the following information is provided, and 
   - (i) be placed with another caregiver; or
   - (ii) be transferred from a caregiver to a residence; or
   - (iii) be transferred from a residence to a caregiver; or
+  - (iiia) be transferred from one residence to another residence; or
   - (iv) be returned to their parents or guardians or other family members; or
   - (v) cease to be in care or custody for any other reason (except because they are about to have their 18th birthday); and
 - (b) during the period beginning at the time specified in subsection (1) and ending when the new placement is stable.
 
 (2) The process referred to in subclause (1) is described in this Part as care transition.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(1)(a)(iiia): inserted, on 13 August 2020, by [regulation 13](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361600) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 ### Assessment, planning, and monitoring during care transition
 
@@ -1225,12 +1290,18 @@ As soon as practicable after the chief executive decides, or is notified, that a
 - (a) with the child or young person concerned; and
 - (b) with the current caregiver (if any) and any prospective caregiver; and
 - (c) if the child is in (or is about to move into or out of) a residence, with the manager of that residence; and
-- (d) with the child’s or young person’s family and whānau, and the members of their hāpu, iwi, and family group who are important to or for the child or young person.
+- (d) with the child’s or young person’s family and whānau, and the members of their hapū, iwi, and family group who are important to or for the child or young person.
 
 (2) The plan must include details of—
 
 - (a) the steps that any current caregiver and any prospective caregiver (or if relevant, the manager of the residence) are expected to take to meet the child’s or young person’s care transition needs; and
 - (b) the support that will be provided by or on behalf of the chief executive to meet the care transition needs of the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73(1)(d): amended, on 13 August 2020, by [regulation 14](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361601) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56171"></a>
 
@@ -1372,11 +1443,18 @@ The independent monitor must use multiple information sources to assess complian
 
 An assessment of compliance with these regulations prepared by the independent monitor, must—
 
-- (a) address the purposes of the Act (and, in particular, [sections 4(1)(a)(ii) and (e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438) (as provided for in [section 9](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064549) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017), and must include—
+- (a) address the purposes of the Act (and, in particular, [section 4(1)(a)(ii) and (e)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM149438)), and must include—
   - (i) an analysis of the nature and degree of compliance found; and
   - (ii) the associated effect of that nature and degree of compliance on the fulfilment of those purposes; and
 - (b) have regard to other measures and indicators of performance developed to assess the performance of the care system; and
 - (c) encourage the chief executive and any approved organisation with children or young persons in care or custody to work towards continuous service improvement by identifying areas of high performance and areas for improvement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80(a): amended, on 13 August 2020, by [regulation 15(1)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361602) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+- Regulation 80(a): amended, on 13 August 2020, by [regulation 15(2)](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361602) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
 
 <a id="LMS56184"></a>
 
@@ -1545,6 +1623,47 @@ If, on the commencement of this clause, arrangements for managing care transitio
 - (a) those regulations must be complied with to the extent that the Ministry’s arrangements enable them to be complied with; and
 - (b) those arrangements for managing care transitions must be completed as soon as is reasonably practicable, to enable [regulations 71 to 74](#LMS56167) to be fully complied with.
 
+<a id="LMS409482"></a>
+
+## Part 2 Provisions relating to Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 13 August 2020, by [regulation 16](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361603) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
+
+<a id="LMS409480"></a>
+
+#### 7 Assessment as to suitability of caregiver
+
+(1) In this clause, **commencement date** means 13 August 2020.
+
+(2) An assessment as to the suitability of a caregiver that is in effect immediately before the commencement date is, on the commencement date, deemed to have been made in accordance with [subpart 1](#LMS56146) of Part 3, as amended by the [Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361583).
+
+(3) However, any review of an approval under [regulation 50](#LMS56138) must ensure that the assessment of suitability complies with [subpart 1](#LMS56146) of Part 3, as amended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 13 August 2020, by [regulation 16](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361603) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
+
+<a id="LMS409481"></a>
+
+#### 8 Care transitions from one residence to another residence
+
+If, on the commencement of [regulation 71(1)(a)(iiia)](#LMS56167), as inserted by the [Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361583), arrangements for managing care transitions from one residence to another residence are incomplete,—
+
+- (a) [regulations 71 to 74](#LMS56167) must be complied with in relation to those care transitions to the extent that the Ministry’s arrangements enable them to be complied with; and
+- (b) those arrangements for managing those care transitions must be completed as soon as is reasonably practicable to enable [regulations 71 to 74](#LMS56167), in relation to care transitions from one residence to another residence, to be fully complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: inserted, on 13 August 2020, by [regulation 16](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361603) of the Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020 (LI 2020/156).
+
+</details>
+
 <a id="LMS56211"></a>
 
 ## Schedule 2 Statement of rights
@@ -1617,6 +1736,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+[Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2020](../2020/156-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS361583): (LI 2020/156)
 
 [Oranga Tamariki (National Care Standards and Related Matters) Amendment Regulations 2019](../2019/118-oranga-tamariki-national-care-standards-and-related-matters-amendment.md#LMS200750) (LI 2019/118)
 
