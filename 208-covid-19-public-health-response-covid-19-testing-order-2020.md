@@ -10,7 +10,7 @@ gazetted: "2020-08-14"
 
 # COVID-19 Public Health Response (COVID-19 Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/2020-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/2020-08-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -99,7 +99,7 @@ This order applies in New Zealand.
 
 (4) An affected worker is not required to report for, and submit to, medical examination and testing under this clause if the person has reported for, and submitted to, medical examination and testing during the period—
 
-- (a) starting after 11.59 pm on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md)) came into force; and
+- (a) starting after 11.59 am on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) came into force); and
 - (b) ending immediately before this order comes into force.
 
 (5) An affected worker is not required to submit to medical examination and testing under this clause to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the place where the person reports for the examination and testing) determines would make it inappropriate for the person to undergo that examination and testing (or any part of it).
@@ -134,7 +134,7 @@ Hon Chris Hipkins,<br>Minister of Health.
 
 **This note is not part of the order, but is intended to indicate its general effect.**
 
-This order is the COVID-19 Public Health Response (COVID-19 Testing) Order 2020. Its purpose (*[clause 3](#LMS391273)*) is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring urgent testing for COVID-19 of those who, since 11.59 pm on 21 July 2020,have carried out any of the following work:
+This order is the COVID-19 Public Health Response (COVID-19 Testing) Order 2020. Its purpose (*[clause 3](#LMS391273)*) is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring urgent testing for COVID-19 of those who, since 11.59 pm on 21 July 2020, have carried out any of the following work:
 
 - (a) work at a managed isolation or quarantine facility (**MIQF**):
 - (b) an affected port (defined in *[clause 4](#LMS391291)* as the Port of Auckland or the Port of Tauranga):
@@ -158,7 +158,7 @@ This order requires certain workers to report for, and submit to, medical examin
 - (b) work at an affected port (unless the exception in *[clause 7(3)](#LMS391296)* applies):
 - (c) the transport to or from an MIQF of persons required to be in isolation or quarantine under the Air Border Order or the Maritime Border Order.
 
-There is an exception to the requirement to report for, and submit to, the examination and testing for any affected worker who has reported for, and submitted to, that examination and testing during the period starting at 11.59 pm on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) came into force) and ending immediately before this order comes into force (*[clause 7(4)](#LMS391296)*).
+There is an exception to the requirement to report for, and submit to, the examination and testing for any affected worker who has reported for, and submitted to, that examination and testing during the period starting at 11.59 am on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) came into force) and ending immediately before this order comes into force (*[clause 7(4)](#LMS391296)*).
 
 There is also an exception to the requirement to submit to (but not an exception to the requirement to report for) the examination or testing for any affected worker whose physical or other needs would make it inappropriate for them to undergo the examination or testing, or any part of it (*[clause 7(5)](#LMS391296)*). Whether that exception applies in any case must be determined by a suitably qualified health practitioner in the course of carrying out work at the place where the affected worker reports for the examination and testing.
 
