@@ -10,9 +10,9 @@ gazetted: "2015-05-14"
 
 # Road User Charges (Rates) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/87-road-user-charges-rates-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/87/en/2020-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 14 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -261,7 +261,7 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 | H61 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of not more than 42,000 kg | 663 |
 | H62 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 42,000 kg but not more than 44,000 kg | 801 |
 | H71 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48,000 kg | 658 |
-| H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 48,000 kg but not more than 50,000 kg | 771 |
+| H73 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 48,000 kg but not more than 50,000 kg | 711 |
 | H74 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 6 RUC vehicle towing a type 43 RUC vehicle with a permit weight of more than 50,000 kg but not more than 53,000 kg | 937 |
 | H77 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 33 RUC vehicle with a permit weight of more than 44,000 kg but not more than 48,000 kg | 711 |
 | H81 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle with a permit weight of not more than 48,000 kg | 455 |
@@ -301,6 +301,12 @@ The [Road User Charges (Rates) Regulations 2014](https://github.com/joshmcarthur
 | H17 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of not more than 55,000 kg | 117 |
 | H18 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 55,000 kg but not more than 60,000 kg | 234 |
 | H19 | Towing vehicle that is part of an overweight combination vehicle consisting of a type 14 RUC vehicle towing a type 43 RUC vehicle and a type 33 RUC vehicle with a permit weight of more than 60,000 kg but not more than 63,000 kg | 317 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 item H73: amended, on 14 August 2020, by [regulation 4](../2020/143-road-user-charges-rates-amendment-regulations-no-2-2020.md#LMS357017) of the Road User Charges (Rates) Amendment Regulations (No 2) 2020 (LI 2020/143).
+
+</details>
 
 <a id="DLM6465743"></a>
 
@@ -453,6 +459,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Road User Charges (Rates) Amendment Regulations (No 2) 2020](../2020/143-road-user-charges-rates-amendment-regulations-no-2-2020.md#LMS357010) (LI 2020/143)
 
 [Road User Charges (Rates) Amendment Regulations 2020](../2020/73-road-user-charges-rates-amendment-regulations-2020.md#LMS337164) (LI 2020/73)
 
