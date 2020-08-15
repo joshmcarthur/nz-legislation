@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2020
+**Version as at:** 15 August 2020
 
 **Assent:** 13 October 2003
 
@@ -846,9 +846,9 @@ This Act binds the Crown.
 
 (2) The notice may state different dates for different provisions, but no date may be before the 28th day after the date on which the notice is published in the *Gazette*.
 
-(2A) Despite subsection (2), a notice that is published in the *Gazette* on or before 14 August 2020 may state a date or dates that is sooner than the 28th day after the date on which the notice is published in the *Gazette*.
+(2A) *\[Repealed\]*
 
-(2B) Subsection (2A) and this subsection are repealed on 15 August 2020.
+(2B) *\[Repealed\]*
 
 (3) Each provision in the Code comes into force on the date stated in the notice that applies to the provision.
 
@@ -865,8 +865,8 @@ Section 9H(2A) and (2B) repealed on 15 August 2020.
 <details><summary>Amendment history</summary>
 
 - Section 9H: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
-- Section 9H(2A): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
-- Section 9H(2B): inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 9H(2A): repealed, on 15 August 2020, by [section 9H(2B)](#DLM6501325).
+- Section 9H(2B): repealed, on 15 August 2020, by [section 9H(2B)](#DLM6501325).
 
 </details>
 
@@ -7090,8 +7090,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 35](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340987)
 
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [Part 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184317)
@@ -7133,3 +7131,5 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
+
+Credit Contracts and Consumer Finance Act 2003 (2003 No 52): [section 9H(2B)](#DLM6501325)
