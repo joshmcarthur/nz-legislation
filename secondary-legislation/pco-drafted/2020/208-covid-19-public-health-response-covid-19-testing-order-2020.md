@@ -10,7 +10,15 @@ gazetted: "2020-08-14"
 
 # COVID-19 Public Health Response (COVID-19 Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/2020-08-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/208-covid-19-public-health-response-covid-19-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/208/en/2020-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 17 August 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [sections 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -32,11 +40,17 @@ This order comes into force at 11.59 pm on 14 August 2020.
 
 #### 3 Purpose
 
-The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring medical examination and testing for COVID-19, by no later than 11.59 pm on 17 August 2020, of persons who, since 11.59 pm on 21 July 2020, have carried out any of the following work:
+The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring medical examination and testing for COVID-19, by no later than 11.59 pm on 20 August 2020, of persons who, since 11.59 pm on 21 July 2020, have carried out any of the following work:
 
 - (a) work at an MIQF:
 - (b) work at an affected port:
 - (c) the transport to or from an MIQF of persons required to be in isolation or quarantine under the Air Border Order or the Maritime Border Order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, at 11.58 pm on 17 August 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+
+</details>
 
 <a id="LMS391291"></a>
 
@@ -48,9 +62,17 @@ In this order, unless the context otherwise requires,—
 
 **affected port** means the Port of Auckland or the Port of Tauranga
 
+**affected ship** means a ship with a person on board who is required to be isolated or quarantined in accordance with the Maritime Border Order
+
 **Air Border Order** means the [COVID-19 Public Health Response (Air Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/120-covid-19-public-health-response-air-border-order-2020.md)
 
 **community testing centre** means a place that is recognised by the Ministry of Health as a community testing centre for COVID-19
+
+**higher-risk worker**, in relation to an affected port, means a person who—
+
+- (a) is a pilot, or a stevedore, carrying out work on or around an affected ship; or
+- (b) carries out any other work at an affected port and has symptoms that suggest the presence of COVID-19; or
+- (c) boards or has boarded an affected ship at an affected port during the period beginning at 11.59 pm on 21 July 2020 and ending at the testing deadline.
 
 **managed isolation or quarantine facility** or **MIQF** means a facility that is designated by the New Zealand Government for use as a place of isolation or quarantine
 
@@ -59,6 +81,13 @@ In this order, unless the context otherwise requires,—
 **Port of Auckland** means the port operated by Ports of Auckland Limited
 
 **Port of Tauranga** means the port operated by Port of Tauranga Limited.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4 **affected ship**: inserted, at 11.58 pm on 17 August 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+- Clause 4 **higher-risk worker**: inserted, at 11.58 pm on 17 August 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+
+</details>
 
 <a id="LMS391292"></a>
 
@@ -78,7 +107,7 @@ This order applies in New Zealand.
 
 **Requirement**
 
-(1) An affected worker must report for, and submit to, medical examination and testing by no later than 11.59 pm on 17 August 2020 (the **testing deadline**) at—
+(1) An affected worker must report for, and submit to, medical examination and testing by no later than 11.59 pm on 20 August 2020 (the **testing deadline**) at—
 
 - (a) a community testing centre; or
 - (b) in the case of a person who carries out work at an MIQF or an affected port at any time after this order comes into force and before the testing deadline, at—
@@ -93,13 +122,16 @@ This order applies in New Zealand.
 - (b) work at an affected port, unless the exception in subclause (3) applies:
 - (c) the transport to or from an MIQF of persons required to be in isolation or quarantine under the Air Border Order or the Maritime Border Order.
 
-(3) A person who works at an affected port is not an affected worker if, throughout the period starting when this order comes into force and ending at the testing deadline, they are in isolation or quarantine on a ship under [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md) of the Maritime Border Order.
+(3) A person who works at an affected port is not an affected worker if the person—
 
-**Exceptions to requirement**
+- (a) is in isolation or quarantine on a ship under [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md) of the Maritime Border Order throughout the period beginning at 11.59 pm on 14 August 2020 and ending at the testing deadline; or
+- (b) is not a higher-risk worker.
+
+**Exemptions from requirement**
 
 (4) An affected worker is not required to report for, and submit to, medical examination and testing under this clause if the person has reported for, and submitted to, medical examination and testing during the period—
 
-- (a) starting after 11.59 am on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) came into force); and
+- (a) starting after 12.00 am on 12 August 2020; and
 - (b) ending immediately before this order comes into force.
 
 (5) An affected worker is not required to submit to medical examination and testing under this clause to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the place where the person reports for the examination and testing) determines would make it inappropriate for the person to undergo that examination and testing (or any part of it).
@@ -111,6 +143,15 @@ This order applies in New Zealand.
 **Infringement offence**
 
 (7) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(1): amended, at 11.58 pm on 17 August 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+- Clause 7(3): replaced, at 11.58 pm on 17 August 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+- Clause 7(4) heading: amended, at 11.58 pm on 17 August 2020, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+- Clause 7(4)(a): replaced, at 11.58 pm on 17 August 2020, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020 (LI 2020/210).
+
+</details>
 
 <a id="LMS391299"></a>
 
@@ -128,44 +169,24 @@ Dated at Wellington this 14th day of August 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
 
-<a id="LMS391303"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is the COVID-19 Public Health Response (COVID-19 Testing) Order 2020. Its purpose (*[clause 3](#LMS391273)*) is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring urgent testing for COVID-19 of those who, since 11.59 pm on 21 July 2020, have carried out any of the following work:
-
-- (a) work at a managed isolation or quarantine facility (**MIQF**):
-- (b) an affected port (defined in *[clause 4](#LMS391291)* as the Port of Auckland or the Port of Tauranga):
-- (c) the transport to or from an MIQF of persons required to be in isolation or quarantine under the Air Border Order or the Maritime Border Order (as defined in *[clause 4](#LMS391291)*).
-
-### Commencement
-
-This order comes into force at 11.59 pm on 14 August 2020 (*[clause 2](#LMS391272)*).
-
-Orders made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (**the Act**) must usually be published on the legislation website and notified in the *Gazette* at least 48 hours before they come into force. However, in accordance with [section 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act, this order is coming into force earlier than that because the Minister of Health is satisfied that the order is needed urgently to prevent or contain the outbreak or spread of COVID-19.
-
-### Revocation if not approved by House of Representatives
-
-This order must be approved by a resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act. If this does not happen, the order is revoked on the expiry of that period.
-
-### Effect of order
-
-This order requires certain workers to report for, and submit to, medical examination and testing by no later than 11.59 pm on 17 August 2020 (*[clause 7(1)](#LMS391296)*). In particular, it applies to a person (defined as an **affected worker** by *clause 7(2)*) who, at any time after 11.59 pm on 21 July 2020, carries out, or has carried out, any of the following work in any capacity (whether paid or unpaid):
-
-- (a) work at an MIQF:
-- (b) work at an affected port (unless the exception in *[clause 7(3)](#LMS391296)* applies):
-- (c) the transport to or from an MIQF of persons required to be in isolation or quarantine under the Air Border Order or the Maritime Border Order.
-
-There is an exception to the requirement to report for, and submit to, the examination and testing for any affected worker who has reported for, and submitted to, that examination and testing during the period starting at 11.59 am on 12 August 2020 (which is when the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) came into force) and ending immediately before this order comes into force (*[clause 7(4)](#LMS391296)*).
-
-There is also an exception to the requirement to submit to (but not an exception to the requirement to report for) the examination or testing for any affected worker whose physical or other needs would make it inappropriate for them to undergo the examination or testing, or any part of it (*[clause 7(5)](#LMS391296)*). Whether that exception applies in any case must be determined by a suitably qualified health practitioner in the course of carrying out work at the place where the affected worker reports for the examination and testing.
-
-A person who does not comply with the testing requirement commits an infringement offence under [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act (*[clause 7(7)](#LMS391296)*), and is liable to an infringement fee of $300 or a court-imposed fine of up to $1,000.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 August 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (COVID-19 Testing) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (COVID-19 Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/210-covid-19-public-health-response-covid-19-testing-amendment-order-2020.md) (LI 2020/210)
