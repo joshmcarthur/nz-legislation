@@ -10,9 +10,9 @@ gazetted: "2014-08-21"
 
 # Commodity Levies (Summerfruit) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/278/en/2018-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/278-commodity-levies-summerfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/278/en/2020-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2018
+**Version as at:** 18 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Commodity Levies (Summerfruit) Order 2014: revoked, on 18 August 2020, by [clause 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md) of the Commodity Levies (Summerfruit) Order 2020 (LI 2020/141).
+
+</details>
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the [Commodity Levies Act 1990](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM226673), His Excellency the Governor-General makes the following order, acting—
 
@@ -590,6 +596,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Commodity Levies (Summerfruit) Order 2020 (LI 2020/141): [clause 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/141-commodity-levies-summerfruit-order-2020.md)
 
 [Commodity Levies (Summerfruit) Amendment Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/216-commodity-levies-summerfruit-amendment-order-2018.md) (LI 2018/216)
 
