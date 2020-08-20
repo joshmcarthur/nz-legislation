@@ -10,7 +10,7 @@ gazetted: "2020-08-20"
 
 # COVID-19 Public Health Response (Alert Levels 3 and 2) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/222/en/2020-08-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/222/en/2020-08-20B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -54,7 +54,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **alert level 3 area** means the area within the boundaries of Auckland as determined by the Local Government (Auckland Boundaries) Determination 2010
 
-**alert level 3 requirements**, in relation to a business or service, means the requirements that apply to that business or service under [clauses 9](#LMS393936) [10](#LMS393942), [11](#LMS393945), and [18](#LMS393957)
+**alert level 3 requirements**, in relation to a business or service, means the requirements that apply to that business or service under [clauses 9](#LMS393936), [10](#LMS393942), [11](#LMS393945), and [18](#LMS393957)
 
 **businesses and services** includes—
 
@@ -766,6 +766,12 @@ Nothing in this order applies—
 
 The [COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md) (LI 2020/187) is revoked.
 
+2020-08-22
+
+[COVID-19 Public Health Response (Alert Levels 3 and 2) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/187-covid-19-public-health-response-alert-levels-3-and-2-order-2020.md)
+
+11.59 pm on 22 August 2020
+
 <a id="LMS393989"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -802,7 +808,7 @@ An exemption granted by the Director-General under [clause 27](https://github.co
 | --- | --- |
 | 1 | Transport services provided by any small passenger service vehicle, rental car services, or car share services |
 | 2 | Veterinary services and animal health and welfare services |
-| 3 | Services provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and other social services provided to support persons to maintain critical well-being and as crisis support for people who are unsafe or homeless: |
+| 3 | Services provided under the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and other social services provided to support persons to maintain critical well-being and as crisis support for people who are unsafe or homeless |
 | 4 | Courts and tribunals |
 
 <a id="LMS393993"></a>
