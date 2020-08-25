@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2020
+**Version as at:** 25 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -609,7 +609,10 @@ SR 2004/268 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 28 Payment of assistance during child’s absence
 
-(1) Childcare assistance may continue to be paid for the period set out in subclauses (2) and (3) during a child’s absence from an early childhood education programme or OSCAR programme if the programme charges a fee for holding open the places of children who are absent.
+(1) Childcare assistance may continue to be paid for the period set out in subclauses (2) and (3) during a child’s absence from an early childhood education programme or OSCAR programme—
+
+- (a) if the absence is due to COVID-19 requirements, and whether or not the programme charges a fee for holding open the places of children who are absent; or
+- (b) if the absence is due to the child’s medical condition, or is due to any other reason, and the programme charges a fee for holding open the places of children who are absent.
 
 (2) The period is calculated as—
 
@@ -618,10 +621,31 @@ SR 2004/268 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (3) The period must not exceed—
 
+- (aa) the weeks of the absence, if the absence is due to COVID-19 requirements; or
 - (a) 6 weeks, if the absence is due to the child’s medical condition; or
 - (b) 3 weeks, if the absence is due to any other reason.
 
+(4) In this regulation,—
+
+**available**, for the programme, if subclause (3)(aa) applies to the child, means that—
+
+- (a) the programme is attended by, and provided to, any other child, or any other children, to whom COVID-19 requirements do not apply; or
+- (b) the programme is not attended by, nor provided to, any children, because their absence is due to reasons that are or include COVID-19 requirements
+
+**COVID-19 requirements**, for a child or children, means requirements that apply to the child or children, and that are imposed—
+
+- (a) by or under an Act; and
+- (b) to prevent, or limit the risk of, the outbreak or spread of COVID-19.
+
 SR 2004/268 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/268-social-security-childcare-assistance-regulations-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28(1): replaced, on 25 August 2020, by [regulation 4(1)](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396289) of the Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020 (LI 2020/223).
+- Regulation 28(3)(aa): inserted, on 25 August 2020, by [regulation 4(2)](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396289) of the Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020 (LI 2020/223).
+- Regulation 28(4): inserted, on 25 August 2020, by [regulation 4(3)](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396289) of the Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020 (LI 2020/223).
+
+</details>
 
 <a id="LMS96307"></a>
 
@@ -6433,6 +6457,31 @@ The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affec
 
 </details>
 
+<a id="LMS399578"></a>
+
+## Part 6 Provision relating to Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 25 August 2020, by [regulation 5](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396290) of the Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020 (LI 2020/223).
+
+</details>
+
+<a id="LMS399577"></a>
+
+#### 10 Application of regulation 28(1)(a), (3)(aa), and (4)
+
+[Regulation 28(1)(a), (3)(aa), and (4)](#LMS96306) applies, on and after the commencement, on 25 August 2020, of the [Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396278), to a child who is eligible for childcare assistance regardless of whether the child became eligible for the assistance—
+
+- (a) before that commencement; or
+- (b) on or after that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 25 August 2020, by [regulation 5](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396290) of the Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020 (LI 2020/223).
+
+</details>
+
 <a id="LMS96977"></a>
 
 ## Schedule 2 Rates of childcare and OSCAR subsidies
@@ -7748,6 +7797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (COVID-19—Childcare Assistance) Amendment Regulations 2020](../2020/223-social-security-covid-19childcare-assistance-amendment-regulations-2020.md#LMS396278) (LI 2020/223)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
