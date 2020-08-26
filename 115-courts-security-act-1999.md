@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Courts Security Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/115-courts-security-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/115-courts-security-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/115-courts-security-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/115/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 14 October 1999
 
@@ -938,13 +938,13 @@ A court security officer who exercises any of the powers or duties in [sections 
 
 #### 33 Powers of other officials: court security officers may exercise
 
-(1) This section applies to any power or duty relating to security in a courtroom where proceedings are being heard that is given to any official other than a court security officer or a Police officer, for example, the power given to an officer of the court by [section 165](../2016/48-senior-courts-act-2016.md#DLM5759524) of the Senior Courts Act 2016.
+(1) This section applies to any power or duty relating to security in a courtroom where proceedings are being heard that is given to any official other than a court security officer or a Police officer, for example, the power given to an officer of the court by [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 of the Contempt of Court Act 2019.
 
 (2) A court security officer may exercise any such power or duty if the presiding judicial officer directs the officer, in specific language, to do so.
 
 <details><summary>Amendment history</summary>
 
-- Section 33(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 33(1): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -1012,6 +1012,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Courts Matters Act 2018 (2018 No 50): [Part 1](../2018/50-courts-matters-act-2018.md#DLM7371538)
 
