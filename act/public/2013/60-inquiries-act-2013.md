@@ -9,9 +9,9 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 26 August 2020
 
 **Assent:** 26 August 2013
 
@@ -540,11 +540,20 @@ Every person who commits an offence against [section 29(1)](#DLM1566174) is liab
 
 <a id="DLM1566177"></a>
 
-#### 31 Contempt proceedings
+#### 31 Application of Contempt of Court Act 2019
 
-(1) The Solicitor-General, on his or her own initiative or at the request of an inquiry, may commence proceedings in the High Court for contempt of an inquiry.
+(1) The Solicitor-General, on the Solicitor-General’s own initiative or at the request of an inquiry, may commence proceedings in the High Court—
+
+- (a) under [subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019; or
+- (b) under the inherent jurisdiction of the High Court to punish any contempt of an inquiry or enforce its processes, as described in [section 26(3)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of that Act.
 
 (2) In determining any proceedings commenced under subsection (1), the court may make any orders that it considers necessary and just to enable the inquiry to fulfil its purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM1566178"></a>
 
@@ -860,6 +869,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
