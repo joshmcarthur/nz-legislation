@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 5 May 2002
 
@@ -3692,7 +3692,7 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 (7) The following provisions of the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) apply, with all necessary modifications, to proceedings for an extended supervision order:
 
 - (a) [section 184](../2011/81-criminal-procedure-act-2011.md#DLM3360317) (criminal records):
-- (b) [section 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580) (contempt of court):
+- (b) *\[Repealed\]*
 - (c) [section 379](../2011/81-criminal-procedure-act-2011.md#DLM3360596) (proceedings not to be questioned for want of form).
 
 (8) Any summons, warrant, or other form for which the content is prescribed under [section 386](../2011/81-criminal-procedure-act-2011.md#DLM3360605) of the Criminal Procedure Act 2011 may, if modified appropriately, be used for the purposes of this section.
@@ -3711,6 +3711,7 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 - Section 107G(5)(b): amended, on 1 October 2007, by [section 58](../2007/28-parole-amendment-act-2007.md#DLM411426) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 107G(6): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(7): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 107G(7)(b): repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 - Section 107G(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 107G(10): amended, on 5 March 2012 (applying in relation to a proceeding for an offence that was commenced before that date), by [section 393](../2011/81-criminal-procedure-act-2011.md#DLM3865810) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -5190,6 +5191,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
