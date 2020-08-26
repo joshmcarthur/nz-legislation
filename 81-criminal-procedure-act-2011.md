@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 26 August 2020
 
 **Assent:** 17 October 2011
 
@@ -3372,13 +3372,14 @@ An order for a retrial under [section 151](#DLM3360243) or [154](#DLM3360264) ma
 
 (7) The power in subsection (6) may be exercised more than once.
 
-(8) Nothing in this section limits or affects any power or authority of the court to punish any witness for contempt of court.
+(8) Nothing in this section limits or affects any authority or power of the court to punish any witness under the [Contempt of Court Act 2019](../2019/44-contempt-of-court-act-2019.md#LMS24741).
 
 1957 No 87 [s 39](../1957/87-summary-proceedings-act-1957.md#DLM311640); 1961 No 43 [s 352](../1961/43-crimes-act-1961.md#DLM331497)
 
 <details><summary>Amendment history</summary>
 
 - Section 165(4): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 165(8): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -4003,7 +4004,17 @@ In this subpart, unless the context otherwise requires,—
 
 **name**, in relation to a person, means the person's name and any particulars likely to lead to the person's identification
 
-**suppression order** means an order under any of [sections 200](#DLM3360346), [202](#DLM3360349), and [205](#DLM3360354).
+**suppression order** means an order made under—
+
+- (a) any of [sections 199C](#LMS409654), [200](#DLM3360346), [202](#DLM3360349), and [205](#DLM3360354); or
+- (b) [section 199A(3)](#LMS409626) that varies the effect of automatic suppression in any proceedings; or
+- (c) [section 199B(1)](#LMS409636) or [199D(2)](#LMS409656).
+
+<details><summary>Amendment history</summary>
+
+- Section 194 **suppression order**: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM3360334"></a>
 
@@ -4101,6 +4112,115 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (e) conspiring with any person to commit any such offence.
 
 1961 No 43, [s 375A](../1961/43-crimes-act-1961.md#DLM331778)
+
+### Automatic suppression of previous convictions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+<a id="LMS409626"></a>
+
+#### 199A Automatic suppression of details of previous convictions
+
+(1) Once a proceeding has commenced for a category 3 offence or a category 4 offence (**offence A**), no person may publish details of any of the defendant’s previous convictions for any other offence except as permitted by or under this section.
+
+(2) The automatic suppression in subsection (1) remains in force, unless earlier lifted by the court, until—
+
+- (a) the jury delivers a verdict for offence A; or
+- (b) the charge for offence A is withdrawn, dismissed, stayed, or otherwise disposed of; or
+- (c) a Judge-alone trial starts for offence A.
+
+(3) However, the court may, by order made on application or on its own initiative,—
+
+- (a) lift the suppression before the trial:
+- (b) vary the effect of the suppression by permitting the publication of any details as specified in the order.
+
+(4) This section does not apply to information published before a proceeding is commenced, unless the court makes an order to that effect under [section 199B(1)](#LMS409636).
+
+<details><summary>Amendment history</summary>
+
+- Section 199A: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+<a id="LMS409636"></a>
+
+#### 199B Further provisions relating to automatic suppression
+
+(1) The court may order a person who hosts material on a website or other electronic retrieval system that can be accessed by a user to take down, or disable public access to, details of the defendant’s previous convictions on that website or other electronic retrieval system that is under the person’s control.
+
+(2) Whenever reasonably practicable, the person who hosts the material must be—
+
+- (a) served with the application for an order or notified that the court is considering making an order under subsection (1); and
+- (b) given an opportunity to be heard by the court.
+
+(3) An order made under subsection (1) expires with the expiry of the automatic suppression to which it relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 199B: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+### Temporary suppression of trial-related information
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+<a id="LMS409654"></a>
+
+#### 199C Court may temporarily suppress trial-related information
+
+(1) If a court is satisfied that publication of the information would be likely to create a real risk of prejudice to a fair trial, the court may make an order forbidding publication of any of the following information for any period that the court thinks necessary for that purpose:
+
+- (a) any specific information relating to matters of character of the defendant:
+- (b) any specific information relating to the previous convictions or matters of character of any person who—
+  - (i) may be called as a witness; or
+  - (ii) may be a victim of the offence; or
+  - (iii) is connected with the defendant:
+- (c) any other offence that the defendant is also currently charged with:
+- (d) any other specific information in relation to any trial.
+
+(2) Despite subsection (1), the court may make an interim order of the kind described in subsection (1) if the defendant advances an arguable case that publication would be likely to create a real risk of prejudice to a fair trial.
+
+(3) An interim order under subsection (2)—
+
+- (a) may be made or renewed only in the absence of an order made under subsection (1); and
+- (b) may be renewed only if the court is satisfied that publication would be likely to create a real risk of prejudice to a fair trial; and
+- (c) expires at the defendant’s next court appearance for the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 199C: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
+<a id="LMS409656"></a>
+
+#### 199D Further provisions relating to temporary suppression of trial-related information
+
+(1) The court may make an order under [section 199C](#LMS409654) at any time after the proceeding is commenced.
+
+(2) The court may limit the effect of an order under [section 199C](#LMS409654) by ordering a person who hosts material on a website or other electronic retrieval system that can be accessed by a user to only take down or disable access to specific information on that website or electronic retrieval system.
+
+(3) Whenever reasonably practicable, the person who hosts the material must be—
+
+- (a) served with the application for an order or notified that the court is considering making an order under subsection (2); and
+- (b) given an opportunity to be heard by the court.
+
+(4) Despite [section 208(1) or (2)](#DLM3360359), an order made under subsection (2) or [section 199C(1)](#LMS409654) expires when the defendant is convicted or acquitted, or the charge is otherwise disposed of.
+
+<details><summary>Amendment history</summary>
+
+- Section 199D: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 ### Suppression of names
 
@@ -4305,22 +4425,29 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 #### 209 Publication by or at request of Police, etc
 
-(1) Nothing in [sections 200 to 205](#DLM3360346) prevents publication by or at the request of any Police employee of the name, address, or occupation of any person who has escaped from lawful custody or has failed to attend any court when lawfully required to do so if that publication is made for the purpose of facilitating that person's recapture or arrest.
+(1) If a person has escaped from lawful custody or has failed to attend any court when lawfully required to do so,—
 
-(2) Nothing in [sections 200 to 205](#DLM3360346) prevents publication of the name, address, or occupation of any person, or any details of the offences charged to—
+- (a) nothing in [sections 200 to 205](#DLM3360346) prevents the publication by or at the request of any Police employee of the name, address, or occupation of that person if that publication is made for the purpose of facilitating that person’s recapture or arrest; and
+- (b) nothing in [sections 199A to 199D](#LMS409626) prevents publication by or at the request of any Police employee of any information suppressed under those provisions if that publication is made for the purpose of facilitating that person’s recapture or arrest.
+
+(2) Nothing in [sections 199A to 205](#LMS409626) prevents publication of any suppressed information to—
 
 - (a) any person assisting with the administration of the sentence imposed on the person or with the rehabilitation of the person; or
 - (b) any Police employee, or any officer or employee of the Department of Corrections or of the Ministry of Justice, who requires the information for the purposes of his or her official duties; or
 - (ba) any specified agency, corresponding Registrar, corresponding overseas agency, or affected person within the meaning of the [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463902) in accordance with [sections 43 to 45](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464026) of that Act; or
 - (c) any person who is conducting or proposing to conduct a public prosecution against the person for an offence, and who requires the information for the purposes of—
   - (i) deciding whether or not to commence proceedings; or
-  - (ii) conducting that public prosecution.
+  - (ii) conducting that public prosecution; or
+- (d) a lawyer acting for the defendant or for a co-defendant, or a representative acting for a defendant who is a corporation.
 
 1985 No 120 [s 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 209(1): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 209(2): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 - Section 209(2)(ba): inserted, on 14 October 2016, by [section 60](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922408) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
+- Section 209(2)(d): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -4343,9 +4470,17 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 #### 211 Offences and penalties
 
-(1) Every person commits an offence who knowingly or recklessly publishes any name, address, occupation, or other information in breach of a suppression order or in breach of any of [sections 201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352).
+(1) Every person commits an offence who knowingly or recklessly publishes any name, address, occupation, or other information in breach of—
 
-(2) Every person commits an offence who publishes any name, address, occupation, or other information in breach of a suppression order or in breach of any of [sections 201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352).
+- (a) a suppression order; or
+- (b) any of [sections 199A](#LMS409626), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
+- (c) an order made under [section 286](#DLM3360472) or [292](#DLM3865782).
+
+(2) Every person commits an offence who publishes any name, address, occupation, or other information in breach of—
+
+- (a) a suppression order; or
+- (b) any of [sections 199A](#LMS409626), [201](#DLM3360347), [203](#DLM3360350), and [204](#DLM3360352); or
+- (c) an order made under [section 286](#DLM3360472) or [292](#DLM3865782).
 
 (3) Subsection (2) does not apply to a person who hosts material on websites or other electronic retrieval systems that can be accessed by a user unless the specific information has been placed or entered on the site or system by that person.
 
@@ -4360,6 +4495,19 @@ For the purposes of this subpart, **publication** means publication in the conte
 - (b) in the case of a body corporate, to a fine not exceeding $50,000.
 
 (6) In a prosecution for an offence against subsection (2), it is not necessary for the prosecution to prove that the defendant intended to commit an offence.
+
+(7) A defendant has a defence to a charge under subsection (2) if the defendant proves that they—
+
+- (a) did not know or could not reasonably have known that the information published was suppressed; and
+- (b) removed the suppressed material as soon as practicable after becoming aware of the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 211(1): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 211(2): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 211(7): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM3360366"></a>
 
@@ -5393,7 +5541,13 @@ Every determination of a second appeal under this subpart by the High Court is f
 
 #### 282 Interpretation
 
-In this subpart, **suppression order** means an order made under [section 200](#DLM3360346), [202](#DLM3360349), or [205](#DLM3360354).
+In this subpart, **suppression order** means an order made under [section 199A(3)](#LMS409626), [199B(1)](#LMS409636), [199C](#LMS409654), [199D(2)](#LMS409656), [200](#DLM3360346), [202](#DLM3360349), or [205](#DLM3360354).
+
+<details><summary>Amendment history</summary>
+
+- Section 282(2): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM3360469"></a>
 
@@ -17339,6 +17493,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 10](../2019/56-statutes-amendment-act-2019.md#LMS58930)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 5](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158727)
 
