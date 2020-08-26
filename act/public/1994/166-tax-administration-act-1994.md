@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 20 December 1994
 
@@ -21186,13 +21186,13 @@ and does so—
 
 (1) A person who fails to comply with the terms of a court order made under [section 17H](#LMS181097) commits an offence against this Act.
 
-(2) A person who is convicted of an offence under subsection (1) is liable to the same penalties that may be imposed under [section 212](../2016/49-district-court-act-2016.md#DLM6942601) of the District Court Act 2016 for offences to which that section applies.
+(2) A person who commits an offence under subsection (1) is liable on conviction to imprisonment for a period not exceeding 3 months or a fine not exceeding $1,000 for each offence.
 
 <details><summary>Amendment history</summary>
 
 - Section 143G: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143G(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 143G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 143G(2): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -26885,7 +26885,7 @@ This schedule contains the following parts:
 
 (2) Information provided for the purpose in subclause (1)(a) may include, for example, information on tax defaults, tax-related penalties, and tax settlement agreements made with the Commissioner.
 
-(3) [Section 18](#DLM350412) does not prevent the regulator from disclosing sensitive revenue information to any officer or employee of an agency referred to in section 126(2) of the OIA, if the officer or employee is authorised by the agency to receive the information and the regulator has reasonable grounds to believe that the disclosure of that information is necessary for the purpose of managing national security and public order risks associated with transactions by overseas persons.
+(3) [Section 18](#DLM350412) does not prevent the regulator from disclosing sensitive revenue information to any officer or employee of an agency referred to in [section 126(2)](../2005/82-overseas-investment-act-2005.md#LMS359908) of the OIA, if the officer or employee is authorised by the agency to receive the information and the regulator has reasonable grounds to believe that the disclosure of that information is necessary for the purpose of managing national security and public order risks associated with transactions by overseas persons.
 
 (4) Despite subclause (1), the Commissioner may disclose information to the regulator only where it is reasonable and practical to do so, the information is readily available, and it is not undesirable to disclose the information.
 
@@ -28364,6 +28364,8 @@ COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020
 COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 (2020 No 8): [sections 32–34](../2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md#LMS327223)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [sections 192–240](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS246463), [266](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS275152)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 82–106](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS190850)
 
