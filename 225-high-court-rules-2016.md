@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-07-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 July 2020
+**Version as at:** 26 August 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -5176,18 +5176,24 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (a) that any pleading of the party in default be struck out in whole or in part:
 - (b) that judgment be sealed:
 - (c) that the proceeding be stayed in whole or in part:
-- (d) that the party in default be committed:
+- (d) that the party in default be fined, ordered to do community work, or committed to prison under [section 16](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019:
 - (e) if any property in dispute is in the possession or control of the party in default, that the property be sequestered:
 - (f) that any fund in dispute be paid into court:
 - (g) the appointment of a receiver of any property or of any fund in dispute.
 
-(3) An order must not be enforced by committal unless the order has been served personally on the party in default or that party had notice or knowledge of the order within sufficient time for compliance with the order.
+(3) An interlocutory order may only be enforced by the following (in accordance with [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019):
+
+- (a) an order imposing a fine or community work:
+- (b) a warrant committing the person to prison:
+- (c) a sequestration order.
 
 1908 No 89 Schedule 2 r 258
 
 <details><summary>Amendment history</summary>
 
 - Rule 7.48(1): replaced, on 4 February 2013, by [rule 11](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4895515) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 7.48(2)(d): amended, on 26 August 2020, by [rule 4(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355443) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 7.48(3): replaced, on 26 August 2020, by [rule 4(2)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355443) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
 </details>
 
@@ -5468,7 +5474,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest calculated in accordance with (or on a basis that ensures it does not exceed interest calculated in accordance with) [Schedule 2](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943385) of the Interest on Money Claims Act 2016.
 
-(4) This rule does not limit the powers of the court to enforce orders or to punish contempt.
+(4) This rule does not limit the powers of the court to enforce orders.
 
 (5) Subclause (3) does not limit subclause (1) or (2).
 
@@ -5477,6 +5483,7 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 <details><summary>Amendment history</summary>
 
 - Rule 7.65(3): amended, on 1 January 2018, by [section 29](../../../act/public/2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+- Rule 7.65(4): amended, on 26 August 2020, by [rule 5](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355444) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
 </details>
 
@@ -6468,17 +6475,15 @@ A document that should have been included in a party's affidavit of documents ma
 
 <a id="DLM6951793"></a>
 
-#### 8.33 Contempt of court
+#### 8.33 Enforcement of order
 
-(1) Every person is guilty of contempt of court who, being a person against whom a discovery order or other order under this subpart has been made, wilfully and without lawful excuse disobeys the order or fails to ensure the order is complied with.
+(1) A discovery order or other order made under this subpart may be enforced under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 against any person who is required to comply with that order.
 
-(2) This rule does not limit or affect any power or authority of the court to punish a person for contempt of court.
-
-1908 No 89 Schedule 2 r 8.42 prior to 1 February 2012
+(2) This rule does not limit or affect any power or authority of the court to punish a person for not complying with a court order.
 
 <details><summary>Amendment history</summary>
 
-- Rule 8.33: replaced, on 1 February 2012, by [rule 4](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4047947) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
+- Rule 8.33: replaced, on 26 August 2020, by [rule 6](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355446) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
 </details>
 
@@ -8639,6 +8644,32 @@ A Judge must not preside at the hearing of a matter by video link under [rule 10
 
 </details>
 
+<a id="LMS411046"></a>
+
+### Subpart 7 Disruptive behaviour
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7: inserted, on 26 August 2020, by [rule 7](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355449) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411045"></a>
+
+#### 10.27 Disruptive behaviour relating to court proceedings
+
+(1) A warrant committing an offender to prison under [section 11(5)(b)(i)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of the Contempt of Court Act 2019 must be in [form E 9A](#LMS411282).
+
+(2) An order imposing a fine on an offender under [section 11(5)(b)(ii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of that Act must be in [form E 9B](#LMS411391).
+
+(3) An order requiring an offender to do community work under [section 11(5)(b)(iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of that Act must be in [form E 9C](#LMS411392).
+
+<details><summary>Amendment history</summary>
+
+- Rule 10.27: inserted, on 26 August 2020, by [rule 7](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355449) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
 <a id="DLM6952025"></a>
 
 ## Part 11 Judgment
@@ -10637,6 +10668,7 @@ A court order, except an order made on an interlocutory application, may be enfo
 - (c) a sale order:
 - (d) a possession order:
 - (e) an arrest order:
+- (ea) a committal warrant, or an order imposing a fine or community work, made in accordance with [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019:
 - (f) a sequestration order.
 
 (2) Subclause (1) is subject to the rules in this Part.
@@ -10644,6 +10676,12 @@ A court order, except an order made on an interlocutory application, may be enfo
 (3) No enforcement process may be issued until any period specified in the judgment for payment or performance has expired.
 
 1908 No 89 Schedule 2 r 547; Civil Procedure Rules 1998 r 70.2 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.3(1)(ea): inserted, on 26 August 2020, by [rule 8](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355450) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952249"></a>
 
@@ -10812,9 +10850,15 @@ In [rules 17.12 to 17.20](#DLM6952265), unless the context otherwise requires,�
 
 (6) An order under this rule must contain a notice in the following terms:
 
-“You must obey this order. If you do not, you may be sent to prison for contempt of court.”
+“You must obey this order. If you do not, you may be arrested and brought before the court. The order may then be enforced against you under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 and you may be fined, sent to prison, or ordered to do community work for not complying with the order of the court.”
 
 1908 No 89 Schedule 2 r 621; Civil Procedure Rules 1998 rr 71.2, 71.6 (UK); Practice Direction Supplementing Part 71 of the Civil Procedure Rules 1998 paras 4.1, 5.1 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.12(6): replaced, on 26 August 2020, by [rule 9](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355451) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952266"></a>
 
@@ -10896,9 +10940,15 @@ Civil Procedure Rules 1998 r 71.7 (UK)
 - (a) the order is suspended provided the examinee—
   - (i) attends the court or any person whom the court has appointed for examination at a time and place specified in the order; and
   - (ii) complies with all the terms of the arrest order and the order for examination; and
-- (b) if the examinee fails to comply with any term on which the arrest order is suspended, the examinee may be brought before a Judge so that the Judge may consider whether to commit the examinee to prison.
+- (b) if the examinee fails to comply with any term on which the arrest order is suspended, the examinee may be brought before a Judge so that the Judge may consider whether to impose a sanction under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019, which may result in the Judge imposing a fine, a term of imprisonment, or a period of community work on the examinee.
 
 Civil Procedure Rules 1998 r 71.8 (UK)
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.18(4)(b): replaced, on 26 August 2020, by [rule 10](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355452) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952272"></a>
 
@@ -10916,14 +10966,18 @@ Civil Procedure Rules 1998 r 71.8 (UK)
 
 #### 17.20 Discharge of arrest order
 
-(1) When an examinee is brought before a Judge on a warrant under [rule 17.19(3)](#DLM6952272), the Judge must discharge the arrest order unless the Judge is satisfied beyond reasonable doubt that—
+(1) When an examinee is brought before a Judge on a warrant under [rule 17.19(3)](#DLM6952272), the Judge must discharge the arrest order unless the Judge is satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met in respect of both—
 
-- (a) the examinee has failed to comply with—
-  - (i) the original order to attend court; and
-  - (ii) the terms on which the arrest order was suspended; and
-- (b) both orders have been served on the examinee.
+- (a) the original order to attend court; and
+- (b) the terms on which the arrest order was suspended.
 
-(2) If the Judge does not discharge the arrest order, the Judge may commit the examinee to prison for a term of imprisonment of not more than 3 months.
+(2) If the Judge does not discharge the arrest order, the Judge may issue a warrant, impose a fine, or make an order under [section 16(4)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.20: replaced, on 26 August 2020, by [rule 11](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355454) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952274"></a>
 
@@ -11873,24 +11927,35 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 #### 17.84 Power to issue arrest order
 
-(1) In this subpart, an **original court order** means, whether or not the order is in a judgment, a court order to do or abstain from doing something that is not paying a sum of money.
+(1) In this subpart, **original court order** has the same meaning as court order in [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019.
 
-(2) If a party has been served with an original court order but does not comply, a Judge may issue an order arresting the non-complying party on the application of a party entitled to the benefit of that order.
+(2) Where an application has been made to the court to enforce an original court order by any person entitled to make an application under [section 16(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019, a Judge may issue an order arresting the non-complying party if satisfied that the non-complying party has been served with an original court order and has not complied with it.
 
-1908 No 89 Schedule 2 r 608
+<details><summary>Amendment history</summary>
+
+- Rule 17.84: replaced, on 26 August 2020, by [rule 12](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355457) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952361"></a>
 
-#### 17.85 Power to commit to prison for disobedience
+#### 17.85 Court may impose sanctions for non-compliance with original court order
 
-(1) A court may commit to prison a party brought before the court on an arrest order unless the party complies with the original court order.
+(1) Where a party is brought before the court on an arrest order, the court may, if satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met, impose a sanction under section 16(4) of that Act unless the party complies with the original court order.
 
-(2) A court may commit a party to prison under subclause (1) for a term that—
+(2) A warrant committing a person to prison under [section 16(4)(a)(i)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of that Act must be in [form E 9D](#LMS411393).
 
-- (a) the court considers necessary; and
-- (b) is allowed by law.
+(3) An order imposing a fine on a person under [section 16(4)(a)(ii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of that Act must be in [form E 9E](#LMS411394).
 
-1908 No 89 Schedule 2 r 609
+(4) An order requiring a person to do community work under [section 16(4)(a)(iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of that Act must be in [form E 9F](#LMS411395).
+
+(5) A sequestration order issued under [section 16(4)(b)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of that Act must be in [form E 10](#DLM6953196).
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.85: replaced, on 26 August 2020, by [rule 13](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355459) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952362"></a>
 
@@ -11900,24 +11965,37 @@ If a judgment orders a party to pay a sum of money and to deliver possession of 
 
 (2) The sequestrator must obtain the rents and profits from the property until—
 
-- (a) the party clears the party’s contempt of court in the way specified in the order; or
+- (a) the party complies with the original court order or an order to pay money into court in the way specified in the order; or
 - (b) the court orders otherwise.
 
 (3) A sequestration order may be in [form E 10](#DLM6953196).
 
 1908 No 89 Schedule 2 r 552
 
+<details><summary>Amendment history</summary>
+
+- Rule 17.86(2)(a): replaced, on 26 August 2020, by [rule 14](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355460) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
 <a id="DLM6952363"></a>
 
-#### 17.87 Power to issue sequestration order
+#### 17.87 Court may issue sequestration order
 
-(1) If a party has been served with an original court order or an order to pay money into court but does not comply, the court may issue a sequestration order against the property of the non-complying party.
+(1) Where the court is satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 have been met, the court may issue a sequestration order against the property of the non-complying party.
 
 (2) The court can issue a sequestration order under subclause (1) only on notice to the non-complying party.
 
 (3) The court must appoint a sequestrator of the property and the provisions of [rules 7.61 to 7.67](#DLM6951681) apply, with all necessary modifications, as if the sequestrator were a receiver.
 
 1908 No 89 Schedule 2 r 610
+
+<details><summary>Amendment history</summary>
+
+- Rule 17.87 heading: amended, on 26 August 2020, by [rule 15(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355461) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+- Rule 17.87(1): replaced, on 26 August 2020, by [rule 15(2)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355461) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952364"></a>
 
@@ -12344,6 +12422,7 @@ Applications to the court under the following enactments must be made by origina
 - (a) the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than [article 35](../../../act/public/1996/99-arbitration-act-1996.md#DLM405760) of Schedule 1 and [clause 5](../../../act/public/1996/99-arbitration-act-1996.md#DLM405767) of Schedule 2 of that Act):
 - (b) [section 21(1)(a) and (b)](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309939) and [Parts 3](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309953), [4](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309966), and [5](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM309982) of the Charitable Trusts Act 1957:
 - (c) [sections 228(1)(d)](../../../act/public/1993/105-companies-act-1993.md#DLM321171), [233(1)(c)](../../../act/public/1993/105-companies-act-1993.md#DLM321176), 233(2)(c), [236](../../../act/public/1993/105-companies-act-1993.md#DLM321187), [290](../../../act/public/1993/105-companies-act-1993.md#DLM321971), [294(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322302), [295](../../../act/public/1993/105-companies-act-1993.md#DLM322303), [299](../../../act/public/1993/105-companies-act-1993.md#DLM322321), and [329](../../../act/public/1993/105-companies-act-1993.md#DLM322857), and [Part 15A](../../../act/public/1993/105-companies-act-1993.md#DLM321191) of the Companies Act 1993:
+- (ca) [section 16(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019:
 - (d) [sections 34](../../../act/public/2006/38-coroners-act-2006.md#DLM377556), [41](../../../act/public/2006/38-coroners-act-2006.md#DLM377574), [75](../../../act/public/2006/38-coroners-act-2006.md#DLM377817), [95](../../../act/public/2006/38-coroners-act-2006.md#DLM377840), [97](../../../act/public/2006/38-coroners-act-2006.md#DLM377842), and [126](../../../act/public/2006/38-coroners-act-2006.md#DLM377880) of the Coroners Act 2006:
 - (e) [sections 58](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144994) and [59](../../../act/public/1989/11-corporations-investigation-and-management-act-1989.md#DLM144995) of the Corporations (Investigation and Management) Act 1989:
 - (ea) [sections 32](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559905) and [33](../../../act/public/2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559907) of the Cultural Property (Protection in Armed Conflict) Act 2012:
@@ -12381,6 +12460,7 @@ Applications to the court under the following enactments must be made by origina
 <details><summary>Amendment history</summary>
 
 - Rule 19.2(c): amended, on 1 August 2019, by [rule 8(1)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Rule 19.2(ca): inserted, on 26 August 2020, by [rule 16](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355462) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 - Rule 19.2(d): amended, on 1 September 2017, by [rule 22](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374039) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
 - Rule 19.2(ea): inserted, on 1 July 2013, by [rule 4](../2013/196-high-court-cultural-property-protection-in-armed-conflict-act-2012-amendment.md#DLM5193613) of the High Court (Cultural Property (Protection in Armed Conflict) Act 2012) Amendment Rules 2013 (SR 2013/196).
 - Rule 19.2(g): replaced, on 1 March 2017, by [section 183(a)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
@@ -12866,7 +12946,7 @@ Despite [rule 20.6(1)(c)](#DLM6952451), the court may dispense with service on a
 
 #### 20.12 Dismissal or stay or abandonment of appeal or cross-appeal
 
-(1) The court may, on application, dismiss or stay an appeal or a cross-appeal if the court is satisfied that the appellant or the respondent has failed to proceed with it, or has failed to comply with a direction under [rule 7.5](#DLM6951598).
+(1) The court may, on application, dismiss or stay an appeal or a cross-appeal if the court is satisfied that the appellant or the respondent has failed to proceed with it, or has failed to comply with a direction under [rule 7.15](#DLM6951619).
 
 (2) The appeal is taken to have been dismissed, subject to the respondent’s right to apply for an order as to costs, if the appellant signs, files, and serves on every other party a statement to the effect that the appellant abandons the appeal.
 
@@ -15392,9 +15472,13 @@ The party filing the memorandum of appearance must—
 
 #### 25.18 Solicitor’s undertaking
 
-A solicitor who, on behalf of any person, undertakes in writing to give security or to pay money into court instead of bail in an action *in rem*, and fails to fulfil that undertaking, is liable to punishment for contempt of court.
+A written undertaking by a solicitor to give security or to pay money into court instead of bail in an action *in rem* given by a solicitor on behalf of any person may be enforced under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 if the solicitor fails to comply with that undertaking.
 
-1908 No 89 Schedule 2 r 773(12)
+<details><summary>Amendment history</summary>
+
+- Rule 25.18: replaced, on 26 August 2020, by [rule 17](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355464) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952747"></a>
 
@@ -15813,16 +15897,20 @@ A warrant of arrest is valid for 6 months beginning on the day of issue unless s
 
 <a id="DLM6952777"></a>
 
-#### 25.40 Contempt to move ship under arrest
+#### 25.40 Breach of court order to move ship under arrest
 
 (1) This rule applies to—
 
-- (a) the master of a ship having notice of the issue of a warrant of arrest of the ship:
-- (b) any other person having notice of the arrest of the ship.
+- (a) the master of a ship who has been given notice of the issue of a warrant of arrest of the ship:
+- (b) any other person who has been given notice of the arrest of the ship.
 
-(2) It is contempt of court for the master or other person to move the ship from where it is lying without the consent of the Registrar.
+(2) It is a breach of an order of the court for the master or other person to move the ship from where it is lying without the consent of the Registrar, and enforcement action may be taken under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 against any person who moves an arrested ship.
 
-1908 No 89 Schedule 2 r 776(11)
+<details><summary>Amendment history</summary>
+
+- Rule 25.40: replaced, on 26 August 2020, by [rule 18](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355466) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
 
 <a id="DLM6952778"></a>
 
@@ -16205,7 +16293,7 @@ The grounds of the appeal may be subsequently amended by leave of the court.
 
 #### 26.9 Record of arbitration
 
-(1) This rule and [rule 26.10](#DLM6952818) apply if the court gives a direction under [rule 7.5(7)(d)(i)](#DLM6951598) at a case management conference or at any other time.
+(1) This rule and [rule 26.10](#DLM6952818) apply if the court gives a direction under [rule 7.15(1)(d)(i)](#DLM6951619) at a case management conference or at any other time.
 
 (2) The record of the arbitration comprises any—
 
@@ -16247,7 +16335,7 @@ The grounds of the appeal may be subsequently amended by leave of the court.
 
 #### 26.11 Transcript of evidence
 
-(1) This rule and [rule 26.12](#DLM6952820) apply if the court gives a direction under [rule 7.5(7)(d)(ii)](#DLM6951598) at a case management conference or at any other time.
+(1) This rule and [rule 26.12](#DLM6952820) apply if the court gives a direction under [rule 7.15(1)(d)(ii)](#DLM6951619) at a case management conference or at any other time.
 
 (2) The court may order that a transcript be made of any recorded evidence given in the arbitration—
 
@@ -19146,7 +19234,7 @@ And \[*full name, place of residence, occupation*\]
 | Timaru | Te Tihi-o-Maru |
 | Wellington | Te Whanganui-a-Tara |
 | Whanganui | Whanganui |
-| Whangarei | Whangārei-terenga-parāoa |
+| Whangārei | Whangārei-terenga-parāoa |
 
 <details><summary>Amendment history</summary>
 
@@ -21733,19 +21821,226 @@ Signature:
 
 </details>
 
+<a id="LMS411282"></a>
+
+### E 9A Warrant of committal for disruptive behaviour relating to court proceedings
+
+[r 10.27(1)](#LMS411045)
+
+Before the Honourable Justice \[*name, date*\]
+
+###### **To** the Sheriff at \[*place*\], and to each and every constable in New Zealand, and to the manager of the \[*specify prison\]*\] at \[*place*\]
+
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the High Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\* and was ordered to stand committed for \[*period*\] to the prison at \[*place*\] for the offence.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) This court therefore orders you, the Sheriff and others, to take \[*name*\] and to deliver that person to the manager of the prison, together with this warrant, and you, the manager, to receive \[*name*\] and to keep that person safely in the prison for \[*period of time*\] from the arrest under this warrant, or until that person is sooner discharged by order of this court.
+
+Date:
+
+Signature:
+
+(High Court Judge)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9A: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411391"></a>
+
+### E 9B Order for fine for disruptive behaviour relating to court proceedings
+
+[r 10.27(2)](#LMS411045)
+
+*Complete and insert the heading as set out in [form G 1](#DLM6953087)*.
+
+Before the Honourable Justice \[*name, date*\]
+
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the High Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) This court orders that \[*name*\] pay a fine of $\[*amount*\].
+- (3) This court also orders that immediately on \[*date*\] \[*name*\] pay to the Registrar of this court the fine of $\[*amount*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9B: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411392"></a>
+
+### E 9C Order for community work for disruptive behaviour relating to court proceedings
+
+[r 10.27(3)](#LMS411045)
+
+*Complete and insert the heading as set out in [form G 1](#DLM6953087)*.
+
+Before the Honourable Justice \[*name, date*\]
+
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the High Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) This court orders that \[*name*\] complete \[*period of time*\] of community work for the offence.
+- (3) The starting date of the sentence is the date of this order.
+- (4) This court also orders that \[*name*\] must report to a probation officer in the probation area in which the offender resides as soon as practicable, and **not later than 72 hours after the start of the sentence of community work**.
+- (5) The offender must work as directed by the probation officer until the sentence is complete.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9C: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411393"></a>
+
+### E 9D Warrant of committal for failing to comply with court order
+
+[r 17.85(2)](#DLM6952361)
+
+Before the Honourable Justice \[*name, date*\]
+
+###### **To** the Sheriff at \[*place*\] and/a constable at \[*place*\]\*
+
+|  |
+| --- |
+| \*Select one. |
+
+**To** the manager of the prison at \[*place*\]
+
+- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an order of this court.
+- (2) You, the bailiff/constable\*, are therefore ordered to arrest \[*name*\] and safely convey and deliver that person to the manager of the prison at \[*place*\], and you, the manager, are ordered to receive \[*name*\] and keep that person safely in the prison for the term of \[*period of time*\] or until that person is sooner discharged by order of this court.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9D: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411394"></a>
+
+### E 9E Order for fine for failing to comply with court order
+
+[r 17.85(3)](#DLM6952361)
+
+*Complete and insert the heading as set out in [form G 1](#DLM6953087)*.
+
+Before the Honourable Justice \[*name, date*\]
+
+**To** \[*full name*\] of \[*address*\]
+
+- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an order of that court.
+- (2) This court orders that you pay a fine of $\[*amount*\].
+- (3) This court also orders that immediately on \[*date*\] you pay to the Registrar of this court the fine of $\[*amount*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9E: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
+<a id="LMS411395"></a>
+
+### E 9F Order for community work for failing to comply with court order
+
+[r 17.85(4)](#DLM6952361)
+
+*Complete and insert the heading as set out in form G 1*.
+
+Before the Honourable Justice \[*name, date*\]
+
+**To** \[*full name*\] of \[*address*\]
+
+- (1) At the sitting of the \[*specify court*\] at \[*place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an order of the court.
+- (2) The date on which the sentence is imposed is \[*date*\].
+- (3) You must report in person to a probation officer in the probation area closest to you as soon as possible, and **not later than 72 hours after the date on which the sentence is imposed**.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form E 9F: inserted, on 26 August 2020, by [rule 19(1)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
+
+</details>
+
 <a id="DLM6953196"></a>
 
 ### E 10 Sequestration order
 
-[r 17.86(3)](#DLM6952362)
+[rr 17.85(5)](#DLM6952361), [17.86(3)](#DLM6952362)
 
 Before the Honourable Justice \[*name, date*\]
+
+<a id="LMS411377"></a>
 
 ###### **To** the Sheriff at \[*place*\]
 
 This court orders that you are appointed sequestrator and authorised and required to enter and take possession of all the land and chattels of \[*name of liable party*\] (the liable party). The sequestrator must obtain the rents and profits from the property until—
 
-- (a) the liable party clears that party’s contempt of court in the way specified in the original court order made at \[*place, date*\]; or
+- (a) the liable party complies with the original court order in the way specified in the original court order made at \[*place, date*\]; or
 - (b) the court orders otherwise.
 
 Date:
@@ -21760,7 +22055,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form E 10: amended, on 1 January 2011, by [rule 30](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329054) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form E 10: replaced, on 26 August 2020, by [rule 19(2)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
 </details>
 
@@ -24088,13 +24383,13 @@ Signature:
 
 \[*Name of ship or property*\]
 
-- (1) The ship named/property described\* above is in custody or possession of the Registrar of the High Court of New Zealand by virtue of a warrant of arrest from this court.
+- (1) The ship named/property described\* above is in custody or possession of the Registrar of the High Court of New Zealand under a warrant of arrest from this court.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (2) A person who attempts to remove the property or interfere with it without the written authority of the Registrar, or of the Registrar’s officers or agents, will be in contempt of court.
+- (2) A person who attempts to remove the property or interfere with it without the written authority of the Registrar, or of the Registrar’s officers or agents, will breach the order of the court.
 
 Date:
 
@@ -24108,7 +24403,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form AD 10: amended, on 1 January 2011, by [rule 24](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329048) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
+- Schedule 1 form AD 10: replaced, on 26 August 2020, by [rule 19(3)](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355467) of the High Court (Contempt of Court) Amendment Rules 2020 (LI 2020/124).
 
 </details>
 
@@ -26586,6 +26881,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [High Court Amendment Rules 2020](../2020/125-high-court-amendment-rules-2020.md#LMS361261) (LI 2020/125)
+
+[High Court (Contempt of Court) Amendment Rules 2020](../2020/124-high-court-contempt-of-court-amendment-rules-2020.md#LMS355436) (LI 2020/124)
 
 [High Court (COVID-19 Preparedness) Amendment Rules 2020](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332612) (LI 2020/59)
 
