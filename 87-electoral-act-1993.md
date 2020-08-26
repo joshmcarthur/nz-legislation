@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 17 August 1993
 
@@ -13002,13 +13002,22 @@ At the same time as the court gives its certificate at the conclusion of the tri
 
 (1) Witnesses may be summoned and sworn on the trial of an election petition to which [section 229(3)](#DLM310428) applies in the same manner, as nearly as circumstances admit, as in the trial of an ordinary action.
 
-(2) The High Court may by order require any person who appears to the court to have been concerned in the election to attend as a witness, and every person who refuses to obey any such order shall be guilty of contempt of court.
+(2) The High Court may by order require any person who appears to the court to have been concerned in the election to attend as a witness.
+
+(2A) [Section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 applies to a person who refuses or fails to comply with an order to attend as a witness.
 
 (3) The court may examine any person so required to attend or any person in court, although he or she is not called or examined by any party to the petition.
 
 (4) After the examination of a witness as aforesaid by the court, he or she may be cross-examined by or on behalf of the petitioner and respondent, or either of them.
 
 1956 No 107 s 173
+
+<details><summary>Amendment history</summary>
+
+- Section 247(2): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 247(2A): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM310452"></a>
 
@@ -15124,6 +15133,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 Electoral Amendment Act 2020 (2020 No 2): [Part 1](../2020/2-electoral-amendment-act-2020.md#LMS234393)
 
 [Electoral Amendment Act 2019](../2019/72-electoral-amendment-act-2019.md#LMS284935) (2019 No 72)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Local Electoral Matters Act 2019 (2019 No 7): [Part 2](../2019/7-local-electoral-matters-act-2019.md#LMS31191)
 
