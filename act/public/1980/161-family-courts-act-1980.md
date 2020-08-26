@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Court Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/161-family-courts-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/161-family-courts-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/161-family-courts-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/161/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Former title:** Family Courts Act 1980
 
@@ -598,6 +598,23 @@ Notwithstanding anything in [section 11](#DLM42279), the District Court may—
 
 </details>
 
+<a id="LMS410259"></a>
+
+#### 15A Application of Contempt of Court Act 2019
+
+(1) [Subparts 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) and [4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to proceedings of the Family Court.
+
+(2) Those provisions apply to proceedings of the Family Court as if—
+
+- (a) references to a court include the Family Court; and
+- (b) references to a judicial officer or to a Judge include Judges of the Family Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
 <a id="DLM42293"></a>
 
 #### 16 Application of District Court Act 2016
@@ -961,6 +978,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
