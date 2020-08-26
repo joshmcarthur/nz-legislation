@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 29 August 2006
 
@@ -2734,6 +2734,8 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 (5) The [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), so far as it is applicable and with the necessary modifications, applies to the powers, privileges, authorities, and immunities conferred on coroners by this section.
 
+(5A) A coroner exercising the power under subsection (3)(e) has the same powers that a Judge has under [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 of the Contempt of Court Act 2019, and subpart 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of that Act apply with the necessary modifications.
+
 (6) Evidence given by a person (whether at an inquest or otherwise) on oath or affirmation administered by a coroner under this section must, for the purposes of [section 108](../1961/43-crimes-act-1961.md#DLM328793) of the Crimes Act 1961 (which relates to perjury), be treated as having been given as evidence in a judicial proceeding on oath.
 
 (7) Nothing in this section limits any power of a coroner under any other enactment or the application of the [Inferior Courts Procedure Act 1909](../1909/13-inferior-courts-procedure-act-1909.md#DLM176584) (which makes further provision for the validity of the judicial proceedings of inferior courts notwithstanding technical or formal errors) in respect of the exercise by a coroner of any judicial authority conferred on the coroner by this Act.
@@ -2744,6 +2746,7 @@ The chief coroner must, after consulting the Attorney-General, develop and publi
 
 - Section 117(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 117(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 117(5A): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -3811,6 +3814,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 [Coroners (Access to Body of Dead Person) Amendment Act 2018](../2018/60-coroners-access-to-body-of-dead-person-amendment-act-2018.md#LMS22769) (2018 No 60)
 
