@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 19 August 2000
 
@@ -9555,29 +9555,25 @@ of a statutory power or statutory power of decision (as defined by [section 4](.
 
 <a id="DLM60995"></a>
 
-#### 196 Contempt of court or Authority
+#### 196 Application of Contempt of Court Act 2019
 
-(1) This section applies if any person—
+(1) [Subparts 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) and [4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to proceedings of the Employment Court and the Employment Relations Authority.
 
-- (a) wilfully insults a member of the Authority, a Judge, an officer of the Authority, a Registrar of the court, any other officer of the court, or any witness during his or her sitting or attendance in the Authority or the court, or in going to or returning from the Authority or the court; or
-- (b) wilfully interrupts the proceedings of the Authority or the court or otherwise misbehaves in an investigation meeting or a hearing of the Authority or the court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the Authority or the court in the course of an investigation meeting or the hearing of any proceedings.
+(2) Those provisions apply to proceedings of the Employment Court as if—
 
-(2) If this section applies,—
+- (a) references to a court include the Employment Court; and
+- (b) references to a Judge or judicial officer include a Judge of the Employment Court; and
+- (c) references to an officer of the court include an officer of the Employment Court.
 
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of the Authority or a Judge, take the person into custody and detain him or her until the rising of the Authority or the court; and
-- (b) the Judge may, if he or she thinks fit, sentence the person to—
-  - (i) imprisonment for a period not exceeding 3 months; or
-  - (ii) a fine not exceeding $5,000 for each offence; and
-- (c) in default of payment of any such fine, the Judge may direct that the offender be imprisoned for any period not exceeding 3 months, unless the fine is sooner paid.
+(3) Those provisions apply to proceedings of the Employment Relations Authority as if—
 
-(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
-
-2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
+- (a) references to a judicial officer include the Employment Relations Authority; and
+- (b) references to disrupting the proceedings of a court or disobeying any order or direction of the court made in the course of the hearing of any proceedings include disruption of the proceedings of the Authority and disobedience of any order or direction of the Authority given in the course of the hearing of any proceedings; and
+- (c) a disruption of the proceedings of the Authority includes the disruption of an investigation meeting held by the Authority.
 
 <details><summary>Amendment history</summary>
 
-- Section 196: replaced, on 1 March 2017, by [section 6](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944134) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
+- Section 196: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -13892,6 +13888,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 1](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83686)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 [Employment Relations (Triangular Employment) Amendment Act 2019](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#DLM4427100) (2019 No 36)
 
