@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 17 October 2016
 
@@ -1973,11 +1973,17 @@ In this Part,—
 
 **appeal** means an appeal under [section 124](#DLM6942447)
 
-**decision** includes a judgment and an interim or a final order, but does not include an order under [section 212](#DLM6942601) (which relates to an order for contempt of court)
+**decision** includes a judgment and an interim or a final order
 
 **make** includes give.
 
 1947 No 16 [s 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 123 **decision**: amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM6942447"></a>
 
@@ -2098,10 +2104,17 @@ For the purposes of enforcement proceedings, a judgment or an order of the High 
 The types of enforcement proceeding in the court are—
 
 - (a) a proceeding to enforce a judgment or an order for the payment of money (*see* [section 133](#DLM6942460)):
-- (b) a proceeding to enforce a judgment or an order (*see* [section 134](#DLM6942461)):
-- (c) a proceeding to enforce a discovery order made under [section 105](#DLM6942409) or [106](#DLM6942412) (*see* [section 135](#DLM6942462)):
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 - (d) a proceeding to enforce a judgment or an order for the recovery of land (*see* [section 136](#DLM6942463)):
 - (e) a proceeding to enforce a judgment or an order for the delivery of specific chattels (*see* [section 137](#DLM6942464)).
+
+<details><summary>Amendment history</summary>
+
+- Section 131(b): repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 131(c): repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM6942459"></a>
 
@@ -2132,26 +2145,25 @@ Any judgment or order of any court or of any Judge for the payment of an amount 
 
 #### 134 Judgment or order in nature of injunction, etc
 
-(1) This section—
+<details><summary>Amendment history</summary>
 
-- (a) applies to a judgment or an order in the nature of an injunction; and
-- (b) applies to a judgment or an order within the competence of the court that, if it were given or made in the High Court, could be enforced in the High Court by a writ of arrest; but
-- (c) does not apply to an order for the recovery of land.
+- Section 134: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
-(2) A judgment or an order to which this section applies may be enforced, by order or warrant of a Judge, by detention for a term not exceeding 3 months.
+</details>
 
-1947 No 16 [s 79(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+*\[Repealed\]*
 
 <a id="DLM6942462"></a>
 
 #### 135 Discovery order
 
-An order of the court made under [section 105](#DLM6942409) (which relates to pre-commencement discovery) or [section 106](#DLM6942412) (which relates to discovery against a non-party) may be enforced, by order or warrant of a Judge,—
+<details><summary>Amendment history</summary>
 
-- (a) by detention for a term not exceeding 3 months; or
-- (b) by a fine not exceeding $1,000.
+- Section 135: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
-1947 No 16 [s 79(2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6942463"></a>
 
@@ -2167,11 +2179,18 @@ A judgment or an order for the recovery of land may be enforced under a warrant 
 
 A judgment or an order for the delivery of specific chattels may be enforced, by order of a Judge,—
 
-- (a) under a warrant for the recovery of chattels; or
-- (b) by detention for a term not exceeding 3 months; or
-- (c) by a fine not exceeding $1,000.
+- (a) under a warrant for the recovery of chattels.
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
 
 1947 No 16 [s 79(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 137(b): repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 137(c): repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 ### Time when enforcement proceedings may commence
 
@@ -2415,7 +2434,7 @@ A notice of appeal operates as a stay of proceedings under the decision appealed
 
 (6) In this section, **summons** means—
 
-- (a) a summons to attend a hearing under section 148:
+- (a) a summons to attend a hearing under [section 148](#DLM6942482):
 - (b) a summons to attend a financial assessment hearing.
 
 1947 No 16 [s 84EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
@@ -3510,33 +3529,23 @@ If a person expects to be sued by 2 or more persons making adverse claims to the
 
 ### Contempt
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
 <a id="DLM6942601"></a>
 
 #### 212 Contempt of court
 
-(1) This section applies if any person—
-
-- (a) wilfully insults a judicial officer, Registrar, officer of the court, juror, or witness during his or her sitting or attendance in court or in going to or returning from the court; or
-- (b) wilfully interrupts the proceedings of a court or otherwise misbehaves in court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the hearing of any proceedings.
-
-(2) If this section applies,—
-
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a judicial officer, take the person into custody and detain him or her until the rising of the court; and
-- (b) a judicial officer may, if he or she thinks fit, sentence the person to—
-  - (i) imprisonment for a period not exceeding 3 months; or
-  - (ii) a fine not exceeding $1,000 for each offence.
-
-(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
-
-2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
-
 <details><summary>Amendment history</summary>
 
-- Section 212(2)(a): amended, on 8 September 2018, by [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108) of the Statutes Amendment Act 2018 (2018 No 27).
-- Section 212(2)(b): amended, on 8 September 2018, by [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108) of the Statutes Amendment Act 2018 (2018 No 27).
+- Section 212: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
+
+*\[Repealed\]*
 
 ### Restriction on commencing or continuing civil proceedings
 
@@ -6745,7 +6754,7 @@ In [section 225(4)(b)](../2000/24-employment-relations-act-2000.md#DLM61450), re
 
 In Schedule 2, [clause 7(1)](../2000/24-employment-relations-act-2000.md#DLM61782), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
-In Schedule 2, clause 7(2), replace “the District Courts Act 1947” with “the District Court Act 2016” .
+In Schedule 2, [clause 7(2)](../2000/24-employment-relations-act-2000.md#DLM61782), replace “the District Courts Act 1947” with “the District Court Act 2016” .
 
 In Schedule 2, [clause 7(2)](../2000/24-employment-relations-act-2000.md#DLM61782), replace “a District Court” with “the District Court”.
 
@@ -9601,13 +9610,13 @@ Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-re
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 14](../2019/56-statutes-amendment-act-2019.md#LMS58957)
 
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
+
 [District Court (District Court Judges) Amendment Act 2019](../2019/26-district-court-district-court-judges-amendment-act-2019.md#LMS206219) (2019 No 26)
 
 Family Violence Act 2018 (2018 No 46): [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
-
-Statutes Amendment Act 2018 (2018 No 27): [section 44](../2018/27-statutes-amendment-act-2018.md#DLM7227108)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
 
