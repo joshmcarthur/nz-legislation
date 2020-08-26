@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 10 August 1993
 
@@ -3699,24 +3699,21 @@ Witnesses and counsel appearing before the Tribunal shall have the same privileg
 
 <a id="DLM305426"></a>
 
-#### 114 Power to commit for contempt
+#### 114 Application of Contempt of Court Act 2019
 
-(1) If any person—
+(1) [Subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to proceedings of the Tribunal.
 
-- (a) threatens, or intimidates, or intentionally insults, the Tribunal or any member of it or any special adviser to or officer of the Tribunal, during a sitting of the Tribunal, or in going to, or returning from, any sitting; or
-- (b) intentionally interrupts the proceedings of the Tribunal or otherwise misbehaves while the Tribunal is sitting; or
-- (c) intentionally and without lawful excuse disobeys an order or direction of a member of the Tribunal in the course of any proceedings before the Tribunal,—
+(2) Those provisions apply to proceedings of the Tribunal as if—
 
-any officer of the Tribunal, with or without the assistance of any constable or other person, may, in accordance with any order given by a member of the Tribunal, take the person into custody and detain him or her for a period expiring not later than 1 hour following the rising of the Tribunal, and the Chairperson or a Deputy Chairperson may, if he or she thinks fit, by warrant under his or her hand, commit the person to prison for any period not exceeding 10 days or impose a fine not exceeding $1,500.
-
-(2) A warrant under subsection (1) may be filed in the District Court and shall then be enforceable as an order made by that court.
+- (a) references to a court include the Tribunal; and
+- (b) references to a Judge include a Chairperson of the Tribunal; and
+- (c) references to a judicial officer include a member of the Tribunal; and
+- (d) references to an officer of the court include an officer of the Tribunal;
+- (e) [section 11(2)(b)](#DLM304402) of that Act does not apply if there is only 1 Chairperson of the Tribunal.
 
 <details><summary>Amendment history</summary>
 
-- Section 114(1): amended, on 14 November 2018, by [section 92(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 114(1)(a): amended, on 14 November 2018, by [section 92(1)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS11267) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
-- Section 114(1)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Section 114(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 114: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -5528,6 +5525,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 7](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374284)
 
