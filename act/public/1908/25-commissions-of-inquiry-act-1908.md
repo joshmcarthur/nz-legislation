@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Commissions of Inquiry Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/25-commissions-of-inquiry-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/25/en/2020-08-26B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 26 August 2020
 
 **Assent:** 4 August 1908
 
@@ -357,7 +357,7 @@ provided that no such order shall be made against any person who has not been ci
 (2) Any member of a Commission who is a Judge of the High Court or a former Judge of the High Court may,—
 
 - (a) in exercising the powers conferred by [section 42](../2016/48-senior-courts-act-2016.md#DLM5759352) of the Senior Courts Act 2016 (as applied by subsection (1)(a) of this section), issue to every constable or to a named constable a warrant requiring every constable or the named constable, as the case may be, to arrest a witness and bring that witness before the Commission; and
-- (b) in exercising the powers conferred by [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by subsection (1)(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under section 56B(1) of the Judicature Act 1908 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of [section 165](../2011/81-criminal-procedure-act-2011.md#DLM3360284) of the Criminal Procedure Act 2011.
+- (b) in exercising the powers conferred by [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as applied by subsection (1)(b) of this section), issue to every constable or to a named constable and to the prison manager of any prison a warrant for the arrest and detention of any witness in respect of whom an order made under [section 43](../2016/48-senior-courts-act-2016.md#DLM5759353) of the Senior Courts Act 2016 (as so applied) is in force (which warrant must contain the information prescribed for the purposes of [section 165](../2011/81-criminal-procedure-act-2011.md#DLM3360284) of the Criminal Procedure Act 2011).
 
 <details><summary>Amendment history</summary>
 
@@ -365,6 +365,7 @@ provided that no such order shall be made against any person who has not been ci
 - Section 13A(1)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(1)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(2)(a): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13A(2)(b): editorial changes made by the PCO, on 11 March 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(l)(iii) and (iv)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 13A(2)(b): amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 13A(2)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13A(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
@@ -385,12 +386,11 @@ Where a Judge of the High Court or a former Judge of the High Court is a member 
 - (f) any order or direction of that Commission; or
 - (g) the inquiry being conducted by that Commission,—
 
-any act that would, if done in relation to the High Court or a Judge of the High Court or any Registrar or any officer of the High Court or any witness or any proceedings of the High Court or any order or direction of the High Court, be contempt of Court, the doing of that act, whether in the face of that Commission or otherwise, shall constitute contempt of that Commission, and any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may punish that person for contempt of that Commission by exercising, in relation to that person, the same powers as a Judge of the High Court would have had if that person had been guilty of contempt of Court (including the powers conferred by [section 165](../2016/48-senior-courts-act-2016.md#DLM5759524) of the Senior Courts Act 2016); and the provisions of section 165 of the Senior Courts Act 2016 shall, with all necessary modifications, apply accordingly.
+any act that would, if done in relation to the High Court or a Judge of the High Court or any Registrar or any officer of the High Court or any witness or any proceedings of the High Court or any order or direction of the High Court, be punishable by the High Court under [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 of the Contempt of Court Act 2019, constitutes a disruption of the Commission and any member of that Commission who is a Judge of the High Court or a former Judge of the High Court may exercise the same powers as a Judge of the High Court can under subpart 2 of Part 2 of the Contempt of Court Act 2019, and that subpart applies with the necessary modifications.
 
 <details><summary>Amendment history</summary>
 
-- Section 13B: inserted, on 29 July 1995, by [section 2](../1995/48-commissions-of-inquiry-amendment-act-1995.md#DLM368549) of the Commissions of Inquiry Amendment Act 1995 (1995 No 48).
-- Section 13B: amended, on 1 March 2017, by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 13B: amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -525,6 +525,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
