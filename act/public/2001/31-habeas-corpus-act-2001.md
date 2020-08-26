@@ -9,9 +9,9 @@ assent: "2001-05-25"
 
 # Habeas Corpus Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/31-habeas-corpus-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/31-habeas-corpus-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/31/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 26 August 2020
 
 **Assent:** 25 May 2001
 
@@ -124,8 +124,8 @@ An application to challenge the legality of a person's detention may be made by 
 A defendant may be described in an application by reference only to the defendant's office if the defendant is—
 
 - (a) the chief executive of the department for the time being responsible for the administration of the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), if the detained person is alleged to be illegally detained in a corrections prison; or
-- (b) the Commissioner of Police, if the detained person is alleged to be illegally detained in Police custody except following the exercise of powers under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347); or
-- (c) the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1441347), if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
+- (b) the Commissioner of Police, if the detained person is alleged to be illegally detained in Police custody except following the exercise of powers under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300); or
+- (c) the chief executive of the department of State that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), if the detained person is alleged to be illegally detained in custody following the exercise of powers under that Act; or
 - (d) the chief executive of the New Zealand Customs Service, if the detained person is alleged to be illegally detained in the custody of the New Zealand Customs Service; or
 - (e) any other office holder prescribed by rules made in accordance with [section 20](#DLM92206), and in the circumstances prescribed in those rules.
 
@@ -361,20 +361,20 @@ It is declared for the avoidance of doubt that all writs of habeas corpus other 
 
 <a id="DLM92204"></a>
 
-#### 19 Contempt of court
+#### 19 Application of Contempt of Court Act 2019
 
-(1) A person commits a contempt of court who—
+(1) [Subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to a person who wilfully hinders the prompt disposal of an application.
 
-- (a) wilfully hinders the prompt disposal of an application; or
-- (b) being aware that an application has been made to the High Court seeking the release from detention of a person, removes or attempts to remove that person from the jurisdiction of the court; or
-- (c) having been released under an interim order made under [section 11](#DLM91787), fails to comply with a condition attached to the order; or
-- (d) wilfully fails to comply with a writ of habeas corpus ordering the release from detention of a person.
+(2) [Subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to a person who,—
 
-(2) This section does not limit or affect any power or authority of the High Court or the Court of Appeal or the Supreme Court to punish any person for contempt of court in any case to which this section does not apply.
+- (a) having been released under an interim order made under section 11, fails to comply with a condition attached to the order; or
+- (b) wilfully fails to comply with a writ of habeas corpus ordering the release from detention of a person.
+
+(3) [Subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply, as if the application were a court order, to a person who is aware that an application has been made to the High Court seeking the release from detention of a person and removes or attempts to remove that person from the jurisdiction of the court.
 
 <details><summary>Amendment history</summary>
 
-- Section 19(2): amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 19: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -425,7 +425,7 @@ If a matter arises in relation to an application for which this Act does not pro
 
 ##### (Intitulement)
 
-Elizabeth the Second, by the Grace of God Queen of New Zealand and Her Other Realms and Territories, Head of the Commonwealth, Defender of the Faith:
+Charles the Third, by the Grace of God King of New Zealand and His Other Realms and Territories, Head of the Commonwealth, Defender of the Faith:
 
 To: \[*name, place of residence, and occupation of the defendant, or other person in whose custody the detained person is alleged to be detained*\]
 
@@ -449,6 +449,7 @@ Take notice that if you wilfully fail to comply with this writ of habeas corpus 
 
 <details><summary>Amendment history</summary>
 
+- Schedule: editorial change made by the PCO, on 22 September 2025, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(d)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Schedule: amended, on 30 March 2013 (applying in respect of an application made under this Act whether before, on, or after this date), by [section 10](../2013/9-habeas-corpus-amendment-act-2013.md#DLM4290418) of the Habeas Corpus Amendment Act 2013 (2013 No 9).
 
 </details>
@@ -468,6 +469,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
