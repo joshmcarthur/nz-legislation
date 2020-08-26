@@ -9,9 +9,9 @@ assent: "1975-08-15"
 
 # Trustee Companies Management Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/25-trustee-companies-management-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/25-trustee-companies-management-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/25/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 26 August 2020
 
 **Assent:** 15 August 1975
 
@@ -232,7 +232,7 @@ forthwith after the passing of this Act in the case of the trustee company speci
 
 (2) If any person fails for 14 days to comply with the requirements of subsection (1), he commits an offence, and is liable on conviction to a fine not exceeding $500 and to a further fine not exceeding $10 for every day after the expiration of those 14 days during which the offence has continued.
 
-(3) If any person fails to comply with the requirements of subsection (1), the board concerned may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he had been guilty of contempt of court.
+(3) If any person fails to comply with the requirements of subsection (1), the board concerned may at any time certify the failure to the court (whether or not an offence has been committed under subsection (2)), and the court may thereupon inquire into the matter of the failure and, after hearing any witnesses who may be produced against or by or on behalf of the alleged offender, and after hearing any statement which may be offered in defence, may punish the offender in like manner as if he were liable to punishment under [subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 for breach of a court order.
 
 (4) It shall be no defence to any proceedings under this section that the person in possession or control of any property as aforesaid is or was a trustee of the property for any trustee company or associated company incorporated in New Zealand to which this Act applies or entitled to a lien or other charge over the property, or was a receiver appointed in accordance with the [Receiverships Act 1993](../1993/122-receiverships-act-1993.md#DLM327640).
 
@@ -241,6 +241,7 @@ forthwith after the passing of this Act in the case of the trustee company speci
 <details><summary>Amendment history</summary>
 
 - Section 13(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13(3): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 - Section 13(4): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 13(5): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
@@ -380,7 +381,7 @@ he commits an offence and is liable on conviction to imprisonment for a term not
 
 (3) *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307)*.
 
-(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360062) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against this section.
+(4) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011, a charging document may be filed at any time in respect of an offence against this section.
 
 <details><summary>Amendment history</summary>
 
@@ -507,6 +508,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
