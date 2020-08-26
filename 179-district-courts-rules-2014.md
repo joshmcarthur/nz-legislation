@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2019-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2019
+**Version as at:** 26 August 2020
 
 **Former title:** District Courts Rules 2014
 
@@ -4077,14 +4077,21 @@ A Judge may make an interlocutory order subject to any just terms or conditions,
 - (a) that any pleading of the party in default be struck out in whole or in part:
 - (b) that judgment be sealed:
 - (c) that the proceeding be stayed in whole or in part:
-- (d) that the party in default be committed:
+- (d) that the party in default be fined, ordered to do community work, or committed to prison under [section 16](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019:
 - (e) if any property in dispute is in the possession or control of the party in default, that the property be sequestered:
 - (f) that any fund in dispute be paid into court:
 - (g) the appointment of a receiver of any property or of any fund in dispute.
 
-(3) An order must not be enforced by committal unless the order has been served personally on the party in default or that party had notice or knowledge of the order within sufficient time for compliance with the order.
+(3) An interlocutory order may only be enforced by an order imposing a fine or community work or by a warrant committing the person to prison in accordance with the requirements of [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019.
 
 [HCR 7.48](../2016/225-high-court-rules-2016.md#DLM6951662)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.41(2)(d): replaced, on 26 August 2020, by [rule 4(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355392) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 7.41(3): replaced, on 26 August 2020, by [rule 4(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355392) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM4980747"></a>
 
@@ -4328,11 +4335,17 @@ A receiver must file accounts at the intervals or on the dates specified in dire
 
 (3) If a receiver does not comply with a requirement under these rules or an order or direction of a Judge to pay into court a sum shown by the accounts as due from the receiver, a Judge may order the receiver to pay interest at the rate prescribed under [section 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act.
 
-(4) This rule does not limit the powers of the court to enforce orders or to punish contempt.
+(4) This rule does not limit the powers of the court to enforce orders.
 
 (5) Subclause (3) does not limit subclause (1) or (2).
 
 [HCR 7.65](../2016/225-high-court-rules-2016.md#DLM6951685)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7.57(4): amended, on 26 August 2020, by [rule 5](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355393) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM4980766"></a>
 
@@ -5067,13 +5080,17 @@ A document that should have been included in a party's affidavit of documents ma
 
 <a id="DLM4874512"></a>
 
-#### 8.33 Contempt of court
+#### 8.33 Enforcement of order
 
-(1) Every person is guilty of contempt of court who, being a person against whom a discovery order or other order under this subpart has been made, wilfully and without lawful excuse disobeys the order or fails to ensure the order is complied with.
+(1) A discovery order or other order made under this subpart may be enforced under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 against any person who is required to comply with that order.
 
-(2) This rule does not limit or affect any power or authority of the court to punish a person for contempt of court.
+(2) This rule does not limit or affect any power or authority of the court to punish a person for not complying with a court order.
 
-[HCR 8.33](../2016/225-high-court-rules-2016.md#DLM6951793)
+<details><summary>Amendment history</summary>
+
+- Rule 8.33: replaced, on 26 August 2020, by [rule 6](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355395) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM4874514"></a>
 
@@ -9176,22 +9193,29 @@ SR 1992/109 [r 569](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 19.8 Application to Registrar for suspension of judgment, etc
 
-(1) A person who wishes to apply to the court to suspend or stay any judgment, order, enforcement, or order of committal may apply to a Registrar in the absence of the Judge.
+(1) A person who wishes to apply to the court to suspend or stay any judgment, order, enforcement, or enforcement action by the court under [section 16(4)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 may apply to a Registrar in the absence of the Judge.
 
-(2) The Registrar may suspend or stay the judgment, order, enforcement, or order of committal until an application can be made to the Judge.
+(2) The Registrar may suspend or stay the judgment, order, enforcement, or enforcement action until an application can be made to the Judge.
 
 SR 1992/109 [r 570](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.8(1): amended, on 26 August 2020, by [rule 7(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355396) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.8(2): amended, on 26 August 2020, by [rule 7(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355396) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6125936"></a>
 
 #### 19.9 Stay of judgment, etc
 
-(1) An order to suspend or stay any judgment, order, enforcement, order of committal, or order for the discharge of a person under the Act must be in form 40.
+(1) An order to suspend or stay any judgment or order, or any enforcement action under [section 16(4)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019, or an order for the discharge of a person under [section 20(3)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS147736) of that Act, must be in [form 40](#DLM6129842).
 
 (2) A warrant must be recalled if—
 
-- (a) an order suspending or staying a judgment, order, or enforcement has been made; and
-- (b) enforcement has been issued.
+- (a) an order suspending or staying a judgment or order, or any enforcement action under [section 16(4)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019, has been made; and
+- (b) an enforcement action has been sanctioned under that section.
 
 (3) Even if a warrant is recalled, a Judge may—
 
@@ -9200,6 +9224,13 @@ SR 1992/109 [r 570](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (c) give leave to reissue the warrant.
 
 SR 1992/109 [r 571(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.9(1): replaced, on 26 August 2020, by [rule 8](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355397) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.9(2): replaced, on 26 August 2020, by [rule 8](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355397) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6129748"></a>
 
@@ -9950,11 +9981,18 @@ SR 1992/109 [r 622](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <a id="DLM6129791"></a>
 
-#### 19.62 Warrant of committal
+#### 19.62 Warrant of committal, order imposing fine, or order imposing community work
 
-Any application for a warrant of committal to enforce a judgment or order for the delivery of specific chattels must be made and dealt with in accordance with [rules 19.66](#DLM6124091) and [19.67](#DLM6124093).
+Any application for a warrant of committal, an order imposing a fine, or an order imposing community work under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 to enforce a judgment or order for the delivery of specific chattels must be made and dealt with in accordance with [rules 19.66](#DLM6124091) and [19.67](#DLM6124093).
 
 SR 1992/109 [r 623](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.62](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.62 heading: amended, on 26 August 2020, by [rule 9(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355398) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.62: amended, on 26 August 2020, by [rule 9(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355398) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6129792"></a>
 
@@ -10005,17 +10043,19 @@ SR 1992/109 [r 625](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 2009/257 [r 15.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
-### Warrant of committal
+### Warrant of committal, imposition of fine, or community work
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 26 August 2020, by [rule 10](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355399) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6124091"></a>
 
-#### 19.66 Judgment or order enforceable by committal
+#### 19.66 Judgment or order enforceable by committal, order imposing fine, or order imposing community work
 
-(1) This rule applies to a judgment or order that is—
-
-- (a) enforceable by committal; and
-- (b) made for the benefit of one party (the **applicant**) against another party (the **respondent**); and
-- (c) in the nature of an injunction.
+(1) This rule applies to a judgment or order that is enforceable under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 by a warrant for committal, an order imposing a fine, or an order imposing community work.
 
 (2) The Registrar must issue a copy of the judgment or order endorsed with a notice in [form 65](#DLM6124301)—
 
@@ -10026,25 +10066,46 @@ SR 2009/257 [r 15.65](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 SR 1992/109 [r 628(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.66](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 19.66 heading: amended, on 26 August 2020, by [rule 11(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355400) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.66(1): replaced, on 26 August 2020, by [rule 11(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355400) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
 <a id="DLM6124093"></a>
 
-#### 19.67 Application for warrant of committal
+#### 19.67 Application for warrant of committal, order imposing fine, or order imposing community work
 
 (1) If the respondent fails to obey the judgment or order referred to in [rule 19.66](#DLM6124091),—
 
 - (a) a Registrar, at the request of the applicant, must issue a notice in [form 66](#DLM6124307) not less than 2 working days after the date of service of the endorsed copy of the judgment or order, unless the Judge gives leave for the notice to be issued sooner; and
-- (b) the notice must be served on the respondent in the manner required under [rule 6.11](#DLM4874306) (Personal service).
+- (b) the notice must be served on the respondent in the manner required under [rule 6.11](#DLM4874306) (personal service).
 
-(2) On the day named in the notice, the Judge may order a warrant of committal to be issued if satisfied that—
+(2) On the day named in the notice, the Judge may issue a warrant for committal, impose a fine, or make an order imposing community work if satisfied beyond reasonable doubt that the requirements of [section 16(3)(b)(i) to (iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24822) of the Contempt of Court Act 2019 are met.
 
-- (a) the respondent has failed to obey the judgment or order; and
-- (b) if the respondent does not appear, the endorsed copy of the judgment or order and the notice have been served on the respondent.
+(3) An order for the issue of a warrant for committal must be in [form 67](#DLM6124309) and —
 
-(3) The order for the issue of the warrant must be in [form 67](#DLM6124309), and the warrant, which must be signed by the Registrar, must be in [form 68](#DLM6124311).
+- (a) the warrant, which must be signed by the Registrar, must be in [form 68](#DLM6124311); and
+- (b) a copy of the order must be served on the respondent either before or at the time that the warrant is executed, unless the Judge otherwise orders.
 
-(4) A copy of the order must be served on the respondent either before or at the time the warrant is executed, unless the Judge otherwise orders.
+(4) An order imposing a fine must be—
 
-SR 1992/109 [r 628(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.67](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+- (a) in [form 68A](#LMS410142); and
+- (b) signed by the Registrar; and
+- (c) served on the respondent unless the Judge orders otherwise.
+
+(5) An order imposing community work must be—
+
+- (a) in [form 68B](#LMS410143); and
+- (b) signed by the Registrar; and
+- (c) served on the respondent unless the Judge orders otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.67: replaced, on 26 August 2020, by [rule 12](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355402) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6124315"></a>
 
@@ -10053,15 +10114,23 @@ SR 1992/109 [r 628(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob
 (1) A person in custody under a warrant who wishes to apply for discharge must—
 
 - (a) file an affidavit specifying the grounds on which he or she applies for discharge; and
-- (b) not less than 24 hours before the application is made, serve on the party (if any) at whose instance the warrant of committal was issued a copy of the affidavit and a notice of his or her intention to make the application.
+- (b) not less than 24 hours before the application is made, serve on the party at whose instance the warrant of committal was issued a copy of the affidavit and a notice of his or her intention to make the application.
 
-(2) If the order of committal directs that the application for discharge must be made to the Judge, it may be made at any place appointed by the Judge.
+(2) The application for discharge must be made to a Judge at any place appointed by the Judge.
 
-(3) If the order of committal does not direct that the application must be made to the Judge, it may be made to a Registrar.
+(3) *\[Revoked\]*
 
 (4) The order for discharge must be in [form 69](#DLM6124313).
 
 SR 1992/109 [r 629](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.68](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.68(1)(b): amended, on 26 August 2020, by [rule 13(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355403) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.68(2): replaced, on 26 August 2020, by [rule 13(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355403) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+- Rule 19.68(3): revoked, on 26 August 2020, by [rule 13(3)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355403) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6129798"></a>
 
@@ -10069,11 +10138,17 @@ SR 1992/109 [r 629](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person intending to apply for discharge from custody under [rule 19.68(1)](#DLM6124315) may, at the time the affidavit under [rule 19.68(1)(a)](#DLM6124315) is filed, apply to the Judge to be released on bail pending the hearing of the application for discharge from custody.
 
-(2) An application under [rule 19.68(1)](#DLM6124315) must be served on the party (if any) at whose instance the warrant of committal was issued at the same time as the affidavit under [rule 19.68(1)(a)](#DLM6124315) is served.
+(2) An application under [rule 19.68(1)](#DLM6124315) must be served on the party at whose instance the warrant of committal was issued at the same time as the affidavit under [rule 19.68(1)(a)](#DLM6124315) is served.
 
 (3) The order for release on bail under this rule may be made subject to any conditions that the Judge may impose.
 
 SR 1992/109 [r 630](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md); SR 2009/257 [r 15.69](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 19.69(2): amended, on 26 August 2020, by [rule 14](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355404) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 ### Garnishee proceedings
 
@@ -12344,13 +12419,19 @@ SR 2009/257 [r 16.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <a id="DLM6127812"></a>
 
-#### 21.6 Contempt of court
+#### 21.6 Disruptive behaviour relating to court proceedings
 
-(1) A warrant committing an offender to prison under [section 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the Act must be in [form 114](#DLM6125565).
+(1) A warrant committing an offender to prison under [section 11(5)(b)(i)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of the Contempt of Court Act 2019 must be in [form 114](#DLM6125565).
 
-(2) An order imposing a fine on that offender must be in [form 115](#DLM6125567).
+(2) An order imposing a fine on an offender under [section 11(5)(b)(ii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of that Act must be in [form 115](#DLM6125567).
 
-SR 2009/257 [r 16.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+(3) An order requiring an offender to do community work under [section 11(5)(b)(iii)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24807) of that Act must be in [form 115A](#LMS410152).
+
+<details><summary>Amendment history</summary>
+
+- Rule 21.6: replaced, on 26 August 2020, by [rule 15](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355406) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6127815"></a>
 
@@ -14201,11 +14282,13 @@ Signature:
 
 <a id="DLM6129842"></a>
 
-### 40 Order suspending judgment, order, enforcement, or order of committal, or for discharge of debtor
+### 40 Order suspending judgment or order, or enforcement action under section 16(4) of Contempt of Court Act 2019, or order for discharge of debtor
 
 [r 19.9(1)](#DLM6125936)
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
+
+<a id="LMS410118"></a>
 
 ###### **This court orders that**—
 
@@ -14213,11 +14296,13 @@ Signature:
 
 *Statement A*
 
-On the application of \[*full name*\], and the court being satisfied that the defendant is unable to pay and discharge the sum recovered against the defendant/the instalments due under the judgment/the instalments due under the order\* in this proceeding, the judgment/order/enforcement issued/order of committal made\* in this proceeding be suspended for \[*period*\] on the following terms: \[*specify terms*\].
+On the application of \[*full name*\], and the court being satisfied that the defendant is unable to pay and discharge the sum recovered against the defendant/the instalments due under the judgment/the instalments due under the order\* in this proceeding, the judgment/order/enforcement issued/order of committal/order imposing a fine/order imposing community work made\* in this proceeding be suspended for \[*period of time*\] on the following terms: \[*specify terms*\].
 
 |  |
 | --- |
 | \*Select one. |
+
+<a id="LMS410120"></a>
 
 ###### *Statement B*
 
@@ -14232,6 +14317,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 40: replaced, on 26 August 2020, by [rule 16(1)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6123255"></a>
 
@@ -15775,13 +15866,15 @@ Application was made to the Registrar of the court for the issue of this warrant
 
 <a id="DLM6124301"></a>
 
-### 65 Notice as to consequences of disobedience of order of court
+### 65 Notice as to consequences of failure to comply with court order
 
 [r 19.66(2)](#DLM6124091)
 
+<a id="LMS410125"></a>
+
 ###### **To** \[*full name*\]
 
-**This document notifies you that** unless you obey the directions contained in this order you will be guilty of contempt of court and will be liable to be committed to prison.
+**This document notifies you that** unless you obey the directions contained in this order you will be guilty of failing to comply with a court order and may be fined, committed to prison, or ordered to do community work by the court under [subpart 4](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 for not complying with the order.
 
 Date:
 
@@ -15793,13 +15886,21 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 65: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
 <a id="DLM6124307"></a>
 
-### 66 Notice to show cause why order of committal should not be made
+### 66 Notice to show cause why order imposing fine, order imposing community work, or order of committal should not be made
 
 [r 19.67(1)](#DLM6124093)
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
+
+<a id="LMS410128"></a>
 
 ###### **To** \[*name*\] (respondent)
 
@@ -15809,7 +15910,7 @@ Signature:
 
 **Statement A**
 
-- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order for your committal to prison for having disobeyed the order of this court made on \[*date*\] enjoining and restraining you from \[*specify terms of injunction*\].
+- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order under subpart 4 of Part 2 of the Contempt of Court Act 2019 for you to be fined, ordered to do community work, or committed to prison for having disobeyed the order of this court made on \[*date*\] enjoining and restraining you from \[*specify terms of order*\].
 
   |  |
   | --- |
@@ -15817,13 +15918,13 @@ Signature:
 
 **Statement B**
 
-- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order for your committal to prison for not obeying the order made on \[*date*\] requiring you to \[*specify mandatory part of order*\].
+- The plaintiff/defendant\* will on \[*date, time*\] apply to this court for an order for you to be fined, ordered to do community work, or committed to prison for not obeying the order made on \[*date*\] requiring you to \[*specify mandatory part of order*\].
 
   |  |
   | --- |
   | \*Select one. |
 
-- (2) You are required to attend this court on the specified day to show cause why an order for your committal should not be made.
+- (2) You are required to attend this court on the specified day to show cause why an order to fine you, an order for you to do community work, or an order to commit you to prison should not be made.
 
 Date:
 
@@ -15835,18 +15936,24 @@ Signature:
 | --- |
 | \*Select one. |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 66: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
 <a id="DLM6124309"></a>
 
-### 67 Order of committal for breach of or neglect to obey order
+### 67 Order of committal for failing to comply with court order
 
 [r 19.67(3)](#DLM6124093)
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
 - (1) On \[*date*\], this court ordered that \[*specify order*\].
-- (2) On the application of \[*name of applicant*\], and on hearing \[*specify*\]/on reading the affidavit of \[*name*\] showing that a copy of the order endorsed with a notice in [form 65](#DLM6124301) and notice of this application have been severally served on the \[*persons served*\]\*, and on \[*specify any evidence given*\], the court, on consideration of the facts disclosed by the evidence, being of the opinion that \[*name*\] has been guilty of a contempt of this court by a breach of/by neglecting to obey\* the order by \[*specify particular matter of contempt*\]—
-  - (a) orders that \[*name*\] be committed to the prison at \[*place*\] for \[*period*\] for that contempt; and
-  - (b) orders that a warrant of committal for the arrest of the \[*name*\] be issued immediately.
+- (2) On the application of \[*name of applicant*\], and on hearing \[*specify*\]/on reading the affidavit of \[*name*\] showing that a copy of the order endorsed with a notice in [form 65](#DLM6124301) and notice of this application have been severally served on \[*persons served*\]\*, and on \[*specify any evidence given*\], the court, on consideration of the facts disclosed by the evidence, has found that \[*name*\] has failed to comply with the order by \[*specify particular matter of non-compliance*\] and—
+  - (a) orders that \[*name*\] be committed to the prison at \[*place*\] for \[*period of time*\] for failing to comply with an order of this court; and
+  - (b) orders that a warrant of committal for the arrest of \[*name*\] be issued immediately.
 
   |  |
   | --- |
@@ -15855,7 +15962,7 @@ Signature:
 - (3) The court also orders that \[*name*\] pays the costs of the \[*specify*\] of this application and of the committal, amounting to $\[*amount*\].
 - (4) *Include this paragraph if it applies.*
 
-  It is further ordered that any application for the release of the \[*name*\] from custody be made to the District Court Judge at \[*place*\].
+  It is further ordered that any application for the release of \[*name*\] from custody be made to the District Court Judge at \[*place*\].
 
 Date:
 
@@ -15866,6 +15973,12 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 67: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6124311"></a>
 
@@ -15875,18 +15988,20 @@ Signature:
 
 *Complete and insert the heading as set out in [form 2](#DLM6119636).*
 
+<a id="LMS410139"></a>
+
 ###### **To** a bailiff at the District Court at \[*place*\]/a constable at \[*place*\]\*
-
-and
-
-**To** the manager of the prison at \[*place*\]
 
 |  |
 | --- |
 | \*Select one. |
 
-- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for contempt of this court.
-- (2) You, the bailiff/constable\*, are therefore ordered to arrest \[*name*\] and safely convey and deliver him/her\* to the manager of the prison at \[*place*\], and you, the manager, to receive \[*name*\] and keep him/her\* safely in the prison for the term of \[*specify*\] or until the further order of this court.
+and
+
+**To** the manager of the \[*specify prison*\] at \[*place*\]
+
+- (1) On \[*date*\], this court ordered that \[*name*\] be committed to prison for failing to comply with an order of this court.
+- (2) You, the bailiff/constable\*, are therefore ordered to arrest \[*name*\] and safely convey and deliver that person to the manager of the prison at \[*place*\], and you, the manager, are ordered to receive \[*name*\] and keep that person safely in the prison for the term of \[*period of time*\] unless that person is sooner discharged by order of this court.
 
   |  |
   | --- |
@@ -15901,6 +16016,72 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 68: replaced, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
+<a id="LMS410142"></a>
+
+### 68A Order for fine for failing to comply with court order
+
+[r 19.67(4)](#DLM6124093)
+
+*Complete and insert the heading as set out in [form 2](#DLM6119636).*
+
+**To** \[*full name*\] of \[*address*\]
+
+- (1) At the sitting of the \[*court and place*\], on \[*date*\], you were ordered to pay a fine of $\[*amount*\] for failing to comply with an order of that court.
+- (2) This court orders that you pay a fine of $\[*amount*\].
+- (3) This court also orders that immediately on \[*date*\] you pay to the Registrar of this court the fine of $\[*amount*\].
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 68A: inserted, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
+<a id="LMS410143"></a>
+
+### 68B Order for community work for failing to comply with court order
+
+[r 19.67(5)](#DLM6124093)
+
+*Complete and insert the heading as set out in [form 2](#DLM6119636).*
+
+**To** \[*full name*\] of \[*address*\]
+
+- (1) At the sitting of the \[*court and place*\] on \[*date*\], you were ordered to do \[*period of time*\] of community work for failing to comply with an order of the court.
+- (2) The date on which the sentence is imposed is \[*date*\].
+- (3) You must report in person to a probation officer in the probation area closest to you as soon as possible, and **not later than 72 hours after the date on which the sentence is imposed**.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 68B: inserted, on 26 August 2020, by [rule 16(2)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6124313"></a>
 
@@ -18533,25 +18714,23 @@ Signature:
 
 <a id="DLM6125565"></a>
 
-### 114 Warrant of committal for contempt of court
+### 114 Warrant of committal for disruptive behaviour relating to court proceedings
 
 [r 21.6(1)](#DLM6127812)
 
 In the District Court at \[*place*\]
 
-###### **To** a bailiff of the District Court at \[*place*\], and to each and every constable in New Zealand, and to the manager of the prison at \[*place*\]
+<a id="LMS410146"></a>
 
-- (1) On \[*date*\], \[*full name*\], the offender, wilfully insulted \[*name*\], District Court Judge, in court/\[*specify other place*\]\* and was ordered to stand committed for \[*number*\] days to the prison at \[*place*\] for the offence.
+###### **To** a bailiff at the District Court at \[*place*\], and to each and every constable in New Zealand, and to the manager of the \[*specify prison*\] at \[*place*\]
 
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (2) This court therefore orders you, the bailiff and others, to take \[*name*\] and to deliver him/her\* to the manager of the prison, together with this warrant, and you, the manager, to receive \[*name*\] and to keep him/her\* safely in the prison for \[*number*\] days from the arrest under this warrant, or until he/she\* is sooner discharged by due course of law.
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the District Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\* and was ordered to stand committed for \[*period of time*\] to the prison at \[*place*\] for the offence.
 
   |  |
   | --- |
   | \*Select one. |
+
+- (2) This court therefore orders you, the bailiff and others, to take \[*name*\] and to deliver that person to the manager of the prison, together with this warrant, and you, the manager, to receive \[*name*\] and to keep that person safely in the prison for \[*specify time*\] from the arrest under this warrant, or until that person is sooner discharged by order of this court.
 
 Date:
 
@@ -18559,22 +18738,28 @@ Signature:
 
 (District Court Judge)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 114: replaced, on 26 August 2020, by [rule 16(3)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
 <a id="DLM6125567"></a>
 
-### 115 Order for fine for contempt of court
+### 115 Order for fine for disruptive behaviour relating to court proceedings
 
 [r 21.6(2)](#DLM6127812)
 
 In the District Court at \[*place*\]
 
-- (1) On \[*date*\], \[*full name*\], the offender wilfully insulted \[*name*\], District Court Judge, in court/\[*specify other place*\]\*.
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the District Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\*.
 
   |  |
   | --- |
   | \*Select one. |
 
-- (2) This court orders that \[*name*\] pay a fine of $\[*amount*\] for the offence.
-- (3) This court also orders that \[*name*\] pay a fine of $\[*amount*\] for the offence to the Registrar of this court immediately on \[*date*\].
+- (2) This court orders that \[*name*\] pay a fine of $\[*amount*\].
+- (3) This court also orders that, immediately on \[*date*\], \[*name*\] pay to the Registrar of this court the fine of $\[*amount*\].
 
 Date:
 
@@ -18585,6 +18770,47 @@ Signature:
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 115: replaced, on 26 August 2020, by [rule 16(4)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
+
+<a id="LMS410152"></a>
+
+### 115A Order for community work for disruptive behaviour relating to court proceedings
+
+[r 21.6(3)](#DLM6127812)
+
+In the District Court at \[*place*\]
+
+- (1) On \[*date*\], \[*full name*\], the offender, wilfully disrupted the proceedings of the District Court at \[*place*\]/wilfully disobeyed an order or a direction of the court at \[*place*\]\*.
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (2) This court orders that \[*name*\] complete \[*period of time*\] of community work for the offence.
+- (3) The start date of the sentence is the date of this order.
+- (4) This court also orders that \[*name*\] must report to a probation officer in the probation area in which the offender resides as soon as practicable, and **not later than 72 hours after the start of the sentence of community work**.
+- (5) The offender must work as directed by the probation officer until the sentence is completed.
+
+Date:
+
+Signature:
+
+(Registrar/Deputy Registrar\*)
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 115A: inserted, on 26 August 2020, by [rule 16(5)](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355407) of the District Court (Contempt of Court) Amendment Rules 2020 (LI 2020/123).
+
+</details>
 
 <a id="DLM6125569"></a>
 
@@ -18840,6 +19066,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[District Court (Contempt of Court) Amendment Rules 2020](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355385) (LI 2020/123)
 
 [District Court Amendment Rules 2019](../2019/151-district-court-amendment-rules-2019.md#LMS214535) (LI 2019/151)
 
