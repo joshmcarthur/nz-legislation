@@ -9,9 +9,9 @@ assent: "1981-09-03"
 
 # Juries Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/23-juries-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/23-juries-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/23-juries-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/23/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 3 September 1981
 
@@ -233,7 +233,7 @@ The following persons shall not serve on any jury in any court on any occasion:
 - (aa) the Governor-General:
 - (a) members of the Executive Council of New Zealand:
 - (b) members of the House of Representatives:
-- (c) Judges of the High Court, Masters of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges, and Community Magistrates:
+- (c) Judges of the High Court, Associate Judges of the High Court, Judges of the Employment Court, Judges and Commissioners of the Maori Land Court, District Court Judges, and Community Magistrates:
 - (d) visiting Justices under the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848), and members of the Parole Board:
 - (e) Justices who have agreed to make themselves available from time to time to exercise the summary jurisdiction of the District Court:
 - (f) lawyers within the meaning of the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938):
@@ -485,12 +485,13 @@ A jury list remains current until it is replaced by a new list provided by the E
 - (a) the Registrar or a member of the court registry staff; and
 - (b) any other person if the court or a Judge, in the court’s or Judge’s discretion and on a written application for the purpose, orders that the other person need not return the copy or copies.
 
-(6) A breach of subsection (2), (3), or (4) may be dealt with as contempt of court.
+(6) A breach of subsection (2), (3), or (4) may be dealt with under [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 of the Contempt of Court Act 2019.
 
 <details><summary>Amendment history</summary>
 
 - Section 14A: inserted, on 25 December 2008, by [section 10](../2008/40-juries-amendment-act-2008.md#DLM1379222) of the Juries Amendment Act 2008 (2008 No 40).
 - Section 14A(4): amended, on 1 July 2013, by [section 7](../2011/90-juries-amendment-act-2011.md#DLM4058510) of the Juries Amendment Act 2011 (2011 No 90).
+- Section 14A(6): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -1574,6 +1575,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 8](../2018/50-courts-matters-act-2018.md#DLM7371853)
 
