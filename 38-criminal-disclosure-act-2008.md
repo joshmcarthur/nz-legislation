@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Criminal Disclosure Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 26 August 2020
 
 **Assent:** 25 June 2008
 
@@ -690,7 +690,13 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 
 (5) If any information is disclosed under this section to the defendant's counsel and, before the proceedings are determined, that counsel ceases to act for the defendant, the counsel must return the information and any copies of it in the possession of the defendant or the defendant's counsel to the court or Registrar, together with a declaration that those copies have been returned.
 
-(6) If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure as a contempt of court.
+(6) If any person fails to comply with subsection (5) without reasonable excuse the court may, on its own motion or on the application of the prosecutor, deal with the failure under [subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
+
+<details><summary>Amendment history</summary>
+
+- Section 29(6): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 ### General powers of courts in relation to disclosure
 
@@ -740,9 +746,15 @@ If a defendant makes an application in accordance with [section 24](#DLM1378880)
 (3) If the defendant or the prosecutor or a non-party fails to comply with directions given under this section, the court or the Registrar may, on the court's or the Registrar's own motion or on the application by the prosecutor or the defendant,—
 
 - (a) give further directions; or
-- (b) if the court is satisfied that there is no reasonable excuse for the failure to comply, deal with the failure as a contempt of court.
+- (b) if the court is satisfied that there is no reasonable excuse for the failure to comply, deal with the failure under [subpart 4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 of the Contempt of Court Act 2019 as a breach of a court order.
 
 (4) Subsection (3) does not limit the powers of a court under any other enactment or rule of law to deal with any failure by a prosecutor or defendant or a non-party to comply with the directions of the court under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(3)(b): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM1378891"></a>
 
@@ -907,7 +919,7 @@ Crimes Amendment Act 1973 is not in PAL database, no amends-note entered. (SH)
 
 (1) Criminal proceedings commenced before the date on which this Act comes into force continue as if this Act had not been enacted.
 
-(2) Despite subsection (1), if the prosecutor and the defendant agree, by notice in writing lodged with the court, criminal proceedings commenced before the date on which this Act comes into force continue subject to the requirements of this Act and the enactments specified in [Schedules 1](#DLM1379004)  and [2](#DLM1379008) (as amended by those schedules).
+(2) Despite subsection (1), if the prosecutor and the defendant agree, by notice in writing lodged with the court, criminal proceedings commenced before the date on which this Act comes into force continue subject to the requirements of this Act and the enactments specified in [Schedules 1](#DLM1379004) and [2](#DLM1379008) (as amended by those schedules).
 
 (3) If there is an agreement under subsection (2), any obligation under this Act that would (had the proceedings been conducted subject to the requirements of this Act from its commencement) already have fallen due before the date of the agreement, falls due at the date of the agreement (if that obligation has not already been complied with).
 
@@ -992,6 +1004,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 4](../2018/50-courts-matters-act-2018.md#DLM7371815)
 
