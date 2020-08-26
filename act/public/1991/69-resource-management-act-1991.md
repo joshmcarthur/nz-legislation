@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 22 July 1991
 
@@ -19612,28 +19612,20 @@ or may decline to make any such order.
 
 <a id="DLM238204"></a>
 
-#### 282 Contempt of court
+#### 282 Application of Contempt of Court Act 2019
 
-(1) This section applies if any person—
+(1) [Subparts 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) and [4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to proceedings of the Environment Court.
 
-- (a) wilfully insults an Environment Judge, an alternate Environment Judge, an Environment Commissioner, a Registrar of the court, any other officer of the court, any special adviser to the court, or any witness during his or her sitting or attendance in court, or in going to or returning from the court; or
-- (b) wilfully interrupts the proceedings of the court or otherwise misbehaves in court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of any proceedings.
+(2) Those provisions apply to proceedings of the Environment Court as if—
 
-(2) If this section applies,—
-
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of an Environment Judge, take the person into custody and detain him or her until the rising of the court; and
-- (b) the Environment Judge may, if he or she thinks fit, sentence the person to—
-  - (i) imprisonment for a period not exceeding 3 months; or
-  - (ii) a fine not exceeding $1,000 for each offence.
-
-(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
-
-2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
+- (a) references to a court include the Environment Court; and
+- (b) references to a Judge include an Environment Judge and an Alternate Environment Judge; and
+- (c) references to a judicial officer include an Environment Commissioner and a Deputy Environment Commissioner; and
+- (d) references to an officer of the court include an officer of the Environment Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 282: replaced, on 1 March 2017, by [section 7](../2016/68-resource-management-amendment-act-2016.md#DLM6944915) of the Resource Management Amendment Act 2016 (2016 No 68).
+- Section 282: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -31048,6 +31040,8 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Statutes Amendment Act 2019 (2019 No 56): [sections 125–131](../2019/56-statutes-amendment-act-2019.md#LMS59078)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Ngāti Rangi Claims Settlement Act 2019 (2019 No 40): [section 39](../2019/40-ngati-rangi-claims-settlement-act-2019.md#LMS48177)
 
