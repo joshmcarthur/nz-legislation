@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 17 October 2016
 
@@ -386,7 +386,8 @@ The High Court may award damages in addition to or in substitution for an injunc
 - (e) regulations or rules made under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298):
 - (f) regulations relating to liquidations made under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (g) [sections 118](../1999/126-personal-property-securities-act-1999.md#DLM47113), [128](../1999/126-personal-property-securities-act-1999.md#DLM47125), [131](../1999/126-personal-property-securities-act-1999.md#DLM47128), [167](../1999/126-personal-property-securities-act-1999.md#DLM47195), [168](../1999/126-personal-property-securities-act-1999.md#DLM47197), [170](../1999/126-personal-property-securities-act-1999.md#DLM47603), [179](../1999/126-personal-property-securities-act-1999.md#DLM47624), [181](../1999/126-personal-property-securities-act-1999.md#DLM47626), [182](../1999/126-personal-property-securities-act-1999.md#DLM47627), and [186](../1999/126-personal-property-securities-act-1999.md#DLM47633) of the Personal Property Securities Act 1999:
-- (h) the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006.
+- (h) the Model Law on Cross-Border Insolvency as set out in [Schedule 1](../2006/57-insolvency-cross-border-act-2006.md#DLM389648) of the Insolvency (Cross-border) Act 2006:
+- (i) [subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019.
 
 (3) An Associate Judge may adjourn a proceeding even though the Associate Judge does not have jurisdiction in relation to the proceeding.
 
@@ -399,6 +400,7 @@ The High Court may award damages in addition to or in substitution for an injunc
 <details><summary>Amendment history</summary>
 
 - Section 20(1)(e): replaced, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 20(2)(i): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -442,9 +444,15 @@ The High Court may award damages in addition to or in substitution for an injunc
 
 #### 23 Application of provisions relating to witnesses and contempt
 
-[Sections 42](#DLM5759352), [43](#DLM5759353), and [165](#DLM5759524) (which relate to the power to deal with witnesses and contempt) apply to a proceeding before an Associate Judge in the same way as they apply to a proceeding before a High Court Judge.
+(1) [Sections 42](#DLM5759352) and [43](#DLM5759353) (which relate to the power to deal with witnesses) apply to a proceeding before an Associate Judge in the same way as they apply to a proceeding before a High Court Judge.
 
-1908 No 89 [s 26K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+(2) [Subpart 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) of Part 2 of the Contempt of Court Act 2019 (which relates to contempt) applies to a proceeding before an Associate Judge, and references in that subpart to a Judge include an Associate Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM5759332"></a>
 
@@ -708,9 +716,15 @@ A witness is not required to attend the hearing of a civil proceeding in the Hig
 
 (3) The High Court may exercise the powers in subsection (2) if the witness is again brought before the court, whether on 1 or more occasions, and still fails to comply with subsection (1).
 
-(4) This section does not limit the power of the High Court to punish the witness for contempt.
+(4) Nothing in this section limits or affects any power or authority of the High Court under the [Contempt of Court Act 2019](../2019/44-contempt-of-court-act-2019.md#LMS24741).
 
 1908 No 89 [s 56B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 43(4): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM5759354"></a>
 
@@ -2333,9 +2347,17 @@ The purpose of rules of practice and procedure is to facilitate—
 (5) Subsection (1) is subject to—
 
 - (a) subsections (2) to (4); and
-- (b) [sections 10](#DLM5759315), [40 to 43](#DLM5759350), [148 to 155](#DLM5759504), [162](#DLM5759519), [165](#DLM5759524), [172](#DLM5759542), [176](#DLM5759551), and [181](#DLM5759561).
+- (b) [sections 10](#DLM5759315), [40 to 43](#DLM5759350), [148 to 155](#DLM5759504), [162](#DLM5759519), [172](#DLM5759542), [176](#DLM5759551), and [181](#DLM5759561); and
+- (c) the [Contempt of Court Act 2019](../2019/44-contempt-of-court-act-2019.md#LMS24741).
 
 1908 No 89 [s 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(5)(b): replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 146(5)(c): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
 
 <a id="DLM6925906"></a>
 
@@ -2626,26 +2648,23 @@ A Judge or Registrar of a senior court may, subject to any terms or conditions t
 
 ### Contempt
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+
+</details>
+
 <a id="DLM5759524"></a>
 
 #### 165 Contempt of court
 
-(1) This section applies if any person—
+<details><summary>Amendment history</summary>
 
-- (a) wilfully insults a judicial officer, Registrar, officer of the court, or any juror, or any witness during his or her sitting or attendance in court, or in going to or returning from the court; or
-- (b) wilfully interrupts the proceedings of a court or otherwise misbehaves in court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the hearing of any proceedings.
+- Section 165: repealed, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
-(2) If this section applies,—
+</details>
 
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a Judge or an Associate Judge, take the person into custody and detain him or her until the rising of the court; and
-- (b) the Judge or an Associate Judge may, if he or she thinks fit, sentence the person to—
-  - (i) imprisonment for a period not exceeding 3 months; or
-  - (ii) a fine not exceeding $1,000 for each offence.
-
-(3) Nothing in this section limits or affects any power or authority of a court to punish any person for contempt of court in any case to which this section does not apply.
-
-2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
+*\[Repealed\]*
 
 ### Restriction on commencing or continuing proceeding
 
@@ -4870,6 +4889,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 39](../2019/56-statutes-amendment-act-2019.md#LMS59105)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 11](../2018/50-courts-matters-act-2018.md#LMS104266)
 
