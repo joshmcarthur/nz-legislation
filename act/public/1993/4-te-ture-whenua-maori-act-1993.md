@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Other title:** Maori Land Act 1993
 
@@ -2835,28 +2835,19 @@ On the application of an owner of Maori freehold land, the Registrar may by orde
 
 <a id="DLM290988"></a>
 
-#### 90 Contempt of court
+#### 90 Application of Contempt of Court Act 2019
 
-(1) This section applies if any person—
+(1) [Subparts 2](../2019/44-contempt-of-court-act-2019.md#LMS24809) and [4](../2019/44-contempt-of-court-act-2019.md#LMS24824) of Part 2 and [sections 25](../2019/44-contempt-of-court-act-2019.md#LMS24835) and [26(1) and (2)](../2019/44-contempt-of-court-act-2019.md#LMS24836) of the Contempt of Court Act 2019 apply with the necessary modifications to proceedings of the Maori Land Court and the Maori Appellate Court.
 
-- (a) wilfully insults a judicial officer, Registrar, officer of the court, or any witness, during his or her sitting or attendance in court, or in going to or returning from the court; or
-- (b) wilfully interrupts the proceedings of a court or otherwise misbehaves in court; or
-- (c) wilfully and without lawful excuse disobeys any order or direction of the court in the course of the hearing of any proceedings.
+(2) Those provisions apply to proceedings of the Maori Land Court and the Maori Appellate Court as if—
 
-(2) If this section applies,—
-
-- (a) any constable or officer of the court, with or without the assistance of any other person, may, by order of a Judge, take the person into custody and detain him or her until the rising of the court; and
-- (b) the Judge may, if he or she thinks fit, sentence the person to—
-  - (i) imprisonment for a period not exceeding 3 months; or
-  - (ii) a fine not exceeding $1,000 for each offence.
-
-(3) Nothing in this section limits or affects any power or authority of the court to punish any person for contempt of court in any case to which this section does not apply.
-
-2011 No 81 [s 365](../2011/81-criminal-procedure-act-2011.md#DLM3360580)
+- (a) references to a court include the Maori Land Court and the Maori Appellate Court; and
+- (b) references to a judicial officer or to a Judge include a Judge of the Maori Land Court or the Maori Appellate Court; and
+- (c) references to an officer of the court in those provisions include an officer of the Maori Land Court or the Maori Appellate Court.
 
 <details><summary>Amendment history</summary>
 
-- Section 90: replaced, on 1 March 2017, by [section 9](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944819) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 90: replaced, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -9540,6 +9531,8 @@ Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-developm
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
