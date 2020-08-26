@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 26 August 2020
 
 **Assent:** 1 November 1961
 
@@ -490,18 +490,22 @@ and he or she may be remanded in custody or on bail, notwithstanding that the co
 
 #### 9 Offences not to be punishable except under New Zealand Acts
 
-No one shall be convicted of any offence at common law, or of any offence against any Act of the Parliament of England or the Parliament of Great Britain or the Parliament of the United Kingdom:
+(1) No one shall be convicted of any offence at common law, or of any offence against any Act of the Parliament of England or the Parliament of Great Britain or the Parliament of the United Kingdom:
 
 provided that—
 
-- (a) nothing in this section shall limit or affect the power or authority of the House of Representatives or of any court to punish for contempt:
+- (a) nothing in this section shall limit or affect the power or authority of the House of Representatives to punish for contempt:
 - (b) nothing in this section shall limit or affect the jurisdiction or powers of the Court Martial, or of any officer in any of the New Zealand forces.
+
+(2) The jurisdiction, authority, or power of a court to punish for contempt is subject to the [Contempt of Court Act 2019](../2019/44-contempt-of-court-act-2019.md#LMS24741).
 
 1908 No 32 s 5; Criminal Code (1954) s 8 (Canada)
 
 <details><summary>Amendment history</summary>
 
-- Section 9 proviso paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 9(1) proviso paragraph (a): amended, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
+- Section 9(1) proviso paragraph (b): amended, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
+- Section 9(2): inserted, on 26 August 2020, by [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838) of the Contempt of Court Act 2019 (2019 No 44).
 
 </details>
 
@@ -10559,6 +10563,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 1](../2020/6-abortion-legislation-act-2020.md#LMS237616)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
+
+Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
 [Crimes Amendment Act 2019](../2019/4-crimes-amendment-act-2019.md#LMS22739) (2019 No 4)
 
