@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2020-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2019
+**Version as at:** 27 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -980,7 +980,9 @@ where—
 
 - (a) on cattle that weigh over 150 kg; or
 - (b) during loading or unloading for transport, on pigs that weigh over 150 kg; or
-- (c) during loading of a stunning pen at any slaughter premises, on pigs that weigh over 150 kg; or
+- (c) during loading of a stunning pen at any slaughter premises,—
+  - (i) on pigs that weigh over 150 kg; or
+  - (ii) on pigs that weigh over 70 kg if the pigs are in a single-file slaughter race leading into, and within 15 m of, the stunning pen; or
 - (d) during loading of a stunning pen at any slaughter premises, on deer of any weight.
 
 (2) If an electric prodder is used on an animal where permitted by subclause (1),—
@@ -999,7 +1001,16 @@ where—
 (5) In this regulation, **electric prodder**—
 
 - (a) means a device that is capable of delivering an electric shock to make an animal move; but
-- (b) does not include electric stunners used to stun an animal immediately prior to slaughter.
+- (b) does not include—
+  - (i) electric stunners used to stun an animal immediately before slaughter; or
+  - (ii) electric devices used on an animal by the New Zealand Police.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1)(c): replaced, on 27 August 2020, by [regulation 10(1)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329884) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+- Regulation 48(5)(b): replaced, on 27 August 2020, by [regulation 10(2)](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329884) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
 
 <a id="LMS22910"></a>
 
@@ -1279,6 +1290,18 @@ In a prosecution for an offence against these regulations, it is not necessary f
 
 The infringement fee for an infringement offence against [section 36(3)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM50445) of the Animal Welfare Act 1999 (which relates to the inspection of traps) is $300.
 
+<a id="LMS410251"></a>
+
+#### 63 Infringement fee for infringement offence against section 156I of Animal Welfare Act 1999
+
+The infringement fee for an infringement offence against [section 156I(1)](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476163) of the Animal Welfare Act 1999 (which relates to non-compliance with a compliance notice) is $500.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63: inserted, on 27 August 2020, by [regulation 24](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329997) of the Animal Welfare (Care and Procedures) Amendment Regulations 2020 (LI 2020/172).
+
+</details>
+
 <a id="LMS22937"></a>
 
 #### 63 Consequential amendments to animal codes of welfare
@@ -1402,6 +1425,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Animal Welfare (Care and Procedures) Amendment Regulations 2020](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329845) (LI 2020/172)
 
 [Animal Welfare (Care and Procedures) Amendment Regulations 2018](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81959) (LI 2018/181)
 
