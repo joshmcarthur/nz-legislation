@@ -10,7 +10,9 @@ gazetted: "2020-08-05"
 
 # Resource Management (National Environmental Standards for Freshwater) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2020-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/174-resource-management-national-environmental-standards-for-freshwater-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/174/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 3rd day of August 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264)—
 
@@ -160,7 +168,7 @@ In these regulations, unless the context otherwise requires,—
 
 **plantation forestry** has the meaning given by [regulation 3(1)](../2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md#DLM7373522) of the Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017
 
-**pugging** means the penetration of soil by hooves of grazing livestock
+**pugging** means the penetration of soil to a depth of 5 cm or more by the hooves of grazing livestock
 
 **reclamation** has the meaning given by the National Planning Standards 2019
 
@@ -239,6 +247,12 @@ In these regulations, unless the context otherwise requires,—
 - (b) is at the edges of the water flow; and
 - (c) is continuous over the length of the structure; and
 - (d) is suitable for the passage of climbing species of fish.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **pugging**: replaced, on 28 August 2020, by [regulation 4](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398424) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 <a id="LMS364210"></a>
 
@@ -424,7 +438,16 @@ These regulations are subject to the [Resource Management (National Environmenta
 - (a) farms; and
 - (b) for the purposes of [regulations 16](#LMS364234) and [17](#LMS364235), other landholdings in which land used for plantation forestry is being converted to pastoral land use.
 
-(2) This subpart does not apply to a farm or other landholding if the relevant regional council has given public notice under [section 55(2A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act in relation to the National Policy Statement for Freshwater Management.
+(2) This subpart does not apply to a farm or other landholding if the relevant regional council has publicly notified the amendments required by [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act to give effect to the National Policy Statement for Freshwater Management.
+
+(3) In subclause (2), **publicly notified the amendments** means that the proposed policy statement or plan containing the amendments has been publicly notified in accordance with [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): replaced, on 28 August 2020, by [regulation 5](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395962) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+- Regulation 15(3): inserted, on 28 August 2020, by [regulation 5](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395962) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 ### Conversions of plantation forestry to pastoral land use
 
@@ -620,7 +643,7 @@ This subpart is revoked on 1 January 2025.
 - (a) at all times, the area of the farm that is used for intensive winter grazing must be no greater than 50 ha or 10% of the area of the farm, whichever is greater; and
 - (b) the mean slope of a paddock that is used for intensive winter grazing must be 10 degrees or less; and
 - (c) on a paddock that is used for intensive winter grazing,—
-  - (i) pugging at any one point must not be deeper than 20 cm; and
+  - (i) pugging at any one point must not be deeper than 20 cm, other than in an area that is within 10 m of an entrance gate or a fixed water trough; and
   - (ii) pugging of any depth must not cover more than 50% of the paddock; and
 - (d) livestock must be kept at least 5 m away from the bed of any river, lake, wetland, or drain (regardless of whether there is any water in it at the time); and
 - (e) the land that is used for intensive winter grazing must be replanted as soon as practicable after livestock have grazed the land’s annual forage crop (but no later than 1 October of the same year).
@@ -642,6 +665,12 @@ This subpart is revoked on 1 January 2025.
 [Resource Management (National Environmental Standards for Freshwater) Regulations 2020](#LMS364098)
 
 Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(4)(c)(i): replaced, on 28 August 2020, by [regulation 6](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS398428) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 <a id="LMS376712"></a>
 
@@ -672,7 +701,15 @@ Regulation 26(7) heading and 26(7) and (8) are revoked on 1 May 2024.
 
 #### 28 When regulations 29 and 30 do not apply
 
-[Regulations 29](#LMS378623) and [30](#LMS378649) do not apply if the relevant regional council has given public notice under [section 55(2A)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act in relation to the National Policy Statement for Freshwater Management.
+(1) [Regulations 29](#LMS378623) and [30](#LMS378649) do not apply if the relevant regional council has publicly notified the amendments required by [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act to give effect to the National Policy Statement for Freshwater Management.
+
+(2) In subclause (1), **publicly notified the amendments** means that the proposed policy statement or plan containing the amendments has been publicly notified in accordance with [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 28: replaced, on 28 August 2020, by [regulation 7](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395965) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 <a id="LMS378623"></a>
 
@@ -929,7 +966,10 @@ This subpart does not apply to the customary harvest of food or resources undert
 - (a) is for the purpose of natural wetland restoration; and
 - (b) does not comply with either of the conditions in [regulation 38(4)](#LMS364257).
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it is for the purpose of natural wetland restoration.
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+
+- (a) is for the purpose of natural wetland restoration; and
+- (b) does not comply with the condition in [regulation 38(4)(a)](#LMS364257).
 
 **Matters to which discretion restricted**
 
@@ -942,6 +982,12 @@ This subpart does not apply to the customary harvest of food or resources undert
 **Condition required in resource consent**
 
 (6) A resource consent granted for the restricted discretionary activity must impose a condition that requires compliance with the restoration plan.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 39(3): replaced, on 28 August 2020, by [regulation 8](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395966) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 ### Scientific research
 
@@ -959,7 +1005,7 @@ This subpart does not apply to the customary harvest of food or resources undert
 - (a) is for the purpose of scientific research; and
 - (b) complies with the conditions.
 
-(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
+(3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a permitted activity if it—
 
 - (a) is for the purpose of scientific research; and
 - (b) complies with the conditions.
@@ -975,6 +1021,12 @@ This subpart does not apply to the customary harvest of food or resources undert
   - (ii) occur over a total area within the natural wetland that is more than 100 m<sup>2</sup>.
 
 (5) However, the conditions in subclause (4)(c) do not apply if the earthworks or land disturbance is for planting.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(3): amended, on 28 August 2020, by [regulation 9](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395967) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 <a id="LMS364261"></a>
 
@@ -993,7 +1045,7 @@ This subpart does not apply to the customary harvest of food or resources undert
 (3) The taking, use, damming, diversion, or discharge of water within, or within a 100 m setback from, a natural wetland is a restricted discretionary activity if it—
 
 - (a) is for the purpose of scientific research; and
-- (b) complies with the conditions in subclause (4) of this regulation.
+- (b) does not comply with any of the conditions in [regulation 40(4)](#LMS364260), but does comply with the conditions in subclause (4) of this regulation.
 
 **Conditions**
 
@@ -1008,6 +1060,12 @@ This subpart does not apply to the customary harvest of food or resources undert
 **Matters to which discretion restricted**
 
 (6) The discretion of a consent authority is restricted to the matters set out in [regulation 56](#LMS364286).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41(3)(b): replaced, on 28 August 2020, by [regulation 10](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395968) of the Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020 (LI 2020/228).
+
+</details>
 
 ### Construction of wetland utility structures
 
@@ -2059,124 +2117,24 @@ After compliance staff receive this form, they will organise a visit to the site
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS364340"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations are made under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) and prescribe national environmental standards in relation to freshwater. Most of the regulations come into force on 3 September 2020. However,—
-
-- *[subpart 3](#LMS376713) of Part 2* (which relates to intensive winter grazing) comes into force on 1 May 2021:
-- *[regulations 12 to 14](#LMS364220)* (which relate to stockholding areas other than feedlots) and *[subpart 4](#LMS364253) of Part 2* (which relates to the application of synthetic nitrogen fertiliser to pastoral land) come into force on 1 July 2021.
-
-#### Part 1: preliminary provisions
-
-*[Part 1](#LMS364213)*—
-
-- defines the key terms used in the regulations (*[regulation 3](#LMS364209)*):
-- states that the regulations relate only to the functions of regional councils (*[regulation 5](#LMS365022)*):
-- deals with the relationship between the regulations and district and regional rules, resource consents, and the [Resource Management (National Environmental Standards for Plantation Forestry) Regulations 2017](../2017/174-resource-management-national-environmental-standards-for-plantation-forestry.md#DLM7373516) (*[regulations 6](#LMS364211) and [7](#LMS364212)*).
-
-#### Part 2: standards for farming activities
-
-Except for *[regulations 16 to 19](#LMS364234)* (which relate to conversions to pastoral land use and dairy farm land), *[Part 2](#LMS364254)* applies only to farms of a certain size.
-
-**Subpart 1 of Part 2: feedlots and other stockholding areas**
-
-This subpart relates to the holding of cattle in feedlots and other stockholding areas, and to associated discharges of contaminants. The subpart classes those activities as permitted, discretionary, or non-complying activities, depending on whether they comply with certain conditions.
-
-**Subpart 2 of Part 2: agricultural intensification: temporary standards**
-
-This subpart sets out temporary standards for agricultural intensification. The subpart is revoked on 1 January 2025. Before then, it applies until the National Policy Statement for Freshwater Management is implemented in the relevant region.
-
-The subpart regulates the use of land for, and discharges of contaminants associated with, the following activities:
-
-- the conversion of plantation forestry to pastoral land use (*[regulations 16](#LMS364234) and [17](#LMS364235)*):
-- the conversion of land on a farm to dairy farm land (*[regulations 18](#LMS364231) and [19](#LMS364232)*):
-- the irrigation of dairy farm land (*[regulations 20](#LMS364237) and [21](#LMS364238)*):
-- the grazing of dairy support cattle (*[regulations 22](#LMS364240) and [23](#LMS364594)*).
-
-The activities are classed as permitted or discretionary activities, depending on whether they comply with conditions that set limits on the area of land that may be used for the activity.
-
-**Subpart 3 of Part 2: intensive winter grazing**
-
-This subpart classes intensive winter grazing, and associated discharges of contaminants, as permitted, restricted discretionary, or discretionary activities, depending on whether they comply with certain conditions.
-
-One condition for a permitted activity is a requirement to replant the land as soon as practicable, but no later than 1 October of the year in which the intensive winter grazing takes place. However, until 1 May 2024, the last date for replanting on farms in Otago and Southland is extended until 1 November.
-
-*[Regulation 29](#LMS378623)* imposes temporary conditions on the area of land that may be used for intensive winter grazing. The conditions are similar to those that apply to other activities under *[subpart 2](#LMS364248) of Part 2*. An activity that does not comply with the conditions is a discretionary activity. The temporary conditions do not apply if the National Policy Statement for Freshwater Management has been implemented in the relevant region, and they are revoked on 1 January 2025.
-
-**Subpart 4 of Part 2: application of synthetic nitrogen fertiliser to pastoral land**
-
-This subpart relates to the activity of discharging synthetic nitrogen fertiliser into the air, or into or onto land, for the purpose of applying nitrogen to land in pastoral land use.
-
-*[Regulations 33](#LMS364249) and [34](#LMS364250)* class the discharge activity as a permitted or non-complying activity, depending on whether it complies with a condition. The condition is that the application of nitrogen, as a component of the fertiliser, to the land in pastoral land use in a contiguous landholding must not exceed a nitrogen cap of 190 kg/ha/year assessed in 2 different ways.
-
-*[Regulation 36](#LMS364252)* requires information from the operator of a contiguous landholding that includes dairy farm land.
-
-#### Part 3: standards for other activities that relate to freshwater
-
-**Subpart 1 of Part 3: natural wetlands**
-
-This subpart does not apply to the customary harvest of food or resources undertaken in accordance with tikanga Māori.
-
-The subpart mainly regulates vegetation clearance, earthworks, land disturbance, and the taking, use, damming, diversion, and discharge of water (**water-related activities**) within, or within in a certain setback from, a natural wetland.
-
-Those activities are classed as permitted, restricted discretionary, discretionary, non-complying, or prohibited activities, depending on whether they comply with certain conditions and are carried out for certain purposes. The purposes are—
-
-- restoring natural wetlands (*[regulations 38](#LMS364257) and [39](#LMS364258)*):
-- scientific research (*[regulations 40](#LMS364260) and [41](#LMS364261)*):
-- constructing and maintaining wetland utility structures (*[regulations 42 to 44](#LMS364263)*):
-- constructing specified infrastructure (*[regulation 45](#LMS364268)*):
-- maintaining or operating specified infrastructure or other infrastructure (*[regulations 46](#LMS374460) and [47](#LMS364270)*):
-- growing crops or flowers (*[regulation 50](#LMS364279)*):
-- carrying out natural hazard works (*[regulation 51](#LMS364274)*).
-
-*[Regulations 48](#LMS364276) and [49](#LMS364277)* deal with the status of sphagnum moss harvests that are undertaken within a natural wetland.
-
-*[Regulation 53](#LMS366896)* provides that earthworks and water-related activities are prohibited if they are undertaken within a natural wetland, result (or are likely to result) in the drainage of all or part of a natural wetland, and do not have another status under any of *[regulations 38 to 51](#LMS364257)*.
-
-**Subpart 2 of Part 3: reclamation of rivers**
-
-This subpart classes reclamation of the bed of a river as a discretionary activity.
-
-**Subpart 3 of Part 3: passage of fish affected by structures**
-
-This subpart relates to the effects on the passage of fish of the placement, use, alteration, extension, or reconstruction of any of the following structures in, on, over, or under the bed of any river or connected area (a **relevant activity**):
-
-- a culvert:
-- a weir:
-- a flap gate (whether passive or non-passive):
-- a dam:
-- a ford.
-
-The subpart does not apply to existing structures or customary weirs.
-
-*[Regulations 61 to 68](#LMS364295)* require information about a structure, and its effect on the passage of fish, to be collected and provided to the regional council.
-
-*[Regulation 69](#LMS364305)* applies to a relevant activity that requires a resource consent. The consent must impose conditions about monitoring and maintenance of the structure.
-
-*[Regulations 70 to 73](#LMS364308)* class relevant activities relating to culverts or weirs as permitted or discretionary activities, depending on whether they comply with certain conditions.
-
-*[Regulation 74](#LMS364315)* classes a relevant activity relating to a passive flap gate as a non-complying activity if it complies with certain conditions.
-
-#### Part 4: Local authorities may charge for monitoring permitted activities
-
-This Part enables a local authority to charge for monitoring permitted activities. These charges may be fixed in accordance with [section 36](../../../act/public/1991/69-resource-management-act-1991.md#DLM233023) of the Resource Management Act 1991.
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 6 May 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- Action for healthy waterways part 1: summary and overall impacts: https://www.mfe.govt.nz/regulatory-impact-statements/action-for-healthy-waterways-part-1
-- Action for healthy waterways part 2: detailed analysis: https://www.mfe.govt.nz/regulatory-impact-statements/action-for-healthy-waterways-part-11
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 August 2020.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (National Environmental Standards for Freshwater) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Resource Management (National Environmental Standards for Freshwater) Amendment Regulations 2020](228-resource-management-national-environmental-standards-for-freshwater-amendment.md#LMS395954) (LI 2020/228)
