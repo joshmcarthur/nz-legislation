@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 August 2020
 
 **Assent:** 8 August 1990
 
@@ -9870,15 +9870,15 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 #### Article 21 Compensation in case of death or injury of passengers
 
-- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 113 000 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
-- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 113 000 Special Drawing Rights if the carrier proves that:
+- (1.) For damages arising under paragraph 1 of Article 17 not exceeding 128 821 Special Drawing Rights for each passenger, the carrier shall not be able to exclude or limit its liability.
+- (2.) The carrier shall not be liable for damages arising under paragraph 1 of Article 17 to the extent that they exceed for each passenger 128 821 Special Drawing Rights if the carrier proves that:
   - (a) such damage was not due to the negligence or other wrongful act or omission of the carrier or its servants or agents; or
   - (b) such damage was solely due to the negligence or other wrongful act or omission of a third party.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Article 21(1): amended, on 1 December 2010, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Article 21(2): amended, on 1 December 2010, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 21 paragraph 1: amended, on 28 August 2020, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+- Schedule 6 Article 21 paragraph 2: amended, on 28 August 2020, by [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
 
 </details>
 
@@ -9886,18 +9886,18 @@ If the carrier proves that the damage was caused or contributed to by the neglig
 
 #### Article 22 Limits of liability in relation to delay, baggage and cargo
 
-- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 4 694 Special Drawing Rights.
-- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 131 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
-- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 19 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
+- (1.) In the case of damage caused by delay as specified in Article 19 in the carriage of persons, the liability of the carrier for each passenger is limited to 5 346 Special Drawing Rights.
+- (2.) In the carriage of baggage, the liability of the carrier in the case of destruction, loss, damage or delay is limited to 1 288 Special Drawing Rights for each passenger unless the passenger has made, at the time when the checked baggage was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the passenger's actual interest in delivery at destination.
+- (3.) In the carriage of cargo, the liability of the carrier in the case of destruction, loss, damage or delay is limited to a sum of 22 Special Drawing Rights per kilogramme, unless the consignor has made, at the time when the package was handed over to the carrier, a special declaration of interest in delivery at destination and has paid a supplementary sum if the case so requires. In that case the carrier will be liable to pay a sum not exceeding the declared sum, unless it proves that the sum is greater than the consignor's actual interest in delivery at destination.
 - (4.) In the case of destruction, loss, damage or delay of part of the cargo, or of any object contained therein, the weight to be taken into consideration in determining the amount to which the carrier's liability is limited shall be only the total weight of the package or packages concerned. Nevertheless, when the destruction, loss, damage or delay of a part of the cargo, or of an object contained therein, affects the value of other packages covered by the same air waybill, or the same receipt or, if they were not issued, by the same record preserved by the other means referred to in paragraph 2 of Article 4, the total weight of such package or packages shall also be taken into consideration in determining the limit of liability.
 - (5.) The foregoing provisions of paragraphs 1 and 2 of this Article shall not apply if it is proved that the damage resulted from an act or omission of the carrier, its servants or agents, done with intent to cause damage or recklessly and with knowledge that damage would probably result; provided that, in the case of such act or omission of a servant or agent, it is also proved that such servant or agent was acting within the scope of its employment.
 - (6.) The limits prescribed in Article 21 and in this Article shall not prevent the court from awarding, in accordance with its own law, in addition, the whole or part of the court costs and of the other expenses of the litigation incurred by the plaintiff, including interest. The foregoing provision shall not apply if the amount of the damages awarded, excluding court costs and other expenses of the litigation, does not exceed the sum which the carrier has offered in writing to the plaintiff within a period of six months from the date of the occurrence causing the damage, or before the commencement of the action, if that is later.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 6 Article 22(1): amended, on 1 December 2010, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Article 22(2): amended, on 1 December 2010, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
-- Schedule 6 Article 22(3): amended, on 1 December 2010, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) of the Civil Aviation (Montreal Convention) Order 2010 (SR 2010/367).
+- Schedule 6 Article 22 paragraph 1: amended, on 28 August 2020, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+- Schedule 6 Article 22 paragraph 2: amended, on 28 August 2020, by [clause 3(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
+- Schedule 6 Article 22 paragraph 3: amended, on 28 August 2020, by [clause 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) of the Civil Aviation (Montreal Convention) Order 2020 (LI 2020/163).
 
 </details>
 
@@ -12788,6 +12788,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
+[Civil Aviation (Montreal Convention) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) (LI 2020/163)
+
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -12817,8 +12819,6 @@ Search and Surveillance Act 2012 (2012 No 24): [section 210](../2012/24-search-a
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
-
-[Civil Aviation (Montreal Convention) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/367-civil-aviation-montreal-convention-order-2010.md) (SR 2010/367)
 
 Limitation Act 2010 (2010 No 110): [section 58](../2010/110-limitation-act-2010.md#DLM2033287)
 
