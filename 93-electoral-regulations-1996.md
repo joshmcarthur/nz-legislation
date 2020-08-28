@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2020
+**Version as at:** 28 August 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -1188,10 +1188,10 @@ After the votes have been recorded at the official count and after any recount h
 
 #### 42A Application of temporary provisions in Schedule 3
 
-(1) The temporary provisions set out in [Schedule 3](#LMS389465) are for the purposes of the general election and referendums to be held on 19 September 2020 and apply during the period—
+(1) The temporary provisions set out in [Schedule 3](#LMS389465) are for the purposes of the general election and referendums to be held on 17 October 2020 and apply during the period—
 
 - (a) beginning on 31 July 2020; and
-- (b) ending on 15 October 2020.
+- (b) ending on the day on which the writ for the 2020 general election is returned by the Electoral Commission.
 
 (2) The temporary provisions have the following effect while they apply:
 
@@ -1204,23 +1204,29 @@ After the votes have been recorded at the official count and after any recount h
 
 (4) During the application of the temporary provisions, a cross-reference in the principal regulations or any other enactment or document to a suspended provision is to be treated as a cross-reference to the corresponding replacement provision.
 
-(5) This regulation and [Schedule 3](#LMS389465) are revoked on 16 October 2020.
+(5) This regulation and [Schedule 3](#LMS389465) are revoked on the day on which the writ for the 2020 general election is returned by the Electoral Commission.
 
 (6) Despite subclause (5), this regulation and [Schedule 3](#LMS389465) continue to have effect for the purpose of determining—
 
-- (a) any election petition presented to the High Court or Court of Appeal under the Act relating to the general election to be held on 19 September 2020:
-- (b) any petition to the High Court under the [Referendums Framework Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) relating to the referendums to be held on 19 September 2020:
-- (c) any recount of votes cast by electors at the general election or the referendums to be held on 19 September 2020.
+- (a) any election petition presented to the High Court or Court of Appeal under the Act relating to the general election to be held on 17 October 2020:
+- (b) any petition to the High Court under the [Referendums Framework Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) relating to the referendums to be held on 17 October 2020:
+- (c) any recount of votes cast by electors at the general election or the referendums to be held on 17 October 2020.
 
-2020-10-16
+2020-09-13
 
 [Electoral Regulations 1996](#DLM209677)
 
-Regulation 42A and Schedule 3 of the Electoral Regulations 1996 are revoked on 16 October 2020. (see r 42A(5))
+To be updated when the deadline for the return of the writ is announced on 13 September 2020 (Writ Day). Regulation 42A and Schedule 3 of the Electoral Regulations 1996 are revoked on the day on which the writ for the 2020 general election is returned by the Electoral Commission (r 42A (5)). See website with interactive election timeline https://www.parliament.nz/electiontimeline/index.html (DP/TJ 28/8/20)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 42A: inserted, on 31 July 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/166-electoral-amendment-regulations-no-2-2020.md) of the Electoral Amendment Regulations (No 2) 2020 (LI 2020/166).
+- Regulation 42A(1): amended, on 28 August 2020, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
+- Regulation 42A(1)(b): replaced, on 28 August 2020, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
+- Regulation 42A(5): replaced, on 28 August 2020, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
+- Regulation 42A(6)(a): amended, on 28 August 2020, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
+- Regulation 42A(6)(b): amended, on 28 August 2020, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
+- Regulation 42A(6)(c): amended, on 28 August 2020, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) of the Electoral Amendment Regulations (No 3) 2020 (LI 2020/227).
 
 </details>
 
@@ -2759,6 +2765,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Regulations (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) (LI 2020/227)
 
 [Electoral Amendment Regulations (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/166-electoral-amendment-regulations-no-2-2020.md) (LI 2020/166)
 
