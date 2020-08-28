@@ -10,7 +10,9 @@ gazetted: "2020-07-09"
 
 # Biosecurity (Response—Apples and Pears Levy) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/154/en/2020-07-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/154-biosecurity-responseapples-and-pears-levy-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/154/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 August 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 6th day of July 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
 
 This order is made under [section 100ZB](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758148) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622)—
 
@@ -76,8 +84,8 @@ In this order, unless the context otherwise requires,—
 
 **levy year** means,—
 
-- (a) for the first levy year, the period starting on 10 August 2020 and ending on 31 October 2020; and
-- (b) for each subsequent year, the period of 12 months that starts on 1 November and ends on 31 October
+- (a) for the first levy year, the period starting on 10 August 2020 and ending on 31 July 2021; and
+- (b) for each subsequent levy year, the period of 12 months that starts on 1 August and ends on 31 July
 
 **nashi pear** means any fruit of—
 
@@ -96,6 +104,12 @@ In this order, unless the context otherwise requires,—
 **planted hectares** has the meaning given in [clause 6](#LMS362969)
 
 **response activity** has the meaning given in [section 100Y(3)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758129) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **levy year**: replaced, on 28 August 2020, by [clause 4](229-biosecurity-responseapples-and-pears-levy-amendment-order-2020.md#LMS389293) of the Biosecurity (Response—Apples and Pears Levy) Amendment Order 2020 (LI 2020/229).
+
+</details>
 
 <a id="LMS362964"></a>
 
@@ -311,22 +325,24 @@ The costs of the arbitration (including the arbitrator’s remuneration) must, u
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS362994"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This levy order comes into force on 10 August 2020. It imposes a levy on apples and pears grown in New Zealand by growers for commercial purposes, including for domestic supply, processing, and export. Growers are responsible for paying the levy. *Clause 9* sets the initial levy rate for apples and pears at $50 per planted hectare.
-
-New Zealand Apples and Pears Incorporated (**NZAPI**) is the industry organisation that represents the commercial apple and pears sector under [Part 5A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758162) of the Biosecurity Act 1993 (the **Act**). Part 5A concerns agreements between government and industry organisations to deal with unwanted organisms, including agreements for jointly funding the costs of readiness and response activities.
-
-NZAPI must spend the levy money to meet its commitments in contributing to the costs of response activities under the Government Industry Agreement for Biosecurity Readiness and Response deed signed by NZAPI (under its former name, Pipfruit New Zealand Incorporated) on 3 December 2014 and any operational agreement of the kind referred to in [Part 5A](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758162) of the Act that is made between the Director-General and NZAPI.
-
-This order is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. It is revoked at the close of 31 December 2021, unless earlier confirmed by an Act of Parliament. That stated time is the applicable deadline under [section 47C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 July 2020.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Biosecurity (Response—Apples and Pears Levy) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Response—Apples and Pears Levy) Amendment Order 2020](229-biosecurity-responseapples-and-pears-levy-amendment-order-2020.md#LMS389283) (LI 2020/229)
