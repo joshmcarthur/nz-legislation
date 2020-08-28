@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Crown Prosecution Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/178/en/2017-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/178-crown-prosecution-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/178/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 July 2017
+**Version as at:** 28 August 2020
 
 Jerry Mateparae, Governor-General
 
@@ -56,7 +56,7 @@ These regulations come into force on 1 July 2013.
 
 **Crown prosecution notice** means a notice filed under [section 189](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360323) of the Act
 
-**notice period** means the period referred to in [sections 190(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360324), [191(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865766), and [192(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360325) of the Act
+**notice period** means the period referred to in [sections 190(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360324), [191(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865766), [192(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360325), and [192A(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#LMS274898) of the Act
 
 **young person** has the meaning given by [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Oranga Tamariki Act 1989.
 
@@ -65,6 +65,7 @@ These regulations come into force on 1 July 2013.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **child**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Regulation 3(1) **notice period**: amended, on 28 August 2020, by [regulation 4](../2020/169-crown-prosecution-amendment-regulations-2020.md#LMS376231) of the Crown Prosecution Amendment Regulations 2020 (LI 2020/169).
 - Regulation 3(1) **young person**: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -103,7 +104,7 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 
 <a id="DLM5193834"></a>
 
-#### 6 Notice periods when amending, adding, or withdrawing charges
+#### 6 Notice periods when amending, adding, withdrawing, or joining charges
 
 (1) The notice period for proceedings referred to in [regulation 4(1)(a), (b), (c), (e), and (2)(b)](#DLM5193832) is—
 
@@ -114,6 +115,12 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 
 (2) The court may, on an application by the prosecutor, extend a notice period specified in subclause (1) in the interests of justice.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6 heading: amended, on 28 August 2020, by [regulation 5](../2020/169-crown-prosecution-amendment-regulations-2020.md#LMS376232) of the Crown Prosecution Amendment Regulations 2020 (LI 2020/169).
+
+</details>
+
 <a id="DLM5193812"></a>
 
 ## Schedule Offences listed for purposes of regulation 4(1)(b)
@@ -122,6 +129,11 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 
 |  |  |
 | --- | --- |
+| **Contempt of Court Act 2019** |  |
+| [s 7(2)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS24803) | Offence to publish certain criminal trial information |
+| [s 14(1)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS147576) | Offence to disclose jury deliberations |
+| [s 22(1)](../../../act/public/2019/44-contempt-of-court-act-2019.md#LMS238628) | Offence to publish false statement about Judge or court |
+|  |  |
 | **Crimes Act 1961** |  |
 | Various provisions | Any offence that is not a category 4 offence and is punishable by imprisonment for life or by imprisonment for 14 years or more |
 | [s 69(3)](../../../act/public/1961/43-crimes-act-1961.md#DLM328511) | Party to crime other than murder outside New Zealand |
@@ -231,6 +243,12 @@ The Solicitor-General must assume responsibility for proceedings that are Crown 
 | §Including as it read before 14 June 2006 |  |
 | ∥As it read before 19 March 2012 |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 28 August 2020, by [regulation 6](../2020/169-crown-prosecution-amendment-regulations-2020.md#LMS376234) of the Crown Prosecution Amendment Regulations 2020 (LI 2020/169).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -252,5 +270,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crown Prosecution Amendment Regulations 2020](../2020/169-crown-prosecution-amendment-regulations-2020.md#LMS376223) (LI 2020/169)
 
 Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31): [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401)
