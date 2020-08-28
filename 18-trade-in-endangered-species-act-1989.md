@@ -9,9 +9,9 @@ assent: "1989-04-28"
 
 # Trade in Endangered Species Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/18-trade-in-endangered-species-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/18/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 28 August 2020
 
 **Assent:** 28 April 1989
 
@@ -2722,6 +2722,20 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | --- | --- | --- | --- | --- |
 | Ceratodontiformes | Neoceratodontidae—Australian lungfishes | *Neoceratodus forsteri* | Australian Lungfish |  |
 
+<a id="LMS410274"></a>
+
+##### Phylum—Echinodermata
+
+<a id="LMS410285"></a>
+
+###### Class—Holothuroidea (sea cucumbers)
+
+| **Order** | **Family** | **Genus, species, or subspecies** | **Common name** | **Exceptions/limitations** |
+| --- | --- | --- | --- | --- |
+| Aspidochirotida | Holothuriidae—Teatfish, sea cucumbers | *Holothuria fuscogilva* | White Teatfish |  |
+|  | *Holothuria nobilis* | Black Teatfish |  |  |
+|  |  | *Holothuria whitmaei* | Black Teatfish |  |
+
 <a id="LMS304260"></a>
 
 ##### Phylum—Arthropoda
@@ -2829,6 +2843,12 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | Milleporina | Milleporidae—Fire corals | Milleporidae spp | Fire Corals, Yellow Fire Corals, Stinging Corals | Excluding fossils |
 | Stylasterina | Stylasteridae—Lace corals | Stylasteridae spp | Lace Corals | Excluding fossils |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1 Phylum—Echinodermata, class—Holothuroidea (sea cucumbers): inserted, on 28 August 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) of the Trade in Endangered Species Order 2019 (LI 2019/313).
+
+</details>
+
 <a id="LMS304283"></a>
 
 ### Part 2 Flora (plants)
@@ -2884,6 +2904,7 @@ When a species is included in this schedule, all parts and derivatives of the sp
 |  |  | *Senna meridionalis* |  |  |  |  |
 | Liliaceae—Aloes |  | *Aloe* spp |  | Aloes | #4; except species included in [Schedule 1](#DLM147047); also excludes *Aloe vera*, also referenced as *Aloe barbadensis*, which is not included in the schedules |  |
 | Malvaceae—Includes baobabs |  | *Adansonia grandidieri* |  | Grandidier's Baobab | #16 |  |
+| Meliaceae |  | *Cedrela* spp |  | Cedars | #6; only populations of the Neotropics |  |
 | Meliaceae—Mahoganies, West Indian cedar |  | *Swietenia humilis* |  | Mexican Mahogany, Honduras Mahogany | #4 |  |
 |  | *Swietenia macrophylla* |  | Big-leaf Mahogany |  | #6; only populations of Neotropics |  |
 |  | *Swietenia mahagoni* |  | American Mahogany |  | #5 |  |
@@ -2957,6 +2978,12 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | 15 | All parts and derivatives are included, except—<br>- (a) leaves, flowers, pollen, fruits, and seeds; and<br>- (b) finished products to a maximum weight of wood of the listed species of up to 10 kg per shipment; and<br>- (c) finished musical instruments, finished musical instrument parts, and finished musical instrument accessories; and<br>- (d) parts and derivatives of *Dalbergia cochinchinensis*, which are covered by annotation # 4; and<br>- (e) parts and derivatives of *Dalbergia* spp. originating and exported from Mexico, which are covered by annotation # 6. |
 | 16 | Seeds, fruits, and oils. |
 | 17 | Logs, sawn wood, veneer sheets, plywood, and transformed wood. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2 Meliaceae: inserted, on 28 August 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) of the Trade in Endangered Species Order 2019 (LI 2019/313).
+
+</details>
 
 <a id="DLM147065"></a>
 
@@ -3224,21 +3251,18 @@ When a species is included in this schedule, all parts and derivatives of the sp
 
 ### Part 2 Flora (plants)
 
-| **Family** |  | **Genus, species, or subspecies** | **Common name** |  | **Exceptions/limitations and countries requiring export permit** |
-| --- | --- | --- | --- | --- | --- |
-| Fagaceae—Beeches |  | *Quercus mongolica* | Mongolian oak |  | #5; Russian Federation |
-| Gnetaceae—Gnetums |  | *Gnetum montanum* |  |  | #1; Nepal |
-| Leguminosae (Fabaceae)—Afrormosia, cristobal, palisander, rosewood, sandalwood |  | *Dipteryx panamensis* |  |  | Costa Rica, Nicaragua |
-| Magnoliaceae—<br>Magnolias |  | *Magnolia liliifera* var *obovata* |  |  | #1; Nepal |
-| Meliaceae—Mahoganies, West Indian cedar |  | *Cedrela fissilis* |  |  | #5; Plurinational State of Bolivia, Brazil |
-|  | *Cedrela lilloi* |  |  | #5; Plurinational State of Bolivia, Brazil |  |
-|  |  | *Cedrela odorata* | Red Cedar, Cigar-box Wood, Spanish Cedar |  | #5; Plurinational State of Bolivia, Brazil, Colombia (only population of Colombia), Guatemala (only population of Guatemala), Peru (only population of Peru) |
-| Oleaceae—Ashes, etc |  | *Fraxinus mandshurica* | Manchurian Ash |  | #5; Russian Federation |
-| Palmae (Arecaceae)—Palms |  | *Lodoicea maldivica* | Coco de Mer |  | #13; Seychelles |
-| Papaveraceae—<br>Poppy |  | *Meconopsis regia* | Himalayan Poppy |  | #1; Nepal |
-| Pinaceae—Firs and pines |  | *Pinus koraiensis* | Korean Pine |  | #5; Russian Federation |
-| Podocarpaceae—<br>Podocarps |  | *Podocarpus neriifolius* | Yellow Wood |  | #1; Nepal |
-| Trochodendraceae<br>(Tetracentraceae)—<br>Tetracentron |  | *Tetracentron sinense* |  |  | #1; Nepal |
+| **Family** | **Genus, species, or subspecies** | **Common name** | **Exceptions/limitations and countries requiring export permit** |
+| --- | --- | --- | --- |
+| Fagaceae—Beeches | *Quercus mongolica* | Mongolian oak | #5; Russian Federation |
+| Gnetaceae—Gnetums | *Gnetum montanum* |  | #1; Nepal |
+| Leguminosae (Fabaceae)—Afrormosia, cristobal, palisander, rosewood, sandalwood | *Dipteryx panamensis* |  | Costa Rica, Nicaragua |
+| Magnoliaceae—<br>Magnolias | *Magnolia liliifera* var *obovata* |  | #1; Nepal |
+| Oleaceae—Ashes, etc | *Fraxinus mandshurica* | Manchurian Ash | #5; Russian Federation |
+| Palmae (Arecaceae)—Palms | *Lodoicea maldivica* | Coco de Mer | #13; Seychelles |
+| Papaveraceae—<br>Poppy | *Meconopsis regia* | Himalayan Poppy | #1; Nepal |
+| Pinaceae—Firs and pines | *Pinus koraiensis* | Korean Pine | #5; Russian Federation |
+| Podocarpaceae—<br>Podocarps | *Podocarpus neriifolius* | Yellow Wood | #1; Nepal |
+| Trochodendraceae<br>(Tetracentraceae)—<br>Tetracentron | *Tetracentron sinense* |  | #1; Nepal |
 
 |  |  |
 | --- | --- |
@@ -3260,6 +3284,12 @@ When a species is included in this schedule, all parts and derivatives of the sp
 | 15 | All parts and derivatives are included, except—<br>- (a) leaves, flowers, pollen, fruits, and seeds; and<br>- (b) finished products to a maximum weight of wood of the listed species of up to 10 kg per shipment; and<br>- (c) finished musical instruments, finished musical instrument parts, and finished musical instrument accessories; and<br>- (d) parts and derivatives of *Dalbergia cochinchinensis*, which are covered by annotation # 4; and<br>- (e) parts and derivatives of *Dalbergia* spp originating and exported from Mexico, which are covered by Annotation # 6. |
 | 16 | Seeds, fruits, and oils. |
 | 17 | Logs, sawn wood, veneer sheets, plywood, and transformed wood. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2 Meliaceae—Mahoganies, West Indian cedar: repealed, on 28 August 2020, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/313-trade-in-endangered-species-order-2019.md) of the Trade in Endangered Species Order 2019 (LI 2019/313).
+
+</details>
 
 **Reprints notes**
 
