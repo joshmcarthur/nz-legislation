@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 31 August 2020
 
 **Assent:** 24 August 2004
 
@@ -14278,6 +14278,24 @@ The fact that provisions added to this Act by the amendment Act refer separately
 
 </details>
 
+<a id="LMS408993"></a>
+
+#### 1AA Interpretation
+
+In this schedule, unless the context otherwise requires,—
+
+**Acceptable Solution B1/AS1** means Acceptable Solution B1/AS1 as set out in the Acceptable Solution for New Zealand Building Code Clause B1 Structure, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 28 November 2019
+
+**rural zone**, in relation to building work, means any zone or area (other than a rural residential area) that, in the district plan of the territorial authority in whose district the building work is to be undertaken, is described as a rural zone, rural resource area, or rural environment, or by words of similar meaning
+
+**Verification Method B1/VM1** means Verification Method B1/VM1 as set out in the Verification Method for New Zealand Building Code Clause B1 Structure, issued by the chief executive under [section 22](#DLM306347) and available on the Ministry’s Internet site, as in force on 28 November 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1AA: inserted, on 31 August 2020, by [clause 4](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375344) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
 <a id="DLM5770964"></a>
 
 ## Part 1 Exempted building work
@@ -14324,6 +14342,49 @@ Any building work in respect of which the territorial authority or regional auth
 
 (2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
 
+<a id="LMS408994"></a>
+
+#### 3A Single-storey detached buildings exceeding 10, but not exceeding 30, square metres in floor area and constructed of lightweight material
+
+(1) Building work in connection with any detached building that—
+
+- (a) is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 3.5 metres above the floor level); and
+- (b) exceeds 10 square metres in floor area, but does not exceed 30 square metres; and
+- (c) is built using lightweight wall and roof materials, and in accordance with Acceptable Solution B1/AS1 for timber or steel buildings; and
+- (d) does not contain sanitary facilities or facilities for the storage of potable water; and
+- (e) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
+- (f) if it includes sleeping accommodation, has smoke alarms installed.
+
+(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3A: inserted, on 31 August 2020, by [clause 5](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375347) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409035"></a>
+
+#### 3B Single-storey detached buildings exceeding 10, but not exceeding 30, square metres in floor area if work carried out or supervised by licensed building practitioner
+
+(1) Building work in connection with any detached building if—
+
+- (a) any design or construction work is carried out or supervised by a licensed building practitioner; and
+- (b) the building—
+  - (i) is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 3.5 metres above the floor level); and
+  - (ii) exceeds 10 square metres in floor area, but does not exceed 30 square metres; and
+  - (iii) does not contain sanitary facilities or facilities for the storage of potable water; and
+  - (iv) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
+  - (v) if it includes sleeping accommodation, has smoke alarms installed.
+
+(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3B: inserted, on 31 August 2020, by [clause 5](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375347) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
 <a id="DLM5770969"></a>
 
 #### 4 Unoccupied detached buildings
@@ -14337,6 +14398,31 @@ Any building work in respect of which the territorial authority or regional auth
   - (ii) for which a building consent is required.
 
 (2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+<a id="LMS408995"></a>
+
+#### 4A Single-storey pole sheds and hay barns in rural zones
+
+(1) Building work in connection with a pole shed or hay barn in a rural zone if—
+
+- (a) any design or construction work is carried out or supervised by a licensed building practitioner; and
+- (b) the building—
+  - (i) is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 4 metres above the floor level); and
+  - (ii) does not exceed 110 square metres in floor area; and
+  - (iii) is not accessible by the public; and
+  - (iv) is not used to store hazardous substances within the meaning of that term in [regulation 4](../../../secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309636) of the Health and Safety at Work (Hazardous Substances) Regulations 2017; and
+- (c) the maximum unsupported roof span in any direction does not exceed 6 metres; and
+- (d) either—
+  - (i) the design wind speeds do not exceed 44 metres per second (calculated using Verification Method B1/VM1); or
+  - (ii) the building is located in a wind zone no greater than high (as defined in Acceptable Solution B1/AS1).
+
+(2) However, subclause (1) does not include any building work in connection with a building that is closer than the measure of its own height to any residential building, public road, railway, or legal boundary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4A: inserted, on 31 August 2020, by [clause 6](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375349) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
 
 <a id="DLM5770970"></a>
 
@@ -14455,7 +14541,7 @@ Building work in connection with the closing in of an existing veranda, patio, o
 
 <a id="DLM5770982"></a>
 
-#### 16 Awnings
+#### 16 Awnings not exceeding 20 square metres in size
 
 Building work in connection with an awning that—
 
@@ -14464,9 +14550,34 @@ Building work in connection with an awning that—
 - (c) does not exceed 20 square metres in size; and
 - (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16 heading: replaced, on 31 August 2020, by [clause 7](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375350) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS408996"></a>
+
+#### 16A Awnings exceeding 20, but not exceeding 30, square metres in size
+
+Building work in connection with an awning if—
+
+- (a) any design or construction work is carried out or supervised by a licensed building practitioner; and
+- (b) the awning—
+  - (i) is on or attached to an existing building; and
+  - (ii) is on the ground level of the building; and
+  - (iii) exceeds 20 square metres in size, but does not exceed 30 square metres; and
+  - (iv) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16A: inserted, on 31 August 2020, by [clause 8](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375352) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
 <a id="DLM5770983"></a>
 
-#### 17 Porches and verandas
+#### 17 Porches and verandas not exceeding 20 square metres in floor area
 
 Building work in connection with a porch or a veranda that—
 
@@ -14475,9 +14586,34 @@ Building work in connection with a porch or a veranda that—
 - (c) does not exceed 20 square metres in floor area; and
 - (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17 heading: replaced, on 31 August 2020, by [clause 9](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375353) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS408997"></a>
+
+#### 17A Porches and verandas exceeding 20, but not exceeding 30, square metres in floor area
+
+Building work in connection with a porch or a veranda if—
+
+- (a) any design or construction work is carried out or supervised by a licensed building practitioner; and
+- (b) the porch or veranda—
+  - (i) is on or attached to an existing building; and
+  - (ii) is on the ground level of the building; and
+  - (iii) exceeds 20 square metres in floor area, but does not exceed 30 square metres; and
+  - (iv) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17A: inserted, on 31 August 2020, by [clause 10](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375355) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
 <a id="DLM5770984"></a>
 
-#### 18 Carports
+#### 18 Carports not exceeding 20 square metres in floor area
 
 Building work in connection with a carport that—
 
@@ -14487,6 +14623,24 @@ Building work in connection with a carport that—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 18: replaced, on 30 June 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md#DLM6846701) of the Building (Exempt Building Work) Order 2016 (LI 2016/108).
+- Schedule 1 clause 18 heading: replaced, on 31 August 2020, by [clause 11](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375356) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS408998"></a>
+
+#### 18A Carports exceeding 20, but not exceeding 40, square metres in floor area
+
+Building work in connection with a carport if—
+
+- (a) any design or construction work is carried out or supervised by a licensed building practitioner; and
+- (b) the carport—
+  - (i) is on the ground level; and
+  - (ii) exceeds 20 square metres in floor area, but does not exceed 40 square metres.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18A: inserted, on 31 August 2020, by [clause 12](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375358) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
 
 </details>
 
@@ -14564,6 +14718,24 @@ Building work in connection with a tank or pool and any structure in support of 
 
 </details>
 
+<a id="LMS408999"></a>
+
+#### 23A Flexible water storage bladders
+
+Building work in connection with a flexible water storage bladder that—
+
+- (a) is on the ground; and
+- (b) has an overall height of no more than 2 metres; and
+- (c) does not exceed 200,000 litres in capacity; and
+- (d) is at least 100 metres from any residential building or legal boundary; and
+- (e) is used exclusively for irrigation or firefighting purposes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23A: inserted, on 31 August 2020, by [clause 13](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375360) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
 <a id="DLM5770991"></a>
 
 #### 24 Decks, platforms, bridges, boardwalks, etc
@@ -14599,6 +14771,65 @@ Building work in connection with playground equipment if—
 
 - (a) the equipment is for use by a single private household; and
 - (b) no part of the equipment exceeds 3 metres in height above the supporting ground level.
+
+<a id="LMS409000"></a>
+
+#### 28A Permanent outdoor fireplaces and ovens
+
+Building work in connection with a permanent outdoor fireplace or oven that—
+
+- (a) is on the ground; and
+- (b) is not covered by a roof or wall; and
+- (c) has an overall height of no more than 2.5 metres, and a cooking surface of no more than 1 square metre; and
+- (d) is at least 1 metre from any legal boundary or building; and
+- (e) disposes of smoke in a way that does not create a nuisance to people or a hazard to any property.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28A: inserted, on 31 August 2020, by [clause 14](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375364) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409036"></a>
+
+#### 28B Structures supporting water pipes
+
+Building work in connection with a pipe-supporting structure that—
+
+- (a) is on the ground; and
+- (b) has an overall height, excluding the pipe, of no more than 1 metre; and
+- (c) is at least 5 metres from any residential building, public road, railway, or legal boundary; and
+- (d) is on private land with no public access to the structure; and
+- (e) supports a single pipe that—
+  - (i) has a maximum diameter of 300 millimetres; and
+  - (ii) transports only water.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28B: inserted, on 31 August 2020, by [clause 14](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375364) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409037"></a>
+
+#### 28C Ground-mounted solar panel arrays
+
+Building work in connection with a ground-mounted solar panel array if—
+
+- (a) the array, if outside a rural zone, does not exceed 20 square metres in size; and
+- (b) the array is supported by a frame or structure that is on the ground; and
+- (c) the frame or structure is attached to the ground by more than a single post; and
+- (d) the distance from the top of the array to the ground does not exceed 4 metres; and
+- (e) the array is at least 5 metres from any residential building, public road, railway, or legal boundary; and
+- (f) either—
+  - (i) the design wind speeds do not exceed 44 metres per second (calculated using Verification Method B1/VM1); or
+  - (ii) the array is located in a wind zone no greater than high (as defined in Acceptable Solution B1/AS1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28C: inserted, on 31 August 2020, by [clause 14](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375364) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
 
 ### Network utility operators or other similar organisations
 
@@ -14735,9 +14966,152 @@ Building work in connection with playground equipment if the work is for a gover
 
 <a id="DLM5771817"></a>
 
-#### 43 Removal of sign, plinth, retaining wall, or public playground equipment
+#### 43 Single-storey detached buildings exceeding 10, but not exceeding 30, square metres in floor area (where kitset or prefabricated)
 
-The removal of any of the structures referred to in [clauses 39 to 42](#DLM5771812), whether or not the design of the structure has been carried out or reviewed by a chartered professional engineer.
+(1) Building work in connection with any detached building if—
+
+- (a) the building is a kitset or prefabricated building, and the product manufacturer or supplier has complied with subclause (3); and
+- (b) the building work is carried out in accordance with the design referred to in subclause (3); and
+- (c) the building—
+  - (i) is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 3.5 metres above the floor level); and
+  - (ii) exceeds 10 square metres in floor area, but does not exceed 30 square metres; and
+  - (iii) does not contain sanitary facilities or facilities for the storage of potable water; and
+  - (iv) does not include sleeping accommodation, unless the building is used in connection with a dwelling and does not contain any cooking facilities; and
+  - (v) if it includes sleeping accommodation, has smoke alarms installed.
+
+(2) However, subclause (1) does not include building work in connection with a building that is closer than the measure of its own height to any residential building or to any legal boundary.
+
+(3) The product manufacturer or supplier (as defined in [section 14G](#DLM5766663)) must have had the design of the building carried out or reviewed by a chartered professional engineer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 43: replaced, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409001"></a>
+
+#### 44 Carports exceeding 20, but not exceeding 40, square metres in floor area
+
+Building work in connection with a carport that—
+
+- (a) is on the ground level; and
+- (b) exceeds 20 square metres in floor area, but does not exceed 40 square metres.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 44: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409038"></a>
+
+#### 45 Awnings exceeding 20, but not exceeding 30, square metres in size
+
+Building work in connection with an awning that—
+
+- (a) is on or attached to an existing building; and
+- (b) in on the ground level of the building; and
+- (c) exceeds 20 square metres in size, but does not exceed 30 square metres; and
+- (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 45: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409039"></a>
+
+#### 46 Porches and verandas exceeding 20, but not exceeding 30, square metres in floor area
+
+Building work in connection with a porch or a veranda that—
+
+- (a) is on or attached to an existing building; and
+- (b) is on the ground level of the building; and
+- (c) exceeds 20 square metres in floor area, but does not exceed 30 square metres; and
+- (d) does not overhang any area accessible by the public, including private areas with limited public access, for example, restaurants and bars.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 46: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409040"></a>
+
+#### 47 Short-span bridges on private land
+
+(1) Building work in connection with a bridge that—
+
+- (a) has a span of less than 6 metres; and
+- (b) does not span a road, a railway, or any other area with public access; and
+- (c) is not used by the general public; and
+- (d) has a safety barrier.
+
+(2) However, subclause (1) does not apply to a bridge from which it is possible to fall further than 3 metres even if it collapses.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 47: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409041"></a>
+
+#### 48 Ground-mounted solar panel arrays exceeding 20, but not exceeding 40, square metres in size (outside rural zones)
+
+Building work in connection with a ground-mounted solar panel array outside a rural zone if—
+
+- (a) the array is supported by a frame or structure that is on the ground; and
+- (b) the frame or structure is attached to the ground by more than a single post; and
+- (c) the distance from the top of the array to the ground does not exceed 4 metres; and
+- (d) the array exceeds 20 square metres in size, but does not exceed 40 square metres; and
+- (e) the array is at least 5 metres from any residential building, public road, railway, or legal boundary; and
+- (f) either—
+  - (i) the design wind speeds do not exceed 44 metres per second (calculated using Verification Method B1/VM1); or
+  - (ii) the array is located in a wind zone no greater than high (as defined in Acceptable Solution B1/AS1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 48: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409042"></a>
+
+#### 49 Single-storey pole sheds and hay barns
+
+(1) Building work in connection with a pole shed or hay barn in a rural zone if—
+
+- (a) the building is not more than 1 storey (being a floor level of up to 1 metre above the supporting ground and a height of up to 4 metres above the floor level); and
+- (b) the building does not exceed 110 square metres in floor area; and
+- (c) the maximum unsupported roof span in any direction does not exceed 6 metres; and
+- (d) the building is not accessible by the public; and
+- (e) the building is not used to store hazardous substances within the meaning of that term in [regulation 4](../../../secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7309636) of the Health and Safety at Work (Hazardous Substances) Regulations 2017; and
+- (f) either—
+  - (i) the design wind speeds do not exceed 44 metres per second (calculated using Verification Method B1/VM1); or
+  - (ii) the building is located in a wind zone no greater than high (as defined in Acceptable Solution B1/AS1).
+
+(2) However, subclause (1) does not include any building work in connection with a building that is closer than the measure of its own height to any residential building, public road, railway, or legal boundary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 49: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
+
+<a id="LMS409043"></a>
+
+#### 50 Removal of structures
+
+The removal of any of the structures referred to in [clauses 39 to 49](#DLM5771812), whether or not the design of the structure has been carried out or reviewed by a chartered professional engineer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 50: inserted, on 31 August 2020, by [clause 15](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375373) of the Building (Exempt Building Work) Order 2020 (LI 2020/171).
+
+</details>
 
 <a id="DLM309341"></a>
 
@@ -15533,6 +15907,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+[Building (Exempt Building Work) Order 2020](../../../secondary-legislation/pco-drafted/2020/171-building-exempt-building-work-order-2020.md#LMS375331) (LI 2020/171)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
