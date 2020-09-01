@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 28 September 1993
 
@@ -136,11 +136,15 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 
 **holding company** has the meaning set out in [section 5](#DLM319999)
 
+**insolvency practitioner** has the same meaning as in [section 5(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205571) of the Insolvency Practitioners Regulation Act 2019
+
 **interest group** has the meaning set out in [section 116](#DLM320603)
 
 **interested**, in relation to a director, has the meaning set out in [section 139](#DLM320671)
 
 **interests register** means the register kept under [section 189(1)(c)](#DLM320862)
+
+**licensed insolvency practitioner** has the same meaning as in [section 5(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205571) of the Insolvency Practitioners Regulation Act 2019
 
 **licensed insurer** has the same meaning as in [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010
 
@@ -167,6 +171,8 @@ in relation to shares held by that shareholder, and whether by means of a purcha
 **pre-emptive rights** means the rights conferred on shareholders under [section 45](#DLM320160)
 
 **prescribed form** means a form prescribed by regulations made under this Act that contains, or has attached to it, such information or documents as those regulations may require
+
+**prohibition order** means an order made under [section 239ADV(1)](#DLM321634) or [286(5)](#DLM321964) or under [section 37(6)](122-receiverships-act-1993.md#DLM327767) of the Receiverships Act 1993 that prohibits a person from acting as an insolvency practitioner
 
 **property** means property of every kind whether tangible or intangible, real or personal, corporeal or incorporeal, and includes rights, interests, and claims of every kind in relation to property however they arise
 
@@ -279,11 +285,14 @@ and **related company** has a corresponding meaning.
 - Section 2(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 24(6)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **group financial statements**: replaced, on 1 April 2014, by [section 24(4)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **group of companies**: repealed, on 1 April 2014, by [section 24(5)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739963) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 2(1) **insolvency practitioner**: inserted, on 1 September 2020, by [section 4](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708601) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 2(1) **licensed insolvency practitioner**: inserted, on 1 September 2020, by [section 4](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708601) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **licensed insurer**: inserted, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
 - Section 2(1) **licensed market**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **limited partnership**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 2(1) **listed issuer**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **overseas limited partnership**: inserted, on 1 May 2015, by [section 8](../2014/46-companies-amendment-act-2014.md#DLM4094924) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 2(1) **prohibition order**: inserted, on 1 September 2020, by [section 4](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708601) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **receiver**: inserted, on 1 November 2007, by [section 4(1)](../2006/56-companies-amendment-act-2006.md#DLM387953) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **relative** paragraph (a): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **relative** paragraph (b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -6554,32 +6563,56 @@ If a company is a licensed insurer, this Part applies in respect of the insurer 
 
 <a id="DLM321199"></a>
 
-#### 239F Who may be appointed administrator
+#### 239F Who may be appointed as administrator
 
-(1) A natural person who is not disqualified under subsection (2) may be appointed an administrator of a company.
+(1) A person may be appointed as an administrator of a company if the person—
 
-(2) Unless the court orders otherwise, a person is disqualified from appointment as an administrator if that person—
+- (a) is a licensed insolvency practitioner who is permitted to act as an administrator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+- (b) is not disqualified under subsection (2).
 
-- (a) is disqualified under [section 280(1)](#DLM321952) from being appointed or acting as a liquidator of the company; or
-- (b) is prohibited from being an administrator by an order made under [section 239ADV](#DLM321634).
+(2) Unless the court orders otherwise, a person is disqualified from appointment as an administrator of a company if the person would be disqualified from appointment as a liquidator of that company under [section 280(2)](#DLM321952).
+
+(3) For the purpose of subsection (2),—
+
+- (a) in [section 280](#DLM321952),—
+  - (i) a reference to the commencement of the liquidation must be read as if it were a reference to the commencement of the administration:
+  - (ii) a reference to a company must be read as if it were a reference to the company in administration; and
+- (b) [section 280(4)(c)](#DLM321952) does not apply.
+
+(4) A person commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231), if—
+
+- (a) the person knows or ought reasonably to know that they are disqualified under subsection (2); and
+- (b) the person,—
+  - (i) with their consent, is appointed as an administrator; or
+  - (ii) acts as an administrator.
+
+(5) *See also* [section 8(2)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019.
 
 <details><summary>Amendment history</summary>
 
-- Section 239F: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239F: replaced, on 1 September 2020, by [section 5](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708606) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
 <a id="DLM321500"></a>
 
-#### 239G Administrator must consent in writing
+#### 239G What administrator must do before appointment
 
-A person must not be appointed the administrator of a company unless that person has consented in writing and has not withdrawn the consent at the time of appointment.
+(1) A person must not be appointed as the administrator of a company unless the person has—
 
-Corporations Act 2001 s 448A (Aust)
+- (a) consented in writing and has not withdrawn the consent at the time of appointment; and
+- (b) certified in writing that the person—
+  - (i) is a licensed insolvency practitioner; and
+  - (ii) is permitted to act as an administrator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+  - (iii) is not disqualified from appointment under [section 239F(2)](#DLM321199).
+
+(2) A person who, with their consent, is appointed as an administrator despite failing to certify the matters set out in subsection (1)(b) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+(3) The acts of a person as an administrator are valid even if the person does not meet the requirements of [section 239F(1)](#DLM321199) or fails to certify the matters set out in subsection (1)(b).
 
 <details><summary>Amendment history</summary>
 
-- Section 239G: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239G: replaced, on 1 September 2020, by [section 5](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708606) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -6599,13 +6632,17 @@ Corporations Act 2001 s 448A (Aust)
 
 - (a) the court; or
 - (b) the creditors, as a replacement administrator for an administrator that the creditors have removed; or
-- (c) the appointor of the first administrator, if that administrator has died, resigned, or become disqualified.
+- (c) the appointor of the first administrator, if that administrator has died, resigned, or become disqualified from appointment under [section 239F(2)](#DLM321199).
+
+(3) The appointment of a replacement administrator by a company must be made by a resolution of the board of the company.
 
 Corporations Act 2001 s 436D (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239H: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239H(2)(c): amended, on 1 September 2020, by [section 6(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708609) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239H(3): inserted, on 1 September 2020, by [section 6(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708609) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -6770,16 +6807,20 @@ Corporations Act 2001 s 451A (Aust)
 
 The office of administrator is vacant if the administrator—
 
-- (a) resigns; or
+- (a) resigns in accordance with [section 239Q](#DLM321511); or
 - (b) dies; or
 - (c) becomes disqualified from appointment as an administrator (*see* [section 239F(2)](#DLM321199)); or
-- (d) is removed by the court.
+- (d) is removed by the court; or
+- (e) ceases to be a licensed insolvency practitioner who is permitted to act as an administrator of the company in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513).
 
 Corporations Act 2001 s 449C(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239P: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239P(a): replaced, on 1 September 2020, by [section 7(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708610) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239P(d): amended, on 1 September 2020, by [section 7(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708610) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239P(e): inserted, on 1 September 2020, by [section 7(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708610) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -6792,13 +6833,14 @@ Corporations Act 2001 s 449C(1) (Aust)
 (2) The administrator must—
 
 - (a) give written notice of the resignation to as many of the company's creditors as practicable; and
-- (b) advertise the resignation in accordance with [section 3(1)(b)](#DLM319997).
+- (b) advertise the resignation in accordance with [section 3(1)(a)](#DLM319997).
 
 Corporations Act 2001 s 449C(1)(c) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239Q: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239Q(2)(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -6814,10 +6856,12 @@ Corporations Act 2001 s 449C(1)(c) (Aust)
 
 (2) The creditors may not remove the administrator by a resolution passed at a creditors' meeting unless—
 
-- (a) the same resolution also appoints as administrator another person who is not disqualified; and
+- (a) the same resolution also appoints as administrator a person who is permitted to act as an administrator of the company in accordance with [section 239F(1)](#DLM321199); and
 - (b) the person named in the resolution as the new administrator has, before the resolution is considered, tabled at the meeting—
-  - (i) a signed, written consent to act as administrator; and
-  - (ii) an interests statement.
+  - (i) the written consent and certificate required under [section 239G](#DLM321500); and
+  - (ii) an interests statement that complies with [section 239APA](#LMS411220).
+
+(3) A person who, with the person’s consent, is appointed as a replacement administrator under subsection (2) but who has not tabled an interests statement that complies with [section 239APA](#LMS411220) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 Corporations Act 2001 ss 436E(4), 449B (Aust)
 
@@ -6825,6 +6869,9 @@ Corporations Act 2001 ss 436E(4), 449B (Aust)
 
 - Section 239R: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 239R(1)(a): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 239R(2)(a): amended, on 1 September 2020, by [section 8(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708611) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239R(2)(b): replaced, on 1 September 2020, by [section 8(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708611) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239R(3): inserted, on 1 September 2020, by [section 8(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708611) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -6832,21 +6879,13 @@ Corporations Act 2001 ss 436E(4), 449B (Aust)
 
 #### 239S Appointor may appoint new administrator to fill vacancy
 
-(1) The appointor of an administrator may appoint a replacement to fill the vacancy that occurs if the administrator—
-
-- (a) resigns; or
-- (b) dies; or
-- (c) becomes disqualified.
-
-(2) The appointment of a replacement administrator by a company must be made by a resolution of the board of the company.
-
-Corporations Act 2001 s 449C (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 239S: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239S: repealed, on 1 September 2020, by [section 9](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708612) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM321514"></a>
 
@@ -6859,7 +6898,7 @@ Corporations Act 2001 s 449C (Aust)
 (3) The replacement administrator must convene the meeting by—
 
 - (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
-- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+- (b) advertising the meeting in accordance with [section 3(1)(a)](#DLM319997).
 
 (4) The replacement administrator must take the steps in subsection (3) not less than 2 working days before the meeting.
 
@@ -6868,6 +6907,32 @@ Corporations Act 2001 s 449C(4), (5) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239T: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239T(3)(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411118"></a>
+
+#### 239TA Provision of information and assistance to replacement administrator
+
+(1) This section applies if a replacement administrator is appointed.
+
+(2) The previous administrator must, where practicable, provide to the replacement administrator the information that the previous administrator has in their possession or under their control and that the replacement administrator reasonably requires to carry out the functions and duties of administrator.
+
+(3) The information referred to in subsection (2) includes—
+
+- (a) the records and other documents of the company:
+- (b) any information necessary to provide the replacement administrator with control over the property of the company:
+- (c) any information relating to claims:
+- (d) accounting records and other documents of the administration.
+
+(4) The previous administrator must, where practicable, provide to the replacement administrator any assistance that the replacement administrator reasonably requires to carry out the functions and duties of administrator.
+
+(5) A person who fails to comply with subsection (2) or (4) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239TA: inserted, on 1 September 2020, by [section 10](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708613) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -7156,37 +7221,13 @@ Corporations Act 2001 s 438D(2) (Aust)
 
 #### 239AI Administrator must report misconduct
 
-(1) The administrator must as soon as practicable report the matter to the Registrar if the administrator believes that—
-
-- (a) a past or present director, officer, or shareholder of the company has committed an offence in relation to the company; or
-- (b) an offence material to the administration has been committed by the company or any director, officer, or shareholder of the company under this Act or any of the following Acts:
-  - (i) the Crimes Act 1961:
-  - (ii) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
-  - (iii) *\[Repealed\]*
-  - (iv) *\[Repealed\]*
-  - (v) the Takeovers Act 1993; or
-- (c) a person who has taken part in the formation, promotion, administration, management, or liquidation of the company—
-  - (i) may have misapplied or retained or become liable or accountable for the company's money or property (whether in New Zealand or elsewhere); or
-  - (ii) may have been guilty of negligence, default, or breach of duty or trust in relation to the company.
-
-(2) In any case where the administrator makes a report under subsection (1), the administrator must give the Registrar assistance that the Registrar may reasonably require by way of—
-
-- (a) provision of information; and
-- (b) access to documents; and
-- (c) facilities for inspecting and copying documents.
-
-(3) In any case where the court is satisfied that the administrator should make a report under subsection (1) and has not done so, the court may, on the application of an interested person, direct the administrator to make a report.
-
-Corporations Act 2001 s 438D (Aust)
-
 <details><summary>Amendment history</summary>
 
-- Section 239AI: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 239AI(1)(b)(ii): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 239AI(1)(b)(iii): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 239AI(1)(b)(iv): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 239AI: repealed, on 1 September 2020, by [section 11](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25865) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM321532"></a>
 
@@ -7268,27 +7309,28 @@ The administrator must call—
 
 <a id="DLM321536"></a>
 
-#### 239AM Power of court where outcome of voting at creditors' meeting determined by related entity
+#### 239AM Related creditor’s vote disregarded unless court orders otherwise
 
-(1) This section applies if the court is satisfied that—
+(1) The administrator must disregard a related creditor’s vote on a resolution at the creditors’ meeting unless the court orders otherwise.
 
-- (a) a resolution at a creditors' meeting under this Part was passed, defeated, or required to be decided by a casting vote; and
-- (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
-- (c) the passing of the resolution, or the failure to pass it,—
-  - (i) is contrary to the interests of the creditors, or a class of creditors, as a whole; and
-  - (ii) has prejudiced, or is reasonably likely to prejudice, the interest of the creditors who voted against the resolution, or for it, as the case may be, to an extent that is unreasonable having regard to—
-    - (A) the benefits accruing to the related creditor, or to some or all of the related creditors, from the resolution, or from the failure to pass the resolution; and
-    - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
-    - (C) any other related matter.
+(2) A related creditor may apply to the court for an order that its vote be taken into account.
 
-(2) The court may, on the application of a creditor or the administrator,—
+(2A) A related creditor that intends to apply for an order must,—
 
-- (a) order that the resolution be set aside:
-- (b) order that a new meeting be held to consider and vote on the resolution:
-- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
-- (d) make any other orders that the court thinks necessary.
+- (a) before a vote is taken on the resolution, give notice in writing to the administrator that the creditor—
+  - (i) is a related creditor; and
+  - (ii) intends to apply to the court for an order that its vote be taken into account; and
+- (b) within 10 working days of the creditors’ meeting, make an application to the court.
 
-(3) In this section,—
+(2B) The court may order that a related creditor’s vote be taken into account only if satisfied that ordering that the applicant’s vote (or the applicants’ votes) be taken into account—
+
+- (a) is not contrary to the interests of the creditors, or a class of creditors, as a whole; and
+- (b) will not prejudice, and is not reasonably likely to prejudice, the interests of the creditors who voted against the resolution or for it, as the case may be, to an extent that is unreasonable having regard to—
+  - (i) the benefits accruing to the applicant (or the applicants), or to some or all of the related creditors, from the resolution or from the failure to pass the resolution; and
+  - (ii) the nature of the relationship between the applicant (or the applicants) and the company, or between the related creditors and the company; and
+  - (iii) any other relevant matter.
+
+(3) In this section and [sections 239AMA to 239AMC](#LMS411138),—
 
 **related creditor** means a creditor who is a related entity of the company in administration
 
@@ -7312,7 +7354,81 @@ Corporations Act 2001 s 600A (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AM: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AM heading: replaced, on 1 September 2020, by [section 12(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AM(1): replaced, on 1 September 2020, by [section 12(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AM(2): replaced, on 1 September 2020, by [section 12(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AM(2A): inserted, on 1 September 2020, by [section 12(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AM(2B): inserted, on 1 September 2020, by [section 12(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AM(3): amended, on 1 September 2020, by [section 12(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40342) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 239AM(3) **promoter**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="LMS411138"></a>
+
+#### 239AMA Creditor’s vote disregarded if administrator considers creditor is related creditor
+
+(1) If the administrator considers that a creditor that votes on a resolution at a creditors’ meeting is a related creditor, and the creditor has not given notice under [section 239AM(2A)](#DLM321536), the administrator must (unless the court orders otherwise)—
+
+- (a) disregard the creditor’s vote; and
+- (b) give notice in writing to the creditor stating the reasons for the administrator’s view.
+
+(2) The court may, on the application of the creditor, order that the creditor’s vote be taken into account if satisfied that the creditor is not a related creditor.
+
+(3) The creditor must make any application under this section to the court within 10 working days of receiving the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AMA: inserted, on 1 September 2020, by [section 13](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40349) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411206"></a>
+
+#### 239AMB Further powers where court orders creditor’s vote be taken into account
+
+(1) If the court orders, under [section 239AM](#DLM321536) or [239AMA](#LMS411138), that a creditor’s vote be taken into account, the court may also—
+
+- (a) order that the resolution be set aside or treated as having passed:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that the creditor’s vote on a resolution to vary or amend the resolution be taken into account:
+- (d) make any other orders that the court thinks necessary.
+
+(2) Despite any application under [section 239AM](#DLM321536) or [239AMA](#LMS411138), the outcome of the vote on the resolution is valid and effective unless the court orders otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 239AMB: inserted, on 1 September 2020, by [section 13](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40349) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411213"></a>
+
+#### 239AMC Power of court where outcome of voting at creditors’ meeting determined by related creditor
+
+(1) This section applies in relation to a resolution at a creditors’ meeting if,—
+
+- (a) after the meeting, the administrator becomes aware that a creditor that voted on the resolution is a related creditor; and
+- (b) the administrator is satisfied that,—
+  - (i) in accordance with [section 239AM](#DLM321536) or [239AMA](#LMS411138), the related creditor’s vote should have been disregarded; and
+  - (ii) the resolution would not have been passed, defeated, or required to be decided by a casting vote (as the case may be) if the vote cast by the related creditor (or, if there is more than 1 related creditor, the votes cast by the related creditors) had been disregarded.
+
+(2) Despite [sections 239AM(1)](#DLM321536) and [239AMA(1)](#LMS411138), the outcome of the vote on the resolution is valid and effective unless the court orders otherwise under subsection (4).
+
+(3) The administrator must, as soon as practicable after becoming aware that this section applies to the resolution, give notice of that fact to every known creditor.
+
+(4) The court may, on the application of the administrator or a creditor,—
+
+- (a) order that the resolution be set aside or treated as having passed:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
+- (d) make any other orders that the court thinks necessary.
+
+(5) An administrator who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239AMC: inserted, on 1 September 2020, by [section 13](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40349) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -7352,7 +7468,7 @@ Corporations Act 2001 s 436E(1), (2) (Aust)
 (1) The administrator must call the first and subsequent creditors' meetings by—
 
 - (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
-- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+- (b) advertising the meeting in accordance with [section 3(1)(a)](#DLM319997).
 
 (2) The administrator must take the steps in subsection (1) not less than 5 working days before the meeting.
 
@@ -7361,22 +7477,51 @@ Corporations Act 2001 s 436E(3) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AO: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AO(1)(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
 <a id="DLM321540"></a>
 
-#### 239AP Administrator must table interests statement
+#### 239AP Administrator must table documents at first creditors' meeting
 
-(1) The administrator must table at the first creditors' meeting an interests statement that complies with subsection (2).
+(1) The administrator must table at the first creditors' meeting—
 
-(2) The interests statement must disclose whether the administrator, or a firm of which the administrator is a partner, has a relationship (whether professional, business, or personal) with the company in administration, or any of its officers, shareholders, or creditors.
+- (a) the written consent and certificate required under [section 239G](#DLM321500); and
+- (b) an interests statement that complies with [section 239APA](#LMS411220); and
+- (c) a notice stating that administrators are required to be licensed, and that more information about the regulation of insolvency practitioners is available from the Registrar.
 
-(3) The administrator must, before tabling the interests statement, make the inquiries that are reasonably necessary for ensuring that the interests statement is complete.
+(2) A person who fails to comply with subsection (1)(a), (b), or (c) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
 
 <details><summary>Amendment history</summary>
 
-- Section 239AP: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AP: replaced, on 1 September 2020, by [section 14](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708616) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411220"></a>
+
+#### 239APA Requirements for interests statement
+
+(1) This section sets out the requirements for the interests statement referred to in [sections 239R(2)(b)(ii)](#DLM321512), [239AP(1)(b)](#DLM321540), [239AU(3)(aa)](#DLM321546), and [239ACZA(1)](#LMS411361).
+
+(2) The interests statement must disclose—
+
+- (a) any circumstance, relationship, or other fact that creates, or could reasonably be perceived as creating, a conflict of interest for the insolvency practitioner in relation to the independence of the insolvency practitioner’s role as the administrator, including anything that would, but for a court order to the contrary, have disqualified the person—
+  - (i) from being appointed as or acting as the administrator (*see* [section 239F(2)](#DLM321199)); or
+  - (ii) from being a licensed insolvency practitioner; and
+- (b) the nature of any actual or perceived conflict of interest created by that circumstance, relationship, or other fact; and
+- (c) how the insolvency practitioner intends to manage any actual or perceived conflict of interest.
+
+(3) In preparing an interests statement for the purposes of [section 239R(2)(b)(ii)](#DLM321512) or [239AP(1)(b)](#DLM321540), the insolvency practitioner must make any inquiries that are reasonably necessary for ensuring that the interests statement is complete.
+
+(4) In preparing an interests statement for the purposes of [section 239AU(3)(aa)](#DLM321546) or [239ACZA(1)](#LMS411361), the insolvency practitioner need include only the information required under subsection (2) that relates to circumstances, relationships, or other facts that the insolvency practitioner has become aware of during the period since they last prepared an interests statement.
+
+(5) The interests statement must be in writing and be dated and signed by the insolvency practitioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 239APA: inserted, on 1 September 2020, by [section 14](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708616) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -7464,12 +7609,13 @@ The watershed meeting is the meeting of creditors called by the administrator to
 (1) The administrator must convene the watershed meeting by—
 
 - (a) giving written notice of the meeting to as many of the company's creditors as reasonably practicable; and
-- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+- (b) advertising the meeting in accordance with [section 3(1)(a)](#DLM319997).
 
 (2) The administrator must take the steps in subsection (1) not less than 5 working days before the meeting.
 
 (3) The following documents must accompany the notice of the watershed meeting that is sent to the company's creditors:
 
+- (aa) an updated interests statement that complies with [section 239APA](#LMS411220); and
 - (a) a report by the administrator about—
   - (i) the company's business, property, affairs, and financial circumstances; and
   - (ii) any other matter material to the creditors' decisions to be considered at the meeting; and
@@ -7479,11 +7625,16 @@ The watershed meeting is the meeting of creditors called by the administrator to
   - (iii) whether it would be in the creditors' interests for the company to be placed in liquidation; and
 - (c) if a deed of company arrangement is proposed, a statement setting out the details of the proposed deed.
 
+(4) The updated interests statement may be in the form of a statement to be read in conjunction with previous interests statements and updates.
+
 Corporations Act 2001 s 439A(3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239AU: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AU(1)(b): amended, on 1 September 2020, by [section 15(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS113868) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AU(3)(aa): inserted, on 1 September 2020, by [section 15(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS113868) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239AU(4): inserted, on 1 September 2020, by [section 15(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS113868) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8121,15 +8272,47 @@ The appointment of a liquidator to a company in administration ends the administ
 
 #### 239ABY Former administrator is default liquidator
 
-In the case of the appointment of a liquidator to a company in administration by the creditors, the former administrator is the liquidator if—
+(1) In the case of the appointment of a liquidator to a company in administration by the creditors, the former administrator is the liquidator if—
 
 - (a) the creditors' resolution does not nominate a person for appointment; or
-- (b) the person nominated is disqualified from acting as the liquidator or has not consented in writing; or
+- (b) the person nominated—
+  - (i) is disqualified from acting as a liquidator under [section 280(2)](#DLM321952); or
+  - (ii) has not satisfied the requirements of [section 282](#DLM321956); or
+  - (iii) is not a licensed insolvency practitioner who is permitted to act as a liquidator of the company in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); or
 - (c) the person nominated is for any other reason unable or unwilling to act as liquidator.
+
+(2) However, the former administrator must appoint another person as the liquidator if the former administrator is disqualified from acting as a liquidator or is not a licensed insolvency practitioner who is permitted to act as a liquidator of the company in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513).
 
 <details><summary>Amendment history</summary>
 
 - Section 239ABY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ABY(1)(b): replaced, on 1 September 2020, by [section 16(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708618) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ABY(2): inserted, on 1 September 2020, by [section 16(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708618) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411256"></a>
+
+#### 239ABYA Provision of information and assistance to liquidator
+
+(1) This section applies if a person was acting as an administrator of a company before the appointment of a liquidator to the company.
+
+(2) The administrator must, where practicable, provide to the liquidator the information that the administrator has in their possession or under their control and that the liquidator reasonably requires to carry out the functions and duties of liquidator.
+
+(3) The information referred to in subsection (2) includes—
+
+- (a) the records and other documents of the company:
+- (b) any information necessary to provide the liquidator with control over the property of the company:
+- (c) any information relating to claims:
+- (d) accounting records and other documents of the administration.
+
+(4) The administrator must, where practicable, provide to the liquidator any assistance that the liquidator reasonably requires to carry out the functions and duties of liquidator.
+
+(5) A person who fails to comply with subsection (2) or (4) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ABYA: inserted, on 1 September 2020, by [section 17](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708619) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8170,18 +8353,21 @@ Corporations Act 2001 s 451C(b) (Aust)
 
 <a id="DLM321582"></a>
 
-#### 239ACB Voidable transactions
+#### 239ACB Voidable transactions and voidable dispositions
 
-(1) The voidable transaction provisions do not apply to a transaction by a company in administration if the transaction is—
+(1) The voidable transaction and voidable disposition provisions do not apply to a transaction or disposition by a company in administration if the transaction or disposition is—
 
 - (a) carried out by or with the authority of the administrator or deed administrator; or
 - (b) specifically authorised by the deed of company arrangement and carried out by the deed administrator.
 
-(2) In this section, **voidable transaction provisions** means [sections 292 to 296](#DLM321975).
+(2) In this section, **voidable transaction and voidable disposition provisions** means [sections 292 to 296D](#DLM321975).
 
 <details><summary>Amendment history</summary>
 
 - Section 239ACB: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACB heading: amended, on 1 September 2020, by [section 18(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS127854) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ACB(1): amended, on 1 September 2020, by [section 18(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS127854) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ACB(2): replaced, on 1 September 2020, by [section 18(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS127854) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8211,32 +8397,86 @@ Corporations Act 2001 s 444A(2) (Aust)
 
 <a id="DLM321585"></a>
 
-#### 239ACD Who may be appointed deed administrator
+#### 239ACD Who may be appointed as deed administrator
 
-(1) A natural person who is not disqualified under subsection (2) may be appointed deed administrator.
+(1) A person may be appointed as a deed administrator of a company if the person—
 
-(2) Unless the court orders otherwise, a person is disqualified from appointment as a deed administrator if that person is—
+- (a) is a licensed insolvency practitioner who is permitted to act as a deed administrator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+- (b) is not disqualified under subsection (2).
 
-- (a) disqualified under [section 280(1)](#DLM321952) from acting as a liquidator of the company; or
-- (b) prohibited from being a deed administrator by an order made under [section 239ADV](#DLM321634).
+(2) Unless the court orders otherwise, a person is disqualified from appointment as a deed administrator of a company if the person would be disqualified from appointment as a liquidator of that company under [section 280(2)](#DLM321952).
+
+(3) For the purpose of subsection (2),—
+
+- (a) in [section 280](#DLM321952),—
+  - (i) a reference to the commencement of the liquidation must be read as if it were a reference to the execution of the deed of company arrangement:
+  - (ii) a reference to a company must be read as if it were a reference to the company under a deed of company arrangement; and
+- (b) [section 280(4)(c)](#DLM321952) does not apply.
+
+(4) A person commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231), if—
+
+- (a) the person knows or ought reasonably to know that they are disqualified under subsection (2); and
+- (b) the person,—
+  - (i) with their consent, is appointed as a deed administrator; or
+  - (ii) acts as a deed administrator.
+
+(5) *See also* [section 8(2)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019.
 
 <details><summary>Amendment history</summary>
 
-- Section 239ACD: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACD: replaced, on 1 September 2020, by [section 19](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708621) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
 <a id="DLM321586"></a>
 
-#### 239ACE Deed administrator must consent in writing
+#### 239ACE What deed administrator must do before appointment
 
-A person must not be appointed deed administrator unless that person has consented in writing and has not withdrawn the consent at the time when the deed of company arrangement is executed.
+(1) A person must not be appointed as a deed administrator of a company unless the person has—
 
-Corporations Act 2001 s 448A (Aust)
+- (a) consented in writing and has not withdrawn the consent at the time when the deed of company arrangement is executed; and
+- (b) certified in writing that the person—
+  - (i) is a licensed insolvency practitioner; and
+  - (ii) is permitted to act as a deed administrator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+  - (iii) is not disqualified from appointment under [section 239ACD(2)](#DLM321585); and
+- (c) tabled at the watershed meeting (or, if [section 239ACP](#DLM321598) applies, circulated to creditors with the draft deed under that section)—
+  - (i) the written consent and certificate required under paragraphs (a) and (b); and
+  - (ii) an interests statement that complies with [section 239ACEA](#LMS411303).
+
+(2) A person commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231), if—
+
+- (a) the person, with their consent, is appointed as a deed administrator despite failing to certify the matters set out in subsection (1)(b); or
+- (b) the person fails to comply with subsection (1)(c).
+
+(3) The acts of a person as a deed administrator are valid even if the person does not meet the requirements of [section 239ACD(1)](#DLM321585), fails to certify the matters set out in subsection (1)(b), or fails to comply with subsection (1)(c).
 
 <details><summary>Amendment history</summary>
 
-- Section 239ACE: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACE: replaced, on 1 September 2020, by [section 19](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708621) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411303"></a>
+
+#### 239ACEA Requirements for interests statement
+
+(1) This section sets out the requirements for the interests statement referred to in [section 239ACE(1)(c)(ii)](#DLM321586).
+
+(2) The interests statement must disclose—
+
+- (a) any circumstance, relationship, or other fact that creates, or could reasonably be perceived as creating, a conflict of interest for the insolvency practitioner in relation to the independence of the insolvency practitioner’s role as a deed administrator, including anything that would, but for a court order to the contrary, have disqualified the person—
+  - (i) from being appointed as or acting as a deed administrator (*see* [section 239ACD(2)](#DLM321585)); or
+  - (ii) from being a licensed insolvency practitioner; and
+- (b) the nature of any actual or perceived conflict of interest created by a circumstance, relationship, or other fact; and
+- (c) how the insolvency practitioner intends to manage any actual or perceived conflict of interest.
+
+(3) In preparing the interests statement, the insolvency practitioner must make any inquiries that are reasonably necessary for ensuring that the interests statement is complete.
+
+(4) The interests statement must be in writing and be dated and signed by the insolvency practitioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACEA: inserted, on 1 September 2020, by [section 19](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708621) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8279,13 +8519,19 @@ Corporations Act 2001 s 451B (Aust)
 
 The office of the deed administrator is vacant if the deed administrator—
 
-- (a) resigns; or
+- (a) resigns in accordance with [section 239ACI](#DLM321590); or
+- (ab) dies; or
 - (b) becomes disqualified from appointment as a deed administrator (*see* [section 239ACD(2)](#DLM321585)); or
-- (c) is removed by the court.
+- (c) is removed by the court; or
+- (d) ceases to be a licensed insolvency practitioner who is permitted to act as a deed administrator of the company in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513).
 
 <details><summary>Amendment history</summary>
 
 - Section 239ACH: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACH(a): replaced, on 1 September 2020, by [section 20(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708624) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ACH(ab): inserted, on 1 September 2020, by [section 20(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708624) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ACH(c): amended, on 1 September 2020, by [section 20(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708624) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ACH(d): inserted, on 1 September 2020, by [section 20(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708624) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8316,6 +8562,31 @@ The deed administrator may resign by giving written notice to the company.
 
 - Section 239ACJ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 239ACJ(2): amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+
+</details>
+
+<a id="LMS411351"></a>
+
+#### 239ACJA Provision of information and assistance to replacement deed administrator
+
+(1) This section applies if a replacement deed administrator is appointed.
+
+(2) The previous deed administrator must, where practicable, provide to the replacement deed administrator the information that the previous deed administrator has in their possession or under their control and that the replacement deed administrator reasonably requires to carry out the functions and duties of deed administrator.
+
+(3) The information referred to in subsection (2) includes—
+
+- (a) the records and other documents of the company:
+- (b) any information necessary to provide the replacement deed administrator with control over the property of the company (to the extent permitted by the deed):
+- (c) any information relating to claims:
+- (d) accounting records and other documents of the administration of the deed of company arrangement.
+
+(4) The previous deed administrator must, where practicable, provide to the replacement deed administrator any assistance that the replacement deed administrator reasonably requires to carry out the functions and duties of deed administrator.
+
+(5) A person who fails to comply with subsection (2) or (4) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACJA: inserted, on 1 September 2020, by [section 21](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708625) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8637,11 +8908,12 @@ Corporations Act 2001 s 445G (Aust)
 
 <a id="DLM321607"></a>
 
-### Subpart 14 Administrator's duty to file accounts
+### Subpart 14 Administrator's duty to file accounts and summary reports
 
 <details><summary>Amendment history</summary>
 
 - Subpart 14: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Subpart 14 heading: amended, on 1 September 2020, by [section 22](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708627) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8674,11 +8946,51 @@ In this subpart, unless the context otherwise requires, **administrator** includ
 - (a) for each period, the administrator's receipts and payments; and
 - (b) for each period except the first, the aggregates of the administrator's receipts and payments since the day on which the administrator was appointed.
 
+(4) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
 Corporations Act 2001 s 432(1), (1A)(a), (b) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239ACZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ACZ(4): inserted, on 1 September 2020, by [section 23](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708628) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411361"></a>
+
+#### 239ACZA Administrator must file updates to interests statement
+
+(1) An administrator must, within 20 working days after the end of each period of 6 months following the date on which the administrator was appointed, prepare and send to every known creditor an updated interests statement that complies with [section 239APA](#LMS411220).
+
+(2) The updated interests statement may be in the form of a statement to be read in conjunction with previous interests statements and updates.
+
+(3) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACZA: inserted, on 1 September 2020, by [section 24](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708629) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411375"></a>
+
+#### 239ACZB Administrator must file summary report
+
+(1) This section applies to—
+
+- (a) a person who is the administrator at the end of an administration; and
+- (b) a person who is the deed administrator on the termination of a deed of company arrangement.
+
+(2) As soon as practicable after completing his or her duties in relation to the administration or deed of company arrangement (as the case may be), the person must provide to the Registrar, in the manner specified by the Registrar, a summary report.
+
+(3) The summary report must contain the prescribed information.
+
+(4) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 239ACZB: inserted, on 1 September 2020, by [section 24](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708629) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -8813,7 +9125,7 @@ Corporations Act 2001 s 445E (Aust)
 (2) The deed administrator must convene the meeting by—
 
 - (a) giving written notice to as many of the company's creditors as reasonably practicable; and
-- (b) advertising the meeting in accordance with [section 3(1)(b)](#DLM319997).
+- (b) advertising the meeting in accordance with [section 3(1)(a)](#DLM319997).
 
 (3) The administrator must take the steps in subsection (2) not less than 5 working days before the meeting.
 
@@ -8828,6 +9140,7 @@ Corporations Act 2001 s 445F (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADF: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADF(2)(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9179,6 +9492,25 @@ Corporations Act 2001 s 447E(2) (Aust)
 
 </details>
 
+<a id="LMS411461"></a>
+
+#### 239ADUA Meaning of failure to comply
+
+(1) In [section 239ADV](#DLM321634), **failure to comply** means a person’s failure to comply with an enactment, a rule of law, or a court order to the extent that the enactment, rule, or order applies to the person in the person's capacity as an administrator or a deed administrator.
+
+(2) In proceedings under [section 239ADV](#DLM321634),—
+
+- (a) a finding of any fact made in proceedings before the District Court or High Court for an offence under this Act or any other enactment that there was a failure to comply is prima facie evidence of that fact:
+- (b) a finding described in paragraph (a) may be proved by production of a document under the seal of the court in which the finding was made.
+
+1986 No 121 [s 46](../1986/121-fair-trading-act-1986.md#DLM97317)
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADUA: inserted, on 1 September 2020, by [section 25](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40624) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
 <a id="DLM321634"></a>
 
 #### 239ADV Prohibition order
@@ -9187,9 +9519,12 @@ Corporations Act 2001 s 447E(2) (Aust)
 
 (2) The period of the order is a matter for the discretion of the court and the court may make a prohibition period for an indefinite period.
 
-(3) A person to whom a prohibition order applies must not act as an administrator or deed administrator in a current or other administration.
+(3) A person to whom a prohibition order applies—
 
-(4) The court may make an order under this section in relation to a past or current administrator or deed administrator of a company in administration on the application of—
+- (a) must not act (or continue to act) as an insolvency practitioner; and
+- (b) must be treated as if they are not a licensed insolvency practitioner (*see* [section 8](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019).
+
+(4) The court may make an order under this section in relation to a past or current administrator of a company in administration, or a past or current deed administrator of a company under a deed of company arrangement, on the application of—
 
 - (a) the company or a shareholder of the company; or
 - (b) a creditor of the company; or
@@ -9197,18 +9532,20 @@ Corporations Act 2001 s 447E(2) (Aust)
 - (d) the Registrar; or
 - (e) any other interested person.
 
-(5) In this section, **failure to comply** means a failure of an administrator or deed administrator to comply with a relevant duty arising—
+(5) A copy of every order made under subsection (1) must be delivered by the applicant to the Registrar before the end of the working day after the day on which the order was made.
 
-- (a) under this or any other enactment or law or rules of court; or
-- (b) under any order or direction of the court made under this subpart.
+(6) The Registrar must provide a copy of the order to each accredited body (within the meaning of the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513)) before the end of the working day after the day on which the Registrar receives a copy of the order.
 
-(6) In subsection (5), **relevant duty** includes the duty of a person in his or her capacity as liquidator of a company.
-
-(7) A copy of every order made under subsection (1) must, within 10 working days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a file indexed by reference to the name of the administrator or deed administrator concerned.
+(7) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 239ADV: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADV(3): replaced, on 1 September 2020, by [section 26(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708632) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ADV(4): amended, on 1 September 2020, by [section 26(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708632) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ADV(5): replaced, on 1 September 2020, by [section 26(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708632) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ADV(6): replaced, on 1 September 2020, by [section 26(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708632) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 239ADV(7): repealed, on 1 September 2020, by [section 26(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708632) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9237,11 +9574,33 @@ Corporations Act 2001 s 447E(2) (Aust)
 
 (2) The administrator need not give notice under subsection (1) to the person who appointed him or her.
 
+(3) A notice of appointment must identify who made the appointment and, if the administrator was appointed by the court, who applied to the court for the appointment.
+
 Corporations Act 2001 s 450A(1), (3), (4) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 239ADW: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADW(3): inserted, on 1 September 2020, by [section 27](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25867) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS411471"></a>
+
+#### 239ADWA Deed administrator must give notice of appointment
+
+(1) This section applies if the creditors at the watershed meeting, by resolution, appoint a person other than the administrator of the company to be the deed administrator.
+
+(2) The deed administrator must,—
+
+- (a) before the end of the next working day after appointment, lodge a notice of appointment with the Registrar; and
+- (b) not later than 5 working days after appointment, advertise the appointment in accordance with [section 3(1)(a)](#DLM319997).
+
+(3) A notice of appointment must state that the appointment was made by the creditors at the watershed meeting.
+
+<details><summary>Amendment history</summary>
+
+- Section 239ADWA: inserted, on 1 September 2020, by [section 28](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25869) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9266,7 +9625,7 @@ Corporations Act 2001 s 450A(2) (Aust)
 As soon as practicable after a deed of company arrangement is executed, the deed administrator must—
 
 - (a) send to each creditor a written notice of the execution of the deed; and
-- (b) advertise the execution of the deed in accordance with [section 3(1)(b)](#DLM319997); and
+- (b) advertise the execution of the deed in accordance with [section 3(1)(a)](#DLM319997); and
 - (c) file a copy of the deed with the Registrar.
 
 Corporations Act 2001 s 450B (Aust)
@@ -9274,6 +9633,7 @@ Corporations Act 2001 s 450B (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADY: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADY(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9283,7 +9643,7 @@ Corporations Act 2001 s 450B (Aust)
 
 If a company does not meet the deadline under [section 239ACO](#DLM321597) or [239ACP(1)(c)](#DLM321598) for the execution of a deed of company arrangement, the deed administrator must as soon as practicable—
 
-- (a) cause a notice of the failure to execute the deed to be advertised in accordance with [section 3(1)(b)](#DLM319997); and
+- (a) cause a notice of the failure to execute the deed to be advertised in accordance with [section 3(1)(a)](#DLM319997); and
 - (b) file a copy of the notice with the Registrar.
 
 Corporations Act 2001 s 450C (Aust)
@@ -9291,6 +9651,7 @@ Corporations Act 2001 s 450C (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239ADZ: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239ADZ(a): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9301,7 +9662,7 @@ Corporations Act 2001 s 450C (Aust)
 If the creditors terminate the deed of company arrangement, the deed administrator must as soon as practicable—
 
 - (a) send a notice of the termination to each of the creditors; and
-- (b) advertise the termination in accordance with [section 3(1)(b)](#DLM319997); and
+- (b) advertise the termination in accordance with [section 3(1)(a)](#DLM319997); and
 - (c) file a copy of the notice with the Registrar.
 
 Corporations Act 2001 s 450D (Aust)
@@ -9309,6 +9670,7 @@ Corporations Act 2001 s 450D (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 239AEA: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AEA(b): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9747,10 +10109,12 @@ For the purposes of the single administration of a pool, the pool companies may 
 
 **creditor** means a person who, in a liquidation, would be entitled to claim in accordance with [section 303](#DLM322326) that a debt is owing to that person by the company; and includes a secured creditor only—
 
-- (a) for the purposes of [sections 241(2)(c)](#DLM321678), [247](#DLM321696), [250](#DLM321699), and [289](#DLM321970); or
+- (a) for the purposes of [sections 241(2)(c)](#DLM321678), [247](#DLM321696), [250](#DLM321699), [280](#DLM321952), and [289](#DLM321970); or
 - (b) to the extent of the amount of any debt owing to the secured creditor in respect of which the secured creditor claims under [section 305](#DLM322329) as an unsecured creditor
 
 **liquidation committee** means a liquidation committee appointed under [section 314](#DLM322811)
+
+**liquidator** means a person who is appointed as a liquidator of a company (and includes a person who is appointed as an interim liquidator of a company under [section 246](#DLM321694))
 
 **Official Assignee** means an Official Assignee or Deputy Assignee appointed under the Insolvency Act 2006
 
@@ -9768,6 +10132,8 @@ For the purposes of the single administration of a pool, the pool companies may 
 <details><summary>Amendment history</summary>
 
 - Section 240(1) **creditor**: replaced, on 1 July 1994, by section 30 of the Companies Act 1993 Amendment Act 1994 (1994 No 6).
+- Section 240(1) **creditor** paragraph (a): amended, on 1 September 2020, by [section 29(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708635) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 240(1) **liquidator**: inserted, on 1 September 2020, by [section 29(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708635) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 240(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 240(1A): inserted, on 1 March 2017, by [section 6](../2016/57-companies-amendment-act-2016.md#DLM6945111) of the Companies Amendment Act 2016 (2016 No 57).
 
@@ -9789,11 +10155,14 @@ If a licensed insurer may be put into liquidation under or in accordance with th
 
 #### 240B Liquidation of associations
 
-An association may be put into liquidation under this Part, and this Part applies to an association, subject to the modifications and exclusions set out in [Schedule 11](#DLM7144920).
+(1) An association may be put into liquidation under this Part, and this Part applies to an association, subject to the modifications and exclusions set out in [Schedule 11](#DLM7144920).
+
+(2) The [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513) applies to an association put into liquidation under this Part as if the association were a company.
 
 <details><summary>Amendment history</summary>
 
 - Section 240B: inserted, on 1 March 2017, by [section 7](../2016/57-companies-amendment-act-2016.md#DLM6945113) of the Companies Amendment Act 2016 (2016 No 57).
+- Section 240B(2): inserted, on 1 September 2020, by [section 30](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS31580) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9857,19 +10226,20 @@ An association may be put into liquidation under this Part, and this Part applie
 
 <a id="DLM321680"></a>
 
-#### 241AA Restriction on appointment of liquidator by shareholders or board after application filed for court appointment
+#### 241AA Restriction on appointment of liquidator by shareholders or board after application for court appointment served on company
 
-(1) This section applies if an application has been filed for the appointment of a liquidator of a company by the court under [section 241(2)(c)](#DLM321678).
+(1) This section applies if an application for the appointment of a liquidator under [section 241(2)(c)](#DLM321678) has been filed and served on the company.
 
-(2) A liquidator of the company may only be appointed under [section 241(2)(a) or (b)](#DLM321678) if the liquidator is appointed within 10 working days after service on the company of the application.
+(2) A liquidator may be appointed under [section 241(2)(a) or (b)](#DLM321678) only if—
 
-(3) If a liquidator is appointed under [section 241(2)(a) or (b)](#DLM321678), the creditor who filed the application referred to in subsection (1) may apply to the court under [section 283(4)](#DLM321957) for the review of his or her appointment as if the words “successor to a liquidator” in section 283(4) read “liquidator”.
+- (a) the liquidator is appointed within 10 working days after the application is served on the company; or
+- (b) if the application is made under [section 241(2)(c)(iv)](#DLM321678), the creditor who filed the application consents to the appointment under section 241(2)(a) or (b).
 
-(4) Subsection (2) does not apply once the application has been finally disposed of.
+(3) This section ceases to apply from the time that the court disposes of the application.
 
 <details><summary>Amendment history</summary>
 
-- Section 241AA: inserted, on 1 November 2007, by [section 15](../2006/56-companies-amendment-act-2006.md#DLM389216) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 241AA: replaced, on 1 September 2020, by [section 31](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS36112) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9913,7 +10283,7 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 (2) Notice in writing of a meeting of creditors—
 
-- (a) must be given to every known creditor together with the report and notice referred to in [section 255(2)(c)](#DLM321907); and
+- (a) must be given to every known creditor together with the report, interests statement, and notices referred to in [section 255(2)(c)](#DLM321907); and
 - (b) if the liquidator receives a notice under [section 245(1)(b)(iii)](#DLM321692), must be given within 10 working days after receiving the notice.
 
 (3) Public notice of the meeting of creditors must also be given by the liquidator not less than 5 working days before the date of the meeting.
@@ -9932,11 +10302,11 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 (7) If at a meeting of creditors it is resolved to apply to the court for the appointment of a person as liquidator in place of the liquidator appointed pursuant to paragraph (c) of subsection (2) of [section 241](#DLM321678), the liquidator of the company must forthwith apply to the court for the appointment of that person as liquidator and the court may, if it thinks fit, appoint that person as the liquidator of the company.
 
-(8) Nothing in this section applies to the liquidator of a company appointed pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) if, within 20 working days before the appointment of the liquidator, the board of the company resolved that the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of that subsection, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration.
+(8) Nothing in this section applies if [section 243A](#LMS411967) applies to the company.
 
-(9) The directors who vote in favour of such a resolution must sign a certificate stating that, in their opinion, the company would, on the appointment of a liquidator under either paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), as the case may be, be able to pay its debts, and the grounds for that opinion.
+(9) *\[Repealed\]*
 
-(10) Every director who fails to comply with subsection (9) commits an offence and is liable on conviction to the penalty set out in [section 373(1)](#DLM323231).
+(10) *\[Repealed\]*
 
 (11) Except for subsection (5), this section does not apply if the liquidator is appointed under [section 241(2)(d)](#DLM321678).
 
@@ -9946,9 +10316,49 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 - Section 243(1)(b): amended, on 3 June 1998, by [section 9(1)(b)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(1A): inserted, on 3 June 1998, by [section 9(2)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(2): replaced, on 1 November 2007, by [section 16](../2006/56-companies-amendment-act-2006.md#DLM389219) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 243(2)(a): amended, on 1 September 2020, by [section 32(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708638) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 243(4): amended, on 3 June 1998, by [section 9(4)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 243(4A): inserted, on 3 June 1998, by [section 9(5)](../1998/31-companies-amendment-act-1998.md#DLM426278) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 243(8): replaced, on 1 September 2020, by [section 32(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708638) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 243(9): repealed, on 1 September 2020, by [section 32(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708638) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 243(10): repealed, on 1 September 2020, by [section 32(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708638) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 243(11): inserted, on 1 November 2007, by [section 9](../2006/56-companies-amendment-act-2006.md#DLM389209) of the Companies Amendment Act 2006 (2006 No 56).
+
+</details>
+
+<a id="LMS411967"></a>
+
+#### 243A Directors’ declaration that debts will be paid within 12 months
+
+(1) This section applies to a company if—
+
+- (a) a liquidator is appointed under [section 241(2)(a) or (b)](#DLM321678); and
+- (b) before the appointment of the liquidator, a copy of a declaration described in this section is made by a majority of the company’s directors and delivered to the Registrar for registration.
+
+(2) The declaration must—
+
+- (a) be to the effect that the directors have made an inquiry into the affairs of the company and have formed the opinion, on reasonable grounds, that the company will be able to pay its debts in full within a period of not more than 12 months after the appointment of the liquidator; and
+- (b) be in writing; and
+- (c) be made within 20 working days before the appointment of the liquidator; and
+- (d) include a statement of the affairs of the company that contains the prescribed information and shows, as at the latest practicable date before the making of the declaration,—
+  - (i) the property of the company, and the total amount expected to be realised from that property; and
+  - (ii) the liabilities of the company; and
+  - (iii) the estimated expenses of the liquidation.
+
+(3) A director who makes a declaration under this section without having reasonable grounds for their opinion that the company will be able to pay or otherwise provide for its debts within the period stated in the declaration commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+(4) If, at any time, the liquidator considers, or has reasonable grounds to consider, that the company will not be able to pay or otherwise provide for its debts in full within the period stated in the declaration,—
+
+- (a) this section ceases to apply to the company; and
+- (b) the liquidator must, as soon as practicable, notify the Registrar that this section no longer applies to the company.
+
+(5) A liquidator who fails to comply with subsection (4)(b) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+(6) The fact that this section ceases to apply to a company does not limit or affect subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 243A: inserted, on 1 September 2020, by [section 33](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS117881) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -9956,12 +10366,22 @@ Where 2 or more persons are appointed as liquidators of a company, those persons
 
 #### 244 Liquidator to summon meeting of creditors in other cases
 
-Subject to [section 245](#DLM321692), the liquidator of a company who was not, by reason of [section 243(8)](#DLM321684), required to call a meeting of creditors of the company must,—
+(1) Despite [section 243(8)](#DLM321684), the liquidator of a company to which [section 243A](#LMS411967) applies must call a meeting of creditors for the purpose specified in section 243(1)(a) or (b) if—
 
-- (a) if the liquidator is satisfied that the directors who voted in favour of a resolution referred to in that subsection did not have reasonable grounds to believe that the company would, on the appointment of a liquidator under paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678), be able to pay its debts; or
-- (b) if the liquidator is satisfied that the company is not able to pay its debts,—
+- (a) the liquidator is satisfied that the directors who made the declaration described in [section 243A](#LMS411967) did not have reasonable grounds to believe that the company would be able to pay or otherwise provide for its debts within the period stated in the declaration; or
+- (b) [section 243A](#LMS411967) ceases to apply to the company.
 
-forthwith call a meeting of the creditors of the company for the purpose specified in paragraph (a) or paragraph (b) of subsection (1) of [section 243](#DLM321684), as the case may be; and the provisions of that section shall apply accordingly with such modifications as may be necessary.
+(2) If, as a consequence of [section 243A](#LMS411967) ceasing to apply, a new liquidator is appointed, the new liquidator must call the meeting of creditors.
+
+(3) The provisions of [section 243](#DLM321684) apply, with any necessary modifications, in relation to the meeting of creditors.
+
+(4) This section is subject to [section 245](#DLM321692).
+
+<details><summary>Amendment history</summary>
+
+- Section 244: replaced, on 1 September 2020, by [section 34](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS119979) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM321692"></a>
 
@@ -9976,39 +10396,41 @@ forthwith call a meeting of the creditors of the company for the purpose specifi
   - (iii) that no such meeting will be called unless a creditor gives notice in writing to the liquidator, within 10 working days after receiving the notice, requiring a meeting to be called; and
 - (c) no notice requiring the meeting to be called is received by the liquidator within that period.
 
-(2) Notice under subsection (1)(b) must be given to every known creditor together with the report and notice referred to in [section 255(2)(c)](#DLM321907).
+(2) Notice under subsection (1)(b) must be given to every known creditor together with the report, interests statement, and notices referred to in [section 255(2)(c)](#DLM321907).
 
 1955 No 63 s 235A; 1989 No 101 s 8
 
 <details><summary>Amendment history</summary>
 
 - Section 245(2): replaced, on 1 November 2007, by [section 17](../2006/56-companies-amendment-act-2006.md#DLM389220) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 245(2): amended, on 1 September 2020, by [section 35](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708639) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
 <a id="DLM321693"></a>
 
-#### 245A Power of court where outcome of voting at meeting of creditors determined by related entity
+#### 245A Related creditor’s vote at meeting of creditors to be disregarded unless court orders otherwise
 
-(1) This section applies if the court is satisfied that—
+(1) The liquidator must disregard a related creditor’s vote on a resolution at the meeting of creditors unless the court orders otherwise.
 
-- (a) a resolution at a meeting of creditors was passed, defeated, or required to be decided by a casting vote; and
-- (b) the resolution would not have been passed, defeated, or required to be decided by a casting vote if the vote or votes cast by a particular related creditor or particular related creditors were disregarded; and
-- (c) the passing of the resolution, or the failure to pass it,—
-  - (i) is contrary to the interests of the creditors, or a class of creditors, as a whole; and
-  - (ii) has prejudiced, or is reasonably likely to prejudice, the interest of the creditor who voted against the resolution, or for it, as the case may be, to an extent that is unreasonable having regard to—
-    - (A) the benefits accruing to the related creditor, or to some or all of the related creditors, from the resolution, or from the failure to pass the resolution; and
-    - (B) the nature of the relationship between the related creditor and the company, or between the related creditors and the company; and
-    - (C) any other related matter.
+(2) A related creditor may apply to the court for an order that its vote be taken into account.
 
-(2) The court may, on the application of the liquidator or a creditor,—
+(2A) A related creditor that intends to apply for an order must,—
 
-- (a) order that the resolution be set aside:
-- (b) order that a new meeting be held to consider and vote on the resolution:
-- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
-- (d) make any other orders that the court thinks necessary.
+- (a) before a vote is taken on the resolution, give notice in writing to the liquidator that the creditor—
+  - (i) is a related creditor; and
+  - (ii) intends to apply to the court for an order that its vote be taken into account; and
+- (b) within 10 working days of the meeting of creditors, make an application to the court.
 
-(3) In this section,—
+(2B) The court may make an order that a related creditor’s vote be taken into account only if satisfied that ordering that the applicant’s vote (or the applicants’ votes) be taken into account—
+
+- (a) is not contrary to the interests of the creditors, or a class of creditors, as a whole; and
+- (b) will not prejudice, and is not reasonably likely to prejudice, the interests of the creditors who voted against the resolution or for it, as the case may be, to an extent that is unreasonable having regard to—
+  - (i) the benefits accruing to the applicant (or the applicants), or to some or all of the related creditors, from the resolution or from the failure to pass the resolution; and
+  - (ii) the nature of the relationship between the applicant (or the applicants) and the company, or between the related creditors and the company; and
+  - (iii) any other relevant matter.
+
+(3) In this section and [sections 245B to 245D](#LMS412028),—
 
 **related creditor** means a creditor who is a related entity of the company in liquidation
 
@@ -10032,7 +10454,81 @@ Corporations Act 2001 s 600A (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 245A: inserted, on 1 November 2007, by [section 18](../2006/56-companies-amendment-act-2006.md#DLM389221) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 245A heading: replaced, on 1 September 2020, by [section 36(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 245A(1): replaced, on 1 September 2020, by [section 36(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 245A(2): replaced, on 1 September 2020, by [section 36(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 245A(2A): inserted, on 1 September 2020, by [section 36(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 245A(2B): inserted, on 1 September 2020, by [section 36(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 245A(3): amended, on 1 September 2020, by [section 36(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 245A(3) **promoter**: repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+
+</details>
+
+<a id="LMS412028"></a>
+
+#### 245B Creditor’s vote disregarded if liquidator considers creditor is related creditor
+
+(1) If the liquidator considers that a creditor that votes on a resolution at a meeting of creditors is a related creditor, and the creditor has not given notice under [section 245A(2A)](#DLM321693), the liquidator must (unless the court orders otherwise)—
+
+- (a) disregard the creditor’s vote; and
+- (b) give notice in writing to the creditor stating the reasons for the liquidator’s view.
+
+(2) The court may, on the application of the creditor, order that the creditor’s vote be taken into account if satisfied that the creditor is not a related creditor.
+
+(3) The creditor must make any application under this section to the court within 10 working days of receiving the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 245B: inserted, on 1 September 2020, by [section 37](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40346) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412076"></a>
+
+#### 245C Further powers where court orders creditor’s vote be taken into account
+
+(1) If the court orders, under [section 245A](#DLM321693) or [245B](#LMS412028), that a creditor’s vote be taken into account, the court may also—
+
+- (a) order that the resolution be set aside or treated as having passed:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that the creditor’s vote on a resolution to vary or amend the resolution be taken into account:
+- (d) make any other orders that the court thinks necessary.
+
+(2) Despite any application under [section 245A](#DLM321693) or [245B](#LMS412028), the outcome of the vote on the resolution is valid and effective unless the court orders otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 245C: inserted, on 1 September 2020, by [section 37](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40346) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412078"></a>
+
+#### 245D Power of court where outcome of voting at meeting of creditors determined by related creditor
+
+(1) This section applies in relation to a resolution at a meeting of creditors if,—
+
+- (a) after the meeting, the liquidator becomes aware that a creditor that voted on the resolution is a related creditor; and
+- (b) the liquidator is satisfied that,—
+  - (i) in accordance with [section 245A](#DLM321693) or [245B](#LMS412028), the related creditor’s vote should have been disregarded; and
+  - (ii) the resolution would not have been passed, defeated, or required to be decided by a casting vote (as the case may be) if the vote cast by the related creditor (or, if there is more than 1 related creditor, the votes cast by the related creditors) had been disregarded.
+
+(2) Despite [sections 245A(1)](#DLM321693) and [245B(1)](#LMS412028), the outcome of the vote on the resolution is valid and effective unless the court orders otherwise under subsection (4).
+
+(3) The liquidator must, as soon as practicable after becoming aware that this section applies to the resolution, give notice of that fact to every known creditor.
+
+(4) The court may, on the application of the liquidator or a creditor,—
+
+- (a) order that the resolution be set aside or treated as having passed:
+- (b) order that a new meeting be held to consider and vote on the resolution:
+- (c) order that a specified related creditor or creditors must not vote on the resolution or on a resolution to vary or amend it:
+- (d) make any other orders that the court thinks necessary.
+
+(5) A liquidator who fails to comply with subsection (3) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 245D: inserted, on 1 September 2020, by [section 37](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS40346) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -10266,19 +10762,20 @@ the Official Assignee shall not be required, without the consent of the Minister
 (2) Without limiting subsection (1), a liquidator must,—
 
 - (a) forthwith after being appointed or being notified of his or her appointment, give public notice of—
-  - (i) the liquidator's appointment; and
+  - (i) the liquidator's appointment, specifying who made the appointment (*see* [section 241(2)](#DLM321678)) and, if the liquidator was appointed by the court, who applied to the court for the appointment; and
   - (ii) the date and time of the commencement of the liquidation; and
   - (iii) the address and telephone number to which, during normal business hours, inquiries may be directed by a creditor or shareholder; and
-- (b) within 10 working days of being appointed or being notified of his or her appointment, deliver to the Registrar for registration a notice of the liquidator's appointment; and
+- (b) before the end of the next working day after appointment, deliver to the Registrar for registration a notice of the liquidator’s appointment; and
 - (c) within the applicable period referred to in subsection (3),—
-  - (i) prepare a list of every known creditor of the company with each creditor's address (if known); and
+  - (i) prepare a list of every known creditor of the company and, if known, each creditor's address for communications (which may be an electronic address); and
   - (ii) prepare and send to every known creditor, every shareholder, and the Registrar for registration,—
-    - (A) a report containing a statement of the company's affairs, proposals for conducting the liquidation, and, if practicable, the estimated date of its completion; and
+    - (A) an initial report containing the prescribed information; and
     - (B) a notice explaining the right of a creditor or shareholder to require the liquidator to call a meeting of creditors under [section 314](#DLM322811); and
-    - (C) the list of creditors referred to in subparagraph (i); and
-- (d) within 20 working days of the end of each period of 6 months following the date of commencement of the liquidation, prepare and send to every known creditor and every shareholder, and send or deliver to the Registrar, a report—
-  - (i) on the conduct of the liquidation during the preceding 6 months; and
-  - (ii) of any further proposals which the liquidator has for completing the liquidation.
+    - (C) an interests statement that complies with [section 255A](#LMS412093); and
+    - (D) a notice stating that liquidators of insolvent companies are required to be licensed insolvency practitioners, and that more information about the regulation of insolvency practitioners is available from the Registrar; and
+- (d) within 20 working days after the end of each period of 6 months following the date of commencement of the liquidation, prepare and send to every known creditor and every shareholder, and to the Registrar for registration,—
+  - (i) a report on the liquidation containing the prescribed information; and
+  - (ii) an updated interests statement that complies with [section 255A](#LMS412093).
 
 (3) For the purposes of subsection (2)(c), **applicable period** means,—
 
@@ -10286,9 +10783,13 @@ the Official Assignee shall not be required, without the consent of the Minister
 - (b) in the case of a liquidator appointed under paragraph (c) of subsection (2) of [section 241](#DLM321678), 25 working days after the liquidator's appointment; or
 - (c) in either case, such longer period as the court may allow.
 
+(3A) A person who fails to comply with subsection (2)(c) or (d) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+(3B) Subsection (2)(c)(ii)(C) and (D) does not apply to an Official Assignee.
+
 (4) The court may, on the application of a liquidator,—
 
-- (a) exempt the liquidator from compliance with the provisions of paragraph (c) or paragraph (d) of subsection (2); or
+- (a) exempt the liquidator from compliance with subsection (2)(c) or (d); or
 - (b) modify the application of those provisions in relation to the liquidator,—
 
 on such terms and conditions as the court thinks fit.
@@ -10299,35 +10800,99 @@ on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
+- Section 255(2)(a)(i): amended, on 1 September 2020, by [section 38(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 255(2)(a)(ii): amended, on 26 April 1999, by [section 6(a)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 255(2)(c)(i): replaced, on 1 November 2007, by [section 19(1)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 255(2)(c)(ii)(C): inserted, on 1 November 2007, by [section 19(2)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 255(2)(d): amended, on 26 April 1999, by [section 6(b)](../1999/19-companies-amendment-act-1999.md#DLM22773) of the Companies Amendment Act 1999 (1999 No 19).
+- Section 255(2)(b): replaced, on 1 September 2020, by [section 38(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(2)(c)(i): replaced, on 1 September 2020, by [section 38(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(2)(c)(ii)(A): replaced, on 1 September 2020, by [section 38(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(2)(c)(ii)(C): replaced, on 1 September 2020, by [section 38(5)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(2)(c)(ii)(D): inserted, on 1 September 2020, by [section 38(5)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(2)(d): replaced, on 1 September 2020, by [section 38(6)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 255(3)(a): amended, on 1 November 2007, by [section 12](../2006/56-companies-amendment-act-2006.md#DLM389212) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 255(3A): inserted, on 1 September 2020, by [section 38(7)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(3B): inserted, on 1 September 2020, by [section 38(7)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 255(4)(a): replaced, on 1 September 2020, by [section 38(8)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708640) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 255(5): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 255(6): repealed, on 1 November 2007, by [section 19(3)](../2006/56-companies-amendment-act-2006.md#DLM389230) of the Companies Amendment Act 2006 (2006 No 56).
 
 </details>
 
-<a id="DLM321912"></a>
+<a id="LMS412093"></a>
 
-#### 256 Duties in relation to accounts
+#### 255A Requirements for interests statement
 
-(1) Subject to subsection (2), the liquidator of a company must—
+(1) This section sets out the requirements for the interests statement referred to in [section 255(2)(c)(ii)(C) and (d)(ii)](#DLM321907).
 
-- (a) keep accounts and records of the liquidation and permit those accounts and records, and the accounts and records in the company, to be inspected by—
-  - (i) any liquidation committee appointed under [section 314](#DLM322811), unless the liquidator believes on reasonable grounds that inspection would be prejudicial to the liquidation; and
-  - (ii) if the court so orders, a creditor or shareholder; and
-- (b) retain the accounts and records of the liquidation and of the company for not less than 1 year after completion of the liquidation.
+(2) The interests statement must disclose—
 
-(2) The Registrar may, whether before or after the completion of the liquidation,—
+- (a) any circumstance, relationship, or other fact that creates, or could reasonably be perceived as creating, a conflict of interest for the insolvency practitioner in relation to the independence of the insolvency practitioner’s role as the liquidator, including anything that would, but for a court order to the contrary, have disqualified the person—
+  - (i) from being appointed as or acting as the liquidator (*see* [section 280(2)](#DLM321952)); or
+  - (ii) from being a licensed insolvency practitioner; and
+- (b) the nature of any actual or perceived conflict of interest created by that circumstance, relationship, or other fact; and
+- (c) how the insolvency practitioner intends to manage any actual or perceived conflict of interest.
 
-- (a) authorise the disposal of any accounts and records; and
-- (b) require any accounts or records to be retained for longer than 1 year after the completion of the liquidation.
+(3) In preparing an interests statement for the purposes of [section 255(2)(c)(ii)(C)](#DLM321907), the insolvency practitioner must make any inquiries that are reasonably necessary for ensuring that the interests statement is complete.
+
+(4) In preparing an interests statement for the purposes of [section 255(2)(d)(ii)](#DLM321907), the insolvency practitioner need include only the information required under subsection (2) that relates to circumstances, relationships, or other facts that the insolvency practitioner has become aware of during the period since they last prepared an interests statement.
+
+(5) The interests statement must be in writing and be dated and signed by the insolvency practitioner.
 
 <details><summary>Amendment history</summary>
 
-- Section 256(2)(b): amended, on 3 June 1998, by [section 11](../1998/31-companies-amendment-act-1998.md#DLM426280) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 255A: inserted, on 1 September 2020, by [section 39](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25875) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="DLM321912"></a>
+
+#### 256 Duties in relation to records
+
+(1) The liquidator of a company must—
+
+- (a) keep accounting records and other documents of the liquidation and permit those records, and the records and other documents of the company, to be inspected by—
+  - (i) any liquidation committee appointed under [section 314](#DLM322811), unless the liquidator believes on reasonable grounds that inspection would be prejudicial to the liquidation; and
+  - (ii) if the court so orders, a creditor or shareholder; and
+- (b) keep the accounting records and other documents of the liquidation, and the records and other documents of the company, for not less than 6 years after completion of the liquidation (or any longer period specified in a notice referred to in subsection (3)).
+
+(2) The Registrar may, before or after the completion of the liquidation, require any records and documents to be retained for longer than 6 years after the completion of the liquidation.
+
+(3) The Registrar must give notice of a requirement under subsection (2) on an Internet site maintained by or on behalf of the Registrar.
+
+(4) A person who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 256: replaced, on 1 September 2020, by [section 40](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25458) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412120"></a>
+
+#### 256A Duties in relation to company money
+
+(1) A liquidator must deposit the money of a company under his or her administration at a registered bank and in—
+
+- (a) a bank account to the credit of the company; or
+- (b) a general or separate trust account.
+
+(2) However, the liquidator may invest, in financial products issued by a registered bank, in a public security, or in any other financial products as authorised by the court, any amount of the company’s money that is—
+
+- (a) in the bank account or trust account; and
+- (b) not required for the time being to meet claims made against the company.
+
+(3) All dividends, interest, and other profits from an investment described in subsection (2) must, as soon as practicable after they are received, be paid into the bank account or trust account.
+
+(4) Money that is deposited in a trust account under subsection (1)(b) must be held by the liquidator on trust for the benefit of the persons legally entitled to that money.
+
+(5) A person who fails to comply with this section commits an offence and is liable on conviction to the penalty set out in [section 373(3)](#DLM323231).
+
+(6) In this section, **public security** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
+
+(7) This section does not limit [section 260](#DLM321919).
+
+<details><summary>Amendment history</summary>
+
+- Section 256A: inserted, on 1 September 2020, by [section 41](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708642) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -10338,13 +10903,14 @@ on such terms and conditions as the court thinks fit.
 (1) As soon as practicable after completing his or her duties in relation to the liquidation, the liquidator of a company must—
 
 - (a) prepare and send to every creditor whose claim has been admitted and every shareholder—
-  - (i) the final report and statement of realisation and distribution in respect of the liquidation; and
+  - (i) a final report containing the prescribed information; and
   - (ii) a statement that—
     - (A) all known assets have been disclaimed, or realised, or distributed without realisation; and
     - (B) all proceeds of realisation have been distributed; and
     - (C) the company is ready to be removed from the New Zealand register; and
   - (iii) a summary of the applicable grounds on which the creditor or shareholder may object to the removal of the company from the New Zealand register under [section 321](#DLM322846):
-- (b) send or deliver copies of the documents referred to in paragraph (a) to the Registrar for registration.
+- (b) send or deliver copies of the documents referred to in paragraph (a) to the Registrar for registration:
+- (c) provide to the Registrar, in the manner specified by the Registrar, a summary report that contains the prescribed information.
 
 (2) The court may, on the application of a liquidator,—
 
@@ -10352,6 +10918,16 @@ on such terms and conditions as the court thinks fit.
 - (b) modify the application of those provisions in relation to the liquidator,—
 
 on such terms and conditions as the court thinks fit.
+
+(3) A person who fails to comply with subsection (1) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 257(1)(a)(i): replaced, on 1 September 2020, by [section 42(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708644) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 257(1)(c): inserted, on 1 September 2020, by [section 42(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708644) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 257(3): inserted, on 1 September 2020, by [section 42(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708644) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM321915"></a>
 
@@ -10382,48 +10958,25 @@ on such terms and conditions as the court thinks fit.
 
 #### 258A Duty to report suspected offences
 
-(1) A liquidator of a company who considers that an offence that is material to the liquidation has been committed by the company or any director of the company against this Act or any of the following Acts must report that fact to the Registrar:
-
-- (a) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381):
-- (b) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
-- (c) *\[Repealed\]*
-- (d) *\[Repealed\]*
-- (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (f) the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100).
-
-(2) A report made under subsection (1), and any communications between the liquidator and Registrar relating to that report, are protected by absolute privilege.
-
-(3) If the company is a licensed insurer, a copy of the report made under subsection (1) must be sent to the Reserve Bank of New Zealand.
-
-(4) A copy of a report sent under subsection (3), and any communications between the liquidator and Reserve Bank of New Zealand relating to that report, are protected by absolute privilege.
-
-(5) A liquidator who fails to comply with subsection (1) or (3) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
-
 <details><summary>Amendment history</summary>
 
-- Section 258A: replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
-- Section 258A(1)(b): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 258A(1)(c): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 258A(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 258A: repealed, on 1 September 2020, by [section 43](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25878) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3725381"></a>
 
 #### 258B Registrar may supply report to FMA
 
-(1) If a report is made under [section 258A](#DLM321916) in respect of a financial markets participant, the Registrar may supply a copy of the report to the FMA.
-
-(2) Any communications between—
-
-- (a) the Registrar and the FMA that relate to that report are protected by absolute privilege:
-- (b) the liquidator and the FMA that relate to that report are protected by absolute privilege.
-
 <details><summary>Amendment history</summary>
 
-- Section 258B: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 258B: repealed, on 1 September 2020, by [section 43](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25878) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM321918"></a>
 
@@ -10532,12 +11085,13 @@ to do any of the things specified in subsection (3).
 
 (3) Nothing in this section applies to a company that was put into liquidation pursuant to paragraph (a) or paragraph (b) of subsection (2) of [section 241](#DLM321678) if—
 
-- (a) the board of the company passed a resolution of the kind referred to in [section 243(8)](#DLM321684); and
+- (a) [section 243A](#LMS411967) applies to the company; and
 - (b) [section 244](#DLM321691) does not apply in relation to the company.
 
 <details><summary>Amendment history</summary>
 
 - Section 263(2): amended, on 1 November 2007, by [section 13](../2006/56-companies-amendment-act-2006.md#DLM389213) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 263(3)(a): replaced, on 1 September 2020, by [section 44](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS119978) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -10817,56 +11371,73 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 (2) Subsection (1) does not limit [section 284](#DLM321958) or [section 286](#DLM321964).
 
-### Qualifications and supervision of liquidators
-
-<a id="DLM321952"></a>
-
-#### 280 Qualifications of liquidators
-
-(1) Unless the court orders otherwise, none of the following persons may be appointed or act as a liquidator of a company:
-
-- (a) a person less than 18 years old:
-- (b) a creditor of the company in liquidation:
-- (c) a person who has, within the 2 years immediately preceding the commencement of the liquidation, been a shareholder, director, auditor, or receiver of the company or of a related company:
-- (ca) a person who has, or whose firm has, within the 2 years immediately before the commencement of the liquidation, provided professional services to the company, unless, within 20 working days before the appointment of the liquidator, the board of the company resolves that the company will, on the appointment of the liquidator, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration:
-- (cb) a person who has, or whose firm has, within the 2 years immediately before the commencement of the liquidation, had a continuing business relationship (other than through the provision of banking or financial services) with the company, its majority shareholder, any of its directors, or any of its secured creditors, unless, within 20 working days before the appointment of the liquidator, the board of the company resolves that the company will, on the appointment of the liquidator, be able to pay its debts and a copy of the resolution is delivered to the Registrar for registration:
-- (d) an undischarged bankrupt:
-- (e) a person who is, or is deemed to be, subject to a compulsory treatment order made under [Part 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
-- (f) a person in respect of whom an order has been made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
-- (g) a person in respect of whom an order has been made under [section 286(5)](#DLM321964):
-- (h) a person in respect of whom an order has been made under [section 37(6)](122-receiverships-act-1993.md#DLM327767) of the Receiverships Act 1993:
-- (ha) *\[Repealed\]*
-- (i) *\[Repealed\]*
-- (j) *\[Repealed\]*
-- (k) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249), [383](#DLM323252), [385](#DLM323259), or [385AA](#DLM6463614):
-- (kaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
-- (ka) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (l) a person who is prohibited under [section 299(1)(c)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
-- (m) a person who is prohibited from being administrator or deed administrator under [section 239ADV](#DLM321634).
-
-(1A) Subsection (1)(ca) or (cb) does not apply if all the creditors consent to the appointment of the person in question.
-
-(2) A body corporate must not be appointed or act as a liquidator.
-
-(3) A person who contravenes subsection (1) or subsection (2) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
-
-(4) A person other than the Official Assignee must not be appointed a liquidator unless he or she has first certified in writing that he or she is not disqualified under subsection (1).
+### Appointment and supervision of liquidators
 
 <details><summary>Amendment history</summary>
 
-- Section 280(1)(ca): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(1)(cb): inserted, on 1 November 2007, by [section 24(1)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(1)(ha): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 280(1)(i): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 280(1)(j): repealed, on 5 December 2013, by [section 8](../2013/111-companies-amendment-act-2013.md#DLM5620811) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 280(1)(k): amended, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
-- Section 280(1)(kaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
-- Section 280(1)(ka): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 280(1)(ka): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 280(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 280(1)(m): inserted, on 1 November 2007, by [section 24(2)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(1A): inserted, on 1 November 2007, by [section 24(3)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
-- Section 280(4): inserted, on 1 November 2007, by [section 24(4)](#DLM389241) of the Companies Amendment Act 2006 (2006 No 56).
+- Heading: amended, on 1 September 2020, by [section 45](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708645) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="DLM321952"></a>
+
+#### 280 Who may be appointed as liquidator
+
+(1) A person may be appointed as a liquidator of a company if the person is—
+
+- (a) a licensed insolvency practitioner (or, if [section 243A](#LMS411967) applies to the company, a licensed insolvency practitioner or any other person described in [section 68(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205669) of the Insolvency Practitioners Regulation Act 2019); and
+- (b) permitted to act as a liquidator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+- (c) not disqualified under subsection (2).
+
+(2) Unless the court orders otherwise, the following persons are disqualified from being appointed or acting as a liquidator of a company:
+
+- (a) a creditor of the company:
+- (b) a person who has, within the 2 years immediately before the commencement of the liquidation, been a director, an auditor, or a receiver of the company or of a related company:
+- (c) a person who has, within the 2 years immediately before the commencement of the liquidation, been a director of a creditor of the company:
+- (d) a person who has, or who has had, within the 2 years immediately before the commencement of the liquidation,—
+  - (i) a direct interest in a share issued by the company; or
+  - (ii) an interest, direct or indirect, in 5% or more of any class of shares issued by a creditor of the company (but only if the person is aware that they have the interest):
+- (e) a person who has—
+  - (i) a direct interest in a share issued by a related company of the company; or
+  - (ii) an indirect interest in 5% or more of any class of shares issued by a related company of the company:
+- (f) if an instrument confers a power to appoint a receiver of any assets of the company, a person who is disqualified by the instrument from acting as the receiver of any assets of the company:
+- (g) a person who is a relative of a person described in any of paragraphs (a) to (f):
+- (h) a person who has, or whose firm has, within the 2 years immediately before the commencement of the liquidation,—
+  - (i) provided professional services to the company; or
+  - (ii) had a continuing business relationship with the company, its majority shareholder, or any of its directors, or with any of the company’s shareholders that (under its constitution or any other agreement) have a power to appoint or remove a director of the company:
+- (i) a person to whom a prohibition order applies.
+
+(3) For the purpose of subsection (2)(c), each of the following is a **director of a creditor of a company**:
+
+- (a) if the creditor is a company, a person occupying the position of a director of the company, by whatever name called:
+- (b) if the creditor is a limited partnership, a general partner (within the meaning of the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100)):
+- (c) if the creditor is a partnership other than a limited partnership, a partner:
+- (d) if the creditor is any other body corporate or unincorporated body, a person occupying a position in the body that is comparable with that of a director of a company.
+
+(4) A person is not disqualified under subsection (2)(h)—
+
+- (a) if the professional services are provided, or the relationship arises, by reason only of the appointment of the person, or of the person’s firm,—
+  - (i) by, or at the instigation of, the company or a creditor or other party that has an actual or potential financial interest in the company; and
+  - (ii) to investigate or to advise on the solvency of the company or to monitor the affairs of the company; or
+- (b) if all the creditors consent to the appointment of the person; or
+- (c) if [section 243A](#LMS411967) applies to the company.
+
+(5) If subsection (4)(a) applies, subsection (2)(a) or (c) does not disqualify a person merely because the person is (or was) a creditor, or a director of a creditor, of the company as a consequence of the appointment referred to in subsection (4)(a).
+
+(6) A person commits an offence, and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231), if—
+
+- (a) the person knows or ought reasonably to know that they are disqualified under subsection (2); and
+- (b) the person,—
+  - (i) with their consent, is appointed as a liquidator; or
+  - (ii) acts as a liquidator.
+
+(7) *See also* [section 8(2)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019.
+
+(8) This section does not apply to an Official Assignee.
+
+<details><summary>Amendment history</summary>
+
+- Section 280: replaced, on 1 September 2020, by [section 46](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708646) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -10874,35 +11445,104 @@ The expenses and remuneration of the liquidator are payable out of the assets of
 
 #### 281 Validity of acts of liquidators
 
-The acts of a person as a liquidator are valid even though that person is not qualified to act as a liquidator.
+The acts of a person as a liquidator are valid even though that person does not meet the requirements of [section 280(1)](#DLM321952) or fails to certify the matters set out in [section 282(1)(b)](#DLM321956).
+
+<details><summary>Amendment history</summary>
+
+- Section 281: amended, on 1 September 2020, by [section 47](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708648) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM321956"></a>
 
-#### 282 Consent to appointment
+#### 282 What liquidator must do before appointment
 
-The appointment of a person, other than an Official Assignee, as liquidator is of no effect unless that person has consented in writing to the appointment.
+(1) A person must not be appointed as a liquidator of a company unless the person has—
+
+- (a) consented in writing and has not withdrawn that consent at the time of appointment; and
+- (b) certified in writing that they—
+  - (i) are a licensed insolvency practitioner (or, if [section 243A](#LMS411967) applies to the company, a licensed insolvency practitioner or any other person described in [section 68(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205669) of the Insolvency Practitioners Regulation Act 2019); and
+  - (ii) are permitted to act as a liquidator of the company under the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+  - (iii) are not disqualified from appointment under [section 280(2)](#DLM321952).
+
+(2) A person who, with their consent, is appointed as a liquidator despite failing to certify the matters set out in subsection (1)(b) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+(3) This section does not apply to an Official Assignee.
+
+<details><summary>Amendment history</summary>
+
+- Section 282: replaced, on 1 September 2020, by [section 48](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708649) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM321957"></a>
 
 #### 283 Vacancies in office of liquidator
 
-(1) The office of liquidator becomes vacant if the person holding office resigns, dies, or becomes disqualified under [section 280](#DLM321952).
+(1) The office of liquidator becomes vacant if the liquidator—
 
-(2) A person, other than an Official Assignee, may resign from the office of liquidator by appointing another such person as his or her successor and sending or delivering notice in writing of the appointment of his or her successor to the Registrar for registration.
+- (a) resigns; or
+- (b) dies; or
+- (c) becomes disqualified under [section 280(2)](#DLM321952); or
+- (d) ceases to be a licensed insolvency practitioner (unless [section 243A](#LMS411967) applies to the company) or otherwise ceases to be permitted to act as a liquidator of the company in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); or
+- (e) is not a licensed insolvency practitioner and [section 243A](#LMS411967) ceases to apply to the company (*see* section 243A(4)).
+
+(2) A person, other than an Official Assignee, may resign from the office of liquidator by appointing another such person as his or her successor.
 
 (3) With the approval of the Official Assignee for New Zealand, an Official Assignee may resign from the office of liquidator by appointing another Official Assignee as his or her successor.
 
-(4) The court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) to be the liquidator of the company.
+(3A) A liquidator of a company to which [section 243A](#LMS411967) applies must, unless the liquidator is a licensed insolvency practitioner, resign without delay and appoint a successor if section 243A ceases to apply (*see* section 243A(4)).
 
-(5) If, for any reason other than resignation, a vacancy occurs in the office of liquidator, written notice of the vacancy must forthwith be sent or delivered to the Official Assignee for New Zealand by the person vacating office or, if that person is unable to act, by his or her personal representative.
+(4) The court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, review the appointment of a successor to a liquidator and may appoint any person who is permitted to act as a liquidator of the company in accordance with [section 280](#DLM321952).
 
-(6) If, as the result of the vacation of office by a liquidator, other than an Official Assignee, no person is acting as liquidator, the Official Assignee for New Zealand may appoint a person to act as liquidator until a successor is appointed under this section.
+(5) If a vacancy occurs in the office of liquidator, the person vacating office must, as soon as practicable, give written notice of the vacancy to the Registrar.
 
-(7) If a vacancy occurs in the office of the liquidator, or a liquidator has been appointed under subsection (6), as the case may be, the court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company, or the Official Assignee for New Zealand, appoint any person who could be appointed as liquidator under paragraph (a) or paragraph (b) or paragraph (c), as the case may be, of subsection (2) of [section 241](#DLM321678) to be the liquidator of the company.
+(6) If, as the result of the vacation of office by a liquidator, no person is acting as liquidator, the Registrar may appoint an Official Assignee or a licensed insolvency practitioner as liquidator.
 
-(8) A liquidator appointed under subsection (7) must, within 10 working days of being appointed or being notified of his or her appointment, deliver a notice of his or her appointment to the Registrar for registration.
+(7) If a vacancy occurs in the office of the liquidator, or a liquidator has been appointed under subsection (6), as the case may be, the court may, on the application of the company, or a shareholder or other entitled person, or a director or creditor of the company appoint any person who is permitted to act as a liquidator of the company in accordance with [section 280](#DLM321952) to be the liquidator of the company.
 
-(9) A person vacating the office of liquidator must, where practicable, provide such information and give such assistance to that person's successor as he or she reasonably requires in taking over the duties of liquidator.
+(8) A liquidator appointed under subsection (7) must, before the end of the next working day after appointment, deliver a notice of his or her appointment to the Registrar for registration.
+
+(9) A person who fails to comply with subsection (5) or (8) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 283(1): replaced, on 1 September 2020, by [section 49(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(2): amended, on 1 September 2020, by [section 49(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(3A): inserted, on 1 September 2020, by [section 49(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(4): amended, on 1 September 2020, by [section 49(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(5): replaced, on 1 September 2020, by [section 49(5)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(6): replaced, on 1 September 2020, by [section 49(5)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(7): amended, on 1 September 2020, by [section 49(6)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(8): amended, on 1 September 2020, by [section 49(7)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 283(9): replaced, on 1 September 2020, by [section 49(8)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708651) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412338"></a>
+
+#### 283A Provision of information and assistance to replacement liquidator
+
+(1) This section applies if a replacement liquidator is appointed.
+
+(2) The previous liquidator must, where practicable, provide to the replacement liquidator the information that the previous liquidator has in their possession or under their control and that the replacement liquidator reasonably requires to carry out the functions and duties of a liquidator.
+
+(3) The information referred to in subsection (2) includes—
+
+- (a) the records and other documents of the company:
+- (b) any information necessary to provide the replacement liquidator with control over the property of the company:
+- (c) any information relating to claims:
+- (d) accounting records and other documents of the liquidation.
+
+(4) The previous liquidator must, where practicable, provide to the replacement liquidator any assistance that the replacement liquidator reasonably requires to carry out the functions and duties of a liquidator.
+
+(5) A person who fails to comply with subsection (2) or (4) commits an offence and is liable on conviction to the penalty set out in [section 373(2)](#DLM323231).
+
+<details><summary>Amendment history</summary>
+
+- Section 283A: inserted, on 1 September 2020, by [section 50](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708652) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM321958"></a>
 
@@ -10934,18 +11574,18 @@ is entitled to rely on having so acted as a defence to a claim in relation to an
 
 #### 285 Meaning of failure to comply
 
-(1) In [section 286](#DLM321964) unless the context otherwise requires, **failure to comply** means a failure of a liquidator to comply with a relevant duty arising—
+(1) In [section 286](#DLM321964), **failure to comply** means a person’s failure to comply with an enactment, a rule of law, or a court order to the extent that the enactment, rule, or order applies to the person in the person's capacity as a liquidator.
 
-- (a) under this or any other Act or rule of law or rules of court; or
-- (b) under any order or direction of a court other than an order to comply made under that section;—
+(2) In proceedings under [section 286](#DLM321964),—
 
-and **comply**, **compliance**, and **failed to comply** have corresponding meanings.
+- (a) a finding of any fact made in proceedings before the District Court or High Court for an offence under this Act or any other enactment that there was a failure to comply is prima facie evidence of that fact:
+- (b) a finding described in paragraph (a) may be proved by production of a document under the seal of the court in which the finding was made.
 
-(2) In subsection (1), **relevant duty** includes the duty of a person in his or her capacity as administrator or deed administrator of a company.
+1986 No 121 [s 46](../1986/121-fair-trading-act-1986.md#DLM97317)
 
 <details><summary>Amendment history</summary>
 
-- Section 285(2): inserted, on 1 November 2007, by [section 25](../2006/56-companies-amendment-act-2006.md#DLM389242) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 285: replaced, on 1 September 2020, by [section 51](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708654) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -10962,29 +11602,33 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 - (e) a receiver appointed in relation to property of the company in liquidation:
 - (f) if the liquidator is a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013), a member of the governing body of the association of accountants of which the qualified statutory accountant is a member:
 - (g) if the liquidator is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
-- (h) an Official Assignee.
+- (h) an Official Assignee:
+- (i) the Registrar.
 
 (2) No application may be made to a court by a person other than a liquidator in relation to a failure to comply unless notice of the failure to comply has been served on the liquidator not less than 5 working days before the date of the application and, as at the date of the application, there is a continuing failure to comply.
 
 (3) If the court is satisfied that there is, or has been, a failure to comply, the court may—
 
 - (a) relieve the liquidator of the duty to comply wholly or in part; or
-- (b) without prejudice to any other remedy which may be available in relation to a breach of duty by the liquidator, order the liquidator to comply to the extent specified in the order.
+- (b) order the liquidator to comply to the extent specified in the order; or
+- (c) remove the liquidator from office; or
+- (d) make a prohibition order.
 
-(4) A court may, in relation to a person who fails to comply with an order made under subsection (3), or is or becomes disqualified under [section 280](#DLM321952) to become or remain a liquidator,—
+(4) A court may, in relation to a person who is or becomes disqualified under [section 280(2)](#DLM321952) from becoming or remaining a liquidator,—
 
-- (a) remove the liquidator from office; or
-- (b) order that the person may be appointed and act, or may continue to act, as liquidator, notwithstanding the provisions of [section 280](#DLM321952).
+- (a) remove the person from office; or
+- (b) order that the person may be appointed and act, or may continue to act, as a liquidator, despite [section 280(2)](#DLM321952).
 
-(5) If the court is satisfied that a person is unfit to act as a liquidator by reason of persistent failures to comply or the seriousness of a failure to comply,—
+(5) If the court is satisfied that a person is unfit to act as a liquidator by reason of persistent failures to comply or the seriousness of a failure to comply, the court must make a prohibition order.
 
-- (a) the court must make a prohibition order; and
-- (b) the period of the order is a matter for the discretion of the court but the court may make a prohibition period for an indefinite period.
+(5A) The period of a prohibition order under this section is a matter for the discretion of the court, and the court may make a prohibition order permanent.
 
-(6) A person to whom a prohibition order applies must not—
+(5B) However, the court may make a prohibition order permanent, or for a period longer than 10 years, only in the most serious of cases for which an order may be made.
 
-- (a) act as a liquidator in a current or other liquidation; or
-- (b) act as a receiver in a current or other receivership.
+(6) A person to whom a prohibition order applies—
+
+- (a) must not act (or continue to act) as an insolvency practitioner; and
+- (b) must be treated as if they are not a licensed insolvency practitioner (*see* [section 8](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019).
 
 (7) Evidence that, on 2 or more occasions,—
 
@@ -10999,13 +11643,23 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 - (b) impose a term or condition; or
 - (c) make an ancillary order.
 
-(9) A copy of every order made under subsection (5) must, within 10 working days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a file indexed by reference to the name of the liquidator concerned.
+(9) A copy of every order made under this section must be delivered by the applicant to the Registrar before the end of the working day after the day on which the order was made.
+
+(10) The Registrar must provide a copy of the order to each accredited body (within the meaning of the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513)) before the end of the working day after the day on which the Registrar receives a copy of the order.
 
 <details><summary>Amendment history</summary>
 
 - Section 286(1)(f): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
-- Section 286(5): replaced, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 286(1)(i): inserted, on 1 September 2020, by [section 52(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(3): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(4): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(5): replaced, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(5A): inserted, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(5B): inserted, on 1 September 2020, by [section 52(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(6): replaced, on 1 September 2020, by [section 52(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 286(9): replaced, on 1 September 2020, by [section 52(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 286(10): inserted, on 1 September 2020, by [section 52(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921219) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -11408,6 +12062,125 @@ Corporations Act 2001 s 588FF(1)(a)–(d) (Aust)
 
 - Section 296(3): replaced, on 1 November 2007, by [section 31](../2006/56-companies-amendment-act-2006.md#DLM389255) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 296(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+
+</details>
+
+### Voidable dispositions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2020, by [section 53](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25872) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412351"></a>
+
+#### 296A Dispositions of property after application but before appointment of liquidator
+
+(1) A disposition of a company’s property is voidable if it is made during the specified period.
+
+(2) However, the disposition is not voidable if it is made—
+
+- (a) in the ordinary course of business of the company; or
+- (b) by an administrator, a deed administrator, or a receiver, on the company’s behalf; or
+- (c) under an order of the court.
+
+(3) In this section,—
+
+**disposition** has the same meaning as in [section 345](../2007/91-property-law-act-2007.md#DLM969606) of the Property Law Act 2007
+
+**property** has the same meaning as in [section 345](../2007/91-property-law-act-2007.md#DLM969606) of the Property Law Act 2007
+
+**specified period** means the period beginning on the date on which an application is made to appoint a liquidator under [section 241(2)(c)](#DLM321678) and ending at the time the liquidator is appointed (or the court otherwise disposes of the application).
+
+<details><summary>Amendment history</summary>
+
+- Section 296A: inserted, on 1 September 2020, by [section 53](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25872) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412355"></a>
+
+#### 296B Procedure for setting aside dispositions
+
+(1) A liquidator who wishes to set aside a disposition that is voidable under [section 296A](#LMS412351) must—
+
+- (a) file a notice with the court; and
+- (b) serve the notice as soon as practicable on—
+  - (i) the party to which the disposition was made; and
+  - (ii) any other party from whom the liquidator intends to recover.
+
+(2) The notice must—
+
+- (a) be in writing; and
+- (b) state the liquidator's postal, email, and street addresses; and
+- (c) specify the disposition to be set aside; and
+- (d) describe the property or state the amount that the liquidator wishes to recover; and
+- (e) state that the person named in the notice may object to the disposition being set aside by sending to the liquidator a written notice of objection that is received by the liquidator at an address stated in the liquidator’s notice within 20 working days after the notice has been served on that person; and
+- (f) state that the written notice of objection must contain full particulars of the reasons for objecting and must identify any documents that evidence or substantiate the reasons for objecting; and
+- (g) state that the disposition will be set aside as against the person named in the notice if that person does not object; and
+- (h) state that if the person named in the notice does object, the liquidator may apply to the court for the disposition to be set aside.
+
+(3) The disposition is automatically set aside as against the person on whom the liquidator has served the notice unless that person has sent to the liquidator a written notice of objection that is received by the liquidator at an address stated in the liquidator’s notice within 20 working days after the liquidator's notice has been served on that person.
+
+(4) The notice of objection must contain full particulars of the reasons for objecting and must identify any documents that evidence or substantiate the reasons for objecting.
+
+(5) A disposition that is not automatically set aside may still be set aside by the court on the liquidator's application.
+
+<details><summary>Amendment history</summary>
+
+- Section 296B: inserted, on 1 September 2020, by [section 53](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25872) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412447"></a>
+
+#### 296C Other orders
+
+If a disposition is set aside under [section 296B](#LMS412355), the court may make 1 or more of the following orders:
+
+- (a) an order that a person transfer to the company—
+  - (i) property that the company disposed of:
+  - (ii) any proceeds of property referred to in subparagraph (i):
+  - (iii) property that, in the court’s opinion, fairly represents the application of proceeds referred to in subparagraph (ii):
+- (b) an order that a person pay to the company an amount that, in the court's opinion, fairly represents some or all of the benefits that the person has received because of the disposition:
+- (c) an order releasing, in whole or in part, a charge given by the company:
+- (d) an order requiring security to be given for the discharge of an order made under this section:
+- (e) an order specifying the extent to which a person affected by the setting aside of a disposition by an order made under this section is entitled to claim as a creditor in the liquidation.
+
+<details><summary>Amendment history</summary>
+
+- Section 296C: inserted, on 1 September 2020, by [section 53](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25872) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412449"></a>
+
+#### 296D Additional provisions relating to setting aside dispositions
+
+(1) The setting aside of a disposition or an order made under [section 296C](#LMS412447) does not affect the title or interest of a person in property that the person has acquired—
+
+- (a) from a person other than the company; and
+- (b) for valuable consideration; and
+- (c) without knowing the circumstances in which the property was acquired from the company.
+
+(2) The setting aside of a charge or an order made under [section 296C](#LMS412447) does not affect the title or interest of a person in property that the person has acquired—
+
+- (a) as the result of the exercise of a power of sale by the mortgagee of the charge; and
+- (b) for valuable consideration; and
+- (c) without knowing the circumstances relating to the giving of the charge.
+
+(3) A court must not order the recovery of property of a company (or its equivalent value) by a liquidator, whether under this Act, any other enactment, or in law or in equity, if the person from whom recovery is sought (**A**) proves that when A received the property—
+
+- (a) A acted in good faith; and
+- (b) a reasonable person in A's position would not have suspected, and A did not have reasonable grounds to suspect, that the company was, or would become, insolvent; and
+- (c) A gave value for the property or altered A's position in the reasonably held belief that the transfer of the property to A was valid and would not be set aside.
+
+(4) Nothing in the Land Transfer Act 2017 restricts the operation of this section or [sections 296A to 296C](#LMS412351).
+
+<details><summary>Amendment history</summary>
+
+- Section 296D: inserted, on 1 September 2020, by [section 53](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25872) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -13296,11 +14069,11 @@ A company must not apply to be removed from the New Zealand register under [sect
 (1) There must be—
 
 - (a) a Registrar of Companies; and
-- (b) as many Deputy Registrars of Companies as may be necessary for the purposes of this Act and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100),—
+- (b) as many Deputy Registrars of Companies as may be necessary for the purposes of this Act, the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513), and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100),—
 
 each of whom must be appointed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157).
 
-(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act, the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
+(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act, the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513), the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
 
 (3) The fact that a Deputy Registrar exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
 
@@ -13309,7 +14082,9 @@ each of whom must be appointed under the [Public Service Act 2020](../2020/40-pu
 <details><summary>Amendment history</summary>
 
 - Section 357(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 357(1)(b): amended, on 1 September 2020, by [section 54(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25476) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 357(1)(b): amended, on 2 May 2008, by [section 119(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 357(2): amended, on 1 September 2020, by [section 54(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25476) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 357(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 357(2): amended, on 2 May 2008, by [section 119(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
 
@@ -14182,9 +14957,29 @@ s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
 - (j) *\[Repealed\]*
 - (k) [section 215(2)(a)](#DLM321136) (which relates to public inspection of company records):
 - (l) [section 216(2)(a)](#DLM321137) (which relates to inspection of company records by shareholders):
+- (la) [section 239F(4)](#DLM321199) (which relates to being appointed as an administrator when disqualified):
+- (lb) [section 239G(2)](#DLM321500) (which relates to the duty of administrators to certify certain matters before appointment):
+- (lc) [section 239R(3)](#DLM321512) (which relates to the duty of replacement administrators to table an interests statement):
+- (ld) [section 239TA(5)](#LMS411118) (which relates to the duty of administrators to provide information and assistance to their successor):
+- (le) [section 239AMC(5)](#LMS411213) (which relates to the duty of administrators to give notice to creditors in certain circumstances):
+- (lf) [section 239AP(2)](#DLM321540) (which relates to the duty of administrators to table certain documents):
+- (lg) [section 239ABYA(5)](#LMS411256) (which relates to the duty of administrators to provide information and assistance to liquidators):
+- (lh) [section 239ACD(4)](#DLM321585) (which relates to being appointed as a deed administrator when disqualified):
+- (li) [section 239ACE(2)](#DLM321586) (which relates to the duty of deed administrators to certify certain matters and table certain documents before appointment):
+- (lj) [section 239ACJA(5)](#LMS411351) (which relates to the duty of deed administrators to provide information and assistance to their successor):
+- (lk) [section 239ACZ(4)](#DLM321609) (which relates to the duty of administrators to file accounts):
+- (ll) [section 239ACZA(3)](#LMS411361) (which relates to the duty of administrators to file updates to interests statements):
+- (lm) [section 239ACZB(4)](#LMS411375) (which relates to the duty of administrators and deed administrators to file summary reports):
+- (ln) [section 243A(3)](#LMS411967) (which relates to declarations made by directors about a company’s ability to pay its debts):
+- (lo) [section 245D(5)](#LMS412078) (which relates to the duty of liquidators to give notice to creditors in certain circumstances):
 - (m) [section 250(7)](#DLM321699) (which relates to the termination of the liquidation of a company):
-- (ma) [section 258A(5)](#DLM321916) (which relates to the duty of liquidators to report suspected offences):
-- (n) [section 280(3)](#DLM321952) (which relates to the qualifications of liquidators):
+- (ma) [section 255(3A)](#DLM321907) (which relates to the duty of liquidators to send an interests statement and initial and 6-monthly reports):
+- (mb) [section 256(4)](#DLM321912) (which relates to the duty of liquidators to keep records and documents):
+- (mc) [section 257(3)](#DLM321914) (which relates to the duty of liquidators to submit final reports and summary reports):
+- (n) [section 280(6)](#DLM321952) (which relates to being appointed as a liquidator when disqualified):
+- (na) [section 282(2)](#DLM321956) (which relates to the duty of liquidators to certify certain matters before appointment):
+- (nb) [section 283(9)](#DLM321957) (which relates to the duty of liquidators to notify the Registrar of certain matters):
+- (nc) [section 283A(5)](#LMS412338) (which relates to the duty of liquidators to provide information and assistance to their successor):
 - (o) [section 333(5)(a)](#DLM322865) (which relates to name reservation by overseas companies):
 - (p) [section 334(6)(a)](#DLM322866) (which relates to the registration of overseas companies):
 - (q) [section 339(2)(a)](#DLM322872) (which relates to changes in the constitution of an overseas company):
@@ -14196,6 +14991,7 @@ s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
 
 (3) A person convicted of an offence against any of the following sections of this Act is liable to a fine not exceeding $50,000 or to imprisonment for a term not exceeding 2 years:
 
+- (aa) [section 256A(5)](#LMS412120) (which relates to the duty of liquidators to hold the money of a company on trust):
 - (a) [section 261(6A)](#DLM321921) (which relates to the power of liquidators to obtain documents and information):
 - (b) [section 273(2)](#DLM321941) (which relates to certain prohibited conduct):
 - (c) [section 274(2)](#DLM321942) (which relates to the duty to identify and deliver property).
@@ -14227,8 +15023,30 @@ s 372(3C), (3D), and (3E) are repealed — see s 372(3E).
 - Section 373(2)(i): replaced, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 373(2)(ia): inserted, on 11 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 373(2)(j): repealed, on 1 April 2014, by [section 39](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740287) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 373(2)(ma): replaced, on 1 February 2011, by [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612) of the Insurance (Prudential Supervision) Act 2010 (2010 No 111).
+- Section 373(2)(la): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lb): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lc): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(ld): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(le): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lf): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lg): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lh): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(li): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lj): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lk): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(ll): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lm): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(ln): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(lo): inserted, on 1 September 2020, by [section 55(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(ma): replaced, on 1 September 2020, by [section 55(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(mb): inserted, on 1 September 2020, by [section 55(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(mc): replaced, on 1 September 2020, by [section 55(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(n): replaced, on 1 September 2020, by [section 55(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(na): inserted, on 1 September 2020, by [section 55(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(nb): inserted, on 1 September 2020, by [section 55(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 373(2)(nc): inserted, on 1 September 2020, by [section 55(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 373(2)(sa): inserted, on 1 May 2015, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 373(3)(aa): inserted, on 1 September 2020, by [section 55(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708692) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 373(3)(a): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(b): replaced, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
 - Section 373(3)(c): inserted, on 3 May 2001, by [section 14(2)](../2001/18-companies-act-1993-amendment-act-2001.md#DLM90190) of the Companies Act 1993 Amendment Act 2001 (2001 No 18).
@@ -15141,7 +15959,7 @@ A requirement imposed by any provision of this Act that directors of a company m
 - (caa) prescribing countries, States, or territories outside New Zealand for the purposes of [section 151(2)(ec)](#DLM320690):
 - (cb) prescribing requirements for the preparation of concise annual reports:
 - (cba) prescribing information that must be contained in a report or statement for the purpose of—
-  - (i) section 239ACZB(3), 243A(2), [255(2)(c)(ii)](#DLM321907), 255(2)(d), [257(1)(a)](#DLM321914), or 257(1)(c); or
+  - (i) [section 239ACZB(3)](#LMS411375), [243A(2)](#LMS411967), [255(2)(c)(ii)](#DLM321907), 255(2)(d), [257(1)(a)](#DLM321914), or 257(1)(c); or
   - (ii) [section 24(3)](122-receiverships-act-1993.md#DLM327731) or 24A(2) of the Receiverships Act 1993, in relation to a receivership under that Act:
 - (cc) prescribing countries, States, or territories outside New Zealand for the purposes of [section 343A](#DLM322881):
 - (cd) prescribing classes of information or documents for the purposes of [section 343A](#DLM322881):
@@ -15430,6 +16248,75 @@ The amendments made by [subpart 2](../2019/46-financial-markets-derivatives-marg
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA clause 6: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+
+</details>
+
+<a id="LMS413099"></a>
+
+## Part 4 Provisions relating to Part 1 of Insolvency Practitioners Regulation (Amendments) Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 4: inserted, on 1 September 2020, by [section 57(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25880) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413101"></a>
+
+#### 7 Interpretation
+
+In this Part,—
+
+**amendment Act** means [Part 1](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921214) of the Insolvency Practitioners Regulation (Amendments) Act 2019
+
+**commencement date**, in relation to a provision of this Act, means the date on which the provision is amended, replaced, repealed, or inserted by the amendment Act
+
+**company**, in relation to a liquidation under [Part 16](#DLM321666), has the meaning given to it in [section 240(1A)](#DLM321668)
+
+**new**, in relation to a provision of this Act, means the provision as amended, replaced, or inserted by the amendment Act
+
+**old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 1 September 2020, by [section 57(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25880) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413108"></a>
+
+#### 8 Application of new provisions to insolvency engagements already under way
+
+(1) The new provisions do not apply (and the old provisions continue to apply) in relation to—
+
+- (a) the administration of a company under [Part 15A](#DLM321191) for which an administrator was appointed before the commencement date; or
+- (b) a company under a deed of company arrangement under [Part 15A](#DLM321191) for which the deed of company arrangement was executed before the commencement date; or
+- (c) the liquidation of a company under Part 16 for which a liquidator was appointed before the commencement date.
+
+(2) Subclause (1)(c) applies subject to [clause 5(2) to (4)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205711) of Schedule 1 of the Insolvency Practitioners Regulation Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 1 September 2020, by [section 57(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25880) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413125"></a>
+
+#### 9 Existing court orders relating to appointments continue to have effect
+
+(1) This clause applies to each court order that—
+
+- (a) is made under old section 239F(2), 239ACD(2), or 280(1) and permits a person to be appointed as an administrator, a deed administrator, or a liquidator despite being a person described in old section 280(1)(d) to (m); and
+- (b) is in force on the commencement date of the old provision under which the order is made.
+
+(2) Until the court order ceases to be in force, the order must be treated as if it were made under the new provision that replaces the old provision under which the court order is made.
+
+(3) However, a person is not eligible to be appointed as an administrator, a deed administrator, or a liquidator (as the case may be) if the person is ineligible under any new provision of this Act for a reason that is not covered by the court order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 1 September 2020, by [section 57(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25880) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
