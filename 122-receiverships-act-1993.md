@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Receiverships Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2019-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/122-receiverships-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/122-receiverships-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/122-receiverships-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/122/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2019
+**Version as at:** 1 September 2020
 
 **Assent:** 28 September 1993
 
@@ -67,7 +67,11 @@ but does not include a receiver
 
 **grantor** means the person in respect of whose property a receiver is, or may be, appointed
 
+**insolvency practitioner** has the same meaning as in [section 5(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205571) of the Insolvency Practitioners Regulation Act 2019
+
 **inventory** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
+
+**licensed insolvency practitioner** has the same meaning as in [section 5(1)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205571) of the Insolvency Practitioners Regulation Act 2019
 
 **liquidator** means a liquidator appointed under [Part 16](105-companies-act-1993.md#DLM321666) of the Companies Act 1993; and **liquidation** has a corresponding meaning
 
@@ -86,6 +90,8 @@ but does not include a receiver
 **preferential claims** means the claims referred to in [Schedule 7](105-companies-act-1993.md#DLM323545) of the Companies Act 1993 (except [clause 1(1)](105-companies-act-1993.md#DLM323546) of that schedule)
 
 **proceeds** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
+
+**prohibition order** means an order made under [section 37(6)](105-companies-act-1993.md#DLM320147) or under [section 239ADV(1)](105-companies-act-1993.md#DLM321634) or [286(5)](105-companies-act-1993.md#DLM321964) of the Companies Act 1993 that prohibits a person from acting as an insolvency practitioner
 
 **property** includes—
 
@@ -119,30 +125,39 @@ whether or not the person appointed is empowered to sell any of the property in 
 - (d) a friendly society or a credit union registered or incorporated under the [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731), means the Registrar of Friendly Societies and Credit Unions:
 - (e) any other body corporate registered under any enactment, means any person discharging the powers, functions, and duties of a registrar under that enactment
 
+**related company** has the same meaning as in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993
+
 **security agreement** has the same meaning as in [section 16(1)](../1999/126-personal-property-securities-act-1999.md#DLM45928) of the Personal Property Securities Act 1999
 
 **security interest** has the same meaning as in[section 17](../1999/126-personal-property-securities-act-1999.md#DLM46187) of the Personal Property Securities Act 1999.
 
 (2) In this Act, unless the context otherwise requires, a reference to a person by whom, or in whose interests, a receiver was appointed, as the case may be, includes a reference to a person to whom the rights and interests under any deed or agreement by or under which the receiver was appointed have been transferred or assigned.
 
+(3) A requirement in this Act for a person to provide a notice or other document may be satisfied by the person providing the notice or other document by electronic means in accordance with [Part 4](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844429) of the Contract and Commercial Law Act 2017.
+
 <details><summary>Amendment history</summary>
 
 - Section 2(1) **account receivable**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **company**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **director** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 2(1) **insolvency practitioner**: inserted, on 1 September 2020, by [section 60(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **inventory**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) **licensed insolvency practitioner**: inserted, on 1 September 2020, by [section 60(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **liquidator**: amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **local authority**: inserted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2(1) **new value**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **Official Assignee**: amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 2(1) **preferential claims**: amended, on 1 November 2007, by [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 2(1) **proceeds**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(1) **prohibition order**: inserted, on 1 September 2020, by [section 60(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **purchase money security interest**: inserted, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **receiver** paragraph (c): substituted, on 1 January 2008, by [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644) of the Property Law Act 2007 (2007 No 91).
 - Section 2(1) **Registrar** paragraph (a): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2(1) **Registrar** paragraph (d): amended, on 1 April 2019, by [section 61(2)](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789) of the Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17).
+- Section 2(1) **related company**: inserted, on 1 September 2020, by [section 60(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 2(1) **security agreement**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
 - Section 2(1) **security interest**: added, on 1 May 2002, by [section 3](../2001/24-receiverships-amendment-act-2001.md#DLM91082) of the Receiverships Amendment Act 2001 (2001 No 24).
+- Section 2(3): inserted, on 1 September 2020, by [section 60(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708698) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -177,6 +192,18 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 </details>
 
+<a id="LMS412523"></a>
+
+#### 3B Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 3B: inserted, on 1 September 2020, by [section 61](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS12095) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
 <a id="DLM327705"></a>
 
 #### 4 Application
@@ -203,41 +230,44 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 
 <a id="DLM327707"></a>
 
-#### 5 Qualifications of receivers
+#### 5 Who may be appointed as receiver
 
-(1) Unless the court orders otherwise, none of the following persons may be appointed or act as a receiver:
+(1) A person may be appointed as a receiver if the person—
 
-- (a) a person who is under 18 years of age:
-- (b) a mortgagee of the property in receivership:
-- (c) a person who is, or who has within the period of 2 years immediately preceding the commencement of the receivership been,—
-  - (i) a director of the grantor; or
+- (a) is a licensed insolvency practitioner who is permitted to act as a receiver in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513); and
+- (b) is not disqualified under subsection (2).
+
+(2) Unless the court orders otherwise, the following persons are disqualified from being appointed or acting as a receiver:
+
+- (a) a mortgagee of the property in receivership:
+- (b) a person who is, or who has, within the 2 years immediately before the commencement of the receivership, been—
+  - (i) a director or an auditor of the grantor or of a related company of the grantor; or
   - (ii) a director of the mortgagee of the property in receivership:
-- (d) a person who has, or who has had within the period of 2 years preceding the commencement of the receivership, an interest, whether direct or indirect, in—
-  - (i) a share issued by the grantor; or
-  - (ii) 5% or more of any class of shares issued by the mortgagee of the property in receivership:
-- (e) an undischarged bankrupt:
-- (f) a person who is, or is deemed to be, subject to a compulsory treatment order made under [Part 2](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263029) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
-- (g) a person in respect of whom an order has been made under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) or [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
-- (h) a person in respect of whom an order has been made under [section 286(5)](105-companies-act-1993.md#DLM321964) of the Companies Act 1993:
-- (i) a person in respect of whom an order has been made under [section 37(6)](#DLM327767):
-- (ia) *\[Repealed\]*
-- (j) *\[Repealed\]*
-- (k) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Companies Act 1993](105-companies-act-1993.md#DLM319569), or the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
-- (l) a person who is prohibited under [section 299(1)(b)](../2006/55-insolvency-act-2006.md#DLM387531) of the Insolvency Act 2006 from acting as a director or taking part directly or indirectly in the management of any company or class of company:
-- (m) a person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver.
+- (c) a person who has, or who has had, within the 2 years immediately before the commencement of the receivership,—
+  - (i) a direct interest in a share issued by the grantor; or
+  - (ii) an indirect interest in 5% or more of any class of shares issued by the grantor:
+- (d) if the grantor is a company, a person who has—
+  - (i) a direct interest in a share issued by a related company of the grantor; or
+  - (ii) an indirect interest in 5% or more of any class of shares issued by a related company of the grantor:
+- (e) a person who is a relative (as defined in [section 2(1)](105-companies-act-1993.md#DLM319576) of the Companies Act 1993) of a person specified in any of paragraphs (b) to (d):
+- (f) a person who is disqualified from acting as a receiver by the instrument that confers the power to appoint a receiver:
+- (g) a person to whom a prohibition order applies:
+- (h) if the property in receivership includes a company, a person who is, or who has been, in the 2 years immediately before the commencement of the receivership, an administrator, a deed administrator, or a liquidator of the company.
 
-(2) A body corporate must not be appointed or act as a receiver.
+(3) A person commits an offence if—
 
-(3) A person who contravenes subsection (1) or subsection (2) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+- (a) the person knows or ought reasonably to know that they are disqualified under subsection (2); and
+- (b) the person,—
+  - (i) with their consent, is appointed as a receiver; or
+  - (ii) acts as a receiver.
+
+(4) A person who commits an offence under subsection (3) is liable on conviction to a fine not exceeding $75,000.
+
+(5) *See also* [section 8(2)](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019.
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1)(ia): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 5(1)(j): repealed, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(k): substituted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
-- Section 5(1)(k): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5(1)(l): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
-- Section 5(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 5: replaced, on 1 September 2020, by [section 62](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708703) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -250,6 +280,29 @@ The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS
 (2) The appointment of a receiver in the exercise of a power referred to in subsection (1) must be in writing.
 
 (3) A receiver appointed by, or under a power conferred by, a deed or agreement is the agent of the grantor unless it is expressly provided otherwise in the deed or agreement or the instrument by or under which the receiver was appointed.
+
+<a id="LMS412527"></a>
+
+#### 6A What receiver must do before appointment
+
+(1) A person must not be appointed as a receiver unless the person has—
+
+- (a) consented in writing to the appointment and has not withdrawn the consent at the time of the appointment; and
+- (b) certified in writing that the person is a licensed insolvency practitioner who is not disqualified from appointment under [section 5(2)](#DLM327707); and
+- (c) provided to the mortgagee the written consent and certificate required under paragraphs (a) and (b).
+
+(2) A person commits an offence if—
+
+- (a) the person, with their consent, is appointed as a receiver despite failing to certify the matters set out in subsection (1)(b); or
+- (b) the person fails to comply with subsection (1)(c).
+
+(3) A person who commits an offence under this section is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 September 2020, by [section 63](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708705) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM327713"></a>
 
@@ -269,23 +322,31 @@ unless the deed or agreement expressly provides otherwise.
 
 #### 8 Notice of appointment
 
-(1) A receiver must, forthwith after being appointed,—
+(1) A receiver must, before the end of the next working day after the receiver’s appointment,—
 
-- (a) give written notice of his or her appointment to the grantor; and
-- (b) give public notice of his or her appointment, including—
-  - (i) the receiver's full name:
+- (a) give to the grantor written notice of the appointment; and
+- (b) give to the Registrar written notice of the appointment, including—
+  - (i) the receiver’s full name:
   - (ii) the date of the appointment:
-  - (iii) the receiver's office address:
-  - (iv) a brief description of the property in receivership.
+  - (iii) the receiver’s business address:
+  - (iv) a brief description of the property in receivership:
+  - (v) the name of the person who appointed the receiver or, if the receiver was appointed by the court, the name of the person who applied for the receiver to be appointed:
+  - (vi) a description of the deed, agreement, or instrument by or under which the receiver was appointed:
+  - (vii) a copy of the notice referred to in paragraph (a).
+
+(1A) Within 5 working days after the receiver’s appointment, the receiver must give notice of the appointment, including the matters described in subsection (1)(b)(i) to (vi), in accordance with [section 3(1)(a)](#DLM327704).
 
 (2) Where the appointment of the receiver is in addition to a receiver who already holds office or is in place of a person who has vacated office as receiver, as the case may be, every notice under this section must state that fact.
 
-(3) If the grantor is a body corporate, the receiver must, within 7 days after being appointed, send a copy of the public notice to the Registrar.
+(3) A notice given under this section must include a statement that receivers are required to be licensed insolvency practitioners, and that more information about the regulation of insolvency practitioners is available from the Registrar.
 
 (4) Every receiver who contravenes this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 8(1): replaced, on 1 September 2020, by [section 64(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11256) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 8(1A): inserted, on 1 September 2020, by [section 64(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11256) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 8(3): replaced, on 1 September 2020, by [section 64(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS11256) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 8(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -331,28 +392,59 @@ commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
 #### 11 Vacancy in office of receiver
 
-(1) The office of receiver becomes vacant if the person holding office resigns, dies, or becomes disqualified under [section 5](#DLM327707).
+(1) The office of receiver becomes vacant if the person holding office—
+
+- (a) resigns in accordance with subsection (2); or
+- (b) dies; or
+- (c) becomes disqualified under [section 5(2)](#DLM327707); or
+- (d) ceases to be a licensed insolvency practitioner who is permitted to act as a receiver for the property in receivership in accordance with the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513).
 
 (2) A receiver may resign office by giving not less than 7 days' written notice of his or her intention to resign to the person by whom the receiver was appointed.
 
-(3) Where a vacancy in the office of receiver occurs as a result of the disqualification of the person holding office as receiver, that person must forthwith give written notice of the vacancy to the person by whom the receiver was appointed.
+(3) If a vacancy occurs in the office of receiver, the person vacating office must,—
 
-(4) Where a vacancy in the office of receiver occurs as the result of the resignation or disqualification of the person holding office as receiver, that person must—
+- (a) as soon as practicable,—
+  - (i) give public notice of the vacancy; and
+  - (ii) give written notice of the vacancy to the person who appointed the receiver (unless the vacancy arose under subsection (1)(a)); and
+- (b) if the receiver held office in relation to the property of a company, give written notice of the vacancy, before the end of the next working day after the vacancy arose, to the Registrar (unless the vacancy arose under subsection (1)(d)).
 
-- (a) forthwith give public notice of the vacancy; and
-- (b) if the receiver held office in relation to the property of a company, within 7 days of the vacancy occurring, give written notice of the vacancy to the Registrar for registration in the register of charges.
+(4) *\[Repealed\]*
 
 (5) A receiver appointed by the court may resign office by giving not less than 7 days' notice of his or her intention to resign to the Registrar of the court that made the appointment.
 
-(6) A person vacating the office of receiver must, where practicable, provide such information and give such assistance in the conduct of the receivership to his or her successor as that person reasonably requires.
+(6) *\[Repealed\]*
 
 (7) On the application of a person appointed to fill a vacancy in the office of receiver, the court may make any order that it considers necessary or desirable to facilitate the performance of the receiver's duties.
 
-(8) Every person who fails to comply with subsection (3) or subsection (4) commits an offence and is liable on conviction to a fine not exceeding $5,000.
+(8) Every person who fails to comply with subsection (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 11(1): replaced, on 1 September 2020, by [section 65(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 11(3): replaced, on 1 September 2020, by [section 65(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 11(4): repealed, on 1 September 2020, by [section 65(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 11(6): repealed, on 1 September 2020, by [section 65(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 11(8): amended, on 1 September 2020, by [section 65(4)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 11(8): amended, on 1 September 2020, by [section 65(5)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708708) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 11(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="LMS412586"></a>
+
+#### 11A Provision of information and assistance to replacement receiver
+
+(1) This section applies if a replacement receiver is appointed.
+
+(2) The previous receiver must, where practicable, provide to the replacement receiver the information that the previous receiver has in their possession or under their control and that the replacement receiver reasonably requires to carry out the functions and duties of receiver, including any accounting records and other documents relating to the property in receivership.
+
+(3) The previous receiver must, where practicable, provide to the replacement receiver any assistance that the replacement receiver reasonably requires to carry out the functions and duties of receiver.
+
+(4) A person who fails to comply with subsection (2) or (3) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 September 2020, by [section 66](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708709) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -489,7 +581,15 @@ Notwithstanding any enactment or rule of law or anything contained in the deed o
 
 #### 21 Duty in relation to money
 
-A receiver must keep money relating to the property in receivership separate from other money received in the course of, but not relating to, the receivership and from other money held by or under the control of the receiver.
+(1) A receiver must keep money relating to the property in receivership separate from other money received in the course of, but not relating to, the receivership and from other money held by or under the control of the receiver.
+
+(2) A person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $75,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2): inserted, on 1 September 2020, by [section 67](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708711) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM327729"></a>
 
@@ -498,6 +598,14 @@ A receiver must keep money relating to the property in receivership separate fro
 (1) A receiver must at all times keep accounting records that correctly record and explain the receipts, expenditure, and other transactions relating to the property in receivership.
 
 (2) The accounting records must be retained for not less than 6 years after the receivership ends.
+
+(3) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 22(3): inserted, on 1 September 2020, by [section 68](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708712) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM327730"></a>
 
@@ -534,27 +642,35 @@ A receiver must keep money relating to the property in receivership separate fro
 
 #### 24 Further reports by receiver
 
-(1) Not later than 2 months after—
+(1) The receiver must, not later than 2 months after the end of each period of 6 months after the receiver’s appointment, prepare a further report on the receivership.
 
-- (a) the end of each period of 6 months after his or her appointment as receiver; and
-- (b) the date on which the receivership ends,—
+(2) A person who was a receiver at the end of the receivership must, not later than 2 months after the end of the receivership, prepare a further report on the receivership.
 
-a receiver or a person who was a receiver at the end of the receivership, as the case may be, must prepare a further report summarising the state of affairs with respect to the property in receivership as at those dates, and the conduct of the receivership, including all amounts received and paid, during the period to which the report relates.
+(3) Each report prepared under this section must contain the information prescribed for the purpose of this section by regulations made under [section 395(1)(cba)](105-companies-act-1993.md#DLM323281) of the Companies Act 1993.
 
-(2) The report must include details of—
+(4) A receiver preparing a report under subsection (1) may exclude from the report details of any proposals for disposal of property in receivership if the receiver considers that their inclusion would materially prejudice the exercise of the receiver’s functions.
 
-- (a) property disposed of since the date of any previous report and any proposals for the disposal of property in receivership; and
-- (b) amounts owing, as at the date of the report, to any person in whose interests the receiver was appointed; and
-- (c) amounts owing, as at the date of the report, to creditors of the grantor having preferential claims; and
-- (d) amounts likely to be available as at the date of the report for payment to creditors other than those referred to in paragraph (b) or paragraph (c).
-
-(3) A receiver may omit from the report required to be prepared in accordance with subsection (1)(a) details of any proposals for disposal of property in receivership if he or she considers that their inclusion would materially prejudice the exercise of his or her functions.
-
-(4) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(5) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
-- Section 24(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 24: replaced, on 1 September 2020, by [section 69](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708714) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS412593"></a>
+
+#### 24A Summary report by receiver
+
+(1) The person who was a receiver at the end of a receivership must, as soon as practicable after completing the person’s duties in relation to the receivership, provide to the Registrar, in the manner specified by the Registrar, a summary report on the receivership.
+
+(2) The summary report must contain the information prescribed for the purpose of this section by regulations made under [section 395(1)(cba)](105-companies-act-1993.md#DLM323281) of the Companies Act 1993.
+
+(3) A person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 1 September 2020, by [section 69](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708714) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -586,12 +702,13 @@ A period of time within which a person must prepare a report referred to in [sec
 
 and on payment of the reasonable costs of making and sending the copy, the person who prepared the report must send a copy of the report to the person requesting it.
 
-(4) Within 7 days after preparing a report under [section 23](#DLM327730) or [section 24](#DLM327731) in relation to a grantor that is a body corporate, the person who prepared the report must send or deliver a copy of the report to the Registrar.
+(4) Within 7 days after preparing a report under [section 23](#DLM327730) or [section 24](#DLM327731) in relation to a grantor, the person who prepared the report must send or deliver a copy of the report to the Registrar.
 
 (5) Every person who fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 26(4): amended, on 1 September 2020, by [section 70](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25882) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 26(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -606,53 +723,25 @@ A person to whom a report must be sent in accordance with [section 26](#DLM32773
 
 #### 28 Duty to notify suspected offences against other Acts
 
-(1) A receiver of a grantor that is a company and who considers that the grantor or any director of the grantor has committed an offence that is material to the receivership against—
-
-- (a) *\[Repealed\]*
-- (aa) the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381); or
-- (b) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503); or
-- (c) the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
-- (d) *\[Repealed\]*
-- (e) the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508)—
-
-must report that fact to the Registrar.
-
-(1A) A report made under subsection (1), and any communications between the receiver and Registrar relating to that report, are protected by absolute privilege.
-
-(1B) If a report is made under subsection (1) in respect of a financial markets participant (within the meaning of [section 4](../2011/5-financial-markets-authority-act-2011.md#DLM3231030) of the Financial Markets Authority Act 2011), the Registrar may supply a copy of the report to the Financial Markets Authority (the **FMA**).
-
-(1C) Any communications between—
-
-- (a) the Registrar and the FMA that relate to that report are protected by absolute privilege:
-- (b) the receiver and the FMA that relate to that report are protected by absolute privilege.
-
-(2) A receiver who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
-
 <details><summary>Amendment history</summary>
 
-- Section 28: substituted, on 1 July 1994, by section 4 of the Receiverships Amendment Act 1994 (1994 No 14).
-- Section 28(1): amended, on 1 May 2002, by [section 4(1)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 28(1)(a): repealed, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
-- Section 28(1)(aa): inserted, on 1 May 2002, by [section 4(2)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 28(1)(b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 28(1)(d): repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 28(1A): inserted, on 1 May 2002, by [section 4(3)](../2001/24-receiverships-amendment-act-2001.md#DLM91097) of the Receiverships Amendment Act 2001 (2001 No 24).
-- Section 28(1B): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 28(1C): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 28(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 28: repealed, on 1 September 2020, by [section 71](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25883) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM327740"></a>
 
 #### 29 Notice of end of receivership
 
-(1) Not later than 7 days after the receivership of a grantor that is a body corporate ceases, the person who held office as receiver at the end of the receivership must send or deliver to the Registrar notice in writing of the fact that the receivership has ceased.
+(1) Not later than 7 days after a receivership ceases, the person who held office as receiver at the end of the receivership must send or deliver to the Registrar notice in writing of the fact that the receivership has ceased.
 
 (2) Every person who fails to comply with subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 29(1): amended, on 1 September 2020, by [section 72](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS25884) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 - Section 29(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -972,11 +1061,25 @@ whichever is the earlier.
 
 #### 36 Meaning of failure to comply
 
-In [section 37](#DLM327767), **failure to comply** in relation to a receiver means a failure by a receiver to comply with a relevant duty arising—
+(1) In [section 37](#DLM327767), **failure to comply** means a person’s failure to comply with any of the following, to the extent that they apply to the person in the person's capacity as a receiver:
 
-- (a) under the deed or agreement or the order of the court by or under which the receiver was appointed; or
-- (b) under this or any other Act or rule of law or rules of court; or
-- (c) under any order or direction of the court other than an order to comply made under that section; and **comply**, **compliance**, and **failed to comply** have corresponding meanings.
+- (a) the deed, agreement, or order of the court by or under which the receiver was appointed:
+- (b) an enactment:
+- (c) a rule of law:
+- (d) a court order.
+
+(2) In proceedings under [section 37](#DLM327767),—
+
+- (a) a finding of any fact made in proceedings before the District Court or High Court for an offence under this Act or any other enactment that there was a failure to comply is prima facie evidence of that fact:
+- (b) a finding described in paragraph (a) may be proved by production of a document under the seal of the court in which the finding was made.
+
+1986 No 121 [s 46](../1986/121-fair-trading-act-1986.md#DLM97317)
+
+<details><summary>Amendment history</summary>
+
+- Section 36: replaced, on 1 September 2020, by [section 73](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708716) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM327767"></a>
 
@@ -1002,25 +1105,26 @@ In [section 37](#DLM327767), **failure to comply** in relation to a receiver mea
 
 (4) If the court is satisfied that there is, or has been, a failure to comply, the court may—
 
-- (a) relieve the receiver of the duty to comply, wholly or in part; or
-- (b) without prejudice to any other remedy that may be available in relation to a breach of duty by the receiver, order the receiver to comply to the extent specified in the order.
+- (a) relieve the receiver of the duty to comply wholly or in part; or
+- (b) order the receiver to comply to the extent specified in the order; or
+- (c) remove the receiver from office; or
+- (d) make a prohibition order.
 
-(5) The court may, in respect of a person who fails to comply with an order made under subsection (4)(b), or is or becomes disqualified under [section 5](#DLM327707) to become or remain a receiver,—
+(5) The court may, in respect of a person who is or becomes disqualified under [section 5(2)](#DLM327707) from becoming or remaining a receiver,—
 
-- (a) remove the receiver from office; or
-- (b) order that the person may be appointed and act or may continue to act as a receiver, notwithstanding the provisions of [section 5](#DLM327707).
+- (a) remove the person from office; or
+- (b) order that the person may be appointed and act or may continue to act as a receiver, despite [section 5(2)](#DLM327707).
 
-(6) If it is shown to the satisfaction of the court that a person is unfit to act as a receiver by reason of—
+(6) If the court is satisfied that a person is unfit to act as a receiver because of persistent failures to comply or the seriousness of a failure to comply, the court must make a prohibition order.
 
-- (a) persistent failures to comply; or
-- (b) the seriousness of a failure to comply,—
+(6A) The period of a prohibition order under this section is a matter for the discretion of the court, and the court may make a prohibition order permanent.
 
-the court must make, in relation to that person, a prohibition order for a period not exceeding 5 years.
+(6B) However, the court may make a prohibition order permanent, or for a period longer than 10 years, only in the most serious of cases for which an order may be made.
 
-(7) A person to whom a prohibition order applies must not—
+(7) A person to whom a prohibition order applies—
 
-- (a) act as a receiver in any current or other receivership; or
-- (b) act as a liquidator in any current or other liquidation.
+- (a) must not act (or continue to act) as an insolvency practitioner; and
+- (b) must be treated as if they are not a licensed insolvency practitioner (*see* [section 8](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205576) of the Insolvency Practitioners Regulation Act 2019).
 
 (8) In making an order under this section the court may, if it thinks fit,—
 
@@ -1028,11 +1132,21 @@ the court must make, in relation to that person, a prohibition order for a perio
 - (b) impose a term or condition:
 - (c) make an ancillary order.
 
-(9) A copy of every order made under subsection (6) must, within 14 days of the order being made, be delivered by the applicant to the Official Assignee for New Zealand who must keep it on a public file indexed by reference to the name of the receiver concerned.
+(9) A copy of every order made under this section must be delivered by the applicant to the Registrar before the end of the working day after the day on which the order was made.
+
+(10) The Registrar must provide a copy of the order to each accredited body (within the meaning of the [Insolvency Practitioners Regulation Act 2019](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205513)) before the end of the working day after the day on which the Registrar receives a copy of the order.
 
 <details><summary>Amendment history</summary>
 
 - Section 37(1)(i): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 37(4): replaced, on 1 September 2020, by [section 74(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(5): replaced, on 1 September 2020, by [section 74(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6): replaced, on 1 September 2020, by [section 74(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6A): inserted, on 1 September 2020, by [section 74(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(6B): inserted, on 1 September 2020, by [section 74(1)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(7): replaced, on 1 September 2020, by [section 74(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(9): replaced, on 1 September 2020, by [section 74(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+- Section 37(10): inserted, on 1 September 2020, by [section 74(3)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921249) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
 
@@ -1298,6 +1412,67 @@ The amendments made by [subpart 6](../2019/46-financial-markets-derivatives-marg
 
 </details>
 
+<a id="LMS413120"></a>
+
+## Part 2 Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 1 September 2020, by [section 76(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS12098) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413117"></a>
+
+#### 2 Interpretation
+
+In this Part,—
+
+**amendment Act** means [Part 2](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921245) of the Insolvency Practitioners Regulation (Amendments) Act 2019
+
+**commencement date**, in relation to a provision of this Act, means the date on which the provision is amended, replaced, repealed, or inserted by the amendment Act
+
+**new**, in relation to a provision of this Act, means the provision as amended, replaced, or inserted by the amendment Act
+
+**old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 September 2020, by [section 76(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS12098) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413118"></a>
+
+#### 3 Application of new provisions to insolvency engagements already under way
+
+The new provisions do not apply (and the old provisions continue to apply) in relation to a receivership under this Act for which a receiver was appointed before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 September 2020, by [section 76(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS12098) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+<a id="LMS413119"></a>
+
+#### 4 Existing court orders relating to appointments continue to have effect
+
+(1) This clause applies to each court order that—
+
+- (a) is made under old section 5(1) or old clause 6 of Schedule 1 and permits a person to be appointed as a receiver despite being a person described in old section 5(1)(e) to (l) or old clause 6(b) of Schedule 1; and
+- (b) is in force on the commencement date of the old provision under which the order is made.
+
+(2) Until the court order ceases to be in force, the order must be treated as if it were made under the new provision that replaces the old provision under which the court order is made.
+
+(3) However, the person is not eligible to be appointed as a receiver if the person is ineligible under any new provision for a reason that is not covered by the court order.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 1 September 2020, by [section 76(a)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#LMS12098) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
 <a id="DLM327790"></a>
 
 ## Schedule 1 Modifications and exceptions that apply in relation to receivers of assets of local authorities
@@ -1362,14 +1537,17 @@ Every reference to the Registrar must be read as if it were a reference to the R
 
 <a id="DLM327797"></a>
 
-#### 6 Persons disqualified for appointment
+#### 6 Persons disqualified from appointment
 
-Unless the court orders otherwise, none of the following persons may be appointed or act as a receiver:
+(1) In addition to the persons specified in [section 5(2)](#DLM327707), a person disqualified by [section 3](../1968/147-local-authorities-members-interests-act-1968.md#DLM390021) of the Local Authorities (Members' Interests) Act 1968 or [clause 1](../2002/84-local-government-act-2002.md#DLM175646) of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority is disqualified from being appointed as, or acting as, a receiver unless the court orders otherwise.
 
-- (a) any person specified in [section 5(1)](#DLM327707):
-- (b) any person disqualified by [section 3](../1968/147-local-authorities-members-interests-act-1968.md#DLM390021) of the Local Authorities (Members' Interests) Act 1968 or [clause 1](../2002/84-local-government-act-2002.md#DLM175646) of Schedule 7 of the Local Government Act 2002 from holding office as a member of the local authority.
+(2) The reference in [section 5(3)](#DLM327707) to being disqualified under section 5(2) must be read as if it included a reference to being disqualified under subclause (1).
 
-1974 No 123 [s 122ZM(2)(e)](../1974/66-local-government-act-1974.md#DLM418725)
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: replaced, on 1 September 2020, by [section 77(2)](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM3708719) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM327798"></a>
 
@@ -1491,15 +1669,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [sections 28–30](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS230189)
 
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [Part 2](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921245)
+
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 61](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36789)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
-
-Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
-
-Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Local Government Act 2002 Amendment Act 2012 (2012 No 93): [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305)
 
@@ -1512,8 +1688,6 @@ Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act
 Companies Amendment Act 2006 (2006 No 56): [section 41](../2006/56-companies-amendment-act-2006.md#DLM389298)
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
-
-Securities Amendment Act 2006 (2006 No 46): [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md)
 
 [Receiverships Amendment Act 2005](../2005/112-receiverships-amendment-act-2005.md#DLM362277) (2005 No 112)
 
