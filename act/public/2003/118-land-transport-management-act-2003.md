@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 12 November 2003
 
@@ -188,6 +188,8 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - (b) includes—
   - (i) coastal shipping (including transport by means of harbour ferries, or ferries or barges on rivers or lakes) and associated infrastructure:
   - (ii) the infrastructure, goods, and services (including education and enforcement), the primary purpose of which is to improve public safety in relation to the kinds of transport described in paragraph (a)(i)
+
+**land transport Act** has the meaning given in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
 **land transport disbursement account** means an account kept under [section 24](#DLM227196)
 
@@ -436,6 +438,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **Kāinga Ora–Homes and Communities**: inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 - Section 5(1) **KiwiRail**: inserted, on 1 July 2020, by [section 4(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 5(1) **land transport**: substituted, on 1 December 2004, by [section 3(2)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321299) of the Land Transport Management Amendment Act 2004 (2004 No 97).
+- Section 5(1) **land transport Act**: inserted, on 1 September 2020, by [section 4(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286664) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 5(1) **land transport programme**: repealed, on 1 August 2008, by [section 6(2)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **large passenger service vehicle**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **listed company**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
@@ -659,6 +662,17 @@ This Act binds the Crown.
 - (c) maritime safety services that benefit the users of pleasure craft; and
 - (d) administration by the Secretary in relation to the activities and services described in paragraphs (a) to (c).
 
+(1A) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure in a financial year up to an amount agreed between the Minister of Transport and the Minister of Finance to fund the Agency’s regulatory functions and the Ministry’s associated monitoring functions.
+
+(1B) The Agency may, of its own volition, recommend that the Ministers agree to an amount under subsection (1A).
+
+(1C) Before making a recommendation, the Agency must—
+
+- (a) publish a notice of the Agency’s proposed recommendation on its Internet site; and
+- (b) give interested parties a reasonable time, specified in the notice, to make submissions on the proposed recommendation.
+
+(1D) The Agency must include the results of the consultation under subsection (1C) in its recommendation to the Ministers.
+
 (2) The Crown may utilise land transport revenue to fund—
 
 - (a) Police activities or combinations of Police activities up to the amount approved by the responsible Minister under [section 18L](#DLM1471097):
@@ -675,7 +689,7 @@ This Act binds the Crown.
   - (i) are carried out by the Ministry; and
   - (ii) relate to matters that could have a significant impact on the national land transport fund.
 
-(3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1) and (2) for—
+(3) The Crown may, without further appropriation than this subsection, incur expenses or capital expenditure up to an amount equal to the land transport revenue for that financial year less the amounts for the year that are referred to in subsections (1), (1A), and (2) for—
 
 - (a) activities and combinations of activities approved under [section 20](#DLM227180); and
 - (b) expenses resulting from, and repayment of, any borrowing in accordance with [section 10(1)(b)](#DLM227138).
@@ -693,16 +707,22 @@ where—
 
 *a* is land transport revenue from any previous financial years; and
 
-*b* is the expenses and capital expenditure incurred under subsections (1), (2), (3), and (4) for those previous financial years; and
+*b* is the expenses and capital expenditure incurred under subsections (1), (1A), (2), (3), and (4) for those previous financial years; and
 
 *c* is the calculated amount.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: substituted, on 1 August 2008, by [section 12](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313390) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 9(1A): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(1B): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(1C): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(1D): inserted, on 1 September 2020, by [section 5(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 9(2): replaced, on 13 June 2013, by [section 8](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662961) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 9(2)(aa): inserted, on 1 July 2020, by [section 7(1)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 9(2)(c): inserted, on 1 July 2020, by [section 7(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286613) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
+- Section 9(3): amended, on 1 September 2020, by [section 5(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 9(5) formula, item b: amended, on 1 September 2020, by [section 5(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286665) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -727,7 +747,7 @@ where—
 
 (2) The inflows of the national land transport fund are—
 
-- (a) land transport revenue, less any expenses or capital expenditure incurred under [section 9(1)](#DLM227132):
+- (a) land transport revenue, less any expenses or capital expenditure incurred under [section 9(1) or (1A)](#DLM227132):
 - (b) any revenue received by the Agency for the management of Crown land, including leases and licences:
 - (ba) any toll revenue collected in respect of a road tolling scheme if—
   - (i) the Minister has approved that toll revenue inflow in writing; and
@@ -757,6 +777,7 @@ where—
 
 - Section 10: substituted, on 1 August 2008, by [section 14](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313394) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 10(1)(b): amended, on 13 June 2013, by [section 9(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 10(2)(a): amended, on 1 September 2020, by [section 6](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286666) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 10(2)(ba): inserted, on 13 June 2013, by [section 9(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(3)(aa): inserted, on 1 July 2020, by [section 8](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286614) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
@@ -4964,25 +4985,14 @@ As soon as practicable after issuing an amended GPS on land transport, the Minis
 
 (1) This subpart establishes the New Zealand Transport Agency and sets out the objective and functions of the Agency, its operating principles, and related provisions.
 
-(2) This Act contains a range of accountability provisions relevant to the Agency's functions, duties, and powers under this Act, including the following:
-
-- (a) [section 11](#DLM227150), which concerns the annual report on the national land transport fund; and
-- (b) [section 16](#DLM227168), which concerns the form and content of regional land transport plans, and includes procedures for the Agency to propose activities for inclusion in a plan; and
-- (c) [section 19D](#DLM1471453), which concerns notification by the Agency about decisions not to include activities or combinations of activities in a national land transport programme; and
-- (d) [section 20D](#DLM1471917), which concerns the giving of reasons by the Agency for any decision to approve or decline funding for an activity or combination of activities under [section 20](#DLM227180); and
-- (e) [section 70](#DLM1473476), which concerns the requirement for the Agency to give effect to the GPS on land transport when exercising its functions under [subpart 1](#DLM227128) of Part 2; and
-- (f) [section 96](#DLM228047), which concerns the Agency’s operating principles, systems, and procedures; and
-- (g) [section 100](#DLM228051), which concerns the Agency’s statement of intent; and
-- (h) [section 101](#DLM228053), which concerns monitoring and review of specified activities and procedures of the Agency by the Secretary; and
-- (i) [section 109](#DLM228063), which concerns the making of regulations requiring the Agency to disclose specified information or report in specified ways.
+(2) *\[Repealed\]*
 
 (3) This section is by way of explanation only, and if a provision of this or any other Act is inconsistent with this section, the other provision prevails.
 
 <details><summary>Amendment history</summary>
 
 - Section 92: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 92(2)(b): replaced, on 13 June 2013, by [section 59(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663332) of the Land Transport Management Amendment Act 2013 (2013 No 35).
-- Section 92(2)(e): replaced, on 13 June 2013, by [section 59(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663332) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 92(2): repealed, on 1 September 2020, by [section 14](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286667) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5481,9 +5491,12 @@ In the course of performing its functions and exercising its powers, the Agency 
 - (b) consult in accordance with [sections 18](#DLM227170) and [18A](#DLM1471085); and
 - (c) lodge the joint regional land transport plan with the relevant regional councils or Auckland Transport (as the case may be) in accordance with [section 18B](#DLM1471086).
 
+(4) Each regional transport committee (including the regional transport committee for Auckland) must also carry out any functions conferred on a regional transport committee under any other provision of this Act (including functions conferred by regulations made under [section 109(c)](#DLM228063)).
+
 <details><summary>Amendment history</summary>
 
 - Section 106: replaced, on 13 June 2013, by [section 68](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663341) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 106(4): inserted, on 1 September 2020, by [section 19](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286679) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -5569,11 +5582,96 @@ The Governor-General may, by Order in Council made on the recommendation of the 
   - (ii) report in specified ways:
 - (b) specifying—
   - (i) how funding under [section 9(1)](#DLM227132) is to be apportioned; and
-  - (ii) the process by which that funding can be allocated.
+  - (ii) the process by which that funding can be allocated:
+- (c) specifying any functions of regional transport committees:
+- (d) identifying 1 or more entities that are additional to those listed in the definition of specified agency in [section 109B(7)](#LMS411074).
 
 <details><summary>Amendment history</summary>
 
 - Section 109: substituted, on 1 August 2008, by [section 43](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313549) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 109(c): inserted, on 1 September 2020, by [section 20](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS324608) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 109(d): inserted, on 1 September 2020, by [section 20](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS324608) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411065"></a>
+
+#### 109A Confidentiality of information and documents
+
+(1) This section applies if the Agency obtains information or gains access to a document when performing or exercising any function, power, or duty under this Act or any other land transport Act.
+
+(2) The Agency may publish or disclose, or direct any person to publish or disclose, any information or document to which this section applies only if—
+
+- (a) publishing or disclosing the information or document is for the purposes of, or in connection with, the Agency performing or exercising a function, power, or duty under this Act or any other Act; or
+- (b) the information or document is available to the public under any enactment or is otherwise publicly available; or
+- (c) the information is in a statistical or summary form; or
+- (d) the person to whom the information or document relates, or to whom the information or document is confidential, consents; or
+- (e) the Agency is required or authorised by law to do so (including by a court order); or
+- (f) publishing or disclosing the information or document is—
+  - (i) in accordance with [section 109B](#LMS411074); or
+  - (ii) to a person who the Agency is satisfied has a proper interest in receiving the information or document.
+
+(3) The Agency must not publish or disclose, or direct a person to publish or disclose, any information or document to a person under subsection (2)(f)(ii) unless the Agency is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+
+(4) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(5) To avoid doubt, in this section and [section 109B](#LMS411074), **Agency** includes, for example,—
+
+- (a) any statutory officer who carries out work for the Agency; and
+- (b) the Agency acting in any capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 109A: inserted, on 1 September 2020, by [section 21](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325613) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411074"></a>
+
+#### 109B Agency may share or use information or documents
+
+(1) The Agency may share information or a copy of any document under [section 109A(2)(f)(i)](#LMS411065) with—
+
+- (a) a specified agency, if the Agency is satisfied it may assist the specified agency to perform or exercise its functions, powers, or duties under any Act; or
+- (b) an overseas agency, if the Agency is satisfied it may assist the overseas agency to perform or exercise its functions, powers, or duties.
+
+(2) The Agency may use any information, or a copy of any document, provided to it by a specified agency or an overseas agency, in performing or exercising the Agency’s functions, powers, or duties under this Act or any other Act.
+
+(3) When sharing information, or a copy of a document, under subsection (1), the Agency may impose conditions, including conditions relating to—
+
+- (a) storing, using, accessing, or copying the information or document; and
+- (b) returning or disposing of copies of the information or document.
+
+(4) Subsections (1) and (2) are subject to any other Act.
+
+(5) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(6) This section applies despite anything to the contrary in any contract, deed, or document.
+
+(7) In this section,—
+
+**overseas agency** means an organisation in another country or territory that performs functions and duties that correspond with, or are similar to, those of the Agency
+
+**specified agency** means any of the following entities:
+
+- (a) Auckland Transport:
+- (b) the Civil Aviation Authority of New Zealand:
+- (c) Fire and Emergency New Zealand:
+- (d) a designated agency under [section 191](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182) of the Health and Safety at Work Act 2015:
+- (e) a local authority:
+- (f) Maritime New Zealand:
+- (g) the Ministry of Business, Innovation, and Employment:
+- (h) the Ministry of Justice:
+- (i) the Ministry of Transport:
+- (j) the New Zealand Police:
+- (k) a road controlling authority:
+- (l) the Transport Accident Investigation Commission:
+- (m) Worksafe New Zealand:
+- (n) any other entity identified in regulations made under [section 109(d)](#DLM228063) as a specified agency for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 109B: inserted, on 1 September 2020, by [section 21](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS325613) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -7230,6 +7328,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 1](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286680)
+
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
@@ -7267,8 +7367,6 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 Road User Charges Act 2012 (2012 No 1): [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13): [section 100(3)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293)
 
 Local Government Act 2002 Amendment Act 2010 (2010 No 124): [section 50](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922485)
 
