@@ -10,9 +10,9 @@ gazetted: "1994-06-23"
 
 # Companies Act 1993 Liquidation Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 October 2016
+**Version as at:** 1 September 2020
 
 Catherine A Tizard, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 277](../../../act/public/1993/105-companies-act-1993.md#DLM321948) and [395](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the Companies Act 1993, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [sections 277](../../../act/public/1993/105-companies-act-1993.md#DLM321948) and [395](../../../act/public/1993/105-companies-act-1993.md#DLM323281) of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -328,9 +328,13 @@ If an irregularity that is not material is contained in the notice of proxy, the
 
 #### 29 Restrictions relating to remuneration
 
-(1) Subject to the Act, a liquidator must not make any arrangement for, or accept from any person, any benefit beyond the remuneration to which he or she is entitled as liquidator.
+<details><summary>Amendment history</summary>
 
-(2) A liquidator must not make any arrangement for giving up, whether in whole or in part, his or her remuneration to any person.
+- Regulation 29: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM191695"></a>
 
@@ -344,21 +348,25 @@ If an irregularity that is not material is contained in the notice of proxy, the
 
 #### 31 Restriction on purchase of company's assets by liquidator or liquidation committee
 
-(1) Subject to the leave of the court, a liquidator or any member of a liquidation committee of a company must not, either directly or indirectly, become a purchaser of any part of the company's assets.
+<details><summary>Amendment history</summary>
 
-(2) The court may set aside any purchase made contrary to this regulation, and grant such consequential relief as it thinks fit.
+- Regulation 31: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
-(3) The court may give its leave under subclause (1) on such terms and conditions as it thinks fit.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM191697"></a>
 
 #### 32 Restriction on purchase of goods or services from persons connected with liquidator
 
-(1) Subject to the leave of the court, a liquidator must not purchase goods or services for the purposes of the liquidation from any person whose connection with him or her would result in the liquidator directly or indirectly obtaining any portion of the benefit (if any) arising out of the transaction.
+<details><summary>Amendment history</summary>
 
-(2) The court may give its leave under subclause (1) on such terms and conditions as it thinks fit.
+- Regulation 32: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
-(3) The court may disallow or recover any benefit made contrary to the provisions of this regulation.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM191698"></a>
 
@@ -381,14 +389,13 @@ If an irregularity that is not material is contained in the notice of proxy, the
 
 #### 34 Transmission of documents and property to liquidator's successor
 
-Where a new liquidator is appointed, the person vacating the office of liquidator must forthwith, or within such reasonable time as may be specified by the new liquidator, deliver—
+<details><summary>Amendment history</summary>
 
-- (a) books, records, or documents of the company; and
-- (b) other property of the company; and
-- (c) all claims; and
-- (d) accounts and records of the liquidation—
+- Regulation 34: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
-in his or her possession or under his or her control to the new liquidator.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM192100"></a>
 
@@ -410,20 +417,25 @@ No defect or irregularity in the appointment of a liquidator shall invalidate an
 
 #### 37 Deposit of company funds
 
-A liquidator must deposit the funds of a company under his or her administration in—
+<details><summary>Amendment history</summary>
 
-- (a) a bank account to the credit of the company; or
-- (b) a trust account—
+- Regulation 37: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
-at a registered bank.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM192104"></a>
 
 #### 38 Investment of funds
 
-(1) Notwithstanding [regulation 37](#DLM192103), in any liquidation all or any part of the balance standing to the credit of the company in any bank account or trust account kept by the liquidator, and not required for the time being to meet claims made against the company, may be invested in any registered bank or in any government securities or any other securities as authorised by the court.
+<details><summary>Amendment history</summary>
 
-(2) All dividends, interest, and other profits from investments under this regulation shall from time to time as received be paid into the bank account or trust account kept by the liquidator under [regulation 37](#DLM192103).
+- Regulation 38: revoked, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM192105"></a>
 
@@ -460,13 +472,15 @@ Name and postal address of creditor in full:
 
 Telephone No: \[*area code and number*\]
 
+Address for electronic communications: \[*email address*\]
+
 My reference is (if applicable):
 
 \*Any personal information collected is for the purpose of administering the liquidation in accordance with the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
 
 The information will be used and retained by \[*name and address of agency collecting and holding information*\] and will be released to other parties only with your authorisation or in compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
 
-Under section 304(1) of the Companies Act 1993 any claim by an unsecured creditor against a company in liquidation must be made in this prescribed form and must—
+Under [section 304(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322328) of the Companies Act 1993 any claim by an unsecured creditor against a company in liquidation must be made in this prescribed form and must—
 
 - (a) contain full particulars of the claim; and
 - (b) identify any documents that evidence or substantiate the claim.
@@ -488,6 +502,14 @@ Either:
 - \[*Omit whichever does not apply*\]
 
 Full particulars of the claim are set out, and any supporting documents that substantiate the claim are identified, on the reverse of this form.
+
+The abovenamed creditor \[*is/is not*<sup>†</sup>\] a related entity of the company in liquidation. (*See* [section 245A(3)](../../../act/public/1993/105-companies-act-1993.md#DLM321693) of the Companies Act 1993.)
+
+<sup>†</sup>Select one.
+
+The abovenamed creditor \[*consents/does not consent*<sup>†</sup>\] to receive documents by electronic means at the address for communications specified above.
+
+<sup>†</sup>Select one.
 
 (The liquidator may require the production of a document under [section 304(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM322328) of the Companies Act 1993. You are not required to attach any supporting documents at this stage, but you may attach them now, if you think it would expedite the processing of the claim.)
 
@@ -548,6 +570,12 @@ Date:
 | --- |
 | If applicable, please record here your GST registration number: <br>and total GST included in your claim:  \_\_\_\_ $ |
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 1: amended, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
 <a id="DLM2349209"></a>
 
 ### 2 Secured creditor's valuation and claim
@@ -557,6 +585,8 @@ Date:
 Name and postal address of creditor in full:
 
 Telephone No: \[*area code and number*\]
+
+Address for electronic communications: \[*email address*\]
 
 My reference is (if applicable):
 
@@ -581,6 +611,14 @@ Name of company in liquidation: \[*company name*\] (in liquidation)
 I \[*name*\] \[*if claim is made on behalf of creditor, specify relationship to creditor and authority*\] claim that after valuing the security as at the date the company was put into liquidation the abovenamed creditor is an unsecured creditor of the company for the sum of: \[*amount in words and figures*\]
 
 Full particulars of the valuation, claim, and charge are set out, and any supporting documents that substantiate the claim and the charge, are identified on the reverse of this form.
+
+The abovenamed creditor \[*is/is not*<sup>†</sup>\] a related entity of the company in liquidation. (*See* [section 245A(3)](../../../act/public/1993/105-companies-act-1993.md#DLM321693) of the Companies Act 1993.)
+
+<sup>†</sup>Select one.
+
+The abovenamed creditor \[*consents/does not consent*<sup>†</sup>\] to receive documents by electronic means at the address for communications specified above.
+
+<sup>†</sup>Select one.
 
 (The liquidator may require the production of a document under [section 305(5)](../../../act/public/1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993. You are not required to attach any supporting documents at this stage, but you may attach them now, if you think it would expedite the processing of the claim.)
 
@@ -640,6 +678,12 @@ Date:
 |  |
 |  |
 
+<details><summary>Amendment history</summary>
+
+- Schedule form 2: amended, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -661,6 +705,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244)
 
 Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
