@@ -10,7 +10,9 @@ gazetted: "2019-05-16"
 
 # Family Violence Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2019-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/96-family-violence-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/96/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 These regulations are made under [sections 249](../../../act/public/2018/46-family-violence-act-2018.md#LMS113382) and [250](../../../act/public/2018/46-family-violence-act-2018.md#LMS113383) of the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300)—
 
@@ -747,7 +755,7 @@ This order protects the following person(s):
 - The protected person’s consent is valid only if given in writing or in a digital communication, but the protected person may withdraw consent at any time and in any way.
 - The protected person cannot consent to any contact inconsistent with—
   - (a) any order for supervised contact in relation to a child; or
-  - (b) no-contact conditions imposed by a direction under section 168A of the Criminal Procedure Act 2011.
+  - (b) no-contact conditions imposed by a direction under [section 168A](../../../act/public/2011/81-criminal-procedure-act-2011.md#LMS219219) of the Criminal Procedure Act 2011.
 
 ###### C Other exceptions to standard no-contact condition
 
@@ -928,6 +936,7 @@ Ministry of Justice call centre: 0800 268 787
 | Incorporated Societies Act 1908 | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
 | Industrial and Provident Societies Act 1908 | [Section 3D](../../../act/public/1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | Insolvency Act 2006 | [Section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948) |
+| Insolvency Practitioners Regulation Act 2019 | [Section 27](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205607) |
 | Land Transfer Act 2017 | [Section 9](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731117) |
 | Land Transfer Regulations 2018 | [Regulation 24](../2018/193-land-transfer-regulations-2018.md#LMS48749) |
 | Land Transport Act 1998 | [Section 234](../../../act/public/1998/110-land-transport-act-1998.md#DLM3703808) |
@@ -938,6 +947,12 @@ Ministry of Justice call centre: 0800 268 787
 | Private Security Personnel and Private Investigators Act 2010 | [Section 97](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594629) |
 | Rating Valuations Act 1998 | [Section 7](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427608) |
 | Te Ture Whenua Maori Act 1993 | [Section 263](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292186) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Insolvency Practitioners Regulation Act 2019: inserted, on 1 September 2020, by [section 83](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689) of the Insolvency Practitioners Regulation Act 2019 (2019 No 29).
+
+</details>
 
 <a id="LMS194810"></a>
 
@@ -1031,19 +1046,24 @@ If you do make a complaint, the information will not be made publicly available 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS194811"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force immediately after the commencement, on 1 July 2019, of the [Family Violence Act 2018](../../../act/public/2018/46-family-violence-act-2018.md#DLM7159300), are made under that Act. These regulations update and re-enact the following corresponding 2 sets of regulations made under the former [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md):
-
-- [Domestic Violence (General) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/150-domestic-violence-general-regulations-1996.md):
-- [Domestic Violence (Public Registers) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/342-domestic-violence-public-registers-regulations-1998.md).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 May 2019.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Family Violence Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Insolvency Practitioners Regulation Act 2019 (2019 No 29): [section 83](../../../act/public/2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689)
