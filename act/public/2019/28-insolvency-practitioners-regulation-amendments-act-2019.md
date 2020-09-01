@@ -9,9 +9,9 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation (Amendments) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/28/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 17 June 2019
 
@@ -43,6 +43,7 @@ This Act is the Insolvency Practitioners Regulation (Amendments) Act 2019.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): the rest of this Act brought into force, on 1 September 2020, by [clause 2](../../../secondary-legislation/pco-drafted/2020/145-insolvency-practitioners-regulation-amendments-act-commencement-order-2020.md#LMS358679) of the Insolvency Practitioners Regulation (Amendments) Act Commencement Order 2020 (LI 2020/145).
 - Section 2(3): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
@@ -1658,9 +1659,9 @@ In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
 
 [s 57](#LMS25880)
 
-> ## Part 2 Provisions relating to Part 1 of Insolvency Practitioners Regulation (Amendments) Act 2019
+> ## Part 4 Provisions relating to Part 1 of Insolvency Practitioners Regulation (Amendments) Act 2019
 >
-> #### 5 Interpretation
+> #### 7 Interpretation
 >
 > In this Part,—
 >
@@ -1674,7 +1675,7 @@ In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
 >
 > **old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
 >
-> #### 6 Application of new provisions to insolvency engagements already under way
+> #### 8 Application of new provisions to insolvency engagements already under way
 >
 > (1) The new provisions do not apply (and the old provisions continue to apply) in relation to—
 >
@@ -1684,7 +1685,7 @@ In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
 >
 > (2) Subclause (1)(c) applies subject to clause 5(2) to (4) of Schedule 1 of the Insolvency Practitioners Regulation Act 2019.
 >
-> #### 7 Existing court orders relating to appointments continue to have effect
+> #### 9 Existing court orders relating to appointments continue to have effect
 >
 > (1) This clause applies to each court order that—
 >
@@ -1788,9 +1789,9 @@ In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
 
 </details>
 
-> ## Part 1 Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
+> ## Part 2 Provisions relating to Part 2 of Insolvency Practitioners Regulation (Amendments) Act 2019
 >
-> #### 1 Interpretation
+> #### 2 Interpretation
 >
 > In this Part,—
 >
@@ -1802,11 +1803,11 @@ In [Schedule 1AA](../1993/122-receiverships-act-1993.md#LMS254073),—
 >
 > **old**, in relation to a provision of this Act, means the provision as in force immediately before its amendment or repeal by the amendment Act.
 >
-> #### 2 Application of new provisions to insolvency engagements already under way
+> #### 3 Application of new provisions to insolvency engagements already under way
 >
 > The new provisions do not apply (and the old provisions continue to apply) in relation to a receivership under this Act for which a receiver was appointed before the commencement date.
 >
-> #### 3 Existing court orders relating to appointments continue to have effect
+> #### 4 Existing court orders relating to appointments continue to have effect
 >
 > (1) This clause applies to each court order that—
 >
@@ -1832,6 +1833,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Insolvency Practitioners Regulation (Amendments) Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/145-insolvency-practitioners-regulation-amendments-act-commencement-order-2020.md#LMS358675) (LI 2020/145)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
