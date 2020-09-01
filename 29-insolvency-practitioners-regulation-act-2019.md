@@ -9,9 +9,9 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 17 June 2019
 
@@ -50,6 +50,7 @@ This Act is the Insolvency Practitioners Regulation Act 2019.
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): the rest of this Act brought into force, on 1 September 2020, by [clause 2](../../../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md#LMS358667) of the Insolvency Practitioners Regulation Act Commencement Order 2020 (LI 2020/144).
 - Section 2(3): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
@@ -1840,5 +1841,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Insolvency Practitioners Regulation Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md#LMS358663) (LI 2020/144)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
