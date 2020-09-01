@@ -10,9 +10,9 @@ gazetted: "2004-09-09"
 
 # Resource Management (National Environmental Standards for Air Quality) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/309-resource-management-national-environmental-standards-relating-to-certain-air.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/309/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 September 2020
 
 **Former title:** Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Regulations 2004
 
@@ -36,7 +36,7 @@ These regulations are administered by the Ministry for the Environment.
 
 </details>
 
-Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the Resource Management Act 1991, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment after consultation in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act), makes the following regulations.
+Pursuant to [section 43](../../../act/public/1991/69-resource-management-act-1991.md#DLM233303) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council (given on the recommendation of the Minister for the Environment after consultation in accordance with [section 44](../../../act/public/1991/69-resource-management-act-1991.md#DLM233335) of that Act), makes the following regulations.
 
 **Regulations**
 
@@ -229,7 +229,7 @@ The burning of bitumen on a road is prohibited.
 
 (1) The burning of oil in the open air is prohibited.
 
-(2) Subclause [(1)](#DLM286886) does not apply if—
+(2) Subclause (1) does not apply if—
 
 - (a) the burning is for creating special smoke and fire effects for the purposes of producing films; or
 - (b) the burning is for the purpose of training firefighters; or
@@ -369,68 +369,17 @@ If it is likely that the ambient air quality standard for a contaminant will be 
 
 #### 16B Allowances for meeting PM<sub>10</sub> standard
 
-(1) The PM<sub>10</sub> standard strictly applies to an airshed (so that 1 exceedance is allowed in a 12-month period), unless subclause (3) applies to the airshed and allows more exceedances.
-
-(2) Subclause (3) applies to an airshed on and from the first day on or after 1 September 2011 on which the airshed has meaningful PM<sub>10</sub> data for at least a 12-month period in the immediately prior 5-year period (the **start date**).
-
-(3) In an airshed with the average exceedances of PM<sub>10</sub> per year specified in the first column of the table in this subclause, the PM<sub>10</sub> standard is not breached, or is to be treated as if it were not breached, during the period specified in the second column despite the occurrence of the number of exceedances of PM<sub>10</sub> specified in the third column.
-
-| **Average exceedances per year (before start date)** | **Period in which exceedances allowed (on and from start date)** | **Number of exceedances allowed** |
-| --- | --- | --- |
-| 1 or fewer | Always | 1 or fewer in a 12-month period |
-| More than 1, but fewer than 10 | 1 September 2011 to 31 August 2016 | Unlimited |
-|  | 1 September 2016 onwards | 1 or fewer in a 12-month period |
-| 10 or more | 1 September 2011 to 31 August 2016 | Unlimited |
-|  | 1 September 2016 to 31 August 2020 | 3 or fewer in a 12-month period |
-|  | 1 September 2020 onwards | 1 or fewer in a 12-month period |
-
-(4) The average exceedances of PM<sub>10</sub> per year for an airshed under subclause (3) must be calculated under [regulation 16D](#DLM3826209) for the 5-year period ending immediately before the airshed's start date.
-
-(5) Despite subclause (3), any breach of the PM<sub>10</sub> standard is still a breach for the purposes of the following regulations:
-
-- (a) [regulation 15](#DLM286897) (regional council must monitor air quality if standard breached):
-- (b) [regulation 16](#DLM286898) (regional council must give public notice if standard breached):
-- (c) [regulation 17(4)(b)](#DLM287000) (airshed stops being polluted airshed if PM<sub>10</sub> standard not breached for 5 years):
-- (d) [regulation 24A](#DLM3826256) (discharge from certain open fires prohibited).
-
-(6) If an airshed is established by notice in the *Gazette*, the data (if any) that best applies to the new airshed from the 1 or more airsheds from which the new airshed derived must be treated as if it were the new airshed's data to determine,—
-
-- (a) under subclause (2), whether subclause (3) immediately applies or later applies to the airshed; and
-- (b) under subclauses (3) and (4), how the table in subclause (3) applies to the airshed (if subclause (3) applies).
-
-(7) To avoid doubt,—
-
-- (a) subclause (3) does not affect the calculation under [regulation 16D](#DLM3826209) of an airshed's average exceedances of PM<sub>10</sub> per year; and
-- (b) a reference in the third column of the table in subclause (3) to 1 or fewer exceedances being allowed in a 12-month period simply reflects the strict application of the PM<sub>10</sub> standard.
-
-(8) This regulation expires on 1 September 2020.
-
-**Example**
-
-**Example**
-
-On 1 September 2011, an airshed has meaningful PM<sub>10</sub> data for four 12-month periods in the immediately prior 5-year period (ending on 31 August 2011). There were 42 exceedances of PM<sub>10</sub> in the airshed in those four 12-month periods.
-
-The airshed's average exceedances of PM<sub>10</sub> per year is (for the purposes of subclause (3))—
-
-10.5 = 42 ÷ 4
-
-The airshed is therefore (for certain purposes)—
-
-- allowed unlimited exceedances of PM<sub>10</sub> from 1 September 2011 to 31 August 2016:
-- allowed 3 exceedances of PM<sub>10</sub> in a 12-month period from 1 September 2016 to 31 August 2020.
-
-The PM<sub>10</sub> standard strictly applies again on 1 September 2020 (allowing 1 exceedance of PM<sub>10</sub> in a 12-month period).
-
 2020-09-01
 
 [regulation 16B](#DLM3826215)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 16B: inserted, on 1 June 2011, by [regulation 9](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650595) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
+- Regulation 16B: expired, on 1 September 2020, by [regulation 16B(8)](#DLM3826215).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM3826225"></a>
 
@@ -884,8 +833,8 @@ In the following table,—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 1 June 2011, by [regulation 19(1)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650557) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
-- Schedule 2: amended, on 1 June 2011, by [regulation 19(2)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650557) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
+- Schedule 2: amended, on 1 June 2011, by [regulation 19(1)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650559) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
+- Schedule 2: amended, on 1 June 2011, by [regulation 19(2)](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650559) of the Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011 (SR 2011/103).
 
 </details>
 
@@ -912,13 +861,19 @@ Pursuant to section 43 of the Resource Management Act 1991, His Excellency the G
 
 **Regulations**
 
+<a id="LMS198380"></a>
+
 #### 1 Title
 
 These regulations are the [Resource Management (National Environmental Standards for Air Quality) Amendment Regulations 2011](../2011/103-resource-management-national-environmental-standards-for-air-quality-amendment.md#DLM3650567).
 
+<a id="LMS198381"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 June 2011.
+
+<a id="LMS198382"></a>
 
 #### 20 Transitional provision about exceptional circumstances
 
@@ -955,3 +910,5 @@ Notice of Amendment to Materials Incorporated by Reference into the Resource Man
 [Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2005](../2005/214-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM1847100) (SR 2005/214)
 
 [Resource Management (National Environmental Standards Relating to Certain Air Pollutants, Dioxins, and Other Toxics) Amendment Regulations 2004](433-resource-management-national-environmental-standards-relating-to-certain-air.md#DLM304138) (SR 2004/433)
+
+Resource Management (National Environmental Standards for Air Quality) Regulations 2004 (SR 2004/309): [regulation 16B(8)](#DLM3826215)
