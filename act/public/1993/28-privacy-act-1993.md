@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 17 May 1993
 
@@ -4395,6 +4395,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Incorporated Societies Act 1908 | [Section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) |
 | Industrial and Provident Societies Act 1908 | [Section 3D](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144444) |
 | Insolvency Act 2006 | [Sections 62](../2006/55-insolvency-act-2006.md#DLM385948), [354](../2006/55-insolvency-act-2006.md#DLM387599), and [368](../2006/55-insolvency-act-2006.md#DLM387717) |
+| Insolvency Practitioners Regulation Act 2019 | [Section 27](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205607) |
 | Insurance (Prudential Supervision) Act 2010 | [Section 226](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478596) |
 | Land Transfer Act 2017 | [Section 9](../2017/30-land-transfer-act-2017.md#DLM6731117) |
 | Land Transport Act 1998 | [Sections 199](../1998/110-land-transport-act-1998.md#DLM435603) and [234](../1998/110-land-transport-act-1998.md#DLM3703808) |
@@ -4421,6 +4422,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 September 2020, by [section 83](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689) of the Insolvency Practitioners Regulation Act 2019 (2019 No 29).
 - Schedule 2 Part 1: amended, on 1 June 2019, by [section 44](../2018/9-brokering-weapons-and-related-items-controls-act-2018.md#DLM7318306) of the Brokering (Weapons and Related Items) Controls Act 2018 (2018 No 9).
 - Schedule 2 Part 1: amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule 2 Part 1: amended, on 24 February 2017, by [section 8](../2016/89-patents-trans-tasman-patent-attorneys-and-other-matters-amendment-act-2016.md#DLM6636735) of the Patents (Trans-Tasman Patent Attorneys and Other Matters) Amendment Act 2016 (2016 No 89).
@@ -5132,6 +5134,8 @@ Privacy (Information Sharing Agreement between Department of Internal Affairs an
 Privacy (Information Sharing Agreement between Registrar-General and New Zealand Police) Order 2019 (LI 2019/231): [clause 15](../../../secondary-legislation/pco-drafted/2019/231-privacy-information-sharing-agreement-between-registrar-general-and-new-zealand.md#LMS256189)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Insolvency Practitioners Regulation Act 2019 (2019 No 29): [section 83](../2019/29-insolvency-practitioners-regulation-act-2019.md#LMS205689)
 
 Privacy (Information Sharing Agreement between Ministry of Social Development and New Zealand Customs Service) Order 2019 (LI 2019/75): [clause 16](../../../secondary-legislation/pco-drafted/2019/75-privacy-information-sharing-agreement-between-ministry-of-social-development.md#LMS183085)
 
