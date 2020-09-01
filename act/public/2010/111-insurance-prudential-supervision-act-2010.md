@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Insurance (Prudential Supervision) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/111-insurance-prudential-supervision-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/111/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 1 September 2020
 
 **Assent:** 7 September 2010
 
@@ -3245,7 +3245,7 @@ The Bank may apply under [section 239L](../1993/105-companies-act-1993.md#DLM321
 
 #### 158 Bank must be sent copies of certain documents and may inspect certain accounts and records
 
-(1) If a person is required to prepare a specified document in respect of a licensed insurer under any of [sections 239AH](../1993/105-companies-act-1993.md#DLM321530), [239AI](../1993/105-companies-act-1993.md#DLM321531), [239ACP(1)(a)](../1993/105-companies-act-1993.md#DLM321598), [239ACZ](../1993/105-companies-act-1993.md#DLM321609), [239ADY(a) and (c)](../1993/105-companies-act-1993.md#DLM321638), [239ADZ](../1993/105-companies-act-1993.md#DLM321639), [239AEA](../1993/105-companies-act-1993.md#DLM321640), and [257(1)(a)(i) or (ii)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993, the person must send a copy of the document to the Bank as soon as practicable after it has been prepared.
+(1) If a person is required to prepare a specified document in respect of a licensed insurer under any of [sections 239AH](../1993/105-companies-act-1993.md#DLM321530), [239AMC(3)](../1993/105-companies-act-1993.md#LMS411213), [239ACP(1)(a)](../1993/105-companies-act-1993.md#DLM321598), [239ACZ](../1993/105-companies-act-1993.md#DLM321609), [239ADY(a) and (c)](../1993/105-companies-act-1993.md#DLM321638), [239ADZ](../1993/105-companies-act-1993.md#DLM321639), [239AEA](../1993/105-companies-act-1993.md#DLM321640), [245D(3)](../1993/105-companies-act-1993.md#LMS412078), and [257(1)(a)(i) and (ii) and (c)](../1993/105-companies-act-1993.md#DLM321914) of the Companies Act 1993, the person must send a copy of the document to the Bank as soon as practicable after it has been prepared.
 
 (2) In subsection (1),—
 
@@ -3254,6 +3254,12 @@ The Bank may apply under [section 239L](../1993/105-companies-act-1993.md#DLM321
 **specified document** means a report, an account, a deed, a notice, or a statement.
 
 (3) The Bank may inspect any accounts or records kept by a liquidator of a licensed insurer under [section 256(1)(a)](../1993/105-companies-act-1993.md#DLM321912) of the Companies Act 1993.
+
+<details><summary>Amendment history</summary>
+
+- Section 158(1): amended, on 1 September 2020, by [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
+
+</details>
 
 <a id="DLM2478512"></a>
 
@@ -5482,7 +5488,7 @@ Item relating to the Life Insurance Act 1908 in [Part 2](../1957/87-summary-proc
 
 #### Overseas Investment Regulations 2005 (SR 2005/220)
 
-Regulation 33(1)(k)(ii): revoke and substitute:
+[Regulation 33(1)(k)(ii)](../../../secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md#DLM341938): revoke and substitute:
 
 > - (ii) the investment is of funds held in the overseas person's—
 >   - (A) Life Insurance Fund within the meaning of section 15 of the Life Insurance Act 1908 if the overseas person carries on any other business; or
@@ -5515,6 +5521,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [section 58](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 56](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#DLM7223527)
 
