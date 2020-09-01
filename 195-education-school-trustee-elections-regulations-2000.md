@@ -10,9 +10,9 @@ gazetted: "2000-10-05"
 
 # Education (Board Elections) Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/195/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/195-education-school-trustee-elections-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/195/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 September 2020
 
 **Former title:** Education (School Trustee Elections) Regulations 2000
 
@@ -82,6 +82,18 @@ These regulations come into force on 30 October 2000.
 
 - Regulation 3(1) **Act**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 3(3): replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
+
+<a id="LMS412172"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#LMS412177) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 1 September 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
 
 </details>
 
@@ -194,15 +206,15 @@ These regulations come into force on 30 October 2000.
 
 (1) The returning officer for all schools except distance schools must call for nominations for the election of a parent representative by—
 
-- (a) posting or personally delivering a notice to each person named on the roll; and
-- (b) publishing a notice in a newspaper circulating in the area of the school.
+- (a) issuing a notice to each person named on the roll; and
+- (b) notifying the school community and any other affected parties in the wider local community in a manner that best meets the needs of the school community and the wider local community.
 
 (2) The returning officer for all schools except distance schools must call for nominations for the election of a staff representative or a student representative—
 
-- (a) by posting or personally delivering a notice to each person named on the roll; or
+- (a) by issuing a notice to each person named on the roll; or
 - (b) if the returning officer is satisfied that displaying notices will adequately inform electors about the call for nominations, by displaying notices in prominent places around the school.
 
-(3) The returning officer for a distance school must call for nominations for the election of any board member by posting a notice to each person on the relevant roll.
+(3) The returning officer for a distance school must call for nominations for the election of any board member by issuing a notice to each person on the relevant roll.
 
 (4) Every notice under this regulation must—
 
@@ -211,15 +223,20 @@ These regulations come into force on 30 October 2000.
 - (c) give the closing date and time for nominations; and
 - (d) state that the roll is open for inspection, and say where it may be inspected; and
 - (e) give the date of the election, and the time on which the poll closes; and
-- (f) in the case of a notice that is posted or delivered, include a nomination paper; and
+- (f) in the case of a notice that is issued, include a nomination paper; and
 - (g) in the case of a notice that is published or displayed, say where nomination papers may be obtained.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9(1): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(1)(a): replaced, on 1 September 2020, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+- Regulation 9(1)(b): replaced, on 1 September 2020, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
 - Regulation 9(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(2)(a): amended, on 1 September 2020, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+- Regulation 9(3): amended, on 1 September 2020, by [regulation 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
 - Regulation 9(3): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 9(4)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 9(4)(f): amended, on 1 September 2020, by [regulation 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
 
 </details>
 
@@ -276,7 +293,7 @@ These regulations come into force on 30 October 2000.
 
 #### 14 Voting papers
 
-(1) If an election is to be held, the returning officer must issue voting papers by posting or personally delivering them to every person whose name appears on the roll for the election.
+(1) If an election is to be held, the returning officer must issue voting papers by issuing them to every person whose name appears on the roll for the election.
 
 (2) In the case of an election for a staff or a student representative, if the returning officer is satisfied that electors can collect their own voting papers, the returning officer may, as well as or instead of issuing voting papers in accordance with subclause (1),—
 
@@ -286,25 +303,29 @@ These regulations come into force on 30 October 2000.
 (3) When voting papers are issued, the following must be included with them:
 
 - (a) copies of any statements provided by nominees under [regulation 11](#DLM8685), other than statements by nominees who have withdrawn:
-- (b) the envelope in which the voting papers must be returned.
+- (b) an envelope in which the voting papers may be returned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(1): amended, on 1 September 2020, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+- Regulation 14(3)(b): replaced, on 1 September 2020, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
 
 <a id="DLM8690"></a>
 
 #### 15 Validity of voting papers
 
-(1) A voting paper received after noon on election day is invalid, unless the voting paper was posted and the date stamp on the envelope shows that it was posted before noon on election day.
-
-(2) A vote is also invalid if—
+A vote is invalid if—
 
 - (a) the voter votes more than once in the election; or
 - (b) the voter votes for more candidates than there are board members to be elected; or
-- (c) the voting paper was not contained in the envelope included with the voting papers; or
-- (d) the voting paper does not, in the opinion of the returning officer, clearly indicate the candidate or candidates for whom the voter intended to vote; or
-- (e) the returning officer believes on reasonable grounds that the voting paper was not issued to the voter by the returning officer.
+- (c) the voting paper does not, in the returning officer’s opinion, clearly indicate the candidate or candidates for whom the voter intended to vote; or
+- (d) the returning officer believes on reasonable grounds that the voting paper was not issued to the voter by the returning officer.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(2)(b): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 15: replaced, on 1 September 2020, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
 
 </details>
 
@@ -326,8 +347,15 @@ These regulations come into force on 30 October 2000.
 (5) After declaring the result, the returning officer must give notice of the names of the candidates elected, the number of valid votes cast for each candidate, and the number of invalid votes cast, by—
 
 - (a) prominently displaying notices at the school; and
-- (b) in the case of a school that uses the short election timetable, publishing a notice in 1 or more newspapers circulating in the area of the school; and
-- (c) in the case of a school that uses the long election timetable, sending a notice to all electors on the roll.
+- (b) in the case of a school that uses the short election timetable, notifying the school community and any other affected parties in the wider local community in a manner that best meets the needs of the school community and the wider local community; and
+- (c) in the case of a school that uses the long election timetable, issuing a notice to all electors on the roll.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(5)(b): amended, on 1 September 2020, by [regulation 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+- Regulation 16(5)(c): amended, on 1 September 2020, by [regulation 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
 
 <a id="DLM8692"></a>
 
@@ -382,22 +410,76 @@ No returning officer, scrutineer, or other person involved in the conduct of an 
 
 The Education (Trustee Elections) Regulations 1992 (SR 1992/78) are revoked.
 
+<a id="LMS412177"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#LMS412172)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 September 2020, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
+<a id="LMS412176"></a>
+
+## Part 1 Provisions relating to Education (School Trustee Elections) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 1: inserted, on 1 September 2020, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
+<a id="LMS412174"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#LMS412175), **amendment regulations** means the [Education (School Trustee Elections) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: inserted, on 1 September 2020, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
+<a id="LMS412175"></a>
+
+#### 2 Application of amendment regulations
+
+(1) The principal regulations, as in force immediately before the commencement of the amendment regulations, continue to apply in relation to any process required by the principal regulations that was commenced but not completed before the date on which the amendment regulations come into force.
+
+(2) Schedules 1 and 2, as in force immediately before the commencement of the amendment regulations, continue to apply to elections of student representatives to boards that are commenced after the date on which the amendment regulations come into force and before the close of 31 December 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 2: inserted, on 1 September 2020, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
 <a id="DLM8698"></a>
 
 ## Schedule 1 Short election timetable
 
 [r 4(1)](#DLM8673)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 1 September 2020, by [regulation 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
 | **Process** | **Date and time frame** |
 | --- | --- |
-| Appoint Returning Officer | At least 37 days before election day |
-| Close roll | At noon, 30 days before election day |
-| Call for nominations | At least 28 days before election day |
-| Close supplementary roll | At noon, 16 days before election day |
-| Close of nominations | At noon, 14 days before election day |
-| Issue voting papers | After close of nominations and at least 9 days before election day |
-| Close poll | Noon on election day |
-| Accept postal votes | Up to 5 days after election day (if postmarked before noon on election day) |
+| Appoint Returning Officer | At least 63 days before election day |
+| Close roll | At noon, 56 days before election day |
+| Call for nominations | At least 54 days before election day |
+| Close supplementary roll | At noon, 35 days before election day |
+| Close of nominations | At noon, 33 days before election day |
+| Issue voting papers | After close of nominations and at least 28 days before election day |
+| Close poll | 4 pm on election day |
+| Accept postal votes | Up to 5 days after election day |
 | Count votes | On sixth day after election day |
 | Declare results | As soon as result is known |
 
@@ -407,16 +489,23 @@ The Education (Trustee Elections) Regulations 1992 (SR 1992/78) are revoked.
 
 [r 4(2)](#DLM8673)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 1 September 2020, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) of the Education (School Trustee Elections) Amendment Regulations 2020 (LI 2020/164).
+
+</details>
+
 | **Process** | **Date and time frame** |
 | --- | --- |
-| Appoint Returning Officer | At least 72 days before election day |
-| Close roll | At noon, 65 days before election day |
-| Call for nominations | At least 60 days before election day |
+| Appoint Returning Officer | At least 83 days before election day |
+| Close roll | At noon, 76 days before election day |
+| Call for nominations | At least 71 days before election day |
 | Close of nominations | At noon, 50 days before election day |
 | Issue voting papers | After close of nominations and at least 30 days before election day |
-| Close poll | Noon on election day |
-| Accept postal votes | Up to 5 days after election day (if postmarked before noon on election day) |
+| Close poll | 4 pm on election day |
+| Accept postal votes | Up to 5 days after election day |
 | Count votes | On sixth day after election day |
+| Declare results | As soon as result is known |
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -441,3 +530,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713), Schedule 1 [clause 5(1)](../../../act/public/2020/38-education-and-training-act-2020.md#LMS354369)
+
+[Education (School Trustee Elections) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/164-education-school-trustee-elections-amendment-regulations-2020.md) (LI 2020/164)
