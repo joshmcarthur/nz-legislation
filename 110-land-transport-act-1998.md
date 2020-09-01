@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 September 2020
 
 **Assent:** 8 December 1998
 
@@ -95,7 +95,7 @@ An Act—
 
 **approved provider**, in relation to alcohol interlock devices, means a person approved by the Agency to install, maintain, or remove alcohol interlock devices
 
-**approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister of Police, by notice in the *Gazette*
+**approved vehicle surveillance equipment** means vehicle surveillance equipment of a kind approved by the Minister or the Minister of Police, by notice in the *Gazette*
 
 **assessment centre** means an establishment or individual for the time being approved as an assessment centre for the purposes of this Act by the chief executive of the Ministry of Health
 
@@ -187,7 +187,8 @@ An Act—
 
 - (a) a constable:
 - (b) a Police employee who is not a constable who is authorised for the purpose by the Commissioner:
-- (c) a person who is appointed to that office by warrant under [section 208](#DLM435637) or who holds that office by virtue of this Act
+- (c) a person who is appointed to that office by warrant under [section 208](#DLM435637) or who holds that office by virtue of this Act:
+- (d) the Agency, in the circumstances set out in [section 208A](#LMS411620)
 
 **evidence of vehicle inspection**, in relation to a vehicle, means any certificate, label, or document issued under this Act as evidence of the completion of the periodic vehicle inspection requirements in respect of that vehicle
 
@@ -281,7 +282,17 @@ An Act—
 
 **land transport** means transport on land by any means and the infrastructure facilitating such transport; and includes rail, surface-effect vehicles, and harbour ferries
 
-**land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under the [Transport Act 1962](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/135-transport-act-1962.md), the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800), the [Transport (Vehicle and Driver Registration and Licensing) Act 1986](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or this Act
+**land transport Act** means—
+
+- (a) the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368); and
+- (b) the Land Transport Act 1998 (this Act); and
+- (c) the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229); and
+- (d) the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567); and
+- (e) the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)
+
+**land transport documents** means licences, permits, approvals, authorisations, exemptions, certificates, and similar documents issued under this Act, the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), the [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567), or the [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800)
+
+**land transport record** means a record of a decision or any other thing that is included in the register of land transport records established by [section 200E](#LMS411539)
 
 **land transport register** includes—
 
@@ -391,8 +402,6 @@ An Act—
 - (a) involves 2 or more persons; and
 - (b) has the acquisition of income or assets by means of a continuing course of criminal conduct as one of its objects
 
-**outputs** means the goods and services that are produced by the Agency
-
 **over-dimension offence** means an offence against any enactment that is specified as an over-dimension offence by the regulations
 
 **overloading offence** means an offence against any enactment that is specified as an overloading offence by the regulations
@@ -441,7 +450,7 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **passive breath-testing device** means a passive breath-testing device of a kind approved by the Minister of Police, by notice in the *Gazette*
 
-**permanent speed limit** means a maximum speed limit set by a regulation or rule made under this Act and that is in force except when a holiday, variable, minimum, or temporary speed limit is in force
+**permanent speed limit** means a speed limit that is in force except when a seasonal, variable, minimum, emergency, or temporary speed limit is in force
 
 **positive**, in relation to an evidential breath test, means an evidential breath test that indicates,—
 
@@ -570,6 +579,8 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **Science Minister** means, subject to any enactment, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910)
 
+**secondary legislation** means regulations within the meaning of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999
+
 **Secretary** means the chief executive of the Ministry
 
 **service**, in [Part 4A](#DLM434587), includes—
@@ -597,7 +608,13 @@ in which case **owner** means the person who, but for the bailment or letting on
 
 **special vehicle lane** has the meaning given to it in clause 1.6 of the [Land Transport (Road User) Rule 2004](../../../secondary-legislation/pco-drafted/2004/427-land-transport-road-user-rule-2004.md#DLM302187)
 
-**speed limit** means a speed limit set by or under this Act, the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368), or the rules
+**speed limit** means a speed limit set under—
+
+- (a) this Act, including—
+  - (i) by a land transport record being included in the register of land transport records established by [section 200E](#LMS411539); or
+  - (ii) under a rule or bylaw made under this Act; or
+- (b) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531); or
+- (c) the [Government Roading Powers Act 1989](../1989/75-transit-new-zealand-act-1989.md#DLM173368)
 
 **speeding offence** means an offence which consists solely of exceeding a speed limit
 
@@ -767,6 +784,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **alcohol interlock sentence**: inserted, on 1 July 2018, by [section 5(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960728) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **approved provider**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **approved taxi organisation**: repealed, on 1 October 2017, by [section 61(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 2(1) **approved vehicle surveillance equipment**: amended, on 1 September 2020, by [section 24(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **assessment centre**: amended, on 11 August 2017, by [section 89(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960890) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **blood specimen collecting instrument**: inserted, on 5 November 2011, by [section 4(18)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -793,12 +811,13 @@ used on a road for the purpose of traffic control
 - Section 2(1) **driver licence stop order**: inserted, on 1 November 2013, by [section 4](../2011/31-land-transport-amendment-act-2011.md#DLM3556207) of the Land Transport Amendment Act 2011 (2011 No 31).
 - Section 2(1) **enforcement authority**: substituted, on 28 June 2006, by [section 4(1)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
 - Section 2(1) **enforcement authority**: amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
-- Section 2(1) **enforcement authority** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **enforcement authority** paragraph (b): replaced, on 1 September 2020, by [section 24(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **enforcement authority** paragraph (ba): inserted, on 10 May 2011, by [section 4(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **enforcement authority** paragraph (c): repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 2(1) **enforcement authority** paragraph (d): substituted, on 10 May 2011, by [section 4(2)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **enforcement officer** paragraph (a): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **enforcement officer** paragraph (b): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2(1) **enforcement officer** paragraph (d): inserted, on 1 September 2020, by [section 24(7)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **facilitate**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **facilitated cost-sharing arrangement**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **facilitated cost-sharing arrangement**: maximum amount per kilometre that may be paid to a driver under a facilitated cost-sharing arrangement as reimbursement for the driver’s costs is $0.73, on 1 October 2017, by [clause 3](../../../secondary-legislation/pco-drafted/2017/274-land-transport-facilitated-cost-sharing-arrangement-maximum-reimbursement.md#DLM7445906) of the Land Transport (Facilitated Cost-sharing Arrangement Maximum Reimbursement) Notice 2017 (LI 2017/274).
@@ -822,9 +841,9 @@ used on a road for the purpose of traffic control
 - Section 2(1) **infringement offence** paragraph (c): amended, on 10 May 2011, by [section 4(5)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **infringement offence** paragraph (ca): inserted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 2(1) **invalid carriage**: repealed, on 22 June 2005, by [section 4(2)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **land transport documents**: amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
-- Section 2(1) **land transport documents**: amended, on 1 January 2009, by [section 63(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) of the Public Transport Management Act 2008 (2008 No 87).
-- Section 2(1) **land transport documents**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **land transport Act**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **land transport documents**: amended, on 1 September 2020, by [section 24(8)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 2(1) **land transport record**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
 - Section 2(1) **land transport register** paragraph (a): amended, on 1 October 2007, by [section 4(7)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **land transport register** paragraph (a): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
@@ -866,7 +885,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **optometrist**: repealed, on 7 November 2018, by [section 4(5)](../2016/77-land-transport-amendment-act-2016.md#DLM6984108) of the Land Transport Amendment Act 2016 (2016 No 77).
 - Section 2(1) **organised criminal activity**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
-- Section 2(1) **outputs**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 2(1) **outputs**: repealed, on 1 September 2020, by [section 24(11)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **over-dimension offence**: inserted, on 11 August 2017, by [section 46(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960793) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **parking**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **parking offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -879,7 +898,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **passenger service licence**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **passenger service vehicle**: substituted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **performance agreement**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
-- Section 2(1) **permanent speed limit**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 2(1) **permanent speed limit**: replaced, on 1 September 2020, by [section 24(12)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **positive**: inserted, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **positive** paragraph (c): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 2(1) **positive evidential breath test**: repealed, on 7 August 2011, by [section 4(9)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -913,6 +932,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **rest time**: inserted, on 1 October 2007, by [section 4(5)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **road** paragraph (e): amended, on 10 May 2011, by [section 4(11)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **Science Minister**: amended, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
+- Section 2(1) **secondary legislation**: inserted, on 1 September 2020, by [section 24(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **service**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **service charter**: repealed, on 1 December 2004, by [section 3(1)](../2004/96-land-transport-amendment-act-2004.md#DLM321259) of the Land Transport Amendment Act 2004 (2004 No 96).
 - Section 2(1) **small passenger service**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -920,9 +940,7 @@ used on a road for the purpose of traffic control
 - Section 2(1) **small passenger service operator**: inserted, on 1 October 2017, by [section 61(7)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **small passenger service vehicle**: inserted, on 1 October 2007, by [section 4(3)](../2005/77-land-transport-amendment-act-2005.md#DLM351797) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 2(1) **special vehicle lane**: inserted, on 28 June 2006, by [section 4(2)](../2006/30-land-transport-amendment-act-no-2-2006.md#DLM374384) of the Land Transport Amendment Act (No 2) 2006 (2006 No 30).
-- Section 2(1) **speed limit**: amended, on 10 May 2011, by [section 4(12)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 2(1) **speed limit**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 2(1) **speed limit**: amended, on 19 December 2001, by [section 4(3)](../2001/104-land-transport-road-safety-enforcement-amendment-act-2001.md#DLM128654) of the Land Transport (Road Safety Enforcement) Amendment Act 2001 (2001 No 104).
+- Section 2(1) **speed limit**: replaced, on 1 September 2020, by [section 24(13)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286695) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 2(1) **stationary vehicle offence**: inserted, on 10 May 2011, by [section 4(17)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231111) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 2(1) **taxi**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 2(1) **taxi service**: repealed, on 1 October 2017, by [section 61(4)](../2017/34-land-transport-amendment-act-2017.md#DLM6960827) of the Land Transport Amendment Act 2017 (2017 No 34).
@@ -1686,6 +1704,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 (1) The Minister may, by notice published in the *Gazette*, amend, replace, or disallow, either wholly or in part, any bylaw made by a road controlling authority under [section 22AB](#DLM2609705) or any other enactment (whether before or after the commencement of this section) if the bylaw—
 
 - (a) is inconsistent with any enactment; or
+- (aa) is inconsistent with or duplicates any land transport record included in the register established by [section 200E](#LMS411539); or
 - (b) is unreasonable or undesirable in so far as it relates to or may affect traffic.
 
 (2) On any disallowance under subsection (1), the bylaw must, to the extent to which it is disallowed, be treated as having been revoked.
@@ -1695,6 +1714,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 22AC: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 22AC(1)(aa): inserted, on 1 September 2020, by [section 28](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS350276) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2023,7 +2043,7 @@ The Agency may suspend or revoke a driver licence in accordance with the regulat
 
 (4C) Subsection (4B)(c) does not apply if the learner licence or the restricted licence adds a class to an existing licence.
 
-(5) The agency—
+(5) The Agency—
 
 - (a) must store the photographic image used for each licence until the licence expires; and
 - (b) may store the photographic image used for each licence after the licence has expired.
@@ -2036,6 +2056,7 @@ The Agency may suspend or revoke a driver licence in accordance with the regulat
 - Section 28(4B): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(4C): inserted, on 16 January 2006, by [section 14(3)](../2005/77-land-transport-amendment-act-2005.md#DLM352380) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 28(5): replaced, on 22 August 2017, by [section 40](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM7336405) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 28(5): amended, on 1 September 2020, by [section 35](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286705) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2766,27 +2787,36 @@ If the proposed revocation of a licence under [section 30S](#DLM434612) is on th
 
 <a id="DLM434614"></a>
 
-#### 30U Suspension of transport service licence
+#### 30U Suspension of transport service licence or imposition of conditions
 
-(1) The Agency may suspend a licence if—
+(1) The Agency may suspend or impose conditions on a licence if—
 
 - (a) the holder of a transport service licence, or any person who has control of the service, does not hold a certificate required by the regulations or the rules; or
-- (b) the holder of a small passenger service licence, or any person who has control of the service, does not comply with the applicable requirements in this Part, [Part 4B](#DLM434620), the regulations, or the rules; or
+- (b) the holder of a transport service licence, or any person who has control of the service, does not comply with the applicable requirements in this Part, [Part 4B](#DLM434620), the regulations, or the rules; or
 - (c) the holder of a small passenger service licence does not have—
   - (i) a person with control of the service in New Zealand who lives in New Zealand; or
   - (ii) a representative who lives in New Zealand.
 
 (2) A suspension ceases immediately when the Agency is satisfied that subsection (1)(a), (b), or (c) no longer applies.
 
+(2A) Any conditions imposed are immediately removed when the Agency is satisfied that subsection (1)(a), (b), or (c) no longer applies.
+
 (3) [Subpart 5](#DLM434615) applies to a decision to suspend a transport service licence.
+
+(4) [Subpart 5](#DLM434615) applies to a decision to impose conditions on a transport service licence as if the licence had been suspended and with any necessary modifications.
 
 1989 No 74 [s 18(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30U: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
+- Section 30U heading: amended, on 1 September 2020, by [section 53(1)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(1): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(1): amended, on 1 September 2020, by [section 53(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30U(1)(b): amended, on 1 September 2020, by [section 53(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30U(2): replaced, on 1 October 2017, by [section 72](../2017/34-land-transport-amendment-act-2017.md#DLM6960870) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30U(2A): inserted, on 1 September 2020, by [section 53(4)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+- Section 30U(4): inserted, on 1 September 2020, by [section 53(5)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286723) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -2812,7 +2842,7 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 - (b) to refuse to grant a transport service licence under [section 30L](#DLM434604); or
 - (c) to grant a licence on conditions under [section 30M](#DLM434605); or
 - (d) to revoke a transport service licence under [section 30S](#DLM434612); or
-- (e) to suspend a transport service licence under [section 30U](#DLM434614); or
+- (e) to suspend or impose conditions on a transport service licence under [section 30U](#DLM434614); or
 - (f) to disqualify—
   - (i) a transport service driver under [section 87A](#DLM434899); or
   - (ii) a transport service licence holder or person in control of a transport service under [section 87B](#DLM435000)
@@ -2829,6 +2859,7 @@ In [sections 30W to 30Y](#DLM434617), unless the context otherwise requires,—
 
 - Section 30V: inserted, on 1 October 2007, by [section 18](../2005/77-land-transport-amendment-act-2005.md#DLM352389) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 30V **adverse decision**: replaced, on 1 October 2017, by [section 73(1)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
+- Section 30V **adverse decision** paragraph (e): amended, on 1 September 2020, by [section 54](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286727) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 30V **affected licence holder**: amended, on 1 October 2017, by [section 73(2)](../2017/34-land-transport-amendment-act-2017.md#DLM6960871) of the Land Transport Amendment Act 2017 (2017 No 34).
 - Section 30V **person on the basis of whose character the adverse decision arises**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
@@ -8175,6 +8206,147 @@ and the provisions of [subpart 2](../2011/81-criminal-procedure-act-2011.md#DLM3
 
 </details>
 
+### Enforceable undertakings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411520"></a>
+
+#### 112A Agency may accept enforceable undertakings
+
+(1) The Agency may accept an enforceable undertaking given by a person in writing in connection with a matter relating to a contravention or an alleged contravention by the person under any land transport Act (**the contravention or alleged contravention**).
+
+(2) However, the Agency may refuse to accept the undertaking if it does not provide for the reimbursement of any costs and expenses of the Agency incurred in relation to—
+
+- (a) the undertaking; and
+- (b) the contravention or alleged contravention.
+
+(3) The Agency must not accept an undertaking if the Agency believes that the contravention or alleged contravention would amount to an offence against any of [sections 36AA](#DLM3820293), [38](#DLM434659), [39](#DLM434662), [61](#DLM434807), or [62](#DLM434811) of this Act.
+
+(4) The giving of an undertaking does not constitute an admission of guilt by the person giving it in relation to the contravention or alleged contravention to which the undertaking relates.
+
+(5) To avoid doubt, the costs and expenses of the Agency include any costs or expenses incurred in relation to an employee, agent, or contractor of the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 112A: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411521"></a>
+
+#### 112B Notice of decision and reasons for decision
+
+(1) The Agency must give the person seeking to make an enforceable undertaking written notice of—
+
+- (a) the Agency’s decision to accept or reject the undertaking; and
+- (b) the reasons for the decision.
+
+(2) The Agency must publish, on the Agency’s Internet site, notice of a decision to accept an enforceable undertaking and the reasons for that decision.
+
+<details><summary>Amendment history</summary>
+
+- Section 112B: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411522"></a>
+
+#### 112C When enforceable undertaking is enforceable
+
+An enforceable undertaking takes effect and becomes enforceable when the Agency’s decision to accept the undertaking is given to the person who made the undertaking, or at any later date specified by the Agency.
+
+<details><summary>Amendment history</summary>
+
+- Section 112C: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411523"></a>
+
+#### 112D Compliance with enforceable undertaking
+
+(1) A person must not contravene an enforceable undertaking given by that person that is in force.
+
+(2) A person who contravenes subsection (1) commits an offence and is liable on conviction,—
+
+- (a) for an individual, to a fine not exceeding $20,000:
+- (b) for a body corporate, to a fine not exceeding $100,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 112D: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411524"></a>
+
+#### 112E Contravention of enforceable undertaking
+
+(1) The Agency may apply to the District Court for an order if a person contravenes an enforceable undertaking.
+
+(2) If the court is satisfied that the person who made the enforceable undertaking has contravened the undertaking, the court may make either or both of the following orders:
+
+- (a) an order directing the person to comply with the undertaking:
+- (b) an order discharging the undertaking.
+
+(3) In addition to the orders referred to in subsection (2), the court may make any other order that the court considers appropriate in the circumstances, including orders directing the person to pay to the Agency—
+
+- (a) the costs of the proceedings; and
+- (b) the reasonable costs of the Agency in monitoring compliance with the enforceable undertaking in the future.
+
+(4) This section does not prevent proceedings being brought for the contravention or alleged contravention to which the enforceable undertaking relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 112E: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411525"></a>
+
+#### 112F Withdrawal or variation of enforceable undertaking
+
+(1) A person who has given an enforceable undertaking may at any time, with the written agreement of the Agency,—
+
+- (a) withdraw the undertaking; or
+- (b) vary the undertaking.
+
+(2) However, the provisions of the undertaking cannot be varied to provide for a different contravention or alleged contravention.
+
+(3) The Agency must publish on the Agency’s Internet site notice of the withdrawal or variation of an enforceable undertaking.
+
+<details><summary>Amendment history</summary>
+
+- Section 112F: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411526"></a>
+
+#### 112G Proceedings for contravention or alleged contravention
+
+(1) Subject to this section, no proceedings (whether civil or criminal) for a contravention or alleged contravention may be brought against a person if an enforceable undertaking is in effect in relation to that contravention or alleged contravention.
+
+(2) No proceedings may be brought for a contravention or alleged contravention against a person who—
+
+- (a) has made an enforceable undertaking in relation to that contravention or alleged contravention; and
+- (b) has completely discharged the enforceable undertaking.
+
+(3) The Agency may accept an enforceable undertaking in relation to a contravention or alleged contravention before proceedings in relation to that contravention or alleged contravention have been completed.
+
+(4) If the Agency accepts an enforceable undertaking before the proceedings are completed, the Agency must take all reasonable steps to have the proceedings discontinued as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 112G: inserted, on 1 September 2020, by [section 102](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286782) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 <a id="DLM435097"></a>
 
 ## Part 9 Enforcement of responsibilities
@@ -9803,7 +9975,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (b) set out standards, specifications, or codes of practice for the design, construction, alteration, or maintenance of roads and related property:
 - (c) provide for the classification of roads according to their suitability for use by different classes of motor vehicles:
 - (d) set, or provide for the setting of, speed limits (including maximum, minimum, variable, and temporary speed limits) for roads throughout New Zealand or in a particular locality, which speed limits may vary according to vehicle classes, types of roads, locality, and time of year:
-- (e) empower road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
+- (e) empower or require road controlling authorities to set speed limits referred to in paragraph (d) for roads within their jurisdiction, and—
   - (i) set out criteria, requirements, and procedures to be complied with by road controlling authorities when setting speed limits:
   - (ii) authorise the Agency to change, or modify the application of, a speed limit that does not comply with the prescribed criteria, requirements, or procedures:
 - (f) provide that a road controlling authority may declare any of its roads or part of any such road to be a construction zone; prescribe the signs to be erected in a construction zone; and provide for the exemption from specified provisions of the rules of specified classes of motor vehicles while used within a construction zone:
@@ -9812,6 +9984,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 
 <details><summary>Amendment history</summary>
 
+- Section 157(e): amended, on 1 September 2020, by [section 113](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286793) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 157(e)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 
 </details>
@@ -9935,6 +10108,40 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 159(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 159(3)(a): amended, on 1 October 2007, by [section 77](../2005/77-land-transport-amendment-act-2005.md#DLM352971) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 159(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+<a id="LMS411485"></a>
+
+#### 159A Ordinary rule may require committee to be established
+
+(1) An ordinary rule may require the Agency to establish a committee that has 1 or more purposes associated with speed management, including—
+
+- (a) reviewing a state highway speed management plan provided for in a rule:
+- (b) reviewing guidance or information on speed management prepared by the Agency.
+
+(2) The rule must set out—
+
+- (a) the purpose for which the committee is to be established; and
+- (b) the committee’s functions, powers, and duties; and
+- (c) which of the following persons is authorised to appoint members of the committee (and the term for which they are appointed):
+  - (i) the Minister:
+  - (ii) the Agency:
+  - (iii) the Secretary:
+  - (iv) any combination of the persons listed in subparagraphs (i) to (iii).
+
+(3) The rule may set out—
+
+- (a) the date on which the committee is to be dissolved or a process by which that date is determined:
+- (b) any other matter relating to establishing and operating the committee.
+
+(4) Section 96B of the Land Transport Management Act 2003 applies when the relevant person referred to in subsection (2)(c) of this section is considering appointing a member of a committee established by a rule under this section.
+
+(5) Section 96C of the Land Transport Management Act 2003 applies to any committee established by a rule under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 159A: inserted, on 1 September 2020, by [section 116](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346699) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -10251,7 +10458,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
   - (i) a person must meet to install or remove an alcohol interlock device:
   - (ii) a person with an alcohol interlock licence must meet to apply for the removal of an alcohol interlock device from the person's vehicle:
 - (ib) specifying the circumstances in which the Agency may authorise the removal of an alcohol interlock device, whether or not the relevant person has met any criteria specified under paragraph (ia)(ii):
-- (j) specifying the matters for which fees or charges are to be paid under this Act or any other enactment concerning land transport:
+- (j) specifying the matters for which fees or charges are to be paid under this Act or any other land transport Act:
 - (k) providing for the collection of land transport related fees and charges:
 - (l) prescribing forms for the purposes of this Act:
 - (m) specifying the conditions, requirements, and other provisions that must be included in arrangements the Commissioner or an authorised officer may enter into for the purposes of [section 97](#DLM435046) with vehicle recovery service operators or storage providers, including provisions specifying or providing for—
@@ -10266,6 +10473,7 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - (mc) specifying that a substance, preparation, mixture, or article is not a qualifying drug for the purposes of this Act:
 - (md) prescribing, for the purpose of [section 98D(2)(a)](#LMS303024), the maximum amount that may be charged by an operator:
 - (me) prescribing criteria for the purpose of considering whether an operator has complied with [section 98D(3)](#LMS303024):
+- (mf) providing for any matter necessary to establish, maintain, and operate the register of land transport records established by [section 200E](#LMS411539):
 - (n) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 (2) The maximum number of demerit points that may be set by regulations made under subsection (1) in respect of any offence—
@@ -10290,12 +10498,14 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 167(1)(i): substituted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ia): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 167(1)(ib): inserted, on 10 May 2011, by [section 87(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231272) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 167(1)(j): amended, on 1 September 2020, by [section 118(2)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(1)(ma): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mb): inserted, on 1 October 2007, by [section 78(2)](../2005/77-land-transport-amendment-act-2005.md#DLM352972) of the Land Transport Amendment Act 2005 (2005 No 77).
 - Section 167(1)(mc): inserted, on 1 November 2009, by [section 25](../2009/17-land-transport-amendment-act-2009.md#DLM2014949) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(1)(mc): amended, on 1 November 2009, by [section 34](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475709) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 167(1)(md): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
 - Section 167(1)(me): inserted, on 2 January 2020, by [section 6](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174620) of the Land Transport (Wheel Clamping) Amendment Act 2019 (2019 No 70).
+- Section 167(1)(mf): inserted, on 1 September 2020, by [section 118(3)](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286800) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 - Section 167(2)(a)(ii): amended, on 1 December 2014, by [section 15](../2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735725) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Section 167(2)(a)(ii): amended, on 1 May 2011, by [section 35(1)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
 - Section 167(2)(a)(ii): amended, on 1 November 2009, by [section 39(2)](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2475710) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
@@ -10352,6 +10562,46 @@ Without limiting the general power to make rules under [section 152](#DLM435179)
 - Section 168(4)(h): inserted, on 1 July 2020, by [section 18](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286635) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
 - Section 168(5): repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 168(6): repealed, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
+
+</details>
+
+<a id="LMS411493"></a>
+
+#### 168AAA Regulations relating to register of land transport records
+
+(1) Without limiting the generality of [section 167(1)(mf)](#DLM435407), regulations made under that provision may—
+
+- (a) specify a category of decisions or other things for which land transport records may be created (for example, specifying a category of speed limits or cycle paths):
+- (b) require that a land transport record be created for 1 or more bylaws, or 1 or more classes of bylaws:
+- (c) provide for a land transport record to be created for 1 or more bylaws or 1 or more classes of bylaws:
+- (d) provide for the consequences of a land transport record being created for a bylaw, which may include amending, replacing, or revoking the bylaw:
+- (e) specify the circumstances in which the Registrar is required or authorised to create a land transport record, amend a land transport record, or remove a land transport record from the register (including, for example, any criteria that the land transport record must satisfy, or any criteria the Registrar must consider before doing so):
+- (f) specify any information the Registrar must record in the register for a land transport record:
+- (g) prescribe when, or the circumstances in which, the Registrar is not required to operate the register:
+- (h) provide for any limitations on, or requirements for, accessing or searching the register, or making copies of information in the register (including, for example, the requirement to pay a fee or charge):
+- (i) provide for any notices, records, certificates, or other information that must be given, kept, or produced in relation to a land transport record or the register:
+- (j) prescribe the persons or class of persons the Registrar must inform if the Registrar amends or revokes a land transport record:
+- (k) provide for the consequences if a land transport record—
+  - (i) conflicts with or duplicates a bylaw; or
+  - (ii) conflicts with any other secondary legislation made under a land transport Act:
+- (l) prescribe transitional or savings provisions relating to land transport records.
+
+(2) The following provisions do not apply when amending, replacing, or revoking a bylaw in accordance with regulations made for the purposes of subsection (1)(d), (k), or (l):
+
+- (a) [section 22AD](#DLM2609708):
+- (b) [section 156](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002.
+
+(3) In this section, **bylaw**—
+
+- (a) means a bylaw, or part of a bylaw, made by a road controlling authority—
+  - (i) under any enactment (including [section 22AB](#DLM2609705)); and
+  - (ii) whether made before or after regulations made for the purposes of subsection (1)(a), (b), or (c); and
+- (b) includes any decision or resolution made under a bylaw referred to in paragraph (a) (for example, a resolution under [section 22AB(3)](#DLM2609705) of this Act); and
+- (c) includes any resolution made under [section 22AB(3A)](#DLM2609705).
+
+<details><summary>Amendment history</summary>
+
+- Section 168AAA: inserted, on 1 September 2020, by [section 120](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS346336) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -11057,6 +11307,276 @@ The functions of the Minister under this Act are—
 
 </details>
 
+### Register of land transport records
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411535"></a>
+
+#### 200A Interpretation
+
+In [sections 200B to 200O](#LMS411536), unless the context otherwise requires,—
+
+**bylaw** has the meaning given in [section 168AAA(3)](#LMS411493)
+
+**register** means the register of land transport records established by [section 200E](#LMS411539)
+
+**Registrar** means the Agency
+
+**regulations** means any regulations made for the purposes of [section 167(1)(mf)](#DLM435407), including for any purpose set out in [section 168AAA](#LMS411493).
+
+<details><summary>Amendment history</summary>
+
+- Section 200A: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411536"></a>
+
+#### 200B Secondary legislation may require creation of land transport record
+
+(1) Secondary legislation made under a land transport Act may require that a land transport record be created for a decision or other thing made or done in accordance with that legislation.
+
+(2) Subsection (1) applies only if the decision or other thing falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493) of this Act.
+
+(3) Nothing in subsection (1) limits any other power in a land transport Act in relation to secondary legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 200B: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411537"></a>
+
+#### 200C Land transport records must be created for certain bylaws
+
+(1) A land transport record must be created for a bylaw.
+
+(2) Subsection (1) applies only if—
+
+- (a) regulations made for the purpose of [section 168AAA(1)(b)](#LMS411493) require that a record be created; and
+- (b) the bylaw falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493).
+
+<details><summary>Amendment history</summary>
+
+- Section 200C: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411538"></a>
+
+#### 200D Land transport records may be created for certain bylaws
+
+(1) A land transport record may be created for a bylaw.
+
+(2) Subsection (1) applies only if—
+
+- (a) regulations made for the purpose of [section 168AAA(1)(c)](#LMS411493) provide for a record to be created; and
+- (b) the bylaw falls within a category of decisions or other things specified in regulations made for the purpose of [section 168AAA(1)(a)](#LMS411493).
+
+<details><summary>Amendment history</summary>
+
+- Section 200D: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411539"></a>
+
+#### 200E Register of land transport records
+
+(1) A register called the register of land transport records is established.
+
+(2) The Registrar must keep and operate the register in accordance with—
+
+- (a) [sections 200F to 200O](#LMS411540); and
+- (b) the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 200E: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411540"></a>
+
+#### 200F Purpose of register
+
+The purpose of the register is—
+
+- (a) to create legally enforceable obligations (as set out in [section 200H(2)](#LMS411542)); and
+- (b) to provide a public record of land transport records; and
+- (c) to enable any person to access, or get copies of, land transport records; and
+- (d) to assist or enable any person to perform or exercise the person’s functions, powers, or duties under this Act or any other land transport Act (for example, to commence proceedings against a person for exceeding a speed limit).
+
+<details><summary>Amendment history</summary>
+
+- Section 200F: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411541"></a>
+
+#### 200G When Registrar must create land transport record
+
+(1) This section applies if a land transport record—
+
+- (a) is required to be created for a decision or other thing in accordance with [section 200B](#LMS411536) or [200C](#LMS411537); or
+- (b) is authorised to be created for a decision or other thing in accordance with [section 200D](#LMS411538).
+
+(2) The Registrar must create a land transport record for the decision or other thing if—
+
+- (a) any relevant criteria specified by the regulations are satisfied; and
+- (b) the Registrar has received the necessary information submitted under [section 200L](#LMS411546).
+
+<details><summary>Amendment history</summary>
+
+- Section 200G: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411542"></a>
+
+#### 200H Effect of land transport record
+
+(1) A land transport record has effect only on and from the day after it is created, unless any later date is specified in the record, in which case it has effect on and from that later date.
+
+(2) A land transport record is the source of any legally enforceable obligation (not the decision or other thing for which the land transport record has been created).
+
+<details><summary>Amendment history</summary>
+
+- Section 200H: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411543"></a>
+
+#### 200I Contents of register
+
+(1) The Registrar must record in the register the prescribed information for each land transport record.
+
+(2) The Registrar may record in the register any other information the Registrar considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 200I: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411544"></a>
+
+#### 200J Operation, access, and search of register
+
+(1) The register may be kept in any manner that the Registrar thinks fit provided it permits the contents to be readily accessed or reproduced in usable form.
+
+(2) The register must be operated at all times unless—
+
+- (a) the Registrar suspends its operation (in whole or in part)—
+  - (i) for maintenance purposes; or
+  - (ii) in response to technical difficulties; or
+  - (iii) to ensure the security or integrity of the register; or
+- (b) the regulations prescribe otherwise.
+
+(3) Any person may access or search the register, or make copies of information in the register, except to the extent that—
+
+- (a) the Registrar suspends its operation in accordance with subsection (2); or
+- (b) the regulations provide otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 200J: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411545"></a>
+
+#### 200K Amendments to register
+
+(1) The Registrar may amend the register if the Registrar is satisfied at any time that the register—
+
+- (a) contains a typographical error or a mistake; or
+- (b) omits information that is required or permitted to be included in the register.
+
+(2) The Registrar must amend the register—
+
+- (a) if the regulations require the Registrar to do so; or
+- (b) to give effect to an order or a direction of a court.
+
+<details><summary>Amendment history</summary>
+
+- Section 200K: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411546"></a>
+
+#### 200L Submitting information to Registrar
+
+(1) A person submitting information to the Registrar for the purpose of creating a land transport record must submit the following information:
+
+- (a) information required by the regulations; and
+- (b) any other information required by the Registrar.
+
+(2) For the purpose of subsection (1), the Registrar may—
+
+- (a) specify how the person must submit the information:
+- (b) require the person submitting the information to confirm that any legal requirements in relation to the decision or other thing have been satisfied (for example, that consultation has been properly undertaken).
+
+<details><summary>Amendment history</summary>
+
+- Section 200L: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411547"></a>
+
+#### 200M Registrar must notify person that record created
+
+Once a land transport record is created, the Registrar must notify the person that submitted the information in relation to the record of that fact.
+
+<details><summary>Amendment history</summary>
+
+- Section 200M: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411548"></a>
+
+#### 200N Registrar may notify record or changes to register
+
+(1) The Registrar must inform the persons or class of persons prescribed in the regulations if the Registrar amends or revokes a land transport record.
+
+(2) The Registrar may also give notice of the following matters to any person or class of persons or to the public generally:
+
+- (a) that a land transport record has been created:
+- (b) that changes have been made to the register.
+
+(3) The Registrar may inform or give notice in any manner that the Registrar thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 200N: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
+<a id="LMS411549"></a>
+
+#### 200O Certified copy of information on register
+
+(1) The Registrar must provide a copy, or a certified copy, of any information on the register to any person who applies for it and pays the prescribed fee or charge (if any).
+
+(2) A certified copy of information on the register purporting to be signed by the Registrar is conclusive evidence for all purposes that the information in the certified copy is entered in the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 200O: inserted, on 1 September 2020, by [section 123](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286824) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
+
+</details>
+
 ### Use of outside agencies in performance of functions
 
 <details><summary>Amendment history</summary>
@@ -11225,6 +11745,21 @@ The functions of the Minister under this Act are—
 - Section 208(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(6): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 208(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+
+</details>
+
+<a id="LMS411620"></a>
+
+#### 208A Agency is enforcement officer for certain infringement offences
+
+For the purposes of issuing an infringement notice under [section 139](#DLM435155), the Agency is an enforcement officer where—
+
+- (a) the infringement offence to which the notice relates is a moving vehicle offence; and
+- (b) the alleged offence was detected by approved vehicle surveillance equipment (whether the equipment is owned or operated by the Agency or some other person).
+
+<details><summary>Amendment history</summary>
+
+- Section 208A: inserted, on 1 September 2020, by [section 125](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286827) of the Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48).
 
 </details>
 
@@ -13557,6 +14092,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 2](../2020/48-land-transport-nzta-legislation-amendment-act-2020.md#LMS286831)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
