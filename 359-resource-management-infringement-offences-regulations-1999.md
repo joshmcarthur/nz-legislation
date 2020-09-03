@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Resource Management (Infringement Offences) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2010-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/359-resource-management-infringement-offences-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/359/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2010
+**Version as at:** 3 September 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 11th day of October 1999
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
+Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -44,13 +44,27 @@ Pursuant to [section 360(1)(ba) and (bb)](../../../act/public/1991/69-resource-m
 
 #### 2 Infringement offences
 
-Those offences under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) listed in [Schedule 1](#DLM300060) are infringement offences for the purposes of [sections 343A to 343D](../../../act/public/1991/69-resource-management-act-1991.md#DLM239067) of that Act.
+(1) Those offences under the [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) listed in [Schedule 1](#DLM300060) are infringement offences for the purposes of [sections 343A to 343D](../../../act/public/1991/69-resource-management-act-1991.md#DLM239067) of that Act.
+
+(2) Non-compliance with a provision of the [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) listed in [Schedule 1A](#LMS412570) is an infringement offence for the purposes of [sections 343A to 343D](../../../act/public/1991/69-resource-management-act-1991.md#DLM239067) of the Resource Management Act 1991.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): inserted, on 3 September 2020, by [regulation 20(2)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
+
+</details>
 
 <a id="DLM300055"></a>
 
 #### 3 Infringement fees
 
-The fee specified in [Schedule 1](#DLM300060) for each offence is the infringement fee for that offence.
+The fee specified in [Schedules 1](#DLM300060) and [1A](#LMS412570) for each offence is the infringement fee for that offence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 3 September 2020, by [regulation 20(3)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
+
+</details>
 
 <a id="DLM300056"></a>
 
@@ -80,7 +94,7 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 ## Schedule 1 Infringement offences and fees
 
-[rr 2](#DLM300054), [3](#DLM300055)
+[rr 2(1)](#DLM300054), [3](#DLM300055)
 
 | **Offence specified as infringement offence** | **General description of offence** | **Infringement fee for offence**<br>**($)** |
 | --- | --- | --- |
@@ -106,6 +120,40 @@ Every infringement offence reminder notice issued under [section 343C(4)](../../
 
 </details>
 
+<a id="LMS412570"></a>
+
+## Schedule 1A Infringement offences and fees under Resource Management (Stock Exclusion) Regulations 2020
+
+[rr 2(2)](#DLM300054), [3](#DLM300055)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 3 September 2020, by [regulation 20(4)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
+
+</details>
+
+| **Infringement offence provision** | **General description of offence** | **Infringement fee for offence by natural person ($)** | **Infringement fee for offence by non-natural person ($)** | **Infringement fee per animal\* ($)** |
+| --- | --- | --- | --- | --- |
+| [Regulation 9(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379914) | Non-compliance with regulation 9(a) (failure to exclude dairy cattle from lakes or wide rivers) | 2,000 | 4,000 | 100 |
+| [Regulation 9(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379914) | Non-compliance with regulation 9(b) (failure to comply with water crossing requirements for dairy cattle) | 2,000 | 4,000 | 100 |
+| [Regulation 10(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379915) | Non-compliance with regulation 10(a) (failure to exclude pigs from lakes or wide rivers) | 2,000 | 4,000 | 100 |
+| [Regulation 10(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379915) | Non-compliance with regulation 10(b) (failure to comply with water crossing requirements for pigs) | 2,000 | 4,000 | 100 |
+| [Regulation 11(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379916) | Non-compliance with regulation 11(a) (failure to exclude dairy support cattle from lakes or wide rivers) | 2,000 | 4,000 | 100 |
+| [Regulation 11(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379916) | Non-compliance with regulation 11(b) (failure to comply with water crossing requirements for dairy support cattle) | 2,000 | 4,000 | 100 |
+| [Regulation 12(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379917) | Non-compliance with regulation 12(a) (failure to exclude from lakes or wide rivers beef cattle that intensively graze) | 2,000 | 4,000 | 100 |
+| [Regulation 12(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379917) | Non-compliance with regulation 12(b) (failure to comply with water crossing requirements for beef cattle that intensively graze) | 2,000 | 4,000 | 100 |
+| [Regulation 13](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379918) | Non-compliance with regulation 13 (failure to exclude from lakes or wide rivers deer that intensively graze) | 2,000 | 4,000 | 100 |
+| [Regulation 14(a)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379919) | Non-compliance with regulation 14(a) (failure to exclude beef cattle on low slope land from lakes or wide rivers) | 2,000 | 4,000 | 100 |
+| [Regulation 14(b)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379919) | Non-compliance with regulation 14(b) (failure to comply with water crossing requirements for beef cattle on low slope land) | 2,000 | 4,000 | 100 |
+| [Regulation 15](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379920) | Non-compliance with regulation 15 (failure to exclude deer on low slope land from lakes and wide rivers) | 2,000 | 4,000 | 100 |
+| [Regulation 16](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379922) | Non-compliance with regulation 16 (failure to exclude stock from natural wetland identified in regional or district plan operative on the commencement date) | 2,000 | 4,000 | 100 |
+| [Regulation 17](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379923) | Non-compliance with regulation 17 (failure to exclude stock from natural wetland supporting threatened species) | 2,000 | 4,000 | 100 |
+| [Regulation 18](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379924) | Non-compliance with regulation 18 (failure to exclude stock on low slope land from natural wetland of 0.05 hectares or more) | 2,000 | 4,000 | 100 |
+
+|  |
+| --- |
+| \*The infringement fee of $100 for each animal to which the non-compliance relates must not exceed $2,000 in any case. |
+
 <a id="DLM300063"></a>
 
 ## Schedule 2 Form of infringement notice
@@ -129,7 +177,7 @@ You are alleged to have committed an infringement offence against the [Resource 
 
 ###### Details of alleged infringement offence
 
-Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened:  \_\_\_\_
+Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) not complied with:  \_\_\_\_
 
 Nature of infringement:
 
@@ -249,6 +297,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 3 September 2020, by [regulation 20(5)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(2)(b)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 2: amended, on 30 September 2010, by [regulation 5(3)(a)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181608) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -308,7 +357,7 @@ You are alleged to have committed an infringement offence against the [Resource 
 
 ###### Details of alleged infringement offence
 
-Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened:  \_\_\_\_
+Section of [Resource Management Act 1991](../../../act/public/1991/69-resource-management-act-1991.md#DLM230264) contravened or provision of [Resource Management (Stock Exclusion) Regulations 2020](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379868) not complied with:  \_\_\_\_
 
 Nature of infringement:
 
@@ -425,6 +474,7 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 3 September 2020, by [regulation 20(6)](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927) of the Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(2)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(3)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
 - Schedule 3: amended, on 30 September 2010, by [regulation 6(4)](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181609) of the Resource Management (Infringement Offences) Amendment Regulations 2010 (SR 2010/280).
@@ -437,58 +487,31 @@ Full details of your rights and obligations are set out in [sections 340](../../
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 October 1999.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Resource Management (Infringement Offences) Regulations 1999. The reprint incorporates all the amendments to the regulations as at 30 September 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Resource Management (Infringement Offences) Regulations 1999 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Resource Management (Stock Exclusion) Regulations 2020 (LI 2020/175): [regulation 20](../2020/175-resource-management-stock-exclusion-regulations-2020.md#LMS379927)
 
 [Resource Management (Infringement Offences) Amendment Regulations 2010](../2010/280-resource-management-infringement-offences-amendment-regulations-2010.md#DLM3181600) (SR 2010/280)
 
-[Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006](../2003/385-resource-management-infringement-offences-amendment-regulations-2003.md#DLM235765) (SR 2006/267)
+[Resource Management (Infringement Offences) Amendment Regulations (No 2) 2006](../2006/267-resource-management-infringement-offences-amendment-regulations-no-2-2006.md#DLM407144) (SR 2006/267)
 
 [Resource Management (Infringement Offences) Amendment Regulations 2006](../2006/100-resource-management-infringement-offences-amendment-regulations-2006.md#DLM378563) (SR 2006/100)
 
