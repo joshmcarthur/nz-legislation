@@ -10,9 +10,9 @@ gazetted: "2003-07-03"
 
 # Resource Management (Forms, Fees, and Procedure) Regulations 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2018-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/153-resource-management-forms-fees-and-procedure-regulations-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/153/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2018
+**Version as at:** 3 September 2020
 
 Silvia Cartwright, Governor-General
 
@@ -126,18 +126,20 @@ In the following table, the forms listed in column 1 must generally be followed 
 | [3](#DLM195854) | [57](../../../act/public/1991/69-resource-management-act-1991.md#DLM233379) | Submission on proposal concerning New Zealand coastal policy statement |
 | *Regional policy statements, regional plans, and district plans* |  |  |
 | [4](#DLM195857) | [Clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 | Public notice of proposed policy statement or plan, change, or variation |
-| [4A](#DLM7445852) | [80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [Part 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240122) of Schedule 1 | Public notice of proposed policy statement or plan or change using the collaborative planning process |
+| [4A](#DLM7445852) | [80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 | Public notice of proposed policy statement or plan or change using the freshwater planning process |
 | [4B](#DLM7445853) | [80B](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236567) and [80C](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236574) and [Part 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240137) of Schedule 1 | Public notice of proposed policy statement or plan or change using the streamlined planning process |
 | [4C](#DLM7445854) | [Clauses 5A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7238808), [16A](../../../act/public/1991/69-resource-management-act-1991.md#DLM241284), and [21](../../../act/public/1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 | Notice of proposed change or variation to a policy statement or plan, to persons directly affected |
 | [5](#DLM195860) | [Clause 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM241221) of Schedule 1 | Submission on publicly notified proposal for policy statement or plan, change, or variation |
 | [6](#DLM195863) | [Clause 8](../../../act/public/1991/69-resource-management-act-1991.md#DLM241225) of Schedule 1 | Further submission in support of, or in opposition to, submission on publicly notified proposed plan |
 | [7](#DLM195868) | [Clause 14(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) of Schedule 1 | Notice of appeal to Environment Court against decision on proposed policy statement or plan |
-| [7B](#DLM7445855) | [80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557), [clause 60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) and [Part 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM7240122) of Schedule 1 | Notice of appeal by way of rehearing in the Environment Court against decision on proposed policy statement or plan or change or variation made through the collaborative planning process |
 | [7C](#DLM7445856) | [80B](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236567) and [80C](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236574), and [clause 94](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239729) of Schedule 1 | Notice of appeal to Environment Court against Schedule 1 decision made by requiring or heritage protection authority through streamlined planning process |
 | [8](#DLM195873) | [Clause 14(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) of Schedule 1 | Notice of appeal to Environment Court against decision of requiring authority or heritage protection authority on proposed policy statement or plan |
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6: amended, on 3 September 2020, by [regulation 4(1)(a)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379727) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
+- Regulation 6: amended, on 3 September 2020, by [regulation 4(1)(b)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379727) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
+- Regulation 6: amended, on 3 September 2020, by [regulation 4(2)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379727) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Regulation 6: amended, on 14 September 2017, by [regulation 6](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399117) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Regulation 6: amended, on 1 November 2010, by [regulation 4(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134107) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Regulation 6: amended, on 1 November 2010, by [regulation 4(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134107) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -152,7 +154,7 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 #### 7 Requirements for serving notice of appeal against decision on proposed policy statements or plan
 
-(1) A person who appeals a decision under [clause 14(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) or [60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) of Schedule 1 of the Act must, after lodging either [form 7](#DLM195868) or [form 7B](#DLM7445855) (as appropriate) with the Environment Court, serve a copy of that form on—
+(1) A person who appeals a decision under [clause 14(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM241261) or [60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) of Schedule 1 of the Act must, after lodging [form 7](#DLM195868) with the Environment Court, serve a copy of that form on—
 
 - (a) the local authority that made the decision, within 30 working days of being served with a notice of the decision; and
 - (b) if the appeal relates to a regional coastal plan, the Minister of Conservation, within 30 working days of being served with a notice of the decision; and
@@ -162,8 +164,8 @@ In the following table, the forms listed in column 1 must generally be followed 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(1): amended, on 3 September 2020, by [regulation 5](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379728) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Regulation 7(1): amended, on 14 September 2017, by [regulation 7(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399119) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
-- Regulation 7(1): amended, on 14 September 2017, by [regulation 7(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399119) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
 
@@ -1034,6 +1036,36 @@ An amendment made by the [Resource Management (Forms, Fees, and Procedure) Amend
 
 (2) [Regulation 35](#DLM195842) continues to apply to proceedings commenced in the Environment Court prior to the commencement of the amendment regulations as if the amendment regulations had not replaced regulation 35.
 
+<a id="LMS412581"></a>
+
+## Part 2 Provision relating to Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 3 September 2020, by [regulation 6](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379729) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
+
+</details>
+
+<a id="LMS412580"></a>
+
+#### 4 Specified matters subject to transitional arrangements
+
+(1) An amendment made by the [Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379720) (the **amendment regulations**) does not apply in respect of a matter specified in subclause (2).
+
+(2) The specified matters are—
+
+- (a) a review of conditions of a consent, in relation to which notice has been served on the consent holder before the commencement of the amendment regulations:
+- (b) a plan, a policy statement, a change or variation (including a change to a regional policy statement, a request for a change to a regional policy statement, and a variation to a proposed regional policy statement), or a freshwater planning instrument that has been notified before the commencement of the amendment regulations:
+- (c) a matter that has been lodged with a local authority or the EPA, or called in by the Minister, before the commencement of the amendment regulations:
+- (d) an abatement notice that has been issued before the commencement of the amendment regulations:
+- (e) an appeal that has been lodged with the Environment Court before the commencement of the amendment regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 3 September 2020, by [regulation 6](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379729) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
+
+</details>
+
 <a id="DLM195846"></a>
 
 ## Schedule 1 Forms
@@ -1243,31 +1275,35 @@ You must publish this notice in full on a freely accessible Internet site. A sho
 
 <a id="DLM7445852"></a>
 
-### 4A Public notice of \[*name of proposed policy statement, plan, or change*\] using collaborative planning process
+### 4A Public notice of \[*name of proposed freshwater planning instrument*\] using freshwater planning process
 
-[Section 80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [clause 49](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239182) of Schedule 1, Resource Management Act 1991
+[Section 80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [clause 5](../../../act/public/1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1, Resource Management Act 1991
 
-- (1) \[*Name of local authority*\] has prepared *or* accepted *or* adopted the following proposed policy statement (*or* the following proposed plan *or* a change proposed to the following policy statement *or* plan, *or* a variation to the following proposed policy statement *or* a variation to the following proposed plan prepared in accordance with the collaborative planning process *or* a variation to a change proposed to the following policy statement *or* plan) (the **proposal**):
+\[*Name of local authority*\] has prepared *or* accepted *or* adopted the following freshwater planning instrument (the **proposal**):
 
-  \[*Name of proposed or existing policy statement or plan*.\]
+\[*Name of proposed freshwater planning instrument*.\]
 
-  \[*Describe*—
+\[*Describe the freshwater planning instrument*.\]
 
-  - *the proposed policy statement or plan; or*
-  - *the change proposed to the existing policy statement or plan; or*
-  - *the variation to the proposed policy statement or the proposed plan or the variation to a change proposed to the existing policy statement or plan*.\]
-- (2) The proposal may be inspected or purchased at \[*website address*\] or \[*place*\]. Please contact \[*name of person handling queries and contact details*\] if you have any questions about the proposal.
-- (3) The following persons may make a submission on the proposal:
-  - the local authority, in its own area; and
-  - any other person, but if the person could gain an advantage in trade competition through the submission, then the person may do so only if the person is directly affected by an effect of the proposal that—
-    - adversely affects the environment; and
-    - does not relate to trade competition or the effects of trade competition.
-- (4) You may make a submission on the proposal by sending an electronic or a written submission to \[*name of local authority*\] at \[*email and physical address and other contact details*\]. The submission must be in [form 5](#DLM195860) and must state whether or not you wish to be heard on your submission. Copies of this form are available at \[*website address*\] or \[*name of local authority*\].
-- (5) Submissions must be received by \[*closing date, which must be at least 40 working days after publication of this notice for a proposed policy statement or plan and at least 20 working days after publication of this notice for a change proposed to a policy statement or plan, or a variation to a proposed policy statement or plan, or a variation to a change*\].
-- (6) The process for public participation in the consideration of the proposal made using the collaborative planning process is different to the standard process. You can find further detail of the process at \[*website address for the notification and collaborative planning process*\].
-- (7) A collaborative group, an iwi authority, a person who made a submission, and a relevant requiring authority or heritage protection authority that provided comments or a submission in relation to the proposal—
-  - may appeal the decision by way of rehearing in the Environment Court in the specific circumstances outlined in [clause 60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) of Schedule 1 of the Resource Management Act 1991 (the **Act**):
-  - may appeal to the Environment Court against the decision on points of law only if there is no right of appeal in relation to that matter under [clause 60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193).
+\[*State*—
+
+- (a) *whether all or part of the instrument is subject to the freshwater planning process; and*
+- (b) *if applicable,—*
+  - (i) *which part will undergo the freshwater planning process and the reasons why; and*
+  - (ii) *which part will undergo the processes in Part 1 of Schedule 1 of the Act and the reasons why*.\]
+
+The proposal may be inspected or purchased at \[*Internet site address*\] or \[*place*\]. Please contact \[*name of person handling queries and contact details*\] if you have any questions about the proposal.
+
+The following persons may make a submission on the proposal:
+
+- the local authority, in its own area; and
+- any other person, but if the person could gain an advantage in trade competition through the submission, then the person may do so only if the person is directly affected by an effect of the proposal that—
+  - adversely affects the environment; and
+  - does not relate to trade competition or the effects of trade competition.
+
+A person may make a submission on the proposal by sending an electronic or a written submission to \[*name of local authority*\] at \[*email and physical address and other contact details*\]. The submission must be in [form 5](#DLM195860) and must state whether or not the person wishes to be heard on their submission. Copies of this form are available at \[*Internet site address*\] or \[*name of local authority*\].
+
+Submissions must be received by \[*closing date, which must be at least 40 working days after publication of this notice for a proposed policy statement or plan and at least 20 working days after publication of this notice for a change proposed to a policy statement or plan, or a variation to a proposed policy statement or plan, or a variation to a change*\].
 
 Date:
 
@@ -1275,13 +1311,13 @@ Date:
 
 |  |
 | --- |
-| \*A signature is not required if you give your written notice by electronic means. |
+| \*A signature is not required if a person gives their written notice by electronic means. |
 
 Position:
 
 On behalf of:
 
-\*Electronic address for service of person giving written approval:
+\*Electronic address for service of local authority:
 
 \*Telephone:
 
@@ -1291,17 +1327,24 @@ On behalf of:
 
 |  |
 | --- |
-| \*If the address for service and other contact details are the same as those for the submission, you may just cross-refer to those details. |
+| \*If the address for service and other contact details are the same as those for the submission, a person may just cross-refer to those details. |
+
+###### Note regarding appeals
+
+Following its hearing of submissions on the proposal, a freshwater hearings panel makes recommendations to the regional council. The regional council must accept or reject each recommendation. Appeal rights in relation to the freshwater planning instrument are dependent on whether the regional council accepts or rejects the recommendations of the freshwater hearings panel.
+
+A person who made a submission on a freshwater instrument—
+
+- may appeal to the Environment Court against a rejected recommendation in the specific circumstances outlined in [clause 55](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239188) of Schedule 1 of the Act:
+- may appeal to the High Court on points of law in relation to an accepted recommendation in the specific circumstances outlined in [clause 56](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239189) of Schedule 1 of the Act.
 
 ###### Note to local authority
 
-You must publish this notice in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
-
-Note you must provide a link to an outline of the collaborative planning process when you give electronic public notice of a proposed policy statement, plan, or change using the collaborative planning process.
+This notice must be published in full on a freely accessible Internet site. A short summary of the notice, along with the details of the Internet site where the notice can be accessed, must be published in 1 or more newspapers circulating in the entire area likely to be affected by the matter to which the notice relates.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 4A: inserted, on 14 September 2017, by [regulation 15(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 4A: replaced, on 3 September 2020, by [regulation 7(2)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 
 </details>
 
@@ -1381,7 +1424,7 @@ You must provide a link to the direction for the streamlined planning process be
 
   - *the change proposed to the existing policy statement or plan; or*
   - *the variation to a change proposed to the existing policy statement or plan.*\]
-- (2) The proposal may be inspected or purchased at \[*website address*\] or \[*place*\] and is publicly available in the central public library of \[*the relevant region or district*\]. Please contact \[*name of person handling queries and contact details*\] if you have any questions about the change or variation.
+- (2) The proposal may be inspected or purchased at \[*website address*\] or \[*place*\]. Please contact \[*name of person handling queries and contact details*\] if you have any questions about the change or variation.
 - (3) Only persons who are given limited notification under [clause 5A(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7238808) of Schedule 1 of the Resource Management Act 1991 (the **Act**) or who are listed below may make a submission on this proposal:
   - the Minister for the Environment:
   - for a change to, or a variation of, a regional coastal plan, the Minister of Conservation and the Director-General of Conservation:
@@ -1440,6 +1483,7 @@ Date:
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 4C: inserted, on 14 September 2017, by [regulation 15(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 4C: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 
 </details>
 
@@ -1484,17 +1528,6 @@ My submission is:
 - *whether you support or oppose the specific provisions or wish to have them amended; and*
 - *reasons for your views*\].
 
-\*\[*If your submission relates to a proposed policy statement or plan prepared or changed using the collaborative planning process, you must indicate the following:*
-
-- *whether you consider that the proposed plan or policy statement or change fails to give effect to a consensus position and therefore how it should be modified; or*
-- *in the case that your submission addresses a point on which the collaborative group did not reach a consensus position, how that provision in the plan or policy statement should be modified*\].
-
-|  |
-| --- |
-| \*This paragraph may be deleted if the proposal is not subject to a collaborative planning process. |
-
-\*This paragraph may be deleted if the proposal is not subject to a collaborative planning process.
-
 I seek the following decision from the local authority:
 
 \[*give precise details*\].
@@ -1536,6 +1569,7 @@ Please note that your submission (or part of your submission) may be struck out 
 
 - Schedule 1 form 5 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 5: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 5: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 5: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -1570,12 +1604,6 @@ I support (*or* oppose) the submission of:
 The particular parts of the submission I support (*or* oppose) are:
 
 \[*clearly indicate which parts of the original submission you support or oppose, together with any relevant provisions of the proposal*\].
-
-*Complete the following if your submission relates to a proposed policy statement or plan or change prepared using the collaborative planning process:*
-
-The particular parts of the submission I support (or oppose) are:
-
-\[*Clearly indicate which parts of the original submission you support or oppose, and how they relate to the collaborative group consensus positions, and identify any relevant provisions of the proposal*.\]
 
 The reasons for my support (*or* opposition) are:
 
@@ -1617,8 +1645,8 @@ If you are making a submission to the Environmental Protection Authority, you sh
 
 - Schedule 1 form 6 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 6 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 6: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 6: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
-- Schedule 1 form 6: amended, on 14 September 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 6: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 - Schedule 1 form 6: amended, on 1 June 2006, by [regulation 10(2)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 - Schedule 1 form 6: amended, on 1 June 2006, by [regulation 10(3)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
@@ -1641,7 +1669,7 @@ I, \[*full name*\], appeal against a decision (*or* part of a decision) of \[*na
 
 I made a submission on that policy statement (*or* plan *or* change *or* variation).
 
-I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421551) of the Resource Management Act 1991.
+I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421551) of the Act.
 
 |  |
 | --- |
@@ -1654,14 +1682,14 @@ I am/am not\* a trade competitor for the purposes of [section 308D](../../../act
 
 |  |
 | --- |
-| \*Delete entire paragraph if you are not a trade competitor. |
+| \*Omit paragraph if you are not a trade competitor. |
 | †Select one. |
 
 I received notice of the decision on \[*date*\].
 
 The decision was made by \[*name of authority*\].
 
-The decision (*or* part of the decision) that I am appealing is:
+The decision (*or* part of the decision) that I am appealing against is:
 
 \[*state*—
 
@@ -1670,7 +1698,7 @@ The decision (*or* part of the decision) that I am appealing is:
 
 The reasons for the appeal are as follows:
 
-\[*set out why you are appealing the decision or part of the decision and give reasons for your views*\].
+\[*set out why you are appealing against the decision or part of the decision and give reasons for your views*\].
 
 I seek the following relief:
 
@@ -1687,24 +1715,39 @@ I attach the following documents\* to this notice:
 | --- |
 | \*These documents constitute part of this form and, as such, must be attached to both copies of the notice lodged with the Environment Court. The appellant does not need to attach a copy of a regional or district plan or policy statement. In addition, the appellant does not need to attach copies of the submission and decision to the copies of the notice served on other persons if the copy served lists these documents and states that copies may be obtained, on request, from the appellant. |
 
-\_\_\_\_ <br>Signature of appellant<br>(*or* person authorised to sign<br> on behalf of appellant)
+Date:
 
-\_\_\_\_ <br>Date
+<br>Signature of appellant:<br>(*or* person authorised to sign<br> on behalf of appellant)
 
 Address for service of appellant:<br>Telephone:<br>Fax/email:<br>Contact person: \[*name and designation, if applicable*\]
 
 ###### Note to appellant
+
+###### Appeals other than in relation to freshwater planning instruments
 
 You may appeal only if—
 
 - you referred in your submission or further submission to the provision or matter that is the subject of your appeal; and
 - in the case of a decision relating to a proposed policy statement or plan (as opposed to a variation or change), your appeal does not seek withdrawal of the proposed policy statement or plan as a whole.
 
-Your right to appeal may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Resource Management Act 1991.
+The Environment Court, when hearing an appeal relating to a matter included in a document under [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372) of the Act, may consider only the question of law raised.
 
-The Environment Court, when hearing an appeal relating to a matter included in a document under [section 55(2B)](../../../act/public/1991/69-resource-management-act-1991.md#DLM233372), may consider only the question of law raised.
+###### Appeals in relation to freshwater planning instruments
 
-You must lodge the original and 1 copy of this notice with the Environment Court within 30 working days of being served with notice of the decision to be appealed. The notice must be signed by you or on your behalf. You must pay the filing fee required by [regulation 35](#DLM195842) of the Resource Management (Forms, Fees, and Procedure) Regulations 2003.
+You may appeal only if—
+
+- you addressed in your submission or further submission the provision or matter that is the subject of your appeal; and
+- the relevant regional council rejected a recommendation of the freshwater hearings panel and decided an alternative solution which resulted in—
+  - (a) the provision or matter being included in the freshwater planning instrument; or
+  - (b) the provision or matter being excluded from the freshwater planning instrument.
+
+If a regional council decides to reject a recommendation of the freshwater hearings panel that is outside the scope of submissions, you may appeal to the Environment Court in respect of that decision or the alternative solution proposed by the council if you made a submission.
+
+###### Notes for all appeals
+
+Your right to appeal may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Act.
+
+You must lodge the original and 1 copy of this notice with the Environment Court within 30 working days of being served with notice of the decision to be appealed. The notice must be signed by you or on your behalf. You must pay the filing fee required by [regulation 35](#DLM195842).
 
 You must serve a copy of this notice on the local authority that made the decision and on the Minister of Conservation (if the appeal is on a regional coastal plan), within 30 working days of being served with a notice of the decision.
 
@@ -1712,7 +1755,7 @@ You must also serve a copy of this notice on every person who made a submission 
 
 Within 10 working days after lodging this notice, you must give written notice to the Registrar of the Environment Court of the name, address, and date of service for each person served with this notice.
 
-However, you may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Resource Management Act 1991 for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
+However, you may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Act for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
 
 ###### Advice to recipients of copy of notice of appeal
 
@@ -1725,13 +1768,13 @@ To become a party to the appeal, you must,—
 - within 15 working days after the period for lodging a notice of appeal ends, lodge a notice of your wish to be a party to the proceedings (in [form 33](#DLM196460)) with the Environment Court and serve copies of your notice on the relevant local authority and the appellant; and
 - within 20 working days after the period for lodging a notice of appeal ends, serve copies of your notice on all other parties.
 
-Your right to be a party to the proceedings in the court may be limited by the trade competition provisions in [section 274(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237755) and [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Resource Management Act 1991.
+Your right to be a party to the proceedings in the court may be limited by the trade competition provisions in [section 274(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237755) and [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Act.
 
-You may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Resource Management Act 1991 for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
+You may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Act for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
 
 ###### \*How to obtain copies of documents relating to appeal
 
-The copy of this notice served on you does not attach a copy of the appellant's submission and (*or* or) the decision (*or* part of the decision) appealed. These documents may be obtained, on request, from the appellant.
+The copy of this notice served on you does not have attached a copy of the appellant's submission and (*or* or) the decision (*or* part of the decision) appealed. These documents may be obtained, on request, from the appellant.
 
 |  |
 | --- |
@@ -1743,11 +1786,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 7 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
-- Schedule 1 form 7: amended, on 3 March 2015, by [regulation 5(1)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327659) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
-- Schedule 1 form 7: amended, on 3 March 2015, by [regulation 5(2)](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327659) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
-- Schedule 1 form 7: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
-- Schedule 1 form 7: amended, on 1 June 2006, by [regulation 10(4)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
+- Schedule 1 form 7: replaced, on 3 September 2020, by [regulation 7(3)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 
 </details>
 
@@ -1801,154 +1840,13 @@ You may make this request only in the period starting on the day on which the ap
 
 ### 7B Notice of appeal by way of rehearing in Environment Court against decision on proposed policy statement or plan or change or variation made through collaborative planning process
 
-[Section 80A](../../../act/public/1991/69-resource-management-act-1991.md#DLM7236557) and [Part 4](../../../act/public/1991/69-resource-management-act-1991.md#DLM232533) of Schedule 1, Resource Management Act 1991
-
-###### To the Registrar
-
-Environment Court
-
-Auckland, Wellington, and Christchurch
-
-- (1) I, \[*full name*\], appeal against a decision (*or* part of a decision) of \[*name of local authority*\] on the following policy statement (*or* plan *or* change *or* variation):
-
-  \[*Name of the proposed or existing policy statement or plan or change or variation to which the decision relates*.\]
-
-- (2) I/we\* made a submission (*or* comment *or* information to the Panel) on that policy statement (*or* plan *or* change *or* variation) in relation to the provision or matter that is the subject of this appeal.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) I am/am not\* a trade competitor for the purposes of [section 308D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421551) of the Resource Management Act 1991.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (4) \*I am/am not† directly affected by an effect of the subject of the appeal that—
-  - (a) adversely affects the environment; and
-  - (b) does not relate to trade competition or the effects of trade competition.
-
-  |  |
-  | --- |
-  | \*Omit this paragraph if you are not a trade competitor. |
-  | †Select one. |
-
-- (5) I received notice of the decision on \[*date*\].
-- (6) The decision was made by \[*name of authority*\].
-
-  The decision (*or* part of the decision) that I am appealing is:
-
-  \[*State—*
-
-  - *a summary of the decision or part of the decision; and*
-  - *the specific provision or matter that the decision includes in, or excludes from, the policy statement or plan or change or variation (or that the decision proposes to include or exclude)*.\]
-- (7) The reasons for the appeal are as follows:
-
-  \[*Set out why you are appealing the decision or part of the decision and give reasons for your views*.\]
-
-  \[*Select one and state*—
-
-  - the decision (*or* part of the decision) is inconsistent with the recommendations of the review panel under [clause 54](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239187) of Schedule 1 of the Resource Management Act 1991 (the **Act**).
-
-    \[*Give precise details*.\]
-
-  - The decision (*or* part of the decision) that I am appealing is related to a matter(s) in which the collaborative group did not reach a consensus position and—
-    - \*• has been included under [clause 46(2)(b)(ii)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239179) of Schedule 1 of the Act
-    - \*• was recommended by the review panel but opposed by the collaborative group under [clause 54(3)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239187) of Schedule 1 of the Act.
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-    \[*Give precise details*.\]
-
-  - the decision (*or* part of the decision) accepts (*or* rejects) a recommendation of the review panel under [clause 54(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239187) of Schedule 1 of the Act for a provision in the proposed plan in relation to a requirement, designation, or heritage order that the requiring authority or heritage protection authority did not support, or supported with changes under clause 54(4)(b) of Schedule 1 of the Act.
-
-    \[*Give precise details*.\]
-
-- (8) I seek the following relief:
-
-  \[*Give precise details*.\]
-
-- (9) I attach the following documents\* to this notice:
-  - (a) a copy of my submission (*or* further submission (with a copy of the submission opposed or supported by my further submission)):
-  - (b) a copy of the relevant decision (*or* part of the decision):
-  - (c) any other documents necessary for an adequate understanding of the appeal:
-  - (d) a list of names and addresses of persons to be served with a copy of this notice.
-
-  |  |
-  | --- |
-  | \*These documents constitute part of this form and, as such, must be attached to both copies of the notice lodged with the Environment Court.<br>The appellant does not need to attach a copy of a regional or district plan or policy statement. In addition, the appellant does not need to attach copies of the submission and decision to the copies of the notice served on other persons if the copy served lists these documents and states that copies may be obtained, on request, from the appellant. |
-
-Date:
-
-Signature of appellant (*or* person authorised to sign on behalf of appellant):
-
-Postal address (*or* alternative method of service under [section 352](../../../act/public/1991/69-resource-management-act-1991.md#DLM239099) of the Act).
-
-Telephone:
-
-Contact person: \[*name and designation, if applicable*\]
-
-###### Note to appellant
-
-You may appeal only if—
-
-- you referred in your submission or further submission to the provision or matter that is the subject of your appeal; or
-- in the case of a decision relating to a proposed policy statement or plan (as opposed to a variation or change), your appeal does not seek withdrawal of the proposed policy statement or plan as a whole.
-
-Your right to appeal is limited by [clause 60](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) of Schedule 1 of the Act.
-
-If you are a group or a person specified in [clause 60(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239193) of Schedule 1 of the Act, you may appeal to the Environment Court against a decision of a local authority made under [clause 55(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239188) of that schedule if there is no right of appeal in relation to that matter under clause 60 of that schedule.
-
-Your right to appeal may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Act.
-
-The Environment Court, when hearing an appeal under [clause 61](../../../act/public/1991/69-resource-management-act-1991.md#DLM7239194) of Schedule 1 of the Act, may consider only the question of law raised.
-
-You must lodge the original and 1 copy of this notice with the Environment Court within 30 working days after the local authority publicly notifies the decision being appealed. The notice must be signed by you or on your behalf. You must pay the filing fee required by [regulation 35](#DLM195842) of the Resource Management (Forms, Fees, and Procedure) Regulations 2003.
-
-You must serve a copy of this notice on the local authority within 30 working days after the local authority publicly notifies the decision, and on the Minister of Conservation (if the appeal is on a regional coastal plan) within 5 working days after the notice of appeal is lodged with the Environment Court.
-
-You must also serve a copy of this notice on every person who made a submission to which the appeal relates within 5 working days after the notice is lodged with the Environment Court.
-
-Within 10 working days after lodging this notice, you must give written notice to the Registrar of the Environment Court of the name, address, and date of service for each person served with this notice.
-
-However, you may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Act for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
-
-###### Advice to recipients of copy of notice of appeal
-
-*How to become party to proceedings*
-
-You may be a party to the appeal if you made a submission or a further submission on the matter of this appeal.
-
-To become a party to the appeal, you must,—
-
-- within 15 working days after the period for lodging a notice of appeal ends, lodge a notice of your wish to be a party to the proceedings (in [form 33](#DLM196460)) with the Environment Court and serve copies of your notice on the relevant local authority and the appellant; and
-- within 20 working days after the period for lodging a notice of appeal ends, serve copies of your notice on all other parties.
-
-Your right to be a party to the proceedings in the court may be limited by the trade competition provisions in [section 274(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM237755) and [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Act.
-
-You may apply to the Environment Court under [section 281](../../../act/public/1991/69-resource-management-act-1991.md#DLM237795) of the Act for a waiver of the above timing or service requirements (*see* [form 38](#DLM196479)).
-
-###### \*How to obtain copies of documents relating to appeal
-
-The copy of this notice served on you does not have attached a copy of the appellant's submission *or* the decision *or* part of the decision† appealed. These documents may be obtained, on request, from the appellant.
-
-|  |
-| --- |
-| \*Omit this paragraph if the documents are attached to copies of the notice of appeal served on other persons. |
-| † Select one. |
-
-###### Advice
-
-If you have any questions about this notice, contact the Environment Court in Auckland, Wellington, or Christchurch.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1 form 7B: inserted, on 14 September 2017, by [regulation 15(2)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 7B: revoked, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM7445856"></a>
 
@@ -3075,11 +2973,11 @@ Please note that your submission (or part of your submission) may be struck out 
 
 [Sections 2AB](../../../act/public/1991/69-resource-management-act-1991.md#DLM7471351) and [130](../../../act/public/1991/69-resource-management-act-1991.md#DLM235244), Resource Management Act 1991
 
-\[*Name of consent authority*\] has served notice on \[*name of consent holder*\], the consent holder, of its intention to review the conditions of the following resource consent (the **review**):
+\[*Name of consent authority*\] has served notice on \[*name of consent holder(s)*\], the consent holder(s), of its intention to review the conditions of the following resource consent(s) (the **review**):
 
 \[*describe the type and location of the resource consent and the activity to which it relates*\].
 
-This public notice summarises the notice of the review served on the consent holder.
+This public notice summarises the notice of the review served on the consent holder(s).
 
 The review is of the following condition(s):
 
@@ -3089,11 +2987,11 @@ The reasons for the review are:
 
 \[*give details*\].
 
-\*\[*Name of consent authority*\] took the following information into account in making its decision to review the consent:
+\*\[*Name of consent authority*\] took the following information into account in making its decision to review the consent(s):
 
 |  |
 | --- |
-| \*Delete if notice of the review was served on the consent holder under [section 128(1)(a) or (ba)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235230) or [128(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991. |
+| \*Delete if notice of the review was served on the consent holder(s) under [section 128(1)(a) or (ba)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235230) or [128(2)](../../../act/public/1991/69-resource-management-act-1991.md#DLM235230) of the Resource Management Act 1991. |
 
 \*\[*Name of consent authority*\] proposed the following new resource consent conditions:
 
@@ -3101,19 +2999,19 @@ The reasons for the review are:
 | --- |
 | \*Delete if no new consent conditions were proposed. |
 
-\*The consent holder was invited to propose new resource consent conditions.
+\*The consent holder(s) was invited to propose new resource consent conditions.
 
 |  |
 | --- |
-| \*Delete if consent holder was not invited to propose new consent conditions. |
+| \*Delete if consent holder(s) was not invited to propose new consent conditions. |
 
-The resource consent under review may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the review, please contact \[*name of person handling queries and contact details*\].
+The resource consent(s) under review may be inspected or purchased at \[*website address*\] or \[*place*\]. If you have any questions about the review, please contact \[*name of person handling queries and contact details*\].
 
 You may make a submission by sending a written or electronic submission to \[*name of consent authority*\] at \[*address and other contact details*\]. The submission must be in [form 15](#DLM195897). Copies of this form are available from \[*name of consent authority*\].
 
 Submissions close on \[*closing date, which must be the 20th working day after this public notice or the date to which an extension of time is granted by the consent authority*\].
 
-You must serve a copy of your submission on the consent holder, whose address for service is \[*address for service of consent holder*\], as soon as reasonably practicable after serving your submission on \[*name of consent authority*\].
+You must serve a copy of your submission on the consent holder(s), whose address for service is \[*address for service of consent holder(s)*\], as soon as reasonably practicable after serving your submission on \[*name of consent authority*\].
 
 \_\_\_\_ <br>Signature on behalf of<br>\[*name of consent authority*\]
 
@@ -3133,7 +3031,7 @@ You must publish this notice in full on a freely accessible Internet site. A sho
 
 ###### Advice
 
-Any person may make a submission on the review, but a person who is a trade competitor of the consent holder may do so only if that person is directly affected by an effect of the activity to which the review relates that—
+Any person may make a submission on the review, but a person who is a trade competitor of the consent holder(s) may do so only if that person is directly affected by an effect of the activity to which the review relates that—
 
 - (a) adversely affects the environment; and
 - (b) does not relate to trade competition or the effects of trade competition.
@@ -3141,6 +3039,7 @@ Any person may make a submission on the review, but a person who is a trade comp
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 14 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
+- Schedule 1 form 14: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 14: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 14: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
 
@@ -3156,9 +3055,9 @@ Any person may make a submission on the review, but a person who is a trade comp
 
 Name of submitter: \[*full name*\]
 
-This is a submission on a review of the conditions of the following resource consent:
+This is a submission on a review of the conditions of the following resource consent(s):
 
-\[*briefly describe the type and location of the resource consent under review*\].
+\[*briefly describe the type and location of the resource consent(s) under review*\].
 
 I am/am not\* a trade competitor for the purposes of [section 308B](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421549) of the Resource Management Act 1991.
 
@@ -3207,7 +3106,7 @@ Electronic address for service of submitter:<br>Telephone:<br>Postal address (*o
 
 ###### Note to submitter
 
-You must serve a copy of your submission on the consent holder as soon as reasonably practicable after you have served your submission on the consent authority.
+You must serve a copy of your submission on the consent holder(s) as soon as reasonably practicable after you have served your submission on the consent authority.
 
 Please note that your submission (or part of your submission) may be struck out if the authority is satisfied that at least 1 of the following applies to the submission (or part of the submission):
 
@@ -3222,6 +3121,7 @@ If you are a trade competitor, your right to make a submission may be limited by
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 15 heading: substituted, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 15: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 15: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 15: amended, on 3 March 2015, by [regulation 9](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327664) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 15: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
@@ -3306,7 +3206,7 @@ You may use this form to lodge an appeal.
 
 Your right to appeal may be limited by the trade competition provisions in [Part 11A](../../../act/public/1991/69-resource-management-act-1991.md#DLM2421544) of the Resource Management Act 1991.
 
-If you are appealing as a submitter on an application for a resource consent, or an application for a change of consent conditions, or on a review of consent conditions, your appeal must be related to a matter raised in your submission, and must not be related to any submission or part of a submission that has been struck out under [section 41A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233082) of the Resource Management Act 1991.
+If you are appealing as a submitter on an application for a resource consent, or an application for a change of consent conditions, or on a review of consent conditions, your appeal must not be related to any submission or part of a submission that has been struck out under [section 41A](../../../act/public/1991/69-resource-management-act-1991.md#DLM233082) of the Resource Management Act 1991.
 
 The Environment Court may require any parties to the appeal, anyone that intends to join under [section 274](../../../act/public/1991/69-resource-management-act-1991.md#DLM237755) of the Resource Management Act, a council, or a Minister to attend a conference. The Environment Court may also ask one of its members, or another person, to conduct an alternative dispute resolution process at any time after the lodgement of proceedings.
 
@@ -3349,6 +3249,7 @@ If you have any questions about this notice, contact the Environment Court in Au
 
 - Schedule 1 form 16 heading: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 16 heading: amended, on 1 November 2010, by [regulation 19(1)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 16: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 - Schedule 1 form 16: amended, on 3 March 2015, by [regulation 10](../2014/386-resource-management-forms-fees-and-procedure-amendment-regulations-2014.md#DLM6327665) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2014 (LI 2014/386).
 - Schedule 1 form 16: amended, on 10 October 2013, by [regulation 4](../2013/385-resource-management-forms-fees-and-procedure-amendment-regulations-2013.md#DLM5569257) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2013 (SR 2013/385).
@@ -3540,14 +3441,14 @@ Contact person: \[*name (and designation, if applicable)*\]
 
 <a id="DLM3400725"></a>
 
-### 16C Further submission to Environmental Protection Authority where matter relates to request for preparation of regional plan, request for change to plan, change to plan, or variation to proposed plan where Minister has made a direction under section 142(2) or 147(1)(a) or (b) of the Resource Management Act 1991
+### 16C Further submission to Environmental Protection Authority where matter relates to request for preparation of regional plan, request for change to plan or regional policy statement, change to plan or regional policy statement, or variation to proposed plan or proposed regional policy statement where Minister has made a direction under section 142(2) or 147(1)(a) or (b) of the Resource Management Act 1991
 
 [Sections 149F](../../../act/public/1991/69-resource-management-act-1991.md#DLM2417772) and [149O](../../../act/public/1991/69-resource-management-act-1991.md#DLM2417783), Resource Management Act 1991
 
 **To** the Environmental Protection Authority
 
 - (1) Full name of person making further submission:
-- (2) This is a further submission in support of/in opposition to\* a submission on the following request for the preparation of a regional plan/request for a change to a plan/change to a plan/variation to a proposed plan\* (the **proposal**): \[*name of proposed plan or change to plan or variation to a proposed plan*\].
+- (2) This is a further submission in support of/in opposition to\* a submission on the following request for the preparation of a regional plan/request for change to plan or regional policy statement/change to plan or regional policy statement/variation to proposed plan or proposed regional policy statement\* (the **proposal**): \[*name of proposed plan or regional policy statement, change to plan or regional policy statement, or variation to proposed plan or proposed regional policy statement*\].
 
   |  |
   | --- |
@@ -3622,6 +3523,8 @@ Please note that your submission (or part of your submission) may be struck out 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 form 16C: inserted, on 1 November 2010, by [regulation 19(2)](../2010/279-resource-management-forms-fees-and-procedure-amendment-regulations-2010.md#DLM3134127) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2010 (SR 2010/279).
+- Schedule 1 form 16C heading: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
+- Schedule 1 form 16C: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 16C: amended, on 18 October 2017, by [regulation 15(1)](../2017/231-resource-management-forms-fees-and-procedure-amendment-regulations-2017.md#DLM7399142) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2017 (LI 2017/231).
 
 </details>
@@ -5835,7 +5738,7 @@ You also have the right to apply in writing to \[*name of relevant authority*\] 
 
 \[*give details*\].
 
-The enforcement officer is acting under the following authorisation: \[*state details of warrant under [section 38](../../../act/public/1991/69-resource-management-act-1991.md#DLM233057) of the Resource Management Act 1991*\].
+The enforcement officer is acting under the following authorisation: \[*state details of warrant under [section 38](../../../act/public/1991/69-resource-management-act-1991.md#DLM233057) or [343I](../../../act/public/1991/69-resource-management-act-1991.md#LMS376982) of the Resource Management Act 1991*\].
 
 \_\_\_\_ <br>Signature of enforcement officer
 
@@ -5843,6 +5746,7 @@ The enforcement officer is acting under the following authorisation: \[*state de
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 48: amended, on 3 September 2020, by [regulation 7(1)](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379730) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020 (LI 2020/180).
 - Schedule 1 form 48: amended, on 1 June 2006, by [regulation 10(12)](../2006/99-resource-management-forms-fees-and-procedure-amendment-regulations-2006.md#DLM378556) of the Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2006 (SR 2006/99).
 
 </details>
@@ -6070,6 +5974,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Resource Management (Forms, Fees, and Procedure) Amendment Regulations 2020](../2020/180-resource-management-forms-fees-and-procedure-amendment-regulations-2020.md#LMS379720) (LI 2020/180)
 
 Social Security Act 2018 (2018 No 32): [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038)
 
