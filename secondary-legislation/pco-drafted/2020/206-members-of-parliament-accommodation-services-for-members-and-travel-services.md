@@ -10,7 +10,13 @@ gazetted: "2020-08-13"
 
 # Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/206/en/2020-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/206-members-of-parliament-accommodation-services-for-members-and-travel-services.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/206/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 September 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after complying with [sections 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) and [32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), makes the following determination (to which is appended an explanatory memorandum).
 
@@ -26,7 +32,13 @@ This determination is the Members of Parliament (Accommodation Services for Memb
 
 #### 2 Commencement
 
-This determination comes into force on 20 September 2020.
+This determination comes into force on 18 October 2020.
+
+<details><summary>Amendment history</summary>
+
+- Clause 2: amended (with effect on 1 September 2020), on 3 September 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020 (LI 2020/236).
+
+</details>
 
 <a id="LMS388332"></a>
 
@@ -306,7 +318,7 @@ The provisions of this determination are administered as follows:
 
 #### 19 Limit on total amount of accommodation payments: Prime Minister
 
-The maximum cumulative amount that the Prime Minister may be paid by way of continuous accommodation payments under [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) and reimbursement of hotel expenses under [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) is $45,000 per year.
+The maximum cumulative amount that the Prime Minister may be paid by way of continuous accommodation payments under [clause 17](#LMS388336) and reimbursement of hotel expenses under [clause 18](#LMS388338) is $45,000 per year.
 
 ### Speaker and Deputy Speaker
 
@@ -314,7 +326,7 @@ The maximum cumulative amount that the Prime Minister may be paid by way of cont
 
 #### 20 Speaker: official residence
 
-(1) This clause and [clauses 21 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) apply if the home base of the Speaker is outside the Wellington commuting area.
+(1) This clause and [clauses 21 to 23](#LMS388343) apply if the home base of the Speaker is outside the Wellington commuting area.
 
 (2) If this clause applies, the Speaker is entitled to be provided with an official residence in Wellington.
 
@@ -329,7 +341,7 @@ The maximum cumulative amount that the Prime Minister may be paid by way of cont
 
 (6) However, if the person who holds the office of Speaker on polling day at a general election vacates office before the first meeting of the House after polling day, the person must vacate the official residence not later than 5 working days after vacating office or the day before the first meeting of the House, whichever is the earlier.
 
-(7) In this clause and [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md), **official residence**—
+(7) In this clause and [clause 21](#LMS388343), **official residence**—
 
 - (a) means a residence owned by the Crown, or owned or rented by the Parliamentary Corporation (within the meaning of the [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)) for the Speaker to reside in; and
 - (b) may be a house, an apartment, or a town house.
@@ -359,13 +371,13 @@ The maximum cumulative amount that the Prime Minister may be paid by way of cont
 
 #### 23 Limit on total amount of accommodation payments: Speaker
 
-The maximum cumulative amount that the Speaker may be paid by way of continuous accommodation payments under [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) and reimbursement of hotel expenses under [clause 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) is $45,000 per year.
+The maximum cumulative amount that the Speaker may be paid by way of continuous accommodation payments under [clause 21](#LMS388343) and reimbursement of hotel expenses under [clause 22](#LMS388345) is $45,000 per year.
 
 <a id="LMS388347"></a>
 
 #### 24 Deputy Speaker’s residence or other accommodation
 
-[Clauses 20 to 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) also apply to the Deputy Speaker and, for that purpose, those clauses are to be read as if references to the Speaker were references to the Deputy Speaker.
+[Clauses 20 to 23](#LMS388342) also apply to the Deputy Speaker and, for that purpose, those clauses are to be read as if references to the Speaker were references to the Deputy Speaker.
 
 ### Ministers
 
@@ -373,12 +385,12 @@ The maximum cumulative amount that the Speaker may be paid by way of continuous 
 
 #### 25 Application of clauses 26 to 29
 
-(1) [Clauses 26 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) apply—
+(1) [Clauses 26 to 29](#LMS388350) apply—
 
 - (a) only to Ministers other than the Prime Minister; and
 - (b) only if the Minister’s home base is outside the Wellington commuting area.
 
-(2) [Clauses 26 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) do not apply to parliamentary under-secretaries.
+(2) [Clauses 26 to 29](#LMS388350) do not apply to parliamentary under-secretaries.
 
 <a id="LMS388350"></a>
 
@@ -420,7 +432,7 @@ The maximum cumulative amount that the Speaker may be paid by way of continuous 
 
 #### 29 Limit on total amount of accommodation payments: Minister
 
-The maximum cumulative amount that a Minister may be paid by way of continuous accommodation payments under [clause 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) and reimbursement of hotel expenses under [clause 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) is $45,000 per year.
+The maximum cumulative amount that a Minister may be paid by way of continuous accommodation payments under [clause 27](#LMS388351) and reimbursement of hotel expenses under [clause 28](#LMS388353) is $45,000 per year.
 
 ### Members
 
@@ -428,7 +440,7 @@ The maximum cumulative amount that a Minister may be paid by way of continuous a
 
 #### 30 Meaning of Wellington accommodation
 
-In [clauses 31 to 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md), unless the context otherwise requires, **Wellington accommodation** means the accommodation of a member of Parliament within the Wellington commuting area when the member of Parliament is engaged in activities undertaken for parliamentary purposes in Wellington.
+In [clauses 31 to 35](#LMS388358), unless the context otherwise requires, **Wellington accommodation** means the accommodation of a member of Parliament within the Wellington commuting area when the member of Parliament is engaged in activities undertaken for parliamentary purposes in Wellington.
 
 <a id="LMS388358"></a>
 
@@ -440,7 +452,7 @@ Accommodation payments made under this subpart are based on estimated market ren
 
 #### 32 Application of clauses 33 to 38
 
-[Clauses 33 to 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) apply in respect of a member of Parliament’s Wellington accommodation expenses if—
+[Clauses 33 to 38](#LMS388360) apply in respect of a member of Parliament’s Wellington accommodation expenses if—
 
 - (a) the member’s home base is outside the Wellington commuting area; and
 - (b) the member is not provided with a residence at the public cost.
@@ -468,7 +480,7 @@ Accommodation payments made under this subpart are based on estimated market ren
 
 #### 35 Limit on total amount of accommodation payments: member
 
-The maximum cumulative amount that a member may be paid by way of continuous accommodation payments under [clause 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) and reimbursement of accommodation expenses under [clause 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) is $31,000 per year.
+The maximum cumulative amount that a member may be paid by way of continuous accommodation payments under [clause 33](#LMS388360) and reimbursement of accommodation expenses under [clause 34](#LMS388362) is $31,000 per year.
 
 ### Shared accommodation
 
@@ -541,7 +553,7 @@ Members of Parliament cease to hold office at the close of polling day. However,
 
 (3) Subclause (4) applies to a qualifying electoral candidate described in item 3, 4, or 5 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act.
 
-(4) [Clauses 32 to 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) apply to a qualifying electoral candidate as if the qualifying electoral candidate had—
+(4) [Clauses 32 to 38](#LMS388359) apply to a qualifying electoral candidate as if the qualifying electoral candidate had—
 
 - (a) held office as a member of Parliament on polling day; and
 - (b) continued to hold office as a member of Parliament after polling day.
@@ -720,7 +732,7 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 - (a) may—
   - (i) not exceed $100, in relation to [clauses 41](#LMS388377) and [43](#LMS388381); and
-  - (ii) not exceed $80, in relation to [clause 46](#LMS388393); and
+  - (ii) not exceed $80, in relation to [clause 46](#LMS388389); and
   - (iii) apply to 1 or more members of Parliament or 1 or more groups of members of Parliament; and
 - (b) must be specified to apply—
   - (i) on 1 or more occasions; or
@@ -841,7 +853,7 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 (2) The travel must be by the most direct route that is reasonable in the circumstances and must not exceed 50 kilometres for a one-way trip or 100 kilometres for a return trip.
 
-(3) The reimbursement rate is the same rate as the reimbursement rate for vehicle-related operating costs in directions made by the Speaker under section 23 of the Act.
+(3) The reimbursement rate is the same rate as the reimbursement rate for vehicle-related operating costs in directions made by the Speaker under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act.
 
 (4) A person is not entitled to a reimbursement of costs under this clause to the extent that the relevant member of Parliament is entitled to be reimbursed for those costs under directions made by the Speaker under [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act.
 
@@ -857,12 +869,12 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 (1) Subclauses (2) and (3) apply in relation to a spouse or partner of a qualifying electoral candidate described in item 1 or 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act.
 
-(2) [Clauses 50 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) continue to apply in relation to a spouse or partner as if the qualifying electoral candidate had continued to hold—
+(2) [Clauses 50 to 54](#LMS388400) continue to apply in relation to a spouse or partner as if the qualifying electoral candidate had continued to hold—
 
 - (a) office as member of Parliament; and
-- (b) any of the offices referred to in [clause 52(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md), if the qualifying electoral candidate held any of those offices on polling day.
+- (b) any of the offices referred to in [clause 52(3)](#LMS388408), if the qualifying electoral candidate held any of those offices on polling day.
 
-(3) [Clauses 50 to 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) continue to apply as provided in subclause (2) with the following limitations:
+(3) [Clauses 50 to 54](#LMS388400) continue to apply as provided in subclause (2) with the following limitations:
 
 - (a) they apply only for a period of 4 weeks after the qualifying electoral candidate ceases to hold office as a member of Parliament; and
 - (b) travel by a spouse or partner of a qualifying electoral candidate under those clauses is limited to 1 return trip between the qualifying electoral candidate’s home base and Wellington for the purpose of assisting the qualifying electoral candidate to attend to matters associated with leaving Parliament.
@@ -871,7 +883,7 @@ Ministers travel frequently outside Wellington, often accompanied by office staf
 
 (4) Subclause (5) applies in relation to family members of a qualifying electoral candidate described in item 3, 4, or 5 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act.
 
-(5) [Clauses 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) and [51](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) apply in relation to a family member as if the qualifying electoral candidate had—
+(5) [Clauses 50](#LMS388400) and [51](#LMS388407) apply in relation to a family member as if the qualifying electoral candidate had—
 
 - (a) held office as a member of Parliament on polling day; and
 - (b) continued to hold office as a member of Parliament after polling day.
@@ -896,7 +908,7 @@ Requirements that must be met before payments may be made against claims for ser
 
 #### 58 Certificate of expenditure
 
-(1) The purpose of the procedures for the certification of expenditure referred to in [clause 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) is to ensure that all expenditure met from Vote: Parliamentary Service and Vote: Internal Affairs in funding the services provided under this determination complies with the directions and any policies, procedures, and guidelines prescribed by the Speaker or the Minister Responsible for Ministerial Services in order to provide confidence that public expenditure is being correctly applied.
+(1) The purpose of the procedures for the certification of expenditure referred to in [clause 57](#LMS388416) is to ensure that all expenditure met from Vote: Parliamentary Service and Vote: Internal Affairs in funding the services provided under this determination complies with the directions and any policies, procedures, and guidelines prescribed by the Speaker or the Minister Responsible for Ministerial Services in order to provide confidence that public expenditure is being correctly applied.
 
 (2) Persons who claim for services under this determination must provide certification, in accordance with the prescribed procedures, to formally verify that the expenditure to which the certification relates has been incurred for a purpose authorised by this determination.
 
@@ -906,7 +918,7 @@ Requirements that must be met before payments may be made against claims for ser
 
 The [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (LI 2017/263) is revoked.
 
-2020-09-20
+2020-10-18
 
 [Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/263-members-of-parliament-accommodation-services-for-members-and-travel-services.md)
 
@@ -921,6 +933,10 @@ Len Cook,<br>Member.
 <a id="LMS388421"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -997,6 +1013,28 @@ A new clause has been inserted into the determination to entitle a spouse or par
 
 [Section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Act requires that once in each term of Parliament the Authority must make a determination on the accommodation services for members and Ministers as well as the travel services for their family members. This determination commences on 20 September 2020 (ie, the day after the general election) and is intended to endure for the following 3 years. However, should the need arise, amendments to address specific issues may be issued during the period of the determination.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 August 2020.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Determination 2020 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Members of Parliament (Accommodation Services for Members and Travel Services for Family Members) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/236-members-of-parliament-accommodation-services-for-members-and-travel-services.md) (LI 2020/236)
