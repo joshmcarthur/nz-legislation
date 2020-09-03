@@ -10,7 +10,13 @@ gazetted: "2020-07-16"
 
 # Local Government Members (2020/21) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2020-07-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2020-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 September 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and to [clauses 6](../../../act/public/2002/84-local-government-act-2002.md#DLM175653) and [7A(1) and (5)](../../../act/public/2002/84-local-government-act-2002.md#DLM4929927) of Schedule 7 of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), the Remuneration Authority, after having regard to the matters specified in [clause 7](../../../act/public/2002/84-local-government-act-2002.md#DLM175654) of that schedule, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -119,8 +125,14 @@ In this determination, **hearing time** means the time spent on any of the follo
 
 (3) A member of a local authority or a board is also entitled to—
 
-- (a) the applicable allowances payable under [clauses 10 to 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md):
+- (a) the applicable allowances payable under [clauses 10 to 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md):
 - (b) the applicable hearing fees payable under [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md).
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(3)(a): amended (with effect on 1 July 2020), on 3 September 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+
+</details>
 
 <a id="LMS372837"></a>
 
@@ -197,7 +209,13 @@ where v means the actual purchase price of the vehicle, including goods and serv
 
 #### 10 Definition of member
 
-For the purposes of payment of allowances under [clauses 11 to 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md), **member**, in relation to a territorial authority, includes a member of a board of the territorial authority.
+For the purposes of payment of allowances under [clauses 11 to 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/124-local-government-members-2018-19-local-authorities-determination-2018.md), **member**, in relation to a territorial authority, includes a member of a board of the territorial authority.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+
+</details>
 
 <a id="LMS372850"></a>
 
@@ -310,6 +328,18 @@ where—
 
 - (a) a spouse, civil union partner, or de facto partner:
 - (b) a relative, that is, another person connected with the member within 2 degrees of a relationship, whether by blood relationship or by adoption.
+
+<a id="LMS413446"></a>
+
+#### 14A Special allowance for Gore District Council
+
+Gore District Council may pay the Grants Sub-Committee Chair a special allowance of $4,652 per annum for the period 1 July 2020 to 30 June 2021.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14A: inserted (with effect on 1 July 2020), on 3 September 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+
+</details>
 
 ### Hearing fees
 
@@ -1231,9 +1261,8 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 102,500 |
-| Deputy Mayor | 32,865 |
-| Chair of Audit and Risk Committee | 28,170 |
-| Councillor (with no additional responsibilities) (8) | 23,475 |
+| Deputy Mayor | 33,497 |
+| Councillor (with no additional responsibilities) (9) | 23,926 |
 | Councillor (Minimum Allowable Remuneration) | 20,231 |
 
 <a id="LMS373017"></a>
@@ -1599,12 +1628,12 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 | **Office** | **Annual remuneration ($)** |
 | --- | --- |
 | Mayor | 91,500 |
-| Deputy Mayor | 36,600 |
-| Council Representative on Otorohanga Community Board and Chairperson Grants and Awards Committee | 31,213 |
+| Deputy Mayor and Member Grants and Awards Committee | 38,763 |
 | Council Representative on Otorohanga Community Board and Member Grants and Awards Committee | 30,168 |
+| Council Representative on Otorohanga Community Board | 28,005 |
+| Chairperson Grants and Awards Committee | 24,055 |
 | Council Representative on Kawhia Community Board and Member Risk and Assurance Committee | 27,102 |
 | Member Risk and Assurance Committee (2) | 25,102 |
-| Member Grants and Awards Committee | 23,010 |
 | Councillor (Minimum Allowable Remuneration) | 18,626 |
 
 <a id="LMS373083"></a>
@@ -2627,6 +2656,23 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 | Councillor with no additional responsibilities (7) | 53,272 |
 | Councillor (Minimum Allowable Remuneration) | 48,871 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(a)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(b)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+
+</details>
+
 Dated at Wellington this 14th day of July 2020.
 
 Fran Wilde,<br>Chairperson.
@@ -2638,6 +2684,10 @@ Len Cook,<br>Member.
 <a id="LMS373282"></a>
 
 ## Explanatory memorandum
+
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **[Local Government Members (2020/21) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md)**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2751,6 +2801,28 @@ The table below sets out the local government governance remuneration pools for 
 
 However, if a council has delegated significant powers and functions to its community board(s) and as a consequence proposes an increase to the remuneration of community board members, the additional funds will come out of the council’s governance remuneration pool.
 
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **[Local Government Members (2020/21) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md)**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 July 2020.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Local Government Members (2020/21) Determination 2020 that incorporates all the amendments to that determination as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2020/21) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) (LI 2020/237)
