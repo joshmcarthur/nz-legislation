@@ -10,7 +10,7 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2020-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2020-09-04B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister of Health under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -478,7 +478,7 @@ LI 2020/134 [cl 12(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (3) Despite [clause 19(2)(a)](#LMS403566), the Director-General may permit a person who has not completed the period of isolation or quarantine on board a ship required under [clause 17(1)](#LMS403562) to disembark the ship on which they arrived in New Zealand if it is necessary for the person to do so for an exceptional reason.
 
-(4) Before authorising a person to disembark under subclause (4), the Director-General must—
+(4) Before authorising a person to disembark under subclause (3), the Director-General must—
 
 - (a) take into account any impact that the person’s disembarking from the ship might have on the risk of an outbreak, or the spread, of COVID-19; and
 - (b) be satisfied, on the basis of the advice of a suitably qualified health practitioner, that the person, and every other person on the ship,—
@@ -486,7 +486,7 @@ LI 2020/134 [cl 12(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/
   - (ii) has not, in the previous 14 days, experienced any symptoms that suggest the presence of COVID-19; and
 - (c) be satisfied that the person will comply with any conditions of the authorisation.
 
-(5) The Director-General may impose a condition on a permission granted under subclause (4).
+(5) The Director-General may impose a condition on a permission granted under subclause (3).
 
 LI 2020/134 [cl 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
@@ -523,7 +523,7 @@ LI 2020/134 [cl 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) A person who arrives in New Zealand on board a ship must report for and undergo testing and medical examination, if directed by a medical officer of health or a health protection officer, at any time during their required period of isolation or quarantine.
 
-(2) Without limiting subclause (1), a medical officer of health or a health protection officer may require a person to report for and undergo testing and medical examination in order to assess, in accordance with [clause 19(2)(b)(i)](#LMS403566) or [20(5)(b)(i)](#LMS403567), whether the person meets the low-risk indicators.
+(2) Without limiting subclause (1), a medical officer of health or a health protection officer may require a person to report for and undergo testing and medical examination in order to assess, in accordance with [clause 19(2)(b)(i)](#LMS403566) or [20(4)(b)(i)](#LMS403567), whether the person meets the low-risk indicators.
 
 (3) Testing and medical examination under subclauses (1) and (2) means testing and medical examination that—
 
