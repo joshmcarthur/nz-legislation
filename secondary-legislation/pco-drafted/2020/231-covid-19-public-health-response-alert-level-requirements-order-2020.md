@@ -10,7 +10,15 @@ gazetted: "2020-08-28"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/231/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/231/en/2020-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 September 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -564,7 +572,7 @@ LI 2020/222 [cl 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 29 Other exemptions from this order
 
-Nothing in this order applies—
+(1) Nothing in this order applies—
 
 - (a) to border services provided by Immigration New Zealand, the New Zealand Customs Service, Maritime New Zealand, or the Ministry for Primary Industries:
 - (b) to the provision of health services:
@@ -582,12 +590,25 @@ Nothing in this order applies—
 - (n) to Fire and Emergency New Zealand:
 - (o) to civil defence emergency management services provided by the National Emergency Management Agency and Civil Defence Emergency Management Groups:
 - (p) to workers carrying out any business or service referred to in any of paragraphs (a) to (o):
-- (q) to people in respect of whom either of the following applies:
-  - (i) the [COVID-19 Public Health Response (Air Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/120-covid-19-public-health-response-air-border-order-2020.md):
-  - (ii) the [COVID-19 Public Health Response (Maritime Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md):
+- (q) to people while they are required to be in isolation or quarantine in accordance with either of the following:
+  - (i) the Isolation and Quarantine Order:
+  - (ii) the Maritime Border Order:
 - (r) to people who are enforcement officers carrying out their functions and powers under the Act.
 
+(2) In this clause,—
+
+**Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
+
+**Maritime Border Order** means the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md).
+
 LI 2020/222 [cl 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 29(1)(q): replaced, at 11.59 pm on 6 September 2020, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020 (LI 2020/239).
+- Clause 29(2): inserted, at 11.59 pm on 6 September 2020, by [clause 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) 2020 (LI 2020/239).
+
+</details>
 
 <a id="LMS400586"></a>
 
@@ -667,28 +688,24 @@ Dated at Wellington this 28th day of August 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
 
-<a id="LMS400597"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order is made under the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) to implement the change in the Auckland region from alert level 3 to alert level 2. It comes into force at 11.59 pm on 30 August 2020. However, [clause 9](#LMS400551), which requires QR codes to be displayed on public transport services, comes into force at 11.59 pm on 3 September 2020.
-
-This order replaces the [COVID-19 Public Health Response (Alert Levels 3 and 2) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md) (the **existing order**) to apply to all of New Zealand the requirements in that order relating to alert level 2 areas.
-
-The requirements in the existing order relating to QR codes will apply at all alert levels. The existing requirement in relation to workplaces having record-keeping systems and processes in place to enable contact tracing of persons entering the workplace is adjusted so that transport station workplaces only need have systems and processes in place to enable contact tracing of their workers (*see [clause 10](#LMS400553)*).
-
-All other alert level 2 requirements in the existing order will apply during alert level 2, with the following additional requirements:
-
-- vehicles in use as part of a public transport service will be required to display QR codes (unless all people using the service have to supply their contact details to use the service, for example by booking a flight) (*see [clause 9](#LMS400551)*):
-- in places where food or drink is provided for consumption in the Auckland area, such as restaurants and cafes, no more than 10 customers or clients may be seated at a table (*see [clause 19(2)(c)](#LMS400566)*):
-- social gatherings in the Auckland area must not exceed 10 persons unless the gathering is an authorised funeral or tangihanga gathering, in which case up to 50 persons may attend (*see [clause 21](#LMS400570)*):
-- passengers must wear face coverings when using public transport services (other than taxis and other small passenger service vehicles) (*see [clause 27](#LMS400581)*):
-- drivers or operators of vehicles in use as part of a public transport service must, in most circumstances, wear face coverings (*see [clause 27](#LMS400581)*).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 28 August 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Alert Level Requirements) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border) Order (No 2) 2020 (LI 2020/239): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md)
