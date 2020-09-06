@@ -10,7 +10,15 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2020-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2020-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 September 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -111,14 +119,15 @@ This order applies to the whole of New Zealand.
 
 <a id="LMS400345"></a>
 
-#### 8 Exemptions from testing and medical examination
+#### 8 Exemption from testing and medical examination
 
-(1) An affected person is not required to report for, and undergo, testing and medical examination under [clause 7](#LMS400344) if the person has reported for, and undergone, testing and medical examination during the period—
+An affected person is not required to undergo testing and medical examination under [clause 7](#LMS400344) to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the testing centre where the person reports for the testing and medical examination) determines would make it inappropriate for the person to undergo that testing and medical examination (or any part of it).
 
-- (a) starting at 11.59 pm on 25 August 2020; and
-- (b) ending immediately before this order comes into force.
+<details><summary>Amendment history</summary>
 
-(2) An affected person is not required to undergo testing and medical examination under [clause 7](#LMS400344) to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the testing centre where the person reports for the testing and medical examination) determines would make it inappropriate for the person to undergo that testing and medical examination (or any part of it).
+- Clause 8: replaced, at 11.59 pm on 6 September 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2020 (LI 2020/242).
+
+</details>
 
 <a id="LMS400346"></a>
 
@@ -166,54 +175,58 @@ There are no transitional, savings, or related provisions relating to this order
 
 ## Schedule 2 Groups of affected persons and relevant requirements
 
-[cl 4](#LMS400341), [7(1)](#LMS400344)
+[cls 4](#LMS400341), [7(1)](#LMS400344)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, at 11.59 pm on 6 September 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2020 (LI 2020/242).
+
+</details>
 
 | **Item** | **Group** | **Testing centre** | **Deadline or period** |
 | --- | --- | --- | --- |
-| *Part 1: Higher-risk groups in relation to managed quarantine facilities* |  |  |  |
-| 1.1 | Workers at managed quarantine facility | Community testing centre or testing centre at quarantine facility | By 11.59 pm on 6 September 2020 |
-| 1.2 | Workers who transport to or from quarantine facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre or testing centre at quarantine facility | By 11.59 pm on 6 September 2020 |
-| *Part 2: Higher-risk groups in relation to managed isolation facilities* |  |  |  |
-| 2.1 | Workers at managed isolation facility | Community testing centre or testing centre at isolation facility | By 11.59 pm on 6 September 2020 |
-| 2.2 | Workers who transport to or from isolation facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre or testing centre at isolation facility | By 11.59 pm on 6 September 2020 |
-| *Part 3: Higher-risk groups in relation to affected airports* |  |  |  |
-| 3.1 | Airside government officials (other than excluded airside persons), including (without limitation) personnel from Immigration New Zealand, New Zealand Customs Service, Aviation Security Service, or Ministry for Primary Industries | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.2 | Airside district health board workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.3 | Airside retail, food, and beverage workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.4 | Airside workers (other than excluded airside persons) handling baggage trolleys used by international arriving or international transiting passengers | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.5 | Airside airline workers (other than excluded airside persons) who interact with passengers | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.6 | Airside airport workers (other than excluded airside persons) who interact with passengers | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| 3.7 | Airside cleaning workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | By 11.59 pm on 6 September 2020 |
-| *Part 4: Higher-risk groups in relation to affected ports* |  |  |  |
-| 4.1 | Pilots (other than excluded port persons) carrying out work on or around affected ship | Community testing centre or testing centre at affected port | By 11.59 pm on 6 September 2020 |
-| 4.2 | Stevedores (other than excluded port persons) carrying out work on or around affected ship | Community testing centre or testing centre at affected port | By 11.59 pm on 6 September 2020 |
-| 4.3 | Workers (other than excluded port persons) at affected ports who have symptoms that suggest presence of COVID-19 | Community testing centre or testing centre at affected port | By 11.59 pm on 6 September 2020 |
-| 4.4 | Persons (other than excluded port persons) who board, or have boarded, affected ship | Community testing centre or testing centre at affected port | By 11.59 pm on 6 September 2020 |
+| *Part 1: Groups in relation to managed quarantine facilities* |  |  |  |
+| 1.1 | Workers at managed quarantine facility | Community testing centre or testing centre at quarantine facility | Once every 7 days starting on 7 September 2020 |
+| 1.2 | Workers who transport to or from managed quarantine facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre or testing centre at quarantine facility | Once every 7 days starting on 7 September 2020 |
+| *Part 2: Groups in relation to managed isolation facilities* |  |  |  |
+| 2.1 | Workers at managed isolation facility | Community testing centre or testing centre at isolation facility | Once every 14 days starting on 7 September 2020 |
+| 2.2 | Workers who transport to or from managed isolation facility persons required to be in isolation or quarantine under COVID-19 order | Community testing centre or testing centre at isolation facility | Once every 14 days starting on 7 September 2020 |
+| *Part 3: Groups in relation to affected airports* |  |  |  |
+| 3.1 | Airside government officials (other than excluded airside persons), including (without limitation) personnel from Immigration New Zealand, New Zealand Customs Service, Aviation Security Service, or Ministry for Primary Industries | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.2 | Airside district health board workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.3 | Airside retail, food, and beverage workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.4 | Airside workers (other than excluded airside persons) handling baggage trolleys used by international arriving or international transiting passengers | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.5 | Airside airline workers (other than excluded airside persons) who interact with passengers | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.6 | Airside airport workers (other than excluded airside persons) who interact with passengers | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| 3.7 | Airside cleaning workers (other than excluded airside persons) | Community testing centre or testing centre at affected airport | Once every 14 days starting on 7 September 2020 |
+| *Part 4: Groups in relation to affected ports* |  |  |  |
+| 4.1 | Pilots (other than excluded port persons) carrying out work on or around affected ship | Community testing centre or testing centre at affected port | Once every 14 days starting on 7 September 2020 |
+| 4.2 | Stevedores (other than excluded port persons) carrying out work on or around affected ship | Community testing centre or testing centre at affected port | Once every 14 days starting on 7 September 2020 |
+| 4.3 | Persons (other than excluded port persons) who board, or have boarded, affected ship | Community testing centre or testing centre at affected port | Once every 14 days starting on 7 September 2020 |
+| 4.4 | Workers who transport persons to or from affected ship | Community testing centre or testing centre at affected port | Once every 14 days starting on 7 September 2020 |
 
 Dated at Wellington this 27th day of August 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
 
-<a id="LMS400355"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order comes into force at 11.59 pm on 29 August 2020. Its purpose is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by requiring the testing and medical examination of the affected persons specified in *[Schedule 2](#LMS400353)*.
-
-This order requires an affected person to report for, and undergo, testing and medical examination for COVID-19 by the deadline specified in *[Schedule 2](#LMS400353)*.
-
-An exemption is provided for persons who have reported for, and undergone, testing and medical examination during the period starting at 11.59 pm on 25 August 2020 and ending immediately before this order comes into force.
-
-An exemption is also provided for persons whose physical or other needs would make it inappropriate for them to undergo the testing and medical examination (or any part of it).
-
-A breach of the requirements, without reasonable excuse, is an infringement offence under [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 (the **Act**) for which a person is liable to an infringement fee of $300 or a fine not exceeding $1,000.
-
-This order must be approved by a resolution of the House of Representatives before the expiry of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act. If this does not happen, the order is revoked on the expiry of that period.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 August 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Required Testing) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md) (LI 2020/242)
