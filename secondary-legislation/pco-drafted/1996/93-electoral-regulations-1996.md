@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2020
+**Version as at:** 11 September 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -792,6 +792,48 @@ An application for a special vote may be made—
 
 </details>
 
+<a id="LMS406305"></a>
+
+#### 24C Special vote by person in isolation or quarantine
+
+(1) This regulation applies to any person in New Zealand who is qualified to vote at an election in any district as a special voter because the person—
+
+- (a) intends to be absent, or is absent, from that district on polling day by reason of being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment; or
+- (b) is unable to attend to vote at any polling place in that district by reason of having COVID-19 and being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment; or
+- (c) satisfies the Electoral Commission that, by reason of being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment, it will not be practicable for the person to vote at a polling place in a district without incurring hardship or serious inconvenience.
+
+(2) A person to whom this regulation applies may make a request to the Electoral Commission to vote by dictation.
+
+(3) A request under subclause (2) may be made during the period—
+
+- (a) beginning on 5 October 2020; and
+- (b) ending at 5 pm on polling day.
+
+(4) If the Electoral Commission grants a request under subclause (2) and allows a person to vote by dictation, [regulation 23A(5) to (7)](#DLM6141803) applies with all necessary modifications.
+
+(5) In this regulation,—
+
+**COVID-19 order** has the meaning given to it by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+**place of isolation or quarantine**, for a person, means—
+
+- (a) a facility that is allocated or determined as that person’s place of isolation or quarantine under [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020; or
+- (b) a ship on which the person has arrived in New Zealand and on which the person is required to remain in accordance with the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+**polling day** means polling day for the 2020 general election.
+
+(6) This regulation is revoked on 1 December 2020.
+
+2020-12-01
+
+[Electoral Regulations 1996](#DLM209677)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24C: inserted, on 11 September 2020, by [regulation 4](../2020/244-electoral-amendment-regulations-no-4-2020.md#LMS403055) of the Electoral Amendment Regulations (No 4) 2020 (LI 2020/244).
+
+</details>
+
 <a id="DLM210066"></a>
 
 #### 25 Declaration by special voter
@@ -1212,11 +1254,11 @@ After the votes have been recorded at the official count and after any recount h
 - (b) any petition to the High Court under the [Referendums Framework Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/71-referendums-framework-act-2019.md) relating to the referendums to be held on 17 October 2020:
 - (c) any recount of votes cast by electors at the general election or the referendums to be held on 17 October 2020.
 
-2020-09-13
+2020-11-12
 
 [Electoral Regulations 1996](#DLM209677)
 
-To be updated when the deadline for the return of the writ is announced on 13 September 2020 (Writ Day). Regulation 42A and Schedule 3 of the Electoral Regulations 1996 are revoked on the day on which the writ for the 2020 general election is returned by the Electoral Commission (r 42A (5)). See website with interactive election timeline https://www.parliament.nz/electiontimeline/index.html (DP/TJ 28/8/20)
+To be updated when the deadline for the return of the writ is announced on 13 September 2020 (Writ Day). Regulation 42A and Schedule 3 of the Electoral Regulations 1996 are revoked on the day on which the writ for the 2020 general election is returned by the Electoral Commission (r 42A (5)). See website with interactive election timeline https://www.parliament.nz/electiontimeline/index.html (DP/TJ 28/8/20); 12 November is the last day for the return of the writ. see http://ourhouse.parliament.nz/ResourceCentre/Documents/Election%202020/E20%20timeline%20-%20official%20and%20members.pdf
 
 <details><summary>Amendment history</summary>
 
@@ -2765,6 +2807,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electoral Amendment Regulations (No 4) 2020](../2020/244-electoral-amendment-regulations-no-4-2020.md#LMS403041) (LI 2020/244)
 
 [Electoral Amendment Regulations (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/227-electoral-amendment-regulations-no-3-2020.md) (LI 2020/227)
 
