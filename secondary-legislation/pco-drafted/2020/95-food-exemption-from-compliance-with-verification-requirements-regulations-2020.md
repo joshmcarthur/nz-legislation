@@ -10,7 +10,9 @@ gazetted: "2020-05-21"
 
 # Food (Exemption from Compliance with Verification Requirements) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/95/en/2020-05-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/95-food-exemption-from-compliance-with-verification-requirements-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/95/en/2020-09-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 September 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 18th day of May 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 These regulations are made under [section 343](../../../act/public/2014/32-food-act-2014.md#DLM2996481) of the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802)—
 
@@ -47,12 +55,23 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802)
 
-**COVID-19 lockdown period** means a period during which any relevant Health Act order or other restriction is in force that—
+**COVID-19 lockdown period** means a period during which any relevant order or other restriction is in force that—
 
 - (a) relates to COVID-19; and
 - (b) results in a non-essential food business being unable to operate or able to operate only with restrictions on its operations
 
-**relevant Health Act order or other restriction** means any order or other restriction under [section 70(1)(f), (g), (h), (i), (la), or (m)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956.
+**relevant order or other restriction**  means any order or other restriction under—
+
+- (a) [section 70(1)(f), (g), (h), (i), (la), or (m)](../../../act/public/1956/65-health-act-1956.md#DLM307083) of the Health Act 1956; or
+- (b) [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **COVID-19 lockdown period**: amended, on 11 September 2020, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+- Regulation 3 **relevant Health Act order or other restriction**: revoked, on 11 September 2020, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+- Regulation 3 **relevant order or other restriction**: inserted, on 11 September 2020, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+
+</details>
 
 <a id="LMS343286"></a>
 
@@ -84,27 +103,54 @@ The exemption applies to the following businesses and, in each case, in respect 
 
 The exemption applies for the period—
 
-- (a) beginning on the date on which the first of any of the relevant Health Act orders or other restrictions comes into force; and
+- (a) beginning on the date on which the first of any of the relevant orders or other restrictions comes into force; and
 - (b) ending on the date that is 6 months after—
-  - (i) the last of any relevant Health Act orders or other restrictions is revoked, if the verification is due during a COVID-19 lockdown period; or
+  - (i) the last of any relevant orders or other restrictions is revoked, if the verification is due during a COVID-19 lockdown period; or
   - (ii) the verification is due, if the verification is due during the 4 weeks immediately following a COVID-19 lockdown period.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6(a): amended, on 11 September 2020, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+- Regulation 6(b)(i): amended, on 11 September 2020, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+
+</details>
+
+<a id="LMS413378"></a>
+
+#### 7 Revocation
+
+These regulations are revoked on 22 May 2021 (*see* [section 379(7)](../../../act/public/2014/32-food-act-2014.md#DLM2996518) of the Food Act 2014).
+
+2021-05-22
+
+[Food (Exemption from Compliance with Verification Requirements) Regulations 2020](#LMS343274)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: inserted, on 11 September 2020, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) of the Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020 (LI 2020/245).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS343290"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on the day after the date of their notification in the *Gazette*, are made under [section 343](../../../act/public/2014/32-food-act-2014.md#DLM2996481) of the Food Act 2014 (the **Act**). They exempt certain non-essential food businesses from verification requirements set out in the [Food Regulations 2015](../2015/310-food-regulations-2015.md#DLM6684210). The exemption is available if verification is due during a COVID-19 lockdown period, or in the 4 weeks immediately after it, and a business is unable to operate, or able to operate only with restrictions on its operations, because of an order or other restriction made or imposed under specific provisions of the [Health Act 1956](../../../act/public/1956/65-health-act-1956.md#DLM305839).
-
-The exemption applies from the date on which the first of any relevant orders or restrictions comes into force. If verification of the business is due during a COVID-19 lockdown period, the exemption ends 6 months after the last of the orders or restrictions is revoked. If verification of the business is due during the 4 weeks immediately after a COVID-19 lockdown period, the exemption ends 6 months after the verification is due.
-
-If the business meets the requirements of *[regulations 4](#LMS343286) and [5](#LMS343287)*, the exemption applies to it whether the verification is due before, on, or after the date on which these regulations come into force. [Section 343(3)](../../../act/public/2014/32-food-act-2014.md#DLM2996481) of the Act allows an order made under that section to have retrospective effect.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 May 2020.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Food (Exemption from Compliance with Verification Requirements) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Food (Exemption from Compliance with Verification Requirements) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/245-food-exemption-from-compliance-with-verification-requirements-amendment.md) (LI 2020/245)
