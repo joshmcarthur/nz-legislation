@@ -9,9 +9,9 @@ assent: "2016-04-15"
 
 # New Zealand Business Number Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/16-new-zealand-business-number-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/16-new-zealand-business-number-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/16/en/2020-09-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 14 September 2020
 
 **Assent:** 15 April 2016
 
@@ -890,6 +890,8 @@ Payment bank account number
 
 Australian Business Number (**ABN**)
 
+Whether the entity is a Māori entity and, if it is, the factors that indicate that the entity is a Māori entity
+
 For each organisation part that the entity wants recorded on the register—
 
 - (a) unique identifying number, the format of which has been approved by the Registrar
@@ -898,6 +900,7 @@ For each organisation part that the entity wants recorded on the register—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 1: amended, on 14 September 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/200-new-zealand-business-number-maori-entity-identifier-order-2020.md#LMS377003) of the New Zealand Business Number (Māori Entity Identifier) Order 2020 (LI 2020/200).
 - Schedule 4 Part 1: amended, on 12 May 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md#LMS341021) of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
 
 </details>
@@ -934,6 +937,8 @@ Payment bank account number
 
 Australian Business Number (**ABN**)
 
+Whether the entity is a Māori entity and, if it is, the factors that indicate that the entity is a Māori entity
+
 For each organisation part that the entity wants recorded on the register—
 
 - (a) unique identifying number, the format of which has been approved by the Registrar
@@ -942,6 +947,7 @@ For each organisation part that the entity wants recorded on the register—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 Part 2: amended, on 14 September 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/200-new-zealand-business-number-maori-entity-identifier-order-2020.md#LMS377003) of the New Zealand Business Number (Māori Entity Identifier) Order 2020 (LI 2020/200).
 - Schedule 4 Part 2: amended, on 12 May 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/79-new-zealand-business-number-organisation-parts-data-order-2020.md#LMS341021) of the New Zealand Business Number (Organisation Parts Data) Order 2020 (LI 2020/79).
 
 </details>
@@ -1065,6 +1071,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Business Number (Māori Entity Identifier) Order 2020](../../../secondary-legislation/pco-drafted/2020/200-new-zealand-business-number-maori-entity-identifier-order-2020.md#LMS376997) (LI 2020/200)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
