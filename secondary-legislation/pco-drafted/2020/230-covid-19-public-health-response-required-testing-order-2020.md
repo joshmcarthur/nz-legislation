@@ -10,9 +10,9 @@ gazetted: "2020-08-27"
 
 # COVID-19 Public Health Response (Required Testing) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2020-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/230/en/2020-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2020
+**Version as at:** 16 September 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -48,16 +48,18 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 In this order, unless the context otherwise requires,—
 
-**affected airport**, in relation to a place, means Auckland International Airport
+**affected airport**, in relation to a place, means an airport where an aircraft arrives from a location outside New Zealand
 
-**affected person** means a person who, on or after 11.59 pm on 25 August 2020, belongs to a group and who—
+**affected person**, in relation to a place, means a person—
 
-- (a) carries out work in any capacity (whether paid or unpaid) at a place; or
-- (b) otherwise conducts any activity at a place
+- (a) who belongs to a group; and
+- (b) who carries out work in any capacity (whether paid or unpaid) at the place
 
-**affected port**, in relation to a place, means the Port of Tauranga or Ports of Auckland
+**affected port**, in relation to a place, means a port where a ship arrives from a location outside New Zealand
 
 **affected ship**, in relation to a group, means a ship with any person or persons on board who are required to be isolated or quarantined in accordance with a COVID-19 order
+
+**aircraft** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
 
 **airside**, in relation to an affected airport, means any part of the affected airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers (for example, a civil aviation security area or a Customs-controlled area)
 
@@ -81,13 +83,26 @@ In this order, unless the context otherwise requires,—
 
 **place**, in relation to a group, means a place specified in a Part heading in the table that applies to the group
 
-**Port of Tauranga** means the port operated by Port of Tauranga Limited
+**port** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
-**Ports of Auckland** means the ports operated by Ports of Auckland Limited
+**ship** has the same meaning as in [section 2(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
 **table** means the table set out in [Schedule 2](#LMS400353)
 
 **testing centre**, in relation to a group, means a testing centre for COVID-19 specified in the third column of the item of the table for the group to which the affected person belongs.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4 **affected airport**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **affected person**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **affected port**: replaced, at 11.59 pm on 16 September 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **aircraft**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **port**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **Port of Tauranga**: revoked, at 11.59 pm on 16 September 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **Ports of Auckland**: revoked, at 11.59 pm on 16 September 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 4 **ship**: inserted, at 11.59 pm on 16 September 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+
+</details>
 
 <a id="LMS400342"></a>
 
@@ -119,13 +134,26 @@ This order applies to the whole of New Zealand.
 
 <a id="LMS400345"></a>
 
-#### 8 Exemption from testing and medical examination
+#### 8 Exemptions from testing and medical examination
 
-An affected person is not required to undergo testing and medical examination under [clause 7](#LMS400344) to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the testing centre where the person reports for the testing and medical examination) determines would make it inappropriate for the person to undergo that testing and medical examination (or any part of it).
+(1) An affected person is not required to undergo testing and medical examination under [clause 7](#LMS400344) to the extent that the person has particular physical or other needs that a suitably qualified health practitioner (in the course of carrying out work at the testing centre where the person reports for the testing and medical examination) determines would make it inappropriate for the person to undergo that testing and medical examination (or any part of it).
+
+(2) An affected person who works at an affected airport is not required to undergo testing and medical examination under [clause 7](#LMS400344) if an aircraft has not arrived at the affected airport from a location outside New Zealand for a period of at least 14 consecutive days.
+
+(3) An affected person who works at an affected port is not required to undergo testing and medical examination under [clause 7](#LMS400344) if a ship has not arrived at the affected port from a location outside New Zealand for a period of at least 14 consecutive days.
+
+(4) To avoid doubt,—
+
+- (a) the exemption in subclause (2) ceases to apply the moment an aircraft arrives at the affected airport from a location outside New Zealand:
+- (b) the exemption in subclause (3) ceases to apply the moment a ship arrives at the affected port from a location outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8: replaced, at 11.59 pm on 6 September 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order 2020 (LI 2020/242).
+- Clause 8 heading: amended, at 11.59 pm on 16 September 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 8(2): inserted, at 11.59 pm on 16 September 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 8(3): inserted, at 11.59 pm on 16 September 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
+- Clause 8(4): inserted, at 11.59 pm on 16 September 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) of the COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020 (LI 2020/246).
 
 </details>
 
@@ -228,5 +256,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md) (LI 2020/246)
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md) (LI 2020/242)
