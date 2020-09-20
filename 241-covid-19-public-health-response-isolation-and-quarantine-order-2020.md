@@ -10,7 +10,15 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2020-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2020-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 September 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
 
 This order is made by the Minister of Health under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -262,6 +270,39 @@ A person is permitted to leave their room at their place of isolation or quarant
 - (a) a child, meaning a person who is younger than 18 years of age; and
 - (b) a person who is elderly or has a disability.
 
+<a id="LMS409889"></a>
+
+#### 15A Power for Minister to grant exemptions from this Part
+
+(1) The Minister may exempt any class of relevant persons from the requirement to comply with any provision of this Part or the application of any provision of this Part if the Minister is satisfied that—
+
+- (a) the exemption (together with any conditions) is not inconsistent with the purpose of the Act; and
+- (b) the exemption is necessary to facilitate a Government-approved event, or a major Government-approved programme, within the meaning of the relevant immigration instructions; and
+- (c) the extent of the exemption is not broader than is reasonably necessary to facilitate that event or programme.
+
+(2) The Minister may impose conditions on the exemption as the Minister considers necessary.
+
+(3) The Minister must take into account the advice of the Director-General when deciding—
+
+- (a) whether to grant an exemption; and
+- (b) what (if any) conditions to impose on an exemption.
+
+(4) An exemption must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+(5) In this clause, **relevant immigration instructions** means the immigration instructions (as in force from time to time) that—
+
+- (a) are certified under [section 22](../../../act/public/2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009; and
+- (b) relate to the grant of temporary entry class visas.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15A: inserted, at 11.59 pm on 20 September 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
+
+</details>
+
 <a id="LMS401731"></a>
 
 ## Part 2 Security of managed isolation and quarantine facilities
@@ -381,59 +422,24 @@ Dated at Wellington this 4th day of September 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
 
-<a id="LMS401748"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This is the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020. It comes into force at 11.59 pm on 6 September 2020.
-
-The purpose of this order is to prevent, and limit the risk of, the outbreak or spread of COVID-19 by—
-
-- setting out the requirements for people who must be isolated or quarantined in accordance with this order (for example, on arrival in New Zealand), including risk-based provision for when isolation or quarantine ends (*see [Part 1](#LMS401726)*); and
-- restricting entry to any managed isolation or quarantine facility (**MIQF**) to persons who are approved, authorised, or required to enter (*see [Part 2](#LMS401731)*).
-
-### Part 1
-
-*[Part 1](#LMS401726)* sets out the requirements for isolation and quarantine under this order.
-
-A person who is subject to the order must be isolated or quarantined throughout their period of isolation or quarantine by—
-
-- remaining in their room at their place of isolation or quarantine, with some exceptions; and
-- maintaining physical distancing (to the greatest extent practicable) from people except anyone isolated or quarantined in the same room as them; and
-- wearing personal protective equipment as directed by certain officers.
-
-The person must undergo medical examination and testing for COVID-19 at any time throughout their period of isolation or quarantine, as directed by certain officers.
-
-A person’s period of isolation or quarantine generally lasts 14 days, as long as they meet certain low-risk indicators by then. Otherwise, it can last no more than 28 days. However, the period may end early under certain exceptions to allow for practical departure times or for people in transit or maritime crew.
-
-A person’s place of isolation or quarantine is generally a high-risk or low-risk MIQF, but may be another facility or place.
-
-A caregiver of a vulnerable person may join them at their place of isolation or quarantine, to care for them, if authorised. The caregiver becomes subject to the requirements of isolation or quarantine in the order.
-
-### Part 2
-
-*[Part 2](#LMS401731)* provides for the security of MIQFs.
-
-Site managers may be appointed for MIQFs. A person must not enter an MIQF unless—
-
-- the site manager has approved their entry; or
-- they are authorised or required by law to enter the MIQF.
-
-But there is an exception for emergencies.
-
-A person who enters an MIQF in breach of the order must remain there for as long as is reasonably required by the site manager in order for—
-
-- a suitably qualified health practitioner to assess whether the person is at risk of having been exposed to COVID-19 as a result of their entry; and
-- if they are at risk, a medical officer of health to determine whether to exercise a legislative power in relation to them.
-
-### Order revoked without resolution of House
-
-This order must be approved by a resolution of the House of Representatives before the end of the period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If that does not happen, the order is revoked at the end of that period.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
