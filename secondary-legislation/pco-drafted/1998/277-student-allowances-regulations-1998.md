@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2020-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 21 September 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -63,6 +63,24 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 **chief executive** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
 **childless** means not having a supported child or children
+
+**Christchurch mosques attack support payment**—
+
+- (a) means a payment made to a person because they are a person affected by an attack on 15 March 2019 on a Christchurch mosque; and
+- (b) includes, without limitation, a payment specified in paragraph (a) made from donations collected or made by all or any of the following:
+  - (i) an organisation that has collected donations, for example, by means that are or include any of the following crowdfunding Internet sites:
+    - (A) https://www.everydayhero.co.nz:
+    - (B) https://www.givealittle.co.nz:
+    - (C) https://www.launchgood.com:
+  - (ii) businesses:
+  - (iii) employers:
+  - (iv) individuals:
+  - (v) overseas governments
+
+**Christchurch response visa** means a permanent resident visa of a kind described in the following immigration instructions:
+
+- (a) RV2.16 (Permanent resident visas for residents affected by terrorist attacks on 15 March 2019); and
+- (b) S4.30 (Christchurch Response (2019) Category)
 
 **combined income**, in relation to any student, means—
 
@@ -174,7 +192,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course; and
-- (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989
+- (f) does not include any financial assistance received by the student under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
+- (g) does not include any Christchurch mosques attack support payment received by the student
 
 **predecessor in title**, in relation to a DHB, has the meaning given to it by [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -244,7 +263,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (i) [subparts MA to MG](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518406) of the Income Tax Act 2007; or
   - (ii) [subpart MZ](../../../act/public/2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; and
 - (e) does not include income from work that is a pre-requisite to a course; and
-- (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989
+- (f) does not include any financial assistance received by the spouse or partner under [section 386AAG(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B(1)(b)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989; and
+- (g) does not include any Christchurch mosques attack support payment received by the spouse or partner
 
 **spouse**, in relation to an applicant, means a person who is legally married to that applicant if—
 
@@ -280,7 +300,14 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **weekly parental income**, in relation to any person, means the amount of parental income in relation to that person divided by 52.
 
-(2) Terms used in these regulations that are defined in [clause 1](../../../act/public/2020/38-education-and-training-act-2020.md#LMS276092) of Schedule 9 of the Act have the meanings given to them by that section.
+(1A) In this regulation, **immigration instructions** has the same meaning as in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009, and a reference in subclause (1) to a specified immigration instruction (the **specified immigration instruction**)—
+
+- (a) is a reference to the specified immigration instruction—
+  - (i) as at 21 September 2020; and
+  - (ii) as published by the chief executive of the department responsible for the administration of that Act; and
+- (b) includes a reference to any later immigration instruction that, with or without modification, replaces, or that corresponds to, the specified immigration instruction.
+
+(2) Terms used in these regulations that are defined in [clause 1](../../../act/public/2020/38-education-and-training-act-2020.md#LMS276092) of Schedule 9 of the Act have the meanings given to them by that clause.
 
 SR 1991/295 r 2
 
@@ -295,6 +322,8 @@ SR 1991/295 r 2
 - Regulation 2(1) **Authority**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **chief executive**: replaced, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Regulation 2(1) **Christchurch mosques attack support payment**: inserted, on 21 September 2020, by [regulation 4(1)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 2(1) **Christchurch response visa**: inserted, on 21 September 2020, by [regulation 4(1)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **Crown**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -337,6 +366,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **personal income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(1)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
 - Regulation 2(1) **personal income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **personal income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(2)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+- Regulation 2(1) **personal income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(2)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **predecessor in title**: inserted, on 1 January 2019, by [regulation 4(1)](../2018/178-student-allowances-amendment-regulations-no-2-2018.md#LMS83859) of the Student Allowances Amendment Regulations (No 2) 2018 (LI 2018/178).
 - Regulation 2(1) **programme**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(3)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised course of study** paragraph (b)(ii): amended, on 28 September 2006, by [regulation 5(1)](../2006/270-student-allowances-amendment-regulations-no-2-2006.md#DLM407802) of the Student Allowances Amendment Regulations (No 2) 2006 (SR 2006/270).
@@ -366,6 +396,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income** paragraph (d): replaced, on 1 July 2018, by [regulation 5(2)](../2018/24-student-allowances-amendment-regulations-2018.md#LMS12626) of the Student Allowances Amendment Regulations 2018 (LI 2018/24).
 - Regulation 2(1) **spousal or partner’s income** paragraph (e): replaced, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
 - Regulation 2(1) **spousal or partner’s income** paragraph (f): inserted, on 13 December 2019, by [regulation 4(4)](../2019/307-student-allowances-state-supported-care-exemptions-amendment-regulations-2019.md#LMS285562) of the Student Allowances (State-supported Care Exemptions) Amendment Regulations 2019 (LI 2019/307).
+- Regulation 2(1) **spousal or partner’s income** paragraph (g): inserted, on 21 September 2020, by [regulation 4(3)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(1) **spouse**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **spouse**: amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(5)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -390,6 +421,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **tertiary provider**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Regulation 2(1) **tertiary provider**: amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Regulation 2(1) **weekly parental income**: added, on 7 October 2004, by [regulation 3(5)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1A): inserted, on 21 September 2020, by [regulation 4(4)](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370868) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 2(2): amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -712,7 +744,11 @@ SR 1991/295 rr 34, 36
   - (iii) satisfies the chief executive that he or she is recognised under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or a protected person and is entitled under the Immigration Act 2009 to reside indefinitely in New Zealand; or
   - (iv) satisfies the chief executive that he or she is entitled under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to reside indefinitely in New Zealand and was sponsored into New Zealand by a family member who, at the time of the student's entry into New Zealand,—
     - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person; and
-    - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+    - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
+  - (v) satisfies the chief executive that the student is a person who holds a residence class visa that is a Christchurch response visa under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); or
+  - (vi) satisfies the chief executive that the student is a person who—
+    - (A) holds a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
+    - (B) would have been eligible for a Christchurch response visa if the student did not hold a residence class visa (other than a Christchurch response visa) under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
 - (ab) if the allowance is in respect of a course of study commencing on or after 1 January 2014, he or she is, when the course of study commences, under the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
 - (b) he or she makes an application for an allowance in accordance with [Part 7](#DLM260393); and
 - (c) he or she either—
@@ -748,6 +784,8 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(iii): amended, immediately after 2 am on 29 November 2010, by [regulation 5(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
+- Regulation 12(1)(a)(v): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+- Regulation 12(1)(a)(vi): inserted, on 21 September 2020, by [regulation 5](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370869) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
 - Regulation 12(1)(ab): inserted, on 1 September 2013, by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 12(1)(b): amended, on 1 July 2015, by [regulation 5(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 12(1)(c): amended, on 1 July 2015, by [regulation 5(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
@@ -1775,6 +1813,32 @@ SR 1991/295 r 52
 
 </details>
 
+<a id="LMS413625"></a>
+
+## Part 5 Provision relating to Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 21 September 2020, by [regulation 6](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370870) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+
+</details>
+
+<a id="LMS413624"></a>
+
+#### 5 Amendments apply only to study starting on or after 1 January 2021
+
+(1) This clause applies to the amendments to these regulations made by the [Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370853).
+
+(2) The amendments apply only to study starting on or after 1 January 2021.
+
+(3) Subclause (2) applies even if the enrolment concerned was applied for or permitted, or both, before 1 January 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 21 September 2020, by [regulation 6](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370870) of the Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020 (LI 2020/168).
+
+</details>
+
 <a id="DLM260819"></a>
 
 ## Schedule 2 Amounts of certain grants
@@ -2212,6 +2276,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+[Student Allowances (Christchurch Mosques Attack) Amendment Regulations 2020](../2020/168-student-allowances-christchurch-mosques-attack-amendment-regulations-2020.md#LMS370853) (LI 2020/168)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
