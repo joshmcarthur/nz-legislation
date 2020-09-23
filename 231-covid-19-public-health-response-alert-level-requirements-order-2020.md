@@ -10,9 +10,9 @@ gazetted: "2020-08-28"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/231/en/2020-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/231/en/2020-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 September 2020
+**Version as at:** 23 September 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -278,16 +278,30 @@ LI 2020/222 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 (1) In addition to the requirement in [clause 8(1)](#LMS400549), a person in control of a workplace must have other record-keeping systems and processes in place to enable a contact tracing record to be kept of—
 
-- (a) in the case of a workplace that is a transport station, all workers of that workplace entering the transport station:
+- (a) in the case of a specified workplace, all workers of that workplace entering the workplace:
 - (b) in the case of any other workplace, all persons entering that workplace.
 
 (2) However, subclause (1) does not apply if the workplace is a vehicle.
 
+(2A) For the purposes of subclause (1)(a), **specified workplace** means—
+
+- (a) a transport station; or
+- (b) a supermarket; or
+- (c) a petrol station, including any business operating out of the petrol station.
+
 (3) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
-(4) In relation to how the contract tracing record under subclause (1) is collected, kept, and used, *see* the requirements in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) that apply to persons collecting personal information.
+(4) In relation to how the contact tracing record under subclause (1) is collected, kept, and used, *see* the requirements in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) that apply to persons collecting personal information.
 
 LI 2020/222 [cl 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(1)(a): replaced, at 11.59 pm on 23 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
+- Clause 10(2A): inserted, at 11.59 pm on 23 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
+- Clause 10(4): amended, at 11.59 pm on 23 September 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
+
+</details>
 
 <a id="LMS400568"></a>
 
@@ -352,7 +366,7 @@ LI 2020/222 [cl 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (a) either of the following, to the greatest extent practicable, if that rule applies to the person:
   - (i) the 1-metre physical distancing rule:
   - (ii) the 2-metre physical distancing rule; and
-- (b) the requirements in [clause 19(2)(b) and (c)](#LMS400566) to be seated and to have no more than 10 customers or clients seated at a table.
+- (b) the requirement in [clause 19(2)(b)](#LMS400566) to be seated.
 
 (2) A breach of subclause (1) is an infringement offence for the purposes of [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the Act.
 
@@ -360,7 +374,7 @@ LI 2020/222 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Clause 14(1)(b): amended, at 11.59 pm on 21 September 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020 (LI 2020/253).
+- Clause 14(1)(b): replaced, at 11.59 pm on 23 September 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 
 </details>
 
@@ -445,7 +459,7 @@ LI 2020/222 [cl 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (b) ensure that each customer or client is seated at a table other than when—
   - (i) entering, using a toilet or bathroom, paying, or departing; or
   - (ii) ordering or collecting food and drink, except in on-licence premises or club licence premises; and
-- (c) ensure that no more than 10 customers or clients are seated at a table together; and
+- (c) *\[Revoked\]*
 - (d) ensure that there is at least a 1-metre separation between adjacent tables where customers or clients are seated; and
 - (e) ensure, to the greatest extent practicable, that only 1 worker serves at any table; and
 - (f) maintain compliance with the 1-metre physical distancing rule (rather than the 2-metre physical distancing rule) for all customers and clients when they are not seated at a table to the greatest extent practicable.
@@ -463,7 +477,7 @@ LI 2020/222 [cl 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
-- Clause 19(2)(c): amended, at 11.59 pm on 21 September 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020 (LI 2020/253).
+- Clause 19(2)(c): revoked, at 11.59 pm on 23 September 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 
 </details>
 
@@ -489,27 +503,21 @@ LI 2020/222 [cl 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 21 Number limit for social gathering
 
-(1) A social gathering must not exceed 10 people in a defined space at any one time.
+(1) A social gathering must not exceed 100 people in a defined space at any one time.
 
-(2) However, subclause (1) does not apply to an authorised funeral or tangihanga gathering.
+(2) *\[Revoked\]*
 
-(3) In this clause, an **authorised funeral or tangihanga gathering** is a gathering—
-
-- (a) that is—
-  - (i) held for the purposes of a funeral service or tangihanga; and
-  - (ii) of no more than 50 people; and
-  - (iii) authorised under [clause 31](#LMS400587); and
-- (b) for which the funeral director or any other person who arranges or organises the funeral service or tangihanga—
-  - (i) registers the funeral service or tangihanga with the Ministry of Health (before it takes place); and
-  - (ii) declares that is authorised under [clause 31](#LMS400587); and
-  - (iii) keeps a contact tracing record to enable contact tracing of all people who attend the funeral service or tangihanga.
+(3) *\[Revoked\]*
 
 LI 2020/84 [cl 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md)
 
 <details><summary>Amendment history</summary>
 
 - Clause 21 heading: amended, at 11.59 pm on 21 September 2020, by [clause 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020 (LI 2020/253).
+- Clause 21(1): amended, at 11.59 pm on 23 September 2020, by [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 - Clause 21(1): amended, at 11.59 pm on 21 September 2020, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020 (LI 2020/253).
+- Clause 21(2): revoked, at 11.59 pm on 23 September 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
+- Clause 21(3): revoked, at 11.59 pm on 23 September 2020, by [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 
 </details>
 
@@ -547,13 +555,14 @@ Workers who are providing services in relation to a social gathering are not to 
 - (a) must not participate in a social gathering that exceeds the number limit for that gathering specified in [clause 21](#LMS400570); and
 - (b) must, if participating in a social gathering, comply with the requirements in [clause 26](#LMS400575) to enable contact tracing records to be kept.
 
-(2) However, nothing in this clause prevents a gathering of fellow residents.
+(2) *\[Revoked\]*
 
 LI 2020/222 [cl 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/222-covid-19-public-health-response-alert-levels-3-and-2-order-no-2-2020.md)
 
 <details><summary>Amendment history</summary>
 
 - Clause 24(1)(a): amended, at 11.59 pm on 21 September 2020, by [clause 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020 (LI 2020/253).
+- Clause 24(2): revoked, at 11.59 pm on 23 September 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 
 </details>
 
@@ -714,14 +723,13 @@ LI 2020/222 [cl 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 #### 31 Authorisations for funerals and tangihanga
 
-(1) The Director-General of Health may, after having had regard to the purpose of the Act and this order, authorise, on conditions that the Director-General thinks fit, any class of funerals or tangihanga for the purposes of [clause 21(3)(a)(iii)](#LMS400570).
+<details><summary>Amendment history</summary>
 
-(2) The authorisation must—
+- Clause 31: revoked, at 11.59 pm on 23 September 2020, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) of the COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020 (LI 2020/257).
 
-- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
-- (b) be notified in the *Gazette*.
+</details>
 
-LI 2020/84 [cl 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/84-covid-19-public-health-response-alert-level-2-order-2020.md)
+*\[Revoked\]*
 
 <a id="LMS400590"></a>
 
@@ -784,6 +792,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md) (LI 2020/257)
 
 [COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md) (LI 2020/253)
 
