@@ -10,9 +10,9 @@ gazetted: "2015-06-04"
 
 # National Civil Defence Emergency Management Plan Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/140-national-civil-defence-emergency-management-plan-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/140/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 25 September 2020
 
 Jerry Mateparae, Governor-General
 
@@ -2359,7 +2359,7 @@ Each agency with roles and responsibilities under this plan should—
 
 (2) Mechanisms for the provision of capability development to persons in CDEM roles include—
 
-- (a) CDEM-focused or CDEM-related training and courses delivered by the NEMA, CDEM Groups, local authorities, and education providers (for example, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, universities, or private training establishments); and
+- (a) CDEM-focused or CDEM-related training and courses delivered by the NEMA, CDEM Groups, local authorities, and education providers (for example, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, universities, or private training establishments); and
 - (b) on-the-job learning and assessment (for example, supervision, mentoring, and employer-sponsored visits or study nationally and internationally); and
 - (c) opportunities that support CDEM knowledge and performance (for example, standards-based delivery, planning sessions, internal communications, organisational training, exercises, and staff development programmes); and
 - (d) CDEM theme-based exchanges (for example, workshops, seminars, and conferences); and
@@ -2369,6 +2369,7 @@ Each agency with roles and responsibilities under this plan should—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 102(2)(a): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule clause 102(2)(a): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Schedule clause 102(2)(a): amended, on 1 December 2019, by [clause 5](../2019/277-national-civil-defence-emergency-management-plan-amendment-order-2019.md#LMS284019) of the National Civil Defence Emergency Management Plan Amendment Order 2019 (LI 2019/277).
 
@@ -3540,6 +3541,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
