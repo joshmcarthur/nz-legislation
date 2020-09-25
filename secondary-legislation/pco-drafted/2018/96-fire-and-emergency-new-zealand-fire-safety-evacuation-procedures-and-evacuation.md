@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2020-05-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 May 2020
+**Version as at:** 25 September 2020
 
 Patsy Reddy, Governor-General
 
@@ -512,11 +512,11 @@ An evacuation scheme for a building must—
 
 (7) This subclause and subclauses (5) and (6) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
 
-2021-06-23
+2021-09-22
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (5) to (7) are revoked on the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020 to 23 December 2020.
+Subclauses (5) to (7) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -587,11 +587,11 @@ In a trial evacuation, persons who require particular assistance and persons und
 
 (5) This subclause and subclauses (3) and (4) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
 
-2021-06-23
+2021-09-22
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (3) to (5) are revoked on the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020 to 23 December 2020.
+Subclauses (3) to (5) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -627,11 +627,11 @@ Subclauses (3) to (5) are revoked on the expiry or revocation of The Epidemic Pr
 
 (6) This subclause and subclauses (4) and (5) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
 
-2021-06-23
+2021-09-22
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (4) to (6) are revoked on the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020 to 23 December 2020.
+Subclauses (4) to (6) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -724,7 +724,7 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 - (10) hotels, motels, hostels, halls of residence, holiday cabins, groups of pensioner flats, boarding houses, guest houses, and other premises providing accommodation for the public:
 - (11) hospitals, whether public or private, and rest homes:
 - (12) medical and dental surgeries, and medical and paramedical and other primary health care centres:
-- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
+- (13) educational institutions, including public and private primary, intermediate, and secondary schools, universities, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
 - (14) libraries, museums, art galleries, and other cultural institutions:
 - (15) churches, chapels, and other places of public worship:
 - (16) places of assembly, including auditoriums, theatres, cinemas, halls, sports stadiums, conference facilities, clubrooms, recreation centres, and swimming baths:
@@ -742,6 +742,7 @@ The buildings in respect of which [Part 1](#LMS46426) applies are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 paragraph (13): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 2 paragraph (13): amended, on 1 April 2020, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
@@ -852,6 +853,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 [Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343180) (LI 2020/96)
 
