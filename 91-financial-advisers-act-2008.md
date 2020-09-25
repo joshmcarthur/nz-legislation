@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 25 September 2020
 
 **Assent:** 27 September 2008
 
@@ -309,13 +309,13 @@ In this Act, unless the context otherwise requires,—
 
 **lawyer** has the same meaning as in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006
 
-**lecturer** means a person who is employed by a university, the New Zealand Institute of Skills and Technology (**NZIST**), or an NZIST subsidiary to teach or instruct students of the university, NZIST, or NZIST subsidiary
+**lecturer** means a person who is employed by a university, Te Pūkenga—New Zealand Institute of Skills and Technology, or a Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary to teach or instruct students of the university, institute, or subsidiary
 
 **licensed market** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
 **licensed service** has the same meaning as in [section 4](97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the FSP Act
 
-**local authority** has the same meaning as in section 5(1) of the Local Government Act 2002
+**local authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **member of a QFE group** means a partner entity or an associated entity
 
@@ -326,8 +326,6 @@ In this Act, unless the context otherwise requires,—
 **nominated representative** means an individual who has been nominated by a QFE or by a partner entity in accordance with [section 74](#DLM1584718) and whose nomination has not been terminated under that section
 
 **non-profit organisation** means any organisation, whether incorporated or not, that is carried on other than for the purposes of profit or gain to an owner, member, or shareholder
-
-**NZIST** means the New Zealand Institute of Skills and Technology continued by [section 314](../2020/38-education-and-training-act-2020.md#LMS253318) of the Education and Training Act 2020, and includes its Crown entity subsidiaries
 
 **offeror** has the same meaning as in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
@@ -492,15 +490,14 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **investment statement**: repealed, on 1 December 2014, by [section 12(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **investment transaction**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **issuer**: replaced, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 5 **lecturer**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 5 **lecturer**: replaced, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 5 **licensed market**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **life insurance policy**: repealed, on 1 July 2010, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **local authority**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **member of a QFE group**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **nominated representative**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **non-profit organisation**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
-- Section 5 **NZIST**: inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
-- Section 5 **NZIST**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 5 **NZIST**: repealed, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 5 **offeror**: inserted, on 1 December 2014, by [section 12(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561136) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5 **on behalf of the business of another person** or **on behalf of another person's business**: inserted, on 1 July 2010, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) of the Financial Advisers Amendment Act 2010 (2010 No 40).
 - Section 5 **overseas regulator**: amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -5917,6 +5914,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
