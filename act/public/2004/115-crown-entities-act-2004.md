@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 25 September 2020
 
 **Assent:** 21 December 2004
 
@@ -92,9 +92,9 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
 (1) The provisions set out in [Part 1](#LMS330949) of Schedule 4 apply to all tertiary education institutions and their Crown entity subsidiaries.
 
-(1A) The provisions set out in [Part 2](#LMS330951) of Schedule 4 apply to the New Zealand Institute of Skills and Technology and its council in addition to the provisions referred to in subsection (1).
+(1A) The provisions set out in [Part 2](#LMS330951) of Schedule 4 apply to Te Pūkenga—New Zealand Institute of Skills and Technology and its council in addition to the provisions referred to in subsection (1).
 
-(1B) For the purpose of applying the provisions referred to in subsection (1A), NZIST must be treated as a statutory entity.
+(1B) For the purpose of applying the provisions referred to in subsection (1A), Te Pūkenga—New Zealand Institute of Skills and Technology must be treated as a statutory entity.
 
 (2) Otherwise this Act does not apply to tertiary education institutions and their Crown entity subsidiaries.
 
@@ -103,8 +103,10 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 - Section 6(1): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 - Section 6(1A): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1A): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 6(1A): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 6(1B): inserted, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Section 6(1B): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
 
@@ -144,7 +146,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 
   | **What are they?** | **Definition** |
   | --- | --- |
-  | These are tertiary institutions (for example, universities, New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) | An institution established or continued under [subparts 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020 |
+  | These are tertiary institutions (for example, universities, Te Pūkenga—New Zealand Institute of Skills and Technology, or wānanga) that are bodies corporate established or continued under the [Education and Training Act 2020](../2020/38-education-and-training-act-2020.md#LMS170674) | An institution established or continued under [subparts 3](../2020/38-education-and-training-act-2020.md#LMS202419) or [4](../2020/38-education-and-training-act-2020.md#LMS252012) of Part 4 of the Education and Training Act 2020 |
 
 (1A) Despite [section 5(3)](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993, a Crown entity subsidiary must be a company incorporated under that Act.
 
@@ -155,6 +157,7 @@ The purpose of this Act is to reform the law relating to Crown entities to provi
 - Section 7(1)(c): amended, on 18 July 2013, by [section 4(1)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 7(1)(d): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 7(1)(e): replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 7(1)(e): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Section 7(1A): inserted, on 18 July 2013, by [section 4(2)](../2013/51-crown-entities-amendment-act-2013.md#DLM5326910) of the Crown Entities Amendment Act 2013 (2013 No 51).
 
 </details>
@@ -5236,6 +5239,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
 
