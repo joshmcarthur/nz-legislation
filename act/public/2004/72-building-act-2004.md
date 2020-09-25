@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 August 2020
+**Version as at:** 25 September 2020
 
 **Assent:** 24 August 2004
 
@@ -15133,7 +15133,7 @@ The buildings in respect of which the requirement for the provision of access an
 - (j) hotels, motels, hostels, halls of residence, holiday cabins, groups of pensioner flats, boarding houses, guest houses, and other premises providing accommodation for the public:
 - (k) hospitals, whether public or private, and rest homes:
 - (l) medical and dental surgeries, and medical and paramedical and other primary health care centres:
-- (m) educational institutions, including public and private primary, intermediate, and secondary schools, universities, the New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
+- (m) educational institutions, including public and private primary, intermediate, and secondary schools, universities, Te Pūkenga—New Zealand Institute of Skills and Technology and its Crown entity subsidiaries, and other tertiary institutions:
 - (n) libraries, museums, art galleries, and other cultural institutions:
 - (o) churches, chapels, and other places of public worship:
 - (p) places of assembly, including auditoriums, theatres, cinemas, halls, sports stadiums, conference facilities, clubrooms, recreation centres, and swimming baths:
@@ -15154,6 +15154,7 @@ The buildings in respect of which the requirement for the provision of access an
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 paragraph (m): amended, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 - Schedule 2 paragraph (m): amended, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
 
 </details>
@@ -15903,6 +15904,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
