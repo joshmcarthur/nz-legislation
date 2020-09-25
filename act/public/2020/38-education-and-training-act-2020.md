@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 25 September 2020
 
 **Assent:** 31 July 2020
 
@@ -222,7 +222,7 @@ The purpose of this Act is to establish and regulate an education system that—
   - (iii) achieving equitable outcomes for Māori students; and
 - (e) [subpart 6](#LMS171718) of Part 3, which provides for the establishment and operation of Kura Kaupapa Māori, Te Aho Matua, and te kaitiaki o Te Aho Matua; and
 - (f) [subpart 3](#LMS202419) of Part 4, which provides for the establishment and operation of wānanga; and
-- (g) clause 4(b) and (d) of [Schedule 13](#LMS253892), which provides that NZIST must operate in a way that allows it to develop meaningful partnerships with Māori employers and communities and to reflect Māori-Crown partnerships to ensure that its governance, management, and operations give effect to Te Tiriti o Waitangi and to respond to the needs of, and improve outcomes for, Māori learners, whānau, hapū, and iwi.
+- (g) clause 4(b) and (d) of [Schedule 13](#LMS253892), which provides that Te Pūkenga—New Zealand Institute of Skills and Technology must operate in a way that allows it to develop meaningful partnerships with Māori employers and communities and to reflect Māori-Crown partnerships to ensure that its governance, management, and operations give effect to Te Tiriti o Waitangi and to respond to the needs of, and improve outcomes for, Māori learners, whānau, hapū, and iwi.
 
 (2) Other provisions related to Te Tiriti o Waitangi in the context of the regulation of the education system include—
 
@@ -230,10 +230,17 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) [section 17(2)(a)](#LMS274559), which provides that before the Minister may approve a licence for an early childhood education and care centre, the Minister must take into account the availability of services in the area with different offerings, for example, the provision of te reo Māori; and
 - (c) [sections 278(2)(a)](#LMS267894), [320(1)(c)](#LMS253373), [325(1) and (3)](#LMS267753), [326(2)](#LMS267754), and [363(3)(b)](#LMS253764), which provide for Māori contribution to decision making in tertiary education and vocational education and training; and
 - (d) [section 281(1)(b)](#LMS202320), which provides that councils of institutions have a duty, in the performance of their functions and the exercise of their powers, to acknowledge the principles of Te Tiriti o Waitangi; and
-- (e) [section 315(f)](#LMS253355), which provides that one of the functions of NZIST is to improve outcomes for Māori learners and Māori communities in collaboration with Māori and iwi partners and interested persons or bodies; and
+- (e) [section 315(f)](#LMS253355), which provides that one of the functions of Te Pūkenga—New Zealand Institute of Skills and Technology is to improve outcomes for Māori learners and Māori communities in collaboration with Māori and iwi partners and interested persons or bodies; and
 - (f) [section 402](#LMS172350), which provides that TEC comprises members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 after consultation with the Minister for Māori Development; and
 - (g) [section 476(4)(b)(v)](#LMS172255), which provides that when considering whether to appoint a person as a member of the Teaching Council, the Minister must have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including understanding of the partnership principles of Te Tiriti o Waitangi; and
 - (h) [section 597(2)(d)](#LMS242159), which provides that a good employer in the education service is an employer who operates an employment policy containing provisions requiring recognition of the aims and aspirations of Māori, the employment requirements of Māori, and the need for greater involvement of Māori in the education service.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1)(g): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 9(2)(e): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS171311"></a>
 
@@ -325,8 +332,8 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **council**,—
 
-- (a) in relation to an institution other than NZIST, means the body that governs the institution in accordance with [section 271](#LMS253566):
-- (b) in relation to NZIST, means NZIST’s council members appointed under [section 320](#LMS253373)
+- (a) in relation to an institution other than Te Pūkenga—New Zealand Institute of Skills and Technology, means the body that governs the institution in accordance with [section 271](#LMS253566):
+- (b) in relation to Te Pūkenga—New Zealand Institute of Skills and Technology, means Te Pūkenga—New Zealand Institute of Skills and Technology’s council members appointed under [section 320](#LMS253373)
 
 **Crown entity group** has the meaning given by [section 136(1)](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004
 
@@ -488,7 +495,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **institution** means—
 
-- (a) NZIST (including, as the case requires, its subsidiaries that provide education or training, or both):
+- (a) Te Pūkenga—New Zealand Institute of Skills and Technology (including, as the case requires, its subsidiaries that provide education or training, or both):
 - (b) a university:
 - (c) a wānanga
 
@@ -537,11 +544,7 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **NCEA** means national certificate of educational achievement
 
-**New Zealand Institute of Skills and Technology** or **NZIST** means the New Zealand Institute of Skills and Technology continued by [section 314](#LMS253318)
-
-**NZIST subsidiary** means a Crown entity subsidiary of NZIST
-
-**NZQA**  means the New Zealand Qualifications Authority continued by [section 430](#LMS172320)
+**NZQA** means the New Zealand Qualifications Authority continued by [section 430](#LMS172320)
 
 **overcrowding**, in relation to a school, means the attendance at the school of more students than its site or facilities can reasonably be expected to take
 
@@ -795,6 +798,10 @@ The purpose of this Act is to establish and regulate an education system that—
 
 **te kaitiaki o Te Aho Matua** means the body commonly known as Te Rūnanga Nui o Nga Kura Kaupapa Māori o Aotearoa, being the most suitable to be responsible for determining the content of Te Aho Matua and for ensuring that it is not changed to the detriment of Māori
 
+**Te Pūkenga—New Zealand Institute of Skills and Technology** means the institute continued by [section 314](#LMS253318)
+
+**Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary** means a Crown entity subsidiary of Te Pūkenga—New Zealand Institute of Skills and Technology
+
 **teacher** includes—
 
 - (a) a registered teacher; and
@@ -995,7 +1002,19 @@ The purpose of this Act is to establish and regulate an education system that—
 - (b) omitting the name of a State school from it; or
 - (c) substituting for the name of a State school any different name.
 
-1964 No 135 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); 1989 No 80 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [216](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [234C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [378](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [414](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [476B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cls 1, 19; 1992 No 55 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+1964 No 135 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md); 1989 No 80 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [11B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [91A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [92](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [139AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [159B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [216](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [232](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [234C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [238D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [239](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [246](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [302](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [309](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [320](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [323](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [342](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [378](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [414](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [476B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [492](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cls 1, 19; 1992 No 55 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(1) **council** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **council** paragraph (b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **institution** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **New Zealand Institute of Skills and Technology or NZIST**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **NZIST subsidiary**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 10(1) **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS171312"></a>
 
@@ -3103,7 +3122,7 @@ Other provisions relating to boards are set out in the following schedules:
 
 #### 128 Staff
 
-A board may, in accordance with the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), appoint, suspend, and dismiss school staff.
+A board may, in accordance with this Act, appoint, suspend, and dismiss school staff.
 
 1989 No 80 [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 6
 
@@ -3643,8 +3662,8 @@ Except as provided in section 159, a board may not acquire an interest in land, 
 
 (1) A board may not enter into an agreement unless the agreement—
 
-- (a) is of a type permitted by *Gazette* notice under subsection (5); and
-- (b) is consistent with this section and any conditions specified by *Gazette* notice under subsection (5).
+- (a) is of a type permitted by *Gazette* notice under subsection (4); and
+- (b) is consistent with this section and any conditions specified by *Gazette* notice under subsection (4).
 
 (2) It is a condition of every agreement that the board has the right to enter, at any time, the land, buildings, or facilities that are the subject of the agreement.
 
@@ -4460,6 +4479,8 @@ This subpart concerns—
 
 (9) Except as provided in this section, [clause 16](#LMS177660) of Schedule 20, and any regulations made under this Act regarding enrolment schemes for designated character schools, this Act applies to every designated character school as if it were not a designated character school.
 
+1989 No 80 [s 156](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
 <a id="LMS278600"></a>
 
 #### 205 Process for establishing designated character schools
@@ -4490,6 +4511,8 @@ This subpart concerns—
 - (c) for any designated character school, amend the statement of the constitution of the board.
 
 (6) The Minister must consult any body named under subsection (4) or (5)(b)(ii) before amending the description of the school’s different character.
+
+1989 No 80 [s 156AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS176302"></a>
 
@@ -5126,7 +5149,7 @@ A fine recovered under [section 243](#LMS176215) or [244](#LMS176221) must be pa
 
 (4) [Subpart 3](#LMS202419) concerns the administration of tertiary institutions.
 
-(5) [Subpart 4](#LMS252012) concerns the New Zealand Institute of Skills and Technology.
+(5) [Subpart 4](#LMS252012) concerns the Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (6) [Subpart 5](#LMS202475) concerns private training establishments.
 
@@ -5376,7 +5399,7 @@ An institution must ensure that prospective students receive, before enrolment i
 
 (4) An institution's council must comply with a direction given to it.
 
-(5) This section applies to NZIST’s council subject to [section 318(6)](#LMS267748).
+(5) This section applies to Te Pūkenga—New Zealand Institute of Skills and Technology’s council subject to [section 318(6)](#LMS267748).
 
 1989 No 80 [s 223](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -5484,7 +5507,7 @@ The object of the provisions of this Act relating to institutions is to give the
 
 <a id="LMS202276"></a>
 
-#### 267 Academic freedom and institutional autonomy of institutions (other than NZIST)
+#### 267 Academic freedom and institutional autonomy of institutions (other than Te Pūkenga—New Zealand Institute of Skills and Technology)
 
 (1) It is the intention of Parliament in enacting the provisions of this Act relating to universities and wānanga that academic freedom and the autonomy of those institutions are preserved and enhanced.
 
@@ -5503,9 +5526,16 @@ The object of the provisions of this Act relating to institutions is to give the
 - (d) the freedom of the institution and its staff to teach and assess students in the manner that they consider best promotes learning:
 - (e) the freedom of the institution through its chief executive to appoint its own staff.
 
-(5) This section does not apply to NZIST (for which [section 318](#LMS267748) provides).
+(5) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology (for which [section 318](#LMS267748) provides).
 
 1989 No 80 [s 161](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 267 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 267(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202213"></a>
 
@@ -5578,9 +5608,15 @@ An Order in Council establishing an institution must make provision for determin
 
 (6) If an order is made under this section, the Minister must present to the House of Representatives a copy of the order and a statement of the reasons for the making of the order.
 
-(7) To avoid doubt, nothing in this section applies to NZIST.
+(7) To avoid doubt, nothing in this section applies to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 1989 No 80 [s 164](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 270(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Councils
 
@@ -5588,7 +5624,7 @@ An Order in Council establishing an institution must make provision for determin
 
 #### 271 Institutions to be governed by councils
 
-(1) The governing body of NZIST is its council, the members of which are appointed under [section 320](#LMS253373).
+(1) The governing body of Te Pūkenga—New Zealand Institute of Skills and Technology is its council, the members of which are appointed under [section 320](#LMS253373).
 
 (2) The governing body of every other institution is its council constituted in accordance with this Part.
 
@@ -5600,11 +5636,17 @@ An Order in Council establishing an institution must make provision for determin
 
 1989 No 80 [s 165](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 271(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS202286"></a>
 
 #### 272 Incorporation
 
-(1) Each university or wānanga established under [section 268](#LMS202213), and NZIST as continued by [section 314](#LMS253318), is a body corporate with perpetual succession and is capable of—
+(1) Each university or wānanga established under [section 268](#LMS202213), and Te Pūkenga—New Zealand Institute of Skills and Technology as continued by [section 314](#LMS253318), is a body corporate with perpetual succession and is capable of—
 
 - (a) holding real and personal property; and
 - (b) suing and being sued; and
@@ -5613,6 +5655,12 @@ An Order in Council establishing an institution must make provision for determin
 (2) This section does not limit [section 282(1)](#LMS202324).
 
 1989 No 80 [s 166](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 272(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202287"></a>
 
@@ -5628,9 +5676,15 @@ An Order in Council establishing an institution must make provision for determin
 
 (3) All courts and persons acting judicially must take judicial notice of an institution’s common seal.
 
-(4) This section does not apply to NZIST or its subsidiaries.
+(4) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology or its subsidiaries.
 
 1989 No 80 [s 167](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 273(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202288"></a>
 
@@ -5649,9 +5703,15 @@ An Order in Council establishing an institution must make provision for determin
 - (a) whether or not that obligation was entered into in New Zealand; and
 - (b) whether or not the law governing that obligation is the law of New Zealand.
 
-(6) This section does not apply to NZIST or its subsidiaries.
+(6) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology or its subsidiaries.
 
 1989 No 80 [s 167A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 274(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267891"></a>
 
@@ -5659,9 +5719,15 @@ An Order in Council establishing an institution must make provision for determin
 
 (1) The constitution of a council must provide that it has 8, 9, 10, 11, or 12 members.
 
-(2) Subsection (1) does not apply to the membership of NZIST’s council (for which [section 320](#LMS253373) provides).
+(2) Subsection (1) does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320](#LMS253373) provides).
 
 1989 No 80 [s 170A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 275(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267892"></a>
 
@@ -5674,9 +5740,15 @@ An Order in Council establishing an institution must make provision for determin
   - (ii) 3 members (for a council comprising 8 or 9 members); and
 - (b) enough members appointed by the council by resolution, in accordance with its statutes, to bring the membership up to that total number.
 
-(2) Subsection (1) does not apply to the membership of NZIST’s council (for which [section 320](#LMS253373) provides).
+(2) Subsection (1) does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320](#LMS253373) provides).
 
 1989 No 80 [s 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 276(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267893"></a>
 
@@ -5693,9 +5765,15 @@ An Order in Council establishing an institution must make provision for determin
   - (i) who has not obtained an order of discharge; or
   - (ii) whose order of discharge has been suspended for a term not yet expired or is subject to conditions not yet fulfilled.
 
-(2) Subsection (1) does not apply to the membership of NZIST’s council (for which [section 320(2)](#LMS253373) provides).
+(2) Subsection (1) does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320(2)](#LMS253373) provides).
 
 1989 No 80 [s 171A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 277(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267894"></a>
 
@@ -5737,9 +5815,15 @@ An Order in Council establishing an institution must make provision for determin
 
 (7) Before making an appointment under this section, the Minister must seek, and consider, nominations from the relevant council.
 
-(8) This section does not apply to the membership of NZIST’s council (for which [section 321](#LMS267750) provides).
+(8) This section does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 321](#LMS267750) provides).
 
 1989 No 80 [s 171B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 278(8): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267895"></a>
 
@@ -5771,9 +5855,15 @@ An Order in Council establishing an institution must make provision for determin
 
 (5) Subsections (2) to (4) do not limit [section 284](#LMS202326).
 
-(6) This section does not apply to the membership of NZIST’s council.
+(6) This section does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 171C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 279(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Functions and duties of councils
 
@@ -5813,7 +5903,7 @@ The functions of an institution’s council are—
 - (e) to ensure that the institution operates in a financially responsible manner that ensures the efficient use of resources and maintains the institution’s long-term viability:
 - (f) to ensure that proper standards of integrity, conduct, and concern for the public interest and the well-being of students attending the institution are maintained.
 
-(2) In addition, NZIST’s council must comply with section 97 of the Crown Entities Act 2004 in respect of its subsidiaries.
+(2) In addition, Te Pūkenga—New Zealand Institute of Skills and Technology’s council must comply with [section 97](../2004/115-crown-entities-act-2004.md#DLM330342) of the Crown Entities Act 2004 in respect of its subsidiaries.
 
 1989 No 80 [s 181](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -5892,11 +5982,17 @@ The functions of an institution’s council are—
 - (j) to establish bodies within the institution to give advice to the council:
 - (k) to do anything incidental to the exercise of any of the preceding powers.
 
-(3) Subsection (2)(e) and (f) does not apply to NZIST’s council.
+(3) Subsection (2)(e) and (f) does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 (4) An institution’s council has the power to appoint committees consisting of the persons, whether or not members of the council, that the council determines to exercise the powers that are delegated to them under [section 285](#LMS202356) and the powers that are conferred on them by statutes made by the council, and to alter, discharge, and reconstitute committees so appointed.
 
 1989 No 80 [s 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 283(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202326"></a>
 
@@ -5904,7 +6000,7 @@ The functions of an institution’s council are—
 
 (1) An institution’s council may make statutes, not inconsistent with this Act or the [Public Service Act 2020](40-public-service-act-2020.md#LMS106157), in relation to any of the following matters:
 
-- (a) the good government and discipline of the institution and the board of an NZIST subsidiary:
+- (a) the good government and discipline of the institution and the board of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
 - (b) the imposition, by or on behalf of the council, of penalties upon staff or students of the institution for a contravention of or a failure to comply with a statute with respect to a matter referred to in paragraph (a):
 - (c) subject to [sections 255](#LMS202220), [256](#LMS202221), [257](#LMS202224), [258](#LMS202225), [260](#LMS202277), [309](#LMS202381), [310](#LMS202382), [386](#LMS202398), [525](#LMS273042), and [526](#LMS289515), and [clause 8](#LMS276106) of Schedule 9, the enrolment of persons in courses of study or training of the institution or the admission of persons to examinations of the institution:
 - (d) subject to [sections 255](#LMS202220), [256](#LMS202221), [257](#LMS202224), [258](#LMS202225), [260](#LMS202277), [309](#LMS202381), [310](#LMS202382), [386](#LMS202398), [525](#LMS273042), and [526](#LMS289515), and [clause 8](#LMS276106) of Schedule 9, the courses of study and training of the institution:
@@ -5914,7 +6010,7 @@ The functions of an institution’s council are—
 - (h) any of the matters stated in [section 279](#LMS267895):
 - (i) any other matter required or permitted by this Act to be provided for by statutes.
 
-(2) Subsection (1)(h) does not apply to NZIST’s council or the board of an NZIST subsidiary.
+(2) Subsection (1)(h) does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council or the board of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (3) If an institution’s council makes a statute under subsection (1)(b) providing for the imposition of penalties upon staff or students of the institution, the statute must provide for the council, if so requested by a member of the staff or a student upon whom a penalty is imposed, to review, or arrange for the review of, the amount of the penalty, the imposition of the penalty, or both.
 
@@ -5923,6 +6019,8 @@ The functions of an institution’s council are—
 <details><summary>Amendment history</summary>
 
 - Section 284(1): amended, on 7 August 2020, by [section 135](40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 284(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 284(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
 
 </details>
 
@@ -5949,9 +6047,15 @@ The functions of an institution’s council are—
 - (a) it were a committee of the institution's council; and
 - (b) all its powers were powers of the council, conferred on the committee by the council by delegation.
 
-(6) This section does not apply to NZIST’s council.
+(6) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 222](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 285(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS258579"></a>
 
@@ -5986,7 +6090,7 @@ The functions of an institution’s council are—
 
 <a id="LMS202329"></a>
 
-#### 287 Criteria for risk assessment of institutions (other than NZIST)
+#### 287 Criteria for risk assessment of institutions (other than Te Pūkenga—New Zealand Institute of Skills and Technology)
 
 (1) The Secretary must, after consulting institution councils, determine criteria for assessing the level of risk to the operation and long-term viability of institutions.
 
@@ -5994,9 +6098,16 @@ The functions of an institution’s council are—
 
 (3) Criteria determined under this section must be reviewed at least once in every 2 years following the date of their publication.
 
-(4) This section does not apply to NZIST’s council (for which [section 329](#LMS253378) provides).
+(4) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 329](#LMS253378) provides).
 
 1989 No 80 [s 195A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 287 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 287(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202331"></a>
 
@@ -6013,9 +6124,15 @@ The functions of an institution’s council are—
 
 (4) The chief executive of TEC may revoke or amend any notice given under subsection (1).
 
-(5) This section does not apply to NZIST’s council (for which [section 330](#LMS267757) provides).
+(5) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 330](#LMS267757) provides).
 
 1989 No 80 [s 195B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 288(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Interventions
 
@@ -6046,9 +6163,15 @@ The functions of an institution’s council are—
 - (a) vote on any matter; or
 - (b) exercise any of the powers, or perform any of the functions or duties, of a council member.
 
-(7) This section does not apply to NZIST or its subsidiaries (for which [section 331](#LMS331913) provides).
+(7) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology or its subsidiaries (for which [section 331](#LMS331913) provides).
 
 1989 No 80 [s 195C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 289(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202333"></a>
 
@@ -6062,7 +6185,7 @@ The functions of an institution’s council are—
 (2) For the purpose of subsection (1), there is a **serious risk to the operation or long-term viability of an institution** if—
 
 - (a) the institution is, or is at risk of being, unable to pay its debts as they become due in the normal course of business; and
-- (b) according to the criteria published under section 287(2), there is a serious level of risk to the operation or long-term viability of the institution.
+- (b) according to the criteria published under [section 287(2)](#LMS202329), there is a serious level of risk to the operation or long-term viability of the institution.
 
 (3) A notice under subsection (1) must specify—
 
@@ -6084,9 +6207,15 @@ The functions of an institution’s council are—
 
 (8) A commissioner's appointment ends on the close of the day before a new council takes office.
 
-(9) This section does not apply to NZIST or its subsidiaries (for which [section 337](#LMS353050) provides).
+(9) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology or its subsidiaries (for which [section 337](#LMS353050) provides).
 
 1989 No 80 [s 195D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 290(9): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202334"></a>
 
@@ -6205,9 +6334,15 @@ A commissioner appointed under [section 290](#LMS202333) is not personally liabl
 
 (3) The council must properly authorise every withdrawal and payment of money from any of the institution's bank accounts.
 
-(4) This section does not apply to NZIST’s council.
+(4) This section does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 200](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 297(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202343"></a>
 
@@ -6492,32 +6627,42 @@ The Vice-Chancellors Committee has—
 
 <a id="LMS252012"></a>
 
-### Subpart 4 New Zealand Institute of Skills and Technology
+### Subpart 4 Te Pūkenga—New Zealand Institute of Skills and Technology
 
 <a id="LMS253318"></a>
 
-#### 314 NZIST continued
+#### 314 Te Pūkenga—New Zealand Institute of Skills and Technology continued
 
-(1) This section continues the New Zealand Institute of Skills and Technology (**NZIST**) as an institution.
+(1) This section continues the Te Pūkenga—New Zealand Institute of Skills and Technology as an institution.
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister given after receiving a recommendation from NZIST’s council, do either or both of the following:
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister given after receiving a recommendation from Te Pūkenga—New Zealand Institute of Skills and Technology’s council, do either or both of the following:
 
-- (a) change the name of NZIST:
-- (b) amend this Act or any other enactment by omitting from it the name of NZIST and substituting some other name.
+- (a) change the name of Te Pūkenga—New Zealand Institute of Skills and Technology:
+- (b) amend this Act or any other enactment by omitting from it the name of Te Pūkenga—New Zealand Institute of Skills and Technology and substituting some other name.
 
-(3) To avoid doubt, NZIST does not cease to be an institution merely because its name is changed under subsection (2).
+(3) To avoid doubt, Te Pūkenga—New Zealand Institute of Skills and Technology does not cease to be an institution merely because its name is changed under subsection (2).
 
 1989 No 80 [s 222A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 314 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 314(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 314(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 314(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 314(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253355"></a>
 
-#### 315 Functions of NZIST
+#### 315 Functions of Te Pūkenga—New Zealand Institute of Skills and Technology
 
-NZIST has the following functions:
+Te Pūkenga—New Zealand Institute of Skills and Technology has the following functions:
 
 - (a) to provide or arrange, and support, a variety of education and training, including vocational, foundation, and degree-level or higher education and training:
 - (b) to conduct research, with a focus on applied and technological research:
-- (c) to be responsive to and to meet the needs of the regions of New Zealand and their learners, industries, employers, and communities by utilising NZIST’s national network of tertiary education programmes and activities:
+- (c) to be responsive to and to meet the needs of the regions of New Zealand and their learners, industries, employers, and communities by utilising Te Pūkenga—New Zealand Institute of Skills and Technology’s national network of tertiary education programmes and activities:
 - (d) to improve the consistency of vocational education and training by using skill standards and working in collaboration with workforce development councils:
 - (e) to improve outcomes in the tertiary education system as a whole, including (without limitation) by making connections with schools and other organisations involved in tertiary education and by promoting and supporting life-long learning:
 - (f) to improve outcomes for Māori learners and Māori communities in collaboration with Māori and iwi partners, hapū, and interested persons or bodies:
@@ -6525,76 +6670,128 @@ NZIST has the following functions:
 
 1989 No 80 [s 222B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 315 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 315: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267746"></a>
 
-#### 316 NZIST’s charter
+#### 316 Te Pūkenga—New Zealand Institute of Skills and Technology’s charter
 
-(1) NZIST must give effect to its charter as set out in [Schedule 13](#LMS253892).
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology must give effect to its charter as set out in [Schedule 13](#LMS253892).
 
-(2) NZIST must report in its annual report on how it has given effect to the charter.
+(2) Te Pūkenga—New Zealand Institute of Skills and Technology must report in its annual report on how it has given effect to the charter.
 
 (3) The duty in subsection (1) is owed to the Minister.
 
 1989 No 80 [s 222C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 316 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 316(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 316(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253371"></a>
 
-#### 317 Minister may specify administrative regions for NZIST
+#### 317 Minister may specify administrative regions for Te Pūkenga—New Zealand Institute of Skills and Technology
 
-The Minister may, by notice in the *Gazette*, specify administrative regions of government with which NZIST must make arrangements to operate effectively.
+The Minister may, by notice in the *Gazette*, specify administrative regions of government with which Te Pūkenga—New Zealand Institute of Skills and Technology must make arrangements to operate effectively.
 
 1989 No 80 [s 222D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 317 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 317: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267748"></a>
 
-#### 318 Academic freedom of NZIST
+#### 318 Academic freedom of Te Pūkenga—New Zealand Institute of Skills and Technology
 
-(1) It is the intention of Parliament in enacting the provisions of this Act relating to NZIST that NZIST’s academic freedom is preserved and enhanced.
+(1) It is the intention of Parliament in enacting the provisions of this Act relating to Te Pūkenga—New Zealand Institute of Skills and Technology that Te Pūkenga—New Zealand Institute of Skills and Technology’s academic freedom is preserved and enhanced.
 
-(2) NZIST’s academic freedom also applies in relation to every NZIST subsidiary that provides education or training, or both.
+(2) Te Pūkenga—New Zealand Institute of Skills and Technology’s academic freedom also applies in relation to every Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training, or both.
 
-(3) In this section, **academic freedom**, in relation to NZIST, means—
+(3) In this section, **academic freedom**, in relation to Te Pūkenga—New Zealand Institute of Skills and Technology, means—
 
 - (a) the freedom of academic staff and students, within the law, to question and test received wisdom, to put forward new ideas, and to state controversial or unpopular opinions:
 - (b) the freedom of academic staff and students to engage in research:
-- (c) the freedom of NZIST and its staff to regulate the subject matter of its courses:
-- (d) the freedom of NZIST and its staff to teach and assess students in the manner that they consider best promotes learning:
-- (e) the freedom of NZIST through its chief executive to appoint its own staff.
+- (c) the freedom of Te Pūkenga—New Zealand Institute of Skills and Technology and its staff to regulate the subject matter of its courses:
+- (d) the freedom of Te Pūkenga—New Zealand Institute of Skills and Technology and its staff to teach and assess students in the manner that they consider best promotes learning:
+- (e) the freedom of Te Pūkenga—New Zealand Institute of Skills and Technology through its chief executive to appoint its own staff.
 
-(4) In exercising academic freedom, NZIST must act in a manner that is consistent with—
+(4) In exercising academic freedom, Te Pūkenga—New Zealand Institute of Skills and Technology must act in a manner that is consistent with—
 
 - (a) the need for institutions to maintain the highest ethical standards and the need to permit public scrutiny to ensure the maintenance of those standards; and
 - (b) the need for institutions to be accountable and to properly use resources allocated to them.
 
-(5) In performing their functions, NZIST’s council and its chief executive, Ministers, departments of State, authorities, and agencies of the Crown must act in all respects to give effect to the intention of Parliament as expressed in this section.
+(5) In performing their functions, Te Pūkenga—New Zealand Institute of Skills and Technology’s council and its chief executive, Ministers, departments of State, authorities, and agencies of the Crown must act in all respects to give effect to the intention of Parliament as expressed in this section.
 
 (6) To avoid doubt,—
 
 - (a) nothing in subsection (3) limits or affects a workforce development council performing its functions under [section 366(1)(b) to (f)](#LMS267770); and
-- (b) the performance of those functions by the workforce development council does not limit or affect the academic freedom of NZIST as set out in subsection (3)(a), (b), or (e).
+- (b) the performance of those functions by the workforce development council does not limit or affect the academic freedom of Te Pūkenga—New Zealand Institute of Skills and Technology as set out in subsection (3)(a), (b), or (e).
 
 1989 No 80 [s 222E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 318 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(3)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(3)(d): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(3)(e): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 318(6)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267749"></a>
 
-#### 319 NZIST must establish regional divisions
+#### 319 Te Pūkenga—New Zealand Institute of Skills and Technology must establish regional divisions
 
-(1) NZIST must establish regional divisions for the purposes of—
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology must establish regional divisions for the purposes of—
 
 - (a) appointing members to a staff committee or a students’ committee established under [section 325](#LMS267753):
-- (b) appointing directors to an NZIST subsidiary.
+- (b) appointing directors to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(2) NZIST may make statutes for the purposes of subsection (1).
+(2) Te Pūkenga—New Zealand Institute of Skills and Technology may make statutes for the purposes of subsection (1).
 
 1989 No 80 [s 222F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### NZIST’s council
+<details><summary>Amendment history</summary>
+
+- Section 319 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 319(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 319(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 319(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Te Pūkenga—New Zealand Institute of Skills and Technology’s council
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253373"></a>
 
-#### 320 Membership of NZIST’s council
+#### 320 Membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council
 
-(1) NZIST’s council must have at least 8, but not more than 12, members, as follows:
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must have at least 8, but not more than 12, members, as follows:
 
 - (a) 1 member who is a member of, and elected by, its staff committee; and
 - (b) 1 member who is a member of, and elected by, its students’ committee; and
@@ -6610,7 +6807,7 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 - (c) the person has been adjudicated bankrupt and has not obtained an order of discharge, or whose order of discharge has been suspended for a term that has not yet expired or is subject to any conditions that have not yet been fulfilled; or
 - (d) the person has been removed from office as a member of the council.
 
-(3) An act or a proceeding of NZIST’s council, or of any member or any committee of NZIST’s council, is not invalid because of—
+(3) An act or a proceeding of Te Pūkenga—New Zealand Institute of Skills and Technology’s council, or of any member or any committee of Te Pūkenga—New Zealand Institute of Skills and Technology’s council, is not invalid because of—
 
 - (a) a defect in the appointment or election of a member of the council or committee; or
 - (b) a disqualification of a member of the council or committee; or
@@ -6619,26 +6816,38 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 
 (4) For the purposes of this section,—
 
-- (a) a person referred to in subsection (1)(a) is a member of the council only while the person is a permanent member of the staff of NZIST or an NZIST subsidiary:
-- (b) a person referred to in subsection (1)(b) is a member of the council only if the person is a student enrolled at NZIST or an NZIST subsidiary, but may continue to be a member of the council for a period of up to 12 months after the date on which their enrolment ends.
+- (a) a person referred to in subsection (1)(a) is a member of the council only while the person is a permanent member of the staff of Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (b) a person referred to in subsection (1)(b) is a member of the council only if the person is a student enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, but may continue to be a member of the council for a period of up to 12 months after the date on which their enrolment ends.
 
 (5) To avoid doubt,—
 
-- (a) all permanent members of NZIST’s or an NZIST subsidiary’s staff are eligible for appointment under subsection (1)(a):
-- (b) all students enrolled at NZIST or an NZIST subsidiary are eligible for appointment under subsection (1)(b), regardless of the delivery mode by which the student receives education or training (for example, on-campus learning, distance learning, or work-based training).
+- (a) all permanent members of Te Pūkenga—New Zealand Institute of Skills and Technology’s or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary’s staff are eligible for appointment under subsection (1)(a):
+- (b) all students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary are eligible for appointment under subsection (1)(b), regardless of the delivery mode by which the student receives education or training (for example, on-campus learning, distance learning, or work-based training).
 
 1989 No 80 [s 222G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 320 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(4)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(4)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(5)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 320(5)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267750"></a>
 
-#### 321 Matters to be considered when Minister appoints members to NZIST’s council
+#### 321 Matters to be considered when Minister appoints members to Te Pūkenga—New Zealand Institute of Skills and Technology’s council
 
-(1) The Minister must, as far as possible, ensure that NZIST’s council reflects—
+(1) The Minister must, as far as possible, ensure that Te Pūkenga—New Zealand Institute of Skills and Technology’s council reflects—
 
 - (a) the ethnic, gender, and socio-economic diversity, and the diversity of abilities, of New Zealand’s population; and
 - (b) the fact that New Zealand is made up of a number of regions.
 
-(2) When appointing members of NZIST’s council, the Minister must have regard to subsection (1) and must appoint people who (in the Minister’s opinion)—
+(2) When appointing members of Te Pūkenga—New Zealand Institute of Skills and Technology’s council, the Minister must have regard to subsection (1) and must appoint people who (in the Minister’s opinion)—
 
 - (a) have relevant knowledge, skills, and experience in relation to governance, cultural competency, and the importance of diversity; and
 - (b) are likely to be able to fulfil their individual duties to the council; and
@@ -6648,135 +6857,224 @@ The Minister may, by notice in the *Gazette*, specify administrative regions of 
 
 1989 No 80 [s 222H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 321 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 321(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 321(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267751"></a>
 
 #### 322 Chairperson and deputy chairperson
 
-(1) The Minister may appoint a chairperson and deputy chairperson of NZIST’s council from among its members by giving written notice to the member concerned stating the term for which the member is appointed as chairperson or deputy chairperson.
+(1) The Minister may appoint a chairperson and deputy chairperson of Te Pūkenga—New Zealand Institute of Skills and Technology’s council from among its members by giving written notice to the member concerned stating the term for which the member is appointed as chairperson or deputy chairperson.
 
-(2) The Minister may, by written notice to the member concerned, dismiss the chairperson or deputy chairperson of NZIST’s council from office as chairperson or deputy chairperson.
+(2) The Minister may, by written notice to the member concerned, dismiss the chairperson or deputy chairperson of Te Pūkenga—New Zealand Institute of Skills and Technology’s council from office as chairperson or deputy chairperson.
 
 (3) However, the Minister may not dismiss the chairperson or deputy chairperson without first consulting them about the proposed dismissal.
 
-(4) The chairperson or deputy chairperson of NZIST’s council—
+(4) The chairperson or deputy chairperson of Te Pūkenga—New Zealand Institute of Skills and Technology’s council—
 
 - (a) may resign as chairperson or deputy chairperson by giving written notice to the Minister; and
 - (b) ceases to hold office if they—
-  - (i) cease to be a member of NZIST’s council; or
-  - (ii) become the chief executive of NZIST or a member of the staff of NZIST or an NZIST subsidiary; or
-  - (iii) become a student enrolled at NZIST or an NZIST subsidiary.
+  - (i) cease to be a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council; or
+  - (ii) become the chief executive of Te Pūkenga—New Zealand Institute of Skills and Technology or a member of the staff of Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; or
+  - (iii) become a student enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(5) A chairperson or deputy chairperson who resigns must give a copy of the notice of resignation to NZIST’s council.
+(5) A chairperson or deputy chairperson who resigns must give a copy of the notice of resignation to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
-(6) The chairperson or deputy chairperson of NZIST’s council holds office as chairperson or deputy chairperson for the term for which they were appointed (but may be reappointed), unless the person earlier dies, is dismissed, resigns, or ceases to hold office under subsection (4)(b).
+(6) The chairperson or deputy chairperson of Te Pūkenga—New Zealand Institute of Skills and Technology’s council holds office as chairperson or deputy chairperson for the term for which they were appointed (but may be reappointed), unless the person earlier dies, is dismissed, resigns, or ceases to hold office under subsection (4)(b).
 
 (7) If the term of office of the chairperson or deputy chairperson expires before a successor is appointed, the chairperson or deputy chairperson continues in office until their successor is appointed.
 
 1989 No 80 [s 222I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 322(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(4)(b)(i): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(4)(b)(ii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(4)(b)(iii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 322(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267752"></a>
 
 #### 323 Term of office
 
-(1) A member of NZIST’s council is appointed for a period not exceeding 4 years.
+(1) A member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council is appointed for a period not exceeding 4 years.
 
-(2) When appointing members of NZIST’s council under [section 320(1)(d)](#LMS253373), the Minister must state in the notice appointing the member—
+(2) When appointing members of Te Pūkenga—New Zealand Institute of Skills and Technology’s council under [section 320(1)(d)](#LMS253373), the Minister must state in the notice appointing the member—
 
 - (a) the day on which the member’s appointment takes effect; and
 - (b) the term for which the member is appointed.
 
 1989 No 80 [s 222J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Additional provisions applying to NZIST’s council and subsidiaries
+<details><summary>Amendment history</summary>
+
+- Section 323(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 323(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Additional provisions applying to Te Pūkenga—New Zealand Institute of Skills and Technology’s council and subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253375"></a>
 
 #### 324 Determination of policy
 
-(1) In determining the policy of NZIST with respect to any matter, NZIST’s council must consult any board, committee, or other body established within NZIST that has responsibility for giving advice in relation to, or for giving effect to, the policy of NZIST with respect to the matter.
+(1) In determining the policy of Te Pūkenga—New Zealand Institute of Skills and Technology with respect to any matter, Te Pūkenga—New Zealand Institute of Skills and Technology’s council must consult any board, committee, or other body established within Te Pūkenga—New Zealand Institute of Skills and Technology that has responsibility for giving advice in relation to, or for giving effect to, the policy of Te Pūkenga—New Zealand Institute of Skills and Technology with respect to the matter.
 
-(2) For the purposes of subsection (1), NZIST’s council must establish an academic board consisting of its chief executive and members of the staff and students of NZIST or an NZIST subsidiary to—
+(2) For the purposes of subsection (1), Te Pūkenga—New Zealand Institute of Skills and Technology’s council must establish an academic board consisting of its chief executive and members of the staff and students of Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary to—
 
 - (a) advise it on matters relating to work-based learning, courses of study or training, awards, and other academic matters; and
 - (b) exercise powers delegated to it by the council.
 
-(3) Without limiting subsection (1), NZIST’s council may not make any decision or statute in respect of any academic matter referred to in subsection (2) unless it has requested the advice of the academic board and considered any advice given by the academic board.
+(3) Without limiting subsection (1), Te Pūkenga—New Zealand Institute of Skills and Technology’s council may not make any decision or statute in respect of any academic matter referred to in subsection (2) unless it has requested the advice of the academic board and considered any advice given by the academic board.
 
-(4) However, a decision or statute made by NZIST’s council is not invalid merely because of a failure of the council to comply with either of subsection (1) or (3).
+(4) However, a decision or statute made by Te Pūkenga—New Zealand Institute of Skills and Technology’s council is not invalid merely because of a failure of the council to comply with either of subsection (1) or (3).
 
 1989 No 80 [s 222K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 324(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 324(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 324(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 324(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267753"></a>
 
-#### 325 NZIST’s council must establish advisory committees
+#### 325 Te Pūkenga—New Zealand Institute of Skills and Technology’s council must establish advisory committees
 
-(1) NZIST’s council must establish a staff committee, a students’ committee, and a Māori advisory committee.
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must establish a staff committee, a students’ committee, and a Māori advisory committee.
 
 (2) Each committee established under subsection (1) must be treated as a board established by the council under [section 283(2)(j)](#LMS202325).
 
-(3) Without limiting [section 324(1)](#LMS253375), NZIST’s council must—
+(3) Without limiting [section 324(1)](#LMS253375), Te Pūkenga—New Zealand Institute of Skills and Technology’s council must—
 
 - (a) consult each committee established under subsection (1) about significant matters relating to the council’s strategic direction that are relevant to the class of people represented by that committee; and
 - (b) consider any advice given on those matters or any other matters by the committee.
 
-(4) However, a decision or statute made by NZIST’s council is not invalid merely because of a failure of the council to comply with subsection (3).
+(4) However, a decision or statute made by Te Pūkenga—New Zealand Institute of Skills and Technology’s council is not invalid merely because of a failure of the council to comply with subsection (3).
 
 1989 No 80 [s 222L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 325 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 325(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 325(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 325(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267754"></a>
 
 #### 326 Membership of advisory committees
 
-(1) When appointing members of its staff committee or its students’ committee, NZIST’s council must ensure that—
+(1) When appointing members of its staff committee or its students’ committee, Te Pūkenga—New Zealand Institute of Skills and Technology’s council must ensure that—
 
-- (a) each committee consists of persons representing a minimum of each regional division of NZIST established under [section 319](#LMS267749); and
-- (b) each member of the staff committee is a permanent member of the teaching or general staff of NZIST or an NZIST subsidiary whom the permanent members of the teaching and general staff of NZIST or an NZIST subsidiary have elected to represent them; and
-- (c) each member of the students’ committee is a student enrolled at NZIST or an NZIST subsidiary whom the students have elected to represent them.
+- (a) each committee consists of persons representing a minimum of each regional division of Te Pūkenga—New Zealand Institute of Skills and Technology established under [section 319](#LMS267749); and
+- (b) each member of the staff committee is a permanent member of the teaching or general staff of Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary whom the permanent members of the teaching and general staff of Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary have elected to represent them; and
+- (c) each member of the students’ committee is a student enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary whom the students have elected to represent them.
 
-(2) When appointing members of its Māori advisory committee, NZIST’s council must determine, in consultation with its Māori and iwi partners and interested persons or bodies, the size and composition of the committee, but must ensure that the composition includes—
+(2) When appointing members of its Māori advisory committee, Te Pūkenga—New Zealand Institute of Skills and Technology’s council must determine, in consultation with its Māori and iwi partners and interested persons or bodies, the size and composition of the committee, but must ensure that the composition includes—
 
-- (a) representation from NZIST or any of its subsidiaries; and
+- (a) representation from Te Pūkenga—New Zealand Institute of Skills and Technology or any of its subsidiaries; and
 - (b) external people.
 
 1989 No 80 [s 222M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 326(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 326(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 326(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 326(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 326(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 326(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302157"></a>
 
-#### 327 NZIST must obtain consent for certain capital projects of NZIST or NZIST subsidiary
+#### 327 Te Pūkenga—New Zealand Institute of Skills and Technology must obtain consent for certain capital projects of Te Pūkenga—New Zealand Institute of Skills and Technology or Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) A capital project may be undertaken by NZIST or an NZIST subsidiary only if—
+(1) A capital project may be undertaken by Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary only if—
 
-- (a) the cost of, or level of risk of, the project to NZIST is below thresholds set by the Secretary under subsection (2); or
-- (b) the project is within a capital plan of NZIST approved in writing by the Secretary; or
-- (c) NZIST has obtained the written consent of the Secretary for the project.
+- (a) the cost of, or level of risk of, the project to Te Pūkenga—New Zealand Institute of Skills and Technology is below thresholds set by the Secretary under subsection (2); or
+- (b) the project is within a capital plan of Te Pūkenga—New Zealand Institute of Skills and Technology approved in writing by the Secretary; or
+- (c) Te Pūkenga—New Zealand Institute of Skills and Technology has obtained the written consent of the Secretary for the project.
 
-(2) The Secretary must, after consulting NZIST, set thresholds for the purposes of subsection (1)(a) and publish those thresholds on an Internet site maintained by or on behalf of the Ministry.
+(2) The Secretary must, after consulting Te Pūkenga—New Zealand Institute of Skills and Technology, set thresholds for the purposes of subsection (1)(a) and publish those thresholds on an Internet site maintained by or on behalf of the Ministry.
 
 (3) This section applies despite [section 299](#LMS202344) (which relates to how institutions may use income and capital).
 
 1989 No 80 [s 222N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 327 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 327(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 327(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 327(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 327(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 327(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267756"></a>
 
-#### 328 NZIST subsidiary must obtain consent before exercising certain powers
+#### 328 Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must obtain consent before exercising certain powers
 
-Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercise any of the powers in [section 282(4)](#LMS202324) unless—
+Unless [section 282(5)](#LMS202324) applies, an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary may not exercise any of the powers in [section 282(4)](#LMS202324) unless—
 
-- (a) it has notified NZIST in writing of the proposed exercise of the power; and
-- (b) NZIST has obtained the consent of the Secretary to the proposed exercise of the power by the NZIST subsidiary.
+- (a) it has notified Te Pūkenga—New Zealand Institute of Skills and Technology in writing of the proposed exercise of the power; and
+- (b) Te Pūkenga—New Zealand Institute of Skills and Technology has obtained the consent of the Secretary to the proposed exercise of the power by the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 1989 No 80 [s 222O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Interventions relating to NZIST
+<details><summary>Amendment history</summary>
+
+- Section 328 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 328: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 328(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 328(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Interventions relating to Te Pūkenga—New Zealand Institute of Skills and Technology
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253378"></a>
 
-#### 329 Criteria for risk assessment of NZIST and related entities
+#### 329 Criteria for risk assessment of Te Pūkenga—New Zealand Institute of Skills and Technology and related entities
 
-(1) For the purpose of exercising a power under any of [sections 331 to 337](#LMS331913), the Secretary must, after consulting NZIST’s council, determine criteria for assessing the levels of risks to—
+(1) For the purpose of exercising a power under any of [sections 331 to 337](#LMS331913), the Secretary must, after consulting Te Pūkenga—New Zealand Institute of Skills and Technology’s council, determine criteria for assessing the levels of risks to—
 
-- (a) NZIST and any related entity of NZIST; or
-- (b) the education and training performance of students enrolled at NZIST and any related entity of NZIST.
+- (a) Te Pūkenga—New Zealand Institute of Skills and Technology and any related entity of Te Pūkenga—New Zealand Institute of Skills and Technology; or
+- (b) the education and training performance of students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology and any related entity of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (2) The Secretary must publish the criteria in the *Gazette*.
 
@@ -6784,56 +7082,92 @@ Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercis
 
 1989 No 80 [s 222P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 329 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 329(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 329(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 329(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS267757"></a>
 
-#### 330 NZIST or related entity must provide information if required
+#### 330 Te Pūkenga—New Zealand Institute of Skills and Technology or related entity must provide information if required
 
-(1) If the chief executive of TEC has reasonable grounds to believe that NZIST or a related entity of NZIST may be at risk, the chief executive may, by written notice to NZIST’s council, require the council to provide either or both of the following:
+(1) If the chief executive of TEC has reasonable grounds to believe that Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk, the chief executive may, by written notice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council, require the council to provide either or both of the following:
 
-- (a) specified information about the operation, management, or financial position of NZIST or a related entity of NZIST at a given time:
-- (b) reports at specified intervals on specific aspects of the operation, management, or financial position of NZIST or a related entity of NZIST.
+- (a) specified information about the operation, management, or financial position of Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology at a given time:
+- (b) reports at specified intervals on specific aspects of the operation, management, or financial position of Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(2) If the chief executive of TEC requires information under subsection (1), the information required must relate to the risks to NZIST or the related entity that the chief executive is concerned about.
+(2) If the chief executive of TEC requires information under subsection (1), the information required must relate to the risks to Te Pūkenga—New Zealand Institute of Skills and Technology or the related entity that the chief executive is concerned about.
 
-(3) If NZIST’s council receives a notice under subsection (1) it must provide the chief executive of TEC with the required information within the period specified in the notice.
+(3) If Te Pūkenga—New Zealand Institute of Skills and Technology’s council receives a notice under subsection (1) it must provide the chief executive of TEC with the required information within the period specified in the notice.
 
 (4) The chief executive of TEC may revoke or amend a notice given under subsection (1).
 
 1989 No 80 [s 222Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 330 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 330(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 330(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 330(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 330(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS331913"></a>
 
-#### 331 Minister may appoint Crown observer for NZIST
+#### 331 Minister may appoint Crown observer for Te Pūkenga—New Zealand Institute of Skills and Technology
 
 (1) This section applies if the Minister believes on reasonable grounds that—
 
-- (a) NZIST or a related entity of NZIST may be at risk; or
-- (b) the education and training performance of the students enrolled at NZIST or a related entity of NZIST may be at risk.
+- (a) Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk; or
+- (b) the education and training performance of the students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk.
 
-(2) The Minister may appoint a Crown observer to NZIST’s council.
+(2) The Minister may appoint a Crown observer to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 (3) However, a Crown observer may not be appointed unless the Minister has first—
 
-- (a) consulted NZIST’s council; and
-- (b) advised NZIST’s council that the Minister is considering appointing a Crown observer; and
-- (c) given NZIST’s council an opportunity to comment on the proposal.
+- (a) consulted Te Pūkenga—New Zealand Institute of Skills and Technology’s council; and
+- (b) advised Te Pūkenga—New Zealand Institute of Skills and Technology’s council that the Minister is considering appointing a Crown observer; and
+- (c) given Te Pūkenga—New Zealand Institute of Skills and Technology’s council an opportunity to comment on the proposal.
 
 (4) An appointment under this section must be in writing and must state the date on which it takes effect.
 
 (5) A Crown observer may—
 
-- (a) attend any meeting of NZIST’s council (or a committee or board of NZIST’s council) to which the Crown observer is appointed; and
-- (b) offer advice to NZIST’s council (or a committee or board of NZIST’s council); and
+- (a) attend any meeting of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (or a committee or board of Te Pūkenga—New Zealand Institute of Skills and Technology’s council) to which the Crown observer is appointed; and
+- (b) offer advice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council (or a committee or board of Te Pūkenga—New Zealand Institute of Skills and Technology’s council); and
 - (c) report to the Minister on any matter raised or discussed at any meeting that the person attends as a Crown observer.
 
-(6) Except as authorised by subsection (5)(c), a Crown observer must, at all times, maintain confidentiality with respect to the affairs of NZIST’s council.
+(6) Except as authorised by subsection (5)(c), a Crown observer must, at all times, maintain confidentiality with respect to the affairs of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
-(7) A Crown observer is not a member of NZIST’s council (or a committee or board of NZIST’s council), and may not—
+(7) A Crown observer is not a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (or a committee or board of Te Pūkenga—New Zealand Institute of Skills and Technology’s council), and may not—
 
 - (a) vote on any matter; or
-- (b) exercise any of the powers, or perform any of the functions or duties, of a member of NZIST’s council.
+- (b) exercise any of the powers, or perform any of the functions or duties, of a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 222R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 331 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(3)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(3)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(3)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(5)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(5)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 331(7)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS353045"></a>
 
@@ -6841,22 +7175,22 @@ Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercis
 
 (1) This section applies if the chief executive of TEC believes on reasonable grounds that—
 
-- (a) NZIST or a related entity of NZIST may be at risk; or
-- (b) the education and training performance of the students enrolled at NZIST or a related entity of NZIST may be at risk.
+- (a) Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk; or
+- (b) the education and training performance of the students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk.
 
-(2) The chief executive may, by written notice to NZIST’s council, require it—
+(2) The chief executive may, by written notice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council, require it—
 
 - (a) to obtain specialist help; or
-- (b) to obtain specialist help for a related entity of NZIST.
+- (b) to obtain specialist help for a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (3) The notice must state—
 
 - (a) the help or kind of help to be obtained; and
 - (b) the person or organisation, or kind of person or organisation, from whom or from which it is to be obtained.
 
-(4) As soon as practicable after receiving the notice, NZIST’s council must comply with it.
+(4) As soon as practicable after receiving the notice, Te Pūkenga—New Zealand Institute of Skills and Technology’s council must comply with it.
 
-(5) NZIST’s council must—
+(5) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must—
 
 - (a) provide the information and access, and do all other things, reasonably necessary to enable the person or organisation engaged to provide the help; and
 - (b) to the extent that the help provided is advice, take the advice into account in performing its functions and duties; and
@@ -6864,16 +7198,27 @@ Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercis
 
 1989 No 80 [s 222S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 332(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 332(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 332(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 332(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 332(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 332(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS353046"></a>
 
 #### 333 Performance improvement plan
 
 (1) This section applies if the chief executive of TEC believes on reasonable grounds that—
 
-- (a) NZIST or a related entity of NZIST may be at risk; or
-- (b) the education and training performance of the students enrolled at NZIST or a related entity of NZIST may be at risk.
+- (a) Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk; or
+- (b) the education and training performance of the students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology may be at risk.
 
-(2) The chief executive may, by written notice to NZIST’s council, require it to prepare and give to the chief executive a draft performance improvement plan for NZIST or a related entity of NZIST.
+(2) The chief executive may, by written notice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council, require it to prepare and give to the chief executive a draft performance improvement plan for Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (3) The notice must state—
 
@@ -6883,61 +7228,74 @@ Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercis
 - (d) the performance measures that are to be used to determine whether those outcomes have been achieved; and
 - (e) the date by which the draft plan must be given to the chief executive.
 
-(4) NZIST’s council must prepare, and give to the chief executive by the stated date, a draft plan that complies with subsection (3).
+(4) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must prepare, and give to the chief executive by the stated date, a draft plan that complies with subsection (3).
 
 (5) The chief executive may—
 
 - (a) approve the draft plan; or
-- (b) after considering the draft plan, approve for NZIST or the related entity some other plan that complies with subsection (3) (whether a modified version of the draft plan or a different plan).
+- (b) after considering the draft plan, approve for Te Pūkenga—New Zealand Institute of Skills and Technology or the related entity some other plan that complies with subsection (3) (whether a modified version of the draft plan or a different plan).
 
-(6) If the council does not comply with subsection (4), the chief executive may approve for NZIST or the related entity any plan that complies with subsection (3) that the chief executive thinks fit.
+(6) If the council does not comply with subsection (4), the chief executive may approve for Te Pūkenga—New Zealand Institute of Skills and Technology or the related entity any plan that complies with subsection (3) that the chief executive thinks fit.
 
-(7) The chief executive may not approve any plan other than a draft plan given to the chief executive before discussing it with NZIST’s council.
+(7) The chief executive may not approve any plan other than a draft plan given to the chief executive before discussing it with Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
-(8) NZIST’s council must take all reasonably practicable steps to implement a plan approved under this section.
+(8) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must take all reasonably practicable steps to implement a plan approved under this section.
 
 1989 No 80 [s 222T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 333(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(5)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 333(8): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS353047"></a>
 
-#### 334 Minister may appoint Crown manager for NZIST
+#### 334 Minister may appoint Crown manager for Te Pūkenga—New Zealand Institute of Skills and Technology
 
 (1) This section applies if the Minister believes on reasonable grounds—
 
-- (a) that there is a risk to the operation or long-term viability of NZIST or a related entity of NZIST; or
-- (b) that the education and training performance of the students enrolled at NZIST or a related entity of NZIST is at risk.
+- (a) that there is a risk to the operation or long-term viability of Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology; or
+- (b) that the education and training performance of the students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology is at risk.
 
-(2) The Minister may, by written notice to NZIST’s council, appoint a Crown manager for NZIST.
+(2) The Minister may, by written notice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council, appoint a Crown manager for Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (3) The Minister may not appoint a Crown manager under subsection (2) without—
 
-- (a) giving NZIST’s council written notice of the Minister’s intention to do so and the Minister’s reasons for intending to do so; and
-- (b) allowing NZIST’s council reasonable time (as specified in the notice) to respond to the notice; and
-- (c) considering any written submissions received from NZIST’s council within that time.
+- (a) giving Te Pūkenga—New Zealand Institute of Skills and Technology’s council written notice of the Minister’s intention to do so and the Minister’s reasons for intending to do so; and
+- (b) allowing Te Pūkenga—New Zealand Institute of Skills and Technology’s council reasonable time (as specified in the notice) to respond to the notice; and
+- (c) considering any written submissions received from Te Pūkenga—New Zealand Institute of Skills and Technology’s council within that time.
 
 (4) Whether a time is reasonable in any particular case may depend (among other things) on the urgency of the matters the Crown manager must deal with.
 
 (5) The notice must state—
 
 - (a) the name of the Crown manager and the day on which their appointment takes effect; and
-- (b) the functions of NZIST’s council to be performed by the Crown manager; and
+- (b) the functions of Te Pūkenga—New Zealand Institute of Skills and Technology’s council to be performed by the Crown manager; and
 - (c) any conditions subject to which the Crown manager may perform those functions; and
-- (d) any matters about which the Crown manager may advise NZIST’s council.
+- (d) any matters about which the Crown manager may advise Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 (6) As soon as practicable after appointing a Crown manager, the Minister must notify the appointment in the *Gazette*.
 
-(7) While there is a Crown manager appointed for NZIST,—
+(7) While there is a Crown manager appointed for Te Pūkenga—New Zealand Institute of Skills and Technology,—
 
 - (a) the Crown manager may perform any of the functions stated in the notice appointing them, and,—
-  - (i) for that purpose, the Crown manager has all the powers of NZIST’s council; but
-  - (ii) in performing any of those functions (and exercising any of those powers in order to do so) the Crown manager must comply with all relevant duties of NZIST’s council; and
-- (b) NZIST’s council—
+  - (i) for that purpose, the Crown manager has all the powers of Te Pūkenga—New Zealand Institute of Skills and Technology’s council; but
+  - (ii) in performing any of those functions (and exercising any of those powers in order to do so) the Crown manager must comply with all relevant duties of Te Pūkenga—New Zealand Institute of Skills and Technology’s council; and
+- (b) Te Pūkenga—New Zealand Institute of Skills and Technology’s council—
   - (i) may not perform any of those functions; but
   - (ii) must provide the information and access, and do all other things, reasonably necessary to enable the Crown manager to perform those functions and exercise those powers.
 
 (8) The Crown manager must perform any function under subsection (7)(a) (and exercise any power in order to do so) in accordance with this Act and, in particular, must have regard to [section 318](#LMS267748).
 
-(9) NZIST’s council must pay the Crown manager’s reasonable fees and expenses.
+(9) Te Pūkenga—New Zealand Institute of Skills and Technology’s council must pay the Crown manager’s reasonable fees and expenses.
 
 (10) If the Crown manager’s appointment has not been revoked earlier, the Minister must consider whether the reasons for the appointment still apply—
 
@@ -6945,6 +7303,25 @@ Unless [section 282(5)](#LMS202324) applies, an NZIST subsidiary may not exercis
 - (b) no later than 12 months after the Minister last considered whether they still apply.
 
 1989 No 80 [s 222U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 334 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(3)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(3)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(3)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(5)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(5)(d): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(7)(a)(i): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(7)(a)(ii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(7)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 334(9): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS353048"></a>
 
@@ -6967,11 +7344,11 @@ To the extent that it is possible in practice, the powers specified in [sections
 
 <a id="LMS353050"></a>
 
-#### 337 Minister may dissolve NZIST’s council and appoint commissioner
+#### 337 Minister may dissolve Te Pūkenga—New Zealand Institute of Skills and Technology’s council and appoint commissioner
 
-(1) The Minister may, by written notice, dissolve NZIST’s council and appoint a commissioner to act in place of the council if the Minister believes on reasonable grounds that—
+(1) The Minister may, by written notice, dissolve Te Pūkenga—New Zealand Institute of Skills and Technology’s council and appoint a commissioner to act in place of the council if the Minister believes on reasonable grounds that—
 
-- (a) there is a serious risk to the operation or long-term viability of NZIST; and
+- (a) there is a serious risk to the operation or long-term viability of Te Pūkenga—New Zealand Institute of Skills and Technology; and
 - (b) other methods of reducing the risk have failed or appear likely to fail.
 
 (2) A notice under subsection (1) must specify—
@@ -6981,10 +7358,10 @@ To the extent that it is possible in practice, the powers specified in [sections
 
 (3) The Minister may not exercise the power under subsection (1) unless the Minister has first—
 
-- (a) consulted NZIST’s council and any other interested parties about the possible need to dissolve the council and appoint a commissioner; and
-- (b) following that consultation, given the council written notice of the Minister’s preliminary decision that NZIST’s council should be dissolved and a commissioner appointed in its place; and
-- (c) allowed NZIST’s council at least 21 days in which to respond to the preliminary decision; and
-- (d) considered any submissions made by NZIST’s council about why the preliminary decision should not be confirmed.
+- (a) consulted Te Pūkenga—New Zealand Institute of Skills and Technology’s council and any other interested parties about the possible need to dissolve the council and appoint a commissioner; and
+- (b) following that consultation, given the council written notice of the Minister’s preliminary decision that Te Pūkenga—New Zealand Institute of Skills and Technology’s council should be dissolved and a commissioner appointed in its place; and
+- (c) allowed Te Pūkenga—New Zealand Institute of Skills and Technology’s council at least 21 days in which to respond to the preliminary decision; and
+- (d) considered any submissions made by Te Pūkenga—New Zealand Institute of Skills and Technology’s council about why the preliminary decision should not be confirmed.
 
 (4) As soon as practicable after giving a notice under subsection (1), the Minister must—
 
@@ -6993,7 +7370,7 @@ To the extent that it is possible in practice, the powers specified in [sections
 
 (5) When a commissioner is appointed under this section, the Minister must review the appointment at least once in every 12 months following the appointment.
 
-(6) As soon as the Minister is satisfied (following an annual review or at any other time) that the risk that gave rise to the appointment of the commissioner has been reduced enough so that it is appropriate that NZIST be administered by a council, a new council must be appointed in accordance with [sections 320 to 323](#LMS253373).
+(6) As soon as the Minister is satisfied (following an annual review or at any other time) that the risk that gave rise to the appointment of the commissioner has been reduced enough so that it is appropriate that Te Pūkenga—New Zealand Institute of Skills and Technology be administered by a council, a new council must be appointed in accordance with [sections 320 to 323](#LMS253373).
 
 (7) A commissioner’s appointment ends on the close of the day before a new council takes office.
 
@@ -7001,51 +7378,99 @@ To the extent that it is possible in practice, the powers specified in [sections
 
 1989 No 80 [s 222X](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 337 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(3)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(3)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(3)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(3)(d): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 337(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS353051"></a>
 
-#### 338 NZIST’s council may request intervention
+#### 338 Te Pūkenga—New Zealand Institute of Skills and Technology’s council may request intervention
 
-If NZIST’s council requests the Minister or the chief executive of TEC to act under any of [sections 331 to 337](#LMS331913), the Minister or the chief executive—
+If Te Pūkenga—New Zealand Institute of Skills and Technology’s council requests the Minister or the chief executive of TEC to act under any of [sections 331 to 337](#LMS331913), the Minister or the chief executive—
 
-- (a) must consider any submission or evidence supplied by NZIST’s council; and
+- (a) must consider any submission or evidence supplied by Te Pūkenga—New Zealand Institute of Skills and Technology’s council; and
 - (b) must consider whether to act under that section; but
 - (c) may then (if any necessary conditions are satisfied) act under another of those sections giving them power to act.
 
 1989 No 80 [s 222Y](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Application of Crown Entities Act 2004 to NZIST’s council
+### Application of Crown Entities Act 2004 to Te Pūkenga—New Zealand Institute of Skills and Technology’s council
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253381"></a>
 
-#### 339 Additional provisions of Crown Entities Act 2004 that apply to NZIST’s council
+#### 339 Additional provisions of Crown Entities Act 2004 that apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council
 
-(1) The provisions set out in [Part 2](../2004/115-crown-entities-act-2004.md#LMS330951) of Schedule 4 of the Crown Entities Act 2004 apply to NZIST and NZIST’s council.
+(1) The provisions set out in [Part 2](../2004/115-crown-entities-act-2004.md#LMS330951) of Schedule 4 of the Crown Entities Act 2004 apply to Te Pūkenga—New Zealand Institute of Skills and Technology and Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
-(2) NZIST must be treated as a statutory entity for the purpose of applying those provisions.
+(2) Te Pūkenga—New Zealand Institute of Skills and Technology must be treated as a statutory entity for the purpose of applying those provisions.
 
 1989 No 80 [s 222Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-### Further provisions relating to NZIST subsidiaries
+<details><summary>Amendment history</summary>
+
+- Section 339 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 339(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 339(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Further provisions relating to Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275737"></a>
 
-#### 340 Formation of NZIST subsidiaries and provisions that apply
+#### 340 Formation of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries and provisions that apply
 
-(1) NZIST may form 1 or more NZIST subsidiaries.
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology may form 1 or more Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries.
 
-(2) [Schedule 15](#LMS302456) specifies other provisions of this Act that apply and do not apply to an NZIST subsidiary formed under subsection (1) that provides education or training, or both.
+(2) [Schedule 15](#LMS302456) specifies other provisions of this Act that apply and do not apply to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed under subsection (1) that provides education or training, or both.
 
-(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify provisions of this Act that do not apply to an NZIST subsidiary formed under subsection (1) that does not provide education or training, or both.
+(3) The Governor-General may, by Order in Council made on the recommendation of the Minister, specify provisions of this Act that do not apply to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed under subsection (1) that does not provide education or training, or both.
 
 1989 No 80 [s 222ZA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 340 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 340(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 340(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 340(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267767"></a>
 
 #### 341 Application of Schedule 14
 
-[Schedule 14](#LMS253979) applies to an NZIST subsidiary on its dissolution date (as defined in clause 1 of that schedule).
+[Schedule 14](#LMS253979) applies to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary on its dissolution date (as defined in clause 1 of that schedule).
 
 1989 No 80 [s 222ZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 341: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202475"></a>
 
@@ -7967,8 +8392,8 @@ A private training establishment that fails, without reasonable excuse, to compl
   - (i) is a university; or
   - (ii) is a registered establishment or wānanga that has the Minister's consent under [section 456](#LMS172307) to use the term; or
   - (iii) was a university but, despite being incorporated under [section 270(4)](#LMS202215) into another institution, retains the characteristics of a university as set out in [section 268(2)(d)(i) and (ii)(A)](#LMS202213):
-- (b) uses the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility is NZIST or an NZIST subsidiary:
-- (c) uses the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility is NZIST or an NZIST subsidiary.
+- (b) uses the term polytechnic to describe an educational establishment or facility unless the educational establishment or facility is Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (c) uses the term institute of technology to describe an educational establishment or facility unless the educational establishment or facility is Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (2) A person, other than a university, commits an offence if the person grants or purports to grant an award that is described as a degree, or the description of which includes the word bachelor, master, doctor, or postgraduate, unless the person has the consent of NZQA.
 
@@ -7977,6 +8402,13 @@ A private training establishment that fails, without reasonable excuse, to compl
 (4) A person who commits an offence against this section is liable on conviction to a fine not exceeding $10,000.
 
 1989 No 80 [s 292](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 390(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 390(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202489"></a>
 
@@ -8066,9 +8498,15 @@ A private training establishment that contravenes section 343 commits an offence
 
 (1) A private training establishment that contravenes [section 527(1) or (2)](#LMS289516) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
-(2) The council of an institution (including an NZIST subsidiary) that contravenes [section 525](#LMS273042) commits an offence and is liable on conviction to a fine not exceeding $10,000.
+(2) The council of an institution (including an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary) that contravenes [section 525](#LMS273042) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 1989 No 80 [s 292F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 395(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202249"></a>
 
@@ -8262,24 +8700,34 @@ The chief executive of TEC—
 
 <a id="LMS338131"></a>
 
-#### 406 Additional requirement of NZIST’s council to provide information
+#### 406 Additional requirement of Te Pūkenga—New Zealand Institute of Skills and Technology’s council to provide information
 
-(1) The chief executive of TEC may, by written notice to NZIST’s council, require it to provide any information that the chief executive considers is reasonably required in relation to the operation of NZIST or any related entity of NZIST for the purpose of determining whether there is a risk to, or arising from,—
+(1) The chief executive of TEC may, by written notice to Te Pūkenga—New Zealand Institute of Skills and Technology’s council, require it to provide any information that the chief executive considers is reasonably required in relation to the operation of Te Pūkenga—New Zealand Institute of Skills and Technology or any related entity of Te Pūkenga—New Zealand Institute of Skills and Technology for the purpose of determining whether there is a risk to, or arising from,—
 
-- (a) the governance, management, or financial position of NZIST or a related entity of NZIST; or
-- (b) the education and training performance of students enrolled at NZIST or a related entity of NZIST.
+- (a) the governance, management, or financial position of Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology; or
+- (b) the education and training performance of students enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology or a related entity of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(2) If NZIST’s council receives a notice under subsection (1), it must provide the chief executive of TEC with the required information within the period specified in the notice.
+(2) If Te Pūkenga—New Zealand Institute of Skills and Technology’s council receives a notice under subsection (1), it must provide the chief executive of TEC with the required information within the period specified in the notice.
 
 (3) The chief executive of TEC may revoke or amend a notice given under subsection (1).
 
 1989 No 80 [s 159KBB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 406 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 406(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 406(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 406(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 406(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS172361"></a>
 
 #### 407 Declaration of interests
 
-(1) A person who is proposed to be appointed as chief executive of TEC must declare any interests (within the meaning of that term in section 10 of the Crown Entities Act 2004) to TEC before accepting appointment to the position of chief executive.
+(1) A person who is proposed to be appointed as chief executive of TEC must declare any interests (within the meaning of that term in [section 10](../2004/115-crown-entities-act-2004.md#DLM329649) of the Crown Entities Act 2004) to TEC before accepting appointment to the position of chief executive.
 
 (2) If the chief executive has any direct or indirect interest in any transaction or other matter referred to in [section 62](../2004/115-crown-entities-act-2004.md#DLM329995) of the Crown Entities Act 2004, the chief executive must disclose that interest to TEC.
 
@@ -8518,9 +8966,15 @@ Despite section 6 of the Commerce Act 1986, nothing in that Act applies to TEC e
     - (D) specifies the date by which submissions must be received, which must be a date no later than 21 days after the date of the *Gazette* notice; and
   - (ii) the date by which submissions must be received has passed.
 
-(2) However, the Minister may direct that funding be provided to NZIST via a funding mechanism if the Minister reasonably considers that it is consistent with the efficient use of national resources and in the national interest to do so.
+(2) However, the Minister may direct that funding be provided to Te Pūkenga—New Zealand Institute of Skills and Technology via a funding mechanism if the Minister reasonably considers that it is consistent with the efficient use of national resources and in the national interest to do so.
 
 1989 No 80 [s 159M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 420(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS353054"></a>
 
@@ -12884,7 +13338,7 @@ The right of parents who have children in early childhood centres to enter the p
   - (iii) [sections 134 to 136](#LMS262217):
   - (iv) [sections 138 to 145](#LMS262279).
 
-2017 No 20 [s 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/20-education-update-amendment-act-2017.md)
+1989 No 80 [s 118A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 <a id="LMS171632"></a>
 
@@ -13209,10 +13663,17 @@ A direction expires on the earlier of—
 
 Nothing in [sections 653 to 657](#LMS357075) limits the academic freedom of—
 
-- (a) an institution other than NZIST as set out in [section 267](#LMS202276):
-- (b) NZIST as set out in [section 318](#LMS267748).
+- (a) an institution other than Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 267](#LMS202276):
+- (b) Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 318](#LMS267748).
 
 1989 No 80 [s 476F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 658(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Section 658(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS357081"></a>
 
@@ -13745,15 +14206,22 @@ An enrolment scheme that complies with [section 71](#LMS258123) (regardless of w
 
 <a id="LMS198680"></a>
 
-#### 14 Institutions (other than NZIST or NZIST subsidiary)
+#### 14 Institutions (other than Te Pūkenga—New Zealand Institute of Skills and Technology or Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary)
 
-(1) This clause applies to an institution (other than NZIST or an NZIST subsidiary) in existence immediately before the commencement of this clause.
+(1) This clause applies to an institution (other than Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary) in existence immediately before the commencement of this clause.
 
 (2) The institution must be treated as having been established under [section 268](#LMS202213).
 
 (3) A reference in any other Act to an institution established under this Act must be read as including a reference to a body specified in the definition of institution in [section 10(1)](#LMS171311).
 
 1989 No 80 [s 162(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 14(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Ministerial directions
 
@@ -13795,15 +14263,27 @@ An enrolment scheme that complies with [section 71](#LMS258123) (regardless of w
 
 <a id="LMS275890"></a>
 
-### Subpart 5 Specific provisions for Part 4 (NZIST and work-based training)
+### Subpart 5 Specific provisions for Part 4 (Te Pūkenga—New Zealand Institute of Skills and Technology and work-based training)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS320127"></a>
 
 #### 18 Purpose
 
-(1) The purpose of this subpart is to re-enact the provisions set out in [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 1 of the 1989 Act relating to NZIST and workforce development councils that came into force on 1 April 2020 and are operative on and after that date in order to continue their legal effect.
+(1) The purpose of this subpart is to re-enact the provisions set out in [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 1 of the 1989 Act relating to Te Pūkenga—New Zealand Institute of Skills and Technology and workforce development councils that came into force on 1 April 2020 and are operative on and after that date in order to continue their legal effect.
 
 (2) Anything done under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of Schedule 1 of the 1989 Act before the commencement of this subpart is to be treated as having been done under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275816"></a>
 
@@ -13811,31 +14291,44 @@ An enrolment scheme that complies with [section 71](#LMS258123) (regardless of w
 
 In this subpart, unless the context otherwise requires,—
 
-**corresponding NZIST subsidiary**, in relation to an existing polytechnic, means the Crown entity subsidiary specified in the second column of the table in [clause 20(3)](#LMS275820) opposite the name of the existing polytechnic specified in the first column of the table
+**corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**, in relation to an existing polytechnic, means the Crown entity subsidiary specified in the second column of the table in [clause 20(3)](#LMS275820) opposite the name of the existing polytechnic specified in the first column of the table
 
 **existing polytechnic** or **polytechnic** means each polytechnic that is listed in the first column of the table in [clause 20(3)](#LMS275820) and that was established or treated as having been established under [section 268](#LMS202213) before 1 April 2020 and in existence immediately before that date.
 
-### Conversion of polytechnics to corresponding NZIST subsidiaries
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19 **corresponding NZIST subsidiary**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 19 **corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Conversion of polytechnics to corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275820"></a>
 
-#### 20 Polytechnics converted to corresponding NZIST subsidiaries
+#### 20 Polytechnics converted to corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
 
-(1) On and after 1 April 2020, an existing polytechnic is a Crown entity subsidiary of NZIST and the following provisions apply for that purpose:
+(1) On and after 1 April 2020, an existing polytechnic is a Crown entity subsidiary of Te Pūkenga—New Zealand Institute of Skills and Technology and the following provisions apply for that purpose:
 
 - (a) the polytechnic is to be treated as a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) with the name specified in the second column of the table in subclause (3) opposite the name of the polytechnic specified in the first column of that table; and
 - (b) the Registrar of Companies must issue a certificate of incorporation for the company; and
-- (c) 100 shares must be treated as having been issued to NZIST.
+- (c) 100 shares must be treated as having been issued to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(2) The certificate of incorporation is conclusive evidence that the corresponding NZIST subsidiary was, on and after 1 April 2020, registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(2) The certificate of incorporation is conclusive evidence that the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary was, on and after 1 April 2020, registered as a company under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
 
-(3) For the purposes of subclause (1)(a), the name of the corresponding NZIST subsidiary is:
+(3) For the purposes of subclause (1)(a), the name of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is:
 
 |  |  |
 | --- | --- |
-| **Name of existing polytechnic** | **Name of corresponding NZIST subsidiary** |
+| **Name of existing polytechnic** | **Name of corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary** |
 | Ara Institute of Canterbury | Ara Institute of Canterbury Limited |
-| Eastern Institute of Technology (Te Aho a Māui) | Eastern Institute of Technology (Te Aho a Māui) Limited |
+| Eastern Institute of Technology | Eastern Institute of Technology Limited |
 | Manukau Institute of Technology | Manukau Institute of Technology Limited |
 | Nelson Marlborough Institute of Technology | Nelson Marlborough Institute of Technology Limited |
 | Northland Polytechnic | Northland Polytechnic Limited |
@@ -13853,67 +14346,121 @@ In this subpart, unless the context otherwise requires,—
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 29
 
-### Duration of corresponding NZIST subsidiaries
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 20 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 20(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 20(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 20(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 20(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Duration of corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302275"></a>
 
-#### 21 Duration of corresponding NZIST subsidiaries
+#### 21 Duration of corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
 
-(1) Each corresponding NZIST subsidiary continues in existence until the close of 31 December 2022.
+(1) Each corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary continues in existence until the close of 31 December 2022.
 
-(2) However, the Governor-General may, by Order in Council made on the recommendation of the Minister, extend the period that any particular corresponding NZIST subsidiary may continue to exist to a date specified in the order.
+(2) However, the Governor-General may, by Order in Council made on the recommendation of the Minister, extend the period that any particular corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary may continue to exist to a date specified in the order.
 
-(3) Before making a recommendation under subclause (2), the Minister must consult NZIST on the proposed extension and take into account NZIST’s views.
+(3) Before making a recommendation under subclause (2), the Minister must consult Te Pūkenga—New Zealand Institute of Skills and Technology on the proposed extension and take into account Te Pūkenga—New Zealand Institute of Skills and Technology’s views.
 
 (4) The Minister must not recommend an extension under subclause (2) unless the Minister is satisfied on reasonable grounds that the extension is—
 
-- (a) consistent with NZIST’s responsibilities under the charter set out in [Schedule 13](#LMS253892); and
+- (a) consistent with Te Pūkenga—New Zealand Institute of Skills and Technology’s responsibilities under the charter set out in [Schedule 13](#LMS253892); and
 - (b) in the interests of the tertiary education system and the nation as a whole.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 30
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 21(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 21(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 21(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 21(4)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302276"></a>
 
-#### 22 NZIST’s council may dissolve corresponding NZIST subsidiary
+#### 22 Te Pūkenga—New Zealand Institute of Skills and Technology’s council may dissolve corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-NZIST’s council may, by resolution, at any time before the date specified in [clause 21(1)](#LMS302275) or by Order in Council under clause 21(2), dissolve a corresponding NZIST subsidiary and transfer some or all of the rights, assets, and liabilities of that subsidiary to NZIST or another NZIST subsidiary (whether established under [clause 20(1)](#LMS275820) or formed by NZIST under [section 340](#LMS275737)).
+Te Pūkenga—New Zealand Institute of Skills and Technology’s council may, by resolution, at any time before the date specified in [clause 21(1)](#LMS302275) or by Order in Council under clause 21(2), dissolve a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary and transfer some or all of the rights, assets, and liabilities of that subsidiary to Te Pūkenga—New Zealand Institute of Skills and Technology or another Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary (whether established under [clause 20(1)](#LMS275820) or formed by Te Pūkenga—New Zealand Institute of Skills and Technology under [section 340](#LMS275737)).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 31
 
-### Consequences of conversion of polytechnics to corresponding NZIST subsidiaries
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 22 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 22: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Consequences of conversion of polytechnics to corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275822"></a>
 
-#### 23 Directors of corresponding NZIST subsidiary
+#### 23 Directors of corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) The directors of each corresponding NZIST subsidiary must comprise at least 4, but not more than 8, directors.
+(1) The directors of each corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must comprise at least 4, but not more than 8, directors.
 
-(2) In appointing directors under subclause (1), NZIST must ensure that at least half of the initial directors reside in the region in which the corresponding NZIST subsidiary mainly operates.
+(2) In appointing directors under subclause (1), Te Pūkenga—New Zealand Institute of Skills and Technology must ensure that at least half of the initial directors reside in the region in which the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary mainly operates.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 32
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 23(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 23(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302281"></a>
 
-#### 24 Application of this Act to corresponding NZIST subsidiary
+#### 24 Application of this Act to corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-The provisions of this Act, as far as they relate to an NZIST subsidiary that provides education or training (or both) apply, with any necessary modifications, to each corresponding NZIST subsidiary during the period that the corresponding NZIST subsidiary exists in accordance with [clause 21](#LMS302275) or [22](#LMS302276).
+The provisions of this Act, as far as they relate to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training (or both) apply, with any necessary modifications, to each corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary during the period that the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary exists in accordance with [clause 21](#LMS302275) or [22](#LMS302276).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 33
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 24 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 24: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS275824"></a>
 
-#### 25 Corresponding NZIST subsidiary is tertiary education organisation, provider, and institution for purposes of this Act
+#### 25 Corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is tertiary education organisation, provider, and institution for purposes of this Act
 
-(1) On and after 1 April 2020, each NZIST subsidiary is to be treated,—
+(1) On and after 1 April 2020, each Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is to be treated,—
 
-- (a) until 31 December 2022, as a tertiary education organisation within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to tertiary education organisations apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
-- (b) as a provider within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to providers apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
-- (c) as a specified user within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act or any regulations made under this Act relating to national student numbers apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
+- (a) until 31 December 2022, as a tertiary education organisation within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to tertiary education organisations apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (b) as a provider within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to providers apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (c) as a specified user within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act or any regulations made under this Act relating to national student numbers apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
 - (d) as an institution within the meaning of [section 10(1)](#LMS171311), and the provisions referred to in subclause (3) apply to it accordingly as if—
-  - (i) those provisions included a reference to the NZIST subsidiary; and
-  - (ii) any reference in those provisions to the council of an institution were a reference to the board of the NZIST subsidiary.
+  - (i) those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; and
+  - (ii) any reference in those provisions to the council of an institution were a reference to the board of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(2) For the purposes of subclause (1)(a), TEC may consider a proposed plan of an NZIST subsidiary and fund that subsidiary for an academic year beginning on or after 1 January 2021 but only if requested by NZIST.
+(2) For the purposes of subclause (1)(a), TEC may consider a proposed plan of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary and fund that subsidiary for an academic year beginning on or after 1 January 2021 but only if requested by Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (3) For the purposes of subclause (1)(d), the provisions are—
 
@@ -13923,6 +14470,19 @@ The provisions of this Act, as far as they relate to an NZIST subsidiary that pr
 - (d) [clauses 1](#LMS176626), [5](#LMS177915), and [6](#LMS177916) of Schedule 8.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 34
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 25 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1)(d)(i): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(1)(d)(ii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 25(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275825"></a>
 
@@ -13942,35 +14502,48 @@ The provisions of this Act, as far as they relate to an NZIST subsidiary that pr
 
 (2) On and after 1 April 2020,—
 
-- (a) the rights, assets, and liabilities of the existing polytechnic vest in the existing polytechnic’s corresponding NZIST subsidiary; and
-- (b) unless the context otherwise requires, every reference to the existing polytechnic in any enactment (other than this Act), instrument, agreement, deed, lease, application, notice, or other document before that date must be read as a reference to the polytechnic’s corresponding NZIST subsidiary.
+- (a) the rights, assets, and liabilities of the existing polytechnic vest in the existing polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; and
+- (b) unless the context otherwise requires, every reference to the existing polytechnic in any enactment (other than this Act), instrument, agreement, deed, lease, application, notice, or other document before that date must be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (3) In this clause, **assets**, **liabilities**, and **rights** have the same meanings as in [section 10(6)](#LMS171311).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 36
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 27(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302284"></a>
 
 #### 28 Same person for purposes of Inland Revenue Acts
 
-For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), a corresponding NZIST subsidiary must be treated as the same person as the existing polytechnic.
+For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must be treated as the same person as the existing polytechnic.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 37
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 28: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275831"></a>
 
 #### 29 Employees of existing polytechnics
 
-(1) On and after 1 April 2020, every employee of an existing polytechnic becomes an employee of the polytechnic’s corresponding NZIST subsidiary on the same terms and conditions that applied to the person immediately before they became an employee of the corresponding NZIST subsidiary.
+(1) On and after 1 April 2020, every employee of an existing polytechnic becomes an employee of the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary on the same terms and conditions that applied to the person immediately before they became an employee of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (2) For the purposes of every enactment, law, determination, contract, and agreement relating to the employment of that employee,—
 
 - (a) the employee’s employment agreement of that employee is to be treated as unbroken; and
-- (b) the employee’s period of service with the existing polytechnic, and every other period of service of the employee that is recognised by the polytechnic as continuous service, is to be treated as a period of service with the polytechnic’s corresponding NZIST subsidiary.
+- (b) the employee’s period of service with the existing polytechnic, and every other period of service of the employee that is recognised by the polytechnic as continuous service, is to be treated as a period of service with the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(3) To avoid doubt, the employment of an employee to whom this clause applies by a polytechnic’s corresponding NZIST subsidiary does not constitute new employment for the purposes of any service-related benefits, whether legislative or otherwise.
+(3) To avoid doubt, the employment of an employee to whom this clause applies by a polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary does not constitute new employment for the purposes of any service-related benefits, whether legislative or otherwise.
 
-(4) An employee to whom this clause applies is not entitled to receive any payment or benefit from an existing polytechnic or its corresponding NZIST subsidiary on the grounds that the person’s position in the polytechnic has ceased to exist or the person has ceased to be an employee of the polytechnic as a result of the transfer to its corresponding NZIST subsidiary.
+(4) An employee to whom this clause applies is not entitled to receive any payment or benefit from an existing polytechnic or its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary on the grounds that the person’s position in the polytechnic has ceased to exist or the person has ceased to be an employee of the polytechnic as a result of the transfer to its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (5) This clause overrides—
 
@@ -13979,21 +14552,39 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 38
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 29(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 29(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 29(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 29(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS275832"></a>
 
 #### 30 Government Superannuation Fund
 
-(1) This clause applies to a person who, immediately before becoming an employee of a corresponding NZIST subsidiary, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
+(1) This clause applies to a person who, immediately before becoming an employee of a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
 
-(2) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the person is treated as being employed in the Government service as long as the person continues to be an employee of the corresponding NZIST subsidiary.
+(2) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the person is treated as being employed in the Government service as long as the person continues to be an employee of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of the corresponding NZIST subsidiary were Government service.
+(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary were Government service.
 
 (4) Subclause (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
-(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the corresponding NZIST subsidiary is the controlling authority.
+(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is the controlling authority.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 39
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 30(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 30(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 30(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275834"></a>
 
@@ -14001,11 +14592,18 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (1) This clause applies to every student enrolled at an existing polytechnic immediately before 1 April 2020.
 
-(2) On and after 1 April 2020, the student must be treated as having been enrolled at the existing polytechnic’s corresponding NZIST subsidiary.
+(2) On and after 1 April 2020, the student must be treated as having been enrolled at the existing polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(3) A student who would, but for the conversion of the existing polytechnic into its corresponding NZIST subsidiary, have been entitled to be granted an award of the existing polytechnic is entitled to be granted a like award of the corresponding NZIST subsidiary.
+(3) A student who would, but for the conversion of the existing polytechnic into its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, have been entitled to be granted an award of the existing polytechnic is entitled to be granted a like award of the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 40
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 31(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302288"></a>
 
@@ -14016,9 +14614,15 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 - (a) a student, for the purposes of enrolment at an existing polytechnic; or
 - (b) a staff member of an existing polytechnic.
 
-(2) On and after 1 April 2020, any reference to the existing polytechnic in a condition imposed on the visa must be read as a reference to the polytechnic’s corresponding NZIST subsidiary.
+(2) On and after 1 April 2020, any reference to the existing polytechnic in a condition imposed on the visa must be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 41
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275835"></a>
 
@@ -14034,12 +14638,20 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (2) On and after 1 April 2020,—
 
-- (a) except as provided in subclause (3), the approval, accreditation, or consent (including any conditions imposed on an approval, an accreditation, or a consent) must be treated as if it were granted to the existing polytechnic’s corresponding NZIST subsidiary; and
-- (b) unless the context otherwise requires, every reference to the existing polytechnic in the approval, accreditation, or consent must be read as a reference to the polytechnic’s corresponding NZIST subsidiary.
+- (a) except as provided in subclause (3), the approval, accreditation, or consent (including any conditions imposed on an approval, an accreditation, or a consent) must be treated as if it were granted to the existing polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; and
+- (b) unless the context otherwise requires, every reference to the existing polytechnic in the approval, accreditation, or consent must be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(3) On and after 1 January 2023, the approval of a programme under [section 439](#LMS172280) and the consent to award a degree or a postgraduate qualification under [section 454](#LMS172305) must be treated as if they were granted to NZIST.
+(3) On and after 1 January 2023, the approval of a programme under [section 439](#LMS172280) and the consent to award a degree or a postgraduate qualification under [section 454](#LMS172305) must be treated as if they were granted to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 42
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 33(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 33(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS314978"></a>
 
@@ -14052,18 +14664,31 @@ For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../199
 
 (2) On and after 1 April 2020,—
 
-- (a) the Commission must treat the funding as if it were payable to the polytechnic’s corresponding NZIST subsidiary until the close of 31 December 2020, unless that funding is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18 or the subsidiary is earlier dissolved in accordance with [clause 22](#LMS172404); and
-- (b) for the purposes of paragraph (a), every reference to the existing polytechnic in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding NZIST subsidiary.
+- (a) the Commission must treat the funding as if it were payable to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary until the close of 31 December 2020, unless that funding is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18 or the subsidiary is earlier dissolved in accordance with [clause 22](#LMS172404); and
+- (b) for the purposes of paragraph (a), every reference to the existing polytechnic in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 43
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 34(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 34(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302291"></a>
 
 #### 35 Other references to existing polytechnics
 
-On and after 1 April 2020, every reference to an existing polytechnic in any enactment (other than this Act) or document must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding NZIST subsidiary.
+On and after 1 April 2020, every reference to an existing polytechnic in any enactment (other than this Act) or document must, unless the context otherwise requires, be read as a reference to the polytechnic’s corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 44
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 35: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS275838"></a>
 
@@ -14071,9 +14696,9 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 (1) On and after 1 April 2020,—
 
-- (a) any proceedings by or against an existing polytechnic may be continued or enforced by or against its corresponding NZIST subsidiary without amendment to the proceedings; and
-- (b) a matter or thing that would, but for this clause, have been completed by the existing polytechnic may be completed by its corresponding NZIST subsidiary; and
-- (c) anything done, or omitted to be done, or that is to be done, by or in relation to the existing polytechnic is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to its corresponding NZIST subsidiary.
+- (a) any proceedings by or against an existing polytechnic may be continued or enforced by or against its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary without amendment to the proceedings; and
+- (b) a matter or thing that would, but for this clause, have been completed by the existing polytechnic may be completed by its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; and
+- (c) anything done, or omitted to be done, or that is to be done, by or in relation to the existing polytechnic is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to its corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (2) In subclause (1)(a), **proceedings**—
 
@@ -14082,13 +14707,21 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 45
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 36(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 36(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 36(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS275839"></a>
 
 #### 37 Final report of existing polytechnics
 
-(1) Each corresponding NZIST subsidiary must provide a final report to the Minister in relation to the polytechnic from which the corresponding NZIST subsidiary was formed in accordance with [clause 20](#LMS275820).
+(1) Each corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must provide a final report to the Minister in relation to the polytechnic from which the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary was formed in accordance with [clause 20](#LMS275820).
 
-(2) For the purposes of [section 45L](../1989/44-public-finance-act-1989.md#DLM162717) of the Public Finance Act 1989, an existing polytechnic that is converted into a corresponding NZIST subsidiary must be treated as if it were disestablished and its operations were transferred to the corresponding NZIST subsidiary.
+(2) For the purposes of [section 45L](../1989/44-public-finance-act-1989.md#DLM162717) of the Public Finance Act 1989, an existing polytechnic that is converted into a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must be treated as if it were disestablished and its operations were transferred to the corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
 (3) Despite [subpart 1](../1989/44-public-finance-act-1989.md#DLM162708) of Part 5 of the Public Finance Act 1989, the Minister may specify the contents of the final report and the date or dates by which the contents of the report must be provided.
 
@@ -14096,54 +14729,89 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 46
 
-### NZIST
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 37(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 37(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+### Te Pūkenga—New Zealand Institute of Skills and Technology
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: replaced, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS315032"></a>
 
-#### 38 Validation of pre-commencement actions and processes relating to ministerial appointments to NZIST’s council
+#### 38 Validation of pre-commencement actions and processes relating to ministerial appointments to Te Pūkenga—New Zealand Institute of Skills and Technology’s council
 
-(1) This clause applies to any action or process undertaken by the Minister before 1 April 2020 when appointing members to NZIST’s council.
+(1) This clause applies to any action or process undertaken by the Minister before 1 April 2020 when appointing members to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 (2) An appointment is valid if the action or process substantially complies with this Act.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 47
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 38(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302293"></a>
 
-#### 39 Membership of NZIST’s council reduced until all appointments made
+#### 39 Membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council reduced until all appointments made
 
-(1) The number of NZIST council members is proportionately reduced until the date on which each member referred to in [section 320(1)(a), (b), and (c)](#LMS253373) is appointed to the council.
+(1) The number of Te Pūkenga—New Zealand Institute of Skills and Technology council members is proportionately reduced until the date on which each member referred to in [section 320(1)(a), (b), and (c)](#LMS253373) is appointed to the council.
 
-(2) No action of NZIST’s council is invalid merely because any member referred to in subclause (1) has not been appointed to NZIST’s council on 1 April 2020.
+(2) No action of Te Pūkenga—New Zealand Institute of Skills and Technology’s council is invalid merely because any member referred to in subclause (1) has not been appointed to Te Pūkenga—New Zealand Institute of Skills and Technology’s council on 1 April 2020.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 49
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 39(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 39(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302294"></a>
 
-#### 40 NZIST must obtain ministerial approval before forming new subsidiary
+#### 40 Te Pūkenga—New Zealand Institute of Skills and Technology must obtain ministerial approval before forming new subsidiary
 
-(1) NZIST must obtain ministerial approval before forming a subsidiary under [section 340(1)](#LMS275737).
+(1) Te Pūkenga—New Zealand Institute of Skills and Technology must obtain ministerial approval before forming a subsidiary under [section 340(1)](#LMS275737).
 
 (2) The requirement in subclause (1) ceases to apply on the close of 31 December 2024.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 50
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 40 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 40(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302295"></a>
 
-#### 41 NZIST subsidiary is tertiary education organisation, provider, and institution
+#### 41 Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is tertiary education organisation, provider, and institution
 
-(1) This clause applies to an NZIST subsidiary formed by NZIST on or after 1 April 2020 under section 340 that provides education or training, or both.
+(1) This clause applies to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary formed by Te Pūkenga—New Zealand Institute of Skills and Technology on or after 1 April 2020 under section 340 that provides education or training, or both.
 
-(2) The NZIST subsidiary must be treated as—
+(2) The Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary must be treated as—
 
-- (a) a tertiary education organisation within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to tertiary education organisations apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
-- (b) a provider within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to providers apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
-- (c) a specified user within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act or any regulations made under this Act relating to national student numbers apply to it accordingly as if those provisions included a reference to the NZIST subsidiary:
+- (a) a tertiary education organisation within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to tertiary education organisations apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (b) a provider within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act relating to providers apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
+- (c) a specified user within the meaning of [section 10(1)](#LMS171311), and the provisions of this Act or any regulations made under this Act relating to national student numbers apply to it accordingly as if those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary:
 - (d) an institution within the meaning of [section 10(1)](#LMS171311), and the provisions referred to in subclause (4) apply to it accordingly as if—
-  - (i) those provisions included a reference to the NZIST subsidiary; and
-  - (ii) any reference in those provisions to the council of an institution were a reference to the board of the NZIST subsidiary.
+  - (i) those provisions included a reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; and
+  - (ii) any reference in those provisions to the council of an institution were a reference to the board of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(3) For the purposes of subclause (2)(a), the Commission may consider a proposed plan of the NZIST subsidiary and fund that subsidiary for an academic year beginning on or after 1 January 2021 but only if requested by NZIST.
+(3) For the purposes of subclause (2)(a), the Commission may consider a proposed plan of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary and fund that subsidiary for an academic year beginning on or after 1 January 2021 but only if requested by Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (4) For the purposes of subclause (2)(d), the provisions are—
 
@@ -14153,6 +14821,20 @@ On and after 1 April 2020, every reference to an existing polytechnic in any ena
 - (d) [clauses 1](#LMS176626), [5](#LMS177915), and [6](#LMS177916) of Schedule 8.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 51
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 41 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2)(d)(i): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(2)(d)(ii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 41(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Work-based training
 
@@ -14431,23 +15113,23 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 
 <a id="LMS302310"></a>
 
-#### 58 Employment of transitional ITO employees by NZIST, NZIST subsidiary, wānanga, workforce development council, or other transitional ITO
+#### 58 Employment of transitional ITO employees by Te Pūkenga—New Zealand Institute of Skills and Technology, Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO
 
-(1) This clause applies if the activities of a transitional ITO are transferred to NZIST, an NZIST subsidiary, a wānanga, a workforce development council, or another transitional ITO in accordance with a transition plan developed under clause 52.
+(1) This clause applies if the activities of a transitional ITO are transferred to Te Pūkenga—New Zealand Institute of Skills and Technology, an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, a wānanga, a workforce development council, or another transitional ITO in accordance with a transition plan developed under [clause 52](#LMS275864).
 
-(2) The chief executive of NZIST or the NZIST subsidiary, wānanga, workforce development council, or other transitional ITO to which those activities are transferred must identify the employees of the transitional ITO—
+(2) The chief executive of Te Pūkenga—New Zealand Institute of Skills and Technology or the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO to which those activities are transferred must identify the employees of the transitional ITO—
 
-- (a) whose duties overall are required by NZIST or that NZIST subsidiary, wānanga, workforce development council, or other transitional ITO to carry out its functions; and
-- (b) whose positions will cease to exist as a result of the transfer of responsibility of the transitional ITO’s activities to NZIST or the NZIST subsidiary, wānanga, workforce development council, or other transitional ITO.
+- (a) whose duties overall are required by Te Pūkenga—New Zealand Institute of Skills and Technology or that Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO to carry out its functions; and
+- (b) whose positions will cease to exist as a result of the transfer of responsibility of the transitional ITO’s activities to Te Pūkenga—New Zealand Institute of Skills and Technology or the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO.
 
-(3) An employee who is identified under subclause (2) may be offered equivalent employment by NZIST or the NZIST subsidiary, wānanga, workforce development council, or other transitional ITO, being employment that is—
+(3) An employee who is identified under subclause (2) may be offered equivalent employment by Te Pūkenga—New Zealand Institute of Skills and Technology or the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO, being employment that is—
 
 - (a) in substantially the same position; and
 - (b) in the same general locality; and
 - (c) on terms and conditions (including any terms and conditions relating to redundancy and superannuation) that are no less favourable than those applying to the employee immediately before the date on which the offer of employment is made to the employee; and
-- (d) on terms that treat the period of service with the transitional ITO (and every other period of service recognised by the transitional ITO as continuous service) as if it were continuous service with NZIST or the NZIST subsidiary, wānanga, workforce development council, or other transitional ITO.
+- (d) on terms that treat the period of service with the transitional ITO (and every other period of service recognised by the transitional ITO as continuous service) as if it were continuous service with Te Pūkenga—New Zealand Institute of Skills and Technology or the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO.
 
-(4) If the employee accepts an offer of employment under subclause (3), the employee’s employment by NZIST or the NZIST subsidiary, wānanga, workforce development council, or other transitional ITO is to be treated as continuous employment, including for the purpose of service-related entitlements, whether legislative or otherwise.
+(4) If the employee accepts an offer of employment under subclause (3), the employee’s employment by Te Pūkenga—New Zealand Institute of Skills and Technology or the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, wānanga, workforce development council, or other transitional ITO is to be treated as continuous employment, including for the purpose of service-related entitlements, whether legislative or otherwise.
 
 (5) An employee of a transitional ITO that is offered employment under subclause (3) is not entitled to receive any payment or other benefit on the ground that the employee’s position in the transitional ITO has ceased to exist, whether or not the employee accepts the offer.
 
@@ -14459,6 +15141,19 @@ Despite [section 420(1)](#LMS353053), the Minister may direct that funding be pr
 (7) In this clause, **transitional ITO** has the same meaning as in [clause 42](#LMS275854).
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 68
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 58 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(3)(d): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 1 clause 58(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302311"></a>
 
@@ -16837,7 +17532,7 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 - (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
 - (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
 
-(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the institution to supply any or all of the information set out in subclause (6) in respect of people—
+(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the institution to supply any or all of the information set out in subclause (5) in respect of people—
 
 - (a) who are (or were in any specified period) enrolled as students at the institution; or
 - (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the institution by the chief executive, together with the notice.
@@ -16853,7 +17548,7 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 - (b) an identification number assigned by the institution to any person who is referred to in the notice; or
 - (c) both.
 
-(5) The information referred to in subclause (3) is—
+(5) The information referred to in subclause (2) is—
 
 - (a) their—
   - (i) full names and addresses; and
@@ -16883,7 +17578,7 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 - (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
 - (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
 
-(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the private training establishment to supply any or all of the information set out in subclause (3) in respect of people—
+(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the private training establishment to supply any or all of the information set out in subclause (5) in respect of people—
 
 - (a) who are (or were in any specified period) enrolled as students at the private training establishment; or
 - (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the private training establishment by the chief executive, together with the notice.
@@ -17133,9 +17828,15 @@ The following information must be published on an Internet site maintained by or
 
 (3) When the establishment committee has recommended a constitution for the council in accordance with subclause (2), the Minister must, by notice published in the *Gazette*, determine the constitution of the council in accordance with the recommendation.
 
-(4) This section does not apply to the membership of NZIST’s council.
+(4) This section does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 169](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 1(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267890"></a>
 
@@ -17143,9 +17844,15 @@ The following information must be published on an Internet site maintained by or
 
 (1) If, after the constitution of a council has been determined, the council recommends to the Minister that the constitution be amended in a manner that complies with the requirements of [section 276](#LMS267892), the Minister must, by notice published in the *Gazette*, amend the constitution in accordance with the recommendation.
 
-(2) Subclause (1) does not apply to the membership of NZIST’s council (for which [section 320](#LMS253373) provides).
+(2) Subclause (1) does not apply to the membership of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320](#LMS253373) provides).
 
 1989 No 80 [s 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 2(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267897"></a>
 
@@ -17162,9 +17869,15 @@ The following information must be published on an Internet site maintained by or
 - (a) appointed, elected, or co-opted before 13 February 2015 (otherwise than to fill a casual vacancy); or
 - (b) appointed on or after that commencement.
 
-(5) This clause does not apply to NZIST’s council.
+(5) This clause does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 171D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 3(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267898"></a>
 
@@ -17187,9 +17900,15 @@ A person who is a council member of an institution may be appointed as a council
 - (e) a vacancy in the membership of the council or committee; or
 - (f) a defect in the convening of any meeting.
 
-(2) This clause does not apply to NZIST’s council (for which [section 320(3)](#LMS253373) provides).
+(2) This clause does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 320(3)](#LMS253373) provides).
 
 1989 No 80 [s 171F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 5(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267900"></a>
 
@@ -17204,9 +17923,15 @@ A person who is a council member of an institution may be appointed as a council
 
 (2) If a council member’s term of office expires before their successor is appointed, the member continues in office until their successor’s appointment takes effect.
 
-(3) This clause does not apply to appointments to NZIST’s council (for which [section 323](#LMS267752) provides).
+(3) This clause does not apply to appointments to Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 323](#LMS267752) provides).
 
 1989 No 80 [s 173](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 6(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267901"></a>
 
@@ -17237,9 +17962,15 @@ A person who is a council member of an institution may be appointed as a council
 
 (6) The chief executive must send the council member a letter setting out the terms of the resolution dismissing or suspending the member.
 
-(7) This clause does not apply to a member of NZIST’s council.
+(7) This clause does not apply to a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 7(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267902"></a>
 
@@ -17271,9 +18002,15 @@ A person who is a council member of an institution may be appointed as a council
 
 (4) [Clauses 6](#LMS267900) and [7](#LMS267901) apply to an appointment under this clause.
 
-(5) This clause does not apply to appointments to NZIST’s council.
+(5) This clause does not apply to appointments to Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 176](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 9(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267904"></a>
 
@@ -17304,9 +18041,15 @@ A person who is a council member of an institution may be appointed as a council
 - (a) a council member has in their capacity as a council member; and
 - (b) would not otherwise be available to the member.
 
-(4) This clause does not apply to a member of NZIST’s council.
+(4) This clause does not apply to a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 176A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 10(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267905"></a>
 
@@ -17327,9 +18070,15 @@ A person who is a council member of an institution may be appointed as a council
 
 (6) This clause does not affect any other ground for removing a council member from office.
 
-(7) This clause does not apply to a member of NZIST’s council.
+(7) This clause does not apply to a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 176B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 11(7): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267907"></a>
 
@@ -17356,9 +18105,15 @@ A person who is a council member of an institution may be appointed as a council
 
 (7) In this clause, **just cause** includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of the council or the individual duties of members (depending on the seriousness of the breach).
 
-(8) This clause does not apply to the removal from office of a member of NZIST’s council.
+(8) This clause does not apply to the removal from office of a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 176C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 12(8): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267908"></a>
 
@@ -17415,9 +18170,15 @@ To avoid doubt, an institution’s council is not a local authority for the purp
 
 (11) The deputy chairperson of the council of a university may be referred to as the Pro-Chancellor or by any other title that the council determines, and the deputy chairperson of a council other than a university may be referred to by any title (other than Pro-Chancellor or another title that includes the word Chancellor) that the council determines.
 
-(12) This clause does not apply to the chairperson or deputy chairperson of NZIST’s council (for which [section 322](#LMS267751) provides).
+(12) This clause does not apply to the chairperson or deputy chairperson of Te Pūkenga—New Zealand Institute of Skills and Technology’s council (for which [section 322](#LMS267751) provides).
 
 1989 No 80 [s 177](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 15(12): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267911"></a>
 
@@ -17464,9 +18225,15 @@ To avoid doubt, an institution’s council is not a local authority for the purp
 
 (3) In this clause, **fees framework** means the framework determined by the Government for the classification and remuneration of statutory and other bodies in which the Crown has an interest, including statutory entities and their subsidiaries and institutions.
 
-(4) This clause does not apply to a member of NZIST’s council.
+(4) This clause does not apply to a member of Te Pūkenga—New Zealand Institute of Skills and Technology’s council.
 
 1989 No 80 [s 179](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 17(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202321"></a>
 
@@ -17485,9 +18252,15 @@ To avoid doubt, an institution’s council is not a local authority for the purp
 
 (5) However, a decision or statute made by the institution’s council is not invalid merely because of a failure of the council to comply with subclause (1) or (4).
 
-(6) This clause does not apply to NZIST (for which [section 324](#LMS253375) provides).
+(6) This clause does not apply to Te Pūkenga—New Zealand Institute of Skills and Technology (for which [section 324](#LMS253375) provides).
 
 1989 No 80 [s 182](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 18(6): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS202322"></a>
 
@@ -17504,9 +18277,15 @@ A council member is not personally liable for any act done or omitted by the cou
 
 #### 20 Trust property
 
-Despite anything to the contrary in this Act or any other enactment relating to the institution (including NZIST and its subsidiaries), any real or personal property held by the institution upon trust must be dealt with in accordance with the powers and duties of the institution as trustee.
+Despite anything to the contrary in this Act or any other enactment relating to the institution (including Te Pūkenga—New Zealand Institute of Skills and Technology and its subsidiaries), any real or personal property held by the institution upon trust must be dealt with in accordance with the powers and duties of the institution as trustee.
 
 1989 No 80 [s 195](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 20: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS267884"></a>
 
@@ -17659,19 +18438,25 @@ Subject to any other enactment, the Vice-Chancellors Committee may invest any of
 
 <a id="LMS253892"></a>
 
-## Schedule 13 NZIST’s charter
+## Schedule 13 Te Pūkenga—New Zealand Institute of Skills and Technology’s charter
 
 [ss 9(1)(g)](#LMS280244), [316(1)](#LMS267746)
 
-- (1) The New Zealand Institute of Skills and Technology (**NZIST**) exists to perform the functions set out in [section 315](#LMS253355).
-- (2) NZIST is to be responsive to the needs of all regions of New Zealand and their learners, industries, employers, and communities.
-- (3) To meet the needs of regions throughout New Zealand, NZIST must—
+<details><summary>Amendment history</summary>
+
+- Schedule 13 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+- (1) Te Pūkenga—New Zealand Institute of Skills and Technology exists to perform the functions set out in [section 315](#LMS253355).
+- (2) Te Pūkenga—New Zealand Institute of Skills and Technology is to be responsive to the needs of all regions of New Zealand and their learners, industries, employers, and communities.
+- (3) To meet the needs of regions throughout New Zealand, Te Pūkenga—New Zealand Institute of Skills and Technology must—
   - (a) offer in each region a mix of education and training, including on-the-job, face-to-face, and distance delivery that is accessible to the learners of that region and meets the needs of its learners, industries, and communities; and
   - (b) operate in a manner that ensures its regional representatives are empowered to make decisions about delivery and operations that are informed by local relationships and to make decisions that meet the needs of their communities; and
   - (c) ensure that international learners are attracted to train and study in regions throughout New Zealand; and
   - (d) ensure that there is collaboration across its national network; and
   - (e) maintain a high-quality, coherent network of infrastructure that meets regional skills needs.
-- (4) NZIST must operate in a way that allows it to—
+- (4) Te Pūkenga—New Zealand Institute of Skills and Technology must operate in a way that allows it to—
   - (a) empower students and staff on academic, non-academic, and well-being matters and matters relating to the organisation’s practices and services; and
   - (b) develop meaningful partnerships with—
     - (i) industry across the country, including Māori and Pacific employers, smaller employers, and those operating in niche sectors; and
@@ -17690,7 +18475,7 @@ Subject to any other enactment, the Vice-Chancellors Committee may invest any of
   - (g) promote equitable access to learning opportunities for learners across all regions; and
   - (h) have culturally responsive delivery approaches, whether on campus, in the workplace, online, or otherwise; and
   - (i) work collaboratively with schools, wānanga, and other tertiary education organisations (including workforce development councils) to improve the outcomes of the education system as a whole, including the transition of learners into employment.
-- (5) In giving effect to clause 4, NZIST must ensure that—
+- (5) In giving effect to clause 4, Te Pūkenga—New Zealand Institute of Skills and Technology must ensure that—
   - (a) students and employers can transition seamlessly between delivery sites and educational modes, including between workplaces and other forms and places of learning; and
   - (b) programmes of study and qualifications are portable and consistent, yet flexible enough to meet local needs; and
   - (c) the academic integrity of the education and training programmes it delivers is protected; and
@@ -17703,11 +18488,26 @@ Subject to any other enactment, the Vice-Chancellors Committee may invest any of
 
 1989 No 80 [Schedule 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 13 item 2: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 13 item 3: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 13 item 4: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 13 item 5: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253979"></a>
 
-## Schedule 14 Provisions applying on dissolution of NZIST subsidiary
+## Schedule 14 Provisions applying on dissolution of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
 [s 341](#LMS267767)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253959"></a>
 
@@ -17717,98 +18517,163 @@ In this schedule, unless the context otherwise requires,—
 
 **dissolution date** means,—
 
-- (a) in relation to a corresponding NZIST subsidiary established under [clause 20(1)](#LMS275820) of Schedule 1,—
+- (a) in relation to a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary established under [clause 20(1)](#LMS275820) of Schedule 1,—
   - (i) the date specified in [clause 21(1)](#LMS302275) of that schedule:
   - (ii) the date specified by Order in Council under [clause 21(2)](#LMS302275) of that schedule:
-  - (iii) the date on which the subsidiary is dissolved in accordance with a resolution of NZIST’s council under [clause 22](#LMS302276) of that schedule:
-- (b) in relation to a subsidiary formed by NZIST under [section 340](#LMS275737), the date on which the subsidiary is dissolved in accordance with a resolution of NZIST’s council
+  - (iii) the date on which the subsidiary is dissolved in accordance with a resolution of Te Pūkenga—New Zealand Institute of Skills and Technology’s council under [clause 22](#LMS302276) of that schedule:
+- (b) in relation to a subsidiary formed by Te Pūkenga—New Zealand Institute of Skills and Technology under [section 340](#LMS275737), the date on which the subsidiary is dissolved in accordance with a resolution of Te Pūkenga—New Zealand Institute of Skills and Technology’s council
 
-**NZIST** means the New Zealand Institute of Skills and Technology continued by [section 314](#LMS253318)
+**Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary** means—
 
-**NZIST subsidiary** means—
+- (a) a Crown entity subsidiary listed in the second column of the table in [clause 20(3)](#LMS275820) of Schedule 1:
+- (b) a subsidiary formed by Te Pūkenga—New Zealand Institute of Skills and Technology under [section 340(1)](#LMS275737).
 
-- (a) a Crown entity subsidiary of NZIST listed in the second column of the table in [clause 20(3)](#LMS275820) of Schedule 1:
-- (b) a subsidiary formed by NZIST under [section 340(1)](#LMS275737).
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 1 **dissolution date** paragraph (a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 1 **dissolution date** paragraph (a)(iii): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 1 **dissolution date** paragraph (b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 1 **NZIST**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 1 **NZIST subsidiary**: repealed, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 1 **Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary**: inserted, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Dissolution
 
 <a id="LMS253961"></a>
 
-#### 2 Dissolution of NZIST subsidiary
+#### 2 Dissolution of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) An NZIST subsidiary is dissolved on the dissolution date.
+(1) An Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is dissolved on the dissolution date.
 
-(2) As soon as practicable after the dissolution date, the Registrar of Companies must remove the NZIST subsidiary from the New Zealand register of companies kept under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+(2) As soon as practicable after the dissolution date, the Registrar of Companies must remove the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary from the New Zealand register of companies kept under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 2 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 2(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 2(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 ### Consequences of dissolution
 
 <a id="LMS253963"></a>
 
-#### 3 Members of NZIST subsidiary board cease to hold office
+#### 3 Members of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary board cease to hold office
 
-(1) Every member of an NZIST subsidiary’s board who holds office immediately before the dissolution date ceases to hold office on the close of the day before that date.
+(1) Every member of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary’s board who holds office immediately before the dissolution date ceases to hold office on the close of the day before that date.
 
-(2) Neither the Crown, NZIST, nor the NZIST subsidiary is liable to make a payment to, or otherwise compensate, a person referred to in subclause (1) for the loss of office.
+(2) Neither the Crown, Te Pūkenga—New Zealand Institute of Skills and Technology, nor the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is liable to make a payment to, or otherwise compensate, a person referred to in subclause (1) for the loss of office.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 3 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 3(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 3(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253967"></a>
 
-#### 4 Transfer of rights, assets, and liabilities to NZIST
+#### 4 Transfer of rights, assets, and liabilities to Te Pūkenga—New Zealand Institute of Skills and Technology
 
-(1) This clause applies to all rights, assets, and liabilities that an NZIST subsidiary had immediately before the dissolution date.
+(1) This clause applies to all rights, assets, and liabilities that an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary had immediately before the dissolution date.
 
 (2) On and after the dissolution date,—
 
-- (a) all rights, assets, and liabilities of the NZIST subsidiary vest in NZIST; and
-- (b) unless the context otherwise requires, every reference to the NZIST subsidiary in any enactment or any instrument, register, agreement, deed, lease, application, notice, or other document before the dissolution date must be read as a reference to NZIST.
+- (a) all rights, assets, and liabilities of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary vest in Te Pūkenga—New Zealand Institute of Skills and Technology; and
+- (b) unless the context otherwise requires, every reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary in any enactment or any instrument, register, agreement, deed, lease, application, notice, or other document before the dissolution date must be read as a reference to Te Pūkenga—New Zealand Institute of Skills and Technology.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 4 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 4(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 4(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 4(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253968"></a>
 
-#### 5 Employment of NZIST subsidiary employees by NZIST
+#### 5 Employment of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary employees by Te Pūkenga—New Zealand Institute of Skills and Technology
 
-(1) The chief executive of NZIST must identify the employees of the NZIST subsidiary—
+(1) The chief executive of Te Pūkenga—New Zealand Institute of Skills and Technology must identify the employees of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary—
 
-- (a) whose duties overall are required by NZIST to carry out its functions; and
-- (b) whose positions are to cease to exist as a result of the dissolution of the NZIST subsidiary.
+- (a) whose duties overall are required by Te Pūkenga—New Zealand Institute of Skills and Technology to carry out its functions; and
+- (b) whose positions are to cease to exist as a result of the dissolution of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(2) An employee who is identified under subclause (1) must be offered equivalent employment by NZIST, being employment that is—
+(2) An employee who is identified under subclause (1) must be offered equivalent employment by Te Pūkenga—New Zealand Institute of Skills and Technology, being employment that is—
 
 - (a) in substantially the same position; and
 - (b) in the same general locality; and
 - (c) on terms and conditions (including any terms and conditions relating to redundancy and superannuation) that are no less favourable than those applying to the employee immediately before the date on which the offer of employment is made to the employee; and
-- (d) on terms that treat the period of service with the NZIST subsidiary (and every other period of service recognised by the NZIST subsidiary as continuous service) as if it were continuous service with NZIST.
+- (d) on terms that treat the period of service with the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary (and every other period of service recognised by the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary as continuous service) as if it were continuous service with Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(3) If the employee of the NZIST subsidiary accepts an offer of employment under subclause (2), the employee’s employment by NZIST is to be treated as continuous employment, including for the purpose of service-related entitlements, whether legislative or otherwise.
+(3) If the employee of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary accepts an offer of employment under subclause (2), the employee’s employment by Te Pūkenga—New Zealand Institute of Skills and Technology is to be treated as continuous employment, including for the purpose of service-related entitlements, whether legislative or otherwise.
 
-(4) An employee of an NZIST subsidiary who is offered employment under subclause (2) is not entitled to receive any payment or other benefit on the ground that the employee’s position in the NZIST subsidiary has ceased to exist whether or not the employee accepts the offer.
+(4) An employee of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary who is offered employment under subclause (2) is not entitled to receive any payment or other benefit on the ground that the employee’s position in the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary has ceased to exist whether or not the employee accepts the offer.
 
 (5) This clause overrides—
 
 - (a) [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000; and
 - (b) any employee protection provision in any relevant employment agreement.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 5 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(2)(d): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 5(4): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253969"></a>
 
 #### 6 Government Superannuation Fund
 
-(1) This clause applies to a person who, immediately before becoming an employee of NZIST, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
+(1) This clause applies to a person who, immediately before becoming an employee of Te Pūkenga—New Zealand Institute of Skills and Technology, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956.
 
-(2) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the person is treated as being employed in the Government service as long as the person continues to be an employee of NZIST.
+(2) For the purposes of the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the person is treated as being employed in the Government service as long as the person continues to be an employee of Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of NZIST were Government service.
+(3) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person’s service as an employee of Te Pūkenga—New Zealand Institute of Skills and Technology were Government service.
 
 (4) Subclause (1) does not entitle a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
 
-(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of NZIST is the controlling authority.
+(5) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of Te Pūkenga—New Zealand Institute of Skills and Technology is the controlling authority.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 6(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 6(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 6(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 6(5): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253971"></a>
 
-#### 7 Students of NZIST subsidiary
+#### 7 Students of Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) This clause applies to every student enrolled at an NZIST subsidiary immediately before the dissolution date.
+(1) This clause applies to every student enrolled at an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary immediately before the dissolution date.
 
-(2) On and after the dissolution date, the student must be treated as having been enrolled at NZIST.
+(2) On and after the dissolution date, the student must be treated as having been enrolled at Te Pūkenga—New Zealand Institute of Skills and Technology.
 
-(3) A student who would, but for the dissolution of the NZIST subsidiary, have been entitled to be granted an award of the NZIST subsidiary is entitled to be granted a like award of NZIST.
+(3) A student who would, but for the dissolution of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary, have been entitled to be granted an award of the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is entitled to be granted a like award of Te Pūkenga—New Zealand Institute of Skills and Technology.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 7 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 7(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 7(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 7(3): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302454"></a>
 
@@ -17816,16 +18681,24 @@ In this schedule, unless the context otherwise requires,—
 
 (1) This clause applies to a visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) in respect of—
 
-- (a) a student, for the purposes of enrolment at an NZIST subsidiary; or
-- (b) a staff member of an NZIST subsidiary.
+- (a) a student, for the purposes of enrolment at an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary; or
+- (b) a staff member of an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary.
 
-(2) On and after the dissolution date, any reference to the NZIST subsidiary in a condition imposed on the visa must be read as a reference to NZIST.
+(2) On and after the dissolution date, any reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary in a condition imposed on the visa must be read as a reference to Te Pūkenga—New Zealand Institute of Skills and Technology.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 8(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 8(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 8(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253972"></a>
 
 #### 9 Existing approvals, accreditations, and consents
 
-(1) This clause applies to the following matters granted to an NZIST subsidiary or treated as having been granted to the subsidiary by NZQA under [subpart 2](#LMS172343) of Part 5 before the dissolution date and in effect immediately before that date:
+(1) This clause applies to the following matters granted to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary or treated as having been granted to the subsidiary by NZQA under [subpart 2](#LMS172343) of Part 5 before the dissolution date and in effect immediately before that date:
 
 - (a) an approval of a programme under [section 439](#LMS172280):
 - (b) an accreditation to provide all or part of a programme under [section 441](#LMS172284):
@@ -17835,22 +18708,38 @@ In this schedule, unless the context otherwise requires,—
 
 (2) On and after the dissolution date,—
 
-- (a) the approval, accreditation, or consent (including any conditions imposed on an approval or accreditation) continues to apply and must be treated as if it were granted to NZIST; and
-- (b) unless the context otherwise requires, every reference in the approval, accreditation, or consent must be read as a reference to NZIST.
+- (a) the approval, accreditation, or consent (including any conditions imposed on an approval or accreditation) continues to apply and must be treated as if it were granted to Te Pūkenga—New Zealand Institute of Skills and Technology; and
+- (b) unless the context otherwise requires, every reference in the approval, accreditation, or consent must be read as a reference to Te Pūkenga—New Zealand Institute of Skills and Technology.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 9(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 9(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 9(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS315037"></a>
 
 #### 10 Existing funding paid by TEC under funding mechanism
 
-(1) This clause applies to funding (including any conditions imposed on the funding) payable by TEC to an NZIST subsidiary or that is treated as being payable to the subsidiary under [clause 65](#LMS275908) of Schedule 1—
+(1) This clause applies to funding (including any conditions imposed on the funding) payable by TEC to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary or that is treated as being payable to the subsidiary under [clause 65](#LMS275908) of Schedule 1—
 
 - (a) in accordance with an approval granted under [section 425(2)](#LMS172387); or
 - (b) other than via a plan under [section 428](#LMS172409).
 
 (2) On and after the dissolution date,—
 
-- (a) TEC must treat the funding, unless it is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18, as if it were payable to NZIST; and
-- (b) for the purposes of paragraph (a), every reference to the NZIST subsidiary in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to NZIST.
+- (a) TEC must treat the funding, unless it is earlier suspended, revoked, or withdrawn under [clause 16](#LMS172396) or [26](#LMS172412) of Schedule 18, as if it were payable to Te Pūkenga—New Zealand Institute of Skills and Technology; and
+- (b) for the purposes of paragraph (a), every reference to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary in an approval granted under [section 425(2)](#LMS172387) must, unless the context otherwise requires, be read as a reference to Te Pūkenga—New Zealand Institute of Skills and Technology.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 10(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 10(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 10(2)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS253975"></a>
 
@@ -17858,53 +18747,89 @@ In this schedule, unless the context otherwise requires,—
 
 (1) On and after the dissolution date,—
 
-- (a) proceedings continued or enforced by or against an NZIST subsidiary may instead be continued or enforced by or against NZIST without amendment to the proceedings; and
-- (b) a matter or thing that would, but for this clause, have been completed by the NZIST subsidiary may instead be completed by NZIST; and
-- (c) anything done, or omitted to be done, or that is to be done, by or in relation to the NZIST subsidiary is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to NZIST.
+- (a) proceedings continued or enforced by or against an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary may instead be continued or enforced by or against Te Pūkenga—New Zealand Institute of Skills and Technology without amendment to the proceedings; and
+- (b) a matter or thing that would, but for this clause, have been completed by the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary may instead be completed by Te Pūkenga—New Zealand Institute of Skills and Technology; and
+- (c) anything done, or omitted to be done, or that is to be done, by or in relation to the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary is to be treated as having been done, or having been omitted to be done, or to be done, by or in relation to Te Pūkenga—New Zealand Institute of Skills and Technology.
 
 (2) In subclause (1)(a), **proceedings**—
 
 - (a) means civil and criminal proceedings; and
 - (b) includes any enforcement or compliance activities by TEC or NZQA.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 11(1)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 11(1)(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 11(1)(c): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253977"></a>
 
-#### 12 Final report of dissolved NZIST subsidiary
+#### 12 Final report of dissolved Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) As soon as practicable after the dissolution date, NZIST must prepare and forward to the Minister a final report on the dissolved NZIST subsidiary’s operations.
+(1) As soon as practicable after the dissolution date, Te Pūkenga—New Zealand Institute of Skills and Technology must prepare and forward to the Minister a final report on the dissolved Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary’s operations.
 
 (2) The final report must be for the period (the **report period**)—
 
-- (a) commencing at the start of the financial year in which the NZIST subsidiary was dissolved; and
+- (a) commencing at the start of the financial year in which the Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary was dissolved; and
 - (b) ending with the close of the day immediately before the date on which the subsidiary was dissolved.
 
 (3) The final report must include audited financial statements for the report period.
 
 (4) The Minister must present a copy of the final report to the House of Representatives as soon as practicable after receiving it.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 12 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 12(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 12(2)(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS253978"></a>
 
 #### 13 Transfer of contracts does not give rise to claims
 
-No person may claim against NZIST or an NZIST subsidiary for breach of contract on the ground that the contract, or any benefit of the contract, is vested in NZIST, whether or not the vesting involves NZIST and its employees gaining access to any information, data, programme, intellectual property right, knowledge, chattel, equipment, transmission device, or facility of the claimant or any other person.
+No person may claim against Te Pūkenga—New Zealand Institute of Skills and Technology or an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary for breach of contract on the ground that the contract, or any benefit of the contract, is vested in Te Pūkenga—New Zealand Institute of Skills and Technology, whether or not the vesting involves Te Pūkenga—New Zealand Institute of Skills and Technology and its employees gaining access to any information, data, programme, intellectual property right, knowledge, chattel, equipment, transmission device, or facility of the claimant or any other person.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 13: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS302455"></a>
 
-#### 14 Provisions that apply if corresponding NZIST subsidiary dissolved and assets, etc, transferred to another NZIST subsidiary
+#### 14 Provisions that apply if corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary dissolved and assets, etc, transferred to another Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary
 
-(1) This clause applies if NZIST’s council dissolves a corresponding NZIST subsidiary under [clause 22](#LMS302276) of Schedule 1 and transfers some or all of the rights, assets, and liabilities of that subsidiary to another NZIST subsidiary under that clause.
+(1) This clause applies if Te Pūkenga—New Zealand Institute of Skills and Technology’s council dissolves a corresponding Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary under [clause 22](#LMS302276) of Schedule 1 and transfers some or all of the rights, assets, and liabilities of that subsidiary to another Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary under that clause.
 
-(2) [Clauses 4 to 11](#LMS253967) and [13](#LMS253978) of this schedule apply, with any necessary modifications, as if a reference in those provisions to NZIST were a reference to the other NZIST subsidiary to which those rights, assets, and liabilities are transferred.
+(2) [Clauses 4 to 11](#LMS253967) and [13](#LMS253978) of this schedule apply, with any necessary modifications, as if a reference in those provisions to Te Pūkenga—New Zealand Institute of Skills and Technology were a reference to the other Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary to which those rights, assets, and liabilities are transferred.
 
 1989 No 80 [Schedule 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 14 clause 14 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 14(1): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 14 clause 14(2): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
 <a id="LMS302456"></a>
 
-## Schedule 15 Further provisions of Act that apply and do not apply to NZIST subsidiaries
+## Schedule 15 Further provisions of Act that apply and do not apply to Te Pūkenga—New Zealand Institute of Skills and Technology subsidiaries
 
 [ss 340(2)](#LMS275737), [341](#LMS267767)
 
-The following provisions of this Act apply, with all necessary modifications, to an NZIST subsidiary that provides education or training, or both:
+<details><summary>Amendment history</summary>
+
+- Schedule 15 heading: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
+
+The following provisions of this Act apply, with all necessary modifications, to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training, or both:
 
 - (a) [section 299](#LMS202344) (how institutions may use income and capital):
 - (b) [section 300](#LMS202345) (gifts):
@@ -17917,7 +18842,7 @@ The following provisions of this Act apply, with all necessary modifications, to
 - (i) [section 570](#LMS172548) (resumption of land to be acquired under Public Works Act 1981):
 - (j) [section 571](#LMS172549) (resumption of wāhi tapu).
 
-The following provisions of this Act do not apply to an NZIST subsidiary that provides education or training, or both:
+The following provisions of this Act do not apply to an Te Pūkenga—New Zealand Institute of Skills and Technology subsidiary that provides education or training, or both:
 
 - (a) [section 294](#LMS202338) (duties of chief executive):
 - (b) [sections 295](#LMS202339) and [296](#LMS258700) (delegation by chief executive):
@@ -17925,6 +18850,12 @@ The following provisions of this Act do not apply to an NZIST subsidiary that pr
 - (d) [section 298](#LMS202343) (proper accounts to be kept).
 
 1989 No 80 [Schedule 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 15: amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS280935"></a>
 
@@ -19539,9 +20470,9 @@ The Secretary must, at least once every 3 years after the date on which an enrol
 
 #### 6 Application of provisions
 
-(1) The powers conferred on the Minister by clauses 1 to 6 may be exercised in respect of all schools, schools of a particular classification or description, or specified schools.
+(1) The powers conferred on the Minister by [clauses 1 to 5](#LMS176266) may be exercised in respect of all schools, schools of a particular classification or description, or specified schools.
 
-(2) Clauses 1 to 6 have effect as if specialist schools and special services were State schools.
+(2) [Clauses 1 to 5](#LMS176266) have effect as if specialist schools and special services were State schools.
 
 1989 No 80 [s 65F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -20401,10 +21332,17 @@ The Secretary may, for the purpose of this schedule, direct the governing body o
 
 Nothing in this schedule limits the academic freedom of—
 
-- (a) an institution other than NZIST as set out in [section 267](#LMS202276):
-- (b) NZIST as set out in [section 318](#LMS267748).
+- (a) an institution other than Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 267](#LMS202276):
+- (b) Te Pūkenga—New Zealand Institute of Skills and Technology as set out in [section 318](#LMS267748).
 
 1989 No 80 [s 476F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 25 clause 6(a): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+- Schedule 25 clause 6(b): amended, on 25 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
+
+</details>
 
 <a id="LMS288443"></a>
 
@@ -23016,5 +23954,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
