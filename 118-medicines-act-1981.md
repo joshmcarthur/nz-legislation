@@ -9,9 +9,9 @@ assent: "1981-10-22"
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2020-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 29 September 2020
 
 **Assent:** 23 October 1981
 
@@ -3451,20 +3451,20 @@ No compensation is payable by the Crown to any person for any loss or damage ari
 
 #### 96J Expiry of Part
 
-(1) This Part expires on the close of 30 September 2020.
+(1) This Part expires on the close of 30 September 2025.
 
 (2) The Governor-General may, by Order in Council, before the date specified in subsection (1), on the recommendation of the Minister, specify a later date in substitution for that date.
 
 (3) An Order in Council made under this section is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2020-10-01
+2025-10-01
 
 [Part 7A of this Act](#DLM53789)
 
 <details><summary>Amendment history</summary>
 
 - Section 96J: inserted, on 28 May 2002, by section 6 of the Medicines (Restricted Biotechnical Procedures) Amendment Act 2002 (2002 No 14).
-- Section 96J(1): amended, on 29 September 2016, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186).
+- Section 96J(1): amended, on 29 September 2020, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md) of the Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243).
 - Section 96J(2): amended, on 24 May 2005, by [section 3(2)](../2005/73-medicines-specified-biotechnical-procedures-amendment-act-2005.md#DLM350817) of the Medicines (Specified Biotechnical Procedures) Amendment Act 2005 (2005 No 73).
 - Section 96J(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -4321,6 +4321,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Medicines (Deferral of Expiry of Part 7A) Order 2020 (LI 2020/243): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/243-medicines-deferral-of-expiry-of-part-7a-order-2020.md)
+
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
@@ -4334,8 +4336,6 @@ Agricultural Compounds and Veterinary Medicines Amendment Act 2016 (2016 No 82):
 [Medicines Amendment Act 2016](../2016/78-medicines-amendment-act-2016.md#DLM6984200) (2016 No 78)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
-
-Medicines (Deferral of Expiry of Part 7A) Order 2016 (LI 2016/186): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/186-medicines-deferral-of-expiry-of-part-7a-order-2016.md)
 
 Radiation Safety Act 2016 (2016 No 6): [section 99](../2016/6-radiation-safety-act-2016.md#DLM6339763)
 
