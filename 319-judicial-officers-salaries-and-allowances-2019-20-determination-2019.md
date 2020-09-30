@@ -10,13 +10,19 @@ gazetted: "2019-12-19"
 
 # Judicial Officers Salaries and Allowances (2019/20) Determination 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/319-judicial-officers-salaries-and-allowances-2019-20-determination-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/319/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 30 September 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Judicial Officers Salaries and Allowances (2019/20) Determination 2019: expired, on 30 September 2020, by [clause 3](#LMS297157).
+
+</details>
 
 Pursuant to [sections 12B(1)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) and [19](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16167) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and,—
 
@@ -407,3 +413,5 @@ Resource Management Amendment Act 2020 (2020 No 30): [section 109](../../../act/
 [Judicial Officers Salaries and Allowances (2019/20) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/115-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-no-2.md) (LI 2020/115)
 
 [Judicial Officers Salaries and Allowances (2019/20) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/29-judicial-officers-salaries-and-allowances-2019-20-amendment-determination-2020.md) (LI 2020/29)
+
+Judicial Officers Salaries and Allowances (2019/20) Determination 2019 (LI 2019/319): [clause 3](#LMS297157)
