@@ -9,9 +9,9 @@ assent: "2017-06-14"
 
 # Support Workers (Pay Equity) Settlements Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/24/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 September 2020
 
 **Former title:** Care and Support Workers (Pay Equity) Settlement Act 2017
 
@@ -154,7 +154,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) the person or persons who have the legal authority to make decisions on behalf of an employer to which subparagraph (i) applies, if the employer does not itself have separate legal personality; and
   - (iii) a person, trust, or partnership that provides support services on behalf of an employer to which subparagraph (i) applies as a subsidiary or a subcontractor; and
   - (iv) Canterbury DHB, Hutt DHB, Nelson Marlborough DHB, Waikato DHB, Wairarapa DHB, and West Coast DHB (each established by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000); but
-- (b) does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person (for example, under a family care policy within the meaning of that term in [section 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000)
+- (b) does not include a natural person who receives funding directly from the Ministry of Health, ACC, or a DHB towards the cost of care and support services for the person or a family member of the person
 
 **funder** means the Department of Corrections, the Ministry of Health, the Ministry of Social Development, Oranga Tamariki—Ministry for Children, a DHB, or ACC
 
@@ -272,6 +272,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **Department of Corrections**: inserted, on 7 August 2020, by [section 7(3)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **employer** paragraph (a)(i): replaced, on 7 August 2020, by [section 7(4)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **employer** paragraph (a)(iii): amended, on 7 August 2020, by [section 7(4)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 5 **employer** paragraph (b): amended, on 30 September 2020, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
 - Section 5 **funder**: replaced, on 7 August 2020, by [section 7(5)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(a)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
 - Section 5 **funding agreement** paragraph (a): amended, on 7 August 2020, by [section 7(6)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178705) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
@@ -408,7 +409,7 @@ This Act binds the Crown.
 - (a) the applicable hourly wage set out in [Schedule 2](#DLM7269176); and
 - (b) the ordinary hourly wage that the client was required to pay the worker under the terms and conditions of employment in place between the client and the worker immediately before the commencement of the [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735).
 
-(3) This section does not apply if the funding received by the individually funded client is paid under a family care policy within the meaning of that term in [section 70B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000.
+(3) *\[Repealed\]*
 
 (4) This section does not apply in respect of a period of time spent by a worker overnight during which the worker, under the terms of the worker’s employment agreement, is—
 
@@ -419,6 +420,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 7 August 2020, by [section 12](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS255704) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 9A(3): repealed, on 30 September 2020, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) of the New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61).
 
 </details>
 
@@ -881,6 +883,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Public Health and Disability Amendment Act 2020 (2020 No 61): [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md)
 
 [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) (2020 No 50)
 
