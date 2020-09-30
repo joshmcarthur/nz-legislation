@@ -10,7 +10,9 @@ gazetted: "2019-12-19"
 
 # Misuse of Drugs (Medicinal Cannabis) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2019-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 16th day of December 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
 
 These regulations are made under [sections 37](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436563) and [37A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148495) of the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436100) and [section 105](../../../act/public/1981/118-medicines-act-1981.md#DLM56564) of the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789)—
 
@@ -1414,7 +1422,13 @@ After [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) that, at the commencement of these regulations, has been imported into New Zealand by the holder of a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839); and
 - (b) for which that licence holder has applied for a medicinal cannabis licence for a supply activity no later than 30 days after the commencement of these regulations.
 
-(2) The minimum quality standard does not apply to any of that product of the licence holder during the 6-month period that starts at the commencement of these regulations.
+(2) The minimum quality standard does not apply to any of that product of the licence holder until 1 April 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1(2): amended, on 30 September 2020, by [regulation 4](../2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md#LMS409265) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2020 (LI 2020/261).
+
+</details>
 
 <a id="LMS292864"></a>
 
@@ -1437,63 +1451,24 @@ After [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS285414"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations—
-
-- impose a minimum quality standard for medicinal cannabis products and related material and ingredients (*[Part 1](#LMS285311)*); and
-- provide for medicinal cannabis licences that authorise various activities relating to medicinal cannabis products and related material and ingredients (*[Part 2](#LMS285395)*).
-
-The regulations come into force on 1 April 2020.
-
-### Part 1—Minimum quality standard relating to medicinal cannabis products
-
-*[Regulation 7](#LMS285289)* sets out maximum limits that certain things must not exceed when medicinal cannabis products, or related material or ingredients, are tested in accordance with the *European Pharmacopoeia*.
-
-*[Regulation 8](#LMS285291)* sets out other requirements that medicinal cannabis products, or related material or ingredients, must comply with. The requirements are detailed in *[regulations 10 to 21](#LMS285296)*.
-
-### Part 2—Medicinal cannabis licences
-
-A medicinal cannabis licence authorises the licence holder to carry out 1 or more of the following:
-
-- a cultivation activity:
-- a nursery activity:
-- a research activity:
-- a possession for manufacture activity:
-- a supply activity.
-
-But licences under other enactments may also be needed.
-
-There are provisions about—
-
-- eligibility for licences (*[regulations 29 to 31](#LMS285327)*):
-- making and assessing applications for licences (*[regulations 32 to 39](#LMS285333)*):
-- issuing, renewing, and changing licences (*[regulations 40 to 51](#LMS285343)*):
-- terms and conditions relating to activities authorised by licences (*[regulations 52 to 61](#LMS285355)*):
-- record-keeping and reporting under licences (*[regulations 62 to 70](#LMS285370)*):
-- suspending and cancelling licences (*[regulations 71 to 77](#LMS285380)*):
-- offences relating to licences (*[regulations 78 to 81](#LMS285388)*):
-- giving notices (*[regulation 82](#LMS285394)*).
-
-### Part 3—Amendments to other regulations
-
-*[Part 3](#LMS285408)* makes related amendments to other regulations.
-
-**Regulatory impact assessment**
-
-The Ministry of Health produced a regulatory impact assessment on 1 October 2019 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of the regulatory impact assessment can be found at—
-
-- https://www.health.govt.nz/about-ministry/information-releases/regulatory-impact-statements
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 19 December 2019.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2020](../2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md#LMS409258) (LI 2020/261)
