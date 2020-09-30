@@ -10,9 +10,9 @@ gazetted: "2017-07-27"
 
 # Financial Advisers (Non-NZX Brokers—Client Money) Exemption Notice 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/169/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/169-financial-advisers-non-nzx-brokersclient-money-exemption-notice-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/169/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2020
+**Version as at:** 30 September 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -40,11 +40,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Revocation
 
-This notice is revoked on the close of 30 November 2020.
+This notice is revoked on the close of 15 March 2021.
 
-2020-12-01
+2021-03-16
 
 [Financial Advisers (Non-NZX Brokers—Client Money) Exemption Notice 2017](#DLM7368600)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 30 September 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/232-financial-advisers-non-nzx-brokersclient-money-exemption-amendment-notice-2020.md) of the Financial Advisers (Non-NZX Brokers—Client Money) Exemption Amendment Notice 2020 (LI 2020/232).
+
+</details>
 
 <a id="DLM7368607"></a>
 
@@ -157,11 +163,12 @@ The exemption in [clause 5](#DLM7368626) is subject to the conditions that—
 
 (3) If subclause (2) would otherwise require the notice to be given to the FMA on or before 30 April 2020, the notice must instead be given on or before 15 May 2020.
 
-(4) This clause applies in relation to relevant periods that end on or after 31 December 2019 but before 1 July 2020.
+(4) This clause applies in relation to relevant periods that end on or after 31 December 2019 but before 1 August 2020.
 
 <details><summary>Amendment history</summary>
 
 - Clause 8: inserted, on 29 April 2020, by [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/70-financial-advisers-custodian-assurance-engagement-reliefcovid-19-exemption.md) of the Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020 (LI 2020/70).
+- Clause 8(4): amended, on 30 September 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/232-financial-advisers-non-nzx-brokersclient-money-exemption-amendment-notice-2020.md) of the Financial Advisers (Non-NZX Brokers—Client Money) Exemption Amendment Notice 2020 (LI 2020/232).
 
 </details>
 
@@ -175,6 +182,7 @@ Nick Kynoch,<br>General Counsel.
 
 **Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Non-NZX Brokers—Client Money) Exemption Amendment Notice 2020**
 - **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
 
 This notice, which comes into force on the day after its notification in the *Gazette* and is revoked on the close of 30 November 2020, exempts certain brokers, on conditions, from [section 77P(1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 (the **Act**). The exemption will apply to brokers who are not NZX Market Participants (**non-NZX brokers**).
@@ -210,6 +218,7 @@ The Financial Markets Authority (**FMA**), after satisfying itself as to the mat
 
 **Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Non-NZX Brokers—Client Money) Exemption Amendment Notice 2020**
 - **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -231,5 +240,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Non-NZX Brokers—Client Money) Exemption Amendment Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/232-financial-advisers-non-nzx-brokersclient-money-exemption-amendment-notice-2020.md) (LI 2020/232)
 
 Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020 (LI 2020/70): [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/70-financial-advisers-custodian-assurance-engagement-reliefcovid-19-exemption.md)
