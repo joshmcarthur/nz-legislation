@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Carriers' Information Obligations) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2020-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 April 2020
+**Version as at:** 30 September 2020
 
 Anand Satyanand, Governor-General
 
@@ -50,7 +50,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 (1) In these regulations, unless the context otherwise requires, **Act** means the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300).
 
-(2) Any term that is defined in the [Act](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and used, but not defined, in these regulations has the same meaning as in the Act.
+(2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
 <a id="DLM3143408"></a>
 
@@ -78,19 +78,11 @@ These regulations come into force at 2 am on 29 November 2010.
   - (iv) the expiry date of the person’s passport or certificate of identity; and
   - (v) the issuer of the person’s certificate of identity (if any), if it is not the person’s country of nationality.
 
-(3) Subclause (4) applies to a carrier, and a person in charge, of a commercial craft if—
+(3) *\[Revoked\]*
 
-- (a) the craft is scheduled to travel to New Zealand in the course of a scheduled international service, or it is proposed that the craft travel to New Zealand from another country; and
-- (b) the chief executive has notified the carrier, or person in charge,—
-  - (i) of the name of any place that the chief executive considers is a place of concern with respect to the risk of spread of coronavirus disease (COVID-19) (**place of concern**); and
-  - (ii) that advance passenger processing information is required under [section 96](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act in respect of persons who intend to board the craft and who have been in a place of concern within the 14-day period before checking in to commence travel to New Zealand.
+(4) *\[Revoked\]*
 
-(4) For the purposes of [section 96(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act, the carrier, or person in charge, of the commercial craft must provide to the chief executive, for every person who intends to board the craft and who has been in a place of concern within the 14-day period before checking in to commence travel to New Zealand,—
-
-- (a) the name of the person; and
-- (b) the name of every place of concern that the person has been in within that 14-day period.
-
-(5) This subclause and subclauses (3) and (4) are revoked on 30 September 2020.
+(5) *\[Revoked\]*
 
 2020-09-30
 
@@ -103,11 +95,9 @@ Subclauses (3), (4) and (5) are revoked on the 30 September 2020
 - Regulation 4: replaced, on 6 November 2015, by [regulation 4](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595108) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2015 (LI 2015/231).
 - Regulation 4(1)(a): amended, on 28 September 2017, by [regulation 4(1)](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400119) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017 (LI 2017/254).
 - Regulation 4(1)(a)(v): inserted, on 28 September 2017, by [regulation 4(2)](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400119) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017 (LI 2017/254).
-- Regulation 4(3): inserted, on 5 February 2020, by [regulation 4](../2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md#LMS309545) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2020 (LI 2020/2).
-- Regulation 4(3)(b)(i): amended, on 15 April 2020, by [regulation 4(1)](../2020/41-immigration-carriers-information-obligations-amendment-regulations-no-2-2020.md#LMS324268) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2020 (LI 2020/41).
-- Regulation 4(4): inserted, on 5 February 2020, by [regulation 4](../2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md#LMS309545) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2020 (LI 2020/2).
-- Regulation 4(5): inserted, on 5 February 2020, by [regulation 4](../2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md#LMS309545) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2020 (LI 2020/2).
-- Regulation 4(5): amended, on 15 April 2020, by [regulation 4(2)](../2020/41-immigration-carriers-information-obligations-amendment-regulations-no-2-2020.md#LMS324268) of the Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2020 (LI 2020/41).
+- Regulation 4(3): revoked, on 30 September 2020, by regulation 4(5).
+- Regulation 4(4): revoked, on 30 September 2020, by regulation 4(5).
+- Regulation 4(5): revoked, on 30 September 2020, by regulation 4(5).
 
 </details>
 
@@ -207,7 +197,7 @@ Date of notification in *Gazette*: 12 August 2010.
 
 ### 1 General
 
-This is a reprint of the Immigration (Carriers’ Information Obligations) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Immigration (Carriers' Information Obligations) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -219,10 +209,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2020](../2020/41-immigration-carriers-information-obligations-amendment-regulations-no-2-2020.md#LMS324262) (LI 2020/41)
-
-[Immigration (Carriers' Information Obligations) Amendment Regulations 2020](../2020/2-immigration-carriers-information-obligations-amendment-regulations-2020.md#LMS309537) (LI 2020/2)
-
 [Immigration (Carriers’ Information Obligations) Amendment Regulations (No 2) 2017](../2017/254-immigration-carriers-information-obligations-amendment-regulations-no-2-2017.md#DLM7400111) (LI 2017/254)
 
 [Immigration (Carriers' Information Obligations) Amendment Regulations 2017](../2017/53-immigration-carriers-information-obligations-amendment-regulations-2017.md#DLM7170000) (LI 2017/53)
@@ -230,3 +216,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Immigration (Carriers' Information Obligations) Amendment Regulations 2015](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595100) (LI 2015/231)
 
 Immigration Amendment Act 2015 (2015 No 48): [section 64](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655115)
+
+Immigration (Carriers' Information Obligations) Regulations 2010 (SR 2010/238): [regulation 4(5)](#DLM3143408)
