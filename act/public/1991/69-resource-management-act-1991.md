@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 30 September 2020
 
 **Assent:** 22 July 1991
 
@@ -686,10 +686,10 @@ and **production** has a corresponding meaning
 - Section 2(1) **amendment**: repealed, on 1 October 2009, by [section 4(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **applicant**: replaced, on 1 October 2009, by [section 4(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218408) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 2(1) **aquaculture activities**: replaced, on 1 January 2005, by [section 4(2)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
-- Section 2(1) **aquaculture activities** paragraph (a): amended, on 1 October 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 2(1) **aquaculture activities** paragraph (c): amended, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 2(1) **aquaculture activities** paragraph (d): inserted, on 1 October 2011, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (a): amended, on 1 October 2011, by [section 4(1)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (c): amended, on 1 October 2011, by [section 4(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture activities** paragraph (d): inserted, on 1 October 2011, by [section 4(2)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **aquaculture management area**: repealed, on 1 October 2011, by [section 4(3)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **aquatic life**: inserted, on 1 January 2005, by [section 4(3)](../2004/103-resource-management-amendment-act-no-2-2004.md#DLM323789) of the Resource Management Amendment Act (No 2) 2004 (2004 No 103).
 - Section 2(1) **bed**: replaced, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **benefits and costs**: inserted, on 7 July 1993, by [section 2(3)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
@@ -779,8 +779,8 @@ and **production** has a corresponding meaning
 - Section 2(1) **master**: inserted, on 1 February 1995, by [section 2(2)](../1994/105-resource-management-amendment-act-1994.md#DLM341401) of the Resource Management Amendment Act 1994 (1994 No 105).
 - Section 2(1) **mineral**: replaced, on 7 July 1993, by [section 2(13)](../1993/65-resource-management-amendment-act-1993.md#DLM302699) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 2(1) **mining**: inserted, on 26 November 1997, by [section 4(2)](../1997/91-crown-minerals-amendment-act-no-2-1997.md#DLM417074) of the Crown Minerals Amendment Act (No 2) 1997 (1997 No 91).
-- Section 2(1) **Minister of Aquaculture**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
-- Section 2(1) **Minister of Fisheries**: inserted, on 1 October 2011, by [section 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/70-fisheries-rock-lobster-total-allowable-commercial-catches-amendment-notice-2011.md) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **Minister of Aquaculture**: inserted, on 1 October 2011, by [section 4(4)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
+- Section 2(1) **Minister of Fisheries**: inserted, on 1 October 2011, by [section 4(4)](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959719) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 2(1) **mouth**: amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 2(1) **national environmental standard**: inserted, on 10 August 2005, by [section 4(1)](../2005/87-resource-management-amendment-act-2005.md#DLM359908) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 2(1) **national planning standard**: inserted, on 19 April 2017, by [section 4(3)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669141) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -2790,7 +2790,7 @@ and take appropriate action (having regard to the methods available to it under 
   - (iii) the review is carried out under [section 128(1)(c)](#DLM235230); or
   - (iv) the review is carried out under [section 128(2)](#DLM235230):
 - (cc) charges payable by a person who carries out a permitted activity, for the monitoring of that activity, if the local authority is empowered to charge for the monitoring in accordance with [section 43A(8)](#DLM233307):
-- (cd) charges payable by the farm operator of a farm that is required to have a certified freshwater farm plan, for the carrying out by the local authority of its functions under [section 217J](#LMS376084):
+- (cd) charges payable by the farm operator of a farm that is required to have a certified freshwater farm plan, for the carrying out by the local authority of its functions under [section 217I](#LMS376082):
 - (d) charges payable by requiring authorities and heritage protection authorities, for the carrying out by the local authority of any 1 or more of its functions in relation to designations and heritage orders:
 - (e) charges for providing information in respect of plans and resource consents, payable by the person requesting the information:
 - (f) charges for supply of documents, payable by the person requesting the document:
@@ -3661,7 +3661,7 @@ and upon the date that such order ceases to have effect, the provisions of the [
 
 <details><summary>Amendment history</summary>
 
-- Section 42B: repealed, on 1 July 2011, by [section 7](../2011/19-resource-management-amendment-act-2011.md#DLM3719715) of the Resource Management Act 2011 (2011 No 19).
+- Section 42B: repealed, on 1 July 2011, by [section 7](../2011/19-resource-management-amendment-act-2011.md#DLM3719715) of the Resource Management Amendment Act 2011 (2011 No 19).
 
 </details>
 
@@ -7154,7 +7154,7 @@ In this Act, the term **resource consent** means any of the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 87BA: inserted, on 18 October 2017, by [section 135](#DLM235263) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 87BA: inserted, on 18 October 2017, by [section 135](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669410) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7186,7 +7186,7 @@ In this Act, the term **resource consent** means any of the following:
 
 <details><summary>Amendment history</summary>
 
-- Section 87BB: inserted, on 18 October 2017, by [section 135](#DLM235263) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 87BB: inserted, on 18 October 2017, by [section 135](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669410) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
 
@@ -7497,11 +7497,11 @@ The consent authority that would have determined the application had the Environ
 
 | **Provisions specifying time limits** | **Provisions describing time periods to be excluded** |
 | --- | --- |
-| [Section 95](#DLM234326) (which relates to the time limit for notification) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 95](#DLM234326) (which relates to the time limit for notification) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031)<br>[Section 88G](#LMS415091)<br>[Section 88H](#LMS415093) |
 | [Section 87F(3)](#DLM2414717) (which relates to the time limit for a consent authority report on an application to be directly referred to the Environment Court) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
-| [Section 101(2)](#DLM234345) (which relates to the time limit for commencement of a hearing of a non-notified application) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 101(2)](#DLM234345) (which relates to the time limit for commencement of a hearing of a non-notified application) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031)<br>[Section 88G](#LMS415091) |
 | [Section 103A](#DLM2416465) (which relates to the time limit for completion of a hearing of a notified application) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88D(2), (4), or (6)](#DLM2416138)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
-| [Section 115(3)](#DLM234861) (which relates to the time limit for notification of the decision on a non-notified application for which no hearing is held) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
+| [Section 115(3)](#DLM234861) (which relates to the time limit for notification of the decision on a non-notified application for which no hearing is held) | [Section 88C(2), (4), or (6)](#DLM233872)<br>[Section 88E(2) or (4)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031)<br>[Section 88G](#LMS415091) |
 | [Section 115(4)](#DLM234861) (which relates to the time limit for notification of the decision on a notified application for which no hearing is held) | [Section 88C(4) or (6)](#DLM233872)<br>[Section 88D(2), (4), or (6)](#DLM2416138)<br>[Section 88E(2), (6), or (8)](#DLM2416141)<br>[Section 88F(2)](#DLM4119031) |
 
 (4) *See also* [section 103(4) and (5)](../2020/42-urban-development-act-2020.md#LMS291162) of the Urban Development Act 2020.
@@ -7509,6 +7509,10 @@ The consent authority that would have determined the application had the Environ
 <details><summary>Amendment history</summary>
 
 - Section 88B: replaced, on 3 March 2015, by [section 93](../2013/63-resource-management-amendment-act-2013.md#DLM5463720) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88B(3): amended, on 30 September 2020, by [section 26(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 88B(3): amended, on 30 September 2020, by [section 26(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 88B(3): amended, on 30 September 2020, by [section 26(3)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 88B(3): amended, on 30 September 2020, by [section 26(4)](../2020/30-resource-management-amendment-act-2020.md#LMS259122) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 88B(4): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -7659,7 +7663,7 @@ The consent authority that would have determined the application had the Environ
   - (i) the date on which one of the persons referred to mediation gives the other persons referred and the mediator a written notice withdrawing the person's consent to the mediation; and
   - (ii) the date on which the mediator reports the outcome of the mediation to the authority.
 
-**Suspension of application processing**
+**Suspension of processing of notified application**
 
 (7) Subsection (8) applies when the processing of an application is suspended under [section 91A](#DLM6397905).
 
@@ -7679,6 +7683,7 @@ The consent authority that would have determined the application had the Environ
 - Section 88E(5) heading: inserted, on 3 March 2015, by [section 96(4)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88E(6): amended, on 3 March 2015, by [section 96(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88E(7) heading: inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 88E(7) heading: amended, on 30 September 2020, by [section 27](../2020/30-resource-management-amendment-act-2020.md#LMS259123) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 88E(7): inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88E(8): inserted, on 3 March 2015, by [section 96(5)](../2013/63-resource-management-amendment-act-2013.md#DLM5463726) of the Resource Management Amendment Act 2013 (2013 No 63).
 
@@ -7706,6 +7711,44 @@ The consent authority that would have determined the application had the Environ
 - Section 88F: inserted, on 1 October 2011, by [section 22](../2011/70-resource-management-amendment-act-no-2-2011.md#DLM3959745) of the Resource Management Amendment Act (No 2) 2011 (2011 No 70).
 - Section 88F heading: replaced, on 3 March 2015, by [section 97(1)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
 - Section 88F(2): amended, on 3 March 2015, by [section 97(2)](../2013/63-resource-management-amendment-act-2013.md#DLM5463727) of the Resource Management Amendment Act 2013 (2013 No 63).
+
+</details>
+
+<a id="LMS415091"></a>
+
+#### 88G Exclusion of period when processing of non-notified application suspended
+
+(1) Subsection (2) applies when a non-notified application is suspended under [section 91D](#LMS415181).
+
+(2) The period that must be excluded from every applicable time limit under [section 88B](#DLM233869) is the period—
+
+- (a) starting from the date on which the suspension started; and
+- (b) ending on the date on which the suspension ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 88G: inserted, on 30 September 2020, by [section 28](../2020/30-resource-management-amendment-act-2020.md#LMS259126) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+<a id="LMS415093"></a>
+
+#### 88H Excluded time periods relating to non-payment of administrative charges
+
+(1) Subsection (2) applies if—
+
+- (a) an application for a resource consent is lodged with a consent authority; and
+- (b) a charge fixed under [section 36](#DLM233023) is payable when the application is lodged or when the application is notified by the consent authority under [section 95](#DLM234326); and
+- (c) the applicant does not pay the charge when it is payable.
+
+(2) The consent authority may exclude from every applicable time limit in [section 95](#DLM234326), the period—
+
+- (a) starting from the date on which payment is due; and
+- (b) ending on the date on which payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Section 88H: inserted, on 30 September 2020, by [section 28](../2020/30-resource-management-amendment-act-2020.md#LMS259126) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
@@ -7810,7 +7853,7 @@ then the authority may hear and decide the application as if the application rel
 
 <a id="DLM6397905"></a>
 
-#### 91A Applicant may have processing of application suspended
+#### 91A Applicant may have processing of notified application suspended
 
 (1) A consent authority must suspend the processing of a notified application when a request is received in accordance with this section.
 
@@ -7834,21 +7877,22 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 91A: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 91A heading: amended, on 30 September 2020, by [section 29](../2020/30-resource-management-amendment-act-2020.md#LMS259127) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
 <a id="DLM6399093"></a>
 
-#### 91B When suspension of processing ceases
+#### 91B When suspension of processing of notified application ceases
 
-(1) A consent authority must cease to suspend the processing of an application when—
+(1) A consent authority must cease to suspend the processing of a notified application when—
 
 - (a) a request is received in accordance with this section; or
 - (b) the applicant lodges a notice of motion with the Environment Court under [section 87G(2)(a)](#DLM2414718); or
 - (c) the Minister makes a direction under [section 142(2)](#DLM235402) in relation to the application; or
 - (d) the consent authority decides under [section 91C](#DLM6397397) to continue to process the application.
 
-(2) The applicant may request the consent authority to cease to suspend the processing of an application if it is currently suspended.
+(2) The applicant may request the consent authority to cease to suspend the processing of a notified application if it is currently suspended.
 
 (3) The request must be made by written or electronic notice.
 
@@ -7857,16 +7901,19 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 91B: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 91B heading: amended, on 30 September 2020, by [section 30(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259128) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 91B(1): amended, on 30 September 2020, by [section 30(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259128) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 91B(2): amended, on 30 September 2020, by [section 30(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259128) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
 <a id="DLM6397397"></a>
 
-#### 91C Application may be returned if suspended after certain period
+#### 91C Notified application may be returned if suspended after certain period
 
 (1) Subsection (2) applies if—
 
-- (a) a total of 130 or more working days have been excluded from time limits under [section 88B](#DLM233869) in relation to an application (which, under [section 88E(8)](#DLM2416141), includes time during which the application has been suspended); and
+- (a) a total of 130 or more working days have been excluded from time limits under [section 88B](#DLM233869) in relation to a notified application (which, under [section 88E(8)](#DLM2416141), includes time during which the application has been suspended); and
 - (b) the application is suspended at the time.
 
 (2) The consent authority must decide to—
@@ -7884,6 +7931,85 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 91C: inserted, on 3 March 2015, by [section 98](../2013/63-resource-management-amendment-act-2013.md#DLM5463728) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 91C heading: amended, on 30 September 2020, by [section 31(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259129) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 91C(1)(a): amended, on 30 September 2020, by [section 31(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259129) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+<a id="LMS415181"></a>
+
+#### 91D Applicant may have processing of non-notified application suspended
+
+(1) A consent authority must suspend the processing of a non-notified application when a request is received in accordance with this section.
+
+(2) The applicant may request the consent authority to suspend the processing of a non-notified application at any time in the period—
+
+- (a) starting on the date on which the application is first lodged with the authority; and
+- (b) ending when—
+  - (i) the hearing is completed, if a hearing is held for the application; or
+  - (ii) the consent authority gives notice to the applicant of its decision on the application, if a hearing is not held for the application; or
+  - (iii) the application is notified.
+
+(3) However, a request must not be made if—
+
+- (a) the applicant has lodged a notice of motion with the Environment Court under [section 87G(2)(a)](#DLM2414718); or
+- (b) the Minister has made a direction under [section 142(2)](#DLM235402) in relation to the application; or
+- (c) a total of 20 working days have been excluded from time limits under [section 88B](#DLM233869) as a result of any previous request under this section in relation to the application.
+
+(4) The request must be made by written or electronic notice.
+
+(5) If processing is suspended under this section, the consent authority must give written or electronic notice to the applicant specifying the date on which the suspension started.
+
+<details><summary>Amendment history</summary>
+
+- Section 91D: inserted, on 30 September 2020, by [section 32](../2020/30-resource-management-amendment-act-2020.md#LMS259133) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+<a id="LMS415202"></a>
+
+#### 91E When suspension of processing of non-notified application ceases
+
+(1) A consent authority must cease to suspend the processing of a non-notified application when—
+
+- (a) a request is received in accordance with this section; or
+- (b) the applicant lodges a notice of motion with the Environment Court under [section 87G(2)(a)](#DLM2414718); or
+- (c) the Minister makes a direction under [section 142(2)](#DLM235402) in relation to the application; or
+- (d) the consent authority decides under [section 91F](#LMS415208) to continue to process the application.
+
+(2) The applicant may request the consent authority to cease to suspend the processing of a non-notified application if it is currently suspended.
+
+(3) The request must be made by written or electronic notice.
+
+(4) If a suspension is ceased under this section, the consent authority must give written or electronic notice to the applicant specifying the date on which the suspension ceased.
+
+<details><summary>Amendment history</summary>
+
+- Section 91E: inserted, on 30 September 2020, by [section 32](../2020/30-resource-management-amendment-act-2020.md#LMS259133) of the Resource Management Amendment Act 2020 (2020 No 30).
+
+</details>
+
+<a id="LMS415208"></a>
+
+#### 91F Non-notified application may be returned after certain period
+
+(1) Subsection (2) applies if the processing of the non-notified application has been suspended for a total of 20 working days in response to 1 or more requests under [section 91D](#LMS415181).
+
+(2) The consent authority must decide to—
+
+- (a) return the application to the applicant; or
+- (b) continue to process the application.
+
+(3) If the consent authority decides to return the application,—
+
+- (a) it must be returned together with a written explanation as to why it is being returned; but
+- (b) the applicant may object to the consent authority under [section 357(3A)](#DLM239342).
+
+(4) If, after an application has been returned, the application is lodged again with the consent authority, the application is to be treated as a new application.
+
+<details><summary>Amendment history</summary>
+
+- Section 91F: inserted, on 30 September 2020, by [section 32](../2020/30-resource-management-amendment-act-2020.md#LMS259133) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
@@ -8133,11 +8259,11 @@ then the authority may hear and decide the application as if the application rel
 - (a) the application is for a resource consent for 1 or more activities, and each activity is subject to a rule or national environmental standard that precludes public notification:
 - (b) the application is for a resource consent for 1 or more of the following, but no other, activities:
   - (i) a controlled activity:
-  - (ii) a restricted discretionary or discretionary activity, but only if the activity is a subdivision of land or a residential activity:
-  - (iii) a restricted discretionary, discretionary, or non-complying activity, but only if the activity is a boundary activity:
-  - (iv) a prescribed activity (*see* [section 360H(1)(a)(i)](#DLM7471384)).
+  - (ii) *\[Repealed\]*
+  - (iii) a restricted discretionary, discretionary, or non-complying activity, but only if the activity is a boundary activity.
+  - (iv) *\[Repealed\]*
 
-(6) In subsection (5), **residential activity** means an activity that requires resource consent under a regional or district plan and that is associated with the construction, alteration, or use of 1 or more dwellinghouses on land that, under a district plan, is intended to be used solely or principally for residential purposes.
+(6) *\[Repealed\]*
 
 **Step 3: if not precluded by step 2, public notification required in certain circumstances**
 
@@ -8161,6 +8287,9 @@ then the authority may hear and decide the application as if the application rel
 <details><summary>Amendment history</summary>
 
 - Section 95A: replaced, on 18 October 2017, by [section 137](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669415) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 95A(5)(b)(ii): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 95A(5)(b)(iv): repealed, on 30 September 2020, by [section 33(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
+- Section 95A(6): repealed, on 30 September 2020, by [section 33(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259134) of the Resource Management Amendment Act 2020 (2020 No 30).
 
 </details>
 
@@ -8604,7 +8733,7 @@ and any consent shall be issued by the relevant consent authority accordingly.
 <details><summary>Amendment history</summary>
 
 - Section 103(2): inserted, on 7 July 1993, by [section 53](../1993/65-resource-management-amendment-act-1993.md#DLM303371) of the Resource Management Amendment Act 1993 (1993 No 65).
-- Section 103(3): inserted, on 1 October 2009, by [section 81](#DLM233822) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 103(3): inserted, on 1 October 2009, by [section 81](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218651) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
 </details>
 
@@ -9611,11 +9740,7 @@ If a resource consent is subject to the grant of an application to exchange recr
 - (b) any person who made a submission on the application or review of consent conditions:
 - (c) in relation to a coastal permit for a restricted coastal activity, the Minister of Conservation.
 
-(1A) However, there is no right of appeal under this section against the whole or any part of a decision of a consent authority referred to in subsection (1) to the extent that the decision relates to 1 or more of the following, but no other, activities:
-
-- (a) a boundary activity, unless the boundary activity is a non-complying activity:
-- (b) a subdivision, unless the subdivision is a non-complying activity:
-- (c) a residential activity as defined in [section 95A(6)](#DLM2416409), unless the residential activity is a non-complying activity.
+(1A) However, there is no right of appeal under this section against the whole or any part of a decision of a consent authority referred to in subsection (1) to the extent that the decision relates to a boundary activity, unless the boundary activity is a non-complying activity.
 
 (1B) A person exercising a right of appeal under subsection (1)(b) may appeal—
 
@@ -9629,7 +9754,7 @@ If a resource consent is subject to the grant of an application to exchange recr
 - Section 120(1): amended, on 1 October 2009, by [section 92(1)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 120(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 120(1)(c): inserted, on 1 October 2009, by [section 92(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218664) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 120(1A): inserted, on 18 October 2017, by [section 149(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669445) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 120(1A): replaced, on 30 September 2020, by [section 37(1)](../2020/30-resource-management-amendment-act-2020.md#LMS259136) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 120(1B): replaced, on 1 July 2020, by [section 37(2)](../2020/30-resource-management-amendment-act-2020.md#LMS259136) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 120(2): inserted, on 7 July 1993, by [section 68(2)](../1993/65-resource-management-amendment-act-1993.md#DLM303388) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 120(2): amended, on 18 October 2017, by [section 149(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669445) of the Resource Legislation Amendment Act 2017 (2017 No 15).
@@ -18164,10 +18289,10 @@ and any additional survey costs incurred by reason of the esplanade reserve or e
 
 - Section 237H: inserted, on 7 July 1993, by [section 124](../1993/65-resource-management-amendment-act-1993.md#DLM303549) of the Resource Management Amendment Act 1993 (1993 No 65).
 - Section 237H(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 237H(1): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
-- Section 237H(2): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 237H(1): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 237H(2): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 237H(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
-- Section 237H(3): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Ratings Valuations Act 1998 (1998 No 69).
+- Section 237H(3): replaced, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 
 </details>
 
@@ -22543,7 +22668,7 @@ any of those persons may apply to the Environment Court for an order authorising
 
 (3) A person whose application to a consent authority is determined to be incomplete under [section 88(3)](#DLM233858) has a right of objection to the consent authority.
 
-(3A) A person has a right of objection to a consent authority that decides to return the person's application under [section 91C(2)](#DLM6397397).
+(3A) A person has a right of objection to a consent authority that decides to return the person's application under [section 91C(2)](#DLM6397397) or [91F(2)](#LMS415208).
 
 (4) A person whose application or submission is declined to be processed or considered by a board of inquiry exercising the powers of a consent authority under [section 99(8)](#DLM234338) has a right of objection to the board.
 
@@ -22562,6 +22687,7 @@ any of those persons may apply to the Environment Court for an order authorising
 - Section 357: replaced, on 1 October 2009, by [section 142](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2286143) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 357(2): amended, on 18 October 2017, by [section 166](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669459) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 - Section 357(3A): inserted, on 3 March 2015, by [section 122](../2013/63-resource-management-amendment-act-2013.md#DLM5463767) of the Resource Management Amendment Act 2013 (2013 No 63).
+- Section 357(3A): amended, on 30 September 2020, by [section 99](../2020/30-resource-management-amendment-act-2020.md#LMS259201) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 357(8): amended, on 4 September 2013, by [section 59](../2013/63-resource-management-amendment-act-2013.md#DLM5463571) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -22729,7 +22855,7 @@ There is a right of objection,—
 
 (1A) However, appeals from the following objections are excluded:
 
-- (a) an objection under [section 357A(1)(f) or (g)](#DLM239356) in respect of a decision of a consent authority or hearings commissioner on an application or a review described in section 357A(2) to (5), if the right of appeal against the decision to the Environment Court in the first instance is excluded by [section 120(1A)](#DLM234891):
+- (a) an objection under [section 357A(1)(f) or (g)](#DLM239356) in respect of a decision of a consent authority or hearings commissioner on an application or a review described in section 357A(2) to (4), if the right of appeal against the decision to the Environment Court in the first instance is excluded by [section 120(1A)](#DLM234891):
 - (b) an objection to an authority under [section 357(2)](#DLM239342), if the submission relates to an application for a resource consent, a review of a resource consent, or an application to change or cancel a condition of a resource consent:
 - (c) an objection to an authority under [section 357(3A) or (8)](#DLM239342):
 - (d) an objection to a board of inquiry under [section 357(2) or (4)](#DLM239342).
@@ -22748,6 +22874,7 @@ There is a right of objection,—
 - Section 358(1): amended, on 10 August 2005, by [section 125(1)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 358(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 358(1A): inserted, on 18 October 2017, by [section 170(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669466) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 358(1A)(a): amended, on 30 September 2020, by [section 100](../2020/30-resource-management-amendment-act-2020.md#LMS322247) of the Resource Management Amendment Act 2020 (2020 No 30).
 - Section 358(2): amended, on 10 August 2005, by [section 125(2)](../2005/87-resource-management-amendment-act-2005.md#DLM360631) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 358(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 358(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
@@ -27257,10 +27384,10 @@ A freshwater hearings panel, in formulating its recommendations, must—
   - (ii) any reports produced as a result of mediation or other alternative dispute resolution directed by the panel; and
   - (iii) any technical or other reports commissioned by the panel; and
   - (iv) any advice or other assistance provided by a special advisor appointed under [clause 46](#DLM7239179); and
-- (b) take account of any alternative dispute resolution outcomes reported under clause 44; and
+- (b) take account of any alternative dispute resolution outcomes reported under [clause 44](#DLM7239177); and
 - (c) include in its recommendations a further evaluation of the freshwater planning instrument undertaken in accordance with [section 32AA](#DLM5602511); and
 - (d) be sure that if the relevant regional council were to accept the panel’s recommendations, the following would be complied with:
-  - (i) [sections 43B](#DLM233317), [59 to 68](#DLM7239192), [69 to 70B](#DLM7239704), [85A](#DLM233840), and [85B(2)](#DLM233842); and
+  - (i) [sections 43B](#DLM233317), [59 to 68](#DLM233387), [69 to 70B](#DLM233653), [85A](#DLM233840), and [85B(2)](#DLM233842); and
   - (ii) any other provision of any enactment (including this Act) that applies to the council’s preparation of the plan.
 
 <details><summary>Amendment history</summary>
@@ -31273,7 +31400,7 @@ Ngāi Tahu Claims Settlement Act 1998 (1998 No 97): [section 226](../1998/97-nga
 
 District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/76-district-courts-amendment-act-1998.md)
 
-Ratings Valuations Act 1998 (1998 No 69): sections 53, [54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
+Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
 [Resource Management Amendment Act 1997](../1997/104-resource-management-amendment-act-1997.md#DLM419391) (1997 No 104)
 
