@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Urban Development Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/42-urban-development-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/42-urban-development-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/42-urban-development-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/42/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2020
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Housing and Urban Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -2602,7 +2610,13 @@ When Kāinga Ora is performing the functions or exercising the powers of a conse
 
 #### 117 Deferral and suspension
 
-[Sections 91A to 91C](../1991/69-resource-management-act-1991.md#DLM6397905) of the Resource Management Act 1991 apply to applications made under this subpart or under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for further consents in relation to a project area.
+[Sections 91A to 91F](../1991/69-resource-management-act-1991.md#DLM6397905) of the Resource Management Act 1991 apply to applications made under this subpart or under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) for further consents in relation to a project area.
+
+<details><summary>Amendment history</summary>
+
+- Section 117: amended, on 30 September 2020, by [section 298(2)](#LMS376985).
+
+</details>
 
 <a id="LMS291192"></a>
 
@@ -6583,18 +6597,20 @@ After [section 119(4)](../2001/103-telecommunications-act-2001.md#DLM127423), in
 
 > (5) In subsection (3), a reference to a district plan includes a reference to a development plan under the Urban Development Act 2020.
 
-**Legislative history**
+**Reprints notes**
 
-2019-12-05 Introduction (Bill 197–1)
+### 1 General
 
-2019-12-10 First reading and referral to Environment Committee
+This is a reprint of the Urban Development Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-06-10 Reported from Environment Committee (Bill 197–2)
+### 2 Legal status
 
-2020-06-24 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-07-22 Committee of the whole House, third reading
+### 3 Editorial and format changes
 
-2020-08-06 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Housing and Urban Development.
+### 4 Amendments incorporated in this reprint
+
+Urban Development Act 2020 (2020 No 42): [section 298](#LMS376985)
