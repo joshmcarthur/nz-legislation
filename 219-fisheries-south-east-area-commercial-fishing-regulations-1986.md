@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (South-East Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/219-fisheries-south-east-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/219/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 January 2020
+**Version as at:** 1 October 2020
 
 Paul Reeves, Governor-General
 
@@ -231,6 +231,13 @@ and in relation to any permit holder during the period when the permit holder is
 
 **ribaldo** means a fish of the species *Mora moro*
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **rock lobster** means the fish that has the scientific name *Jasus edwardsii*, commonly known as the spiny or red rock lobster
 
 **rock lobster pot** means any pot, whether baited or not, which is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
@@ -249,7 +256,7 @@ and in relation to any permit holder during the period when the permit holder is
 
 **sea tulip** means the ascidian *Pyura pachydermatina*
 
-**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but which does not include a fyke net or a hinaki trap
+**set net** includes a gill net, ring net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but which does not include a fyke net or a hinaki trap
 
 **short-finned eel** means a fish of the species *Anguilla australis*
 
@@ -358,12 +365,14 @@ but does not include a Danish seine net
 - Regulation 2(1) **quota management area CRA7** : inserted, on 1 October 2013, by [regulation 4(2)](../2013/327-fisheries-south-east-area-commercial-fishing-amendment-regulations-2013.md#DLM5544707) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/327).
 - Regulation 2(1) **rat tail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
+- Regulation 2(1) **ring net**: inserted, on 1 October 2020, by [regulation 39(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382996) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/282).
 - Regulation 2(1) **sea hare**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **sea horse**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(1) of the Fisheries (South-East Area Commercial Fishing) Regulations 1986, Amendment No 20 (SR 1995/236).
+- Regulation 2(1) **set net**: amended, on 1 October 2020, by [regulation 39(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382996) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **silverside**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **skipjack tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
 - Regulation 2(1) **slender tuna**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/273-fisheries-south-east-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM84027) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/273).
@@ -874,7 +883,7 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (20) then proceeds in a southerly direction by the mean high-water mark to the west head of Purakaunui Inlet (at 45°44.642′S and 170°37.479′E); and
 - (21) then proceeds in a straight line to the east head of Purakaunui Inlet (at 45°44.600′S and 170°37.663′E); and
 - (22) then proceeds in a southerly direction along the mean high-water mark to the north-eastern end of the Otago Harbour mole (at 45°46.239′S and 170°43.192′E); and
-- (23) then proceeds in a straight line to a point (at 45°46.239′S and 170°43.192′E); and
+- (23) then proceeds in a straight line to a point (at 45°46.316′S and 170°43.550′E); and
 - (24) then proceeds in a south-westerly direction to a point (at 45°46.43′S and 170°43.21′E); and
 - (25) then proceeds due south to a point (at 45°47.10′S and 170°43.21′E); and
 - (26) then proceeds due east to Harrington Point (at 45°47.10′S and 170°43.51′E); and
@@ -896,12 +905,24 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - (42) then proceeds in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); and
 - (43) then proceeds in a southerly direction by the mean high-water mark to Slope Point (at 46°40.525′S and 169°00.107′E); and
 - (44) then proceeds 4 nautical miles in a south-easterly direction along the South-East fishery management area boundary to a point (at 46°44.369′S and 169°03.604′E); and
-- (45) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 42°41.925′S and 173°31.154′E); and
-- (46) then proceeds in a northerly direction to a point (at 42°29.02′S and 173°33.50′E); and
-- (47) then proceeds in a north-easterly direction to a point (at 42°26.49′S and 173°37.28′E); and
-- (48) then proceeds in a south-easterly direction to a point (at 42°27.56′S and 173°44.10′E); and
-- (49) then proceeds in a straight line to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.775′E); and
-- (50) then proceeds due west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
+- (45) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Waitaki River (at 44°56.300′S and 171°14.720′E); and
+- (46) then proceeds in a north-easterly direction to a point (at 44°25.560′S and 171°32.670′E); and
+- (47) then proceeds in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 44°01.929′S and 172°37.374′E); and
+- (48) then proceeds in a north-easterly direction to a point (at 43°56.275′S and 172°45.382′E); and
+- (49) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 43°49.986′S and 173°11.770′E); and
+- (50) then proceeds in an easterly direction to a point (at 43°49.986′S and 173°16.201′E); and
+- (51) then proceeds in a northerly direction to a point (at 43°18.000′S and 173°20.000′E); and
+- (52) then proceeds in a north-westerly direction to a point (at 43°06.580′S and 173°08.680′E); and
+- (53) then proceeds in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 42°41.925′S and 173°31.154′E); and
+- (54) then proceeds in a northerly direction to a point (at 42°35.943′S and 173°32.241′E); and
+- (55) then proceeds in a north-easterly direction to a point (at 42°33.453′S and 173°34.140′E); and
+- (56) then proceeds in a north-westerly direction to a point (at 42°32.555′S and 173°32.980′E); and
+- (57) then proceeds in a north-easterly direction to a point (at 42°30.928′S and 173°34.060′E); and
+- (58) then proceeds in a northerly direction to a point (at 42°29.020′S and 173°33.500′E); and
+- (59) then proceeds in a north-easterly direction to a point (at 42°26.704′S and 173°37.732′E); and
+- (60) then proceeds in an easterly direction to a point (at 42°27.955′S and 173°43.710′E); and
+- (61) then proceeds in a straight line to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.775′E); and
+- (62) then proceeds due west to the point of commencement at Clarence Point (at 42°10.00′S and 173°56.00′E).
 
 (1A) A commercial fisher must not use a set net for fishing in the waters of the estuary of the Heathcote and Avon Rivers Ihutai, which are all the waters lying within an area extending landward of a straight line joining the northern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.69′S and 172°44.97′E) and the southern side of the estuary of the Heathcote and Avon Rivers Ihutai (at 43°33.84′S and 172°44.97′E).
 
@@ -921,11 +942,27 @@ Despite [regulation 5AAA](#DLM1659915), a commercial fisher may use a low headli
 - Regulation 5AAC(1)(20): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(21): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(22): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 5AAC(1)(23): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(23): amended, on 1 October 2020, by [regulation 40(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1)(43): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 5AAC(1)(44): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 5AAC(1)(45): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 5AAC(1)(49): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 5AAC(1)(45): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(46): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(47): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(48): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(49): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(50): replaced, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(51): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(52): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(53): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(54): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(55): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(56): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(57): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(58): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(59): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(60): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(61): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 5AAC(1)(62): inserted, on 1 October 2020, by [regulation 40(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382997) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 5AAC(1A): inserted, on 1 June 2009, by [regulation 6(2)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
 - Regulation 5AAC(2): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/103-fisheries-south-east-area-commercial-fishing-amendment-regulations-2009.md#DLM1947209) of the Fisheries (South-East Area Commercial Fishing) Amendment Regulations 2009 (SR 2009/103).
@@ -1921,6 +1958,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 6](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382998)
 
 Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
