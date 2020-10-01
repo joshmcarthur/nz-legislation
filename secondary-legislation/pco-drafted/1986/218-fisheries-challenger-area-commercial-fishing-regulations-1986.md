@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 January 2020
+**Version as at:** 1 October 2020
 
 Paul Reeves, Governor-General
 
@@ -166,6 +166,13 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **ribaldo** means a fish of the species *Mora moro*
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
 
 **rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
@@ -182,7 +189,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **sea perch** means a fish of the genus *Helicolenus*
 
-**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
+**set net** includes a gill net, ring net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
 **surrounding net** includes a drag net, Danish seine net, drum seine net, purse seine net, lampara net, and all modes of fishing whereby fish are encircled
 
@@ -257,6 +264,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **pterocladia**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **red snapper**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
+- Regulation 2(1) **ring net**: inserted, on 1 October 2020, by [regulation 30(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382971) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **school shark**: inserted, on 30 September 1993, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 14 (SR 1993/281).
@@ -265,6 +273,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **sea slug**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **sea tulip**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(2) of the Fisheries (Challenger Area Commercial Fishing) Regulations 1986, Amendment No 18 (SR 1995/234).
+- Regulation 2(1) **set net**: amended, on 1 October 2020, by [regulation 30(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382971) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **sevengill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **short-finned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
 - Regulation 2(1) **shovelnose spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/266-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2001.md#DLM83214) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2001 (SR 2001/266).
@@ -539,6 +548,46 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 - Regulation 2BD(1)(v): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 2BD(1)(w): added, on 20 November 2008, by [regulation 5(4)](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689408) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
 - Regulation 2BD(1)(w): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+
+</details>
+
+<a id="LMS416664"></a>
+
+#### 2BE Set net fishing prohibited in specified area from Farewell Spit to Cape Soucis
+
+(1) A commercial fisher must not use a set net for fishing in the waters and estuaries lying within an area bounded by a line that—
+
+- (a) starts at the eastern end of Farewell Spit (at 40°32.765′S and 173°01.056′E); and
+- (b) then proceeds in a south-easterly direction to a point (at 40°36.735′S and 173°05.551′E); and
+- (c) then proceeds in a generally westerly then south-easterly direction at a distance of 4 nautical miles from the mean high-water mark, including the mean high-water mark of Rabbit Island, to a point (at 41°00.074′S and 173°32.186′E); and
+- (d) then proceeds in a south-easterly direction to a point at Cape Soucis (at 41°03.104′S and 173°35.670′E); and
+- (e) proceeds in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Maitai River (at 41°15.942′S and 173°16.877′E); and
+- (f) then proceeds in a straight line to the western bank of the Maitai River (at 41°15.960′S and 173°16.810′E); and
+- (g) then proceeds in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Waimea River (at 41°18.655′S and 173°07.775′E); and
+- (h) then proceeds in a straight line to the western bank of the Waimea River (at 41°18.570′S and 173°07.676′E); and
+- (i) then proceeds in a generally north-westerly direction along the mean high-water mark to a point on the southern bank of the Moutere River (at 41°08.800′S and 173°00.070′E); and
+- (j) then proceeds in a straight line to the northern bank of the Moutere River (at 41°08.754′S and 173°00.033′E); and
+- (k) then proceeds in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Motueka River (at 41°05.111′S and 173°01.028′E); and
+- (l) then proceeds in a straight line to the northern bank of the Motueka River (at 41°05.066′S and 173°00.903′E); and
+- (m) then proceeds in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Riuwaka River (at 41°03.976′S and 172°59.881′E); and
+- (n) then proceeds in a straight line to the northern bank of the Riuwaka River (at 41°03.944′S and 172°59.884′E); and
+- (o) then proceeds in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Awaroa River (at 40°52.405′S and 172°59.634′E); and
+- (p) then proceeds in a straight line to the northern bank of the Awaroa River (at 40°52.367′S and 172°59.603′E); and
+- (q) then proceeds in a generally northerly then westerly direction along the mean high-water mark to a point on the eastern bank of the Wainui Inlet (at 40°49.585′S and 172°56.781′E); and
+- (r) then proceeds in a straight line to the western bank of the Wainui Inlet (at 40°49.465′S and 172°56.232′E); and
+- (s) then proceeds in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Motupipi River (at 40°50.962′S and 172°50.434′E); and
+- (t) then proceeds in a straight line to the western bank of the Motupipi River (at 40°50.940′S and 172°50.409′E); and
+- (u) then proceeds in a generally north-westerly direction along the mean high-water mark to a point on the eastern bank of the Takaka River (at 40°49.813′S and 172°47.566′E); and
+- (v) then proceeds in a straight line to the western bank of the Takaka River (at 40°49.737′S and 172°47.530′E); and
+- (w) then proceeds in a generally north-westerly direction along the mean high-water mark to a point on the eastern bank of the Aorere River (at 40°40.556′S and 172°39.675′E); and
+- (x) then proceeds in a straight line to the western bank of the Aorere River (at 40°40.445′S and 172°39.673′E); and
+- (y) then proceeds in a generally north-easterly direction along the mean high-water mark to the starting point at the eastern end of Farewell Spit (at 40°32.765′S and 173°01.056′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth or where a river first enters an estuarine environment must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2BE: inserted, on 1 October 2020, by [regulation 31](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382973) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -1455,6 +1504,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 4](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382974)
 
 Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
