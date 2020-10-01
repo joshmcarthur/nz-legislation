@@ -10,7 +10,9 @@ gazetted: "2015-04-02"
 
 # Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/62/en/2015-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/62/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2020
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 30th day of March 2015
 
 Present:<br>The Hon Bill English presiding in Council
 
-Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [96V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [96Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with section 96V of that Act, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015: revoked, on 1 October 2020, pursuant to [clause 21](../2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md#LMS381944) of the Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020 (LI 2020/196).
+
+</details>
+
+Pursuant to [sections 96J to 96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [96V](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [96Z](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with section 96V of that Act, makes the following order.
 
 **Order**
 
@@ -57,8 +71,6 @@ This order amends the [Privacy (Information Sharing Agreement Between Inland Rev
 > - (a) means any real or personal property or interest in real or personal property that is or was held by an individual, organisation, or entity; and
 > - (b) includes any cash, within the meaning of section 2(1) of the Financial Transactions Reporting Act 1996, in bank accounts, accounts in financial institutions, shareholdings, and beneficial interests in trust
 
-.
-
 (2) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), definition of **associates**, replace “is connected” with “is or was connected”.
 
 (3) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), definition of **domestic relationship**,—
@@ -73,8 +85,6 @@ This order amends the [Privacy (Information Sharing Agreement Between Inland Rev
 > - (a) the current and previous names, aliases, and contact details of individuals with whom an identifiable individual has or had a domestic relationship and the dates of birth of those individuals; and
 > - (b) information about the assets and liabilities of those individuals; and
 > - (c) employment information, social assistance information, financial transaction information, and tax information about those individuals
-
-.
 
 (5) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), definition of **employment information**,—
 
@@ -96,8 +106,6 @@ This order amends the [Privacy (Information Sharing Agreement Between Inland Rev
 >   - (iii) a partnership in which that individual is or was a partner:
 >   - (iv) a bank account number nominated for the individual’s tax purposes
 
-.
-
 (7) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), replace the definition of **financial relationship information** with:
 
 > **financial relationship information** means information about a current or previous financial relationship and includes—
@@ -107,21 +115,15 @@ This order amends the [Privacy (Information Sharing Agreement Between Inland Rev
 > - (c) employment information, financial transaction information, and tax information about those individuals; and
 > - (d) information about the assets of, and financial transaction information regarding, organisations and entities with which an identifiable individual has or had a financial relationship, but only to the extent that that information is also personal information
 
-.
-
 (8) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), definition of **financial transaction information**, after “assets”, insert “and liabilities” in each place.
 
 (9) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), after the definition of **Inland Revenue**, insert:
 
 > **liabilities** means current and previous liabilities
 
-.
-
 (10) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), replace the definition of **person record** with:
 
 > **person record** means a record of an individual’s current and previous names, aliases, trade names, and contact details and the date of birth of that individual
-
-.
 
 (11) In [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md), definition of **social assistance information**, after “an individual’s”, insert “current and previous”.
 
@@ -298,4 +300,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 2 April 2015.
 
-This order is administered by the Inland Revenue Department.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020 (LI 2020/196): [clause 21](../2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md#LMS381944)
