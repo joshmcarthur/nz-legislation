@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 October 2020
 
 **Assent:** 26 July 1989
 
@@ -1433,7 +1433,7 @@ The Minister may, in addition to the information referred to in [sections 15 to 
 
 - (a) prepared as required by [section 19B(2)(a)](#DLM6184289) no later than the close of 21 December 2020; and
 - (b) presented as required by [section 19B(2)(b)](#DLM6184289) no later than the close of 21 December 2020 or a later date allowed under section 19B(3); and
-- (c) published as required by [section 19B(4)](#DLM6184289) as soon as practicable after it is presented, or, if section 19(3) applies, not later than the close of 21 December 2020.
+- (c) published as required by [section 19B(4)](#DLM6184289) as soon as practicable after it is presented, or, if [section 19(3)](#DLM161631) applies, not later than the close of 21 December 2020.
 
 (2) This section is repealed at the close of 30 June 2021.
 
@@ -3034,7 +3034,7 @@ The chief executive of a department is responsible for—
 
 (3) If a department is likely to be disestablished, the Minister may grant the department a waiver of the requirements in [section 38](#DLM162408).
 
-(3A) The Minister may grant a specified agency a waiver of the requirements of section 38 if the Minister is satisfied that, having regard to the functions and operations of the specified agency, it is appropriate for the information required under that section in relation to the specified agency to be provided by the specified agency’s host or relevant departments.
+(3A) The Minister may grant a specified agency a waiver of the requirements of [section 38](#DLM162408) if the Minister is satisfied that, having regard to the functions and operations of the specified agency, it is appropriate for the information required under that section in relation to the specified agency to be provided by the specified agency’s host or relevant departments.
 
 (3B) A waiver granted under subsection (3A) may apply for a period of up to 3 years.
 
@@ -3052,28 +3052,17 @@ The chief executive of a department is responsible for—
 
 #### 41AA Minister may grant extension of time requirement to provide information on strategic intentions: COVID-19
 
-(1) If a department is due to provide information on strategic intentions for a period beginning on 1 July 2020, the responsible Minister may grant the department an extension, of up to 3 months, of the period specified in [section 38(4)(a)](#DLM162408).
-
-(2) However, the responsible Minister must not grant an extension under subsection (1) unless the responsible Minister is satisfied that, as a consequence of the effects of COVID-19,—
-
-- (a) the department is unable to, or will experience significant difficulties if required to, provide the information on or before 1 July 2020; or
-- (b) the department is unable to adequately assess how its future operations will be affected and the extension will enable it to provide better information on strategic intentions than it would be able to if the extension were not granted.
-
-(3) If a department provides its information on strategic intentions after 1 July 2020 in reliance on an extension under this section, the information provided by the department must, despite [section 38(2)(a)](#DLM162408), relate to the then current financial year and at least the following 3 financial years.
-
-(4) As soon as practicable after granting an extension, the responsible Minister must present to the House of Representatives notice of the extension and the responsible Minister’s reasons for granting it.
-
-(5) This section is repealed on 1 October 2020.
-
 2020-10-01
 
 [Public Finance Act 1989](#DLM160808)
 
 <details><summary>Amendment history</summary>
 
-- Section 41AA: inserted, on 30 April 2020, by [section 37](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340991) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 41AA: repealed, on 1 October 2020, by section 41AA(5).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM162425"></a>
 
@@ -6720,8 +6709,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 [Public Finance (Wellbeing) Amendment Act 2020](../2020/29-public-finance-wellbeing-amendment-act-2020.md#LMS254595) (2020 No 29)
 
-COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 37](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340991)
-
 Statutes Amendment Act 2019 (2019 No 56): [Part 33](../2019/56-statutes-amendment-act-2019.md#LMS59065)
 
 [Public Finance (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/239-public-finance-provincial-growth-fund-limited-order-2019.md#LMS259609) (LI 2019/239)
@@ -6838,4 +6825,4 @@ Public Finance Amendment Act 1991 (1991 No 6)
 
 Acts and Regulations Publication Act 1989 (1989 No 142): [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
 
-Public Finance Act 1989 (1989 No 44): [clause 9(4)](#DLM5603321)
+Public Finance Act 1989 (1989 No 44): [section 41AA(5)](#LMS344085), Schedule 1 [clause 9(4)](#DLM5603321)
