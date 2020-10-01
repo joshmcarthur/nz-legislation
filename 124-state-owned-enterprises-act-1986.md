@@ -9,9 +9,9 @@ assent: "1986-12-18"
 
 # State-Owned Enterprises Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/124-state-owned-enterprises-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/124-state-owned-enterprises-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/124/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 October 2020
 
 **Assent:** 18 December 1986
 
@@ -332,24 +332,6 @@ and any board to whom such a notice is given shall comply with the notice.
 
 #### 14A Shareholding Ministers may grant extension of time for delivery of statement of corporate intent: COVID-19
 
-(1) The shareholding Ministers of a State enterprise may grant an extension, of up to 3 months, for the State enterprise to deliver the completed statement of corporate intent relating to the financial year beginning on 1 July 2020 (and each of the immediately following 2 financial years) to the shareholding Ministers.
-
-(2) However, the shareholding Ministers must not grant an extension unless they are satisfied that, as a consequence of the effects of COVID-19,—
-
-- (a) the State enterprise is unable to, or will experience significant difficulties if required to, deliver the completed statement of corporate intent before 1 July 2020; or
-- (b) the State enterprise is unable to adequately assess how its future operations will be affected and the extension will enable it to provide a better statement of corporate intent than it would be able to if the extension were not granted.
-
-(3) If the shareholding Ministers grant an extension under this section,—
-
-- (a) the time for providing a draft statement of corporate intent to the shareholding Ministers under [section 14(1)](#DLM98050) is extended by the same period; and
-- (b) the board must (despite [section 14(4)](#DLM98050)) consider comments on the draft statement of corporate intent that are made to it not later than 14 days before the new date by which the completed statement of corporate intent is to be delivered; and
-- (c) the statement of corporate intent must, if delivered after 1 July 2020, relate to the then current financial year and each of the immediately following 2 financial years (despite [section 14(2)](#DLM98050)); and
-- (d) the shareholding Ministers must, as soon as practicable after granting the extension, notify the State enterprise of the extension and the Ministers’ reasons for granting it; and
-- (e) the State enterprise must, as soon as practicable after receiving notice under paragraph (d), publish notice of the extension, and the Ministers’ reasons for granting it, on an Internet site maintained by or on behalf of the State enterprise; and
-- (f) the State enterprise must include, in the next annual report that it provides to its responsible Minister for presentation to the House of Representatives under [section 17(2)](#DLM98054), a statement of the extension and the shareholding Ministers’ reasons for granting it.
-
-(4) This section is repealed on 1 October 2020.
-
 2020-10-01
 
 [State-Owned Enterprises Act 1986](#DLM97376)
@@ -358,9 +340,11 @@ S 14A repealed by s 14A(4).
 
 <details><summary>Amendment history</summary>
 
-- Section 14A: inserted, on 30 April 2020, by [section 42](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS341001) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 14A: repealed, on 1 October 2020, by section 14A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM98052"></a>
 
@@ -2411,8 +2395,6 @@ COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (202
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
-COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [section 42](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS341001)
-
 Statutes Amendment Act 2019 (2019 No 56): [Part 41](../2019/56-statutes-amendment-act-2019.md#LMS59114)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 28](../2018/27-statutes-amendment-act-2018.md#DLM7227216)
@@ -2538,3 +2520,5 @@ Finance Act 1987 (1987 No 200): [section 12](https://github.com/joshmcarthur/nz-
 State-Owned Enterprises Amendment Act 1987 (1987 No 117)
 
 Post Office Bank Act 1987 (1987 No 114): [section 7(2)](../1987/114-post-office-bank-act-1987.md#DLM118785)
+
+State-Owned Enterprises Act 1986 (1986 No 124): [section 14A(4)](#LMS345134)
