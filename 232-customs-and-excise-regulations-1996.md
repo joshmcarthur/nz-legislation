@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2020
+**Version as at:** 1 October 2020
 
 Michael Hardie Boys, Governor General
 
@@ -1745,7 +1745,7 @@ provided that with respect to specific goods, the chief executive may determine 
 - (b) the document entitled *Annex 2 Malaysia–New Zealand Product Specific Rules (2017)*, as certified on 9 November 2016 by the chief executive under [section 287C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and published by the chief executive on the Internet site of the Customs (to align with the Harmonised System as in force in respect of New Zealand as at 1 January 2017); and
 - (c) *\[Revoked\]*
 - (d) *\[Revoked\]*
-- (e) Annex 3.
+- (e) Annex 3 (as amended with effect on and from 1 October 2020, done by an exchange of letters constituting an agreement between the Government of New Zealand and the Government of Malaysia to amend the Malaysia–New Zealand Free Trade Agreement).
 
 (2) *\[Revoked\]*
 
@@ -1758,6 +1758,7 @@ provided that with respect to specific goods, the chief executive may determine 
 - Regulation 41(1)(b): amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Regulation 41(1)(c): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(1)(d): revoked, on 1 January 2017, by [regulation 6(1)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
+- Regulation 41(1)(e): replaced, on 1 October 2020, by [regulation 4](../2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#LMS389018) of the Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2020 (LI 2020/201).
 - Regulation 41(2): revoked, on 1 January 2017, by [regulation 6(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 - Regulation 41(3): revoked, on 1 January 2017, by [regulation 6(2)](../2016/283-customs-and-excise-rules-of-originharmonised-system-amendment-regulations-2016.md#DLM7031658) of the Customs and Excise (Rules of Origin—Harmonised System) Amendment Regulations 2016 (LI 2016/283).
 
@@ -6600,6 +6601,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2020](../2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#LMS389011) (LI 2020/201)
 
 [Customs and Excise (Refunds and Remissions) Amendment Regulations 2020](../2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md#LMS345432) (LI 2020/99)
 
