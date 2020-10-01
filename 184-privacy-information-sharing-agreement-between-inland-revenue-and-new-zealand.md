@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/184/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/184-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/184/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2015
+**Version as at:** 1 October 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This order is administered by the Inland Revenue Department.
 
-Pursuant to [sections 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, makes the following order.
+<details><summary>Amendment history</summary>
+
+- Privacy (Information Sharing Agreement between Inland Revenue and New Zealand Police) Order 2014: revoked, on 1 October 2020, by [clause 21](../2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md#LMS381944) of the Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020 (LI 2020/196).
+
+</details>
+
+Pursuant to [sections 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [96L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Revenue made in accordance with [section 96N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, makes the following order.
 
 **Order**
 
@@ -368,5 +374,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy (Information Sharing Agreement Between Inland Revenue, New Zealand Police, New Zealand Customs Service, and Serious Fraud Office) Order 2020 (LI 2020/196): [clause 21](../2020/196-privacy-information-sharing-agreement-between-inland-revenue-new-zealand-police.md#LMS381944)
 
 [Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) (LI 2015/62)
