@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 October 2020
 
 Silvia Cartwright, Governor-General
 
@@ -271,6 +271,13 @@ In these regulations, unless the context otherwise requires,—
 
 **rig** means a fish of the species *Mustelus lenticulatus*
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **ring pot**, **hoop net**, or **pullpot** means a circular frame across which netting is attached
 
 **rock lobster pot** means a pot, whether baited or not, that is capable of catching and holding or storing rock lobsters; and includes other devices capable of catching, holding, and storing rock lobsters
@@ -292,7 +299,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) using, adopting, or avoiding a particular fishing practice:
 - (b) using or carrying a seabird scaring device
 
-**set net** includes a gill net or other sort of net that acts by enmeshing, entrapping, or entangling fish; but does not include a fyke net or hinaki
+**set net** includes a gill net, ring net, or other sort of net that acts by enmeshing, entrapping, or entangling fish; but does not include a fyke net or hinaki
 
 **shark** means a fish of the class *Chondrichthyes*, but excludes *Batoidea*
 
@@ -373,8 +380,10 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **New Zealand authorities**: amended, on 1 July 2005, by [section 11(4)](../../../act/public/2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Regulation 3 **pilchard**: amended, on 21 February 2014, by [regulation 4(2)](../2014/17-fisheries-commercial-fishing-amendment-regulations-2014.md#DLM5906907) of the Fisheries (Commercial Fishing) Amendment Regulations 2014 (LI 2014/17).
 - Regulation 3 **prawn killer**: inserted, on 1 October 2007, by [regulation 4](../2007/252-fisheries-commercial-fishing-amendment-regulations-no-2-2007.md#DLM972171) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2007 (SR 2007/252).
+- Regulation 3 **ring net**: inserted, on 1 October 2020, by [regulation 33(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382979) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 3 **seabird mitigation measure**: inserted, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 3 **seabird scaring device**: revoked, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
+- Regulation 3 **set net**: amended, on 1 October 2020, by [regulation 33(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382979) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark line**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
@@ -1282,9 +1291,57 @@ No person may sell live brown bullhead catfish.
 
 </details>
 
+<a id="LMS416725"></a>
+
+## Part 3A Fishing-related mortality limit of Hector’s and Māui Dolphin in defined area
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
+<a id="LMS416727"></a>
+
+#### 52D Māui Dolphin habitat zone
+
+In these regulations, the **Māui Dolphin habitat zone** means the waters within the area bounded by a line that—
+
+- (a) starts at the Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E); and
+- (b) then proceeds due west to the outer limit of the Territorial Sea (at 39°16.575′S and 173°29.583′E); and
+- (c) then proceeds in a generally northerly direction along the outer limit of the Territorial Sea to a point (at 34°13.193′S and 172°40.780′E); and
+- (d) then proceeds due south to Cape Reinga (at 34°25.210′S and 172°40.780′E); and
+- (e) then proceeds in a generally southerly direction along the mean high-water mark of the west coast of the North Island to the starting point at Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52D: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
+<a id="LMS416729"></a>
+
+#### 52E Fishing-related mortality limit for Hector’s or Māui Dolphin within Māui Dolphin habitat zone
+
+(1) The fishing-related mortality limit for a Hector’s or Māui Dolphin within the Māui Dolphin habitat zone is 1.
+
+(2) In this regulation, a **Hector’s or Māui Dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori hectori* or *Cephalorhynchus hectori maui*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52E: inserted, on 1 October 2020, by [regulation 34](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382985) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
 <a id="DLM78003"></a>
 
-## Part 4 Conditions relating to fishing equipment
+## Part 4 Conditions, restrictions, and prohibitions relating to fishing equipment
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: amended, on 1 October 2020, by [regulation 35](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382986) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 ### Labelling of fish containers
 
@@ -1458,6 +1515,26 @@ SR 1986/215 r 36A
 *\[Revoked\]*
 
 ### General provisions relating to nets
+
+<a id="LMS416732"></a>
+
+#### 58D Use of drift nets prohibited
+
+(1) A commercial fisher must not use a drift net for fishing in New Zealand fisheries waters.
+
+(2) In this regulation, **drift net** means a net that—
+
+- (a) acts by enmeshing, entrapping, or entangling any fish or aquatic life; and
+- (b) acts by drifting in the water or on the surface of the water in a manner primarily determined by the natural flow of the water or current; and
+- (c) is not attached to—
+  - (i) any point of land; or
+  - (ii) the seabed or riverbed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58D: inserted, on 1 October 2020, by [regulation 36](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382989) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 <a id="DLM78020"></a>
 
@@ -2085,7 +2162,7 @@ SR 1986/215 r 56A
 
 (2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [71A(6)](#DLM7459338), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), or [80A](#DLM6700827).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [58D](#LMS416732), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
@@ -2098,6 +2175,7 @@ SR 1986/215 r 56A
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 1 October 2020, by [regulation 37](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382990) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 84(3): amended, on 20 December 2015, by [regulation 8(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(3): amended, on 20 December 2015, by [regulation 8(3)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(3): amended, on 1 October 2014, by [regulation 6](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241116) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
@@ -2759,6 +2837,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 5](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382991)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2020](../2020/85-fisheries-commercial-fishing-amendment-regulations-2020.md#LMS311236) (LI 2020/85)
 
