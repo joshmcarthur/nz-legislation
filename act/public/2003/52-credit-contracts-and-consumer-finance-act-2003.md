@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 August 2020
+**Version as at:** 1 October 2020
 
 **Assent:** 13 October 2003
 
@@ -1557,7 +1557,15 @@ Consumer Credit Code (Appendix to Consumer Credit (Queensland) Act 1994) s 33(1)
 
 (2) [Section 27](#DLM212771) does not entitle a debtor to cancel a consumer credit contract on the ground that disclosure has not been made to a guarantor.
 
+(3) [Section 27](#DLM212771) does not apply to a layby sale agreement.
+
 1981 No 27 s 22(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(3): inserted, on 1 October 2020, by [section 21](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184215) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+
+</details>
 
 <a id="DLM212774"></a>
 
