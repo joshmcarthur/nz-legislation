@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 January 2020
+**Version as at:** 1 October 2020
 
 Paul Reeves, Governor-General
 
@@ -126,6 +126,13 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **ribaldo** means a fish of the species *Mora moro*
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster) or *Jasus verreauxi* (commonly known as the packhorse or green rock lobster)
 
 **rock lobster pot** means any pot, whether baited or not, that is capable of catching or holding rock lobsters; and includes any other device capable of catching, holding, or storing rock lobsters
@@ -138,7 +145,7 @@ Pursuant to [section 89](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 **sea perch** means a fish of the genus *Helicolenus*
 
-**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
+**set net** includes a gill net, ring net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
 **short-finned eel** means a fish of the species *Anguilla australis*
 
@@ -224,6 +231,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **quota management area CRA3**: amended, on 1 October 2013, by [regulation 4(2)](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544907) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013 (SR 2013/326).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **red moki**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
+- Regulation 2(1) **ring net**: inserted, on 1 October 2020, by [regulation 25(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382960) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **scallop**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
@@ -233,6 +241,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **sea slug**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **sea tulip**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(1) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 8 (SR 1995/232).
+- Regulation 2(1) **set net**: amended, on 1 October 2020, by [regulation 25(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382960) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **seven-gill shark**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **shovelnose spiny dogfish**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 2(1) **silver dory**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82116) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
@@ -340,7 +349,7 @@ No commercial fisher shall use a trawl net or a Danish seine net in any of the f
 - Regulation 4(a): amended, on 1 October 2009, by [regulation 5(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 4(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 4(f): added, on 24 October 1996, by [regulation 2](#DLM106543) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 4(f): added, on 24 October 1996, by regulation 2 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 4(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 4(f): amended, on 1 October 2009, by [regulation 5(3)(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 4(f): amended, on 1 October 2009, by [regulation 5(3)(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271648) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
@@ -370,15 +379,15 @@ No commercial fisher shall use a trawl net towed by more than 1 vessel in all th
 No commercial fisher shall use a trawl net in the following waters:
 
 - (a) *Wellington Harbour*: the waters of Wellington Harbour lying inside a straight line drawn from Pencarrow Head low-level light (at 41°21.561′S and 174°50.873′E) to Palmer Head (at 41°20.684′S and 174°49.243′E):
-- (b) *Porirua Harbour*: the waters of Porirua Harbour lying inside a straight line drawn from the westernmost extremity of the North Head (at 41°03.829′S and 174°50.342′E) (otherwise known as Te Rewarewa Point) to the northernmost extremity of South Head (at 41°05.357′S and 174°50.936′E):
-- (c) *Urenui Bay*: the waters of Urenui Bay lying inside a straight line from Airedale Reef (at 38°58.988′S and 174°14.543′E) to the Tongaporutu River mouth (at 38°48.956′S and 174°35.011′E).
+- (b) *Porirua Harbour*: the waters of Porirua Harbour lying inside a straight line drawn from the westernmost extremity of the North Head (at 41°03.829′S and 174°50.342′E) (otherwise known as Te Rewarewa Point) to the northernmost extremity of South Head (at 41°05.357′S and 174°50.936′E).
+- (c) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 6(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 6(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 6(c): revoked, on 1 October 2020, by [regulation 26](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382961) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -427,33 +436,27 @@ No commercial fisher shall use any New Zealand fishing vessel over 46 m in overa
 
 <a id="DLM1651303"></a>
 
-#### 6C Trawling prohibited from Tirua Point to Pariokariwa Point
+#### 6C Trawling prohibited from Tirua Point to Waiwhakaiho River
 
 (1) A commercial fisher must not use a trawl net for fishing in the waters lying within an area bounded by a line that—
 
-- (a) extends from Tirua Point (at 38°23.22′S and 174°38.048′E), then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.884′S and 174°37.238′E); and
-- (b) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.924′S and 174°37.225′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.271′S and 174°37.020′E); and
-- (c) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.422′S and 174°37.007′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.886′S and 174°35.233′E); and
-- (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.982′S and 174°35.214′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.414′S and 174°30.472′E); and
-- (e) then proceeds generally north-west 2 nautical miles to 38°52.185′S and 174°28.329′E; and
-- (f) then proceeds in a northerly direction along a line 2 nautical miles from the mean high-water mark to a point (at 38°22.788′S and 174°35.563′E); and
-- (g) then proceeds in a straight line along the Central fishery management area boundary in an easterly direction to Tirua Point (at 38°23.222′S and 174°38.048′E).
+- (a) extends from Tirua Point (at 38°23.222′S and 174°38.048′E); and
+- (b) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.884′S and 174°37.238′E); and
+- (c) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.924′S and 174°37.225′E); and
+- (d) then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.271′S and 174°37.020′E); and
+- (e) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.422′S and 174°37.007′E); and
+- (f) then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.886′S and 174°35.233′E); and
+- (g) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.982′S and 174°35.214′E); and
+- (h) then follows a line along the mean high-water mark to the mouth of the Waiwhakaiho River (at 39°02.242′S and 174°06.258′E); and
+- (i) then proceeds generally north-west 4 nautical miles to 38°58.723′S and 174°03.803′E; and
+- (j) then proceeds in a northerly direction along a line 4 nautical miles from the mean high-water mark to a point (at 38°22.354′S and 174°33.078′E); and
+- (k) then proceeds in a straight line along the Central fishery management area boundary in an easterly direction to Tirua Point (at 38°23.222′S and 174°38.048′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6C: inserted, on 1 October 2008, by [regulation 4](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563207) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
-- Regulation 6C(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(a): amended, on 1 October 2009, by [regulation 9(1)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271652) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
-- Regulation 6C(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(f): substituted, on 20 November 2008, by [regulation 4](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688280) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/403).
-- Regulation 6C(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 6C(1)(g): substituted, on 20 November 2008, by [regulation 4](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688280) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/403).
-- Regulation 6C(1)(g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 6C: replaced, on 1 October 2020, by [regulation 27](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382963) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -487,7 +490,7 @@ Notwithstanding anything in [regulation 65(8)](../2001/253-fisheries-commercial-
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7A: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 7A: inserted, on 24 October 1996, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 7A: amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
@@ -501,7 +504,7 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7B: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 7B: inserted, on 24 October 1996, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 7B: amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 7B: amended, on 1 October 2001, by [regulation 9](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82127) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
@@ -515,7 +518,7 @@ No commercial fisher shall use any set net within these waters defined by a line
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7C: inserted, on 24 October 1996, by [regulation 4](#DLM107701) of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
+- Regulation 7C: inserted, on 24 October 1996, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 10 (SR 1996/278).
 - Regulation 7C: amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
 - Regulation 7C: amended, on 1 October 2009, by [regulation 11(a)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271654) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 7C: amended, on 1 October 2009, by [regulation 11(b)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271654) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
@@ -525,32 +528,63 @@ No commercial fisher shall use any set net within these waters defined by a line
 
 <a id="DLM107730"></a>
 
-#### 7D Set netting prohibited from Tirua Point to Pariokariwa Point
+#### 7D Set netting prohibited in defined waters
 
-(1) A commercial fisher must not use a set net for fishing in the waters lying within an area bounded by a line that—
+(1) A commercial fisher must not use a set net for fishing within the following waters:
 
-- (a) extends from Tirua Point (at 38°23.222′S and 174°38.048′E), then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.884′S and 174°37.238′E); and
-- (b) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.924′S and 174°37.225′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.271′S and 174°37.020′E); and
-- (c) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.422′S and 174°37.007′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.886′S and 174°35.233′E); and
-- (d) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.982′S and 174°35.214′E), then follows a line along the mean high-water mark to Pariokariwa Point (at 38°53.414′S and 174°30.472′E); and
-- (e) then proceeds generally north-west 7 nautical miles to 38°49.199′S and 174°23.120′E; and
-- (f) then proceeds in a northerly direction along a line 7 nautical miles from the mean high-water mark to a point (at 38°21.703′S and 174°29.349′E); and
-- (g) then proceeds in a straight line along the Central fishery management area boundary in an easterly direction to Tirua Point (at 38°23.222′S and 174°38.048′E).
+**Tirua Point to Waiwhakaiho River**
 
-(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
+- (a) the waters lying within an area bounded by a line that—
+  - (i) extends from Tirua Point (at 38°23.222′S and 174°38.048′E); and
+  - (ii) then follows a line in a generally southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.884′S and 174°37.238′E); and
+  - (iii) then proceeds in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.924′S and 174°37.225′E), then follows a line along the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.271′S and 174°37.020′E); and
+  - (iv) then proceeds in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.422′S and 174°37.007′E), then follows a line along the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.886′S and 174°35.233′E); and
+  - (v) then proceeds in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.982′S and 174°35.214′E), then follows a line along the mean high-water mark to the mouth of the Waiwhakaiho River (at 39°02.242′S and 174°06.258′E); and
+  - (vi) then proceeds generally north-west 12 nautical miles to a point (at 38°51.468′S and 173°58.741′E); and
+  - (vii) then proceeds in a northerly direction along a line 12 nautical miles from the mean high-water mark to a point (at 38°20.619′S and 174°23.144′E); and
+  - (viii) then proceeds in a straight line along the fishery management area 8—Central (Egmont) boundary in an easterly direction to Tirua Point (at 38°23.222′S and 174°38.048′E):
+
+**Waiwhakaiho River to Hawera**
+
+- (b) the waters lying within an area bounded by a line that—
+  - (i) extends from Waiwhakaiho River (at 39°02.242′S and 174°06.258′E); and
+  - (ii) then follows a line in a generally southerly direction by the mean high-water mark to a point south of Hawera (at 39°37.133′S and 174°16.500′E); and
+  - (iii) then proceeds due south 7 nautical miles to a point (at 39°44.144′S and 174°16.500′E); and
+  - (iv) then proceeds in a generally northerly direction along a line 7 nautical miles from the mean high-water mark to a point (at 38°56.084′S and 174°01.961′E); and
+  - (v) then proceeds in a straight line to Waiwhakaiho River (at 39°02.242′S and 174°06.258′E):
+
+**Hawera to Wellington**
+
+- (c) the waters lying within an area bounded by a line that—
+  - (i) extends from a point south of Hawera (at 39°37.133′S and 174°16.500′E); and
+  - (ii) then proceeds in a generally southerly direction along the mean high-water mark to the western bank of the Patea River (at 39°46.330′S and 174°29.319′E); and
+  - (iii) then proceeds in a straight line to the eastern bank of the Patea River (at 39°46.375′S and 174°29.454′E); and
+  - (iv) then proceeds in a generally southerly direction along the mean high-water mark to the western bank of the Waitotara River (at 39°50.943′S and 174°41.006′E); and
+  - (v) then proceeds in a straight line to the eastern bank of the Waitotara River (at 39°51.079′S and 174°41.288′E); and
+  - (vi) then proceeds in a generally southerly direction along the mean high-water mark to the western bank of the Whanganui River at the City Bridge (at 39°56.109′S and 175°03.349′E); and
+  - (vii) then proceeds in a straight line to the eastern bank of the Whanganui River (at 39°56.176′S and 175°03.463′E); and
+  - (viii) then proceeds in a generally southerly direction along the mean high-water mark to the western bank of the Whangaehu River (at 40°02.148′S and 175°05.788′E); and
+  - (ix) then proceeds in a straight line to the eastern bank of the Whangaehu River (at 40°02.433′S and 175°06.237′E); and
+  - (x) then proceeds in a generally southerly direction along the mean high-water mark to the northern bank of the Rangitikei River (at 40°17.258′S and 175°13.441′E); and
+  - (xi) then proceeds in a straight line to the southern bank of the Rangitikei River (at 40°18.031′S and 175°13.692′E); and
+  - (xii) then proceeds in a generally southerly direction along the mean high-water mark to the northern bank of the Manawatu River (at 40°28.000′S and 175°13.419′E); and
+  - (xiii) then proceeds in a straight line to the southern bank of the Manawatu River (at 40°28.708′S and 175°13.230′E); and
+  - (xiv) then proceeds in a generally southerly direction along the mean high-water mark to the northern bank of the Waikawa Stream at the footbridge (at 40°41.238′S and 175°08.873′E); and
+  - (xv) then proceeds in a straight line to the southern bank of the Waikawa Stream (at 40°41.251′S and 175°08.904′E); and
+  - (xvi) then proceeds in a generally southerly direction along the mean high-water mark to the northern bank of the Otaki River (at 40°45.469′S and 175°06.535′E); and
+  - (xvii) then proceeds in a straight line to the southern bank of the Otaki River (at 40°45.670′S and 175°06.518′E); and
+  - (xviii) then proceeds in a generally southerly direction along the mean high-water mark to the northern bank of the Waikanae River at the footbridge (at 40°52.610′S and 175°01.087′E); and
+  - (xix) then proceeds in a straight line to the southern bank of the Waikanae River (at 40°52.641′S and 175°01.085′E); and
+  - (xx) then proceeds in a generally southerly direction along the mean high-water mark, and including all of Porirua Harbour, to Palmer Head (at 41°20.684′S and 174°49.243′E); and
+  - (xxi) then proceeds in a straight line in a south-westerly direction to a point (at 41°24.896′S and 174°46.739′E); and
+  - (xxii) then proceeds in a generally northerly direction along a line 4 nautical miles from the mean high-water mark of the North Island to a point (at 39°41.792′S and 174°16.500′E); and
+  - (xxiii) then proceeds in a straight line due north to a point south of Hawera (at 39°37.133′S and 174°16.500′E).
+
+(2) For the purposes of the areas defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of those areas if they extend seawards or as the outer boundary of those areas if they extend landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7D: substituted, on 1 October 2008, by [regulation 5](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563209) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
-- Regulation 7D(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(d): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(f): substituted, on 20 November 2008, by [regulation 5](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688281) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/403).
-- Regulation 7D(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 7D(1)(g): substituted, on 20 November 2008, by [regulation 5](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688281) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/403).
-- Regulation 7D(1)(g): amended, on 29 January 2020, by regulation 4 of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 7D: replaced, on 1 October 2020, by [regulation 28](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382965) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -860,11 +894,11 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 <details><summary>Amendment history</summary>
 
 - Regulation 14E: inserted, on 1 November 1989, by regulation 4 of the Fisheries (Central Area Commercial Fishing) Regulations 1986, Amendment No 2 (SR 1989/292).
-- Regulation 14E heading: amended, on 1 October 2002, pursuant to [regulation 3](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
-- Regulation 14E(1): amended, on 1 October 2002, by [regulation 3(1)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14E heading: amended, on 1 October 2002, pursuant to [regulation 3](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002 (SR 2002/275).
+- Regulation 14E(1): amended, on 1 October 2002, by [regulation 3(1)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002 (SR 2002/275).
 - Regulation 14E(1): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 14E(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 14E(3): amended, on 1 October 2002, by [regulation 3(2)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14E(3): amended, on 1 October 2002, by [regulation 3(2)](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156352) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002 (SR 2002/275).
 - Regulation 14E(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
@@ -875,7 +909,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 
 <details><summary>Amendment history</summary>
 
-- Regulation 14F: revoked, on 1 October 2002, by [regulation 4](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156353) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 14F: revoked, on 1 October 2002, by [regulation 4](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156353) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002 (SR 2002/275).
 
 </details>
 
@@ -1049,7 +1083,7 @@ No commercial fisher shall take from the waters of quota management area 2 or qu
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 6](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563211) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008 (SR 2008/269).
 - Regulation 16(2): amended, on 1 April 2004, by [regulation 4(2)](../2004/69-fisheries-central-area-commercial-fishing-amendment-regulations-2004.md#DLM250208) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2004 (SR 2004/69).
 - Regulation 16(2): amended, on 2 October 2003, by [regulation 5(2)](../2003/225-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2003.md#DLM208863) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2003 (SR 2003/225).
-- Regulation 16(2): amended, on 1 October 2002, by [regulation 5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/275).
+- Regulation 16(2): amended, on 1 October 2002, by [regulation 5](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156354) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002 (SR 2002/275).
 
 </details>
 
@@ -1213,6 +1247,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 3](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382966)
+
 Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2015](../2015/270-fisheries-central-area-commercial-fishing-amendment-regulations-2015.md#DLM6645906) (LI 2015/270)
@@ -1226,8 +1262,6 @@ Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271640) (SR 2009/241)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2009](../2009/101-fisheries-central-area-commercial-fishing-amendment-regulations-2009.md#DLM1934300) (SR 2009/101)
-
-[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2008](../2008/403-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1688273) (SR 2008/403)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2008](../2008/269-fisheries-central-area-commercial-fishing-amendment-regulations-2008.md#DLM1563200) (SR 2008/269)
 
@@ -1243,7 +1277,7 @@ Fisheries Regulations Revocation Order 2011 (SR 2011/96): [clause 3](../2011/96-
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2003](../2003/23-fisheries-central-area-commercial-fishing-amendment-regulations-2003.md#DLM181898) (SR 2003/23)
 
-[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2002](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156345) (SR 2002/275)
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2002](../2002/275-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2002.md#DLM156345) (SR 2002/275)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82109) (SR 2001/261)
 
