@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 October 2020
 
 **Assent:** 24 December 2002
 
@@ -3169,40 +3169,29 @@ A summary of the information contained in a statement of proposal must—
 
 #### 83B Use of special consultative procedure during outbreak of COVID-19
 
-(1) A local authority that is required, by this Act or any other enactment, to use or adopt the special consultative procedure, may take the modified approach to using the special consultative procedure that is set out in this section.
-
-(2) When making decisions about the timing and manner of consultation steps in the course of using the special consultative procedure, the local authority may rely on 1 or more of the modifications set out in subsection (4).
-
-(3) The local authority may take the modified approach at any relevant point of the special consultative procedure if, and only to the extent that, it is satisfied that to do so is necessary or desirable to support measures taken to contain or mitigate the outbreak of COVID-19 or its effects, including, without limitation, by addressing the impacts and consequences of the outbreak for any aspect of the well-being of the community.
-
-(4) The modifications to the special consultative procedure are as follows:
-
-- (a) the minimum period referred to in [section 83(1)(b)(iii)](#DLM172328) is 7 days:
-- (b) the matters set out in [section 83(1)(d) and (e)](#DLM172328) are highly desirable but not mandatory.
-
 <details><summary>Amendment history</summary>
 
-- Section 83B: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 83B: repealed, on 1 October 2020, by [section 83D](#LMS350228).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350227"></a>
 
 #### 83C Long-term plan commencing on 1 July 2021
 
-[Section 83B](#LMS350209) does not apply to the requirement that a local authority use or adopt the special consultative procedure for the long-term plan that must be adopted under [section 93](#DLM172344) for the period commencing on 1 July 2021.
-
 <details><summary>Amendment history</summary>
 
-- Section 83C: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 83C: repealed, on 1 October 2020, by [section 83D](#LMS350228).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350228"></a>
 
 #### 83D Repeal of sections 83B and 83C and this section
-
-[Sections 83B](#LMS350209) and [83C](#LMS350227) and this section are repealed on 1 October 2020.
 
 2020-10-01
 
@@ -3212,9 +3201,11 @@ Sections 83B, 83C, 83D repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 83D: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 83D: repealed, on 1 October 2020, by section 83D.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172331"></a>
 
@@ -10786,7 +10777,7 @@ The relevant amendments do not apply to a local government reorganisation for wh
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 4: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1AA Part 4: repealed, on 1 October 2020, by [clause 24](#LMS350281).
 
 </details>
 
@@ -10794,39 +10785,29 @@ The relevant amendments do not apply to a local government reorganisation for wh
 
 #### 22 Special consultative procedure commenced before 17 May 2020
 
-(1) Subclause (2) applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority has complied with [section 83(1)(b)(i)](#DLM172328) before 17 May 2020.
-
-(2) [Section 83B](#LMS350209) does not apply and the local authority must continue and conclude the special consultative procedure set out in [section 83](#DLM172328) without modification.
-
-(3) Subclause (4) applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority has not yet complied with [section 83(1)(b)(i)](#DLM172328) before 17 May 2020.
-
-(4) [Section 83B](#LMS350209) applies and the local authority may continue and conclude consultation by using the special consultative procedure as modified by that section.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 22: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1AA clause 22: repealed, on 1 October 2020, by [clause 24](#LMS350281).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350280"></a>
 
 #### 23 Modified special consultative procedure commenced after 17 May but before 1 October 2020
 
-(1) This clause applies if, in meeting a requirement to use or adopt the special consultative procedure, a local authority commences the procedure after 17 May 2020 and complies with [section 83(1)(b)(i)](#DLM172328) before 1 October 2020.
-
-(2) Despite [clause 24](#LMS350281) and [section 83D](#LMS350228), the local authority may continue using the special consultative procedure as modified by [section 83B](#LMS350209) until the procedure is concluded.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 23: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1AA clause 23: repealed, on 1 October 2020, by [clause 24](#LMS350281).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS350281"></a>
 
 #### 24 Repeal of this Part
-
-This Part is repealed on 1 October 2020.
 
 2020-10-01
 
@@ -10836,9 +10817,11 @@ In Schedule 1AA Part 4 repealed
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 24: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 1AA clause 24: repealed, on 1 October 2020, by clause 24.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM174248"></a>
 
@@ -21218,6 +21201,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 93DA(3)](#LMS350249), [94A(5)](#LMS350253)
+Local Government Act 2002 (2002 No 84): [sections 83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253) and Schedule 1AA [clause 24](#LMS350281)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
