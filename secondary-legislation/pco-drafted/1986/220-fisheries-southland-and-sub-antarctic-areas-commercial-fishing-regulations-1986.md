@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2020-01-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 January 2020
+**Version as at:** 1 October 2020
 
 Paul Reeves, Governor-General
 
@@ -197,6 +197,13 @@ and in relation to any permit holder during the period when the permit holder is
 
 **red rock crab** means a crab of the species *Plagusia carpense*
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **rock lobster** means the fish that has the scientific name *Jasus edwardsii* (commonly known as the spiny or red rock lobster)
 
 **rock lobster pot** means any pot, whether baited or not, which is capable of catching or holding rock lobster; and includes any other device capable of catching, holding, or storing rock lobster
@@ -211,7 +218,7 @@ and in relation to any permit holder during the period when the permit holder is
 
 **sea tulip** means the ascidian *Pyura pachydermatina*
 
-**set net** includes a gill net or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
+**set net** includes a gill net, ring net, or any other sort of net which acts by enmeshing, entrapping, or entangling any fish; but does not include a fyke net or a hinaki trap
 
 **Southland and Sub-Antarctic fishery management areas** means the fishery management areas described as fishery management area 5—Southland and fishery management area 6—Sub-Antarctic in [Schedule 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM401190) of the Fisheries Act 1996
 
@@ -317,6 +324,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **rat tail**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **ray's bream**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **ribaldo**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 2(1) **ring net**: inserted, on 1 October 2020, by [regulation 42(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS383003) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2(1) **saury**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **scallop**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **scampi**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -325,6 +333,7 @@ but does not include a Danish seine net
 - Regulation 2(1) **sea horse**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **sea perch**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **set net**: substituted, on 30 November 1995, by regulation 2(1) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 20 (SR 1995/238).
+- Regulation 2(1) **set net**: amended, on 1 October 2020, by [regulation 42(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS383003) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Regulation 2 **shortfinned eel**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **silverside**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 2(1) **skate and ray**: revoked, on 1 October 2001, by [regulation 3(2)](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83282) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
@@ -480,28 +489,19 @@ but does not include a Danish seine net
 - (h) then proceeds in a generally westerly direction along the mean high-water mark to the northern entrance to Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); and
 - (i) then proceeds in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); and
 - (j) then proceeds in a generally westerly direction along the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); and
-- (k) then in a straight line 4 nautical miles south-east from Sand Hill Point (at 46°19.295′S and 167°19.896′E); and
-- (l) then proceeds at a distance of 4 nautical miles from the mean high-water mark to a point (at 46°17.195′S and 167°25.607′E); and
-- (m) then proceeds in a straight line to a point (at 46°20.016′S and 167°35.499′E); and
-- (n) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic fishery management area boundary (at 46°43.917′S and 169°03.195′E); and
-- (o) then proceeds in a straight line to Slope Point (at 46°40.525′S and 169°00.107′E).
+- (k) then proceeds in a straight line 10 nautical miles south-east from Sand Hill Point (at 46°25.237′S and 167°21.125′E); and
+- (l) then proceeds in a generally easterly direction at a distance of 10 nautical miles from the mean high-water mark to a point (at 46°24.061′S and 167°26.923′E); and
+- (m) then proceeds in a straight line to a point (at 46°24.576′S and 167°28.726′E); and
+- (n) then proceeds in a generally easterly direction at a distance of 10 nautical miles from the mean high-water mark to a point (at 46°33.439′S and 167°46.994′E); and
+- (o) then proceeds in a straight line due north to a point (at 46°27.441′S and 167°46.994′E); and
+- (p) then proceeds in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the fishery management area 5—Southland boundary (at 46°43.917′S and 169°03.195′E); and
+- (q) then proceeds in a straight line to Slope Point (at 46°40.525′S and 169°00.107′E).
 
 (2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any harbours and rivers where specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 3AB: inserted, on 1 October 2008, by [regulation 5](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564119) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
-- Regulation 3AB(1)(a): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(b): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(c): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(e): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(f): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(g): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(k): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(l): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(m): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(n): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
-- Regulation 3AB(1)(o): amended, on 29 January 2020, by [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674) of the Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292).
+- Regulation 3AB: replaced, on 1 October 2020, by [regulation 43](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS383005) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -1906,6 +1906,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 7](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS383006)
 
 Fisheries (Co-ordinates) Amendment Regulations 2019 (LI 2019/292): [regulation 4](../2019/292-fisheries-co-ordinates-amendment-regulations-2019.md#LMS276674)
 
