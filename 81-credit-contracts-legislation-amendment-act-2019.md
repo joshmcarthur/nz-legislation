@@ -9,9 +9,9 @@ assent: "2019-12-19"
 
 # Credit Contracts Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2020-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/81-credit-contracts-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/81/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2020
+**Version as at:** 1 October 2020
 
 **Assent:** 19 December 2019
 
@@ -64,6 +64,7 @@ This Act is the Credit Contracts Legislation Amendment Act 2019.
 
 - Section 2(1A): inserted, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(2): replaced, on 30 April 2020, by [section 33(1)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
+- Section 2(3): section 21 brought into force, on 1 October 2020, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382490) of the Credit Contracts Legislation Amendment Act Commencement Order 2020 (LI 2020/204).
 - Section 2(4): amended, on 30 April 2020, by [section 33(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 
 </details>
@@ -2177,5 +2178,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts Legislation Amendment Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/204-credit-contracts-legislation-amendment-act-commencement-order-2020.md#LMS382486) (LI 2020/204)
 
 COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10): [sections 33](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340980), [34](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340982)
