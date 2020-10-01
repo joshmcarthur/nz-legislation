@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 October 2020
 
 Jerry Mateparae, Governor-General
 
@@ -470,11 +470,10 @@ In these regulations, unless the context otherwise requires,—
 **drift net** means a net that—
 
 - (a) acts by enmeshing, entrapping, or entangling any fish or aquatic life; and
-- (b) acts by drifting in the water or on the surface of the water; and
+- (b) acts by drifting in the water or on the surface of the water in a manner primarily determined by the natural flow of the water or current; and
 - (c) is not attached to—
-  - (i) a vessel; or
-  - (ii) any point of land; or
-  - (iii) the seabed or riverbed
+  - (i) any point of land; or
+  - (ii) the seabed or riverbed
 
 **flatfish set net** means a net that—
 
@@ -516,6 +515,13 @@ In these regulations, unless the context otherwise requires,—
 - (a) means the use of any pot, whether baited or not, that is capable of catching rock lobsters; and
 - (b) includes any other device capable of catching, holding, or storing rock lobsters
 
+**ring net** means a net that—
+
+- (a) is operated from a vessel in the following manner:
+  - (i) a net is laid to surround (whether fully or partially) a school of fish; and
+  - (ii) once the fish are surrounded, a vessel or some other means is used to scare the fish into the net; and
+- (b) has a buoyancy system on the top edge and is weighted on the bottom edge
+
 **ring pot** means a circular frame across which netting is attached
 
 **rock lobster holding pot**—
@@ -528,7 +534,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) means a pot, whether baited or not, that is capable of catching or holding rock lobsters; and
 - (b) includes any other device capable of catching, holding, or storing rock lobsters except a loop, bob, or ring pot
 
-**set net** includes a gill net or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
+**set net** includes a gill net, ring net, or any other sort of net that acts by enmeshing, entrapping, or entangling any fish
 
 **spear**—
 
@@ -544,6 +550,15 @@ In these regulations, unless the context otherwise requires,—
 - (a) means an apparatus capable of being used for providing breathable gases underwater; and
 - (b) includes any part of the apparatus; but
 - (c) does not include a snorkel.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9 **drift net** paragraph (b): replaced, on 1 October 2020, by [regulation 4(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 9 **drift net** paragraph (c): replaced, on 1 October 2020, by [regulation 4(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 9 **ring net**: inserted, on 1 October 2020, by [regulation 4(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Regulation 9 **set net**: amended, on 1 October 2020, by [regulation 4(3)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382900) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 <a id="DLM5789943"></a>
 
@@ -1106,6 +1121,20 @@ SR 1986/221 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 These regulations do not apply to the use by a person of a landing net to secure fish that have been lawfully taken.
 
 SR 1986/221 [r 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/221-fisheries-amateur-fishing-regulations-1986.md)
+
+<a id="LMS416554"></a>
+
+#### 41A Use of drift nets prohibited
+
+(1) A person must not use a drift net for fishing in New Zealand fisheries waters.
+
+(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 41A: inserted, on 1 October 2020, by [regulation 5](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382902) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 ### Lines
 
@@ -1874,7 +1903,7 @@ SR 1986/222 [r 6B(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (1) A person must not use a set net for fishing in the Auckland and Kermadec set net prohibition area.
 
-(2) A person must not use a set net in the Maunganui Bluff–Tirua Point set net prohibition area.
+(2) A person must not use a set net for fishing in the Maunganui Bluff–Tirua Point set net prohibition area.
 
 (3) A person who contravenes—
 
@@ -1886,6 +1915,7 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 76(2): replaced, on 21 February 2014, by [regulation 7](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907214) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 76(2): amended, on 1 October 2020, by [regulation 6](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382903) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -1893,11 +1923,13 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 77 Prohibition on using drift net in Port Waikato
 
-(1) A person must not use a drift net for fishing in Port Waikato.
+<details><summary>Amendment history</summary>
 
-(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+- Regulation 77: revoked, on 1 October 2020, by [regulation 7](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382904) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
-SR 1986/222 [r 6CA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/222-fisheries-auckland-and-kermadec-areas-amateur-fishing-regulations-1986.md)
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM5789995"></a>
 
@@ -2123,13 +2155,21 @@ SR 1986/223 [r 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM3630289"></a>
 
-#### 90 Prohibition on using set net from Tirua Point to Pariokariwa Point
+#### 90 Prohibition on using set net in certain areas
 
-(1) A person must not use a set net for fishing from Tirua Point to Pariokariwa Point.
+(1) A person must not use a set net for fishing from Tirua Point to Waiwhakaiho River.
 
-(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(2) A person must not use a set net for fishing from Waiwhakaiho River to Hawera.
 
-SR 1986/223 [r 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/223-fisheries-central-area-amateur-fishing-regulations-1986.md)
+(3) A person must not use a set net for fishing from Hawera to Wellington.
+
+(4) A person who contravenes subclause (1), (2), or (3) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 90: replaced, on 1 October 2020, by [regulation 8](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382906) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 <a id="DLM3630292"></a>
 
@@ -2542,6 +2582,20 @@ SR 1986/224 [r 4AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 (2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 SR 1986/224 [r 4AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<a id="LMS416559"></a>
+
+#### 114A Restriction on using set net in waters from Farewell Spit to Cape Soucis
+
+(1) A person must not use a set net for fishing in the waters from Farewell Spit to Cape Soucis.
+
+(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 114A: inserted, on 1 October 2020, by [regulation 9](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382908) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 <a id="DLM5790049"></a>
 
@@ -3970,6 +4024,48 @@ In this Part, **blue cod management area** means one of the following areas as d
 
 </details>
 
+<a id="LMS416567"></a>
+
+## Part 7C Fishing-related mortality limit of Hector’s or Māui Dolphin in defined area
+
+<details><summary>Amendment history</summary>
+
+- Part 7C: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
+<a id="LMS416564"></a>
+
+#### 155O Māui Dolphin habitat zone
+
+In these regulations, the **Māui Dolphin habitat zone** means the waters within the area bounded by a line—
+
+- (a) commencing at the Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E); then
+- (b) proceeding due west to the outer limit of the Territorial Sea (at 39°16.575′S and 173°29.583′E); then
+- (c) proceeding in a generally northerly direction along the outer limit of the Territorial Sea to a point (at 34°13.193′S and 172°40.780′E); then
+- (d) proceeding due south to Cape Reinga (at 34°25.210′S and 172°40.780′E); then
+- (e) proceeding in a generally southerly direction along the mean high-water mark of the west coast of the North Island to the starting point at Cape Egmont lighthouse (at 39°16.575′S and 173°45.300′E).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155O: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
+<a id="LMS416566"></a>
+
+#### 155P Fishing-related mortality limit for Hector’s or Māui Dolphin within Māui Dolphin habitat zone
+
+(1) The fishing-related mortality limit for a Hector’s or Māui Dolphin within the Māui Dolphin habitat zone is 1.
+
+(2) In this regulation, a **Hector’s or Māui Dolphin** means a dolphin of the subspecies *Cephalorhynchus hectori hectori* or *Cephalorhynchus hectori maui*.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 155P: inserted, on 1 October 2020, by [regulation 10](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382914) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
 <a id="DLM5790104"></a>
 
 ## Part 8 Enforcement and other matters
@@ -4098,7 +4194,7 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
   - (ii) the date on which that fisher took the rock lobsters; and
   - (iii) the number of rock lobsters held in each rock lobster holding pot, including the number of rock lobsters taken from within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)); and
   - (iv) the Global Positioning System (GPS) co-ordinates or physical location of each rock lobster holding pot; and
-  - (v) the date on which the fisher removed the rock lobsters form each rock lobster holding pot; and
+  - (v) the date on which the fisher removed the rock lobsters from each rock lobster holding pot; and
   - (vi) the number of rock lobsters removed from each rock lobster holding pot.
 
 (3) For the purposes of subclause (2)(d), the containers or bags must—
@@ -4995,9 +5091,8 @@ SR 1986/222 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (vi) Red Mercury (Whakau) Island:
 - (k) Tamaki River and Panmure Basin:
 - (l) Northwest coast, comprising—
-  - (i) Cape Reinga–Scott Point; and
-  - (ii) Tauroa (Reef) Point–Whangape Harbour:
-  - (iii) *\[Revoked\]*
+  - (i) Cape Reinga; and
+  - (ii) Cape Reinga–Maunganui Bluff:
 - (m) Tairua/Pauanui:
 - (n) Cape Runaway.
 
@@ -5019,6 +5114,22 @@ SR 1986/222 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (e) proceeding in a straight line in a south-easterly direction to the mean high-water mark to the south-west of, and immediately adjacent to, the Sugar Loaf Rocks (at 36°28.36′S and 175°24.69′E); then
 - (f) proceeding in a north-westerly direction by the mean high-water mark to a point to the south of Cape Colville, representing the eastern end of Port Jackson Bay (at 36°28.40′S and 175°20.45′E); then
 - (g) proceeding in a straight line across the bay in a south-westerly direction to the point of commencement
+
+**Cape Reinga** means the waters lying within 1 nautical mile from the northernmost extremity of Cape Reinga (at 34°25.210′S and 172°40.780′E)
+
+**Cape Reinga–Maunganui Bluff** means all those waters lying within an area bounded by a line—
+
+- (a) commencing at the northernmost extremity of Cape Reinga (at 34°25.210′S and 172°40.780′E); then
+- (b) proceeding in a generally southerly direction by the mean high-water mark to the north head of Herekino Harbour (at 35°17.524′S and 173°09.685′E); then
+- (c) proceeding in a straight line to the south head of Herekino Harbour (at 35°17.680′S and 173°09.518′E); then
+- (d) proceeding by the mean high-water mark to the north head of Whangape Harbour (at 35°22.706′S and 173°12.899′E); then
+- (e) proceeding in a straight line to the south head of Whangape Harbour (at 35°22.917′S and 173°13.131′E); then
+- (f) proceeding by the mean high-water mark to the north head of Hokianga Harbour (at 35°31.392′S and 173°21.395′E); then
+- (g) proceeding in a straight line to the south head of Hokianga Harbour (at 35°32.008′S and 173°22.045′E); then
+- (h) proceeding in a southerly direction along the mean high-water mark to Maunganui Bluff (at 35°45.540′S and 173°33.304′E); then
+- (i) proceeding due west to a point offshore (at 35°45.540′S and 173°27.572′E); then
+- (j) proceeding in a generally northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 34°21.200′S and 172°40.780′E); then
+- (k) proceeding due south to the starting point at Cape Reinga (at 34°25.210′S and 172°40.780′E)
 
 **Cape Reinga–Scott Point** means all those waters lying in 1 nautical mile from the mean high-water mark of the shore that extends from the northernmost point of Cape Reinga (at 34°25.40′S and 172°40.70′E) to the southernmost point of Scott Point (at 34°31.90′S and 172°43.20′E)
 
@@ -5133,12 +5244,6 @@ SR 1986/222 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) proceeding in an easterly direction by a line each point of which is 0.5 nautical miles from the mean high-water mark to the point at 35°57.68′S and 174°44.75′E; then
 - (d) proceeding due south to the easternmost point of Taranga (Hen) Island (at 35°58.18′S and 174°44.75′E)
 
-**Tauroa (Reef) Point–Whangape Harbour** means all those waters lying in 0.5 nautical miles from the mean high-water mark of the shore—
-
-- (a) extending from the easternmost point of Tauroa (Reef) Point (at 35°10.15′S and 173°05.20′E) to the north head of Herekino Harbour (at 35°17.70′S and 173°09.90′E); then
-- (b) proceeding by a straight line in a southerly direction to the south head of Herekino Harbour (at 35°17.95′S and 173°09.80′E); then
-- (c) proceeding by the mean high-water mark to the north head of Whangape Harbour (at 35°22.70′S and 173°13.10′E)
-
 **Three Kings Islands** means all those waters enclosed by a line each point of which is 1 nautical mile from the mean high-water mark on all the islands, islets, and rocks of the Three Kings Islands group
 
 **Twins Rock** means all those waters enclosed by a line each point of which is 1 nautical mile from the mean high-water mark on Twins Rock
@@ -5151,9 +5256,11 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 2(1)(l)(ii): replaced, on 21 February 2014, by [regulation 12(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907220) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
-- Schedule 14 clause 2(1)(l)(iii): revoked, on 21 February 2014, by [regulation 12(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907220) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 14 clause 2(1)(l): replaced, on 1 October 2020, by [regulation 11(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382922) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 14 clause 2(2) **Cape Reinga**: inserted, on 1 October 2020, by [regulation 11(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382922) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 14 clause 2(2) **Cape Reinga–Maunganui Bluff**: inserted, on 1 October 2020, by [regulation 11(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382922) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 14 clause 2(2) **Maunganui Bluff–Tirua Point**: revoked, on 21 February 2014, by [regulation 12(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907220) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 14 clause 2(2) **Tauroa (Reef) Point–Whangape Harbour**: revoked, on 1 October 2020, by [regulation 11(3)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382922) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 14 clause 2(3): revoked, on 21 February 2014, by [regulation 12(3)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907220) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 
 </details>
@@ -5164,33 +5271,33 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) In these regulations, unless the context otherwise requires, **Maunganui Bluff–Tirua Point set net prohibition area** means all those waters enclosed by a line—
 
-- (a) commencing at Maunganui Bluff (at 35°45.54′S and 173°33.30′E); then
-- (b) proceeding in a southerly direction by the mean high-water mark to Kaipara Harbour–Pouto Point light (at 36°21.76′S and 174°10.87′E); then
-- (c) proceeding by a straight line to Kaipara Harbour–South Head light (at 36°25.80′S and 174°14.20′E); then
-- (d) proceeding by the mean high-water mark to the north-westernmost point of the south head of Kaipara Harbour (at 36°25.67′S and 174°13.94′E); then
-- (e) proceeding by a straight line to Papakanui Spit east (at 36°25.71′S and 174°13.21′E); then
-- (f) proceeding by a straight line to Papakanui Spit west (at 36°25.75′S and 174°12.70′E); then
-- (g) proceeding by the mean high-water mark to Lawry Point (at 36°59.31′S and 174°37.05′E) on the northern side of Manukau Harbour; then
-- (h) proceeding by a straight line to Channel Marker No 4 in Manukau Harbour (at 37°02.00′S and 174°42.10′E); then
-- (i) proceeding by a straight line to a point at 37°04.04′S and 174°39.92′E; then
-- (j) proceeding by the mean high-water mark to a point on the northern side of the Waikato River (at 37°22.59′S and 174°43.94′E); then
-- (k) proceeding by a straight line to the jetty on the south head of the Waikato River (at 37°23.16′S and 174°43.94′E); then
-- (l) proceeding by the mean high-water mark to a point on the northern side of Raglan Harbour (at 37°47.74′S and 174°51.54′E); then
-- (m) proceeding by a straight line to Putoetoe Point (at 37°48.01′S and 174°51.87′E); then
-- (n) proceeding by the mean high-water mark to Potahi Point at Aotea Harbour (at 38°00.56′S and 174°47.97′E); then
-- (o) proceeding in a straight line to Kahua Point at Aotea Harbour (at 38°02.19′S and 174°47.09′E); then
-- (p) proceeding by the mean high-water mark to Tauratahi Point at Kawhia Harbour (at 38°05.05′S and 174°46.86′E); then
-- (q) proceeding by a straight line to Urawhitiki Point (at 38°05.26′S and 174°46.25′E); then
-- (r) proceeding by the mean high-water mark to Tirua Point (at 38°23.22′S and 174°38.04′E); then
-- (s) extending seaward in a westerly direction 7 nautical miles along the Auckland and Kermadec FMA boundary to a point at 38°21.80′S and 174°29.43′E; then
-- (t) proceeding in a northerly direction at a distance of 7 nautical miles from the mean high-water mark to a point 7 nautical miles due west from Maunganui Bluff (at 35°45.54′S and 173°22.78′E); then
-- (u) proceeding due east to Maunganui Bluff (at 35°45.54′S and 173°33.30′E).
+- (a) commencing at Maunganui Bluff (at 35°45.540′S and 173°33.304′E); then
+- (b) proceeding in a generally southerly direction by the mean high-water mark to Kaipara Harbour–Pouto Point light (at 36°21.760′S and 174°10.870′E); then
+- (c) proceeding in a straight line to Kaipara Harbour–South Head light (at 36°25.675′S and 174°14.116′E); then
+- (d) proceeding in a westerly direction by the mean high-water mark to the north-westernmost point of the south head of Kaipara Harbour (at 36°25.670′S and 174°13.940′E); then
+- (e) proceeding in a straight line to Papakanui Spit east (at 36°25.710′S and 174°13.210′E); then
+- (f) proceeding in a straight line to Papakanui Spit west (at 36°25.997′S and 174°12.442′E); then
+- (g) proceeding in a southerly direction by the mean high-water mark to Taumatarea Point (at 36°58.758′S and 174°37.954′E) on the northern side of Manukau Harbour; then
+- (h) proceeding in a straight line to Channel Marker No 4 in Manukau Harbour (at 37°02.000′S and 174°42.100′E); then
+- (i) proceeding in a straight line to Matakawau Point (at 37°06.360′S and 174°40.136′E); then
+- (j) proceeding in a southerly direction by the mean high-water mark to a point on the northern side of the Waikato River (at 37°22.590′S and 174°43.940′E); then
+- (k) proceeding in a straight line to the jetty on the south of the Waikato River (at 37°23.160′S and 174°43.940′E); then
+- (l) proceeding in a southerly direction by the mean high-water mark to a point on the northern side of Raglan Harbour (at 37°47.740′S and 174°51.540′E); then
+- (m) proceeding in a straight line to Putoetoe Point (at 37°48.010′S and 174°51.870′E); then
+- (n) proceeding in a southerly direction by the mean high-water mark to Potahi Point at Aotea Harbour (at 38°00.431′S and 174°47.762′E); then
+- (o) proceeding in a straight line to Kahua Point at Aotea Harbour (at 38°02.229′S and 174°47.070′E); then
+- (p) proceeding in a southerly direction by the mean high-water mark to Kawhia Harbour at Tauratahi Point (at 38°04.985′S and 174°47.043′E); then
+- (q) proceeding by a straight line to Urawitiki Point (at 38°05.370′S and 174°46.220′E); then
+- (r) proceeding in a southerly direction by the mean high-water mark to Tirua Point (at 38°23.222′S and 174°38.048′E); then
+- (s) proceeding in a north-westerly direction along the Auckland (West) FMA boundary to a point (at 38°20.619′S and 174°23.144′E); then
+- (t) proceeding in a generally northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 35°45.540′S and 173°14.610′E); then
+- (u) proceeding due east to the starting point at Maunganui Bluff (at 35°45.540′S and 173°33.304′E).
 
 (2) For the purposes of the definition of Maunganui Bluff–Tirua Point set net prohibition area, a straight line joining the mean high-water mark at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seaward or as the outer boundary of that area if it extends landward, except in the case of any harbours or rivers for which specific co-ordinates are provided.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 14 clause 3: inserted, on 21 February 2014, by [regulation 12(4)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907220) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 14 clause 3: replaced, on 1 October 2020, by [regulation 11(4)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382922) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -5228,6 +5335,32 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **fishery management area 8—Central (Egmont)** has the same meaning as in [Part 1](../../../act/public/1996/88-fisheries-act-1996.md#DLM3209636) of Schedule 1 of the Act
 
+**Hawera to Wellington** means all those waters enclosed by a line—
+
+- (a) commencing from a point south of Hawera (at 39°37.133′S and 174°16.500′E); then
+- (b) proceeding in a generally southerly direction along the mean high-water mark to the western bank of the Patea River (at 39°46.330′S and 174°29.319′E); then
+- (c) proceeding in a straight line to the eastern bank of the Patea River (at 39°46.375′S and 174°29.454′E); then
+- (d) proceeding in a generally southerly direction along the mean high-water mark to the western bank of the Waitotara River (at 39°50.943′S and 174°41.006′E); then
+- (e) proceeding in a straight line to the eastern bank of the Waitotara River (at 39°51.079′S and 174°41.288′E); then
+- (f) proceeding in a generally southerly direction along the mean high-water mark to the western bank of the Whanganui River at the City Bridge (at 39°56.109′S and 175°03.349′E); then
+- (g) proceeding in a straight line to the eastern bank of the Whanganui River (at 39°56.176′S and 175°03.463′E); then
+- (h) proceeding in a generally southerly direction along the mean high-water mark to the western bank of the Whangaehu River (at 40°02.148′S and 175°05.788′E); then
+- (i) proceeding in a straight line to the eastern bank of the Whangaehu River (at 40°02.433′S and 175°06.237′E); then
+- (j) proceeding in a generally southerly direction along the mean high-water mark to the northern bank of the Rangitikei River (at 40°17.258′S and 175°13.441′E); then
+- (k) proceeding in a straight line to the southern bank of the Rangitikei River (at 40°18.031′S and 175°13.692′E); then
+- (l) proceeding in a generally southerly direction along the mean high-water mark to the northern bank of the Manawatu River (at 40°28.000′S and 175°13.419′E); then
+- (m) proceeding in a straight line to the southern bank of the Manawatu River (at 40°28.708′S and 175°13.230′E); then
+- (n) proceeding in a generally southerly direction along the mean high-water mark to the northern bank of the Waikawa Stream at the footbridge (at 40°41.238′S and 175°08.873′E); then
+- (o) proceeding in a straight line to the southern bank of the Waikawa Stream (at 40°41.251′S and 175°08.904′E); then
+- (p) proceeding in a generally southerly direction along the mean high-water mark to the northern bank of the Otaki River (at 40°45.469′S and 175°06.535′E); then
+- (q) proceeding in a straight line to the southern bank of the Otaki River (at 40°45.670′S and 175°06.518′E); then
+- (r) proceeding in a generally southerly direction along the mean high-water mark to the northern bank of the Waikanae River at the footbridge (at 40°52.610′S and 175°01.087′E); then
+- (s) proceeding in a straight line to the southern bank of the Waikanae River (at 40°52.641′S and 175°01.085′E); then
+- (t) proceeding in a generally southerly direction along the mean high-water mark, and including all of Porirua Harbour, to Palmer Head (at 41°20.684′S and 174°49.243′E); then
+- (u) proceeding in a straight line in a south-westerly direction to a point (at 41°24.896′S and 174°46.739′E); then
+- (v) proceeding in a generally northerly direction along a line 4 nautical miles from the mean high-water mark of the North Island to a point (at 39°41.792′S and 174°16.500′E); then
+- (w) proceeding in a straight line in due north to the starting point south of Hawera (at 39°37.133′S and 174°16.500′E)
+
 **Hokio Stream** has the same meaning as in [section 18(1)](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304382) of the Reserves and Other Lands Disposal Act 1956
 
 **Lake Horowhenua** has the same meaning as **Lake** in [section 18(1)](../../../act/public/1956/53-reserves-and-other-lands-disposal-act-1956.md#DLM304382) of the Reserves and Other Lands Disposal Act 1956
@@ -5255,19 +5388,19 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (f) proceeding to the point on the mean high-water mark where the north-western boundary of the New Plymouth Roadstead crosses the mean high-water mark in the vicinity of Paritutu; then
 - (g) proceeding in a generally south-westerly direction along the mean high-water mark to the point of commencement
 
-**Tirua Point to Pariokariwa Point** means all those waters enclosed by a line—
+**Tirua Point to Waiwhakaiho River** means all those waters enclosed by a line—
 
-- (a) commencing at Tirua Point (at 38°23.22′S and 174°38.04′E); then
-- (b) proceeding in a southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.88′S and 174°37.24′E); then
-- (c) proceeding in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.92′S and 174°37.22′E); then
-- (d) proceeding by the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.36′S and 174°37.03′E); then
-- (e) proceeding in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.40′S and 174°37.01′E); then
-- (f) proceeding by the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.88′S and 174°35.23′E); then
-- (g) proceeding in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.98′S and 174°35.23′E); then
-- (h) proceeding by the mean high-water mark to Pariokariwa Point (at 38°53.49′S and 174°30.35′E); then
-- (i) proceeding in a north-westerly direction 7 nautical miles to a point offshore at 38°49.23′S and 174°23.23′E; then
-- (j) proceeding in a northerly direction along a line 7 nautical miles from the mean high-water mark to a point offshore (at 38°21.80′S and 174°29.43′E); then
-- (k) proceeding in a straight line along the Central FMA boundary in an easterly direction to Tirua Point (at 38°23.22′S and 174°38.04′E)
+- (a) commencing at Tirua Point (at 38°23.222′S and 174°38.048′E); then
+- (b) proceeding in a southerly direction by the mean high-water mark to the southernmost point of the north bank of the Awakino River (at 38°39.884′S and 174°37.238′E); then
+- (c) proceeding in a straight line across the Awakino River to a point on the south bank of the Awakino River (at 38°39.924′S and 174°37.225′E); then
+- (d) proceeding by the mean high-water mark to the southernmost point on the north bank of the Mokau River (at 38°42.271′S and 174°37.020′E); then
+- (e) proceeding in a straight line across the Mokau River to a point on the south bank of the Mokau River (at 38°42.422′S and 174°37.007′E); then
+- (f) proceeding by the mean high-water mark to the north bank of the Tongaporutu River (at 38°48.886′S and 174°35.233′E); then
+- (g) proceeding in a straight line across the Tongaporutu River to a point on the south bank of the Tongaporutu River (at 38°48.982′S and 174°35.214′E); then
+- (h) proceeding by the mean high-water mark to the Waiwhakaiho River (at 39°02.242′S and 174°06.258′E); then
+- (i) proceeding in a north-westerly direction 12 nautical miles to a point offshore (at 38°51.468′S and 173°58.741′E); then
+- (j) proceeding in a northerly direction along a line 12 nautical miles from the mean high-water mark to a point offshore (at 38°20.619′S and 174°23.144′E); then
+- (k) proceeding in a straight line along the Central FMA boundary in an easterly direction to Tirua Point (at 38°23.222′S and 174°38.048′E)
 
 **Wairoa Hard** means all those waters enclosed by a line—
 
@@ -5276,7 +5409,15 @@ SR 1986/222 [r 6C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (c) proceeding in a north-easterly direction to a point (at 39°11.30′S and 177°21.20′E); then
 - (d) proceeding in a north-westerly direction to the Waihua River mouth (at 39°05.51′S and 177°17.60′E); then
 - (e) proceeding by the mean high-water mark to the northern bank of the mouth of the Mohaka River; then
-- (f) proceeding by the mean high-water mark to the point of commencement.
+- (f) proceeding by the mean high-water mark to the point of commencement
+
+**Waiwhakaiho River to Hawera** means all those waters enclosed by a line—
+
+- (a) commencing at the Waiwhakaiho River (at 39°02.242′S and 174°06.258′E); then
+- (b) proceeding in a generally southerly direction by the mean high-water mark to a point due south of Hawera (at 39°37.133′S and 174°16.500′E); then
+- (c) proceeding in a due south direction 7 nautical miles to a point offshore (at 39°44.144′S and 174°16.500′E); then
+- (d) proceeding in a generally northerly direction along a line 7 nautical miles from the mean high-water mark to a point offshore (at 38°56.084′S and 174°01.961′E); then
+- (e) proceeding in a straight line in a south-easterly direction to the starting point at the Waiwhakaiho River (at 39°02.242′S and 174°06.258′E).
 
 (2) For the purposes of the definition of **Tirua Point to Pariokariwa Point** in subclause (1), a straight line joining the mean high-water mark at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seaward or as the outer boundary of that area if it extends landward, except in the case of any harbours or rivers for which specific co-ordinates are provided.
 
@@ -5284,8 +5425,12 @@ SR 1986/223 [rr 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 <details><summary>Amendment history</summary>
 
+- Schedule 15 clause 1(1) **Hawera to Wellington**: inserted, on 1 October 2020, by [regulation 12(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382930) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 15 clause 1(1) **Sugar Loaf Islands conservation area**: revoked, on 21 February 2014, by [regulation 13(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907224) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Schedule 15 clause 1(1) **Sugar Loaf Islands prescribed area**: replaced, on 21 February 2014, by [regulation 13(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907224) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 15 clause 1(1) **Tirua Point to Pariokariwa Point**: revoked, on 1 October 2020, by [regulation 12(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382930) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 15 clause 1(1) **Tirua Point to Waiwhakaiho River**: inserted, on 1 October 2020, by [regulation 12(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382930) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 15 clause 1(1) **Waiwhakaiho River to Hawera**: inserted, on 1 October 2020, by [regulation 12(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382930) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -5466,6 +5611,46 @@ SR 1986/224 [rr 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 SR 1986/224 [r 4AD](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
+<a id="LMS416613"></a>
+
+#### 3 Definition of Farewell Spit to Cape Soucis
+
+(1) In [Part 5](#DLM5790015), **Farewell Spit to Cape Soucis** means all those waters and estuaries enclosed by a line—
+
+- (a) commencing at the eastern end of Farewell Spit (at 40°32.765′S and 173°01.056′E); then
+- (b) proceeding in a south-easterly direction to a point (at 40°36.735′S and 173°05.551′E); then
+- (c) proceeding in a generally westerly then south-easterly direction at a distance of 4 nautical miles from the mean high-water mark, including the mean high-water mark of Rabbit Island, to a point (at 41°00.074′S and 173°32.186′E); then
+- (d) proceeding in a south-easterly direction to a point at Cape Soucis (at 41°03.104′S and 173°35.670′E); then
+- (e) proceeding in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Maitai River (at 41°15.942′S and 173°16.877′E); then
+- (f) proceeding in a straight line to the western bank of the Maitai River (at 41°15.960′S and 173°16.810′E); then
+- (g) proceeding in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Waimea River (at 41°18.655′S and 173°07.775′E); then
+- (h) proceeding in a straight line to the western bank of the Waimea River (at 41°18.570′S and 173°07.676′E); then
+- (i) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the southern bank of the Moutere River (at 41°08.800′S and 173°00.070′E); then
+- (j) proceeding in a straight line to the northern bank of the Moutere River (at 41°08.754′S and 173°00.033′E); then
+- (k) proceeding in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Motueka River (at 41°05.111′S and 173°01.028′E); then
+- (l) proceeding in a straight line to the northern bank of the Motueka River (at 41°05.066′S and 173°00.903′E); then
+- (m) proceeding in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Riuwaka River (at 41°03.976′S and 172°59.881′E); then
+- (n) proceeding in a straight line to the northern bank of the Riuwaka River (at 41°03.944′S and 172°59.884′E); then
+- (o) proceeding in a generally northerly direction along the mean high-water mark to a point on the southern bank of the Awaroa River (at 40°52.405′S and 172°59.634′E); then
+- (p) proceeding in a straight line to the northern bank of the Awaroa River (at 40°52.367′S and 172°59.603′E); then
+- (q) proceeding in a generally northerly then westerly direction along the mean high-water mark to a point on the eastern bank of the Wainui Inlet (at 40°49.585′S and 172°56.781′E); then
+- (r) proceeding in a straight line to the western bank of the Wainui Inlet (at 40°49.465′S and 172°56.232′E); then
+- (s) proceeding in a generally westerly direction along the mean high-water mark to a point on the eastern bank of the Motupipi River (at 40°50.962′S and 172°50.434′E); then
+- (t) proceeding in a straight line to the western bank of the Motupipi River (at 40°50.940′S and 172°50.409′E); then
+- (u) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the eastern bank of the Takaka River (at 40°49.813′S and 172°47.566′E); then
+- (v) proceeding in a straight line to the western bank of the Takaka River (at 40°49.737′S and 172°47.530′E); then
+- (w) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the eastern bank of the Aorere River (at 40°40.556′S and 172°39.675′E); then
+- (x) proceeding in a straight line to the western bank of the Aorere River (at 40°40.445′S and 172°39.673′E); then
+- (y) proceeding in a generally north-easterly direction along the mean high-water mark to the starting point at the eastern end of Farewell Spit (at 40°32.765′S and 173°01.056′E).
+
+(2) For the purposes of the area defined in subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth or where a river first enters an estuarine environment must be treated as the inner boundary of that area if it extends seawards or as the outer boundary of that area if it extends landwards, except in the case of any rivers where specific co-ordinates are provided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16 clause 3: inserted, on 1 October 2020, by [regulation 13](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382933) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
+
 <a id="DLM5790236"></a>
 
 ## Schedule 17 Defined areas: South-East FMA
@@ -5600,25 +5785,25 @@ SR 1986/225 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (4) proceeding in a southerly direction by the mean high-water mark to the north bank of the Hurunui River mouth (at 42°54.07′S and 173°17.67′E); then
 - (5) proceeding in a straight line to the south bank of the Hurunui River mouth (at 42°54.75′S and 173°16.82′E); then
 - (6) proceeding in a southerly direction by the mean high-water mark to the north bank of the Ashley River (Rakahui) (at 43°14.68′S and 172°44.10′E); then
-- (7) proceeding in a straight line to the south bank of the Ashley River (Rakahui) (at 43°16.65′S and 172°43.41′E); then
+- (7) proceeding in a straight line to the south bank of the Ashley River (Rakahui) (at 43°17.000′S and 172°43.327′E); then
 - (8) proceeding in a southerly direction by the mean high-water mark to the north bank of the Waimakariri River mouth (at 43°23.29′S and 172°42.54′E); then
 - (9) proceeding in a straight line to the south bank of the Waimakariri River mouth (at 43°23.50′S and 172°42.54′E); then
 - (10) proceeding in a southerly direction by the mean high-water mark to the northern side of the estuary of the Heathcote and Avon (Ōtākaro) Rivers Ihutai (at 43°33.69′S and 172°44.97′E); then
 - (11) proceeding in a straight line to the southern side of the estuary of the Heathcote and Avon (Ōtākaro) Rivers Ihutai (at 43°33.84′S and 172°44.97′E); then
 - (12) proceeding in a southerly direction by the mean high-water mark to the north bank of the Waitaki River mouth (at 44°55.50′S and 171°09.00′E); then
 - (13) proceeding in a straight line to the south bank of the Waitaki River mouth (at 44°57.60′S and 171°07.70′E); then
-- (14) proceeding in a southerly direction by the mean high-water mark to the north head of Shag River (Waihemo) (at 45°28.72′S and 170°49.01′E); then
+- (14) proceeding in a southerly direction by the mean high-water mark to the north head of Shag River (Waihemo) (at 45°28.677′S and 170°49.102′E); then
 - (15) proceeding in a straight line to the south head of the Shag River (Waihemo) (at 45°28.83′S and 170°49.03′E); then
 - (16) proceeding in a southerly direction by the mean high-water mark to the north head of Pleasant River (at 45°34.00′S and 170°43.67′E); then
 - (17) proceeding in a straight line to the south head of Pleasant River (at 45°34.20′S and 170°43.67′E); then
-- (18) proceeding in a southerly direction by the mean high-water mark to the north head of Waikouaiti River (at 45°38.39′S and 170°39.71′E); then
-- (19) proceeding in a straight line to the south head of Waikouaiti River (at 45°38.48′S and 170°39.71′E); then
+- (18) proceeding in a southerly direction by the mean high-water mark to the north head of Waikouaiti River (at 45°38.362′S and 170°39.694′E); then
+- (19) proceeding in a straight line to the south head of Waikouaiti River (at 45°38.474′S and 170°39.718′E); then
 - (20) proceeding in a southerly direction by the mean high-water mark to Warrington Spit, Blueskin Bay (at 45°43.73′S and 170°36.00′E); then
 - (21) proceeding in a straight line to the south head of Blueskin Bay (at 45°44.00′S and 170°36.00′E); then
-- (22) proceeding in a southerly direction by the mean high-water mark to the west head of Purakaunui Inlet (at 45°44.06′S and 170°37.05′E); then
-- (23) proceeding in a straight line to the east head of Purakaunui Inlet (at 45°44.06′S and 170°37.72′E); then
-- (24) proceeding in a southerly direction by the mean high-water mark to the north-eastern end of the mole at Otago Harbour (at 45°46.24′S and 170°43.20′E); then
-- (25) proceeding in a straight line in a south-easterly direction to the point at 45°46.32′S and 170°43.54′E; then
+- (22) proceeding in a southerly direction by the mean high-water mark to the west head of Purakaunui Inlet (at 45°44.642′S and 170°37.479′E); then
+- (23) proceeding in a straight line to the east head of Purakaunui Inlet (at 45°44.600′S and 170°37.663′E); then
+- (24) proceeding in a southerly direction by the mean high-water mark to the north-eastern end of the mole at Otago Harbour (at 45°46.239′S and 170°43.192′E); then
+- (25) proceeding in a straight line in a south-easterly direction to the point at 45°46.239′S and 170°43.192′E; then
 - (26) proceeding in a south-westerly direction to the point at 45°46.43′S and 170°43.21′E; then
 - (27) proceeding due south to the point at 45°47.10′S and 170°43.21′E; then
 - (28) proceeding due east to Harrington Point (at 45°47.10′S and 170°43.51′E); then
@@ -5638,14 +5823,47 @@ SR 1986/225 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (42) proceeding in a straight line to the west head of Waikawa Harbour (at 46°38.41′S and 169°08.31′E); then
 - (43) proceeding in a line in a southerly direction by the mean high-water mark to the eastern side of Haldane Estuary (at 46°39.52′S and 169°02.37′E); then
 - (44) proceeding in a straight line to the western side of Haldane Estuary (at 46°39.78′S and 169°01.43′E); then
-- (45) proceeding in a southerly direction by the mean high-water mark to Slope Point (at 46°40.50′S and 169°00.00′E); then
-- (46) proceeding 4 nautical miles in a south-easterly direction along the South-East FMA boundary from Slope Point to the point at 46°44.36′S and 169°03.57′E; then
-- (47) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.74′E); then
-- (48) proceeding due west to the point of commencement.
+- (45) proceeding in a southerly direction by the mean high-water mark to Slope Point (at 46°40.525′S and 169°00.107′E); then
+- (46) proceeding 4 nautical miles in a south-easterly direction along the South-East FMA boundary from Slope Point to a point (at 46°44.369′S and 169°03.604′E); then
+- (47) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point east of the Waitaki River (at 44°56.300′S and 171°14.720′E); then
+- (48) proceeding in a north-easterly direction to a point (at 44°25.560′S and 171°32.670′E); then
+- (49) proceeding in a northerly direction at a distance of 12 nautical miles from the mean high-water mark to a point (at 44°01.929′S and 172°37.374′E); then
+- (50) proceeding in a north-easterly direction to a point (at 43°56.275′S and 172°45.382′E); then
+- (51) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point (at 43°49.986′S and 173°11.770′E); then
+- (52) proceeding in a easterly direction to a point (at 43°49.986′S and 173°16.201′E); then
+- (53) proceeding in a northerly direction to a point (at 43°18.000′S and 173°20.000′E); then
+- (54) proceeding in a north-westerly direction to a point (at 43°06.580′S and 173°08.680′E); then
+- (55) proceeding in a northerly direction at a distance of 4 nautical miles from the mean high-water mark to a point 4 nautical miles east of Clarence Point (at 42°10.00′S and 174°01.775′E); then
+- (56) proceeding due west to the point of commencement at Clarence Point (at 42°10.00′S and 174°56.00′E).
 
 (2) For the purposes of subclause (1), a straight line joining the mean high-water marks at each side of the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seaward or as the outer boundary of that area if it extends landward, except in the case of any rivers for which specific co-ordinates are provided.
 
 SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/225-fisheries-south-east-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 17 clause 2(1)(7): amended, on 1 October 2020, by [regulation 14(1)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(14): amended, on 1 October 2020, by [regulation 14(2)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(18): amended, on 1 October 2020, by [regulation 14(3)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(19): amended, on 1 October 2020, by [regulation 14(4)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(22): amended, on 1 October 2020, by [regulation 14(5)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(23): amended, on 1 October 2020, by [regulation 14(6)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(24): amended, on 1 October 2020, by [regulation 14(7)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(25): amended, on 1 October 2020, by [regulation 14(8)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(45): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(46): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(47): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(48): replaced, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(49): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(50): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(51): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(52): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(53): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(54): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(55): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+- Schedule 17 clause 2(1)(56): inserted, on 1 October 2020, by [regulation 14(9)](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382934) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
+
+</details>
 
 <a id="DLM5790250"></a>
 
@@ -5757,21 +5975,23 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 **Slope Point to Sand Hill Point** means all those waters enclosed by a line—
 
-- (a) commencing at Slope Point (at 46°40.50′S and 169°00.00′E); then
-- (b) proceeding in a north-westerly direction by the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.94′S and 168°47.94′E); then
-- (c) proceeding in a straight line to the western entrance of Toetoes Harbour (at 46°34.87′S and 168°47.73′E); then
+- (a) commencing at Slope Point (at 46°40.525′S and 169°00.107′E); then
+- (b) proceeding in a north-westerly direction by the mean high-water mark to the eastern entrance of Toetoes Harbour (at 46°34.954′S and 168°47.871′E); then
+- (c) proceeding in a straight line to the western entrance of Toetoes Harbour (at 46°34.882′S and 168°47.824′E); then
 - (d) proceeding in a westerly direction by the mean high-water mark to Tiwai Point (at 46°36.13′S and 168°22.23′E); then
-- (e) proceeding in a straight line to Stirling Point (at 46°36.73′S and 168°21.56′E); then
+- (e) proceeding in a straight line to Stirling Point (at 46°36.717′S and 168°21.590′E); then
 - (f) proceeding in a north-westerly direction by the mean high-water mark to the southern side of New River Estuary mouth (at 46°31.00′S and 168°16.24′E); then
 - (g) proceeding in a straight line to the northern side of New River Estuary mouth (at 46°29.49′S and 168°16.24′E); then
 - (h) proceeding in a north-westerly direction by the mean high-water mark to the northern side of Jacobs River Estuary (at 46°21.46′S and 168°01.34′E); then
 - (i) proceeding in a straight line to Talls Point (at 46°21.60′S and 168°01.34′E); then
 - (j) proceeding in a westerly direction by the mean high-water mark to Sand Hill Point (at 46°15.20′S and 167°19.05′E); then
-- (k) proceeding in a straight line to a point 4 nautical miles offshore from Sand Hill Point (at 46°19.29′S and 167°19.89′E); then
-- (l) proceeding in an easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point offshore (at 46°17.13′S and 167°25.38′E); then
-- (m) proceeding in a straight line in a south-easterly direction to a point offshore (at 46°20.15′S and 167°35.97′E); then
-- (n) proceeding in an easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland and Sub-Antarctic FMA boundary (at 46°44.36′S and 169°03.57′E); then
-- (o) proceeding in a straight line to the point of commencement.
+- (k) proceeding in a straight line to a point 10 nautical miles offshore from Sand Hill Point (at 46°25.237′S and 167°21.125′E); then
+- (l) proceeding in an easterly direction at a distance of 10 nautical miles from the mean high-water mark to a point offshore (at 46°24.061′S and 167°26.923′E); then
+- (m) proceeding in a straight line in a south-easterly direction to a point offshore (at 46°24.576′S and 167°28.726′E); then
+- (n) proceeding in an easterly direction at a distance of 10 nautical miles from the mean high-water mark to a point (at 46°33.439′S and 167°46.994′E); then
+- (o) proceeding due north to a point 4 nautical miles off Wakaputa Point (at 46°27.441′S and 167°46.994′E); then
+- (p) proceeding in a generally easterly direction at a distance of 4 nautical miles from the mean high-water mark to a point on the Southland FMA boundary (at 46°44.369′S and 169°03.604′E); then
+- (q) proceeding in a straight line to the point of commencement (at 46°40.525′S and 169°00.107′E).
 
 (2) For the purposes of the definition of **Slope Point to Sand Hill Point**, a straight line joining the mean high-water marks at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seaward or as the outer boundary of that area if it extends landward, except in the case of any harbours and rivers for which specific co-ordinates are provided.
 
@@ -5785,6 +6005,7 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Schedule 18 clause 1(1) **Milford Sound (Piopiotahi) blue cod closure area**: inserted, on 20 December 2015, by [regulation 17(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Schedule 18 clause 1(1) **Pendulo Reach, Doubtful Sound (Patea)**: inserted, on 20 December 2015, by [regulation 17(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Schedule 18 clause 1(1) **Pendulo Reach, Doubtful Sounds**: revoked, on 20 December 2015, by [regulation 17(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 18 clause 1(1) **Slope Point to Sand Hill Point**: replaced, on 1 October 2020, by [regulation 15](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382938) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 
 </details>
 
@@ -5927,6 +6148,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 | [r 38](#DLM3630161) | Erecting or using a pole or stake in conjunction with net | 250 |
 | [r 39](#DLM3630159) | Setting or hauling net, etc, except by hand | 250 |
 | [r 40](#DLM3630160) | Setting a net in a way that causes stalling or allows stalling to occur | 250 |
+| [r 41A](#LMS416554) | Using drift net in New Zealand fisheries waters | 250 |
 | [r 42](#DLM3630164) | Prohibited line fishing | 250 |
 | [r 43(2)(a)(i)](#DLM3630167) | Using, setting, or possessing 4 pots in New Zealand fisheries waters | 250 |
 | [r 43(2)(a)(ii)](#DLM3630167) | Using, setting, or possessing 5 or 6 pots in New Zealand fisheries waters | 500 |
@@ -5943,6 +6165,7 @@ In [Part 7B](#LMS372684), unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 19 Part 1: amended, on 1 October 2020, by [regulation 16](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382940) of the Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199).
 - Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(1)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 - Schedule 19 Part 1: amended, on 1 July 2020, by [regulation 25(2)](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311550) of the Fisheries (Amateur Fishing) Amendment Regulations 2020 (LI 2020/88).
 
@@ -6485,6 +6708,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Hector’s and Māui Dolphin) Amendment Regulations 2020 (LI 2020/199): [Part 1](../2020/199-fisheries-hectors-and-maui-dolphin-amendment-regulations-2020.md#LMS382941)
 
 [Fisheries (Amateur Fishing) Amendment Regulations 2020](../2020/88-fisheries-amateur-fishing-amendment-regulations-2020.md#LMS311465) (LI 2020/88)
 
