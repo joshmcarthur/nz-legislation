@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/9/en/2020-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 18 October 2020
 
 Jerry Mateparae, Governor-General
 
@@ -396,97 +396,123 @@ A person must not knowingly import, directly or indirectly, ballistic missile-re
 
 ### Specified military equipment and other arms: exportation and importation
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
 <a id="DLM6730384"></a>
 
 #### 21 Exportation of specified military equipment restricted
 
-A person must not knowingly export, directly or indirectly, specified military equipment from New Zealand to Iran, or for use in or for the benefit of Iran, unless the exportation has been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
+
+- Regulation 21: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730385"></a>
 
 #### 22 Loading onto craft restricted
 
-The master or pilot of a craft must not allow specified military equipment to be loaded onto the craft knowing that the equipment is intended to be exported to Iran, or for use in or for the benefit of Iran, without the exportation having been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
+
+- Regulation 22: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730386"></a>
 
 #### 23 Customs may refuse certificate of clearance
 
-The Customs may refuse to grant a certificate of clearance in respect of a craft that a Customs officer has reasonable cause to suspect is loaded with specified military equipment that is intended to be exported to Iran, or for use in or for the benefit of Iran, without the exportation having been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
+
+- Regulation 23: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730387"></a>
 
 #### 24 Importation of arms restricted
 
-A person must not knowingly import, directly or indirectly, arms into New Zealand from Iran unless the importation has been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
+
+- Regulation 24: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6730388"></a>
 
 #### 25 Application of Customs and Excise Act 2018
 
-(1) The provisions of the Customs and Excise Act 2018 (except [sections 182](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039437), [183](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039438), [186(b)(ii)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039443), [188(1)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [188(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039444), [189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445), [388](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039857), and [389](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039858) and [clauses 1(3)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040140) and [4(2)(b)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7040143) of Schedule 5) apply in relation to—
-
-- (a) specified military equipment that is to be exported to Iran, or for use in or for the benefit of Iran, without the exportation having been approved in advance by the Security Council, as if the equipment were goods the exportation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act; and
-- (b) arms imported from Iran without the importation having been approved in advance by the Security Council, as if the arms were goods the importation of which is prohibited under [section 96](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039309) of that Act.
-
-(2) The Comptroller of Customs must give any arms to which the Crown has title as forfeited goods to a person authorised in writing by the Secretary of Foreign Affairs and Trade to receive the arms (instead of disposing of the arms under [section 189(2)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039445) of the Customs and Excise Act 2018).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 25: replaced, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Regulation 25: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
 
 </details>
 
+*\[Revoked\]*
+
 ### Specified military equipment and other arms: dealing with and carrying
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
 
 <a id="DLM6730390"></a>
 
 #### 26 Dealing restricted
 
-(1) A person must not sell, transfer, or otherwise deal with any specified military equipment knowing that it is intended to be supplied, sold, or transferred, directly or indirectly, to Iran, or for use in or for the benefit of Iran.
+<details><summary>Amendment history</summary>
 
-(2) A person must not sell, transfer, or otherwise deal with any arms knowing that they are intended to be supplied, sold, or transferred, directly or indirectly, to any place from Iran.
+- Regulation 26: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
 
-(3) Subclauses (1) and (2) apply to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+</details>
 
-(4) Subclauses (1) and (2) do not apply if the intended supply, sale, or transfer has been approved in advance by the Security Council.
+*\[Revoked\]*
 
 <a id="DLM6730391"></a>
 
 #### 27 Carrying on New Zealand craft restricted
 
-(1) A person must not use a New Zealand craft to carry specified military equipment knowing that—
+<details><summary>Amendment history</summary>
 
-- (a) the craft is carrying specified military equipment; and
-- (b) the carriage is, or forms part of, the carriage of that equipment from any place to Iran.
+- Regulation 27: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
 
-(2) A person must not use a New Zealand craft to carry arms knowing that—
+</details>
 
-- (a) the craft is carrying arms; and
-- (b) the carriage is, or forms part of, the carriage of those arms to any place from Iran.
-
-(3) Subclauses (1) and (2) apply to,—
-
-- (a) in the case of a New Zealand registered craft,—
-  - (i) the owner of the craft; and
-  - (ii) the master or pilot in command of the craft:
-- (b) in the case of a New Zealand chartered craft,—
-  - (i) the charterer of the craft; and
-  - (ii) the master or pilot in command of the craft, if the master or pilot is a New Zealand citizen.
-
-(4) Subclauses (1) and (2) do not apply if the supply, sale, or transfer of the arms or the specified military equipment (as the case may be) to which the carriage relates has been approved in advance by the Security Council.
-
-(5) Subclauses (1) and (2) do not limit [regulations 21 to 26](#DLM6730384).
+*\[Revoked\]*
 
 ### Specified military equipment: assistance and training
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
 
 <a id="DLM6730393"></a>
 
 #### 28 Assistance and training restricted
 
-(1) A person must not knowingly provide any assistance (including technical assistance or any kind of financial assistance) or training to, or at the request of, any person in Iran in relation to the supply, sale, transfer, manufacture, or use of specified military equipment unless the provision of the assistance or training has been approved in advance by the Security Council.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) applies to a person in New Zealand and to a New Zealand citizen in any place outside New Zealand.
+- Regulation 28: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
+*\[Revoked\]*
 
 ### Property of designated persons: prohibitions
 
@@ -538,23 +564,23 @@ A person must not knowingly import, directly or indirectly, arms into New Zealan
 
 ### Entry and transit of designated persons
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
+
+</details>
+
 <a id="DLM6730400"></a>
 
 #### 32 Prohibition on designated persons entering or transiting through New Zealand
 
-(1) An individual who is a designated person must not enter New Zealand or transit through New Zealand.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) does not apply to a designated person who is a New Zealand citizen.
+- Regulation 32: revoked, on 18 October 2020, by [regulation 3(1)](#DLM6730306).
 
-(3) Subclause (1) does not apply so as to prevent a person from entering or transiting through New Zealand if—
+</details>
 
-- (a) the Security Council has determined that the entry or transit is justified on the grounds of humanitarian need, including religious obligation; or
-- (b) the entry or transit is necessary to give effect to a judicial process; or
-- (c) the Security Council has determined that the entry or transit would further the objectives of resolution 2231.
-
-(4) A visa may be granted under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) to a designated person for the purposes of this regulation only on the advice of the Secretary of Foreign Affairs and Trade that the visa is consistent with subclauses (1) to (3).
-
-(5) This regulation operates in addition to the requirements of the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) and of any regulations made under that Act.
+*\[Revoked\]*
 
 ### Miscellaneous provisions
 
@@ -604,5 +630,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+United Nations (Iran—Joint Comprehensive Plan of Action) Regulations 2016 (LI 2016/9): [regulation 3](#DLM6730306)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
