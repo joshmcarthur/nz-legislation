@@ -10,7 +10,15 @@ gazetted: "2020-04-09"
 
 # Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Notice 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/58/en/2020-04-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/58-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/58/en/2020-10-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 26 October 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Takeovers Panel.
 
 Pursuant to [section 45](../../../act/public/1993/107-takeovers-act-1993.md#DLM326754) of the [Takeovers Act 1993](../../../act/public/1993/107-takeovers-act-1993.md#DLM325508), the Takeovers Panel, being satisfied of the matters set out in section 45(6) of that Act, gives the following notice.
 
@@ -32,11 +40,17 @@ This notice applies to acts or omissions occurring on or after 10 April 2020.
 
 #### 3 Revocation
 
-This notice is revoked on the close of 31 October 2022.
+This notice is revoked on the close of 31 December 2022.
 
-2022-11-01
+2023-01-01
 
 [Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Notice 2020](#LMS328906)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 26 October 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329294"></a>
 
@@ -93,12 +107,18 @@ This notice is revoked on the close of 31 October 2022.
 
 #### 5 General increase exemption
 
-(1) Every person who, on or before 31 October 2020, increases their voting control as a result of an allotment of voting securities is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+(1) Every person who, on or before 31 December 2020, increases their voting control as a result of an allotment of voting securities is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
 
 (2) This clause applies—
 
 - (a) regardless of whether the person is a holder or controller of voting securities in the code company; and
 - (b) regardless of whether the allotment is made under an offer of voting securities that is made pro rata to all holders of a class of voting securities in the code company.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1): amended, on 26 October 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329309"></a>
 
@@ -119,7 +139,13 @@ This notice is revoked on the close of 31 October 2022.
 
 (1) This clause applies if a code company makes an allotment of voting securities under an offer of voting securities that is made pro rata to all holders of a class of voting securities in the code company.
 
-(2) Every person who, on or before 31 October 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+(2) Every person who, on or before 31 December 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7(2): amended, on 26 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329348"></a>
 
@@ -130,7 +156,7 @@ This notice is revoked on the close of 31 October 2022.
 - (a) that is made by a series of offers with accelerated features; but
 - (b) in all other respects, that is made pro rata to all holders of a class of voting securities in the code company.
 
-(2) Every person who, on or before 31 October 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+(2) Every person who, on or before 31 December 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
 
 (3) In this clause, **accelerated features** means 1 or more of the following is a feature of the offer that is made by the series of offers:
 
@@ -138,6 +164,12 @@ This notice is revoked on the close of 31 October 2022.
 - (b) earlier recipients are given less time to accept the offer than is given to later recipients:
 - (c) its terms provide for 1 or more earlier recipients to be allotted voting securities on a date or dates up to 2 months earlier than the date for allotment of all other securities under the offer:
 - (d) under its terms, 1 or more (but not all) recipients may trade rights to be allotted the voting securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(2): amended, on 26 October 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329361"></a>
 
@@ -148,7 +180,7 @@ This notice is revoked on the close of 31 October 2022.
 - (a) the offer is not made to 1 or more overseas shareholders; or
 - (b) the terms of the offer prevent 1 or more overseas shareholders from accepting their pro rata share of the rights or securities offered.
 
-(2) Every person who, on or before 31 October 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+(2) Every person who, on or before 31 December 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
 
 (3) However, the exemption in subclause (2) does not apply to an increase in voting control acquired as a result of the rights or voting securities sold by the NZX trading and advising firm or related company that is appointed as referred to in [clause 11(1)](#LMS329362).
 
@@ -157,6 +189,12 @@ This notice is revoked on the close of 31 October 2022.
 **NZX trading and advising firm** has the meaning set out in the NZX Participant Rules made by NZX Limited
 
 **rights** means rights to acquire voting securities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(2): amended, on 26 October 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329338"></a>
 
@@ -201,7 +239,13 @@ This notice is revoked on the close of 31 October 2022.
 
 (1) This clause applies if a code company makes an allotment of voting securities under an offer of voting securities of the kind described in [clause 7](#LMS329337), [8](#LMS329348), or [9](#LMS329361).
 
-(2) Every person who, on or before 31 October 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+(2) Every person who, on or before 31 December 2020, increases their voting control as a result of the allotment is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of that increase in voting control.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(2): amended, on 26 October 2020, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329383"></a>
 
@@ -402,7 +446,7 @@ A person must not increase their control percentage in reliance on this notice t
 
 #### 21 Exemption for professional underwriters
 
-(1) Every person who is, or is an upstream party of, a professional underwriter is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of any increase in the person’s voting control in a code company that occurs on or before 31 October 2020.
+(1) Every person who is, or is an upstream party of, a professional underwriter is exempted from [rule 6(1)](../../../act/public/1993/107-takeovers-act-1993.md#DLM325584) of the Code in respect of any increase in the person’s voting control in a code company that occurs on or before 31 December 2020.
 
 (2) In this clause and [clause 22](#LMS329413),—
 
@@ -411,6 +455,12 @@ A person must not increase their control percentage in reliance on this notice t
 **professional underwriter** means a person whose ordinary business includes entering into underwriting or subunderwriting contracts
 
 **upstream party**, in relation to a person, means any other person who directly or indirectly has effective control over the person.
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(1): amended, on 26 October 2020, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020 (LI 2020/278).
+
+</details>
 
 <a id="LMS329413"></a>
 
@@ -443,6 +493,10 @@ R A Coupe,<br>Chair.
 <a id="LMS328919"></a>
 
 ## Statement of reasons
+
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020**
 
 This notice applies to acts or omissions occurring on or after 10 April 2020 and is revoked on the close of 31 October 2022.
 
@@ -478,8 +532,28 @@ Accordingly, the Panel considers that it is appropriate and consistent with the 
 - the exemptions are temporary and will encourage the efficient allocation of resources by helping to facilitate legitimate capital raising in an extremely unusual situation:
 - assisting companies to survive extreme economic pressures will help to maintain the competitiveness of New Zealand’s capital markets.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 April 2020.
 
-This notice is administered by the Takeovers Panel.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Notice 2020 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Facilitation of Capital Raising in Response to COVID-19) Exemption Amendment Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/278-takeovers-code-facilitation-of-capital-raising-in-response-to-covid-19.md) (LI 2020/278)
