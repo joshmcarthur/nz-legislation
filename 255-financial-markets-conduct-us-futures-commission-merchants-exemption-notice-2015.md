@@ -10,9 +10,23 @@ gazetted: "2015-11-05"
 
 # Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/255/en/2015-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/255-financial-markets-conduct-us-futures-commission-merchants-exemption-notice-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/255/en/2020-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 31 October 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2015: revoked, on the close of 30 October 2020, by [clause 3](#DLM6642906).
+
+</details>
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -36,7 +50,7 @@ This notice is revoked on the close of 30 October 2020.
 
 2020-10-31
 
-[itself](#DLM6642900)
+[Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2015](#DLM6642900)
 
 <a id="DLM6642907"></a>
 
@@ -120,7 +134,7 @@ Joanne Davis-Calvert,<br>Head of Governance, Policy, and Strategy.
 
 This notice comes into force on the day after its notification in the *Gazette* and is revoked on the close of 30 October 2020.
 
-This notice exempts derivatives participants who are registered with the Commodity Futures Trading Commission (the **CFTC**) as futures commission merchants and who are participants on the NZX Limited’s derivatives market (**US derivatives participants**) from certain requirements relating to the holding of derivatives investor money and derivatives investor property that are contained in the Financial [Markets Conduct Regulations 2014](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) (**FMC Regulations**) (specifically [regulations 238 to 250](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293646)). The exemption applies only to derivatives contracts that US futures commission merchants are authorised to trade as NZX derivatives participants, being those derivatives contracts that are subject to NZX Limited's registration as a Foreign Board of Trade under the Commodity Exchange Act of 1936 of the United States of America (**US**), which are currently the dairy derivatives contracts.
+This notice exempts derivatives participants who are registered with the Commodity Futures Trading Commission (the **CFTC**) as futures commission merchants and who are participants on the NZX Limited’s derivatives market (**US derivatives participants**) from certain requirements relating to the holding of derivatives investor money and derivatives investor property that are contained in the [Financial Markets Conduct Regulations 2014](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) (**FMC Regulations**) (specifically [regulations 238 to 250](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293646)). The exemption applies only to derivatives contracts that US futures commission merchants are authorised to trade as NZX derivatives participants, being those derivatives contracts that are subject to NZX Limited's registration as a Foreign Board of Trade under the Commodity Exchange Act of 1936 of the United States of America (**US**), which are currently the dairy derivatives contracts.
 
 The conditions of the exemption instead require US derivatives participants to hold derivatives investor money and derivatives investor property in accordance with applicable US requirements.
 
@@ -135,4 +149,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 5 November 2015.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2015 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct (US Futures Commission Merchants) Exemption Notice 2015 (LI 2015/255): [clause 3](#DLM6642906)
