@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Building (Product Certification) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/360-building-product-certification-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/360/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2019
+**Version as at:** 1 November 2020
 
 Anand Satyanand, Governor-General
 
@@ -144,6 +144,18 @@ To meet the criteria and standards for accreditation as a product certification 
 
 </details>
 
+<a id="LMS421991"></a>
+
+#### 7A Compliance with ISO 9001:2015 Quality management systems—Requirements
+
+A product certification body that is not an accredited conformity assessment body must have a quality management system that has been certified as meeting ISO 9001:2015 (Quality management systems—Requirements) by an accredited conformity assessment body.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 November 2020, by [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+
+</details>
+
 <a id="DLM1606424"></a>
 
 #### 8 Method of evaluation
@@ -187,12 +199,14 @@ To meet the criteria and standards for certification, a building method or produ
   - (iii) all other provisions of the [Building Code](../1992/150-building-regulations-1992.md#DLM162576) that are relevant to the intended use; and
 - (ab) must have been certified by a product certification body that—
   - (i) complies with [regulation 5](#DLM1606421) in relation to the certification; and
+  - (ii) complies with [regulation 7A](#LMS421991); and
 - (b) must be under the effective control of a person who is, or has applied to be, a certificate holder and who complies with [regulation 11](#DLM1606429) and, if applicable, [regulation 12](#DLM1606430).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(a): replaced, on 1 November 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
 - Regulation 10(ab): inserted, on 1 November 2019, by [regulation 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
+- Regulation 10(ab)(ii): inserted, on 1 November 2020, by [regulation 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/218-building-product-certification-amendment-regulations-2019.md) of the Building (Product Certification) Amendment Regulations 2019 (LI 2019/218).
 
 </details>
 
