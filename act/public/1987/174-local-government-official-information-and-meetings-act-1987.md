@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 November 2020
 
 **Assent:** 17 July 1987
 
@@ -144,22 +144,6 @@ and, in both cases, includes—
 
 #### 2A Temporary definition of publicly notified as result of outbreak of COVID-19
 
-(1) This section provides a temporary definition of publicly notified, which applies (instead of the definition in [section 2(1)](#DLM122247)) as a result of the outbreak of COVID-19.
-
-(2) In this Act, unless the context otherwise requires, **publicly notified** means made known by means of a notice that—
-
-- (a) is made publicly available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
-- (b) is published in at least—
-  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
-  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district.
-
-(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
-
-- (a) the cost of publication; and
-- (b) the reduced effectiveness of publication.
-
-(4) This section is repealed on 1 November 2020.
-
 2020-11-01
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
@@ -168,9 +152,11 @@ Section 2A is repealed on 1 November 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 2A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 2A: repealed, on 1 November 2020, by section 2A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM122282"></a>
 
@@ -2100,8 +2086,6 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 4](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327138)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
@@ -2181,3 +2165,5 @@ Resource Management Act 1991 (1991 No 69): [section 362](../1991/69-resource-man
 Local Government Official Information and Meetings Amendment Act 1991 (1991 No 54)
 
 Local Government Official Information and Meetings Amendment Act (No 2) 1989 (1989 No 123)
+
+Local Government Official Information and Meetings Act 1987 (1987 No 174): [section 2A(4)](#LMS351249)
