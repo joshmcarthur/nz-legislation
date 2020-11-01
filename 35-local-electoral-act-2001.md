@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 1 November 2020
 
 **Assent:** 29 May 2001
 
@@ -290,20 +290,6 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 #### 5AA Temporary definition of public notice as result of outbreak of COVID-19
 
-(1) This section provides a temporary definition of public notice, which applies as a result of the outbreak of COVID-19.
-
-(2) In this Act, unless the context otherwise requires, **public notice** means a notice that—
-
-- (a) is made available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
-- (b) is published in 1 or more newspapers circulating in the region or district of the relevant local authority.
-
-(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
-
-- (a) the cost of publication; and
-- (b) the reduced effectiveness of publication.
-
-(4) This section is repealed on 1 November 2020.
-
 2020-11-01
 
 [Local Electoral Act 2001](#DLM93300)
@@ -312,9 +298,11 @@ Repeal of section 5AA
 
 <details><summary>Amendment history</summary>
 
-- Section 5AA: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 5AA: repealed, on 1 November 2020, by section 5AA(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93433"></a>
 
@@ -3284,11 +3272,11 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2020-12-23
+2021-03-22
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) comes into force on 22 December 2020, and renews the principal notice until 22 March 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -5104,11 +5092,11 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2020-12-23
+2021-03-22
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) comes into force on 22 December 2020, and renews the principal notice until 22 March 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -6403,6 +6391,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Local Electoral Act 2001 (2001 No 35): [section 5AA](#LMS350011)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
