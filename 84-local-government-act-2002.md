@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 1 November 2020
 
 **Assent:** 24 December 2002
 
@@ -384,22 +384,6 @@ In order to recognise and respect the Crown's responsibility to take appropriate
 
 #### 5A Temporary definition of public notice as result of outbreak of COVID-19
 
-(1) This section provides a temporary definition of public notice, which applies (instead of the definition in [section 5(1)](#DLM170881)) as a result of the outbreak of COVID-19.
-
-(2) In this Act, unless the context otherwise requires, **public notice**, in relation to a public notice given by a local authority, means a notice that—
-
-- (a) is made publicly available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
-- (b) is published in at least—
-  - (i) 1 daily newspaper circulating in the region or district of the local authority; or
-  - (ii) 1 or more other newspapers that have a combined circulation in that region or district at least equivalent to that of a daily newspaper circulating in that region or district.
-
-(3) However, a local authority is not required to publish a notice in 1 or more newspapers if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
-
-- (a) the cost of publication; and
-- (b) the reduced effectiveness of publication.
-
-(4) This section is repealed on 1 November 2020.
-
 2020-11-01
 
 [Local Government Act 2002](#DLM170872)
@@ -408,9 +392,11 @@ Section 5A repealed
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 5A: repealed, on 1 November 2020, by section 5A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM171482"></a>
 
@@ -21201,6 +21187,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253) and Schedule 1AA [clause 24](#LMS350281)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253) and Schedule 1AA [clause 24](#LMS350281)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
