@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 November 2020
 
 **Assent:** 30 March 2002
 
@@ -248,20 +248,6 @@ In this Act, unless the context otherwise requires,—
 
 #### 5A Temporary definition of public notice as result of outbreak of COVID-19
 
-(1) This section provides a temporary definition of public notice, which applies (instead of the definition in [section 5](#DLM132004)) as a result of the outbreak of COVID-19.
-
-(2) In this Act, unless the context otherwise requires, **public notice** means a notice that—
-
-- (a) is made publicly available on the local authority’s Internet site until the relevance of the notice, or any opportunity for review or appeal in relation to the matter notified, has lapsed; and
-- (b) is published in a newspaper circulating generally in the district to which the subject matter of the notice relates.
-
-(3) However, a local authority is not required to publish a notice in a newspaper if it is satisfied that, as a result of the outbreak of COVID-19, it is not reasonably practicable to do so, taking into account—
-
-- (a) the cost of publication; and
-- (b) the reduced effectiveness of publication.
-
-(4) This section is repealed on 1 November 2020.
-
 2020-11-01
 
 [Local Government (Rating) Act 2002](#DLM131393)
@@ -270,9 +256,11 @@ Section 5A is repealed on 1 November 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 5A: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 5A: repealed, on 1 November 2020, by section 5A(4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM132204"></a>
 
@@ -4946,8 +4934,6 @@ Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-developm
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
-
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49091)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -4981,3 +4967,5 @@ Railways Act 2005 (2005 No 37): [section 103(3)](../2005/37-railways-act-2005.md
 Local Government Act 2002 (2002 No 84): [section 262](84-local-government-act-2002.md#DLM174088)
 
 Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
+
+Local Government (Rating) Act 2002 (2002 No 6): [section 5A](#LMS351268)
