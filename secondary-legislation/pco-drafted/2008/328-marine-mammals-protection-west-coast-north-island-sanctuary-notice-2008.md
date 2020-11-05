@@ -10,17 +10,17 @@ gazetted: "2008-09-25"
 
 # Marine Mammals Protection (West Coast North Island Sanctuary) Notice 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2013-12-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/328/en/2020-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 December 2013
+**Version as at:** 5 November 2020
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Department of Conservation.
 
-Pursuant to [section 22](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the Marine Mammals Protection Act 1978, the Minister of Conservation gives the following notice, and the Minister of Energy, the Minister of Fisheries, and the Minister of Transport consent to the declaration in [clause 4(2)](#DLM1612361).
+Pursuant to [section 22](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25372) of the [Marine Mammals Protection Act 1978](../../../act/public/1978/80-marine-mammals-protection-act-1978.md#DLM25110), the Minister of Conservation gives the following notice, and the Minister of Energy, the Minister of Fisheries, and the Minister of Transport consent to the declaration in [clause 4(2)](#DLM1612361).
 
 **Notice**
 
@@ -42,62 +42,85 @@ This notice comes into force on the 28th day after the date of its notification 
 
 (1) In this notice, unless the context otherwise requires,—
 
-**acoustic seismic survey** means a seismic survey carried out using acoustic pressure waves
+**existing permit**—
 
-**acoustic source**—
+- (a) means a mining permit, an exploration permit, or a prospecting permit that has been granted and has not expired or been surrendered or revoked on the date on which the [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) comes into force; and
+- (b) includes—
+  - (i) an extension of land granted to the area of an existing permit, an existing privilege, or a subsequent permit under the applicable mining legislation after the date on which the [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) comes into force; and
+  - (ii) an authorisation granted under applicable mining legislation that allows seismic surveying outside the area of an existing permit, an existing privilege, or a subsequent permit after the date on which the [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) comes into force
 
-- (a) means a source of acoustic pressure waves used, or intended to be used, for the purpose of an acoustic seismic survey; and
-- (b) in relation to a source vessel, means an acoustic source on or controlled from the vessel
+**existing privilege** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**activate** includes reactivate
+**exploration permit** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**cetacean** means an animal that is a whale or dolphin within the meaning of the Marine Mammals Protection Regulations 1992
+**hazard assessment** means—
 
-**during poor visibility** means at night, during visibility of 2 km or less, or in wind of Beaufort 4 or stronger
-
-**explosion**—
-
-- (a) means a sudden release of energy (whether chemical or mechanical); but
-- (b) does not include the release of energy by an airgun or boomer
+- (a) an assessment of faults following a major seismic event; or
+- (b) an assessment of the likelihood of, or for the purpose of mitigating the potential effects of, an anticipated natural hazard or a maritime accident, incident, or mishap
 
 **internal waters** has the meaning given by [section 4](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
 
-**low-water line** has the meaning given by [section 2(1)](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977
-
-**minimum impact activity** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
-
 **mining** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**mitigating acoustic device**, in relation to an acoustic source, means a low-power source of acoustic pressure waves, with a minimum source level of 160 dB re μPa-m (whether part of or attached to the source, separate from the source, or constituted by the source operating in another mode), intended to be used to deter cetaceans from approaching the source
-
-**passive acoustic monitoring** means the use of a towed hydrophone array with a minimum detection range of 1 000 m, coupled with appropriate software, to detect the vocalisations of cetaceans
+**mining permit** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
 **petroleum** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
-**qualified observer** means an observer trained and experienced in whale and dolphin identification and behaviour, passive acoustic monitoring techniques, and distance estimation
+**prospecting permit** has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
+**seabed mining**—
+
+- (a) means mining in the seabed; but
+- (b) excludes mining for petroleum
 
 **seismic survey** means a survey of the geology of the seabed, the structures beneath it, or both, carried out by projecting pressure waves into the layers beneath the seabed, and detecting and measuring the reflected signals
 
-**soft start**, in relation to an acoustic source, means the gradual increase of the source's power over a period of at least 20 minutes and no more than 40 minutes
+**subsequent permit**—
 
-**source of acoustic pressure waves** includes an airgun or boomer
-
-**source vessel**—
-
-- (a) means a vessel on or from which an acoustic source that is being or is to be used to carry out an acoustic seismic survey is or is to be carried or controlled; and
-- (b) in relation to an acoustic seismic survey, means every vessel on or from which an acoustic source that is being or is to be used for carrying out the survey is or is to be carried or controlled
-
-**source vessel observer**, in relation to a source vessel, means a qualified observer on board the vessel
+- (a) has the meaning given by [section 2(1)](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991; and
+- (b) includes subsequent permits granted after the date on which the [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) comes into force
 
 **territorial sea** has the meaning given by [section 3](../../../act/public/1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442665) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977.
 
 (2) All co-ordinates stated in this notice are expressed in accordance with the World Geodetic System (WGS 84).
 
+<details><summary>Amendment history</summary>
+
+- Clause 3(1) **acoustic seismic survey**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **acoustic source**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **activate**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **cetacean**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **during poor visibility**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **existing permit**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **existing privilege**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **exploration permit**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **explosion**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **hazard assessment**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **low-water line**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **minimum impact activity**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **mining permit**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **mitigating acoustic device**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **passive acoustic monitoring**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **prospecting permit**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **qualified observer**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **seabed mining**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **soft start**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **source of acoustic pressure waves**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **source vessel**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **source vessel observer**: revoked, on 5 November 2020, by [clause 4(1)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+- Clause 3(1) **subsequent permit**: inserted, on 5 November 2020, by [clause 4(2)](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411799) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+
+</details>
+
 <a id="DLM1612361"></a>
 
 #### 4 Place defined and declared to be marine mammal sanctuary
 
-(1) All the place described in [Schedule 1](#DLM1612364) other than the Parininihi Marine Reserve created by the Marine Reserve (Parininihi) Order 2006 is defined for the purposes of subclause (2).
+(1) All the place described in [Schedule 1](#DLM1612364) is defined for the purposes of subclause (2), other than—
+
+- (a) the Parininihi Marine Reserve created by the [Marine Reserve (Parininihi) Order 2006](../2006/282-marine-reserve-parininihi-order-2006.md#DLM408785); and
+- (b) the Kapiti Marine Reserve created by the [Marine Reserve (Kapiti) Order 1992](../1992/71-marine-reserve-kapiti-order-1992.md#DLM153873); and
+- (c) the Tapuae Marine Reserve created by the [Marine Reserve (Tapuae) Order 2008](96-marine-reserve-tapuae-order-2008.md#DLM1233900).
 
 (2) The place defined by subclause (1) is a marine mammal sanctuary, to be called the West Coast North Island Marine Mammal Sanctuary.
 
@@ -105,118 +128,56 @@ This notice comes into force on the 28th day after the date of its notification 
 
 (4) The map set out in [Schedule 2](#DLM1612365) is indicative only, and if there is a conflict between it (or the map of the sanctuary available for inspection on the Internet site of the Department of Conservation) and the verbal description in [Schedule 1](#DLM1612364), the verbal description prevails.
 
+<details><summary>Amendment history</summary>
+
+- Clause 4(1): replaced, on 5 November 2020, by [clause 5](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411800) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+
+</details>
+
 <a id="DLM1612362"></a>
 
 #### 5 Restrictions on seismic surveying
 
-(1) No person may carry out a seismic survey from a vessel in the sanctuary created by [clause 4(1)](#DLM1612361) unless he or she has, at least one month before doing so,—
+(1) A person must not carry out a seismic survey from a vessel in the sanctuary created by [clause 4(1)](#DLM1612361) unless the seismic survey is undertaken in accordance with one of the following exemptions:
 
-- (a) notified the Head Office of the Department of Conservation in Wellington in writing of his or her intention to carry it out; and
-- (b) given the Director-General a written undertaking, in a form satisfactory to the Director-General, to give the Director-General, within 2 months of the completion of the survey, a written report on all interactions between cetaceans and—
-  - (i) the source vessel or vessels used; or
-  - (ii) any equipment on or operated from the source vessel or vessels used; or
-  - (iii) any person on the source vessel or vessels used.
+- (a) under an existing permit, an existing privilege, or a subsequent permit:
+- (b) for decommissioning of mining infrastructure even where there is no existing permit, existing privilege, or subsequent permit in force:
+- (c) for an urgent hazard assessment:
+- (d) for Level 3 surveys as defined in the *2013 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations*:
+- (e) pursuant to an approval by the Minister of Conservation and the Minister of Energy and Resources for an activity—
+  - (i) that is nationally significant; and
+  - (ii) that has a purpose that cannot be achieved if the activity is conducted outside the sanctuary area.
 
-(2) No person may carry out on or from a source vessel in the sanctuary created by [clause 4(1)](#DLM1612361) a seismic survey using explosions as an acoustic source.
+(2) A seismic survey authorised by a permit under the [Crown Minerals Act 1991](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM242535) that does not qualify for an exemption under subclause (1)(a) is not eligible for an approval by the Ministers under subclause (1)(e).
 
-(3) No person may cause an acoustic seismic survey to be carried out in the sanctuary created by [clause 4(1)](#DLM1612361) using an acoustic source that is on or controlled from a source vessel unless the person ensures that, while the vessel is in the sanctuary for the purpose of carrying out the survey, all the following requirements are complied with on (or, as the case may be, in relation to) the vessel:
+(3) A seismic survey that is exempt from the prohibition must comply with the *2013 Code of Conduct for Minimising Acoustic Disturbance to Marine Mammals from Seismic Survey Operations* when undertaking seismic surveying within the sanctuary.
 
-**Qualified observers**
+(4) Surveyors undertaking a Level 3 survey under subclause (1)(d) must provide the Director-General of Conservation with the following information within 30 days of completing the survey:
 
-- (a) at all times,—
-  - (i) there must be one qualified observer on board the source vessel; and
-  - (ii) there must be on board either the source vessel or a support or scouting vessel escorting it at least one further qualified observer in addition to the observer required by subparagraph (i):
-- (b) at all times while the acoustic source is operating otherwise than during poor visibility, a source vessel observer must maintain a watch for cetaceans:
-- (c) at all times while the acoustic source is operating during poor visibility, a source vessel observer must conduct passive acoustic monitoring:
+- (a) the date and time of the survey commencement and of its completion:
+- (b) the type of sound source used:
+- (c) the geographic area surveyed.
 
-**Possible sightings of cetaceans to be reported to qualified observer**
+<details><summary>Amendment history</summary>
 
-- (d) if a person on the source vessel or a support or scouting vessel escorting it who is not a qualified observer sees or detects within 1 000 m of the source vessel anything that in his or her opinion may be a cetacean (or 2 or more cetaceans), he or she must promptly report the sighting or detection to a qualified observer, and the observer must try to identify what was seen or detected:
+- Clause 5: replaced, on 5 November 2020, by [clause 6](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411802) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
 
-**Pre-start procedures**
-
-- (e) an acoustic source must not be activated unless—
-  - (i) a source vessel observer has continuously made visual observations all around the source vessel and source for the presence of cetaceans, from the bridge (or preferably an even higher vantage point) of the vessel, using both marine binoculars (for range estimation) and the naked eye,—
-    - (A) if the water beneath the source when it is activated is less than 200 m deep, for at least the 30 minutes before the source is activated:
-    - (B) if the water beneath the source when it is activated is 200 m deep or deeper, for at least the 60 minutes before the source is activated; or
-  - (ii) the source is being reactivated, and a mitigating acoustic source has been running continuously (but for no more than 30 minutes) since the source was last shut down:
-- (f) an acoustic source must not be activated during poor visibility unless—
-  - (i) passive acoustic monitoring for the presence of cetaceans has been carried out by a source vessel observer for at least the 30 minutes before the source is activated; or
-  - (ii) the source is being reactivated, and a mitigating acoustic source has been running continuously (but for no more than 30 minutes) since the source was last shut down:
-
-**General restrictions on activating acoustic source**
-
-- (g) an acoustic source must not be activated at any time except by soft start, unless the source is being reactivated after being shut down less than 5 minutes before that time:
-- (h) an acoustic source must not be activated at any time if, during the previous 30 minutes, a qualified observer has seen a cow-calf pair of cetaceans within 1 000 m of the vessel or source:
-- (i) an acoustic source must not be activated at any time if, during the previous 30 minutes, a qualified observer—
-  - (i) has seen a cetacean within 500 m of the vessel or source; or
-  - (ii) has detected a cetacean (at any distance) by passive acoustic monitoring:
-- (j) an acoustic source must not be activated (otherwise than during poor visibility) unless, while it is being activated, a source vessel observer continuously makes visual observations all around the source vessel and source for the presence of cetaceans—
-  - (i) from the bridge, or preferably an even higher vantage point; and
-  - (ii) using both marine binoculars (for range estimation) and the naked eye:
-
-**Restrictions on activating acoustic source during poor visibility**
-
-- (k) an acoustic source must not be activated at any time during poor visibility if, during the previous 24 hours, 3 or more situations have arisen that—
-  - (i) required the source to be shut down under any of paragraphs (n) to (p) or (r) to (t); or
-  - (ii) but for the fact that it was not running, would have required the source to be shut down under any of those paragraphs:
-- (l) an acoustic source must not be activated at any time during poor visibility if—
-  - (i) no acoustic source on the source vessel has been active during the previous 24 hours; or
-  - (ii) during the previous 2 hours, a qualified observer has, from the source vessel or a support or scouting vessel escorting it, seen a cetacean within 1 000 m of the place where the source is; or
-  - (iii) during the previous 2 hours, a qualified observer has, from the source vessel or a support or scouting vessel escorting it, detected a cetacean (at any distance) by passive acoustic monitoring:
-- (m) an acoustic source must not be activated during poor visibility, unless passive acoustic monitoring is being continuously maintained on the source vessel:
-
-**Requirements to cease activation**
-
-- (n) if, while an acoustic source is being activated, a qualified observer sees a cow-calf pair of cetaceans within 1 000 m of the source vessel or source, activation of the source must cease, and the source must be shut down and not reactivated unless—
-  - (i) a qualified observer has seen the pair move to a point that is more than 1 000 m from both the vessel and the source, and no qualified observer has seen them within 1 000 m of the source vessel or source again during the 30 minutes after they were seen to move to that point; or
-  - (ii) despite continuous observation, a source vessel observer has not seen them at all during the 30 minutes after they were last seen within 1 000 m of the source vessel or source by a qualified observer:
-- (o) if, while an acoustic source is being activated, a qualified observer sees a cetacean within 500 m of the source vessel or source, activation of the source must cease, and the source must be shut down and not reactivated unless—
-  - (i) a qualified observer has seen the cetacean move to a point that is more than 500 m from both the vessel and the source, and no qualified observer has seen it within 500 m of the source vessel or source again during the 30 minutes after it was seen to move to that point; or
-  - (ii) despite continuous observation, a source vessel observer has not seen it at all during the 30 minutes after it was last seen within 500 m of the source vessel or source by a qualified observer:
-- (p) if, while an acoustic source is being activated during poor visibility, a qualified observer detects a cetacean (at any distance) by passive acoustic monitoring,—
-  - (i) activation of the source must cease, and the source must be shut down; and
-  - (ii) activation must not recommence until at least 30 minutes after a qualified observer last detected a cetacean (at any distance) by passive acoustic monitoring:
-- (q) an acoustic source shut down under any of paragraphs (n) to (p) or (r) to (t) must not be reactivated except by soft start, whether or not—
-  - (i) a mitigating acoustic device has been running before activation begins; or
-  - (ii) the source is being reactivated after being shut down for less than 5 minutes:
-
-**Requirements to shut down**
-
-- (r) if, while an acoustic source is activated, a qualified observer sees a cow-calf pair of cetaceans within 1 000 m of the source vessel or source, the source must immediately be shut down, and must not be reactivated unless—
-  - (i) a qualified observer has seen the pair move to a point that is more than 1 000 m from both the vessel and the source, and no qualified observer has seen them within 1 000 m of the source vessel or source again during the 30 minutes after they were seen to move to that point; or
-  - (ii) despite continuous observation, a source vessel observer has not seen them at all during the 30 minutes after they were last seen within 1 000 m of the source vessel or source by a qualified observer:
-- (s) if, while an acoustic source is activated, a qualified observer sees a cetacean within 500 m of the source vessel or source, the source must immediately be shut down, and must not be reactivated unless—
-  - (i) a qualified observer has seen the cetacean move to a point that is more than 500 m from both the vessel and the source, and no qualified observer has seen it within 500 m of the source vessel or source again during the 30 minutes after it was seen to move to that point; or
-  - (ii) despite continuous observation, a source vessel observer has not seen it at all during the 30 minutes after it was last seen within 500 m of the source vessel or source by a qualified observer:
-- (t) if, while an acoustic source is activated during poor visibility, a qualified observer detects a cetacean (at any distance) by passive acoustic monitoring,—
-  - (i) activation of the source must cease, and the source must be shut down; and
-  - (ii) activation must not recommence until at least 30 minutes after a qualified observer last detected a cetacean (at any distance) by passive acoustic monitoring:
-
-**Use of mitigating acoustic devices**
-
-- (u) a mitigating acoustic device must not be run except when no acoustic source is being used for data acquisition (for example, during manoeuvring of the source vessel concerned):
-- (v) a mitigating acoustic device—
-  - (i) must not be run for a continuous period of more than 30 minutes; and
-  - (ii) must not be activated until at least 30 minutes after it was last shut down:
-- (w) while a mitigating acoustic device is running, a source vessel observer must continuously make visual observations all around the source vessel and source for the presence of cetaceans.
-
-(4) Paragraphs (e) and (f) of subclause (3) are cumulative.
-
-(5) Paragraphs (n) to (t) of subclause (3) do not limit or affect paragraphs (g) to (m) of that subclause.
-
-(6) Paragraph (q) of subclause (3) overrides paragraph (g) of that subclause.
+</details>
 
 <a id="DLM1612363"></a>
 
-#### 6 Restriction on mining
+#### 6 Restriction on seabed mining
 
-(1) No person may carry out mining in the part of the sanctuary created by [clause 4(1)](#DLM1612361) described in [Schedule 3](#DLM1612367) unless it is—
+A person must not carry out seabed mining in the sanctuary created by [clause 4(1)](#DLM1612361) unless the seabed mining is undertaken—
 
-- (a) mining for petroleum; or
-- (b) a minimum impact activity.
+- (a) in the areas of the sea contained in the internal waters within the north-south extent of the sanctuary; or
+- (b) under an existing permit, an existing privilege, or a subsequent permit.
 
-(2) Subclause (1) does not affect operations carried out under [section 57](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246710) of the Crown Minerals Act 1991.
+<details><summary>Amendment history</summary>
+
+- Clause 6: replaced, on 5 November 2020, by [clause 7](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411804) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+
+</details>
 
 <a id="DLM5862801"></a>
 
@@ -250,12 +211,23 @@ This notice is a legislative instrument and a disallowable instrument for the pu
 
 [cl 4(1)](#DLM1612361)
 
-All the areas of the sea enclosed—
+<details><summary>Amendment history</summary>
 
-- (a) on the landward side by the line of mean high-water springs extending alongshore in a north-south direction from a point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), to a point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E); and
-- (b) on the seaward side by a line on a bearing of 270° to a point where it intersects with the outer limit of the territorial sea from the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), thence by a line on a bearing of 270° to a point where it intersects with the outer limit of the territorial sea limit from the point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E), and thence by a line joining the above-mentioned seaward points corresponding with the outer limits of the territorial sea—
+- Schedule 1: replaced, on 5 November 2020, by [clause 8](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411805) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
 
-including all the areas of the sea contained in the internal waters within the north-south extent of the area defined above between the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), to the point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E).
+</details>
+
+All the areas of the sea enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark at Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E); then
+- (b) proceeding in a southerly direction along the line of mean high-water springs to a point on that line west of Owhiro Bay (approximately 41°20.83′S and 174°44.67′E) being the north-western corner of the Taputeranga Marine Reserve; then
+- (c) proceeding in a southerly direction along the western boundary of the Taputeranga Marine Reserve to a point that is its south-western corner (approximately 41°22.00′S and 174°44.67′E), then extending on a bearing of 180° to a point on the outer limit of the territorial sea; then
+- (d) proceeding westerly along the line of the outer limit of the territorial sea and a line 12 nautical miles distant from the eastern boundary until it meets the north-eastern boundary of the Clifford and Cloudy Bay Marine Mammal Sanctuary, then along that boundary to a point (approximately 41°17.05′S and 174°20.82′E); then
+- (e) proceeding northerly along a line 12 nautical miles distant from the previously mentioned eastern boundary to a point on the outer limit of the territorial sea (approximately 40°53.75′S and 174°36.21′E); then
+- (f) proceeding northerly along the outer limit of the territorial sea to a point on that boundary directly west of the point of commencement; then
+- (g) proceeding in an easterly direction, at a bearing of 90°, to the point of commencement,—
+
+including all the areas of the sea contained in the internal waters within the north-south extent of the area defined above between the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E) and the point west of Owhiro Bay (approximately 41°20.83′S and 174°44.67′E).
 
 <a id="DLM1612365"></a>
 
@@ -263,7 +235,13 @@ including all the areas of the sea contained in the internal waters within the n
 
 [cl 4(3)](#DLM1612361)
 
-![Image](328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008/marinesch2map1v3.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 5 November 2020, by [clause 9](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411806) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
+
+</details>
+
+![Map of sanctuary](328-marine-mammals-protection-west-coast-north-island-sanctuary-notice-2008/marinemp%28wcnis%29schedule2g1v1.jpg)
 
 <a id="DLM1612367"></a>
 
@@ -271,12 +249,11 @@ including all the areas of the sea contained in the internal waters within the n
 
 [cl 6(1)](#DLM1612363)
 
-All the areas of the sea enclosed—
+<details><summary>Amendment history</summary>
 
-- (a) on the landward side by the low-water line extending along the baseline of the territorial sea in a north-south direction from a point on Maunganui Bluff (at approximately 35°45.54′S and 173°33.30′E), to a point on Oakura Beach (at approximately 39°07.08′S and 173°55.87′E); and
-- (b) on the seaward side by a line on a bearing of 270° to a distance of 2 nautical miles from the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), thence by a line running in a south-easterly direction at 2 nautical miles parallel to the baseline of the territorial sea to a point at sea being the point of intersection with a line on a bearing of 258° from Te Waha Point (at approximately 36°56.10′S and 174°27.21′E), thence to a point at sea at a distance of 4 nautical miles along that same line from Te Waha Point, thence by a line running in a south-easterly direction parallel to the baseline of the territorial sea to a point at sea at a distance of 4 nautical miles and at the point of intersection with the line on a bearing of 255° from Ruapuke Beach Road (at approximately 37°54.28′S and 174°46.27′E ), thence along that same line to a point at sea 2 nautical miles from the point on Ruapuke Beach Road, thence by a line in a south-easterly direction continuing at a distance of 2 nautical miles parallel to the baseline of the territorial sea to a point at a distance of 2 nautical miles by a line on a bearing of 270° from the point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E)—
+- Schedule 3: revoked, on 5 November 2020, by [clause 10](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411807) of the Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020 (LI 2020/268).
 
-excluding all the areas of the sea contained in the internal waters within the north-south extent of the area defined above between the point on Maunganui Bluff (approximately 35°45.54′S and 173°33.30′E), to the point on Oakura Beach (approximately 39°07.08′S and 173°55.87′E).
+</details>
 
 <a id="DLM5862813"></a>
 
@@ -326,12 +303,14 @@ This is a reprint of the Marine Mammals Protection (West Coast North Island Sanc
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2020](../2020/268-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#LMS411762) (LI 2020/268)
 
 [Marine Mammals Protection (West Coast North Island Sanctuary) Amendment Notice 2013](../2013/474-marine-mammals-protection-west-coast-north-island-sanctuary-amendment-notice.md#DLM5732809) (SR 2013/474)
