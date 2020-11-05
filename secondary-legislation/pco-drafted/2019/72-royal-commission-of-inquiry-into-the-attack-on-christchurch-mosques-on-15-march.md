@@ -1,5 +1,5 @@
 ---
-title: "Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019"
+title: "Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019"
 work: "secondary-legislation/pco-drafted/2019/72"
 number: "LI 2019/72"
 made: "2019-04-08"
@@ -8,17 +8,25 @@ gazetted: "2019-04-08"
 
 <a id="LMS183988"></a>
 
-# Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019
+# Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2020-04-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/72-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/72/en/2020-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 April 2020
+**Version as at:** 5 November 2020
+
+**Former title:** Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Order name: amended, on 5 November 2020, by [clause 5](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421249) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 Elizabeth the Second, by the Grace of God Queen of New Zealand and her Other Realms and Territories, Head of the Commonwealth, Defender of the Faith:
 
@@ -29,7 +37,7 @@ To—
 
 Greeting!
 
-We, by this Our Commission, establish the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019.
+We, by this Our Commission, establish the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019.
 
 This Order in Council constituting Our Commission is made—
 
@@ -43,6 +51,7 @@ This Order in Council constituting Our Commission is made—
 
 <details><summary>Amendment history</summary>
 
+- Preamble: amended, on 5 November 2020, by [clause 4](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421248) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
 - Preamble: amended, on 22 May 2019, by [clause 4](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201398) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
 
 </details>
@@ -53,7 +62,13 @@ This Order in Council constituting Our Commission is made—
 
 #### 1 Title
 
-This order is the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019.
+This order is the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019.
+
+<details><summary>Amendment history</summary>
+
+- Clause 1: amended, on 5 November 2020, by [clause 5](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421249) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS183993"></a>
 
@@ -67,15 +82,27 @@ This order comes into force on the day after the date of its notification in the
 
 In this order,—
 
-**inquiry** means the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 established by this order
+**inquiry** means the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 established by this order
 
 **relevant State sector agencies** means the New Zealand Security Intelligence Service, the Government Communications Security Bureau, the New Zealand Police, the New Zealand Customs Service, Immigration New Zealand, and any other agency whose functions or conduct, in the inquiry’s view, needs to be considered in order to fulfil the inquiry’s terms of reference.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **inquiry**: amended, on 5 November 2020, by [clause 6](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421251) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS183999"></a>
 
 #### 4 Royal Commission of Inquiry established
 
-The Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 is established.
+The Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 is established.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 5 November 2020, by [clause 7](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421252) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184000"></a>
 
@@ -83,10 +110,18 @@ The Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 Ma
 
 The matter of public importance that the inquiry is directed to examine is—
 
-- (a) what relevant State sector agencies knew about the activities of the individual who has been charged with offences in relation to the 15 March 2019 attack on the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch, before that attack; and
+- (a) what relevant State sector agencies knew about the activities of the individual who has been charged with offences in relation to the 15 March 2019 terrorist attack on the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch, before that terrorist attack; and
 - (b) what actions (if any) relevant State sector agencies took in light of that knowledge; and
-- (c) whether there were any additional measures that relevant State sector agencies could have taken to prevent the attack; and
-- (d) what additional measures should be taken by relevant State sector agencies to prevent such attacks in the future.
+- (c) whether there were any additional measures that relevant State sector agencies could have taken to prevent the terrorist attack; and
+- (d) what additional measures should be taken by relevant State sector agencies to prevent such terrorist attacks in the future.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(a): amended, on 5 November 2020, by [clause 8(1)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421253) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Clause 5(c): amended, on 5 November 2020, by [clause 8(2)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421253) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Clause 5(d): amended, on 5 November 2020, by [clause 8(3)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421253) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184001"></a>
 
@@ -133,9 +168,9 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 
 #### 1 Background
 
-(1) On 15 March 2019, an individual attacked the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch while worshippers were at prayer. Fifty-one people were killed and over 50 others injured, some seriously. An individual has been charged with offences in relation to the attack and awaits trial.
+(1) On 15 March 2019, an individual attacked the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch while worshippers were at prayer. Fifty-one people were killed and over 50 others injured, some seriously. An individual has been charged with offences in relation to the attack and awaits trial (footnote: On 27 August 2020, the individual was sentenced to life imprisonment without parole after pleading guilty to 51 charges of murder, 40 charges of attempted murder, and a charge of engaging in a terrorist act. These terms of reference have been updated to reflect that the nature of this offending was determined to be terrorist activity.).
 
-(2) The Government has announced that a Royal Commission will be appointed to inquire into what relevant State sector agencies knew about the individual’s activities before the attack, what, if anything, they did with that information, what measures agencies could have taken to prevent the attack, and what measures agencies should take to prevent such attacks in the future.
+(2) The Government has announced that a Royal Commission will be appointed to inquire into what relevant State sector agencies knew about the individual’s activities before the terrorist attack, what, if anything, they did with that information, what measures agencies could have taken to prevent the terrorist attack, and what measures agencies should take to prevent such terrorist attacks in the future.
 
 (3) The inquiry needs to report on these matters urgently so that the Government has an independent and authoritative report on these matters to reassure the New Zealand public, including its Muslim communities, that all appropriate measures are being taken by relevant State sector agencies to ensure their safety and protection.
 
@@ -146,6 +181,9 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 <details><summary>Amendment history</summary>
 
 - Schedule clause 1(1): replaced, on 22 May 2019, by [clause 6(1)](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201401) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
+- Schedule clause 1(1): amended, on 5 November 2020, by [clause 9(1)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 1(2): amended, on 5 November 2020, by [clause 9(2)(a)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 1(2): amended, on 5 November 2020, by [clause 9(2)(b)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
 
 </details>
 
@@ -155,10 +193,18 @@ For the purposes of [section 4](../../../act/public/2013/60-inquiries-act-2013.m
 
 The matter of public importance that the inquiry is directed to examine is—
 
-- (a) what relevant State sector agencies knew about the activities of the individual who has been charged with offences in relation to the 15 March 2019 attack on the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch, before that attack; and
+- (a) what relevant State sector agencies knew about the activities of the individual who has been charged with offences in relation to the 15 March 2019 terrorist attack on the Al-Noor Mosque and the Linwood Islamic Centre in Christchurch, before that terrorist attack; and
 - (b) what actions (if any) relevant State sector agencies took in light of that knowledge; and
-- (c) whether there were any additional measures that relevant State sector agencies could have taken to prevent the attack; and
-- (d) what additional measures should be taken by relevant State sector agencies to prevent such attacks in the future.
+- (c) whether there were any additional measures that relevant State sector agencies could have taken to prevent the terrorist attack; and
+- (d) what additional measures should be taken by relevant State sector agencies to prevent such terrorist attacks in the future.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 2(a): amended, on 5 November 2020, by [clause 9(3)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 2(c): amended, on 5 November 2020, by [clause 9(4)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 2(d): amended, on 5 November 2020, by [clause 9(5)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184009"></a>
 
@@ -166,16 +212,25 @@ The matter of public importance that the inquiry is directed to examine is—
 
 In order to achieve its purpose, the inquiry must inquire into—
 
-- (a) the individual’s activities before the attack, including—
+- (a) the individual’s activities before the terrorist attack, including—
   - (i) relevant information from his time in Australia; and
   - (ii) his arrival and residence in New Zealand; and
   - (iii) his travel within New Zealand, and internationally; and
   - (iv) how he obtained a gun licence, weapons, and ammunition; and
   - (v) his use of social media and other online media; and
   - (vi) his connections with others, whether in New Zealand or internationally; and
-- (b) what relevant State sector agencies knew about this individual and his activities before the attack, what actions (if any) they took in light of that knowledge, and whether there were any additional measures that the agencies could have taken to prevent the attack; and
-- (c) whether there were any impediments to relevant State sector agencies gathering or sharing information relevant to the attack, or acting on such information, including legislative impediments; and
-- (d) whether there was any inappropriate concentration of, or priority setting for, counter-terrorism resources by relevant State sector agencies prior to the attack.
+- (b) what relevant State sector agencies knew about this individual and his activities before the terrorist attack, what actions (if any) they took in light of that knowledge, and whether there were any additional measures that the agencies could have taken to prevent the terrorist attack; and
+- (c) whether there were any impediments to relevant State sector agencies gathering or sharing information relevant to the terrorist attack, or acting on such information, including legislative impediments; and
+- (d) whether there was any inappropriate concentration of, or priority setting for, counter-terrorism resources by relevant State sector agencies prior to the terrorist attack.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 3(a): amended, on 5 November 2020, by [clause 9(6)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 3(b): amended, on 5 November 2020, by [clause 9(7)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 3(c): amended, on 5 November 2020, by [clause 9(8)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 3(d): amended, on 5 November 2020, by [clause 9(9)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184010"></a>
 
@@ -183,11 +238,18 @@ In order to achieve its purpose, the inquiry must inquire into—
 
 The inquiry must report its findings on the following matters:
 
-- (a) whether there was any information provided or otherwise available to relevant State sector agencies that could or should have alerted them to the attack and, if such information was provided or otherwise available, how the agencies responded to any such information, and whether that response was appropriate; and
+- (a) whether there was any information provided or otherwise available to relevant State sector agencies that could or should have alerted them to the terrorist attack and, if such information was provided or otherwise available, how the agencies responded to any such information, and whether that response was appropriate; and
 - (b) the interaction amongst relevant State sector agencies, including whether there was any failure in information sharing between the relevant agencies; and
-- (c) whether relevant State sector agencies failed to anticipate or plan for the attack due to an inappropriate concentration of counter-terrorism resources or priorities on other terrorism threats; and
+- (c) whether relevant State sector agencies failed to anticipate or plan for the terrorist attack due to an inappropriate concentration of counter-terrorism resources or priorities on other terrorism threats; and
 - (d) whether any relevant State sector agency failed to meet required standards or was otherwise at fault, whether in whole or in part; and
 - (e) any other matters relevant to the purpose of the inquiry, to the extent necessary to provide a complete report.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 4(a): amended, on 5 November 2020, by [clause 9(10)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 4(c): amended, on 5 November 2020, by [clause 9(11)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184011"></a>
 
@@ -195,11 +257,19 @@ The inquiry must report its findings on the following matters:
 
 (1) The inquiry must make any recommendations it considers appropriate on the following:
 
-- (a) whether there is any improvement to information gathering, sharing, and analysis practices by relevant State sector agencies that could have prevented the attack, or could prevent such attacks in the future, including, but not limited to, the timeliness, adequacy, effectiveness, and co-ordination of information disclosure, sharing, or matching between relevant State sector agencies; and
-- (b) what changes, if any, should be implemented to improve relevant State sector agency systems, or operational practices, to ensure the prevention of such attacks in the future; and
+- (a) whether there is any improvement to information gathering, sharing, and analysis practices by relevant State sector agencies that could have prevented the terrorist attack, or could prevent such terrorist attacks in the future, including, but not limited to, the timeliness, adequacy, effectiveness, and co-ordination of information disclosure, sharing, or matching between relevant State sector agencies; and
+- (b) what changes, if any, should be implemented to improve relevant State sector agency systems, or operational practices, to ensure the prevention of such terrorist attacks in the future; and
 - (c) any other matters relevant to the above, to the extent necessary to provide a complete report.
 
 (2) To avoid doubt, recommendations may concern legislation (but not firearms legislation), policy, rules, standards, or practices relevant to the terms of reference, maintaining consistency with the widely accepted values of a democratic society.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 5(1)(a): amended, on 5 November 2020, by [clause 9(12)(a)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 5(1)(a): amended, on 5 November 2020, by [clause 9(12)(b)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 5(1)(b): amended, on 5 November 2020, by [clause 9(13)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184012"></a>
 
@@ -207,13 +277,20 @@ The inquiry must report its findings on the following matters:
 
 (1) In accordance with [section 11](../../../act/public/2013/60-inquiries-act-2013.md#DLM1566143) of the Inquiries Act 2013, the inquiry has no power to determine the civil, criminal, or disciplinary liability of any person but may, in exercising its powers and performing its duties, make findings of fault or recommendations that further steps be taken to determine liability.
 
-(2) The inquiry must not inquire into the guilt or innocence of any individual who has been, or may be, charged with offences in relation to the attack.
+(2) The inquiry must not inquire into the guilt or innocence of any individual who has been, or may be, charged with offences in relation to the terrorist attack.
 
 (3) The inquiry must not inquire into, determine, or report in an interim or final way on, any of the following matters:
 
 - (a) amendments to firearms legislation (because the Government is separately pursuing this issue):
 - (b) activity by entities or organisations outside the State sector, such as media platforms:
-- (c) how relevant State sector agencies responded to the attack on 15 March 2019, once it had begun.
+- (c) how relevant State sector agencies responded to the terrorist attack on 15 March 2019, once it had begun.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 6(2): amended, on 5 November 2020, by [clause 9(14)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+- Schedule clause 6(3)(c): amended, on 5 November 2020, by [clause 9(15)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
+
+</details>
 
 <a id="LMS184013"></a>
 
@@ -242,7 +319,7 @@ In conducting its inquiry, the inquiry is expected to consider evidence of—
 
 #### 10 Principles of inquiry
 
-(1) Subject to the need to report effectively on the matters set out in these terms of reference, the inquiry is directed to exercise its powers and perform its duties and report in such a way as to minimise the possibility that its processes or its report, or any part of it, is used by any individual or group (including the individual who has been charged with offences in relation to the attack) to promote unlawful activities, or otherwise to damage the public interest.
+(1) Subject to the need to report effectively on the matters set out in these terms of reference, the inquiry is directed to exercise its powers and perform its duties and report in such a way as to minimise the possibility that its processes or its report, or any part of it, is used by any individual or group (including the individual who has been charged with offences in relation to the terrorist attack) to promote unlawful activities, or otherwise to damage the public interest.
 
 (2) The matters the inquiry is charged with investigating directly concern the operational practices of relevant State sector agencies, including intelligence and security agencies, which are and must remain confidential in the public interest in order to ensure public safety, to avoid prejudice to the international relations of the Government of New Zealand and the entrusting of information to the Government of New Zealand on a basis of confidence, and for the maintenance of the law.
 
@@ -261,6 +338,7 @@ In conducting its inquiry, the inquiry is expected to consider evidence of—
 
 <details><summary>Amendment history</summary>
 
+- Schedule clause 10(1): amended, on 5 November 2020, by [clause 9(16)](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421255) of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020 (LI 2020/281).
 - Schedule clause 10(4): amended, on 22 May 2019, by [clause 6(2)](105-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS201401) of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2019 (LI 2019/105).
 
 </details>
@@ -308,7 +386,7 @@ Date of notification in *Gazette*: 8 April 2019.
 
 ### 1 General
 
-This is a reprint of the Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Order 2019 that incorporates all the amendments to that order as at the date of the last amendment to it.
+This is a reprint of the Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Order 2019 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -319,6 +397,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Royal Commission of Inquiry into the Terrorist Attack on Christchurch Mosques on 15 March 2019 Amendment Order (No 2) 2020](../2020/281-royal-commission-of-inquiry-into-the-terrorist-attack-on-christchurch-mosques.md#LMS421240) (LI 2020/281)
 
 [Royal Commission of Inquiry into the Attack on Christchurch Mosques on 15 March 2019 Amendment Order 2020](../2020/67-royal-commission-of-inquiry-into-the-attack-on-christchurch-mosques-on-15-march.md#LMS334933) (LI 2020/67)
 
