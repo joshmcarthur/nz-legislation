@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 6 November 2020
 
 **Assent:** 19 August 2000
 
@@ -123,6 +123,7 @@ The object of this Act is—
 - (c) consultation (whether or not under a collective agreement) between an employer and its employees, including any union representing the employees, about the employees' collective employment interests, including the effect on employees of changes to the employer's business:
 - (d) a proposal by an employer that might impact on the employer's employees, including a proposal to contract out work otherwise done by the employees or to sell or transfer all or part of the employer's business:
 - (e) making employees redundant:
+- (ea) making pay equity claims, responding to pay equity claims, and participating in the pay equity claim resolution process under [Part 4](../1972/118-equal-pay-act-1972.md#LMS427058) of the Equal Pay Act 1972:
 - (f) access to a workplace by a representative of a union:
 - (g) communications or contacts between a union and an employer relating to any secret ballots held for the purposes of bargaining for a collective agreement.
 
@@ -141,6 +142,7 @@ The object of this Act is—
 - Section 4(1D): inserted, on 6 March 2015, by [section 4](../2014/61-employment-relations-amendment-act-2014.md#DLM5160213) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 4(4)(ba): inserted, on 1 December 2004, by [section 5(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 4(4)(bb): inserted, on 1 December 2004, by [section 5(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 4(4)(ea): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 4(6): added, on 1 December 2004, by [section 5(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -152,15 +154,17 @@ The object of this Act is—
 A party to an employment relationship who fails to comply with the duty of good faith in [section 4(1)](#DLM58328) is liable to a penalty under this Act if—
 
 - (a) the failure was deliberate, serious, and sustained; or
-- (b) the failure was intended to undermine—
-  - (i) bargaining for an individual employment agreement or a collective agreement; or
-  - (ii) an individual employment agreement or a collective agreement; or
-  - (iii) an employment relationship; or
+- (b) the failure was intended to—
+  - (i) undermine bargaining for an individual employment agreement or a collective agreement; or
+  - (ii) undermine an individual employment agreement or a collective agreement; or
+  - (iii) undermine an employment relationship; or
+  - (iv) undermine the pay equity claim resolution process under [Part 4](../1972/118-equal-pay-act-1972.md#LMS427058) of the Equal Pay Act 1972; or
 - (c) the failure was a breach of [section 59B](#DLM59131) or [section 59C](#DLM59133).
 
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 1 December 2004, by [section 6](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315918) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 4A(b): replaced, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -270,7 +274,7 @@ In this Act, unless the context otherwise requires,—
 **employment standards** means any of the following:
 
 - (a) the requirements of any of [sections 64](#DLM59155), [69Y](#DLM1940663), [69ZD](#DLM1940671), [69ZE](#DLM1940672), and [130](#DLM60375):
-- (b) the provisions of the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
+- (b) the requirements of [section 2AAC(a)](../1972/118-equal-pay-act-1972.md#LMS427128) and [2A](../1972/118-equal-pay-act-1972.md#DLM408034) of the Equal Pay Act 1972:
 - (c) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (d) the requirements of [sections 81](../2003/129-holidays-act-2003.md#DLM237190) and [82](../2003/129-holidays-act-2003.md#DLM237191) of the Holidays Act 2003:
 - (e) the minimum entitlements under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
@@ -347,6 +351,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 5 **employment standards** paragraph (b): replaced, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 5  **Judge**: amended, on 1 March 2017, by [section 4(1)](../2016/62-employment-relations-amendment-act-no-2-2016.md#DLM6944129) of the Employment Relations Amendment Act (No 2) 2016 (2016 No 62).
@@ -1047,7 +1052,9 @@ The object of this Part is—
 - (a) opposition or objection in principle to—
   - (i) bargaining for, or being a party to, a collective agreement; or
   - (ii) including rates of wages or salary in a collective agreement; or
-- (b) disagreement about including a bargaining fee clause under [Part 6B](#DLM59913) in a collective agreement.
+- (b) disagreement about including a bargaining fee clause under [Part 6B](#DLM59913) in a collective agreement; or
+- (c) the existence of an unsettled pay equity claim between an employer and a claimant under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); or
+- (d) the existence of a requirement to review a pay equity claim settlement under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769).
 
 (3) For the purposes of subsection (1), opposition to concluding a multi-employer collective agreement is a genuine reason not to conclude a collective agreement if that opposition is based on reasonable grounds.
 
@@ -1058,6 +1065,8 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 6 May 2019, by [section 14](../2018/53-employment-relations-amendment-act-2018.md#LMS8134) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 33(2)(c): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 33(2)(d): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -1523,7 +1532,7 @@ A member of the Authority who facilitates collective bargaining must not be the 
 
 #### 50F Statements made by parties during facilitation
 
-(1) A statement made by a party for the purposes of facilitation is not admissible against the party in proceedings under this Act.
+(1) A statement made by a party for the purposes of facilitation is not admissible against the party in proceedings under this Act or under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769).
 
 (2) A party may make a public statement about facilitation only if—
 
@@ -1533,6 +1542,7 @@ A member of the Authority who facilitates collective bargaining must not be the 
 <details><summary>Amendment history</summary>
 
 - Section 50F: inserted, on 1 December 2004, by [section 14](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315930) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 50F(1): replaced, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -5948,15 +5958,19 @@ If a strike or lockout occurs, the employer of the employees participating in th
 
 (3) Before the Minister approves a code of employment practice, the Minister must consult, or be satisfied that there has been consultation, with such persons and organisations as the Minister thinks appropriate, including relevant employer and employee interests.
 
-(4) The purpose of a code of employment practice is to provide guidance on the application of this Act—
+(4) The purpose of a code of employment practice is to provide guidance on the application of any of the Acts specified in [section 223(1)](#DLM61444) or any regulations made under those Acts—
 
 - (a) generally; or
 - (b) in relation to particular types of situations; or
 - (c) in relation to particular parts or areas of the employment environment.
 
+(5) A code of employment practice approved under this section is not a legislative instrument but is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
 <details><summary>Amendment history</summary>
 
 - Section 100A: inserted, on 1 December 2004, by [section 36](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316424) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 100A(4): amended, on 6 November 2020, by [section 27(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86560) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 100A(5): inserted, on 6 November 2020, by [section 27(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86560) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -5974,16 +5988,20 @@ A code of practice may be amended or revoked in the same manner as the code is a
 
 <a id="DLM60309"></a>
 
-#### 100C Authority or court may have regard to code of practice
+#### 100C Authority or court may have regard to code of employment practice
 
-The Authority or the court may, in determining any matter within its jurisdiction, have regard to a code of employment practice that—
+(1) A code of employment practice is admissible in any civil or criminal proceedings as evidence of whether the enactment to which it relates has been complied with.
 
-- (a) was in force at the relevant time; and
-- (b) in the form in which it was then in force, related to the circumstances before the Authority or the court.
+(2) The Authority or a court may—
+
+- (a) have regard to the code as evidence of compliance with the provisions of the enactment to which it relates; and
+- (b) rely on the code in determining what is required to comply with those provisions.
+
+2015 No 70 [s 226](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977227)
 
 <details><summary>Amendment history</summary>
 
-- Section 100C: inserted, on 1 December 2004, by [section 36](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316424) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 100C: replaced, on 6 November 2020, by [section 28](../2020/45-equal-pay-amendment-act-2020.md#LMS86562) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -7063,6 +7081,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
   - (iii) any terms of settlement or decision that [section 151](#DLM60926) provides may be enforced by compliance order; or
   - (iiia) an enforceable undertaking that [section 223C(1)](#DLM3641391) provides may be enforced by compliance order; or
   - (iiib) an improvement notice that [section 223D(6)](#DLM3641367) provides may be enforced by compliance order; or
+  - (iiic) any terms of a pay equity claim settlement under [section 13ZH](../1972/118-equal-pay-act-1972.md#LMS427332) of the Equal Pay Act 1972; or
   - (iv) a demand notice that [section 225(4)](#DLM61450) provides may be enforced by compliance order; or
   - (v) [sections 73](../2020/40-public-service-act-2020.md#LMS356914) and [74](../2020/40-public-service-act-2020.md#LMS219486) of the Public Service Act 2020 and [sections 597](../2020/38-education-and-training-act-2020.md#LMS242159) and [600](../2020/38-education-and-training-act-2020.md#LMS267849) of the Education and Training Act 2020; or
   - (vi) [sections 76 to 80](../2020/40-public-service-act-2020.md#LMS219488) of the Public Service Act 2020 and [sections 585 to 596](../2020/38-education-and-training-act-2020.md#LMS242157) and [660](../2020/38-education-and-training-act-2020.md#LMS267863) of the Education and Training Act 2020; or
@@ -7092,6 +7111,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 - Section 137(1)(a)(ii): amended, on 1 April 2009, by [section 9](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1229737) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 137(1)(a)(iiia): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 137(1)(a)(iiic): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 137(1)(a)(v): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 137(1)(a)(vi): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
@@ -8519,6 +8539,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
   - (i) under this Act for a breach of an employment agreement:
   - (ii) under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the Authority):
   - (iia) under the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
+  - (iib) under [section 18](../1972/118-equal-pay-act-1972.md#DLM408312) of the Equal Pay Act 1972:
   - (iii) under [section 76](../2003/129-holidays-act-2003.md#DLM237184) of the Holidays Act 2003:
   - (iiia) under [section 25](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601000) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016:
   - (iv) under [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983:
@@ -8530,10 +8551,19 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (qa) disputes about an invention made by an employee (either alone or jointly with any other person) or any patent granted, or to be granted, in respect of that invention:
 - (qb) reviews under [section 30](../2013/68-patents-act-2013.md#DLM1419254) of the Patents Act 2013:
 - (qc) determining whether an employer has complied with [section 30D](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6808508) of the Parental Leave and Employment Protection Act 1987:
+- (qd) all matters arising under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) and, in particular,—
+  - (i) determining equal pay claims and unlawful discrimination claims:
+  - (ii) determining disputes as to whether a pay equity claim is arguable:
+  - (iii) determining disputes as to whether work is comparable work for the purpose of assessing a pay equity claim:
+  - (iv) determining disputes as to whether work is in fact undervalued:
+  - (v) fixing remuneration that is consistent with pay equity under that Act:
+  - (vi) determining whether the terms and conditions of employment in an employee’s employment agreement are more or less favourable than the terms and conditions of employment in a pay equity claim settlement for the purposes of [section 13ZM](../1972/118-equal-pay-act-1972.md#LMS427344) of that Act:
+  - (vii) determining whether to provide for recovery of an amount of remuneration for past work, and the amount to provide, under [section 13ZZD](../1972/118-equal-pay-act-1972.md#LMS427385) of that Act:
+  - (viii) determining the applicable start date for the purposes of [section 13ZZE](../1972/118-equal-pay-act-1972.md#LMS427390) of that Act:
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
-(2) Except as provided in subsection (1)(ca), (cb), (d), (da), and (f), the Authority does not have jurisdiction to make a determination about any matter relating to—
+(2) Except as provided in subsection (1)(ca), (cb), (d), (da), (f), and (qd), the Authority does not have jurisdiction to make a determination about any matter relating to—
 
 - (a) bargaining; or
 - (b) the fixing of new terms and conditions of employment.
@@ -8557,13 +8587,15 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - Section 161(1)(la): repealed, on 12 December 2018, by [section 35(1)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
 - Section 161(1)(m)(iia): inserted, on 1 July 2017, by [section 20(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269172) of the Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24).
 - Section 161(1)(m)(iia): amended, on 7 August 2020, by [section 23(2)(b)](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725) of the Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50).
+- Section 161(1)(m)(iib): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qc): inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 161(1)(qd): inserted, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 161(2): amended, on 6 November 2020, by [section 33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 161(2): amended, on 12 December 2018, by [section 35(2)](../2018/53-employment-relations-amendment-act-2018.md#LMS8163) of the Employment Relations Amendment Act 2018 (2018 No 53).
-- Section 161(2): amended, on 6 March 2015, by [section 66(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
 </details>
@@ -13882,6 +13914,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Support Workers (Pay Equity) Settlements Amendment Act 2020 (2020 No 50): [section 23](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178725)
+
+Equal Pay Amendment Act 2020 (2020 No 45): [sections 27](../2020/45-equal-pay-amendment-act-2020.md#LMS86560), [28](../2020/45-equal-pay-amendment-act-2020.md#LMS86562), [33](../2020/45-equal-pay-amendment-act-2020.md#LMS86563)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
