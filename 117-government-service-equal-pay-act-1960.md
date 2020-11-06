@@ -9,9 +9,9 @@ assent: "1960-10-26"
 
 # Government Service Equal Pay Act 1960
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/117-government-service-equal-pay-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/117-government-service-equal-pay-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/117/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1960/117-government-service-equal-pay-act-1960.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1960/117-government-service-equal-pay-act-1960.md) · [Official version](https://www.legislation.govt.nz/act/public/1960/117/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 6 November 2020
 
 **Assent:** 27 October 1960
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Kawa Mataaho.
+
+<details><summary>Amendment history</summary>
+
+- Government Service Equal Pay Act 1960: repealed, on 6 November 2020, by [section 34](../2020/45-equal-pay-amendment-act-2020.md#LMS86565) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 An Act to make provision for the application to the Government service of the principle that women should receive the same pay as men where they do equal work under equal conditions
 
@@ -88,6 +94,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Equal Pay Amendment Act 2020 (2020 No 45): [section 34](../2020/45-equal-pay-amendment-act-2020.md#LMS86565)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
