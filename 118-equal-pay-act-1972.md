@@ -9,9 +9,9 @@ assent: "1972-10-19"
 
 # Equal Pay Act 1972
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/118-equal-pay-act-1972.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1972/118-equal-pay-act-1972.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1972/118-equal-pay-act-1972.md) · [Official version](https://www.legislation.govt.nz/act/public/1972/118/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 6 November 2020
 
 **Assent:** 20 October 1972
 
@@ -31,6 +31,16 @@ An Act to make provision for the removal and prevention of discrimination, based
 
 This Act may be cited as the Equal Pay Act 1972.
 
+<a id="LMS427055"></a>
+
+## Part 1 Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 6 November 2020, by [section 4](../2020/45-equal-pay-amendment-act-2020.md#LMS86447) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
 <a id="DLM407775"></a>
 
 #### 2 Interpretation
@@ -39,84 +49,128 @@ This Act may be cited as the Equal Pay Act 1972.
 
 **agreement** means any agreement specified in paragraph (d) or paragraph (e) of the definition of the term instrument
 
-**agricultural workers order** means any order made under Part 3 of the Agricultural Workers Act 1962
-
-**apprenticeship order** means any apprenticeship order within the meaning of the Apprenticeship Act 1983
-
 **appropriate authority**, in relation to any instrument, means the authority having jurisdiction under any Act to fix rates of remuneration payable under that instrument
-
-**award** means an award made under the Industrial Relations Act 1973 or any corresponding former Act, the Aircrew Industrial Tribunal Act 1971, or the Agricultural Workers Act 1977; and includes an agreement deemed to be an award by section 33(2) of the Agricultural Workers Act 1977
 
 **court** means the Employment Court constituted under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
-**employee** has the same meaning as in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316); but does not include—
+**employee** has the same meaning as in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
 
-- (a) any person whose rate of remuneration is fixed under the [Public Service Act 2020](../2020/40-public-service-act-2020.md#LMS106157):
+- (a) *\[Repealed\]*
 - (b) *\[Repealed\]*
-- (c) any person whose rate of remuneration is fixed under section 52 of the Hospitals Act 1957 (as substituted by section 4(1) of the Hospitals Amendment Act 1976):
+- (c) *\[Repealed\]*
 - (d) *\[Repealed\]*
 - (e) *\[Repealed\]*
 
 **employer** means any person employing an employee or employees
 
+**employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
 **Employment Relations Authority** means the Employment Relations Authority established by [section 156](../2000/24-employment-relations-act-2000.md#DLM60932) of the Employment Relations Act 2000
 
 **equal pay** means a rate of remuneration for work in which rate there is no element of differentiation between male employees and female employees based on the sex of the employees
 
-**first increment date** means—
-
-- (a) in relation to any award, the first increment date determined under subsection (2) of [section 6](#DLM408050):
-- (b) in relation to any other instrument, the first increment date determined under the said subsection (2), as applied to such instruments by [section 7](#DLM408055)
-
-**industrial agreement** means an industrial agreement made under the Industrial Conciliation and Arbitration Act 1954 and includes a collective agreement made under the Industrial Relations Act 1973 and a collective agreement made under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)
+**equal pay claim** means a claim that an employer has breached [section 2AAC(a)](#LMS427128)
 
 **Inspector** means a Labour Inspector designated under [section 223](../2000/24-employment-relations-act-2000.md#DLM61444) of the Employment Relations Act 2000
 
-**instrument** means—
+**pay equity claim** means a claim that an employer has breached [section 2AAC(b)](#LMS427128)
 
-- (a) any award, industrial agreement, or apprenticeship order:
-- (b) any agreement under section 141 of the Industrial Relations Act 1973:
-- (ba) any agreement filed with the Registrar of the court under section 141 of the Industrial Relations Act 1973:
-- (c) any agricultural workers order, waterfront industry order, or any order or determination fixing rates of remuneration made by any court or tribunal or employing authority under any enactment:
-- (d) any collective or ruling rates agreement, whether in writing or not, made between a workers' union and an employer or an employers' union or a society or body of employers:
-- (e) any other agreement, whether in writing or not, made between an employee and an employer or an employers' union or a society or body of employers, or between a group of employees and an employer or an employers' union or a society or body of employers; and includes an employment contract within the meaning of the Employment Contracts Act 1991:
-- (f) any decision, whether recorded in writing or not, made by an employer fixing the rate of remuneration for an individual employee or a group of 2 or more employees; and for the purposes of this Act the employer and the employee or, as the case may be, each of the employees who are members of that group shall be deemed to be parties to the instrument
+**pay equity claim settlement** means a settlement of a pay equity claim that is recorded—
+
+- (a) in a written agreement between the parties as described in [section 13ZH(3)](#LMS427332); or
+- (b) in a determination of the Authority or the Court as described in [section 13ZH(1)(b)(ii)](#LMS427332)
+
+**predominantly performed by female employees** has the meaning set out in [section 13F(2)](#LMS427254)
 
 **remuneration**, in relation to any employee, means the salary or wages actually and legally payable to that employee; and includes—
 
 - (a) time and piece wages and overtime and bonus and other special payments:
-- (b) allowances, fees, commission, and every other emolument, whether in 1 sum or several sums, and whether paid in money or not
+- (b) allowances, fees, commission, and every other emolument, whether in 1 sum or several sums, and whether paid in money or not.
 
-**waterfront industry order** means a principal order made under the Waterfront Industry Commission Act 1976.
+(2) Nothing in this Act shall apply with respect to any employment agreement that fixes a rate of remuneration that is special to an employee by reason of special qualifications, experience, or other qualities possessed by that employee and does not involve any discrimination in relation to that employee or any other employee based on the sex of the employee.
 
-(2) Nothing in this Act shall apply with respect to any agreement specified in paragraph (e) of the definition of the term instrument in subsection (1) made between an individual employee and an individual employer, or any decision under paragraph (f) of that definition made in respect of an individual employee, which fixes a rate of remuneration that is special to that employee by reason of special qualifications, experience, or other qualities possessed by that employee and does not involve any discrimination in relation to that employee or any other employee based on the sex of the employee.
+(3) Any term or expression used but not defined in this Act has the meaning given to it in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **apprenticeship order**: amended, on 1 November 1983, pursuant to section 58(2) of the Apprenticeship Act 1983 (1983 No 16).
-- Section 2(1) **award**: replaced, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 2(1) **agricultural workers order**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **apprenticeship order**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **award**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **Commission**: repealed, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 2(1) **court**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **employee**: amended, on 6 November 2020, by [section 5(2)(a)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **employee**: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **employee** paragraph (a): replaced, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
-- Section 2(1) **employee** paragraph (a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 2(1) **employee** paragraph (a): repealed, on 6 November 2020, by [section 5(2)(b)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **employee** paragraph (b): repealed, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 2(1) **employee** paragraph (c): amended, on 1 December 1976, pursuant to section 4(1) of the Hospitals Amendment Act 1976 (1976 No 54).
+- Section 2(1) **employee** paragraph (c): repealed, on 6 November 2020, by [section 5(2)(b)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **employee** paragraph (d): repealed, on 1 April 1988, by [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 (1988 No 20).
 - Section 2(1) **employee** paragraph (e): repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 2(1) **employer**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 2(1) **employment agreement**: inserted, on 6 November 2020, by [section 5(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **Employment Relations Authority**: inserted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 2(1) **Employment Tribunal**: repealed, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **industrial agreement**: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **industrial agreement**: amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 2(1) **equal pay claim**: inserted, on 6 November 2020, by [section 5(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **first increment date**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **industrial agreement**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 2(1) **Inspector**: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 2(1) **instrument** paragraph (b): amended, on 8 March 1974, pursuant to section 234(c) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 2(1) **instrument** paragraph (ba): inserted, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 2(1) **instrument** paragraph (ba): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 2(1) **instrument** paragraph (e): amended, on 15 May 1991, by section 2(2) of the Equal Pay Amendment Act 1991 (1991 No 25).
-- Section 2(1) **instrument** paragraph (f): inserted, on 14 November 1976, by [section 2(1)](../1976/49-equal-pay-amendment-act-1976.md#DLM439117) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 2(1) **waterfront industry order**: amended, on 1 August 1987, pursuant to section 2(3) of the Waterfront Industry Commission Amendment Act 1987 (1987 No 82).
-- Section 2(2): amended, on 14 November 1976, by [section 2(2)](../1976/49-equal-pay-amendment-act-1976.md#DLM439117) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 2(1) **instrument**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **pay equity claim**: inserted, on 6 November 2020, by [section 5(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **pay equity claim settlement**: inserted, on 6 November 2020, by [section 5(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **predominantly performed by female employees**: inserted, on 6 November 2020, by [section 5(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(1) **waterfront industry order**: repealed, on 6 November 2020, by [section 5(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(2): amended, on 6 November 2020, by [section 5(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 2(3): inserted, on 6 November 2020, by [section 5(5)](../2020/45-equal-pay-amendment-act-2020.md#LMS86462) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427126"></a>
+
+#### 2AAA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS427216) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AAA: inserted, on 6 November 2020, by [section 6](../2020/45-equal-pay-amendment-act-2020.md#LMS86465) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427224"></a>
+
+#### 2AAB Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AAB: inserted, on 6 November 2020, by [section 6](../2020/45-equal-pay-amendment-act-2020.md#LMS86465) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427056"></a>
+
+## Part 2 Key provisions
+
+<details><summary>Amendment history</summary>
+
+- Part 2 heading: inserted, on 6 November 2020, by [section 7](../2020/45-equal-pay-amendment-act-2020.md#LMS86468) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427128"></a>
+
+#### 2AAC Differentiation in rates of remuneration prohibited
+
+An employer must ensure that—
+
+- (a) there is no differentiation, on the basis of sex, between the rates of remuneration offered and afforded by the employer to employees of the employer who perform the same, or substantially similar, work; and
+- (b) there is no differentiation, on the basis of sex, between the rates of remuneration offered and afforded by the employer for work that is exclusively or predominantly performed by female employees and the rate of remuneration that would be paid to male employees who—
+  - (i) have the same, or substantially similar, skills, responsibility, and experience; and
+  - (ii) work under the same, or substantially similar, conditions, and with the same, or substantially similar, degrees of effort.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AAC: inserted, on 6 November 2020, by [section 7](../2020/45-equal-pay-amendment-act-2020.md#LMS86468) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -126,12 +180,50 @@ This Act may be cited as the Equal Pay Act 1972.
 
 (1) No employer shall refuse or omit to offer or afford any person the same terms of employment, conditions of work, fringe benefits, and opportunities for training, promotion, and transfer as are made available for persons of the same or substantially similar qualifications employed in the same or substantially similar circumstances on work of that description by reason of the sex of that person.
 
-(2) Where an employee would be entitled to make a complaint in respect of a breach of this section or make a complaint under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211), the employee may choose 1 of those entitlements but not both.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 2A: inserted, on 15 May 1991, by section 3(1) of the Equal Pay Amendment Act 1991 (1991 No 25).
-- Section 2A(2): amended, on 1 February 1994, by [section 145](../1993/82-human-rights-act-1993.md#DLM305710) of the Human Rights Act 1993 (1993 No 82).
+- Section 2A(2): repealed, on 6 November 2020, by [section 8](../2020/45-equal-pay-amendment-act-2020.md#LMS86469) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427131"></a>
+
+#### 2B Choice of proceedings
+
+(1) Where the circumstances giving rise to an unlawful discrimination claim, an equal pay claim, or a pay equity claim by an employee are such that the employee would also be entitled to make a complaint under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211), or pursue a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the employee may take 1, but not more than 1, of the following steps:
+
+- (a) the employee may pursue a claim under this Act; or
+- (b) the employee may make a complaint under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); or
+- (c) the employee may apply to the Authority for resolution of a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(2) For the purposes of subsection (1)(a), an employee pursues a claim under this Act if,—
+
+- (a) in the case of an unlawful discrimination claim, the employee makes a complaint under [section 2A](#DLM408034); and
+- (b) in the case of an equal pay claim, the employee commences proceedings for recovery of remuneration under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000 (as provided for in [section 13(2)](#DLM408080)); and
+- (c) in the case of a pay equity claim raised by an individual employee, the employee—
+  - (i) files an application with the Authority under [section 13ZY(1)(d)](#LMS427374) for the Authority to fix remuneration; or
+  - (ii) settles the claim in accordance with [section 13ZH(1)(a)](#LMS427332); or
+  - (iii) accepts an offer of the benefit of the pay equity claim settlement made under [section 13ZL(4)](#LMS427342); and
+- (d) in the case of a pay equity claim raised by 1 or more unions, the employee—
+  - (i) is covered by the union-raised claim at the time when the claimant—
+    - (A) files an application with the Authority under [section 13ZY(1)(d)](#LMS427374) for the Authority to fix remuneration; or
+    - (B) settles the claim in accordance with [section 13ZH(1)(a)](#LMS427332); or
+  - (ii) accepts an offer of the benefit of the pay equity claim settlement made under [section 13ZL(2) or (5)](#LMS427342).
+
+(3) For the purposes of subsection (1)(b), an employee makes a complaint when proceedings in relation to that complaint are commenced by the complainant or the Human Rights Commission.
+
+(4) If an employee pursues a claim under this Act, the employee may not exercise or continue to exercise any rights in relation to the subject matter of that claim that the employee may have under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) or under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(5) If an employee makes a complaint referred to in subsection (1)(b), the employee may not exercise or continue to exercise any rights in relation to the subject matter of the complaint that the employee may have under this Act or under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(6) If an employee applies to the Authority for resolution of a personal grievance under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the employee may not exercise or continue to exercise any rights in relation to the subject matter of that personal grievance that the employee may have under this Act or under the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211).
+
+<details><summary>Amendment history</summary>
+
+- Section 2B: inserted, on 6 November 2020, by [section 9](../2020/45-equal-pay-amendment-act-2020.md#LMS86471) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -139,197 +231,109 @@ This Act may be cited as the Equal Pay Act 1972.
 
 #### 3 Criteria to be applied
 
-(1) Subject to the provisions of this section, in determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration of male employees and female employees for any work or class of work payable under any instrument, and for the purpose of making the determinations specified in subsection (1) of [section 4](#DLM408038), the following criteria shall apply:
+(1) In determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration of male employees and female employees for any work, the following criteria shall apply:
 
 - (a) for work which is not exclusively or predominantly performed by female employees—
   - (i) the extent to which the work or class of work calls for the same, or substantially similar, degrees of skill, effort, and responsibility; and
   - (ii) the extent to which the conditions under which the work is to be performed are the same or substantially similar:
-- (b) for work which is exclusively or predominantly performed by female employees, the rate of remuneration that would be paid to male employees with the same, or substantially similar, skills, responsibility, and service performing the work under the same, or substantially similar, conditions and with the same, or substantially similar, degrees of effort.
+- (b) for work which is exclusively or predominantly performed by female employees, the rate of remuneration that would be paid to male employees with the same, or substantially similar, skills, responsibility, and experience performing the work under the same, or substantially similar, conditions and with the same, or substantially similar, degrees of effort.
 
-(2) In determining whether there exists an element of differentiation, based on the sex of the employees, in the rates of remuneration for male employees and female employees for any work or class of work, no account shall be taken of any provision in any Act or Order in Council which limits the work female employees may perform.
+(2) *\[Repealed\]*
 
-(3) Subject to any such provision in any Act or Order in Council and to [sections 4 to 8](#DLM408038), no instrument coming into force after 31 March 1973 shall contain classifications of work that differentiate, on the basis of the sex of the employees, in the work which male employees or female employees may perform.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 6 November 2020, by [section 10(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86472) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(1): amended, on 6 November 2020, by [section 10(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86472) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(1)(b): amended, on 6 November 2020, by [section 10(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86472) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(2): repealed, on 6 November 2020, by [section 10(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86472) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 3(3): repealed, on 6 November 2020, by [section 10(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86472) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 <a id="DLM408038"></a>
 
 #### 4 Determination of equal pay
 
-(1) Where any instrument in force at the passing of this Act or coming into force before 1 April 1973 makes separate provision for the remuneration of female employees or makes provision for the remuneration of female employees only, then, subject to subsection (5) and to [section 5](#DLM408046), and notwithstanding anything in any other Act, the following determinations shall be made not later than the first increment date for the purpose of implementing equal pay, namely:
-
-- (a) the classifications of the work performed by those female employees in relation to work performed by male employees, those classifications being determined in accordance with the criteria set out in [section 3](#DLM408037); and
-- (b) the rates of remuneration that would represent equal pay for each such classification, those rates being determined in accordance with the criteria set out in [section 3](#DLM408037); and
-- (c) the minimum percentage, determined,—
-  - (i) in the case of any award to which [section 6](#DLM408050) applies, in accordance with the said section 6; or
-  - (ii) in the case of any other instrument, in accordance with the said [section 6](#DLM408050) as applied to that other instrument by [section 7](#DLM408055),—
-- that the rate of remuneration for female employees in each classification shall bear, on the first, second, third, fourth, and fifth increment dates (as determined pursuant to the said [section 6](#DLM408050)), respectively, to the rate of remuneration for male employees in relation to whom the classification has been made in accordance with the criteria set out in [section 3](#DLM408037).
-
-(2) The determinations required by subsection (1) shall be made as follows:
-
-- (a) in the case of any award, industrial agreement,  agreement under section 8 of the Labour Disputes Investigation Act 1913, or agreement filed with the Registrar of the court under section 141 of the Industrial Relations Act 1973, the determinations shall be made by the parties to the instrument or their representatives:
-- (b) in the case of any apprenticeship order, the determinations shall be made by the court of its own motion or on the recommendation of the New Zealand Apprenticeship Committee having jurisdiction in respect of that order:
-- (c) in the case of any agricultural workers order—
-  - (i) the determinations may be made by an Order in Council giving effect to an agreement reached by the parties referred to in section 16 of the Agricultural Workers Act 1962; or
-  - (ii) where an agreement is not reached by those parties and the matter is referred to the court under section 17 of that Act, the determinations may be made by an Order in Council giving effect to any recommendation made by the court pursuant to the said section 17:
-- (d) in the case of any waterfront industry order, the determinations shall be made by the Waterfront Industry Tribunal pursuant to section 15 or, as the case may be, section 16 of the Waterfront Industry Commission Act 1976 on application made pursuant to section 18 of that Act:
-- (e) in the case of any instrument made pursuant to any enactment by any court or tribunal or employing authority (not being an instrument to which any of the foregoing provisions of this subsection apply), the determinations shall be made by that court or tribunal or employing authority or by the parties to the instrument or their representatives, as the case may be, in accordance with the provisions of that enactment:
-- (f) in the case of any agreement (not being an agreement to which any of the foregoing provisions of this subsection apply), the determinations shall be made by the parties to the agreement.
-
-(2A) Where the remuneration for any employee or group of employees is payable pursuant to any instrument specified in paragraph (f) of the definition of the term instrument in [section 2(1)](#DLM407775), the employer shall, at the request of the employee, or, as the case may be, of any employee who is a member of the group to which the instrument applies, supply to the employee all information that is relevant for the purpose of implementing this Act as to any right or benefit provided for the employee by the instrument.
-
-(3) If the provisions of subsection (1) are not complied with before the first increment date (as so defined), then, subject to [section 5](#DLM408046), the court, on the application of any party to the instrument, or his representative, or, as the case may be, of the appropriate authority, or of an Inspector, shall make the determinations specified in subsection (1).
-
-(4) For the purpose of giving effect to the provisions of this Act in relation to any instrument other than an award, the court, on the application of any party to the instrument or his representative, or, as the case may be, of the appropriate authority, or of an Inspector, may, notwithstanding anything in any other enactment or in any rule of law, amend the instrument to the extent necessary, and the instrument as so amended shall have effect accordingly.
-
-(4A) For the purpose of giving effect to the provisions of this Act in relation to any award the currency of which has not expired or which is continuing in force under section 171 of the Labour Relations Act 1987 or, as the case may be, under section 42 of the Aircrew Industrial Tribunal Act 1971, the court, on the application of either or both of the duly authorised agents of the parties to the dispute of interest that was settled by the award, may, notwithstanding anything in any other enactment or in any rule of law, amend the award to the extent necessary, and the award as so amended shall have effect accordingly.
-
-(4B) Where any meetings of representatives of the parties to an award are held under the chairmanship of a conciliator for the purpose of giving effect to the provisions of this Act in relation to any award to which subsection (4A) applies, those representatives, not exceeding the number who if they were assessors appointed to a conciliation council would be entitled to be paid remuneration, shall be paid remuneration as if they were such assessors.
-
-(4C) After the commencement of the Industrial Relations Act 1973—
-
-- (a) the references to the court in subsections (4) and (4A) shall be read as references to the Commission:
-- (b) the reference to an indiustrial dispute in subsection (4A) shall be read as a reference to a dispute of interest:
-- (c) the reference to a Conciliation Commissioner in subsection (4B) shall be read as a reference to a conciliator:
-- (d) the reference to a Council of Conciliation in subsection (4B) shall be read as a reference to a conciliation council.
-
-(5) Nothing in this section shall apply with respect to any instrument which on 31 March 1973 provides for equal pay.
-
 <details><summary>Amendment history</summary>
 
-- Section 4(2)(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 4(2)(a): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(2)(d): amended, on 1 August 1987, by section 2(3) of the Waterfront Industry Commission Amendment Act 1987 (1987 No 82).
-- Section 4(2)(d): amended, on 1 April 1977, pursuant to section 62(a) of the Waterfront Industry Commission Act 1976 (1976 No 72).
-- Section 4(2A): inserted, on 14 November 1976, by [section 3](../1976/49-equal-pay-amendment-act-1976.md#DLM439118) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 4(3): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 4(4): replaced, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4): amended, on 17 April 1978, by section 6(3)(a) of the Industrial Relations Amendment Act 1977 (1977 No 108).
--
-- Section 4(4A): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4A): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 4(4A): amended, on 8 March 1974, by [section 4(4C)(b)](#DLM408038).
-- Section 4(4B): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 4(4B): amended, on 8 March 1974, by [section 4(4C)(c)](#DLM408038).
-- Section 4(4B): amended, on 8 March 1974, by [section 4(4C)(d)](#DLM408038).
-- Section 4(4C): inserted, on 2 October 1973, by section 2 of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 4: repealed, on 6 November 2020, by [section 11](../2020/45-equal-pay-amendment-act-2020.md#LMS86473) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408046"></a>
 
 #### 5 Interim increases
 
-(1) Where the provisions of subsection (1) of [section 4](#DLM408038) have not been complied with in relation to any instrument before the first increment date, the court, may, if it thinks fit, on the application of any party to the instrument, or his representative, order that there shall be payable to every female employee whose rate of remuneration is fixed by the instrument, as an interim increase in remuneration towards the implementation of equal pay, an increase in remuneration at such rate as the court determines, and that increase shall be deemed to have come into force on the first increment date.
-
-(2) If the question of the implementation of equal pay in relation to any instrument is before a conciliation council and the conciliator is satisfied at any time on or before the first increment date that the parties are unable to agree on that question, he shall forthwith notify the Registrar of the court, and the court may make an order under subsection (1) granting an interim increase in remuneration as if application had been made to the court under that subsection.
-
-(3) For the purpose of determining any such interim increase, the court may make an interim classification of the work performed by the female employee, and may have regard to such other matters as the court considers relevant.
-
 <details><summary>Amendment history</summary>
 
-- Section 5(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 5(2): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 5(2): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(f) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(g) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 5(2): amended, on 8 March 1974, pursuant to section 234(2)(h) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 5(3): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 5: repealed, on 6 November 2020, by [section 11](../2020/45-equal-pay-amendment-act-2020.md#LMS86473) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408050"></a>
 
 #### 6 Implementation of equal pay in awards
 
-(1) The minimum percentages to be determined pursuant to paragraph (c) of subsection (1) of [section 4](#DLM408038) that the rates of remuneration of female employees fixed by any award shall bear to the relevant rates of remuneration of male employees shall be fixed so as to reduce the differential in those rates existing on the day immediately preceding the first increment date by 5 approximately equal steps, on the first, second, third, fourth, and fifth increment dates, respectively, as determined under subsections (2) to (4).
-
-(2) The first such increment date shall be—
-
-- (a) in the case of any award the term of which has expired on or after 1 April 1973 and before 1 September 1973—
-  - (i) if a settlement on such of the provisions of the award as implement equal pay has been reached under this Act before 1 September 1973, the first increment date as determined under the provisions of this Act that were in force on 31 August 1973:
-  - (ii) if a settlement on such of the provisions of the award as implement equal pay has not been reached under this Act before 1 September 1973, the date of expiration of a period of 3 months after the expiry of the term of the award or 1 October 1973, whichever is the earlier:
-- (b) in the case of any award the term of which expired on or after 1 September 1973 or will expire before 1 October 1973—
-  - (i) if a settlement on such of the provisions of the award as implement equal pay is reached before the expiry of the term of the award, the day after the date of expiry of that term:
-  - (ii) if a settlement on such of the provisions of the award as implement equal pay is not reached before the expiry of the term of the award, 1 October 1973:
-- (c) in the case of any other award, 1 October 1973.
-
-(3) Where—
-
-- (a) the term of any award has expired before the passing of this Act and the award is continuing in force pending the making of a new award; or
-- (b) the term of any award in force at the passing of this Act will expire after the passing of this Act and before 1 April 1973,—
-
-then, for the purposes of subsection (2), the term of that award shall be deemed to expire with the first anniversary of the date of the expiry of the term of the award that occurs on or after 1 April 1973.
-
-(4) The second, third, and fourth such increment dates shall be—
-
-- (a) in the case of any award specified in paragraph (a) or paragraph (b) of subsection (2), the first, second, and third anniversaries, respectively, of the day after the date of expiry of the term of the award:
-- (b) in the case of any award specified in paragraph (c) of subsection (2), the first, second, and third anniversaries, respectively, of the date of the first increment.
-
-(5) The fifth such increment date shall be the first anniversary of the fourth increment date or 1 April 1977, whichever is the earlier.
-
-(6) For the purposes of this section—
-
-- (a) where an award provides for any rate of remuneration to be reviewed on a date earlier than the date of expiry of the term of the award, the term of the award shall, in relation to that remuneration, be deemed to expire on the date provided for that review:
-- (b) where an interim increase in remuneration is granted pursuant to [section 5](#DLM408046),—
-  - (i) that interim increase shall be deemed to be the first of the 5 steps by which the differential referred to in subsection (1) is to be reduced; and
-  - (ii) the amount of that differential shall be deemed to have been reduced by the amount of that interim increase; and
-  - (iii) the 4 subsequent steps by which that differential is required to be reduced shall be so adjusted as to reduce on the second, third, fourth, and fifth increment dates, respectively, as determined under subsections (2), (4), and (5), the balance of the differential remaining after the granting of that interim increase, by 4 approximately equal steps.
-
-(7) Notwithstanding anything in [section 4](#DLM408038) or subsection (1),—
-
-- (a) subject to subsection (6) and to [section 10](#DLM408064), the parties to any award, or their representatives, may agree upon or fix the annual adjustments in rates of remuneration for female employees required to be made by the said subsection (1) otherwise than on the basis of minimum percentages:
-- (b) nothing in the foregoing provisions of this section shall restrict the rights of the parties to any award to agree upon or fix before 1 April 1977 rates of remuneration that represent equal pay:
-
-provided that unless the parties have agreed on an earlier date of payment or on payment of an increased percentage, the court shall not make an award providing for payment of any increment in respect of equal pay on a date earlier than the appropriate date specified in this section or, as the case may be, for payment on any increment date of an increment greater than the minimum percentage.
-
-(8) Every award in force on or after 1 April 1977, whether made on or before or after that date, shall provide for equal pay.
-
-(9) Where—
-
-- (a) the rate of remuneration for any female employee is fixed as a percentage of the rate of remuneration for male employees in any specified classification; and
-- (b) at any time between 2 consecutive increment dates in relation to that female employee the rate of remuneration for male employees in that classification is increased,—
-
-the rate of remuneration for that female employee shall be increased, with effect from the date on which the increase in remuneration for those male employees took effect, by the percentage by which the remuneration for those male employees has been increased.
-
 <details><summary>Amendment history</summary>
 
-- Section 6(2): replaced, on 2 October 1973, by section 4(1) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 6(5): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 6(7)(b): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 6(7) proviso: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 6(8): amended, on 2 October 1973, by section 4(2) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 6(9): inserted (with effect on 20 October 1972), on 14 November 1976, by [section 4(1)](../1976/49-equal-pay-amendment-act-1976.md#DLM439119) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 6: repealed, on 6 November 2020, by [section 11](../2020/45-equal-pay-amendment-act-2020.md#LMS86473) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408055"></a>
 
 #### 7 Implementation of equal pay in other instruments
 
-The provisions of [section 6](#DLM408050) shall, with the necessary modifications, apply with respect to every instrument that is not an award as if it were an award under the Industrial Relations Act 1973, and as if—
-
-- (a) in any case where the rates of remuneration payable under the instrument are to be fixed by an appropriate authority, the references in subsection (7) of that section to the parties to the instrument were references to that authority; and
-- (b) in the case of an instrument having no expiry date, its term expired on the first anniversary of the date of its commencement that occurs on or after 1 April 1973.
-
 <details><summary>Amendment history</summary>
 
-- Section 7: amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
+- Section 7: repealed, on 6 November 2020, by [section 11](../2020/45-equal-pay-amendment-act-2020.md#LMS86473) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408057"></a>
 
 #### 8 New classification of work
 
-(1) If at any time on or after 1 April 1973 but before 1 April 1977 separate provision is made in any instrument fixing the rate of remuneration payable to female employees in respect of any work or class of work not previously provided for in the instrument or, as the case may be, in any instrument that it replaces, or an instrument making provision for the remuneration of female employees only fixes the remuneration payable to those employees in respect of such work, the parties to the instrument, or, as the case may be, the appropriate authority, shall fix a rate of remuneration for that work or class of work at a rate that equals as near as possible the rate of remuneration that would have been fixed for that work or class of work in accordance with [sections 3 to 6](#DLM408037), or, as the case may be, [sections 3 to 5](#DLM408037) and [section 7](#DLM408055), if it had been performed by female employees on 1 April 1973.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of subsection (1), the parties to the instrument or, as the case may be, the appropriate authority, shall make the determinations specified in subsection (1) of [section 4](#DLM408038) as if the instrument had come into force before 1 April 1973.
+- Section 8: repealed, on 6 November 2020, by [section 11](../2020/45-equal-pay-amendment-act-2020.md#LMS86473) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
-(3) If the parties are unable to agree upon the rate of remuneration to be fixed by that instrument or, as the case may be, by the appropriate authority, any party to the instrument, or, as the case may be, that authority, or an Inspector, may apply to the court to fix that rate, and the court shall fix the rate of that remuneration.
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS427057"></a>
+
+## Part 3 Matters relating to equal pay claims
 
 <details><summary>Amendment history</summary>
 
-- Section 8(1): amended, on 2 October 1973, by section 4(3) of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 8(3): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Part 3 heading: inserted, on 6 November 2020, by [section 12](../2020/45-equal-pay-amendment-act-2020.md#LMS86476) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427143"></a>
+
+#### 8A Application of this Part
+
+The provisions in this Part do not apply to—
+
+- (a) a pay equity claim; or
+- (b) an unlawful discrimination claim under [section 2A](#DLM408034).
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 6 November 2020, by [section 12](../2020/45-equal-pay-amendment-act-2020.md#LMS86476) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -337,42 +341,60 @@ The provisions of [section 6](#DLM408050) shall, with the necessary modification
 
 #### 9 Court may state principles for implementation of equal pay
 
-The court shall have power from time to time, of its own motion or on the application of any organisation of employers or employees, to state, for the guidance of parties in negotiations, the general principles to be observed for the implementation of equal pay in accordance with the provisions of [sections 3 to 8](#DLM408037).
+The court shall have power from time to time, of its own motion or on the application of any organisation of employers or employees, to state, for the guidance of parties in negotiations, the general principles to be observed to achieve equal pay in employment agreements.
 
 <details><summary>Amendment history</summary>
 
 - Section 9 heading: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 9: amended, on 6 November 2020, by [section 13](../2020/45-equal-pay-amendment-act-2020.md#LMS86477) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 9: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 
 </details>
 
 <a id="DLM408064"></a>
 
-#### 10 Approval by court or Employment Relations Authority of instruments or proposed instruments
+#### 10 Approval by court or Employment Relations Authority of employment agreements or proposed employment agreements
 
-(1) Despite anything in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the court may, of its own motion or on the application of any party, examine the provisions of any proposed collective agreement under that Act fixing any rate of remuneration of employees, whether or not those provisions have been agreed upon in conciliation, in order to determine whether the provisions of the proposed collective agreement meet such of the requirements of [sections 3 to 6](#DLM408037) as are applicable.
+(1) Despite anything in the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the court may, of its own motion or on the application of any party, examine the provisions of any proposed or existing collective agreement under that Act fixing any rate of remuneration of employees, whether or not those provisions have been agreed upon in conciliation, in order to determine whether the provisions of the proposed or existing collective agreement provide for equal pay.
 
 (2) After hearing the parties or, if the court thinks fit, without hearing the parties, the court may,—
 
-- (a) if the court is satisfied that those provisions meet the requirements of [sections 3 to 6](#DLM408037), approve those provisions:
+- (a) if the court is satisfied that those provisions provide for equal pay, approve those provisions:
 - (b) if the court is not so satisfied,—
-  - (i) refer the proposed collective agreement back to the parties for further consideration and amendment of those provisions in order to meet the requirements of [sections 3 to 6](#DLM408037) and, if it does so, the court may state principles for the guidance of the parties for the implementation of equal pay in that collective agreement; or
-  - (ii) amend the provisions of the proposed collective agreement in order to meet the requirements of [sections 3 to 6](#DLM408037), and make the collective agreement as so amended.
+  - (i) refer the proposed or existing collective agreement back to the parties for further consideration and amendment of those provisions in order to provide for equal pay and, if it does so, the court may state principles for the guidance of the parties for the implementation of equal pay in that collective agreement; or
+  - (ii) amend the provisions of the proposed or existing collective agreement in order to provide for equal pay, and, in the case of a proposed collective agreement, make the collective agreement as so amended.
 
-(3) Despite anything in any other Act or in any rule of law, the Employment Relations Authority may, of its own motion or on the application of an Inspector, examine the provisions of any instrument or proposed instrument (not being a collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)) in order to determine whether the provisions of the instrument or proposed instrument fixing any rate of remuneration for employees meet such of the requirements of [sections 3 to 7](#DLM408037) as are applicable.
+(3) Despite anything in any other Act or in any rule of law, the Employment Relations Authority may, of its own motion or on the application of an Inspector, examine the provisions of any employment agreement or proposed employment agreement (not being a collective agreement under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)) in order to determine whether the provisions of the employment agreement or proposed employment agreement fixing any rate of remuneration for employees provide for equal pay.
 
-(4) After hearing the parties to the instrument or proposed instrument or their representatives or, if the Employment Relations Authority thinks fit, without a hearing, the Employment Relations Authority may,—
+(4) After hearing the parties to the employment agreement or proposed employment agreement or their representatives or, if the Employment Relations Authority thinks fit, without a hearing, the Employment Relations Authority may,—
 
-- (a) if the Employment Relations Authority is satisfied that those provisions meet such of the requirements of [sections 3 to 7](#DLM408037) as are applicable, approve those provisions:
+- (a) if the Employment Relations Authority is satisfied that those provisions provide for equal pay, approve those provisions:
 - (b) if the Employment Relations Authority is not so satisfied,—
-  - (i) refer the instrument or proposed instrument back to the parties, or, as the case may be, to the appropriate authority, for renegotiation or, as the case may be, for reconsideration or amendment of those provisions in order to meet those requirements and, if it does so, the Employment Relations Authority may state principles for the guidance of the parties or that authority for the implementation of equal pay in that instrument or proposed instrument; or
-  - (ii) in the case of an instrument, amend it to the extent necessary to meet those requirements and the instrument as so amended has effect accordingly.
+  - (i) refer the employment agreement or proposed employment agreement back to the parties, or, as the case may be, to the appropriate authority, for renegotiation or, as the case may be, for reconsideration or amendment of those provisions in order to provide for equal pay and, if it does so, the Employment Relations Authority may state principles for the guidance of the parties or that authority for the implementation of equal pay in that employment agreement or proposed employment agreement; or
+  - (ii) in the case of an existing employment agreement, amend it to the extent necessary to provide for equal pay, and the employment agreement as so amended has effect accordingly.
 
-(5) The Employment Relations Authority must not exercise any of its powers under this section without a hearing if any party to the instrument or proposed instrument requests a hearing.
+(5) The Employment Relations Authority must not exercise any of its powers under this section without a hearing if any party to the employment agreement or proposed employment agreement requests a hearing.
 
 <details><summary>Amendment history</summary>
 
 - Section 10: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 10 heading: amended, on 6 November 2020, by [section 14(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(1): amended, on 6 November 2020, by [section 14(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(1): amended, on 6 November 2020, by [section 14(6)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(a): amended, on 6 November 2020, by [section 14(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(b)(i): amended, on 6 November 2020, by [section 14(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(b)(i): amended, on 6 November 2020, by [section 14(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(b)(ii): amended, on 6 November 2020, by [section 14(3)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(b)(ii): amended, on 6 November 2020, by [section 14(4)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(2)(b)(ii): amended, on 6 November 2020, by [section 14(7)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(3): amended, on 6 November 2020, by [section 14(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(3): amended, on 6 November 2020, by [section 14(5)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(4): amended, on 6 November 2020, by [section 14(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(4)(a): amended, on 6 November 2020, by [section 14(5)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(4)(b)(i): amended, on 6 November 2020, by [section 14(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(4)(b)(i): amended, on 6 November 2020, by [section 14(8)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(4)(b)(ii): replaced, on 6 November 2020, by [section 14(9)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 10(5): amended, on 6 November 2020, by [section 14(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86478) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -380,27 +402,13 @@ The court shall have power from time to time, of its own motion or on the applic
 
 #### 11 Court may make partial award
 
-(1) Notwithstanding anything in the Industrial Relations Act 1973, and without limiting the powers of the court under [section 5](#DLM408046), where the parties to any dispute of interest within the meaning of that Act, or their representatives, have arrived at a settlement of all matters arising in that dispute with the exception of matters relating to the implementation of equal pay, and a memorandum of partial settlement to that effect is delivered to the Registrar of the Arbitration Court under section 84 of that Act, the court may make an award incorporating the terms of the settlement and reserving the question of the implementation of equal pay.
-
-(2) Where the court makes such an award, then, notwithstanding anything in the Industrial Relations Act 1973,—
-
-- (a) the court may, on the application of any party to the award, amend the award for the purpose of giving effect to any settlement arrived at by the parties or their representatives on the question of the implementation of equal pay:
-- (b) if no such settlement is arrived at within 3 months after the date of the making of the award, any party to the award may apply to the court to determine that question, and the court may determine that question accordingly in accordance with the provisions of [sections 4 to 7](#DLM408038) and amend the award to give effect to that determination.
-
 <details><summary>Amendment history</summary>
 
-- Section 11 heading: amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(1): amended, on 17 April 1978, pursuant to section 6(3)(b) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 11(1): amended, on 8 March 1974, pursuant to section 234(2)(f) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 11(2): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(2): amended, on 8 March 1974, pursuant to section 234(2)(a) of the Industrial Relations Act 1973 (1973 No 19).
-- Section 11(2)(a): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 11(2)(b): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
+- Section 11: repealed, on 6 November 2020, by [section 15](../2020/45-equal-pay-amendment-act-2020.md#LMS86479) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408075"></a>
 
@@ -408,10 +416,10 @@ The court shall have power from time to time, of its own motion or on the applic
 
 Without limiting any other power of the Employment Relations Authority, whether under this Act or otherwise, the Employment Relations Authority may—
 
-- (a) determine the classification of any work, any rate of remuneration that would represent equal pay, the minimum percentage for the adjustment of any rate of remuneration of female employees, and any interim increase in remuneration required to be granted to implement equal pay, pursuant to [section 4](#DLM408038) or, as the case may be, [section 5](#DLM408046):
-- (b) determine any question arising under subsection (1) of [section 6](#DLM408050), or, as the case may require, [section 7](#DLM408055), relating to the steps to be taken under the said section 6 or section 7, as the case may require, for the reduction of the differential in any rates of remuneration of female employees and of male employees:
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
 - (c) determine any other question relating to the implementation of equal pay that may be referred to it pursuant to this Act:
-- (d) determine any question of law, including the interpretation of this Act, in relation to any instrument arising out of this Act that is referred to it by any party to any instrument or the representative of any party, or by the appropriate authority, or by an Inspector:
+- (d) determine any question of law, including the interpretation of this Act, in relation to any employment agreement arising out of this Act that is referred to it by any party to any employment agreement or the representative of any party, or by the appropriate authority, or by an Inspector:
 - (e) determine such other questions and give such rulings as may be necessary for the exercise of its jurisdiction under this Act.
 
 <details><summary>Amendment history</summary>
@@ -419,6 +427,9 @@ Without limiting any other power of the Employment Relations Authority, whether 
 - Section 12: replaced, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
 - Section 12 heading: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 12: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 12(a): repealed, on 6 November 2020, by [section 16(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86480) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 12(b): repealed, on 6 November 2020, by [section 16(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86480) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 12(d): amended, on 6 November 2020, by [section 16(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86480) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -426,22 +437,1654 @@ Without limiting any other power of the Employment Relations Authority, whether 
 
 #### 13 Recovery of remuneration based on equal pay
 
-(1) Where any proceedings are taken against any employer in the Employment Relations Authority for the recovery of remuneration in respect of any period commencing on or after the first increment date at a rate that exceeds the rate for the time being provided by the instrument fixing that rate of remuneration, on the ground that the employer has not implemented equal pay in accordance with the provisions of this Act, proof that the provisions of the instrument fixing that rate of remuneration have been approved or fixed by the Court of Arbitration or by the Industrial Commission or by the Arbitration Court shall be conclusive evidence that the provisions of this Act have been complied with in relation to that rate of remuneration, unless the decision of the Court of Arbitration or of the Arbitration Court, as the case may be, otherwise indicates.
+(1) *\[Repealed\]*
 
-(2) Notwithstanding anything in any other Act, any claim for the recovery of any remuneration in excess of the amount fixed by any instrument and made on the ground that it is payable pursuant to the provisions of this Act may be made to the Employment Relations Authority as if it were a claim for the recovery of wages under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000.
+(2) Notwithstanding anything in any other Act, any claim for the recovery of any remuneration in excess of the amount fixed by any employment agreement and made on the ground that it is payable pursuant to the provisions of this Act may be made to the Employment Relations Authority as if it were a claim for the recovery of wages under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000.
 
-(3) Without limiting the right of any employee to recover any remuneration payable otherwise than pursuant to this Act, no proceedings for the recovery of any remuneration in excess of the amount payable under any instrument, being an amount claimed on the ground that that excess is payable pursuant to this Act, shall be commenced in the Employment Relations Authority for the recovery of any such remuneration that became payable more than 6 years before the date of the commencement of the proceedings.
+(3) Without limiting the right of any employee to recover any remuneration payable otherwise than pursuant to this Act, no proceedings for the recovery of any remuneration in excess of the amount payable under any employment agreement, being an amount claimed on the ground that that excess is payable pursuant to this Act, shall be commenced in the Employment Relations Authority for the recovery of any such remuneration that became payable more than 6 years before the date of the commencement of the proceedings.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1): amended, on 2 October 2000, by section 240 of the Employment Relations Act 2000 (2000 No 24).
-- Section 13(1): amended, on 15 May 1991, by section 6(1) of the Equal Pay Amendment Act 1991 (1991 No 25).
-- Section 13(1): amended, on 17 April 1978, by section 6(2) of the Industrial Relations Amendment Act 1977 (1977 No 108).
-- Section 13(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
+- Section 13(1): repealed, on 6 November 2020, by [section 17(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86481) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 13(2): replaced, on 15 May 1991, by section 6(2) of the Equal Pay Amendment Act 1991 (1991 No 25).
+- Section 13(2): amended, on 6 November 2020, by [section 17(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86481) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 13(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 - Section 13(3): replaced, on 15 May 1991, by section 6(2) of the Equal Pay Amendment Act 1991 (1991 No 25).
+- Section 13(3): amended, on 6 November 2020, by [section 17(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86481) of the Equal Pay Amendment Act 2020 (2020 No 45).
 - Section 13(3): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+<a id="LMS427058"></a>
+
+## Part 4 Pay equity claims
+
+<details><summary>Amendment history</summary>
+
+- Part 4: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427180"></a>
+
+#### 13A Purpose
+
+The purpose of this Part is to facilitate resolution of pay equity claims, by—
+
+- (a) setting a low threshold to raise a claim (while recognising that entry into the pay equity claim process does not predetermine an outcome); and
+- (b) providing a simple and accessible process to progress a pay equity claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427242"></a>
+
+#### 13B Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**affected employee** means an employee who performs work that is the same as, or substantially similar to, the work performed by another employee of the same employer, if a pay equity claim has been raised with the employer in respect of that work (whether by an employee or by 1 or more unions)
+
+**claimant** means—
+
+- (a) an individual employee who raises a pay equity claim:
+- (b) a union that raises a pay equity claim on behalf of the members of that union:
+- (c) multiple unions that jointly raise a pay equity claim on behalf of the members of each union, or that pursue a pay equity claim that is consolidated in accordance with [section 13M](#LMS427274)
+
+**covered by a pay equity claim settlement**, in relation to an employee, means the employee—
+
+- (a) is the claimant who raised the pay equity claim to which the settlement relates; or
+- (b) in the case of a claim raised by 1 or more unions, was covered by the union-raised claim at the time that the claim was settled; or
+- (c) has accepted an offer of the benefit of the pay equity claim settlement made under [section 13ZL(2), (4), or (5)](#LMS427342)
+
+**covered by a union-raised claim**, in relation to an employee, means the employee—
+
+- (a) is covered by a claim raised by 1 or more unions in accordance with [section 13W](#LMS427302); and
+- (b) has not opted out under [section 13Y](#LMS427306)
+
+**employer** means an employer in relation to whom a pay equity claim has been raised
+
+**multi-employer pay equity claim** means a claim raised by 1 or more unions with multiple employers (including a claim raised with multiple employers to which [section 13K](#LMS427266) applies and a claim raised with multiple employers that is consolidated in accordance with [section 13N](#LMS427280))
+
+**party**, in relation to a pay equity claim, means—
+
+- (a) the claimant:
+- (b) the employer (or each employer, in the case of a multi-employer pay equity claim)
+
+**union**—
+
+- (a) means a union registered under [Part 4](../2000/24-employment-relations-act-2000.md#DLM58631) of the Employment Relations Act 2000; and
+- (b) if 2 or more unions are joint claimants (whether because they jointly raised a pay equity claim or subsequently consolidated their pay equity claims), means those unions jointly.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427244"></a>
+
+#### 13C Good faith in pay equity claim process
+
+(1) The duty of good faith in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 applies to the parties to a pay equity claim, as if references in that section to a collective agreement were references to a pay equity claim settlement.
+
+(2) The duty of good faith in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 requires the parties to, at least,—
+
+- (a) follow the process set out in this Part to resolve the pay equity claim; and
+- (b) in the case of multiple employer parties required by [section 13K](#LMS427266) to enter into a multi-employer pay equity process agreement, use their best endeavours to enter into that agreement in an effective and efficient manner; and
+- (c) in the case of multiple union parties required by [section 13M](#LMS427274) to consolidate their claims, use their best endeavours to agree on how they will progress the consolidated claim; and
+- (d) use their best endeavours to enter into an arrangement, as soon as possible after the start of pay equity bargaining, that sets out a process for conducting the bargaining in an effective and efficient manner; and
+- (e) use their best endeavours to settle the pay equity claim in an orderly, timely, and efficient manner; and
+- (f) recognise the role and authority of any person chosen by each of the parties to be that person’s representative or advocate, and not (directly or indirectly) bargain about matters relating to the pay equity claim with the person for whom a representative or advocate acts (unless the parties agree otherwise); and
+- (g) not undermine, or do anything that is likely to undermine, the bargaining or the authority of another party in the bargaining.
+
+(3) The duty of good faith in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000, which applies to the relationship between a union and a member of the union, also applies to the relationship between a union and an employee who is not a member of the union if the employee is covered by the union-raised claim.
+
+2000 No 24 [s 32](../2000/24-employment-relations-act-2000.md#DLM58662)
+
+<details><summary>Amendment history</summary>
+
+- Section 13C: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Raising pay equity claims
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427248"></a>
+
+#### 13D Union right to represent members
+
+A union is entitled to raise a pay equity claim in accordance with [section 13E](#LMS427250) on behalf of its members and to represent them in that claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 13D: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427250"></a>
+
+#### 13E Unions and employees may raise pay equity claims
+
+(1) The following may raise a pay equity claim with an employer if they consider that the claim is arguable:
+
+- (a) a union, on behalf of 1 or more members of that union who perform the same or substantially similar work for the employer:
+- (b) 2 or more unions, acting jointly on behalf of the members of each union who perform the same or substantially similar work for the employer:
+- (c) an individual employee, other than an employee who—
+  - (i) is covered by a union-raised claim; or
+  - (ii) is barred from pursuing a pay equity claim under [section 2B](#LMS427131); or
+  - (iii) is referred to in subsection (6).
+
+(2) A union may not raise a pay equity claim with an employer if no employee of the employer who performs the work to which the claim relates is a member of the union.
+
+(3) Subsection (2) does not limit a union’s right to jointly raise a multi-employer pay equity claim with another union, or to consolidate a claim raised with multiple employers in accordance with [section 13N](#LMS427280), provided each employer with whom the multi-employer claim is raised employs at least 1 employee who—
+
+- (a) performs the work to which the claim relates; and
+- (b) is a member of 1 of the unions that jointly raise the claim.
+
+(4) Despite subsection (1), a union may not raise a multi-employer pay equity claim with employers in respect of work performed by members of the union if—
+
+- (a) 1 or more of the employers are already parties to a pay equity claim raised by another union or unions in respect of the same or substantially similar work; and
+- (b) 1 or more of the employers are not.
+
+(5) A union that is prevented from raising a multi-employer pay equity claim by subsection (4) may raise 2 separate claims in respect of the work, as follows:
+
+- (a) the union may raise a claim with the employer or employers who are already parties to a union-raised pay equity claim (in which case [section 13M](#LMS427274) applies); and
+- (b) the union may raise a separate claim with the employer or employers who are not already parties to a union-raised pay equity claim (in which case [section 13N(3)(b)](#LMS427280) applies).
+
+(6) An employee who is covered by a pay equity claim settlement may not raise a pay equity claim in respect of the work to which the settlement relates (unless the Authority or court determines otherwise in accordance with [section 13ZY(5)](#LMS427374)).
+
+(7) Subsection (6)—
+
+- (a) does not apply to a pay equity claim settlement that has been cancelled by the Authority under [section 13ZJ(1)(b)](#LMS427337):
+- (b) overrides subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 13E: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427254"></a>
+
+#### 13F Meaning of arguable
+
+(1) A pay equity claim is **arguable** if—
+
+- (a) the claim relates to work that is or was predominantly performed by female employees; and
+- (b) it is arguable that the work is currently undervalued or has historically been undervalued.
+
+(2) For the purposes of this Act, work is or was **predominantly performed by female employees** if it is work that is currently, or that was historically, performed by a workforce of which approximately 60% or more members are female.
+
+(3) In deciding whether it is arguable that work is currently undervalued or has historically been undervalued, consideration may be given to any relevant factor, including the following:
+
+- (a) the origins and history of the work, including the manner in which wages have been set:
+- (b) any social, cultural, or historical factors:
+- (c) characterisation of the work as women’s work:
+- (d) that the nature of the work requires an employee to use skills or qualities that have been—
+  - (i) generally associated with women; and
+  - (ii) regarded as not requiring monetary compensation:
+- (e) any sex-based systemic undervaluation of the work as a result of any of the following factors:
+  - (i) a dominant source of funding across the relevant market, industry, sector, or occupation:
+  - (ii) a lack of effective bargaining in the relevant market, industry, sector, or occupation:
+  - (iii) occupational segregation or occupational segmentation in respect of the work:
+  - (iv) the failure by the parties to properly assess or consider the remuneration that should have been paid to properly account for the nature of the work, the levels of responsibility associated with the work, the conditions under which the work is performed, and the degree of effort required to perform the work:
+  - (v) any other feature of the relevant market, industry, sector, or occupation.
+
+<details><summary>Amendment history</summary>
+
+- Section 13F: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427256"></a>
+
+#### 13G Requirements relating to all pay equity claims
+
+Every pay equity claim must—
+
+- (a) be in writing; and
+- (b) state that it is a pay equity claim made under this Act.
+
+1990 No 57 [s 5J](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM6949174); 2000 No 24 [s 69AAC](../2000/24-employment-relations-act-2000.md#DLM1398213)
+
+<details><summary>Amendment history</summary>
+
+- Section 13G: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427258"></a>
+
+#### 13H Requirements for claim raised by individual employee
+
+A pay equity claim raised by an individual employee must—
+
+- (a) state—
+  - (i) the employee’s name and address for service; and
+  - (ii) the date on which the claim is made; and
+  - (iii) the employee’s occupation, position, and a brief description of the work performed by the employee; and
+  - (iv) if the employee has authorised a representative to act on the employee’s behalf in respect of the claim, the name and address for service of that representative (*see* [sections 18(3)](../2000/24-employment-relations-act-2000.md#DLM58640) and [236(3)](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000); and
+- (b) briefly set out the information that the employee relies on in support of the elements required for an arguable pay equity claim under [section 13F](#LMS427254).
+
+<details><summary>Amendment history</summary>
+
+- Section 13H: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427260"></a>
+
+#### 13I Requirements for claim raised by union or unions
+
+(1) A pay equity claim raised by a union or unions—
+
+- (a) must—
+  - (i) state the name and address for service of the union, or for each of the unions if more than 1 are acting jointly; and
+  - (ii) state the date on which the claim is made; and
+  - (iii) include a brief description of the work performed by the employees to be covered by the union-raised claim; and
+- (b) must briefly set out the information that the claimant relies on in support of the elements required for an arguable pay equity claim under [section 13F](#LMS427254); and
+- (c) in the case of a claim raised with multiple employers, must include a notice to each of the employers of their obligations under [section 13K](#LMS427266) to enter a multi-employer pay equity process agreement with the other employers with whom the claim is raised.
+
+(2) A union that raises a pay equity claim with an employer is not required to name the employees who perform the work to which the claim relates.
+
+(3) A pay equity claim raised by 1 or more unions with multiple employers must also include—
+
+- (a) the name of each employer with whom the claim is raised; and
+- (b) a brief explanation of how the work performed by the employees covered by the union-raised claim is considered to be the same or substantially similar.
+
+<details><summary>Amendment history</summary>
+
+- Section 13I: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427262"></a>
+
+#### 13J Employer must acknowledge receipt of pay equity claim and notify unions
+
+(1) An employer who receives a pay equity claim from a claimant must, no later than 5 working days after receiving the claim,—
+
+- (a) acknowledge receipt of the claim by giving a notice of receipt to the claimant; and
+- (b) give notice of the claim to every union (other than the claimant, if the claimant is a union) to which 1 or more of the employer’s employees belong that represents persons who perform work that is the same as, or substantially similar to, the work to which the claim relates.
+
+(2) A notice to a union under subsection (1)(b) must—
+
+- (a) be given in writing and expressed in plain language; and
+- (b) have attached to it a copy of the pay equity claim.
+
+(3) If the claimant is an individual employee, the notice to a union under subsection (1)(b), and the attached copy of the pay equity claim, must not include the claimant’s name, their contact details, or any other information that identifies the claimant, unless the claimant has given written permission for those details to be shared.
+
+<details><summary>Amendment history</summary>
+
+- Section 13J: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Claims involving multiple employers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427266"></a>
+
+#### 13K Union-raised claims raised with multiple employers: employers must enter into pay equity process agreement
+
+(1) This section applies if—
+
+- (a) 1 union has raised a pay equity claim with 2 or more employers in respect of employees who are members of that union and who perform the same, or substantially similar, work; or
+- (b) 2 or more unions have jointly raised a pay equity claim with 2 or more employers in respect of employees who are members of any of those unions and who perform the same, or substantially similar, work.
+
+(2) Each employer who receives a pay equity claim raised by a union or unions with multiple employers must enter into a single multi-employer pay equity process agreement for the purposes of deciding whether the claim is arguable and for the purposes of the pay equity bargaining process.
+
+(3) The multi-employer pay equity process agreement must set out—
+
+- (a) whether there will be 1 or more representatives for the employers and who that representative or those representatives will be; and
+- (b) how decisions relating to the claim will be made.
+
+(4) If the employers cannot agree on a multi-employer pay equity process agreement, any of them may apply to the Authority for a direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 13K: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427268"></a>
+
+#### 13L Opting out of multi-employer pay equity claim
+
+**Employers may individually opt out**
+
+(1) An employer may opt out of a multi-employer pay equity claim by giving notice to all other parties only if the employer has genuine reasons, based on reasonable grounds, to do so.
+
+(2) If an employer opts out of a multi-employer pay equity claim, the claim in respect of that employer must be progressed as a separate claim.
+
+**Unions may jointly opt out of claim raised with individual employer**
+
+(3) Subsection (4) applies if 2 or more unions have jointly raised a claim with an employer, or have consolidated their claims raised with an employer (as required by [section 13M](#LMS427274)), and the claim raised with the employer is part of a multi-employer pay equity claim.
+
+(4) The unions may opt out of the multi-employer pay equity claim raised with the employer by giving notice to all other parties only if—
+
+- (a) the unions have genuine reasons, based on reasonable grounds, to do so; and
+- (b) the unions act jointly.
+
+(5) If 2 or more unions jointly opt out of a multi-employer pay equity claim in respect of an employer under subsection (4), the unions’ joint claim in respect of that employer must be progressed as a separate claim.
+
+**Single union may opt out of claim raised with individual employer**
+
+(6) A union may opt out of a multi-employer pay equity claim in respect of an employer only if—
+
+- (a) the union has genuine reasons, based on reasonable grounds, to do so; and
+- (b) the union is the only union that has raised a claim with that employer in respect of the work to which the claim relates.
+
+(7) If a union opts out of a multi-employer pay equity claim in respect of an employer under subsection (6), the union’s claim in respect of that employer must be progressed as a separate claim.
+
+**Notice of opting out**
+
+(8) A notice opting out of a multi-employer pay equity claim may be given by an employer under subsection (1), by unions jointly under subsection (4), or by a single union under subsection (6), at any time before the claim is settled.
+
+(9) A notice opting out of a multi-employer pay equity claim must be given in writing and must state the party’s genuine reasons for opting out and the reasonable grounds on which those reasons are based.
+
+<details><summary>Amendment history</summary>
+
+- Section 13L: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Consolidation of claims
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427274"></a>
+
+#### 13M Multiple union claims raised with single employer: unions must consolidate
+
+(1) This section applies if a union raises (or multiple unions jointly raise) a pay equity claim with an employer (the **first claim**) and, before that claim is settled, another union raises a pay equity claim (the **subsequent claim**) with the same employer in respect of work that is the same as, or substantially similar to, the work to which the first claim relates.
+
+(2) The unions must consolidate the claims.
+
+(3) The employer must, within 5 working days of receiving the subsequent claim, give notice to each union that has raised a claim with the employer of the requirement to consolidate.
+
+(4) If the unions cannot agree on how the consolidated claim will be progressed, any of them may apply to the Authority for a direction.
+
+<details><summary>Amendment history</summary>
+
+- Section 13M: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427280"></a>
+
+#### 13N Consolidation of claim raised with additional or new employer with existing union-raised claim
+
+(1) This section applies if 1 or more unions have raised a pay equity claim with 1 or more employers who have decided that the claim is arguable (an **existing claim**).
+
+(2) If the union or unions that raised the existing claim subsequently raise a claim with another employer that relates to work that is the same as, or substantially similar to, the work covered by the existing claim and the other employer decides that the claim is arguable (an **additional employer**), the claim raised with the additional employer may be consolidated with the existing claim only if the additional employer and all of the parties to the existing claim consent.
+
+(3) If 1 or more other unions subsequently raise a pay equity claim with 1 or more employers that relates to work that is the same as, or substantially similar to, the work covered by the existing claim (a **new claim**), and—
+
+- (a) if the new claim is raised with 1 or more employers who are already parties to the existing claim, [section 13M](#LMS427274) applies and requires the unions to consolidate the existing claim and the new claim:
+- (b) if the new claim is raised with 1 or more employers who are not parties to the existing claim, and who decide that the claim is arguable (a **new employer)**, the claim raised with the new employer may be consolidated with the existing claim only if the union that raised the new claim, the new employer, and all parties to the existing claim consent.
+
+(4) If the consent of all parties is not obtained to consolidate a claim raised with an additional employer or a new employer with an existing claim as required by subsection (2) or (3)(b), the union must progress the claim raised with the additional employer or the new employer separately.
+
+<details><summary>Amendment history</summary>
+
+- Section 13N: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427282"></a>
+
+#### 13O Process to request consent to consolidate
+
+(1) This section applies to a request to consolidate a claim raised by a union with an additional employer (*see* [section 13N(2)](#LMS427280)) or a new employer (*see* section 13N(3)(b)) with an existing pay equity claim.
+
+(2) A request to consolidate may be made by—
+
+- (a) a union who raised either of the claims; or
+- (b) an employer with whom either of the claims is raised.
+
+(3) A request to consolidate may be made at any time before the first of the claims is settled.
+
+(4) A request to consolidate must be made in writing and must include—
+
+- (a) a brief description of the work performed by the employees who are covered by each of the claims; and
+- (b) a brief explanation of how the work performed by the employees who are covered by each of the claims is considered to be the same or substantially similar.
+
+<details><summary>Amendment history</summary>
+
+- Section 13O: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427284"></a>
+
+#### 13P Effect of consolidation
+
+(1) This section applies if—
+
+- (a) multiple union claims raised with a single employer are consolidated as required by [section 13M](#LMS427274); or
+- (b) all parties consent to a request under [section 13O](#LMS427282) for consolidation of an existing claim with a claim raised by a union with an additional employer or a new employer.
+
+(2) The parties to each of the claims that are to be consolidated must carry out the assessment required by [section 13ZD](#LMS427319).
+
+(3) The parties to each of the claims that are to be consolidated must identify appropriate comparators as required by [section 13ZE](#LMS427322).
+
+<details><summary>Amendment history</summary>
+
+- Section 13P: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Employers’ obligations to give notice of arguable claims
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427288"></a>
+
+#### 13Q Employer must form view as to whether pay equity claim is arguable
+
+(1) An employer who receives a pay equity claim must, as soon as is reasonably practicable and not later than 45 working days after receiving it, decide whether, in the employer’s view, the pay equity claim is arguable. (*See* [section 13T](#LMS427294) for how this applies to multi-employer pay equity claims.)
+
+(2) An employer must act in a manner that is consistent with the purpose of this Part (to set a low threshold for raising a claim) by taking a light-touch approach when making the decision required under subsection (1).
+
+(3) An employer’s decision that a pay equity claim is arguable does not mean that—
+
+- (a) the employer agrees that there is a pay equity issue; or
+- (b) there will be a pay equity claim settlement as a result of following the pay equity claim process.
+
+(4) The employer must give notice of the employer’s decision to the claimant in accordance with [section 13S](#LMS427292)—
+
+- (a) as soon as is reasonably practicable, and not later than 45 working days after receiving the claim; or
+- (b) by a later date specified in a notice under [section 13R](#LMS427290) extending the time limit.
+
+(5) The employer is deemed to have accepted that a pay equity claim is arguable if the employer fails to give notice to the claimant under [section 13S](#LMS427292)—
+
+- (a) within 45 working days of receiving the claim; or
+- (b) by the date specified in a notice under [section 13R](#LMS427290) extending the time limit.
+
+1990 No 57 [s 5I](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM6948775); 2000 No 24 [s 69AAE](../2000/24-employment-relations-act-2000.md#DLM1398216)
+
+<details><summary>Amendment history</summary>
+
+- Section 13Q: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427290"></a>
+
+#### 13R Notice extending time limit for employer’s decision as to whether claim arguable
+
+(1) Despite [section 13Q](#LMS427288), an employer may, by notice to the claimant, extend the time limit for making and notifying the employer’s decision as to whether a pay equity claim is arguable if the employer has reasonable grounds for requiring the extension.
+
+(2) A notice extending the time limit must—
+
+- (a) be given as soon as is reasonably practicable and not later than 45 working days after the employer receives the claim; and
+- (b) specify the extended date by which the employer will notify the claimant of the employer’s decision; and
+- (c) set out the grounds for requiring the extension.
+
+(3) A notice extending the time limit must not extend the time limit by more than—
+
+- (a) 20 working days in the case of a claim raised with a single employer; or
+- (b) 80 working days in the case of a claim raised with multiple employers, unless all parties agree to a longer extension.
+
+<details><summary>Amendment history</summary>
+
+- Section 13R: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427292"></a>
+
+#### 13S Employer’s obligations after deciding whether claim is arguable
+
+(1) This section applies to an employer who makes the decision required by [section 13Q(1)](#LMS427288) or who is deemed by section 13Q(5) to have accepted that a pay equity claim is arguable.
+
+(2) An employer who decides that the claim is arguable must—
+
+- (a) give notice to the claimant advising that the employer has decided that the claim is arguable; and
+- (b) provide information to the claimant about the pay equity bargaining process under [sections 13ZC to 13ZZE](#LMS427317); and
+- (c) enter into the pay equity bargaining process with the claimant.
+
+(3) An employer who decides that the claim is not arguable must give notice to the claimant that—
+
+- (a) sets out the reasons for the employer’s decision; and
+- (b) explains the steps that the claimant may take to challenge the employer’s decision, including advice that—
+  - (i) the claimant may seek further details of the reasons for the employer’s decision:
+  - (ii) the claimant may refer the question of whether the claim is arguable to mediation under [section 13ZO](#LMS427350):
+  - (iii) the parties may refer the question of whether the claim is arguable to the Authority for facilitation under [sections 13ZP to 13ZX](#LMS427354) if all of the parties agree and if 1 or both of the grounds in [section 13ZR(2)](#LMS427358) exist:
+  - (iv) the claimant may apply to the Authority under [section 13ZY](#LMS427374) for a determination as to whether the pay equity claim is arguable and that, if the claimant does so, the Authority will first consider whether an attempt has been made to resolve the question by facilitation or mediation.
+
+(4) An employer must, as soon as is practicable after becoming aware that they have been deemed to have accepted that a pay equity claim is arguable under [section 13Q(5)](#LMS427288),—
+
+- (a) give notice to the claimant advising that the employer is deemed to have accepted that the pay equity claim is arguable under [section 13Q(5)](#LMS427288); and
+- (b) provide information to the claimant about the pay equity bargaining process under [sections 13ZC to 13ZZE](#LMS427317); and
+- (c) enter into the pay equity bargaining process with the claimant.
+
+<details><summary>Amendment history</summary>
+
+- Section 13S: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427294"></a>
+
+#### 13T Deciding if multi-employer pay equity claim is arguable
+
+[Sections 13Q to 13S](#LMS427288) and [13V](#LMS427298) apply to employers who have entered a multi-employer pay equity process agreement in accordance with [section 13K](#LMS427266) as follows:
+
+- (a) the employers must make a joint decision under [section 13Q(1)](#LMS427288) as to whether the claim is arguable and must give joint notice of that decision to the claimant under [section 13S(2)(a) or (3)](#LMS427292) (as applicable):
+- (b) the employers may give joint notice to the claimant under [section 13R](#LMS427290) extending the time limit:
+- (c) if the employers decide the claim is arguable, or are deemed to have decided the claim is arguable,—
+  - (i) each employer must individually give notice to affected employees as required by [section 13V](#LMS427298); and
+  - (ii) the employers must jointly enter into the pay equity bargaining process in accordance with the multi-employer pay equity process agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13T: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427296"></a>
+
+#### 13U Employer must give notice of first arguable pay equity claim raised by individual employee
+
+(1) If an employer decides that a pay equity claim raised by an individual employee in respect of work performed by the employee is arguable, the employer must give notice of that claim to each affected employee.
+
+(2) Subsection (1) does not apply if a pay equity claim has already been raised with the employer in respect of work that is the same as, or substantially similar to, the work performed by the individual employee.
+
+(3) A notice to affected employees under subsection (1) must—
+
+- (a) contain the information set out in [Part 1](#LMS427219) of Schedule 2; and
+- (b) state the date on which it is given; and
+- (c) be given in writing and expressed in plain language; and
+- (d) be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable.
+
+(4) Despite subsection (3)(d), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
+
+(5) A notice extending the time limit must not extend the time limit by more than 25 working days, and must—
+
+- (a) be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable; and
+- (b) specify the extended date by which the employer will notify affected employees of the claim; and
+- (c) set out the grounds for requiring the extension.
+
+<details><summary>Amendment history</summary>
+
+- Section 13U: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427298"></a>
+
+#### 13V Employer must give notice of first arguable pay equity claim raised by union
+
+(1) If an employer decides that a pay equity claim raised by 1 or more unions in respect of work performed by 1 or more of the employer’s employees is arguable, the employer must give notice of that claim to each affected employee.
+
+(2) Subsection (1) does not apply to a subsequent claim raised by another union to which [section 13M](#LMS427274) applies.
+
+(3) A notice to affected employees under subsection (1) must—
+
+- (a) contain the information set out in [Part 2](#LMS427221) of Schedule 2; and
+- (b) state the date on which it is given; and
+- (c) be given in writing and expressed in plain language; and
+- (d) be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable.
+
+(4) Despite subsection (3)(d), the employer may, by notice to the claimant, extend the time limit for notifying affected employees if the employer has reasonable grounds for requiring the extension.
+
+(5) A notice extending the time limit must not extend the time limit by more than 25 working days, and must—
+
+- (a) be given as soon as is reasonably practicable and not later than 20 working days after the date on which the employer decides that the claim is arguable; and
+- (b) specify the extended date by which the employer will notify affected employees of the claim; and
+- (c) set out the grounds for requiring the extension.
+
+<details><summary>Amendment history</summary>
+
+- Section 13V: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Affected employees automatically covered by union claims
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427302"></a>
+
+#### 13W Affected employees automatically covered by union claims
+
+(1) If a union raises a pay equity claim with an employer, every employee of the employer who performs work that is the same as, or substantially similar to, the work to which the claim relates is covered by the union-raised claim on and from the date specified in subsection (2).
+
+(2) The date is—
+
+- (a) the date on which the claim is raised, if the employee is employed by the employer and is a member of the union on that date; or
+- (b) the date on which the employee is notified of the claim under [section 13V(1)](#LMS427298) or [13ZA(2)](#LMS427311), in any other case.
+
+(3) Subsection (1) does not apply to an employee who—
+
+- (a) is barred from raising a pay equity claim under [section 2B](#LMS427131); or
+- (b) has already, before receiving notice of the claim raised by the union,—
+  - (i) raised or settled a pay equity claim with the employer in respect of the work to which the union claim relates; or
+  - (ii) accepted an offer of the benefit of a pay equity settlement from the employer in respect of the work to which the union claim relates under [section 13ZL(2), (4), or (5)](#LMS427342).
+
+(4) This section overrides [section 236(1) and (3)](../2000/24-employment-relations-act-2000.md#DLM61477) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13W: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427304"></a>
+
+#### 13X Union may not require fees from non-members
+
+(1) A union may not require an employee who is not a member of the union, but who is covered by a union-raised claim, to pay a fee to the union to be covered by the union-raised claim or to have the benefit of the settlement of the claim offered to them.
+
+(2) Subsection (1) does not prevent a union from requesting a voluntary contribution towards the costs of bargaining a pay equity claim from an employee who is not a member of the union and who is covered by the union-raised claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 13X: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427306"></a>
+
+#### 13Y Employees may opt out of pay equity claim raised by union
+
+(1) An employee who is covered by a union-raised claim and is not a member of the union (or of any of the unions) that raised the claim may opt out by giving notice in writing—
+
+- (a) to the employee’s employer within 20 working days after the date of the notice under [section 13V(1)](#LMS427298) or [13ZA(2)](#LMS427311) (as applicable); or
+- (b) to both the employee’s employer and the claimant after that time.
+
+(2) A notice opting out must be given before the earlier of—
+
+- (a) the final date for voting on a proposed pay equity claim settlement (*see* [section 13ZF(4)(c)(ii)](#LMS427327)); and
+- (b) the day before the date on which the claimant applies to the Authority for a determination under [section 13ZY(1)(d)](#LMS427374) that fixes remuneration.
+
+(3) An employee who is a member of the union may not opt out of a claim raised by the union with the employee’s employer while remaining a member of the union (but may cancel membership of the union and then opt out).
+
+<details><summary>Amendment history</summary>
+
+- Section 13Y: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427308"></a>
+
+#### 13Z Employer must notify union of employees covered by union-raised claim
+
+(1) This section applies if—
+
+- (a) 1 or more unions raise a pay equity claim with an employer; and
+- (b) 1 or more employees are covered by the union-raised claim and do not opt out under [section 13Y](#LMS427306) within 20 working days after the date of the notice under [section 13V(1)](#LMS427298).
+
+(2) The employer must provide the union or unions with the following information about each employee who is covered by the union-raised claim:
+
+- (a) the employee’s name; and
+- (b) the employee’s contact details for the provision of written information.
+
+(3) The employer must provide the information in subsection (2) to the union or unions as soon as is reasonably practicable after the date that is 20 working days after the date of the notice under [section 13V(1)](#LMS427298).
+
+<details><summary>Amendment history</summary>
+
+- Section 13Z: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427311"></a>
+
+#### 13ZA New employees covered by union-raised claim
+
+(1) This section applies if—
+
+- (a) 1 or more unions raise a pay equity claim with an employer; and
+- (b) the claim has not been settled; and
+- (c) a person (the **new employee**) is employed to perform work that is the same as, or substantially similar to, the work that is the subject of the pay equity claim.
+
+(2) The employer must give notice of the pay equity claim to the new employee as soon as practicable and no later than 20 working days after the new employee commences employment.
+
+(3) The notice must—
+
+- (a) contain the information set out in [Part 2](#LMS427221) of Schedule 2; and
+- (b) state the date on which it is given; and
+- (c) be given in writing and expressed in plain language.
+
+(4) If the new employee does not opt out by giving the employer notice in writing under [section 13Y](#LMS427306) within 20 working days of the date of the notice under subsection (2), the employer must give notice to the union or unions of the name of the new employee and the employee’s contact details for the provision of written information.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZA: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Pay equity bargaining process
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427315"></a>
+
+#### 13ZB Process applies to arguable claims
+
+[Sections 13ZC to 13ZZE](#LMS427317) apply to a pay equity claim if—
+
+- (a) the employer decides, or is deemed to have accepted, that the claim is arguable; or
+- (b) the Authority or the court determines that the claim is arguable.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZB: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427317"></a>
+
+#### 13ZC Duty to provide information
+
+(1) The parties to a pay equity claim must provide to each other, on request, information that is reasonably necessary to support or substantiate claims or responses to claims made for the purposes of the bargaining.
+
+(2) A request by a party to another party for information must—
+
+- (a) be in writing; and
+- (b) specify the nature of the information requested in sufficient detail to enable the information to be identified; and
+- (c) specify the claim, or the response to a claim, in respect of which information to support or substantiate the claim, or the response, is requested; and
+- (d) specify a reasonable time within which the information must be provided.
+
+(3) A party who receives an information request may provide the information to an independent reviewer, instead of to the requesting party, if the party reasonably considers that the information requested should be treated as confidential information.
+
+(4) If information is provided to an independent reviewer, [section 34(4) to (9)](../2000/24-employment-relations-act-2000.md#DLM58667) of the Employment Relations Act 2000 applies as if references in those provisions to the union and employer were references to the parties.
+
+2000 No 24 [s 34](../2000/24-employment-relations-act-2000.md#DLM58667)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZC: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427319"></a>
+
+#### 13ZD Matters to be assessed
+
+(1) The parties to a pay equity claim must determine whether the employee’s work is undervalued by assessing—
+
+- (a) the nature of the work to which the claim relates, and the nature of comparators, including, in each case, the following:
+  - (i) the skills required:
+  - (ii) the responsibilities imposed:
+  - (iii) the conditions of work:
+  - (iv) the degree of effort required to perform the work:
+  - (v) the level of experience required to perform the work:
+  - (vi) any other relevant work features; and
+- (b) terms and conditions of employment (other than remuneration) of the persons who perform the work to which the claim relates; and
+- (c) terms and conditions of employment (other than remuneration) of persons who perform comparable work; and
+- (d) the remuneration that is paid to the persons who perform the work to which the claim relates; and
+- (e) the remuneration that is paid to persons who perform comparable work; and
+- (f) any other matters prescribed by regulations made under [section 19](#DLM408313) for the purpose of this section.
+
+(2) In making the assessments required by subsection (1), the parties—
+
+- (a) must consider matters objectively and without assumptions based on sex (and prevailing views as to the value of work must not be assumed to be free of assumptions based on sex); and
+- (b) must recognise the importance of skills, responsibilities, effort, and conditions that are or have been commonly overlooked or undervalued in female-dominated work (for example, social and communication skills, taking responsibility for the well-being of others, cultural knowledge, and sensitivity); and
+- (c) must consider the list of factors in [section 13F(3)](#LMS427254).
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZD: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427322"></a>
+
+#### 13ZE Identifying appropriate comparators
+
+(1) For the purpose of identifying 1 or more appropriate comparators against which to assess a pay equity claim as required by [section 13ZD](#LMS427319), **comparable work** may include any of the following:
+
+- (a) work performed by male comparators that is the same as, or substantially similar to, the work to which the claim relates:
+- (b) work performed by male comparators that is different to the work to which the claim relates, if the comparators’ work involves 1 or more of the following:
+  - (i) skills and experience that are the same as, or substantially similar to, those required to perform the work to which the claim relates:
+  - (ii) responsibilities that are the same as, or substantially similar to, those involved in the work to which the claim relates:
+  - (iii) working conditions that are the same as, or substantially similar to, those involved in the work to which the claim relates:
+  - (iv) degrees of effort that are the same as, or substantially similar to, those involved in the work to which the claim relates:
+- (c) work performed by any other comparators that the parties or the Authority or court considers useful and relevant, including comparators who perform work that has previously been the subject of a pay equity claim settlement.
+
+(2) Despite subsection (1), work performed by a male comparator may not be selected for the purposes of assessing a pay equity claim under [section 13ZD(1)](#LMS427319) if there are reasonable grounds to believe that the work performed by that male comparator—
+
+- (a) has been historically undervalued for 1 or more of the reasons set out in [section 13F(3)(a) to (d)](#LMS427254); and
+- (b) continues to be undervalued for the reasons set out in [section 13F(3)(e)](#LMS427254).
+
+(3) When identifying appropriate comparators against which to assess a pay equity claim, the parties must take into account any matters prescribed by regulations made under [section 19](#DLM408313) for the purpose of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZE: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Settling pay equity claim
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427327"></a>
+
+#### 13ZF Requirement for union to obtain mandate before settling pay equity claim
+
+(1) This section applies to—
+
+- (a) a union that is the claimant in a pay equity claim; and
+- (b) each employee who is covered by the union-raised claim (**proposed settlement employee**).
+
+(2) The union must establish a process for proposed settlement employees to vote on whether to approve or decline a proposed pay equity claim settlement.
+
+(3) The union must, before the process begins, give notice of the process to—
+
+- (a) the proposed settlement employees; and
+- (b) the employer or employers who are parties to the claim.
+
+(4) The process must ensure that—
+
+- (a) each proposed settlement employee is entitled to vote and all votes have equal weight; and
+- (b) each proposed settlement employee is provided with a copy of a proposed pay equity claim settlement within a reasonable time before voting starts; and
+- (c) each proposed settlement employee is given reasonable notice—
+  - (i) that they are entitled to vote; and
+  - (ii) of the final date by which their vote must be cast; and
+  - (iii) of the method by which votes may be cast; and
+  - (iv) that, if the proposed pay equity claim settlement is approved, the union must sign it; and
+  - (v) of the consequences of the union entering into the settlement (including that the employee’s employment contract will be varied and the employee will lose the ability to bring their own claim relating to pay equity); and
+  - (vi) that the final date by which their vote must be cast is also the final date on which employees who are not members of the union may opt out under [section 13Y](#LMS427306).
+
+(5) A union may not enter into a pay equity claim settlement unless—
+
+- (a) a vote has been taken in accordance with the process established under subsection (2); and
+- (b) a simple majority of those proposed settlement employees who voted, voted in favour of approving the proposed pay equity claim settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZF: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427329"></a>
+
+#### 13ZG Application of section 63A of Employment Relations Act 2000 to pay equity bargaining
+
+(1) The obligations in [section 63A](../2000/24-employment-relations-act-2000.md#DLM59152) of the Employment Relations Act 2000 apply to pay equity bargaining only if—
+
+- (a) an employer is bargaining for settlement of a pay equity claim raised by an individual employee; or
+- (b) an employer offers the benefit of a pay equity claim settlement to an individual employee under [section 13ZL(2), (4), or (5)](#LMS427342).
+
+(2) If subsection (1) applies, the obligations in [section 63A](../2000/24-employment-relations-act-2000.md#DLM59152) of the Employment Relations Act 2000 apply as if references in that section to an intended agreement were references to a proposed pay equity claim settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZG: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427332"></a>
+
+#### 13ZH Settling pay equity claim
+
+(1) A pay equity claim is **settled**—
+
+- (a) when—
+  - (i) remuneration is determined that the parties agree does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128); and
+  - (ii) a process is agreed to review the employee’s remuneration to ensure that pay equity is maintained, including the agreed frequency of reviews; and
+  - (iii) those matters are recorded in writing in accordance with subsection (3); or
+- (b) when the Authority or the court—
+  - (i) determines that an employee’s remuneration does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128); or
+  - (ii) issues a determination that,—
+    - (A) if the parties have agreed a review process but have not agreed remuneration, fixes remuneration that does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128); or
+    - (B) if the parties have agreed remuneration but have not agreed a review process, specifies a process to review that remuneration to ensure that pay equity is maintained, including the frequency of reviews; or
+    - (C) fixes remuneration that does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128) and specifies a process to review that remuneration to ensure that pay equity is maintained, including the frequency of reviews.
+
+(2) A pay equity claim settlement may also include terms and conditions of employment other than remuneration, if the parties agree, but an employer may not reduce any terms and conditions of employment of an employee who has raised a pay equity claim or who is covered by a union-raised claim for the purpose of settling that claim.
+
+(3) A pay equity claim settlement agreed between the parties must—
+
+- (a) be in writing; and
+- (b) state—
+  - (i) that it is a pay equity claim settlement for the purposes of this Act; and
+  - (ii) the name of the employer; and
+  - (iii) the name of the claimant to whom the settlement relates; and
+  - (iv) in the case of a settlement of a union-raised pay equity claim, a description of the work to which the settlement relates; and
+  - (v) in the case of a pay equity claim settlement with an individual employee, the employee’s occupation and position; and
+  - (vi) the remuneration that the parties agree does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128); and
+  - (vii) terms and conditions of employment other than remuneration that the parties have agreed to include (if any); and
+  - (viii) the process for reviewing that remuneration (which may include requirements to reconsider the matters set out in [sections 13F(3)](#LMS427254) (undervaluation factors), [13ZD](#LMS427319) (assessment of the work), and [13ZE](#LMS427322) (assessment of comparators) if the parties agree) to ensure that pay equity is maintained; and
+  - (ix) the frequency of those reviews, which must be—
+    - (A) aligned with any applicable collective bargaining rounds; or
+    - (B) if no collective bargaining round applies, at least every 3 years; and
+- (c) include a summary of the method used to assess the pay equity claim and a description of the comparators that were considered by the parties.
+
+(4) Settlement of a multi-employer pay equity claim must be recorded in a single multi-employer pay equity claim settlement that is signed by each union and each employer who is a party to the claim at the time of the settlement.
+
+(5) Settlement of a pay equity claim raised by multiple unions with a single employer must be recorded in a single pay equity claim settlement that is signed by the employer and by each union that is a party to the claim at the time of the settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZH: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427335"></a>
+
+#### 13ZI Unfair bargaining for pay equity claim settlement
+
+(1) Bargaining for a pay equity claim settlement is unfair if—
+
+- (a) the pay equity claim was raised by an individual employee (not by a union); and
+- (b) 1 or more of paragraphs (a) to (d) of subsection (2) apply to the employee; and
+- (c) the employer, or the employer’s representative,—
+  - (i) knows of the circumstances described in the paragraph or paragraphs that apply to the employee; or
+  - (ii) ought to know of the circumstances in the paragraph or paragraphs that apply to the employee because the employer or the employer’s representative is aware of facts or other circumstances from which it can be reasonably inferred that the paragraph or paragraphs apply to the employee.
+
+(2) The circumstances are that the employee, at the time of bargaining for or entering into the pay equity claim settlement,—
+
+- (a) is unable to understand adequately the provisions or implications of the settlement by reason of diminished capacity due (for example) to—
+  - (i) age; or
+  - (ii) sickness; or
+  - (iii) mental or educational disability; or
+  - (iv) a disability relating to communication; or
+  - (v) emotional distress; or
+- (b) reasonably relies on the skill, care, or advice of the employer or a person acting on the employer’s behalf; or
+- (c) is induced to enter into the settlement by oppressive means, undue influence, or duress; or
+- (d) had not been given a reasonable opportunity to seek independent advice about the agreement.
+
+(3) In this section, **pay equity claim settlement** includes a term or condition of a pay equity claim settlement.
+
+(4) Except as provided in this section, an employee must not challenge or question a pay equity claim settlement on the ground that it is unfair or unconscionable.
+
+2000 No 24 [s 68](../2000/24-employment-relations-act-2000.md#DLM59166)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZI: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427337"></a>
+
+#### 13ZJ Remedies for unfair bargaining
+
+(1) If an employer or employer’s representative is found to have bargained unfairly under [section 13ZI](#LMS427335), the Authority may do 1 or more of the following things:
+
+- (a) make an order that the employer pay to the employee such sum, by way of compensation, as the Authority thinks fit:
+- (b) make an order cancelling or varying the pay equity claim settlement:
+- (c) make such other order as it thinks fit in the circumstances.
+
+(2) The Authority must not make an order under subsection (1)(b) unless the requirements in [section 164](../2000/24-employment-relations-act-2000.md#DLM60947) of the Employment Relations Act 2000 have been met, and that section applies accordingly with all necessary modifications.
+
+2000 No 24 [s 69](../2000/24-employment-relations-act-2000.md#DLM59171)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZJ: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427339"></a>
+
+#### 13ZK Copy of pay equity claim settlement to be delivered to chief executive
+
+(1) This section applies if a pay equity claim settlement is reached (whether that settlement is reached by the parties recording an agreement in writing as described in [section 13ZH(3)](#LMS427332) or by the Authority or the court making a determination described in section 13ZH(1)(b)(ii)).
+
+(2) Each employer who is a party to a pay equity claim settlement must ensure that, as soon as practicable after the settlement is reached, a copy of the settlement agreement or determination (as applicable) is delivered to the chief executive of the department of State that is responsible for the administration of this Act.
+
+(3) The copy of the settlement delivered to the chief executive must include any document referred to, or incorporated by reference, in the settlement, unless the document is publicly available.
+
+(4) The information contained in the copies of pay equity claim settlements delivered to the chief executive under subsection (2) may not be used by the chief executive for purposes other than statistical or analytical purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZK: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427342"></a>
+
+#### 13ZL Offers of benefit of pay equity claim settlement to other employees
+
+(1) In this section, **offered the benefit of a settlement**, in the case of an employee, means that the employee is—
+
+- (a) offered the same remuneration (and other terms and conditions of employment included in the settlement, if any) as the other employee or employees who are covered by the pay equity claim settlement; and
+- (b) offered the same offer of remuneration for past work, if remuneration for past work is included in the settlement, and if the employee would qualify for that offer; and
+- (c) advised that acceptance of the offer will have the effect that the employee is barred from raising a claim in relation to pay equity in accordance with [sections 2B](#LMS427131) and [13E(6)](#LMS427250).
+
+**Existing employees**
+
+(2) An employer who is a party to a pay equity claim settlement with a union must offer the benefit of that settlement to each employee of the employer who, on the date of the settlement,—
+
+- (a) is employed to perform the same, or substantially similar, work as the work to which the pay equity claim settlement relates; and
+- (b) is not covered by the union-raised claim; and
+- (c) is not barred from raising a pay equity claim under [section 2B](#LMS427131); and
+- (d) has not already—
+  - (i) settled a pay equity claim with the employer in respect of the work to which the union claim relates; or
+  - (ii) accepted an offer of the benefit of a pay equity settlement from the employer in respect of the work to which the union claim relates.
+
+(3) The offer of the benefit of the settlement under subsection (2) must be made as soon as is reasonably practicable after the date of the settlement of the union-raised claim.
+
+(4) An employer who is a party to a pay equity claim settlement with an individual employee may offer the benefit of that settlement to 1 or more other employees who, on the date of the settlement,—
+
+- (a) are employed to perform the same, or substantially similar, work as the work to which the pay equity claim settlement relates; and
+- (b) are not barred from raising a pay equity claim under [section 2B](#LMS427131); and
+- (c) have not already—
+  - (i) settled a pay equity claim with the employer in respect of the work to which the claim relates; or
+  - (ii) accepted an offer of the benefit of a pay equity settlement from the employer in respect of the work to which the claim relates.
+
+**New employees**
+
+(5) An employer who is a party to a pay equity claim settlement with a union must offer the benefit of that settlement to each new employee who, after the date of the settlement, is employed to perform the same, or substantially similar, work as the work to which the pay equity claim settlement relates.
+
+(6) The offer of the benefit of the settlement under subsection (5) must be made at the same time as the offer of employment.
+
+(7) An employer who is a party to a pay equity claim settlement with an individual employee may offer the same remuneration and other terms and conditions of employment agreed in that settlement to a new employee, but that offer is not an offer of the benefit of a settlement for the purposes of this Act.
+
+**General**
+
+(8) Nothing in this section prevents an employer and an employee from agreeing to a term or condition of employment in an employment agreement that is more favourable to the employee than the terms and conditions of employment in a pay equity claim settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZL: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427344"></a>
+
+#### 13ZM Effect of pay equity claim settlement on employment agreements
+
+(1) A pay equity claim settlement binds—
+
+- (a) every employer who was a party to the claim; and
+- (b) every employee who is covered by the pay equity claim settlement.
+
+(2) The employment agreement (whether individual or collective) of an employee who is covered by a pay equity claim settlement is deemed to be varied to—
+
+- (a) require the employer to pay the employee the remuneration agreed in the pay equity claim settlement, if that remuneration exceeds the amount specified in the employment agreement before the variation required by this section; and
+- (b) include any other terms or conditions that are included in the pay equity claim settlement and that are more favourable to the employee than the terms and conditions of employment in the employee’s employment agreement before the variation required by this section.
+
+(3) The variation referred to in subsection (2) is effective from—
+
+- (a) the date of the pay equity claim settlement; or
+- (b) in the case of an employee who accepts an offer of the benefit of the pay equity claim settlement, the date on which the employee accepts that offer.
+
+(4) A pay equity claim settlement that contains a term or condition that excludes, restricts, or reduces an employee’s entitlements under the employee’s employment agreement has no effect to the extent that it does so.
+
+(5) Nothing in this Act prevents an employer and an employee from agreeing to a term or condition of employment in an employment agreement that is more favourable to the employee than the terms and conditions of employment in a pay equity claim settlement.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZM: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427346"></a>
+
+#### 13ZN Relationship between pay equity claims and collective bargaining
+
+(1) The entry into a collective agreement in accordance with the collective bargaining provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) by an employer and a union does not settle or extinguish an unsettled pay equity claim to which the employer is a party.
+
+(2) The existence of an unsettled pay equity claim between an employer and an employee, or of an uncompleted review of a pay equity claim settlement, is not a genuine reason for failing to conclude collective bargaining between that employer and a union representing the employer’s employees for the purposes of [section 33](../2000/24-employment-relations-act-2000.md#DLM58664) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZN: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Mediation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427350"></a>
+
+#### 13ZO Parties may refer issues to mediation
+
+(1) Any party to a pay equity claim may refer any 1 or more issues relating to that claim to mediation services provided under [Part 10](../2000/24-employment-relations-act-2000.md#DLM60904) of the Employment Relations Act 2000.
+
+(2) Issues that may be referred to mediation services include, but are not limited to, the following:
+
+- (a) a dispute as to whether the pay equity claim is arguable (*see* [section 13F](#LMS427254)):
+- (b) a dispute as to whether an employee’s work is the same as, or substantially similar to, work that is the subject of a pay equity claim raised by a union with the employee’s employer, for the purposes of determining whether or not the employee is, or is to be, covered by the union-raised claim:
+- (c) a dispute as to whether work performed by others is comparable work for the purposes of the assessment required by [section 13ZD](#LMS427319):
+- (d) a dispute as to whether proposed remuneration no longer differentiates between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128) for the purposes of settling a pay equity claim:
+- (e) a dispute as to whether exceptional circumstances exist for the purposes of [section 13ZY(5)(b)](#LMS427374) (which relates to an application for a determination that a pay equity claim may be raised that would otherwise be barred by [section 13E(6)](#LMS427250)).
+
+(3) If an issue relating to a pay equity claim is referred to mediation services, [sections 145 to 154](../2000/24-employment-relations-act-2000.md#DLM60912) of the Employment Relations Act 2000 apply, with all necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZO: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Facilitation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427354"></a>
+
+#### 13ZP Purpose of facilitating pay equity claim
+
+(1) The purpose of [sections 13ZQ to 13ZX](#LMS427356) is to provide a process that enables 1 or more parties to a pay equity claim who are having difficulties in resolving that claim to seek the assistance of the Authority in resolving the difficulties.
+
+(2) [Sections 13ZQ to 13ZX](#LMS427356) do not—
+
+- (a) prevent the parties from seeking assistance from another person in resolving the difficulties; or
+- (b) apply to any agreement or arrangement with the other person providing such assistance.
+
+2000 No 24 [s 50A](../2000/24-employment-relations-act-2000.md#DLM58689)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZP: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427356"></a>
+
+#### 13ZQ Reference to Authority
+
+(1) Any party to a pay equity claim may refer any 1 or more issues relating to that claim to the Authority for facilitation to assist in resolving the claim.
+
+(2) Issues that may be referred to the Authority include, but are not limited to, the following:
+
+- (a) a dispute as to whether an employee’s work is the same as, or substantially similar to, work that is the subject of a pay equity claim raised by a union with the employee’s employer, for the purposes of determining whether or not the employee is, or is to be, covered by the union-raised claim:
+- (b) a dispute as to whether work performed by others is comparable work for the purposes of the assessment required by [section 13ZD](#LMS427319):
+- (c) a dispute as to whether proposed remuneration no longer differentiates between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128) for the purposes of settling a pay equity claim.
+
+(3) Despite subsections (1) and (2), the following disputes may only be referred to the Authority for facilitation if all of the parties to the claim agree to do so:
+
+- (a) a dispute as to whether a pay equity claim is arguable:
+- (b) a dispute as to whether exceptional circumstances exist for the purposes of [section 13ZY(5)(b)](#LMS427374) (which relates to an application for a determination that a pay equity claim may be raised that would otherwise be barred by [section 13E(6)](#LMS427250)).
+
+(4) A reference for facilitation must be made on 1 or both of the grounds specified in [section 13ZR(2)](#LMS427358).
+
+2000 No 24 [s 50B](../2000/24-employment-relations-act-2000.md#DLM58691)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZQ: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427358"></a>
+
+#### 13ZR When Authority may accept reference
+
+(1) The Authority must not accept a reference for facilitation unless—
+
+- (a) the Authority is satisfied that facilitation may be useful to resolve the issue referred; and
+- (b) 1 or both of the grounds in subsection (2) exist.
+
+(2) The grounds are—
+
+- (a) that a party has failed to comply with the duty of good faith in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 and the failure—
+  - (i) was serious and sustained; and
+  - (ii) has undermined the progress of the pay equity claim:
+- (b) that sufficient efforts (including mediation) have failed to resolve an issue relating to the claim.
+
+(3) The Authority must not accept a reference for facilitation in relation to a pay equity claim for which the Authority has already acted as a facilitator unless—
+
+- (a) the earlier facilitation related only to the issue of whether the claim is arguable and the subsequent reference relates to the pay equity bargaining process; or
+- (b) the circumstances relating to the pay equity claim have changed; or
+- (c) the bargaining since the previous facilitation has been protracted.
+
+2000 No 24 [s 50C](../2000/24-employment-relations-act-2000.md#DLM58693)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZR: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427360"></a>
+
+#### 13ZS Limitation on which member of Authority may provide facilitation
+
+A member of the Authority who facilitates resolution of an issue relating to a pay equity claim must not be the member of the Authority who accepted the reference for facilitation.
+
+2000 No 24 [s 50D](../2000/24-employment-relations-act-2000.md#DLM58695)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZS: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427362"></a>
+
+#### 13ZT Process of facilitation
+
+(1) The process to be followed during facilitation—
+
+- (a) must be conducted in private; and
+- (b) is otherwise determined by the Authority.
+
+(2) During facilitation, any pay equity bargaining in respect of the claim to which the facilitation relates continues subject to the process determined by the Authority.
+
+(3) During facilitation, the Authority—
+
+- (a) is not acting as an investigative body; and
+- (b) may not exercise the powers it has for investigating matters.
+
+(4) The provision of facilitation by the Authority may not be challenged or called in question in any proceedings on the ground—
+
+- (a) that the nature and content of the facilitation were inappropriate; or
+- (b) that the manner in which the facilitation was provided was inappropriate.
+
+2000 No 24 [s 50E](../2000/24-employment-relations-act-2000.md#DLM58697)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZT: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427364"></a>
+
+#### 13ZU Statements made by parties during facilitation
+
+(1) A statement made by a party for the purposes of facilitation is not admissible against the party in proceedings under this Act or under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(2) A party may make a public statement about facilitation only if—
+
+- (a) it is made in good faith; and
+- (b) it is limited to the process of facilitation or the progress being made.
+
+2000 No 24 [s 50F](../2000/24-employment-relations-act-2000.md#DLM58699)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZU: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427366"></a>
+
+#### 13ZV Proposals made or positions reached during facilitation
+
+(1) A proposal made by a party or a position reached by parties to a pay equity claim during facilitation is not binding on a party after facilitation has come to an end.
+
+(2) This section—
+
+- (a) applies to avoid doubt; and
+- (b) is subject to any agreement of the parties.
+
+2000 No 24 [s 50G](../2000/24-employment-relations-act-2000.md#DLM59101)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZV: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427368"></a>
+
+#### 13ZW Recommendation by Authority
+
+(1) While assisting parties to resolve an issue related to a pay equity claim, the Authority may make a recommendation about any matter that relates to the pay equity claim, including, but not limited to, recommendations as to the following:
+
+- (a) whether the pay equity claim is arguable:
+- (b) the process the parties should follow to reach agreement:
+- (c) remuneration that would no longer differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128).
+
+(2) The Authority may give public notice of a recommendation in any manner that the Authority determines.
+
+(3) A recommendation made by the Authority is not binding on a party, but a party must consider a recommendation before deciding whether to accept it.
+
+2000 No 24 [s 50H](../2000/24-employment-relations-act-2000.md#DLM59103)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZW: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427370"></a>
+
+#### 13ZX Parties must deal with Authority in good faith
+
+During facilitation, the parties must deal with the Authority in good faith.
+
+2000 No 24 [s 50I](../2000/24-employment-relations-act-2000.md#DLM59105)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZX: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Determination by Authority
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427374"></a>
+
+#### 13ZY Parties may apply for determination by Authority
+
+(1) A party to a pay equity claim may apply to the Authority for determination of any matter that relates to the pay equity claim, including, but not limited to, the following:
+
+- (a) a determination as to whether the pay equity claim is arguable (*see* [section 13F](#LMS427254)):
+- (b) a determination as to whether an employee’s work is the same as, or substantially similar to, work that is the subject of a pay equity claim raised by a union with the employee’s employer, for the purposes of determining whether or not the employee is, or is to be, covered by the union-raised claim:
+- (c) a determination as to whether the work to which the claim relates is undervalued:
+- (d) a determination that—
+  - (i) fixes remuneration that does not differentiate between male and female employees in the manner set out in [section 2AAC(b)](#LMS427128); and
+  - (ii) specifies a process to review that remuneration to ensure that pay equity is maintained, including the frequency of reviews.
+
+(2) Where an application is made under subsection (1), the Authority—
+
+- (a) must first consider whether an attempt has been made to resolve the difficulties by the use of—
+  - (i) mediation or further mediation under [section 13ZO](#LMS427350); or
+  - (ii) facilitation under [sections 13ZQ to 13ZX](#LMS427356); and
+- (b) may direct the parties to try to resolve the difficulties by mediation or further mediation; and
+- (c) may, if 1 or both of the grounds in [section 13ZR(2)](#LMS427358) exist, direct that facilitation be used before the Authority investigates the matter, unless the Authority considers that use of facilitation—
+  - (i) will not contribute constructively to resolve the difficulties; or
+  - (ii) will not, in all the circumstances, be in the public interest; or
+  - (iii) will undermine the urgent nature of the process; or
+  - (iv) will be otherwise impractical or inappropriate in the circumstances.
+
+(3) Subsection (2)(c) does not apply to an application for a determination that relates to—
+
+- (a) whether a pay equity claim is arguable; or
+- (b) whether exceptional circumstances exist for the purposes of subsection (5)(b).
+
+(4) If an application for a determination relates to whether the work to which the claim relates is undervalued, the Authority or the court may take into account the list of factors set out in [sections 13F(3)](#LMS427254) and [13ZD](#LMS427319).
+
+(5) If an application for a determination relates to whether a claim may be raised despite [section 13E(6)](#LMS427250), the Authority or the court must make its determination—
+
+- (a) having regard to the existing pay equity claim settlement that covers the employee; and
+- (b) only if it is satisfied that there are exceptional circumstances.
+
+2000 No 24 [s 50K](../2000/24-employment-relations-act-2000.md#DLM6400851)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZY: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427376"></a>
+
+#### 13ZZ Union must notify employees covered by union-raised claim before applying for determination by Authority
+
+(1) Before a union applies to the Authority for a determination under [section 13ZY(1)(d)](#LMS427374) that fixes remuneration, the union must notify each employee who is covered by the union-raised claim.
+
+(2) The notice must—
+
+- (a) specify the date on which the union proposes to file the application for a determination; and
+- (b) advise the employee—
+  - (i) of the consequences of the Authority making a determination fixing remuneration (including that the employee’s employment agreement will be varied and the employee will lose the right to bring their own claim relating to pay equity); and
+  - (ii) that the day before the date on which the union proposes to file the application for a determination is the final date on which the employee may opt out under [section 13Y](#LMS427306).
+
+(3) The notice must be given a reasonable time before the date on which the union proposes to file the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZ: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427378"></a>
+
+#### 13ZZA If Authority or court determines pay equity claim is arguable
+
+If the Authority or the court determines that a pay equity claim is arguable, the parties must enter into the pay equity bargaining process in accordance with [sections 13S to 13ZZE](#LMS427292).
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZA: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427380"></a>
+
+#### 13ZZB Process on application to fix remuneration
+
+(1) If the Authority receives an application under [section 13ZY(1)(d)](#LMS427374) to fix remuneration and the parties have not previously tried to resolve the difficulties by mediation or further mediation, the Authority must—
+
+- (a) direct the parties to try to resolve the difficulties by mediation or further mediation; or
+- (b) recommend another process that the parties must follow to try to resolve the difficulties.
+
+(2) The Authority may accept an application for a determination that fixes remuneration only if—
+
+- (a) the parties have first tried to resolve the difficulties by mediation, or by any other process recommended by the Authority; and
+- (b) the Authority is satisfied that—
+  - (i) all other reasonable alternatives for settling the pay equity claim have been exhausted; or
+  - (ii) a reasonable period has elapsed within which the parties have used their best endeavours to identify and use reasonable alternatives to settle the pay equity claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZB: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427382"></a>
+
+#### 13ZZC Limitation on challenge to determination of Authority fixing remuneration
+
+(1) This section applies to an application for a determination of the Authority that fixes remuneration under [section 13ZY(1)(d)(i)](#LMS427374).
+
+(2) A party may not elect, under [section 179(1)](../2000/24-employment-relations-act-2000.md#DLM60967) of the Employment Relations Act 2000, to have the matter heard by the court, unless the matter is whether there are grounds under [section 13ZZB(2)](#LMS427380) for the Authority to accept the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZC: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427385"></a>
+
+#### 13ZZD Determination may provide for recovery of remuneration for past work
+
+(1) A determination by the Authority fixing remuneration may also provide for recovery of an amount of remuneration that relates to work performed before the date of the determination (**past work**).
+
+(2) When deciding whether to provide for recovery of an amount of remuneration for past work, and the amount to provide, the Authority or the court must take into account the following factors:
+
+- (a) the conduct of the parties; and
+- (b) the ability of the employer to pay; and
+- (c) the nature and extent of resources (for example, information and advice) available to the employer and the claimant in respect of the claim; and
+- (d) any other factors the Authority or the court considers appropriate.
+
+(3) *See* [section 13ZZE](#LMS427390) for the periods for which remuneration for past work can be recovered.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZD: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427390"></a>
+
+#### 13ZZE Limitation periods for recovery of remuneration for past work
+
+(1) A determination may provide for recovery of an amount of remuneration that relates to work performed in the period—
+
+- (a) beginning on the applicable start date for the claim to which the determination relates; and
+- (b) ending on the date of the determination.
+
+(2) However, no determination may provide for recovery of an amount of remuneration that relates to a period that is longer than 6 years.
+
+(3) The **applicable start date** for a claim is as follows:
+
+| **When claim raised or notified** | **Applicable start date** |
+| --- | --- |
+| Existing pay equity claim as defined in Schedule 1, [clause 1(1)](#LMS427204) (whether raised anew in accordance with [clause 2(2)(a)](#LMS427206) or progressed under [clause 3](#LMS427208) of that schedule) | The earlier of—<br>- (a) the date on which the existing pay equity claim was notified to the employer; and<br>- (b) the date on which the proceedings discontinued under Schedule 1, [clause 2(1)](#LMS427206) were commenced |
+| Claim raised on or after the date on which this section comes into force, but no more than 5 years after the date on which this section comes into force | The date on which the claim is raised |
+| Claim raised more than 5 years after the date on which this section comes into force | The date that is 5 years after the date on which this section comes into force |
+
+(4) In this section, a claim is **notified** on the date on which the employee gives the employer notice in writing that the employee is making a claim to the effect that the employer has failed to ensure that there is no differentiation between the rates of remuneration offered and afforded by the employer for work that is exclusively or predominantly performed by female employees and the rate of remuneration that would be paid to male employees who—
+
+- (a) have the same, or substantially similar, skills, responsibility, and experience; and
+- (b) work under the same, or substantially similar, conditions, and with the same, or substantially similar, degrees of effort.
+
+**Example**
+
+**Example 1**
+
+Employee A notifies their employer of a pay equity claim as set out in subsection (4) on 28 October 2018 (before the commencement of this section). After the commencement of this section, Employee A raises a pay equity claim by following the processes set out in Part 4 *(see* Schedule 1, clause 2(2)(a)). A determination of Employee A’s claim may provide for recovery of an amount of remuneration for the period that runs back from the date of determination to 28 October 2018 (but with a maximum of 6 years).
+
+**Example**
+
+**Example 2**
+
+Employee B formally files an application in respect of a pay equity claim with the Authority on 1 February 2019 (before the commencement of this section), without having first notified Employee B’s employer of the claim. That claim remains unresolved on the date of commencement of this section, and it is discontinued under Schedule 1, clause 2. Two weeks later, Employee B raises a new pay equity claim by following the processes set out in Part 4 (*see* Schedule 1, clause 2(2)(a)). A determination of the new pay equity claim raised under Part 4 may provide for recovery of an amount of remuneration for the period that runs back from the date of the determination to 1 February 2019 (but with a maximum of 6 years).
+
+**Example**
+
+**Example 3**
+
+Union C raises a claim 2 months after the commencement of this section, and that claim is resolved by a determination made 2 years later. That determination may provide for recovery of an amount of remuneration that relates to the 2-year period that runs back from the date of determination to the date on which the claim was raised.
+
+**Example**
+
+**Example 4**
+
+Employee D raises a claim 4 years and 11 months after the commencement of this section, and that claim is resolved by a determination made 2 years later. That determination may provide for recovery of an amount of remuneration that relates to the 2-year period that runs back from the date of determination to the date on which the claim was raised.
+
+**Example**
+
+**Example 5**
+
+Employee E raises a claim 6 years after the commencement of this section, and that claim is resolved by a determination made 2 years later. That determination may provide for recovery of an amount of remuneration that relates to the 3-year period that runs back from the date of determination to the date that is 5 years after the date of commencement of this section.
+
+**Example**
+
+**Example 6**
+
+Union F raises a claim 11 years after the commencement of this section, and that claim is resolved by a determination made 1 year later. That determination may provide for recovery of an amount of remuneration that relates to the 6-year period that runs back from the date of determination (being the maximum period allowed under subsection (2)).
+
+(5) The examples in subsection (4) are only illustrative and do not limit subsections (1) to (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZE: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Obligation on employers to keep pay equity records
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427394"></a>
+
+#### 13ZZF Pay equity records
+
+Every employer who has received 1 or more pay equity claims must keep a record showing—
+
+- (a) every pay equity claim lodged by a claimant; and
+- (b) in relation to each pay equity claim,—
+  - (i) the employer’s decision as to whether the claim is arguable and the consequent notice to the claimant; and
+  - (ii) the outcomes of any pay equity bargaining; and
+  - (iii) all notifications to affected employees under [section 13V](#LMS427298); and
+  - (iv) any recommendation by the Authority during facilitation.
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZF: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Pay equity claims by employees in education service
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427406"></a>
+
+#### 13ZZG Pay equity claims by employees in education service
+
+**Employees other than employees of tertiary education institutions**
+
+(1) For the purposes of a pay equity claim by 1 or more employees in the education service (other than employees of a tertiary education institution), or by a union representing those employees, (an **education service claimant**), the Public Service Commissioner—
+
+- (a) must be treated as the employer; and
+- (b) has the same rights, duties, and obligations under this Act as the Commissioner would have if the Commissioner were the employer.
+
+(2) If the Commissioner decides that a pay equity claim by an education service claimant is arguable, or if the Authority or the court determines that such a claim is arguable, the Commissioner must enter into the pay equity bargaining process described in [sections 13ZC to 13ZZE](#LMS427317)—
+
+- (a) with the education service claimant; and
+- (b) in consultation with—
+  - (i) the chief executive of the Ministry of Education; and
+  - (ii) representatives of the employer or employers who will be bound by the pay equity claim settlement agreement (which representatives must be employers, or organisations of employers, of persons employed in the education service).
+
+(3) Every pay equity claim settlement agreement entered into between the Commissioner and an education service claimant is binding on the employer or employers of the persons whose work is covered by the agreement.
+
+(4) An employer who is bound by a pay equity claim settlement agreement under subsection (3) has the rights, obligations, and duties that the employer would have, in respect of that pay equity claim settlement agreement, if that employer were a party to that agreement.
+
+**Employees of tertiary education institutions**
+
+(5) For the purposes of a pay equity claim by 1 or more employees of a tertiary education institution or by a union representing those employees, the chief executive of the tertiary education institution is responsible (either individually or jointly through an organisation of employers of persons employed in tertiary education institutions) for determining whether the claim is arguable and, if so, entering into the pay equity bargaining process described in [sections 13ZC to 13ZZE](#LMS427317).
+
+(6) Before entering into a pay equity claim settlement, the chief executive of a tertiary education institution, or an organisation of employers of persons employed in tertiary education institutions, must consult with the Public Service Commissioner.
+
+**Interpretation**
+
+(7) In this section,—
+
+**education service** has the same meaning as in [section 10(7)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020
+
+**Public Service Commissioner** or **Commissioner** means the Public Service Commissioner appointed under [section 42](../2020/40-public-service-act-2020.md#LMS106181) of the Public Service Act 2020
+
+**tertiary education institution** means an institution within the meaning of [section 10](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020.
+
+1988 No 20 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 13ZZG: inserted, on 6 November 2020, by [section 18](../2020/45-equal-pay-amendment-act-2020.md#LMS86540) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -449,27 +2092,80 @@ Without limiting any other power of the Employment Relations Authority, whether 
 
 #### 14 Procedure and jurisdiction of Employment Relations Authority
 
-In exercising its functions under this Act, or in respect of any breach of this Act, the Employment Relations Authority has all the powers and functions it has under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+<details><summary>Amendment history</summary>
+
+- Section 14: repealed, on 6 November 2020, by [section 19](../2020/45-equal-pay-amendment-act-2020.md#LMS86541) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="LMS427059"></a>
+
+## Part 5 General provisions
 
 <details><summary>Amendment history</summary>
 
-- Section 14: replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Part 5 heading: inserted, on 6 November 2020, by [section 20](../2020/45-equal-pay-amendment-act-2020.md#LMS86544) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Notices, penalties, and enforcement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 20](../2020/45-equal-pay-amendment-act-2020.md#LMS86544) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427409"></a>
+
+#### 14A Notices
+
+(1) A notice under this Act that is required to be given to a claimant must,—
+
+- (a) if the claimant is an employee who has authorised a representative to act on the employee’s behalf in respect of the claim, be given to that representative at the address for service of the representative; or
+- (b) if the claimant is an employee who has not authorised a representative to act on the employee’s behalf in respect of the claim, be—
+  - (i) delivered to the employee in person; or
+  - (ii) sent to the employee by any form of electronic communication that is ordinarily used for formal communications; or
+  - (iii) notified to the employee in any manner specified in the employee’s employment agreement; or
+- (c) if the claimant is a union, be given to the union at the union’s address for service.
+
+(2) A notice under this Act that is required to be given to an employee’s employer must be—
+
+- (a) delivered in person to the employee’s employer; or
+- (b) sent to the employee’s employer by any form of electronic communication that is ordinarily used for formal communications; or
+- (c) notified to the employer in any manner specified in the employee’s employment agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 14A: inserted, on 6 November 2020, by [section 20](../2020/45-equal-pay-amendment-act-2020.md#LMS86544) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
 <a id="DLM408098"></a>
 
-#### 15 When dismissal or reduction of employee an offence
+#### 15 Claimant employee must not be treated adversely
 
-(1) Every employer commits an offence who dismisses any employee or alters any employee's position in the employer's business or undertaking to the employee's prejudice, where, at any time within the period of 12 months immediately preceding that dismissal or alteration, the employee had made or caused to be made a claim against the employer for any right or benefit pursuant to this Act or had exercised a right of action pursuant to this Act on the employee's own behalf or on behalf of any other employee, whether by complaining to an Inspector or to an organisation of employees, or by giving evidence in any claim for any such right or benefit against the employer or any other employer, or in any other manner whatsoever.
+(1) An employer must not treat adversely any employee who raises or is covered by a claim under this Act (including an employee who is covered by a union-raised claim).
 
-(2) It shall be a defence in any proceedings for an offence against this section if the employer proves that the dismissal or alteration was for any reason other than 1 of those specified in subsection (1).
+(2) In this section, an employer treats an employee adversely if the employer—
 
-(3) Nothing in this section derogates from the rights of any person under [Part 9](../2000/24-employment-relations-act-2000.md#DLM60316) of the Employment Relations Act 2000 in relation to the settlement of a personal grievance.
+- (a) refuses or omits to offer or provide to that employee the same terms and conditions of employment (including the same remuneration, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer) as are offered or provided to other employees of the same, or substantially similar, qualifications, experience, or skills employed in the same, or substantially similar, circumstances; or
+- (b) dismisses that employee or subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed or subjected to such detriment; or
+- (c) retires that employee, or requires or causes that employee to retire or resign.
+
+(3) An employee may raise a claim against the employee’s employer or former employer for a contravention of subsection (1).
+
+(4) A claim referred to in subsection (3) is to be treated as a personal grievance under [section 103(1)](../2000/24-employment-relations-act-2000.md#DLM60322) of the Employment Relations Act 2000 and, if an employer alleges that any of the actions described in subsection (2) were not related to the employee’s raising of a claim but were justifiable on other grounds, [section 103A](../2000/24-employment-relations-act-2000.md#DLM60327) of that Act applies and the employer must establish that the employer’s actions were justifiable.
+
+(5) For the purposes of subsection (2)(b), **detriment** includes anything that has a detrimental effect on that employee’s employment, job performance, or job satisfaction.
+
+1990 No 57 [s 5K](../1990/57-shop-trading-hours-act-repeal-act-1990.md#DLM6948784); 2000 No 24 [s 67F](../2000/24-employment-relations-act-2000.md#DLM6803005)
 
 <details><summary>Amendment history</summary>
 
-- Section 15(3): replaced, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 15: replaced, on 6 November 2020, by [section 21](../2020/45-equal-pay-amendment-act-2020.md#LMS86546) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -477,79 +2173,155 @@ In exercising its functions under this Act, or in respect of any breach of this 
 
 #### 16 Powers of Inspectors
 
-For the purposes of this Act, every Inspector shall have, in addition to any powers conferred by this Act, all the powers that the Inspector has under the Employment  Relations Act 2000.
-
 <details><summary>Amendment history</summary>
 
-- Section 16: replaced, on 31 August 1990, by section 3 of the Equal Pay Amendment Act 1990 (1990 No 111).
-- Section 16: amended, on 2 October 2000, pursuant to [section 241](../2000/24-employment-relations-act-2000.md#DLM61488) of the Employment Relations Act 2000 (2000 No 24).
+- Section 16: repealed, on 6 November 2020, by [section 22](../2020/45-equal-pay-amendment-act-2020.md#LMS86547) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408305"></a>
 
 #### 17 Records to be kept by employers
 
-(1) Subject to any regulations made under this Act, every employer who is not bound by an award or industrial agreement under the Industrial Conciliation and Arbitration Act 1954 or a collective agreement under the Industrial Relations Act 1973 shall comply with the provisions of section 219 of the last-mentioned Act as if he were so bound, and shall keep the records required to be kept by the said section 219—
-
-- (a) in the case of records in respect of the period commencing with the date of the passing of this Act and ending with the date on which he has fully complied with the provisions of [section 6](#DLM408050) or, as the case may require, [section 7](#DLM408055), for at least 6 years after that last-mentioned date:
-- (b) in the case of records in respect of any subsequent period, for at least 6 years after the end of that period.
-
-(2) The records required to be kept by every employer pursuant to section 219 of the Industrial Relations Act 1973 or, as the case may be, subsection (1) shall include particulars of all equal pay determinations made by the employer (whether before or after the commencement of this subsection) for the purpose of implementing equal pay pursuant to this Act.
-
-(3) Where before the commencement of this subsection an employer has destroyed or failed to keep, in respect of any person who is an employee of that employer at the commencement of this subsection, a record of the particulars referred to in subsection (2), the obligation imposed by section 219 of the Industrial Relations Act 1973 or, as the case may be, by subsection (1) shall include an obligation to prepare forthwith and keep a record of those particulars.
-
-(4) Nothing in this section shall be construed as imposing an obligation on an employer to keep a record of the particulars referred to in subsection (2) in respect of any person who had ceased to be an employee of that employer before the commencement of this subsection, unless such a record is being kept by the employer at the commencement of this subsection.
-
 <details><summary>Amendment history</summary>
 
-- Section 17(1): amended, on 8 March 1974, by section 5 of the Equal Pay Amendment Act 1973 (1973 No 23).
-- Section 17(1)(a): amended, on 14 November 1976, by [section 6(1)](../1976/49-equal-pay-amendment-act-1976.md#DLM439122) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 17(1)(b): amended, on 14 November 1976, by [section 6(1)](../1976/49-equal-pay-amendment-act-1976.md#DLM439122) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 17(2): inserted, on 14 November 1976, by [section 6(2)](../1976/49-equal-pay-amendment-act-1976.md#DLM439122) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 17(3): inserted, on 14 November 1976, by [section 6(2)](../1976/49-equal-pay-amendment-act-1976.md#DLM439122) of the Equal Pay Amendment Act 1976 (1976 No 49).
-- Section 17(4): inserted, on 14 November 1976, by [section 6(2)](../1976/49-equal-pay-amendment-act-1976.md#DLM439122) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 17: repealed, on 6 November 2020, by [section 22](../2020/45-equal-pay-amendment-act-2020.md#LMS86547) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM408310"></a>
 
 #### 17A Advice of increments of pay and other increases in pay to be given to female employees
 
-Where pursuant to this Act any increase in remuneration is granted by an employer to any female employee for the purpose of implementing equal pay or any other increase in remuneration is granted by an employer to a female employee before the date on which he has fully complied with the provisions of [section 6](#DLM408050) or, as the case may require, [section 7](#DLM408055) in relation to that employee, the employer shall at the time of payment to the employee of the first payment at the increased rate notify her in writing that her rate of remuneration has been increased, and that notice shall specify—
-
-- (a) the name of the employee and the effective date of the increase; and
-- (b) the classification of the work performed by her; and
-- (c) the rate of remuneration payable for the step represented by the increase; and
-- (d) in any case where that increase is not the final step in the full implementation of equal pay, the rate of remuneration that would be payable as at the effective date of the increase if equal pay had been fully implemented in relation to that employee on that date.
-
 <details><summary>Amendment history</summary>
 
-- Section 17A: inserted, on 14 November 1976, by [section 7](../1976/49-equal-pay-amendment-act-1976.md#DLM439123) of the Equal Pay Amendment Act 1976 (1976 No 49).
+- Section 17A: repealed, on 6 November 2020, by [section 22](../2020/45-equal-pay-amendment-act-2020.md#LMS86547) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM408312"></a>
 
-#### 18 Offences
+#### 18 Penalty for non-compliance
 
-(1) Every person commits an offence who—
+(1) A person who fails to comply with a provision listed in subsection (2), and every person who is involved in the failure to comply, is liable,—
 
-- (a) does any act in contravention of or fails to comply with any provision of this Act or of any regulations made under this Act; or
-- (b) either alone or in combination with any other person or group or body of persons, does any act with the intention of defeating any provision of this Act or of any regulations under this Act; or
-- (c) wilfully obstructs or hinders any Inspector in the performance of his functions or the exercise of his powers under [section 16](#DLM408301); or
-- (d) refuses or fails to comply with any requirement of an Inspector under subsection (2) of [section 16](#DLM408301); or
-- (e) subject to subsection (3) of [section 16](#DLM408301), refuses or fails to answer, to the best of his knowledge and belief, any question asked by an Inspector pursuant to paragraph (c) of subsection (2) of section 16; or
-- (f) knowingly gives any false or misleading answer to any question asked pursuant to the said paragraph (c).
+- (a) if the person is an individual, to a penalty not exceeding $10,000:
+- (b) if the person is a company or another body corporate, to a penalty not exceeding $20,000.
 
-(2) Every person who commits an offence against this Act is liable on conviction—
+(2) The provisions are as follows:
 
-- (a) in the case of an offence committed by any person (not being a body corporate), to a fine not exceeding $400:
-- (b) in the case of an offence committed by a body corporate, to a fine not exceeding $1,000.
+- (a) [section 2AAC(a)](#LMS427128) (which imposes a duty on employers to not differentiate on the basis of sex in the remuneration paid to employees who perform the same, or substantially similar, work):
+- (b) [section 2A](#DLM408034) (which relates to unlawful discrimination):
+- (c) [section 13S(2)(c)](#LMS427292) or [13ZZA](#LMS427378) (which impose a duty on an employer to enter into pay equity bargaining if the employer decides or the Authority or court determines that a pay equity claim is arguable):
+- (d) [section 13C](#LMS427244) (which imposes a duty on parties to deal with one another in good faith during the pay equity claim process):
+- (e) [section 13ZZF](#LMS427394) (which imposes a duty on employers to keep records relating to pay equity claims).
+
+(3) The penalties specified in subsection (1) also apply to—
+
+- (a) an employer who, knowingly or recklessly,—
+  - (i) fails to comply with the duty under [section 13V](#LMS427298) to notify affected employees of a union-raised pay equity claim that the employer has decided is arguable; or
+  - (ii) provides misleading information in a notice given under [section 13V](#LMS427298); and
+- (b) a union that knowingly or recklessly fails to comply with the requirements of [section 13ZF(3)](#LMS427327).
+
+(4) Any action for the recovery of a penalty may be brought,—
+
+- (a) in the case of a breach described in subsection (2)(a) or (b),—
+  - (i) by the employee in relation to whom the breach is alleged to have taken place; or
+  - (ii) by a Labour Inspector; or
+- (b) in the case of a breach described in subsection (2)(d), by any person in relation to whom the breach is alleged to have taken place; or
+- (c) in the case of a breach described in subsection (2)(c) or (e) or (3), by an employee who is a claimant in, or who is covered by, the relevant pay equity claim.
+
+(5) For the purposes of subsection (1), a person is involved in a failure to comply if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
-- Section 18(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 18: replaced, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427188"></a>
+
+#### 18A Proceedings by Labour Inspector or employee concerned for penalty
+
+(1) An Inspector and the employee concerned are the only persons who may bring an action in the Authority against an employer to recover a penalty under [section 18](#DLM408312).
+
+(2) However, only a Labour Inspector may bring an action in the Authority against a person involved in a failure to comply in order to recover a penalty under [section 18](#DLM408312).
+
+(3) A claim for 2 or more penalties against the same employer may be joined in the same action.
+
+(4) A claim for a penalty may be heard in conjunction with any other claim under this Act.
+
+(5) In determining whether to give judgment for a penalty, and the amount of that penalty, the Authority must consider whether the person against whom the penalty is sought has previously failed to comply with an improvement notice issued under [section 223D](../2000/24-employment-relations-act-2000.md#DLM3641367) of the Employment Relations Act 2000.
+
+(6) After hearing an action for recovery of a penalty, the Authority may—
+
+- (a) give judgment for the amount claimed; or
+- (b) give judgment for an amount that is less than the amount claimed; or
+- (c) dismiss the action.
+
+(7) The Authority may order payment of a penalty by instalments, but only if the financial position of the person paying the penalty requires it.
+
+(8) An action for the recovery of a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.
+
+(9) A penalty that is recovered must be paid,—
+
+- (a) if, and to the extent, ordered by the Authority, to any person the Authority specifies; or
+- (b) in any other case, into court and then into a Crown Bank Account.
+
+2003 No 129 [s 76](../2003/129-holidays-act-2003.md#DLM237184); 2000 No 24 [s 135](../2000/24-employment-relations-act-2000.md#DLM60382)
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Powers of Inspectors and procedure and jurisdiction of Employment Relations Authority and Employment Court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427415"></a>
+
+#### 18B Powers of Inspectors
+
+For the purposes of this Act, every Inspector has, in addition to any powers conferred by this Act, all the powers that the Inspector has under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427417"></a>
+
+#### 18C Procedure and jurisdiction of Employment Relations Authority and Employment Court
+
+In performing its functions under this Act, or in respect of any breach of this Act,—
+
+- (a) the Employment Relations Authority has all the powers and functions it has under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316); and
+- (b) the Employment Court has all the powers and functions it has under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+### Regulations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 6 November 2020, by [section 23](../2020/45-equal-pay-amendment-act-2020.md#LMS86554) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
 </details>
 
@@ -557,7 +2329,18 @@ Where pursuant to this Act any increase in remuneration is granted by an employe
 
 #### 19 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
+The Governor-General may from time to time, by Order in Council, make regulations providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration, including regulations for the following purposes:
+
+- (a) prescribing matters that must be taken into account when assessing a pay equity claim; and
+- (b) prescribing matters that must be taken into account when identifying comparable work under [section 13ZE](#LMS427322).
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) (see also [section 24(2)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555)) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 19(a): inserted, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) of the Equal Pay Amendment Act 2020 (2020 No 45).
+- Section 19(b): inserted, on 6 November 2020, by [section 24(1)](../2020/45-equal-pay-amendment-act-2020.md#LMS86555) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 <a id="DLM408314"></a>
 
@@ -570,6 +2353,228 @@ The Governor-General may from time to time, by Order in Council, make regulation
 </details>
 
 *\[Repealed\]*
+
+<a id="LMS427216"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2AAA](#LMS427126)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427215"></a>
+
+## Part 1 Provisions relating to Equal Pay Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427204"></a>
+
+#### 1 Interpretation
+
+(1) In this Part,—
+
+**amendment Act** means the [Equal Pay Amendment Act 2020](../2020/45-equal-pay-amendment-act-2020.md#LMS86434)
+
+**existing equal pay claim** means a claim that—
+
+- (a) is to the effect that an employer has differentiated, on the basis of sex, between the rates of remuneration offered and afforded by the employer to employees of the employer who perform the same, or substantially similar, work; and
+- (b) was formally commenced by lodging an application to the Authority or a court before the date on which the amendment Act came into force, but not determined by the Authority or court before that date
+
+**existing pay equity claim** means a claim, whether under this Act or under the [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md), that—
+
+- (a) is to the effect that an employer has failed to ensure that there is no differentiation on the basis of sex between the rates of remuneration offered and afforded by the employer for work that is exclusively or predominantly performed by female employees and the rate of remuneration that would be paid to male employees who—
+  - (i) have the same, or substantially similar, skills, responsibility, and service; and
+  - (ii) work under the same, or substantially similar, conditions, and with the same, or substantially similar, degrees of effort; and
+- (b) either—
+  - (i) was formally commenced by lodging an application to the Authority or a court before the date on which the amendment Act came into force, but not determined by the Authority or court before that date; or
+  - (ii) was notified by an employee to an employer before the date on which the amendment Act came into force, but not formally commenced by application to the Authority or a court before that date
+
+**existing unlawful discrimination claim** means a claim—
+
+- (a) under [section 2A](#DLM408034) of the principal Act that does not fall within the definition of an existing pay equity claim or an existing equal pay claim; and
+- (b) that was formally commenced by lodging an application to the Authority or a court before the date on which the amendment Act came into force, but not determined by the Authority or court before that date.
+
+(2) In this Part, a claim is **notified** by an employee to an employer on the date on which the employee gives the employer notice in writing that the employee is making a claim to the effect that the employer has failed to ensure that there is no differentiation on the basis of sex between the rates of remuneration offered and afforded by the employer for work that is exclusively or predominantly performed by female employees and the rate of remuneration that would be paid to male employees who—
+
+- (a) have the same, or substantially similar, skills, responsibility, and service; and
+- (b) work under the same, or substantially similar, conditions, and with the same, or substantially similar, degrees of effort.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427206"></a>
+
+#### 2 Existing pay equity claims must transition to Part 4 process
+
+(1) Every existing pay equity claim that was formally commenced by lodging an application with the Authority or a court before the date on which the amendment Act came into force is discontinued, unless the Authority or court had begun hearing the claim before that date.
+
+(2) An employee who has an existing pay equity claim (whether formally commenced and discontinued under subclause (1), or notified to the employee’s employer but not formally commenced) may—
+
+- (a) raise a new claim under [Part 4](#LMS427058) of this Act, by following the processes set out in that Part; or
+- (b) resolve the existing pay equity claim by following a pay equity bargaining process as required by a written pay equity bargaining agreement in accordance with [clause 3](#LMS427208).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427208"></a>
+
+#### 3 Claims to which existing written pay equity bargaining agreement applies
+
+(1) This clause applies to an existing pay equity claim if, before the date on which the amendment Act comes into force, the parties signed a written agreement that states that the parties agree that the pay equity claim is arguable and—
+
+- (a) requires them to undertake a pay equity bargaining process that includes an assessment of the matters set out in [section 13ZD](#LMS427319) based on comparators identified in accordance with [section 13ZE](#LMS427322); or
+- (b) specifies a pay equity bargaining process that the parties will use and that they agree is suitable and sufficient to settle the claim.
+
+(2) If this clause applies,—
+
+- (a) a pay equity claim is deemed to have been made in accordance with the requirements of [section 13G](#LMS427256) and either [section 13H](#LMS427258) or [13I](#LMS427260) (as applicable); and
+- (b) the employer is deemed to have complied with the requirement in [section 13J(1)(a)](#LMS427262); and
+- (c) the employer must give notice of the claim to every union to which 1 or more of the employer’s employees belong that represents persons who perform work that is the same as, or substantially similar to, the work to which the claim relates, as soon as is reasonably practicable and no later than 5 working days after the date on which the amendment Act comes into force; and
+- (d) the employer must give notice of the claim to all affected employees in accordance with [section 13U](#LMS427296) or [13V](#LMS427298) (as applicable) as soon as is reasonably practicable and not later than 20 working days after the date on which the amendment Act comes into force or a later date in accordance with an extension notified under [section 13U(4)](#LMS427296) or [13V(4)](#LMS427298); and
+- (e) the employer is deemed to have decided that the claim is arguable in accordance with the requirement in [section 13Q](#LMS427288); and
+- (f) [sections 13C](#LMS427244), [13D](#LMS427248), [13K to 13P](#LMS427266), [13W to 13ZA](#LMS427302), and [13ZC to 13ZZE](#LMS427317) apply accordingly.
+
+(3) The requirement in subclause (2)(d) to notify all affected employees of the claim applies irrespective of any prior notification of the claim that the employer may have given to affected employees.
+
+(4) Any pay equity bargaining that took place before the amendment Act came into force may be taken into account for the purposes of [sections 13ZR(2)(b)](#LMS427358), [13ZY(2)](#LMS427374), and [13ZZB(2)(b)](#LMS427380).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427210"></a>
+
+#### 4 Appeals
+
+(1) This clause applies to an application—
+
+- (a) that is an existing pay equity claim that was formally commenced in the Authority or the court before the date on which the amendment Act came into force; and
+- (b) in relation to which the Authority, or the court in which the application was commenced, had started to hear the claim or had made a determination on the application before the date on which the amendment Act came into force.
+
+(2) Any appeal against, or challenge to the determination must be determined in accordance with the provisions of this Act as if it had not been amended by the amendment Act, or the provisions of the [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md) as if it had not been repealed by the amendment Act (as applicable).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427212"></a>
+
+#### 5 Existing Equal Pay Act 1972 claim settlements
+
+The following are to be treated as a pay equity claim settlement for the purpose of [section 13E(6)](#LMS427250):
+
+- (a) a written settlement agreement entered into between 1 or more employers and 1 or more employees or a union representing 1 or more employees before the date on which the amendment Act came into force, if the process undertaken by the parties to reach that settlement involved—
+  - (i) an assessment of the matters set out in [section 13ZD](#LMS427319) based on comparators identified in accordance with [section 13ZE](#LMS427322); or
+  - (ii) a pay equity bargaining process that the parties agreed in writing was suitable and sufficient to settle the claim:
+- (b) a claim settled under the [Support Workers (Pay Equity) Settlements Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103):
+- (c) the settlement of the claim raised by the New Zealand Educational Institute Te Riu Roa Incorporated and others with the Chief Executive of the Ministry of Education in respect of support workers, recorded in the Education Support Workers, Behaviour Support Workers and Communication Support Workers Pay Equity Settlement Agreement dated 1 July 2018:
+- (d) the settlement of the claim raised by the New Zealand Educational Institute Te Riu Roa Incorporated with the Secretary for Education in respect of teacher aides, recorded in the Teacher Aide Pay Equity Settlement Agreement dated 12 February 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427214"></a>
+
+#### 6 Effect of amendment Act on other existing claims
+
+An existing equal pay claim or existing unlawful discrimination claim must be determined in accordance with the provisions of this Act as if it had not been amended by the amendment Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427222"></a>
+
+## Schedule 2 Content of notice to affected employees of pay equity claim
+
+[ss 13U(3)(a)](#LMS427296), [13V(3)(a)](#LMS427298), [13ZA(3)](#LMS427311)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS427219"></a>
+
+### Part 1 Claim raised by individual employee
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+A notice to an affected employee under [section 13U(1)](#LMS427296) (which relates to a claim raised by an individual employee) must include the following:
+
+- (1.) A statement that a pay equity claim has been raised by a claimant in respect of work that is the same as, or substantially similar to, the work performed by the affected employee.
+- (2.) An explanation of the steps that the affected employee may take to raise their own pay equity claim.
+- (3.) A statement that,—
+  - (a) if the employer settles the claim with the claimant, the employer may offer the benefit of the settlement to the affected employee; and
+  - (b) if the employee accepts an offer of the benefit of the settlement, they will be barred from raising their own claim (*see* [sections 2B](#LMS427131) and [13E(6)](#LMS427250)); and
+  - (c) if the employee declines the offer of the benefit of the settlement, they will retain the right to raise their own claim.
+
+<a id="LMS427221"></a>
+
+### Part 2 Claim raised by union or unions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted, on 6 November 2020, by [section 25](../2020/45-equal-pay-amendment-act-2020.md#LMS86556) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+A notice to an affected employee under [section 13V(1)](#LMS427298) (which relates to a claim raised by 1 or more unions) must include the following:
+
+- (1.) A statement that a pay equity claim has been raised by the union or unions in respect of work that is the same as, or substantially similar to, the work performed by the affected employee.
+- (2.) A statement that the employee is covered by the union-raised claim, even if the employee is not a union member, unless,—
+  - (a) before receiving the notice, the employee had already raised or settled a pay equity claim with the employer, or accepted an offer of the benefit of a pay equity settlement from the employer, in respect of the work; or
+  - (b) the employee is barred from raising a pay equity claim under [section 2B](#LMS427131); or
+  - (c) the employee opts out, by giving notice in writing under [section 13Y](#LMS427306).
+- (3.) A statement that, if the employee does not opt out of the union-raised claim within 20 working days after the date of the notice, the employer will provide the employee’s name and contact details for the provision of written information to the union or unions.
+- (4.) The date before which the employee must give notice opting out in order to prevent their name and contact details for the provision of written information being provided to the union or unions.
+- (5.) Advice about opting out of the union-raised claim, including,—
+  - (a) if the employee is not a member of the union, or 1 of the unions, how to opt out; and
+  - (b) if the employee is a member of the union, or 1 of the unions, that it is not possible to opt out without first cancelling membership of the union.
+- (6.) A statement that employees who are not members of a union that has raised the claim are not required to pay fees to the union to be covered by the union-raised claim or to have the benefit of a settlement of the claim offered to them.
+- (7.) An explanation of the consequences of being covered by the union-raised claim, including that, if the claim is settled,—
+  - (a) the settlement of the claim will apply to the employee and may result in a change to their terms and conditions of employment; and
+  - (b) the employee will be barred from raising their own claim (*see* [sections 2B](#LMS427131) and [13E(6)](#LMS427250)).
+- (8.) A statement that if the employee has raised a claim with the employer and that claim has not been settled, the employee may—
+  - (a) withdraw the claim by giving notice in writing to the employer; and
+  - (b) join the union-raised claim by giving notice in writing to the union or unions that raised the claim.
+- (9.) A statement that, if the employee wants to raise their own pay equity claim, the employee must opt out of the union-raised claim before—
+  - (a) the claimant files an application with the Authority under [section 13ZY(1)(d)](#LMS427374) for the Authority to fix remuneration; or
+  - (b) the final date for voting on a proposed pay equity claim settlement under [section 13ZF(4)(c)(ii)](#LMS427327).
+- (10.) A statement that if the employee opts out of the union-raised claim, the employee must be offered the benefit of a settlement of that claim and,—
+  - (a) if the employee accepts the offer of the benefit of the settlement, they will be barred from raising their own claim (*see* [sections 2B](#LMS427131) and [13E(6)](#LMS427250)):
+  - (b) if the employee declines the offer of the benefit of the settlement, they will retain the right to raise their own claim.
+- (11.) An explanation of the steps that the affected employee may take to raise their own pay equity claim.
+- (12.) A recommendation that the employee seek independent legal advice.
 
 **Reprints notes**
 
@@ -587,38 +2592,18 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+[Equal Pay Amendment Act 2020](../2020/45-equal-pay-amendment-act-2020.md#LMS86434) (2020 No 45) (as amended by [Support Workers (Pay Equity) Settlements Amendment Act 2020](../2020/50-support-workers-pay-equity-settlements-amendment-act-2020.md#LMS178735) (2020 No 50))
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Policing Act 2008 (2008 No 72): [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
 Employment Relations Act 2000 (2000 No 24): [sections 240](../2000/24-employment-relations-act-2000.md#DLM61487), [241](../2000/24-employment-relations-act-2000.md#DLM61488)
 
-Human Rights Act 1993 (1993 No 82): [section 145](../1993/82-human-rights-act-1993.md#DLM305710)
-
 Equal Pay Amendment Act 1991 (1991 No 25)
-
-Equal Pay Amendment Act 1990 (1990 No 111)
 
 State Sector Act 1988 (1988 No 20): [section 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
 
-Waterfront Industry Commission Amendment Act 1987 (1987 No 82): section 2(3)
-
-Apprenticeship Act 1983 (1983 No 16): section 58(2)
-
 Labour Department Amendment Act 1979 (1979 No 95): section 2(3)
 
-Industrial Relations Amendment Act 1977 (1977 No 108): section 6(2), (3)
-
-Waterfront Industry Commission Act 1976 (1976 No 72): section 62(a)
-
-Hospitals Amendment Act 1976 (1976 No 54): section 4(1)
-
-[Equal Pay Amendment Act 1976](../1976/49-equal-pay-amendment-act-1976.md#DLM439111) (1976 No 49)
-
-Equal Pay Amendment Act 1973 (1973 No 23)
-
-Industrial Relations Act 1973 (1973 No 19): section 234(2)(a), (c), (f)–(h)
+Industrial Relations Amendment Act 1977 (1977 No 108): section 6(2)
