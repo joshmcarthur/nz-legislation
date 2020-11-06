@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 November 2020
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Public Service Commission.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1306,13 +1314,19 @@ When making an appointment under this Act, a chief executive or board must give 
 
 #### 77 Personal grievances and disputes
 
-Despite [sections 78](#LMS219491), [79](#LMS252534), and [81 to 83](#LMS362619),—
+Despite [sections 78](#LMS219491), [79](#LMS252534), and [81 to 83B](#LMS362619),—
 
 - (a) in relation to a personal grievance, the employer is the chief executive of the department or the board of the interdepartmental venture; and
 - (b) in relation to a dispute about the interpretation, application, or operation of a collective agreement, the employer is the chief executive of the department or the board of the interdepartmental venture acting, if the Commissioner so requires, together with or in consultation with the Commissioner; and
 - (c) in relation to any other employment relationship problem (within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316)), the employer is the chief executive of the department or the board of the interdepartmental venture.
 
 1988 No 20 [s 69](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 77: amended, on 6 November 2020, by [section 32](45-equal-pay-amendment-act-2020.md#LMS376573) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 ### Negotiation of collective agreements
 
@@ -1373,58 +1387,115 @@ Despite [sections 78](#LMS219491), [79](#LMS252534), and [81 to 83](#LMS362619),
 
 <a id="LMS362619"></a>
 
-#### 81 Pay equity claims
+#### 81 Interpretation
 
-(1) The Commissioner is responsible in accordance with this section for negotiating all pay equity claims as if the Commissioner were the employer.
+In [sections 82 to 83B](#LMS268149),—
+
+**facilitation of bargaining** means facilitation of bargaining under [sections 13ZP to 13ZX](../1972/118-equal-pay-act-1972.md#LMS427354) of the Equal Pay Act 1972
+
+**pay equity claim** means a pay equity claim within the meaning of [section 2(1)](../1972/118-equal-pay-act-1972.md#DLM407775) of the Equal Pay Act 1972 that is raised with the chief executive of a department or, as the case may be, the board of an interdepartmental venture as employer
+
+**pay equity claim settlement** has the same meaning as in [section 2(1)](../1972/118-equal-pay-act-1972.md#DLM407775) of the Equal Pay Act 1972.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: replaced, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS268149"></a>
+
+#### 82 Pay equity claims
+
+(1) The Commissioner is responsible for dealing with a pay equity claim as if the Commissioner were the employer.
 
 (2) When a pay equity claim is raised with the chief executive of a department or the board of an interdepartmental venture, the chief executive or board must, as soon as practicable, give notice in writing of the pay equity claim to the Commissioner.
 
-(3) The Commissioner’s responsibility under this section arises in relation to the pay equity claim—
+(3) The Commissioner’s responsibility under subsection (1)—
+
+- (a) includes, without limiting that subsection, responsibility for acknowledging receipt of and giving notice of the claim, forming a view on whether the claim is arguable, conducting the pay equity bargaining process, and settling a pay equity claim; but
+- (b) does not include responsibility for the following, unless the Commissioner thinks it appropriate to continue the Commissioner’s responsibility during that time:
+  - (i) attendance in mediation under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in relation to the claim or any aspect of the claim; or
+  - (ii) participation in any facilitation of bargaining or participation in relation to any application lodged in the Employment Relations Authority or filed in a tribunal or a court in relation to the claim or any aspect of the claim.
+
+(4) The Commissioner’s responsibility under this section arises in relation to a pay equity claim—
 
 - (a) on the date on which the Commissioner receives notice under subsection (2); or
 - (b) on any later date that the Commissioner notifies to the chief executive or board.
 
-(4) The Commissioner’s responsibility under this section ceases in relation to the pay equity claim—
+(5) Subsection (3) is subject to subsection (4).
 
-- (a) after the parties begin to attend mediation under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) in relation to the pay equity claim, unless the Commissioner thinks it appropriate to continue the Commissioner’s responsibility at that time; or
-- (b) in any event, on the date on which a claim is lodged in the Employment Relations Authority or filed in a tribunal or a court in relation to the pay equity claim.
+<details><summary>Amendment history</summary>
 
-(5) When the responsibility of the Commissioner ceases under subsection (4), the employer is, or employers are, the chief executive of each department and the board of each interdepartmental venture in which any of the employees are employed, acting, if the Commissioner requires, together with or in consultation with the Commissioner.
+- Section 82: replaced, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
 
-(6) In this section, **pay equity claim** means a claim, whether under the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) or the [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md),—
-
-- (a) that is made by an employee or employees of a department or an interdepartmental venture and raised with the chief executive of the department or, as the case may be, the board of an interdepartmental venture as employer; and
-- (b) that is to the effect that the employer has failed to ensure that there is no differentiation between the rates of remuneration offered and afforded by the employer for work that is exclusively or predominantly performed by female employees and the rate of remuneration that would be paid to male employees who—
-  - (i) have the same, or substantially similar, skills, responsibility, and service; and
-  - (ii) work under the same, or substantially similar, conditions, and with the same, or substantially similar, degrees of effort.
-
-<a id="LMS268149"></a>
-
-#### 82 Commissioner to enter negotiations in consultation with affected department or interdepartmental venture
-
-If the Commissioner enters into negotiations in relation to a pay equity claim, the Commissioner must do so in consultation with the chief executive or board of each affected department or interdepartmental venture.
+</details>
 
 <a id="LMS268148"></a>
 
-#### 83 Agreement in relation to pay equity claim binding on chief executive or board affected
+#### 83 Application of section 13K of Equal Pay Act 1972 where more than 1 department or interdepartmental venture involved in pay equity claim
 
-(1) Every agreement in relation to a pay equity claim entered into between the Commissioner and 1 or more public service employees is binding on the chief executive of each department and the board of each interdepartmental venture in which any of the employees are employed.
+(1) In relation to the requirements under [section 13K](../1972/118-equal-pay-act-1972.md#LMS427266) of the Equal Pay Act 1972,—
 
-(2) A chief executive of a department who, or board of an interdepartmental venture that, is bound by an agreement referred to in subsection (1) has the rights, functions, and obligations that the chief executive or board would have, in respect of that agreement, if that chief executive or board were a party to it.
+- (a) if a pay equity claim involves more than 1 department or interdepartmental venture but there are no other employers involved in the claim, the Commissioner is not required (and the departments or interdepartmental ventures involved in the claim are not required) to enter into a multi-employer pay equity process agreement:
+- (b) if a pay equity claim involves more than 1 department or interdepartmental venture and there are also other employers involved in the claim, the Commissioner must enter into a multi-employer pay equity process agreement in the Commissioner’s name (and the departments and interdepartmental ventures involved are not required to enter into the agreement).
 
-(3) Responsibility for giving effect to any agreement in relation to a pay equity claim entered into between the Commissioner and 1 or more public service employees lies with the chief executive of each department and the board of each interdepartmental venture in which any of the employees are employed.
+(2) If the Commissioner has delegated the powers to negotiate a pay equity claim to any chief executive of a department or board of an interdepartmental venture involved in the claim,—
+
+- (a) subsection (1) does not apply; and
+- (b) the requirements in [section 13K](../1972/118-equal-pay-act-1972.md#LMS427266) of the Equal Pay Act 1972 apply to the department or interdepartmental venture.
+
+<details><summary>Amendment history</summary>
+
+- Section 83: replaced, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS423310"></a>
+
+#### 83A Commissioner to enter negotiations in consultation with affected department or interdepartmental venture
+
+When the Commissioner enters into the pay equity bargaining process under [sections 13ZC to 13ZZE](../1972/118-equal-pay-act-1972.md#LMS427317) of the Equal Pay Act 1972, the Commissioner must do so in consultation with the chief executive or board of each affected department or interdepartmental venture.
+
+<details><summary>Amendment history</summary>
+
+- Section 83A: inserted, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
+
+<a id="LMS423313"></a>
+
+#### 83B Pay equity settlement binding on chief executive or board affected
+
+(1) Every pay equity claim settlement agreement entered into between the Commissioner and 1 or more unions or between the Commissioner and 1 or more employees of the public service is binding on the chief executive of each department and the board of each interdepartmental venture in which any of the employees are employed.
+
+(2) A chief executive of a department who, or board of an interdepartmental venture that, is bound by a pay equity claim settlement agreement under subsection (1) has the rights, functions, and obligations that the chief executive or board would have, in respect of that pay equity claim settlement, if that chief executive or board were a party to that settlement.
+
+(3) Responsibility for giving effect to any pay equity claim settlement between the Commissioner and 1 or more public service employees lies with the chief executive of each department and the board of each interdepartmental venture in which any of the employees are employed.
+
+<details><summary>Amendment history</summary>
+
+- Section 83B: inserted, on 6 November 2020, by [section 30](45-equal-pay-amendment-act-2020.md#LMS378244) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 <a id="LMS219495"></a>
 
 #### 84 Delegation of Commissioner’s functions and powers to negotiate pay equity claim
 
-(1) The Commissioner may, under [clause 6](#LMS172660) of Schedule 3, delegate to a chief executive of a department or to a board of an interdepartmental venture the Commissioner’s functions and powers under [section 81](#LMS362619).
+(1) The Commissioner may, under [clause 6](#LMS172660) of Schedule 3, delegate to a chief executive of a department or to a board of an interdepartmental venture the Commissioner’s functions and powers under section [81](#LMS362619) and [83](#LMS268148).
 
 (2) The delegation may be subject to a direction or condition requiring the chief executive or board to conduct negotiations in relation to a pay equity claim in consultation with any other chief executive of a department or board of an interdepartmental venture.
 
 (3) Subsection (2) does not limit the directions or conditions the Commissioner may specify in relation to the delegation.
 
 1988 No 20 [s 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 84(1): amended, on 6 November 2020, by [section 31](45-equal-pay-amendment-act-2020.md#LMS374309) of the Equal Pay Amendment Act 2020 (2020 No 45).
+
+</details>
 
 ### Other employment provisions
 
@@ -6440,10 +6511,20 @@ In [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 In [regulation 9](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3925), replace “Public Service” with “public service”.
 
-**Legislative history**
+**Reprints notes**
 
-2020-07-22 Divided from Public Service Legislation Bill (Bill 189–1), third reading
+### 1 General
 
-2020-08-06 Royal assent
+This is a reprint of the Public Service Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Public Service Commission.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Equal Pay Amendment Act 2020 (2020 No 45): [sections 30–32](45-equal-pay-amendment-act-2020.md#LMS378244)
