@@ -10,9 +10,9 @@ gazetted: "2015-11-05"
 
 # Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/254/en/2017-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/254-financial-markets-conduct-offers-of-financial-products-through-authorised.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/254/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 October 2017
+**Version as at:** 6 November 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 This notice is administered by the Financial Markets Authority.
 
-Pursuant to [sections 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) and [561(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702295) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+<details><summary>Amendment history</summary>
+
+- Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015: revoked, on the close of 5 November 2020, by [clause 3](#DLM6639206).
+
+</details>
+
+Pursuant to [sections 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) and [561(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702295) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -150,3 +156,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Financial Markets Conduct (Extension of Term and Revocation of Exemptions) Notice 2017 (LI 2017/279): [clause 3](../2017/279-financial-markets-conduct-extension-of-term-and-revocation-of-exemptions-notice.md#DLM7474206)
+
+Financial Markets Conduct (Offers of Financial Products Through Authorised Financial Advisers Supplying Personalised DIMS) Exemption Notice 2015 (LI 2015/254): [clause 3](#DLM6639206)
