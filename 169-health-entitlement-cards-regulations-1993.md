@@ -10,9 +10,9 @@ gazetted: "1993-06-17"
 
 # Health Entitlement Cards Regulations 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1993/169-health-entitlement-cards-regulations-1993.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1993/169/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 9 November 2020
 
 Catherine A Tizard, Governor-General
 
@@ -425,7 +425,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
   - (iii) is of or over the age of 16, but is not a dependent child or a person whose age would entitle another person to receive (if otherwise entitled) a family assistance credit in respect of him or her; and
   - (iv) is not a superannuitant; and
   - (v) does not receive a veteran's pension under the [Veterans’ Support Act 2014](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537772); and
-  - (vi) is not the spouse or partner of a person who has made an election under [section 12(2)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of the New Zealand Superannuation and Retirement Income Act 2001 or [section 172(2)(b) or (c)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5640914) of the Veterans' Support Act 2014:
+  - (vi) is not the spouse or partner of a person who is eligible to receive (before any reduction or apportionment under the [Social Security Act 2018](../../../act/public/2018/32-social-security-act-2018.md#DLM6783102)) New Zealand superannuation or a veteran’s pension at a grandparented rate; and
   - (vii) does not receive weekly income compensation under [subpart 4](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537962) of Part 3 of the Veterans' Support Act 2014 or weekly compensation under [subpart 5](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5602254) of Part 4 of that Act:
 - (e) a superannuitant whose superannuation income is of or less than the appropriate amount specified in subclause (5A):
 - (f) a student whose family income is of or less than the appropriate amount specified in subclause (5), and who—
@@ -466,6 +466,11 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 
 (7) For the purposes of subclause (6), **family** means a group of persons who live together in the same household, being a group that comprises not less than 1 adult or more than 2 adults who care for 1 or more dependent children who are part of the group, and the dependent children who are part of the group.
 
+(8) In this regulation, **grandparented rate** means—
+
+- (a) a rate specified in clause 1 of Part 2 of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (b) the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1): substituted, on 1 February 1999, by [regulation 6(1)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
@@ -480,10 +485,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(1)(d)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Regulation 8(1)(d)(v): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
 - Regulation 8(1)(d)(v): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Regulation 8(1)(d)(vi): substituted, on 15 April 2003, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md) of the War Pensions Amendment Act 2003 (2003 No 18).
-- Regulation 8(1)(d)(vi): amended, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Regulation 8(1)(d)(vi): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Regulation 8(1)(d)(vi): amended, on 21 April 2005, pursuant to [section 89](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115002) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
+- Regulation 8(1)(d)(vi): replaced, on 9 November 2020, by [section 50(1)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Regulation 8(1)(d)(vii): inserted, on 7 December 2014, by [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Regulation 8(1)(e): amended, on 1 April 2016, by [regulation 4(1)](../2016/44-health-entitlement-cards-amendment-regulations-2016.md#DLM6746254) of the Health Entitlement Cards Amendment Regulations 2016 (LI 2016/44).
 - Regulation 8(1)(g): amended, on 26 November 2018, by [section 459](../../../act/public/2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -520,6 +522,7 @@ The Director-General may make arrangements with any manufacturer, printer, or di
 - Regulation 8(6)(e): substituted, on 1 February 1999, by [regulation 6(3)](../1998/459-health-entitlement-cards-amendment-regulations-1998.md#DLM271841) of the Health Entitlement Cards Amendment Regulations 1998 (SR 1998/459).
 - Regulation 8(6)(e): amended, on 1 April 2020, by [regulation 4(11)](../2020/18-health-entitlement-cards-amendment-regulations-2020.md#LMS312245) of the Health Entitlement Cards Amendment Regulations 2020 (LI 2020/18).
 - Regulation 8(7): substituted, on 1 July 1996, by regulation 3(3) of the Health Entitlement Cards Regulations 1993, Amendment No 4 (SR 1996/110).
+- Regulation 8(8): inserted, on 9 November 2020, by [section 50(2)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -1008,6 +1011,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [section 50](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286973)
+
 [Health Entitlement Cards Amendment Regulations 2020](../2020/18-health-entitlement-cards-amendment-regulations-2020.md#LMS312238) (LI 2020/18)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../../../act/public/2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
@@ -1053,8 +1058,6 @@ Health Practitioners Competence Assurance Act 2003 (2003 No 48): [section 175(3)
 War Pensions Amendment Act 2003 (2003 No 18): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
 Health and Disability Services (Safety) Act 2001 (2001 No 93): [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905)
-
-New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): [section 89](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115002)
 
 New Zealand Public Health and Disability Act 2000 (2000 No 91): [sections 110(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), [111(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
