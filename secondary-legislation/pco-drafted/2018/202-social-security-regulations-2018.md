@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2020
+**Version as at:** 9 November 2020
 
 Patsy Reddy, Governor-General
 
@@ -5114,21 +5114,33 @@ SR 2007/86 [r 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 236 Non-qualifying spouses or partners of recipients of New Zealand superannuation or veteran’s pension
 
-(1) This regulation applies to a person (**person A**) who is the spouse or partner of another person (**person B**) if person B—
-
-- (a) is receiving New Zealand superannuation or a veteran’s pension; and
-- (b) has elected to receive the specified rate.
+(1) This regulation applies to a person (**person A**) who is the spouse or partner of another person (**person B**) who is receiving, in person B’s own right, the whole or a portion of New Zealand superannuation or a veteran’s pension paid at a grandparented rate.
 
 (2) Person A must, unless subclause (3) applies, be treated for the purposes of this subpart as a person receiving a working-age benefit.
 
-(3) If person B changes person B’s election by electing to receive a rate of New Zealand superannuation or veteran’s pension other than the specified rate, person A must instead be treated for the purposes of these regulations as a person who was receiving a working-age benefit that has now been cancelled.
+(3) Person A must instead be treated for the purposes of this subpart as a person who was receiving a working-age benefit that has now been cancelled if—
 
-(4) In this regulation, **specified rate** means the appropriate rate—
+- (a) person B elects to no longer receive New Zealand superannuation or a veteran’s pension paid at a grandparented rate (as referred to in clause 7(2)(b) of [Schedule 1AA](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001); and
+- (b) because of that election, the appropriate rate of benefit payable to person B is the whole or a portion of New Zealand superannuation or a veteran’s pension paid at a couple rate other than a grandparented rate.
 
-- (a) set out in clause 2 of [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (b) specified in [section 169(2)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
+(4) In this regulation,—
+
+**couple rate** means a rate prescribed for a person who is in a relationship
+
+**grandparented rate** means—
+
+- (a) a rate specified in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (b) the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 SR 2007/86 [r 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/86-social-security-debt-recovery-suspension-regulations-2007.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 236(1): replaced, on 9 November 2020, by [section 52(1)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Regulation 236(3): replaced, on 9 November 2020, by [section 52(2)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Regulation 236(4): replaced, on 9 November 2020, by [section 52(2)](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="LMS96849"></a>
 
@@ -6063,11 +6075,20 @@ SR 2007/209 [r 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 A person is eligible for a SuperGold Card if (and only if) the person—
 
 - (a) is of or over the age of 65 years, and is residentially qualified for it; or
-- (b) is under the age of 65 years, and is receiving New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) under an election made by the person’s spouse or partner under [section 12(2)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113994) of that Act; or
-- (c) is under the age of 65 years, and is receiving veteran’s pension payments payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014 under an election made by the person’s spouse or partner under [section 172(2)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5640914) of that Act; or
+- (b) is under the age of 65 years and, in accordance with [regulation 191](#LMS96732), is receiving the whole or a portion of one of the following benefits as the spouse or partner of a beneficiary of the benefit:
+  - (i) New Zealand superannuation paid at a rate specified in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001:
+  - (ii) a veteran’s pension paid at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014; or
+- (c) *\[Revoked\]*
 - (d) is under the age of 65 years, and is receiving a veteran’s pension under [section 164](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537734) of the Veterans’ Support Act 2014.
 
 SR 2007/209 r 8
+
+<details><summary>Amendment history</summary>
+
+- Regulation 287(b): replaced, on 9 November 2020, by [section 53](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS288454) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Regulation 287(c): revoked, on 9 November 2020, by [section 53](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS288454) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="LMS96958"></a>
 
@@ -6209,7 +6230,7 @@ SR 2007/209 [r 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 294 Income exemptions
 
-A person’s income, for the purposes of the Act, and under clause 9 of [Schedule 3](#LMS96982) of the Act, excludes any amount, item, payment, or income from a specified source that is declared by [Schedule 8](#LMS97187) of these regulations not to be income.
+A person’s income, for the purposes of the Act, and under [clause 9](../../../act/public/2018/32-social-security-act-2018.md#DLM6784824) of Schedule 3 of the Act, excludes any amount, item, payment, or income from a specified source that is declared by [Schedule 8](#LMS97187) of these regulations not to be income.
 
 1964 No 136 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), definition of income, paragraph (f)(xvii)
 
@@ -6583,8 +6604,14 @@ The revocation of [regulation 189(f)](#LMS96728) on 30 March 2021 does not affec
 
 | **Item** | **Benefit** | **Weeks over which income to be determined** |
 | --- | --- | --- |
-| 1 | Supported living payment<br>Sole parent support<br>Jobseeker support paid at the rate in clause 1(c), (e), or (f) of Part 1 of Schedule 4 of the Act<br>New Zealand superannuation (in respect of any rate set out in clause 2 of [Schedule 1](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001) or veteran’s pension (in respect of any rate specified in [section 169(2)](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014 that is subject to abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of that Act) | in each case, 52 weeks |
+| 1 | Supported living payment<br>Sole parent support<br>Jobseeker support paid at the rate in clause 1(c), (e), or (f) of [Part 1](../../../act/public/2018/32-social-security-act-2018.md#DLM6784850) of Schedule 4 of the Act<br>New Zealand superannuation, in respect of any rate set out in clause 1 of [Part 2](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#LMS424862) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001<br>Veteran’s pension, in respect of the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014 | in each case, 52 weeks |
 | 2 | Any other benefit | 1 week |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 item 1: amended, on 9 November 2020, by [section 54](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS288458) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="LMS96990"></a>
 
@@ -7805,6 +7832,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-
 [Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379806) (LI 2020/179)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [sections 52–54](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947)
 
 [Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353491) (LI 2020/111)
 
