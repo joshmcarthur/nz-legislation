@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 9 November 2020
 
 **Assent:** 7 August 2014
 
@@ -2876,12 +2876,6 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 **ordinarily resident**, in relation to any person, does not include being unlawfully resident in New Zealand
 
-**relationship (partner not receiving superannuation or pension) legacy rate** means the rate of a veteran’s pension specified in regulations that is payable to a person—
-
-- (a) who is married or in a civil union or in a de facto relationship; and
-- (b) whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension; and
-- (c) who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991
-
 **relationship (partner not receiving superannuation or pension) rate** means the rate of a veteran’s pension specified in regulations that is payable to a person—
 
 - (a) who is married or in a civil union or in a de facto relationship; and
@@ -2908,7 +2902,20 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 - Section 158(1) **full-time employment**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) **income**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 158(1) **Income Test 3**: repealed, on 1 April 2020, by [section 18](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206329) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 158(1) **relationship (partner not receiving superannuation or pension) legacy rate**: repealed, on 9 November 2020, by [section 25](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242843) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 158(2)(b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
+<a id="LMS423114"></a>
+
+#### 158A Relationship of this Part with Social Security Act 2018
+
+The [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) contains provisions relating to the administration, and other aspects, of the veteran’s pension.
+
+<details><summary>Amendment history</summary>
+
+- Section 158A: inserted, on 9 November 2020, by [section 26](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS309125) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -2918,7 +2925,17 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 (1) A single person (**person A**) is **living alone** only if he or she meets the 2 conditions specified in subsections (2) and (3).
 
-(2) The first condition is that person A occupies a principal place of residence of a kind described in subsection (6).
+(2) The first condition is that person A occupies any of the following kinds of accommodation as person A’s principal residence:
+
+- (a) a house or flat:
+- (b) a boat or craft moored within the following sea or waters (whether or not it travels within that sea or any of those waters from time to time):
+  - (i) the territorial sea of New Zealand or any internal waters of New Zealand:
+  - (ii) any waters within New Zealand that are a lake, estuary, lagoon, river, stream, creek, or other waters:
+- (c) a hotel room or motel unit:
+- (d) a room in a boarding house:
+- (e) a unit of accommodation in a caravan park:
+- (f) a mobile home (whether or not it is in a caravan park and whether or not it travels from time to time) that VANZ is satisfied is sufficiently self-contained to be reasonably habitable as a residence:
+- (g) any other accommodation of a kind prescribed by regulations made under [section 265](#DLM5551225).
 
 (3) The second condition is that person A does not share that residence with any person 18 years old or older, except a person to whom subsection (4) or (5) applies.
 
@@ -2932,25 +2949,22 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 
 (5) This subsection applies to a temporary visitor to person A's residence who stays there less than 13 weeks in any period of 26 weeks.
 
-(6) The place of residence referred to in subsection (2) is—
-
-- (a) a house or flat; or
-- (b) a boat or craft moored within any of the following sea or waters, whether or not it is from time to time travelling within that sea or any of those waters:
-  - (i) the territorial sea of New Zealand or any internal waters of New Zealand; or
-  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters; or
-- (c) a hotel room, a motel unit, a room in a boarding house, or a unit of accommodation in a caravan park.
+(6) *\[Repealed\]*
 
 (7) In this section,—
 
 **boarding house** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Residential Tenancies Act 1986
 
-**territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
+**territorial sea of New Zealand** and **internal waters of New Zealand** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
 
 1954 No 54 [s 67A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 159(2): replaced, on 9 November 2020, by [section 27(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242844) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 159(4)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 159(6): repealed, on 9 November 2020, by [section 27(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242844) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 159(7) **internal waters of New Zealand** (previously **internal waters**): amended, on 9 November 2020, by [section 27(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242844) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -3154,12 +3168,19 @@ A veteran’s pension commences on the later of—
 - (a) a single living alone rate:
 - (b) a single sharing accommodation rate:
 - (c) a relationship rate:
-- (d) a relationship (partner not receiving superannuation or pension) rate:
-- (e) a relationship (partner not receiving superannuation or pension) legacy rate.
+- (d) a relationship (partner not receiving superannuation or pension) rate.
+- (e) *\[Repealed\]*
 
-(3) The regulations referred to in subsection (1) must not specify an amount for the relationship (partner not receiving superannuation or pension) legacy rate that is less than the relationship (partner not receiving superannuation or pension) rate.
+(3) The relationship (partner not receiving superannuation or pension) rate is the appropriate rate of veteran’s pension payable to a person only in the circumstances specified in [clause 22](#LMS416490) of Schedule 1.
 
 1954 No 54 [s 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 169(2)(e): repealed, on 9 November 2020, by [section 28(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242845) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 169(3): replaced, on 9 November 2020, by [section 28(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242845) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM5538034"></a>
 
@@ -3188,7 +3209,7 @@ A veteran’s pension commences on the later of—
 
 (6) The criteria are—
 
-- (a) the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension at the relationship rate (before any abatement under [section 171](#DLM5537722) but after the deduction of standard tax) must not be less than 65% of the average wage or more than 72.5% of the average wage:
+- (a) the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension at the relationship rate (before any abatement under [section 171](#DLM5537722) but after the deduction of standard tax) must not be less than 66% of the average wage or more than 72.5% of the average wage:
 - (b) the single living alone rate (before any abatement under [section 171](#DLM5537722) but after the deduction of standard tax) must be 65% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax):
 - (c) the single sharing accommodation rate (before any abatement under [section 171](#DLM5537722) but after the deduction of standard tax) must be 60% of the total amount payable to a veteran and the veteran's spouse or partner who are both eligible to receive a veteran's pension paid at the relationship rate (before any abatement under section 171 but after the deduction of standard tax).
 
@@ -3208,6 +3229,7 @@ A veteran’s pension commences on the later of—
 - Section 170(1): amended, on 1 October 2020, by [section 28(1)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(2) **standard tax**: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 170(4): amended, on 31 May 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
+- Section 170(6)(a): amended, on 9 November 2020, by [section 29](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242846) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 170(7): amended, on 1 October 2020, by [section 28(2)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(7)(c): replaced, on 1 October 2020, by [section 28(3)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 170(7)(d): inserted, on 1 October 2020, by [section 28(3)](../2020/54-veterans-support-amendment-act-2020.md#LMS324755) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
@@ -3225,7 +3247,7 @@ A veteran’s pension commences on the later of—
 - (a) a veteran’s pension under [section 161](#DLM6209616) and a veteran’s pension under [section 164](#DLM5537734):
 - (b) a veteran’s pension under [section 164](#DLM5537734) if the veteran receives the veteran’s pension at—
   - (i) the relationship rate, the single living alone rate, or the single sharing accommodation rate:
-  - (ii) the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate.
+  - (ii) the relationship (partner not receiving superannuation or pension) rate.
 
 (3) Regulations made under [section 265](#DLM5551225) that increase an amount of an abatement threshold (prescribed by regulations of that kind) for abatement of a veteran’s pension under [section 161](#DLM6209616) or [164](#DLM5537734)—
 
@@ -3239,6 +3261,7 @@ A veteran’s pension commences on the later of—
 <details><summary>Amendment history</summary>
 
 - Section 171: replaced, on 1 April 2020, by [section 19](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206331) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 171(2)(b)(ii): amended, on 9 November 2020, by [section 30](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242847) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -3246,28 +3269,13 @@ A veteran’s pension commences on the later of—
 
 #### 172 Election if spouse or partner not entitled to superannuation or veteran's pension
 
-(1) This section applies to a veteran—
+<details><summary>Amendment history</summary>
 
-- (a) who is entitled to a veteran's pension; and
-- (b) who is not single; and
-- (c) whose spouse or partner is not entitled to New Zealand superannuation or a veteran's pension.
+- Section 172: repealed, on 9 November 2020, by [section 31](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242851) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
-(2) The veteran may elect to receive—
+</details>
 
-- (a) the relationship rate; or
-- (b) the relationship (partner not receiving superannuation or pension) rate; or
-- (c) if the veteran was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991, the relationship (partner not receiving superannuation or pension) legacy rate.
-
-(3) A veteran who has made an election under subsection (2) may change that election.
-
-(4) Subsection (5) applies to a veteran's election to receive the relationship (partner not receiving superannuation or pension) rate, and to a veteran's election to receive the relationship (partner not receiving superannuation or pension) legacy rate, under subsection (2) when—
-
-- (a) the veteran's spouse or partner is in employment under a contract of service; and
-- (b) the combined income of the veteran and his or her spouse or partner, during that employment, is enough to prevent receipt of any veteran’s pension due to abatement under [section 171](#DLM5537722).
-
-(5) If this subsection applies to the veteran’s election, the election does not take effect until the employment has ceased.
-
-1954 No 54 [s 74(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+*\[Repealed\]*
 
 <a id="DLM5538033"></a>
 
@@ -3494,30 +3502,13 @@ The proportion referred to in [section 183(1)](#DLM5650813) is to be calculated 
 
 <a id="DLM5650814"></a>
 
-#### 185 Certain absences excluded from calculation
+#### 185 Treatment of certain absences for purposes of calculation
 
-(1) In determining for the purposes of [section 184](#DLM5537756) the periods during which a person has resided in New Zealand, no account is to be taken of—
-
-- (a) any period of absence from New Zealand of a kind described in [section 9(1)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113990) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (b) any period of absence from New Zealand—
-  - (i) while the person was engaged in missionary work (within the meaning of [section 10(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991) of the New Zealand Superannuation and Retirement Income Act 2001) as a member of, or on behalf of, any religious body; or
-  - (ii) while the person's spouse or partner was engaged in missionary work (within the meaning of [section 10(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991) of the New Zealand Superannuation and Retirement Income Act 2001) as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
-- (c) any period of absence from New Zealand while the person was treated under [section 16(5)](../2018/32-social-security-act-2018.md#DLM6783138) of, and regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of, the Social Security Act 2018, as being resident and present in New Zealand; or
-- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 16(5)](../2018/32-social-security-act-2018.md#DLM6783138) of, and regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of, the Social Security Act 2018, as being resident and present in New Zealand, the person was also (by virtue of those provisions of, or of those regulations made under, the Social Security Act 2018) treated as being resident and present in New Zealand.
-
-(2) Subsection (1) applies to a period of absence only if VANZ is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
-
-(3) Subsection (1)(b) applies to a period of absence only if VANZ is satisfied that the person concerned either was born in New Zealand or—
-
-- (a) in the case of a person to whom subsection (1)(b)(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
-- (b) in the case of a person to whom subsection (1)(b)(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
-
-1954 No 54 [s 74JA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md)
+For the purposes of [section 184](#DLM5537756), a person must be treated as having resided in New Zealand during a period of absence from New Zealand if [section 9](../2001/84-new-zealand-superannuation-act-2001.md#DLM113990), [10](../2001/84-new-zealand-superannuation-act-2001.md#DLM113991), or 10A of the New Zealand Superannuation and Retirement Income Act 2001 requires the person to be treated as having been resident and present in New Zealand during the period.
 
 <details><summary>Amendment history</summary>
 
-- Section 185(1)(c): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 185(1)(d): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 185: replaced, on 9 November 2020, by [section 32](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242853) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -4888,6 +4879,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 - (25) [section 154](#DLM5618939) (funeral expenses if death not due to qualifying service):
 - (26) [section 156](#DLM5944340) (provision of plaques and headstones):
 - (27) [section 157](#DLM5944342) (provision of financial advice):
+- (27A) [section 159](#DLM5537728) (forms of accommodation linked to meaning of living alone):
 - (28) [section 169](#DLM5538031) (rates of veteran's pension):
 - (29) *\[Repealed\]*
 - (29A) [section 171](#DLM5537722) (abatement of veteran’s pension):
@@ -4908,6 +4900,7 @@ VANZ must provide the resources and administrative support necessary to enable t
 
 <details><summary>Amendment history</summary>
 
+- Section 265(1)(27A): inserted, on 9 November 2020, by [section 33](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242854) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 265(1)(29): repealed, on 1 October 2020, by [section 31](../2020/54-veterans-support-amendment-act-2020.md#LMS324758) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
 - Section 265(1)(29A): inserted, on 1 April 2020, by [section 20](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206332) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Section 265(1)(40): amended, on 21 January 2019, by [section 12](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26079) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
@@ -5599,6 +5592,40 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 22: inserted, on 1 October 2020, by [section 32](../2020/54-veterans-support-amendment-act-2020.md#LMS382217) of the Veterans’ Support Amendment Act 2020 (2020 No 54).
+
+</details>
+
+<a id="LMS423301"></a>
+
+## Part 6 Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 6: inserted, on 9 November 2020, by [section 34](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS247650) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS423300"></a>
+
+#### 23 Generally abolished rate for veterans with non-qualifying spouse or partner
+
+(1) The relationship (partner not receiving superannuation or pension) rate is the appropriate rate of veteran’s pension payable to a person only if—
+
+- (a) the person is a veteran; and
+- (b) the person is married or in a civil union or in a de facto relationship; and
+- (c) the person’s spouse or partner is not entitled to New Zealand superannuation or a veteran’s pension; and
+- (d) immediately before 9 November 2020, an election of the person to receive a veteran’s pension, or New Zealand superannuation, at a non-standard couple rate was in effect (*see* clauses 8 to 10 of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001); and
+- (e) the person is not barred under clause 7 of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001 from receiving New Zealand superannuation at the rate specified in clause 1(b) of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of that Act.
+
+(2) In this clause,—
+
+**non-standard couple rate** has the same meaning as in clause 7(3) of [Schedule 1AA](../2001/84-new-zealand-superannuation-act-2001.md#LMS153483) of the New Zealand Superannuation and Retirement Income Act 2001
+
+**relationship (partner not receiving superannuation or pension) rate** means the rate of that name referred to in [section 169](#DLM5538031).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 23: inserted, on 9 November 2020, by [section 34](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS247650) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -7748,6 +7775,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 2](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242855)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 46](../2019/56-statutes-amendment-act-2019.md#LMS59155)
 
