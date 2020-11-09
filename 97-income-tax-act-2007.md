@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 9 November 2020
 
 **Assent:** 1 November 2007
 
@@ -97731,7 +97731,7 @@ amount of tax, pay, PAYE income payment
 
 <a id="DLM1519963"></a>
 
-#### RD 11 Reduction in certain circumstances
+#### RD 11 Amount of tax in certain circumstances
 
 **Special circumstances**
 
@@ -97741,9 +97741,17 @@ amount of tax, pay, PAYE income payment
 
 (2) If the amount of tax for a PAYE income payment cannot be determined under [schedule 2](#DLM1523232) (Basic tax rates for PAYE income payments) or under regulations made under this Act because of the size of the PAYE income payment, or the number of the employee’s dependants, or for any other reason, the amount of tax for the payment must be determined by the Commissioner, taking into account the factors considered in fixing the amount of tax for other similar payments.
 
-**Income-tested benefits and education allowances**
+**Income-tested benefits, New Zealand superannuation, and veteran’s pension**
 
-(3) The amount of tax for a PAYE income payment that is an income-tested benefit or an allowance paid under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the chief executive of the administering department or the Secretary of Education.
+(3) Despite [section RD 10(1)](#DLM1519961), the amount of tax for a PAYE income payment that is a payment of any of the following benefits must be determined by the Commissioner in consultation with the chief executive of the administering department:
+
+- (a) an income-tested benefit:
+- (b) New Zealand superannuation:
+- (c) a veteran’s pension.
+
+**Education allowances**
+
+(3B) Despite [section RD 10(1)](#DLM1519961), the amount of tax for a PAYE income payment that is a payment of an allowance under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 must be determined by the Commissioner in consultation with the Secretary for Education.
 
 **When Commissioner makes determination under section RD 8(3)**
 
@@ -97755,7 +97763,11 @@ amount, amount of tax, chief executive of the administering department, Commissi
 
 <details><summary>Amendment history</summary>
 
-- Section RD 11(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section RD 11 heading: replaced, on 9 November 2020, by [section 45(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3) heading: replaced, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3): replaced, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3B) heading: inserted, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section RD 11(3B): inserted, on 9 November 2020, by [section 45(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section RD 11(4) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11(4): added (with effect on 1 April 2008), on 6 October 2009, by [section 507(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 11 list of defined terms **amount**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 507(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178697) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -108644,9 +108656,9 @@ In this Act, unless the context requires otherwise,—
 **New Zealand superannuitant**, for a tax year,—
 
 - (a) means a person who receives New Zealand superannuation in the tax year; and
-- (b) does not include a person who receives New Zealand superannuation at a rate specified in—
-  - (i) [schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004), clause 2 of the New Zealand Superannuation and Retirement Income Act 2001; or
-  - (ii) *\[Repealed\]*
+- (b) does not include a person who receives New Zealand superannuation—
+  - (i) before 9 November 2020 (which is the commencement date of the [New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242765)) at a rate specified in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - (ii) on or after 9 November 2020 at a rate specified in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
 
@@ -111744,7 +111756,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **New Zealand superannuation** paragraph (b)(iii): repealed, on 17 July 2013, by [section 98(27)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **New Zealand superannuation** paragraph (c)(ii): amended, on 26 November 2018, by section 459 of the Social Security Act 2018 (2018 No 32).
 - Section YA 1 **New Zealand superannuation equivalent assistance**: inserted (with effect on 20 April 2020), on 30 April 2020, by [section 15(9)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340936) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
-- Section YA 1 **New Zealand superannuitant** paragraph (b)(ii): repealed, on 17 July 2013, by [section 98(28)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **New Zealand superannuitant** paragraph (b): replaced, on 9 November 2020, by [section 46](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS250763) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section YA 1 **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(127)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **Niue International Trust Fund**: inserted, on 1 April 2008, by [section 550(32)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **nominal share**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 March 2017, by [section 288(69)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832706) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -134971,6 +134983,8 @@ COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (202
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [sections 45](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857), [46](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS250763)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020](../../../secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS369922) (LI 2020/151)
 
