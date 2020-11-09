@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 9 November 2020
 
 **Assent:** 28 September 2018
 
@@ -1622,12 +1622,21 @@ Before granting a disability allowance, MSD may require the applicant (or the sp
   - (iii) jobseeker support; or
   - (iv) a related emergency benefit; and
 - (c) has a spouse or partner who is—
-  - (i) a patient in a hospital and who is receiving a reduced benefit under section 206; or
-  - (ii) a qualifying person or a special case person (within the meaning of [section 5](33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018), and in respect of whom a funder is paying some or all of the cost of contracted care services under [section 54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642), [56](33-residential-care-and-disability-support-services-act-2018.md#LMS41647), [57](33-residential-care-and-disability-support-services-act-2018.md#LMS41648), or [58](33-residential-care-and-disability-support-services-act-2018.md#LMS41649) of that Act.
+  - (i) a patient in a hospital and receiving a reduced benefit under [section 19](../2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of the New Zealand Superannuation and Retirement Income Act 2001 or under [section 206](#DLM6783545); or
+  - (ii) a qualifying person or a special case person, and in respect of whom a funder is paying some or all of the cost of contracted care services under [section 18](33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [24](33-residential-care-and-disability-support-services-act-2018.md#LMS41579), [26](33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of the Residential Care and Disability Support Services Act 2018.
 
 (2) MSD must grant a special disability allowance at the rate specified in clause 3 in [Part 9](#DLM6784880) of Schedule 4 to a person to whom this section applies for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
 
+(3) In this section, **qualifying person** and **special case person** have the same meanings as in [section 5](33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018.
+
 1964 No 136 [s 69C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(c): replaced, on 9 November 2020, by [section 36(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242827) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 89(3): inserted, on 9 November 2020, by [section 36(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242827) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM6783286"></a>
 
@@ -3007,10 +3016,17 @@ In [sections 164 to 167](#DLM6783433),—
 **specified beneficiary** means a person who is in a relationship and receives in his or her own right—
 
 - (a) an emergency benefit, supported living payment under [section 34](#DLM6783175), or jobseeker support; or
-- (b) New Zealand superannuation paid at a rate specified in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (c) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate (as defined in [section 158](../2014/56-veterans-support-act-2014.md#DLM5537989) of the Veterans’ Support Act 2014).
+- (b) New Zealand superannuation paid at a rate specified in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (c) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
 
 1964 No 136 [ss 60RAB(1), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 169 **specified beneficiary** paragraph (b): replaced, on 9 November 2020, by [section 37](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242830) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 169 **specified beneficiary** paragraph (c): replaced, on 9 November 2020, by [section 37](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242830) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 ### Specific obligations: obligation to work with contracted service providers
 
@@ -3324,9 +3340,16 @@ In this section and in [sections 188 to 190](#DLM6783502),—
 - (d) is not determined by MSD to be in the nature of, and paid for similar purposes as,—
   - (i) compensation for injury or death for which payment could be made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) if the injury or death had occurred in New Zealand after the commencement of that Act; or
   - (ii) a war pension or allowance granted under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) of a type that would not affect any recipient’s entitlement to a benefit under [sections 18](#DLM6783142) and [199 to 201](#DLM6783528) of this Act unless the pension or allowance is a pension or payment granted under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014; or
-  - (iii) a disability allowance.
+  - (iii) a disability allowance; and
+- (e) is not determined by MSD to be attributable to any voluntary contributions made by or on behalf of the person to whom it is granted or the person’s spouse, partner, or parent.
 
 1964 No 136 [s 70(1), (1A), (1B), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 187 **overseas pension** paragraph (e): inserted, on 9 November 2020, by [section 38](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242832) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM6783502"></a>
 
@@ -3349,12 +3372,33 @@ A person (**P**) is a person affected by the receipt of an overseas pension if P
 
 (1) The rate of the benefit or benefits that would otherwise be payable under the NZ benefits legislation to a person affected by the receipt of an overseas pension must be reduced by the amount of the overseas pension as determined by MSD under regulations made under [section 434](#DLM6784005).
 
-(2) Subsection (1) does not apply to—
+(2) The rate of New Zealand superannuation or a veteran’s pension that a person is qualified to receive must not be reduced under this section by any amount of an overseas pension if the New Zealand superannuation or veteran’s pension is payable to the person overseas under [section 26](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001 or [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans’ Support Act 2014.
 
-- (a) New Zealand superannuation payable overseas under [section 26](../2001/84-new-zealand-superannuation-act-2001.md#DLM114259) of the New Zealand Superannuation and Retirement Income Act 2001; or
-- (b) a veteran's pension payable overseas under [section 182](../2014/56-veterans-support-act-2014.md#DLM5650812) of the Veterans’ Support Act 2014.
+(3) The rate of New Zealand superannuation or a veteran’s pension, or related winter energy payment, that a person is qualified to receive must not be reduced under this section by any amount of an overseas pension that—
+
+- (a) the person is entitled to receive or receives in respect of the person’s spouse or partner (as referred to in [section 188(a)(ii)](#DLM6783502)); or
+- (b) the person’s spouse or partner is entitled to receive or receives (as referred to in [section 188(b)](#DLM6783502)).
+
+(4) *See* [clause 82](#LMS423409) of Schedule 1 in relation to the application of subsection (3) to persons who are qualified to receive New Zealand superannuation or a veteran’s pension at certain grandparented rates.
+
+(5) The rate of New Zealand superannuation or a veteran’s pension, or related winter energy payment, that a person is qualified to receive must not be reduced under this section by any amount of an overseas pension that—
+
+- (a) the person is entitled to receive or receives in respect of any of the person’s dependants (as referred to in [section 188(a)(iii)](#DLM6783502)); or
+- (b) any of the person’s dependants is entitled to receive or receives (as referred to in [section 188(c)](#DLM6783502)).
+
+(6) In this section, a person is qualified to receive a **related winter energy payment** if the person is entitled to receive a winter energy payment under [section 72](#LMS4444) because New Zealand superannuation or a veteran’s pension is payable to the person.
 
 1964 No 136 [s 70(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 189(2): replaced, on 9 November 2020, by [section 39](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242834) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 189(3): inserted, on 9 November 2020, by [section 39](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242834) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 189(4): inserted, on 9 November 2020, by [section 39](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242834) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 189(5): inserted, on 9 November 2020, by [section 39](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242834) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 189(6): inserted, on 9 November 2020, by [section 39](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242834) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM6783505"></a>
 
@@ -3656,16 +3700,33 @@ For the purposes of deciding under [section 195(3)(a)](#DLM6783514) which parent
 
 - (a) a person’s (**P’s**) main benefit under this Act is reduced under [section 206](#DLM6783545); and
 - (b) P has a spouse or partner who is not in hospital or has been in hospital for less than 13 weeks; and
-- (c) a main benefit under this Act is payable to or in respect of P’s spouse or partner.
+- (c) a specified benefit is payable to or in respect of P’s spouse or partner.
 
-(2) On the reduction of P’s benefit, the main benefit under this Act of the spouse or partner must be increased with effect from the date of reduction by an amount equal to the difference between—
+(2) The specified benefit of P’s spouse or partner must be increased, starting on the date on which P’s main benefit is reduced, by an amount equal to the difference between—
 
-- (a) the maximum rate of benefit payable to a single person; and
-- (b) the maximum rate of benefit payable in respect of a person who has a spouse or partner and whose spouse or partner is receiving a benefit.
+- (a) the maximum rate of that specified benefit that is payable to a single person; and
+- (b) the maximum rate of that specified benefit that is payable to a person who has a spouse or partner and whose spouse or partner is receiving a main benefit of the kind reduced.
+
+(2A) *See* [section 19](../2001/84-new-zealand-superannuation-act-2001.md#DLM114237) of the New Zealand Superannuation and Retirement Income Act 2001, under which a spouse’s or partner’s specified benefit is similarly increased when P is the beneficiary of New Zealand superannuation that is payable, as a result of P’s hospitalisation, at a reduced rate.
 
 (3) Nothing in this section entitles a single person or a couple who are in a relationship to be paid a greater amount of benefit, as a result of hospitalisation, than would otherwise have been payable.
 
+(4) In this section, **specified benefit** means—
+
+- (a) a main benefit under this Act; or
+- (b) New Zealand superannuation; or
+- (c) a veteran’s pension.
+
 1964 No 136 [s 75(5), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 207(1)(c): amended, on 9 November 2020, by [section 40(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313322) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 207(2): replaced, on 9 November 2020, by [section 40(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313322) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 207(2A): inserted, on 9 November 2020, by [section 40(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313322) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 207(4): inserted, on 9 November 2020, by [section 40(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313322) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 ### Factors affecting benefit: alcohol and drug treatment
 
@@ -9396,6 +9457,31 @@ The repeal or amendment, by [clause 80](#LMS353711), of any provisions does not 
 
 </details>
 
+<a id="LMS423410"></a>
+
+## Part 5 Provision relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 5: inserted, on 9 November 2020, by [section 41](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242837) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS423409"></a>
+
+#### 82 Effect of partner’s or spouse’s overseas pension on New Zealand superannuation and veteran’s pension
+
+[Section 189(3)](#DLM6783504), as inserted by the [New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242765), does not apply in relation to a person who is qualified to receive (subject to the appropriate income test)—
+
+- (a) New Zealand superannuation at a rate specified in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
+- (b) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 82: inserted, on 9 November 2020, by [section 41](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242837) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
 <a id="DLM6784375"></a>
 
 ## Schedule 2 Dictionary
@@ -9810,7 +9896,7 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 3** means that the applicable rate of benefit must be reduced by 70 cents for every $1 of total income of the beneficiary and the beneficiary’s spouse or partner that is more than,—
 
-- (a) if the rate of benefit is a rate of New Zealand superannuation stated in [clause 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM115025) of Schedule 1 of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
+- (a) if the rate of benefit is a rate of New Zealand superannuation stated in clause 1 of Part 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001, $115 a week; or
 - (b) in any other case, $90 a week
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $90 a week
@@ -10095,8 +10181,9 @@ In this Act, unless the context otherwise requires,—
 
 **specified benefit**—
 
-- (a) is defined in [section 198(3)](#DLM6783521) for the purposes of [section 198](#DLM6783521); and
-- (b) is defined in [section 331](#DLM6783809) for the purposes of [sections 331 to 336](#DLM6783809)
+- (a) is defined in [section 198(3)](#DLM6783521) for the purposes of section 198; and
+- (aa) is defined in [section 207(4)](#DLM6783547) for the purposes of section 207; and
+- (b) is defined in [section 331](#DLM6783809) for the purposes of sections 331 to 336
 
 **specified lump sum payment** is defined in [section 69(5)](#DLM6783260) for the purposes of section 69
 
@@ -10277,12 +10364,14 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 2** paragraph (a): amended, on 1 April 2020, by [clause 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 2** paragraph (a): amended, on 1 April 2020, by [clause 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 2** paragraph (b): amended, on 1 April 2020, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **Income Test 3** paragraph (a): amended, on 9 November 2020, by [section 42(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Schedule 2 **specified benefit** paragraph (aa): inserted, on 9 November 2020, by [section 42(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242839) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 2 **standard tax**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **student allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
@@ -10738,16 +10827,14 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  |  | (i) | living with a parent (as that term is defined in clause 8); and |  |  |
 |  |  | (ii) | whose benefit commenced on or after 1 July 1998 |  |  |
 |  | (b) | To any other single beneficiary under the age of 25 years without dependent children (*see* clause 7) |  | $213.10 a week, subject to Income Test 3 |  |
-|  | (c) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support by clause 2(9) and (11), or by [clause 10(6) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), of Schedule 32 of the Social Security Act 1964 |  | $260.11 a week, subject to Income Test 1 |  |
+|  | (c) | To any other single beneficiary without dependent children and who was on 15 July 2013 transferred to jobseeker support by [clause 2(9) and (11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or by [clause 10(6) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), of Schedule 32 of the Social Security Act 1964 |  | $260.11 a week, subject to Income Test 1 |  |
 |  | (d) | To any other single beneficiary without dependent children |  | $250.74 a week, subject to Income Test 3 |  |
 |  | (e) | To any single beneficiary whose youngest dependent child is aged at least 14 years (including, without limitation, any such beneficiary who is a beneficiary of a kind specified in clause 4(a), (b), or (c), and *see also* MSD's discretion (to disregard specified income used to meet the cost of childcare) under clause 5) |  | $375.17 a week, subject to Income Test 1 |  |
 |  | (f) | To any other single beneficiary with 1 or more dependent children |  | $375.17 a week, subject to Income Test 1 |  |
 |  | (g) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 |  |  |  |  | (ii) | $214.03 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-|  | (h) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  | (h) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation or a veteran’s pension |  | (i) | $200.60 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 |  |  |  |  | (ii) | $227.46 a week subject to Income Test 4 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
-|  | (i) | To a beneficiary who is in a relationship whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran's pension |  | (i) | $200.60 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-|  |  |  |  | (ii) | $227.46 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
 |  | (j) | To a beneficiary who is in a relationship whose spouse or partner is not granted a main benefit under this Act, New Zealand superannuation, or a veteran’s pension, in the spouse’s or partner’s own right |  | (i) | $401.20 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 |  |  |  |  | (ii) | $428.06 a week subject to Income Test 3 if the beneficiary and his or her spouse or partner have 1 or more dependent children |
 | 2 | Maximum increase in respect of a housekeeper |  |  | $200.60 a week |  |
@@ -10780,10 +10867,10 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 - Schedule 4 Part 1 clause 1(f): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 1 clause 1(g)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 1 clause 1(g)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(h): amended, on 9 November 2020, by [section 43(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 4 Part 1 clause 1(h)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 1 clause 1(h)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 1 clause 1(i)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 1 clause 1(i)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 1 clause 1(i): repealed, on 9 November 2020, by [section 43(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 4 Part 1 clause 1(j)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 1 clause 1(j)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 1 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
@@ -10820,10 +10907,8 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 |  | (c) | To a single beneficiary with 1 or more dependent children | $422.50 a week, subject to Income Test 1 |  |
 |  | (d) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a main benefit under this Act | (i) | $247.61 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 | (ii) | $261.04 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (e) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation | (i) | $247.61 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
+|  | (e) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, New Zealand superannuation or a veteran’s pension | (i) | $247.61 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 | (ii) | $274.46 a week subject to Income Test 2 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
-|  | (f) | To a beneficiary who is in a relationship, whose spouse or partner is granted, in the spouse’s or partner’s own right, a veteran’s pension | (i) | $247.61 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
-| (ii) | $274.46 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
 |  | (g) | To a beneficiary receiving a supported living payment under [section 34](#DLM6783175) on the ground of restricted work capacity or total blindness who is in a relationship, whose spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $495.22 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
 | (ii) | $522.08 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner have 1 or more dependent children |  |  |  |
 |  | (h) | To a beneficiary receiving a supported living payment under [section 40](#DLM6783188) on the ground of caring for another person, if the beneficiary is in a relationship, and the beneficiary’s spouse or partner is not granted, in the spouse’s or partner’s own right, a main benefit under this Act or New Zealand superannuation or a veteran’s pension | (i) | $247.61 a week subject to Income Test 1 if the beneficiary and his or her spouse or partner do not have 1 or more dependent children; or |
@@ -10836,12 +10921,12 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 | 4 | However, if payment of that additional allowance would result in the total amount P receives from all sources for P’s own use in any year, including the value of any benefits in kind, exceeding the appropriate amount specified in clause 2, the additional allowance— |  |  |  |
 |  | (a) | must not be paid; or |  |  |
 |  | (b) | must be paid at a reduced rate to avoid that result. |  |  |
-| 5 | A beneficiary who is in a relationship is entitled to be paid at half the appropriate rate in clause 1(d), (e), (f), (g), or (h) and at half the abatement rate applying to that rate if the beneficiary— |  |  |  |
+| 5 | A beneficiary who is in a relationship is entitled to be paid at half the appropriate rate in clause 1(d), (e), (g), or (h) and at half the abatement rate applying to that rate if the beneficiary— |  |  |  |
 |  | (a) | has a psychiatric, intellectual, physical, or mental disability; and |  |  |
 |  | (b) | is receiving long-term residential care in a hospital or rest home because of that disability; and |  |  |
 |  | (c) | has not been means assessed under [Part 6](33-residential-care-and-disability-support-services-act-2018.md#LMS41637) of the Residential Care and Disability Support Services Act 2018. |  |  |
 | 6 | A supported living payment payable to the spouse or partner of a person to whom clause 5 applies is payable at the appropriate rate specified in clause 1(b) or (c) if that spouse or partner is not receiving long-term residential care in a hospital or rest home. |  |  |  |
-| 7 | Despite paragraphs (d), (e), (f), and (g) of clause 1, the rate of a supported living payment on the ground of caring for another person under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed— |  |  |  |
+| 7 | Despite paragraphs (d), (e), and (g) of clause 1, the rate of a supported living payment on the ground of caring for another person under any of those paragraphs must not be less than the rates that would be payable if the beneficiary and the spouse or partner of the beneficiary were both entitled to receive the benefit on those grounds; but the rate of benefit payable by virtue of this clause must not exceed— |  |  |  |
 |  | (a) | $247.61 a week if the beneficiary and the spouse or partner of the beneficiary have no dependent children; or |  |  |
 |  | (b) | $274.46 a week if the beneficiary and the spouse or partner of the beneficiary have 1 or more dependent children. |  |  |
 | 8 | In this Part, **dependent child** (as defined in [Schedule 2](#DLM6784375)) excludes a child in respect of whom an orphan’s benefit or an unsupported child’s benefit is being paid. |  |  |  |
@@ -10853,15 +10938,17 @@ The Governor-General may, by Order in Council, for the purposes of [clause 16](#
 - Schedule 4 Part 3 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(d)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(d)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(e): amended, on 9 November 2020, by [section 43(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 4 Part 3 clause 1(e)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(e)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 3 clause 1(f)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 4 Part 3 clause 1(f)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 1(f): repealed, on 9 November 2020, by [section 43(4)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 4 Part 3 clause 1(g)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(g)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(h)(i): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 1(h)(ii): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 2: amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 4 Part 3 clause 5: amended, on 9 November 2020, by [section 43(5)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 4 Part 3 clause 7: amended, on 9 November 2020, by [section 43(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS313324) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Schedule 4 Part 3 clause 7(a): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 - Schedule 4 Part 3 clause 7(b): amended, on 1 April 2020 (immediately after being amended by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
 
@@ -14726,6 +14813,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 3](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242840)
 
 [Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) (LI 2020/126)
 
