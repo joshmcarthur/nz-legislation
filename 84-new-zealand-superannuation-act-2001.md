@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2020-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2020
+**Version as at:** 9 November 2020
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -77,6 +77,8 @@ The purpose of this Act is—
 
 (1) In [Part 1](#DLM113985) and [Schedule 1](#DLM115004), unless the context otherwise requires,—
 
+**charitable entity** has the same meaning as in the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
+
 **chief executive** means the chief executive of the department
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [Part 1](#DLM113985)
@@ -93,10 +95,23 @@ The purpose of this Act is—
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **charitable entity**: inserted, on 9 November 2020, by [section 4](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242777) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 4(1) **living alone**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) **single living alone rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(1) **single sharing accommodation rate**: inserted, on 2 September 2013, by [section 4](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365217) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 4(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
+<a id="LMS423939"></a>
+
+#### 4AA Relationship of Part 1 and Schedule 1 with Social Security Act 2018
+
+The [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) contains provisions relating to the administration, and other aspects, of New Zealand superannuation.
+
+<details><summary>Amendment history</summary>
+
+- Section 4AA: inserted, on 9 November 2020, by [section 5](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301411) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -106,7 +121,17 @@ The purpose of this Act is—
 
 (1) A single person (**person A**) is **living alone** only if he or she meets the 2 conditions specified in subsections (2) and (3).
 
-(2) The first condition is that person A occupies a principal place of residence of a kind described in subsection (6).
+(2) The first condition is that person A occupies any of the following kinds of accommodation as person A’s principal residence:
+
+- (a) a house or flat:
+- (b) a boat or craft moored within the following sea or waters (whether or not it travels within that sea or any of those waters from time to time):
+  - (i) the territorial sea of New Zealand or any internal waters of New Zealand:
+  - (ii) any waters within New Zealand that are a lake, estuary, lagoon, river, stream, creek, or other waters:
+- (c) a hotel room or motel unit:
+- (d) a room in a boarding house:
+- (e) a unit of accommodation in a caravan park:
+- (f) a mobile home (whether or not it is in a caravan park and whether or not it travels from time to time) that the chief executive is satisfied is sufficiently self-contained to be reasonably habitable as a residence:
+- (g) any other accommodation of a kind prescribed by regulations made under [section 35A(1)](#LMS424893).
 
 (3) The second condition is that person A does not share that residence with any person 18 years old or older, except a person to whom subsection (4) or (5) applies.
 
@@ -120,24 +145,21 @@ The purpose of this Act is—
 
 (5) This subsection applies to a temporary visitor to person A's residence who stays there less than 13 weeks in any period of 26 weeks.
 
-(6) The place of residence referred to in subsection (2) is—
-
-- (a) a house or flat; or
-- (b) a boat or craft moored within any of the following sea or waters, whether or not it is from time to time travelling within that sea or any of those waters:
-  - (i) the territorial sea of New Zealand or any internal waters of New Zealand; or
-  - (ii) any waters within New Zealand, being any lake, estuary, lagoon, river, stream, creek, or other waters; or
-- (c) a hotel room, motel unit, a room in a boarding house, or a unit of accommodation in a caravan park.
+(6) *\[Repealed\]*
 
 (7) In this section,—
 
 **boarding house** has the same meaning as in [section 66B](../1986/120-residential-tenancies-act-1986.md#DLM3280887) of the Residential Tenancies Act 1986
 
-**territorial sea of New Zealand** and **internal waters** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
+**territorial sea of New Zealand** and **internal waters of New Zealand** have the same meanings as in the [Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442578).
 
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 2 September 2013, by [section 5](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365224) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 4A(2): replaced, on 9 November 2020, by [section 6(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242778) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 4A(4)(a)(i): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 4A(6): repealed, on 9 November 2020, by [section 6(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242778) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 4A(7) **territorial sea of New Zealand** and **internal waters of New Zealand** (previously **territorial sea of New Zealand** and **internal waters**): amended, on 9 November 2020, by [section 6(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242778) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -238,7 +260,13 @@ This Act binds the Crown.
 
 ## Part 1 Entitlements to New Zealand superannuation
 
-### Standard New Zealand superannuation entitlements
+### Preliminary and general provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 9 November 2020, by [section 7](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242780) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM113987"></a>
 
@@ -270,7 +298,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 - (a) is ordinarily resident in New Zealand on the date of application for New Zealand superannuation, unless [section 31(4)](#DLM114270) of this Act or [section 191(4)](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 applies; and
 - (b) has been both resident and present in New Zealand for a period or periods aggregating not less than 10 years since attaining the age of 20 years; and
-- (c) has also been both resident and present for a period or periods aggregating not less than 5 years since attaining the age of 50 years in any 1 or more of—
+- (c) has been both resident and present for a period or periods aggregating not less than 5 years since attaining the age of 50 years in any 1 or more of—
   - (i) New Zealand:
   - (ii) the Cook Islands:
   - (iii) Niue:
@@ -282,39 +310,57 @@ No person is entitled to New Zealand superannuation unless the person—
 
 - Section 8(a): replaced, on 1 July 2015, by [section 5](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222919) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 8(c): replaced, on 21 January 2019, by [section 5](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26069) of the Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45).
+- Section 8(c): amended, on 9 November 2020, by [section 8](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS254223) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
 <a id="DLM113990"></a>
 
-#### 9 Periods of absence that are not counted
+#### 9 Treatment of various periods of absence
 
-(1) In determining the period an applicant has been present in New Zealand, no account is taken of,—
+(1) For the purposes of [section 8(b) and (c)(i)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
-- (a) in the case of any applicant, any period of absence for the purpose of obtaining any special medical or surgical treatment or vocational training if the chief executive is satisfied that there were good and sufficient reasons for the person leaving New Zealand to obtain that special treatment or training:
-- (b) in the case of a mariner, any period of absence while serving on board any ship registered or owned in New Zealand and engaged in trading to and from New Zealand:
-- (c) in the case of any applicant, any period of absence while serving in any capacity as a member of any naval, military, or air force of any Commonwealth country or serving in connection with any war in which New Zealand forces were involved as a member of any organisation attached to any of those forces:
-- (d) in the case of any applicant, any period of absence while serving in any capacity as an accredited volunteer appointed by Volunteer Service Abroad Incorporated.
+- (a) the person was ordinarily resident in New Zealand during the period; and
+- (b) the person—
+  - (i) was absent for the purpose of obtaining special medical or surgical treatment or vocational training and that there were good and sufficient reasons for the person leaving New Zealand to obtain that special treatment or training; or
+  - (ii) while absent, served as a mariner on board a ship registered or owned in New Zealand and engaged in trading to and from New Zealand; or
+  - (iii) while absent, served in any capacity as a member of any naval, military, or air force of any Commonwealth country or served in connection with any war in which New Zealand forces were involved as a member of any organisation attached to any of those forces; or
+  - (iv) while absent, was engaged in eligible charitable work.
 
-(2) Subsection (1) applies only if the chief executive is satisfied that during the absence of the applicant he or she remained ordinarily resident in New Zealand.
+(2) For the purposes of this section, a person is engaged in **eligible charitable work** if the person is engaged in—
 
-(3) The reference in subsection (1)(d) to “Volunteer Service Abroad Incorporated” must for all purposes relating to the operation of subsection (1)(d) on or after its commencement on 12 October 2001, and despite any later changes to that body's name, be read as a reference to the body incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) on 8 April 1963 as “Volunteer Service Abroad Inc”.
+- (a) full-time voluntary work that—
+  - (i) is humanitarian work; and
+  - (ii) is carried out for an entity that is, or is affiliated with or closely related to, a charitable entity that has as its principal function the giving of aid and assistance to less advantaged communities in 1 or more countries; and
+- (b) any capacity as an accredited volunteer appointed by Volunteer Services Abroad Incorporated.
 
-1990 No 26 [s 4(2)(a)–(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+(3) In this section,—
+
+**entity** has the same meaning as in the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
+
+**voluntary work** includes work that the chief executive is satisfied is remunerated by nothing more than an insubstantial allowance or a token payment
+
+**Volunteer Service Abroad Incorporated** means the body incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) on 8 April 1963 as Volunteer Service Abroad Inc.
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3): inserted, on 25 February 2012, by [section 4](../2012/16-new-zealand-superannuation-and-retirement-income-amendment-act-2012.md#DLM4014807) of the New Zealand Superannuation and Retirement Income Amendment Act 2012 (2012 No 16).
+- Section 9: replaced, on 9 November 2020, by [section 9](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242788) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
 <a id="DLM113991"></a>
 
-#### 10 Periods of absence as missionary also not counted
+#### 10 Treatment of periods of absence as missionary
 
-(1) In determining the period an applicant has been present in New Zealand, no account is taken of any period of absence while engaged in missionary work outside New Zealand as a member of, or on behalf of, any religious body or, as the case may be, during any period that the applicant was absent from New Zealand with his or her spouse or partner while that spouse or partner was engaged in that missionary work.
+(1) For the purposes of section 8(b) and (c)(i), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that—
 
-(2) Subsection (1) applies only if the chief executive is satisfied that the applicant was either born in New Zealand or was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work or, as the case may be, to accompany or join his or her spouse or partner.
+- (a) immediately before the period, the person was ordinarily resident in New Zealand (*see* [clause 5](#LMS424463) of Schedule 1AA in relation to absences commencing before 9 November 2020); and
+- (b) one or both of the following apply in relation to the person’s absence:
+  - (i) while absent, the person was engaged in missionary work:
+  - (ii) the person was absent with the person’s spouse or partner who was engaged in missionary work; and
+- (c) the missionary work was carried out for a charitable entity affiliated with a religious body (*see* [clause 5](#LMS424463) of Schedule 1AA in relation to the application of this paragraph to missionary work that began before 9 November 2020).
+
+(2) A person is not to be regarded as ending a period of absence referred to in this section merely because the person visited New Zealand during the absence if the arrangement under which the person, or the person’s spouse or partner, was engaged in missionary work continued during the visit.
 
 (3) Unless otherwise expressly provided in the agreement, the provisions of subsection (1) are not modified by the provisions of any agreement entered into by the Government of New Zealand with the government of any other country, whether before or after the commencement of this section, providing for reciprocity in social security benefits between their respective countries or the provisions of any Act or Order in Council giving effect to the agreement.
 
@@ -324,8 +370,39 @@ No person is entitled to New Zealand superannuation unless the person—
 
 <details><summary>Amendment history</summary>
 
-- Section 10(1): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 10(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 10 heading: replaced, on 9 November 2020, by [section 10(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10(1): replaced, on 9 November 2020, by [section 10(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 10(2): replaced, on 9 November 2020, by [section 10(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242789) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424108"></a>
+
+#### 10A Treatment of periods of absence if New Zealand income tax withheld on overseas earnings
+
+(1) For the purposes of [section 8(b) and (c)(i)](#DLM113989), a person must be treated as having been both resident and present in New Zealand during a period of absence from New Zealand if the chief executive is satisfied that one or both of the following apply in relation to the person’s absence:
+
+- (a) while absent, the person was employed outside New Zealand and the person’s employer (or any other relevant person) made specified payments with respect to the person’s period of employment:
+- (b) the person was absent with the person’s spouse or partner who was employed outside New Zealand and the spouse’s or partner’s employer (or any other relevant person) made specified payments with respect to the spouse’s or partner’s period of employment.
+
+(2) This section applies in relation to a person’s period of employment, whether or not the person’s employer (or any other relevant person) failed to pay to the Commissioner of Inland Revenue a deducted or withheld amount of tax, if the chief executive is satisfied that—
+
+- (a) the person’s employer (or any other relevant person) deducted or withheld tax from specified payments with respect to the person’s period of employment; and
+- (b) the person did not contribute to the employer’s (or any other relevant person’s) failure to pay that tax to the Commissioner.
+
+(3) For the purposes of this section, an employer (or any other relevant person) makes a **specified payment** with respect to a person’s period of employment if the employer (or any other relevant person) makes—
+
+- (a) PAYE income payments (as that term is used in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) from which the person, the person’s employer, or any other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act; or
+- (b) source deduction payments (as that term is used in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)) from which the person, the person’s employer, or any other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act; or
+- (c) source deduction payments (as that term is used in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md)) from which the person, the person’s employer, or any other relevant person must make a tax deduction under the PAYE rules as defined in that Act; or
+- (d) source deduction payments (as that term is used in the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md)) from which the person, the person’s employer, or any other relevant person must make a tax deduction under Part 11 of that Act; or
+- (e) source deduction payments (as that term is used in the Income Tax Assessment Act 1957) from which the person, the person’s employer, or any other relevant person must make a tax deduction under Part 2 of that Act.
+
+(4) *See* [clause 6](#LMS424465) of Schedule 1AA in relation to the application of this section before 9 November 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 9 November 2020, by [section 11](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242792) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -348,27 +425,13 @@ No person is entitled to New Zealand superannuation unless the person—
 
 <a id="DLM113994"></a>
 
-#### 12 Standard rates of New Zealand superannuation
+#### 12 Rates of New Zealand superannuation
 
-(1) The rate of New Zealand superannuation payable to any person is the appropriate rate stated in clause 1 or clause 2 of [Schedule 1](#DLM115004).
-
-(2) A person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation may elect to receive the appropriate rate stated in either clause 1 or clause 2 of that schedule.
-
-(3) However, an election to receive New Zealand superannuation under clause 2 of [Schedule 1](#DLM115004) does not take effect until the employment has ceased in a case where—
-
-- (a) that person’s spouse or partner is or was in employment under a contract of service; and
-- (b) the combined income of the person and his or her spouse or partner, during that employment, is or was enough to prevent receipt of New Zealand superannuation under [clause 2](#DLM115004) of that schedule.
-
-(4) A person who has made an election under subsection (2) may at any time change that election.
-
-1990 No 26 [s 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+The rate of New Zealand superannuation payable to a person is the appropriate rate specified in [Schedule 1](#DLM115004).
 
 <details><summary>Amendment history</summary>
 
-- Section 12(2): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 12(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 12(3)(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 12(3)(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 12: replaced, on 9 November 2020, by [section 12](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242793) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -408,7 +471,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 <a id="DLM114207"></a>
 
-#### 15 Annual adjustment of standard rates of New Zealand superannuation
+#### 15 Annual adjustment of rates
 
 (1) In this section,—
 
@@ -416,7 +479,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 **standard tax** means the amount of tax reckoned on a weekly basis that would be deductible in accordance with the tax code “M” stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994.
 
-(2) Subject to subsection (3), the rates of New Zealand superannuation stated in paragraphs (a), (b), and (c) of clause 1 and paragraph (b) of clause 2 of [Schedule 1](#DLM115004) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
+(2) Subject to subsection (3), the rates of New Zealand superannuation stated in clause 1 of Part 1 of [Schedule 1](#DLM115004), and clause 1(b) of Part 2 of that schedule, must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December one year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
 (2A) The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
@@ -426,7 +489,7 @@ No person is entitled to New Zealand superannuation unless the person—
 (3) Every Order in Council made under subsection (2) must adjust the rates of New Zealand superannuation, subject to subsection (4),—
 
 - (a) so that the weekly amounts referred to in [section 16](#DLM114216) are set in accordance with that section; and
-- (b) so that the rate of New Zealand superannuation stated in paragraph (b) of clause 2 of [Schedule 1](#DLM115004) preserves its proportional relationship (after the deduction of standard tax) to the rates stated in paragraphs (a), (b), and (c) of clause 1 of that schedule.
+- (b) so that the rate of New Zealand superannuation specified in clause 1(b) of Part 2 of [Schedule 1](#DLM115004) preserves its proportional relationship (after the deduction of standard tax) to the rates specified in clause 1 of Part 1 of that schedule.
 
 (4) An adjustment under this section must not reduce the weekly amounts payable under this section.
 
@@ -434,18 +497,24 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (6) Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
+(7) *See* [section 452](../2018/32-social-security-act-2018.md#DLM6784026) of the Social Security Act 2018, under which rates of New Zealand superannuation may be adjusted by Order in Council (including rates not required to be adjusted under this section).
+
 1990 No 26 [s 13A(1), (2), (3)(d), (3A), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 15 heading: replaced, on 9 November 2020, by [section 13(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242794) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 15(1) **CPI**: amended (with effect on 20 May 2010), on 28 May 2010, by [section 3(1)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(1) **earner premium**: repealed, on 11 May 2005, by [section 63(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 15(1) **standard tax**: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 15(1) **standard tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 15(2): amended, on 9 November 2020, by [section 13(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242794) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 31 May 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 15(2A): amended, on 24 October 2012, by [section 3](../2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md#DLM4767507) of the New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012 (2012 No 81).
+- Section 15(3)(b): replaced, on 9 November 2020, by [section 13(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242794) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 15(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 15(7): inserted, on 9 November 2020, by [section 13(4)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242794) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -471,16 +540,17 @@ The explanatory note of an Order in Council made under [section 15(2)](#DLM11420
 
 (1) The annual adjustment of New Zealand superannuation under [section 15](#DLM114207) must ensure that—
 
-- (a) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship, both of whom are qualified to receive New Zealand superannuation, is not less than 65% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by the Department of Statistics before 1 March in each year (after the deduction of standard tax and the earner levies payable on those earnings):
+- (a) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union or in a de facto relationship, both of whom are qualified to receive New Zealand superannuation, is not less than 66% or more than 72.5% of the average ordinary time weekly earnings (males and females combined) as determined by the last Quarterly Employment Survey of wages published by the Department of Statistics before 1 March in each year (after the deduction of standard tax and the earner levies payable on those earnings):
 - (b) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who is living alone is 65% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation:
 - (c) the standard weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a single person who is not living alone is 60% of the weekly amount of New Zealand superannuation (after the deduction of standard tax) payable to a couple who are married or in a civil union, both of whom are qualified to receive New Zealand superannuation.
 
-(2) In this section, **earner levies** means the levies payable under [section 219(1)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Injury Prevention, Rehabilitation, and Compensation Act 2001.
+(2) In this section, **earner levies** means the levies payable under [section 219(1)](49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102835) of the Accident Compensation Act 2001.
 
 1990 No 26 [s 13A(3)(a)–(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 16(1)(a): amended, on 9 November 2020, by [section 14(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242795) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 16(1)(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(1)(a): amended, on 11 May 2005, by [section 63(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
 - Section 16(1)(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
@@ -489,11 +559,18 @@ The explanatory note of an Order in Council made under [section 15(2)](#DLM11420
 - Section 16(1)(c): amended, on 2 September 2013, by [section 7(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365234) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 16(1)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 16(2): added, on 11 May 2005, by [section 63(4)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347257) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 16(2): amended, on 9 November 2020, by [section 14(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242795) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 16(2): amended, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 
 </details>
 
-### Non-standard New Zealand superannuation entitlements
+### Effect of long-term residential care or hospitalisation
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 9 November 2020, by [section 15](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242796) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
 
 <a id="DLM114223"></a>
 
@@ -509,7 +586,11 @@ The explanatory note of an Order in Council made under [section 15(2)](#DLM11420
   - (ii) his or her spouse or partner is entitled to New Zealand superannuation and was entitled to make and had made an election under [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) or [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 before 1 October 1991; or
 - (c) an emergency benefit under [section 63](../2018/32-social-security-act-2018.md#DLM6783236) of the Social Security Act 2018 at the appropriate rate of a supported living payment payable to a person who is single or is single with 1 or more dependent children, as the case may be, in any other case.
 
+(2A) *See* [section 89](../2018/32-social-security-act-2018.md#DLM6783285) of the Social Security Act 2018, under which a person to whom this section applies may be entitled to a special disability allowance for the purpose of assisting with expenses arising from the hospitalisation of the person’s spouse or partner.
+
 (3) Any benefit payable to a person to whom this section applies is not subject to abatement in respect of any income of the person that has been included in a means assessment of the person’s spouse under the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+
+(4) This section applies despite anything to the contrary in this Act (except [sections 19](#DLM114237) and [21 to 35](#DLM114251)).
 
 SR 1993/250 cl 3
 
@@ -524,25 +605,22 @@ SR 1993/250 cl 3
 - Section 17(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 17(2)(c): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 17(2)(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 17(2A): inserted, on 9 November 2020, by [section 16(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242797) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 17(3): substituted, on 1 July 2005, by [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md) of the Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101).
 - Section 17(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 17(4): inserted, on 9 November 2020, by [section 16(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242797) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
 <a id="DLM114234"></a>
 
-#### 18 Single living alone rate for spouses or partners of persons in long-term residential care in hospital or rest home
+#### 18 Appropriate rate for spouses or partners of persons in long-term residential care in hospital or rest home
 
-However, every person to whom [section 17(2)(a) or (b)](#DLM114223) applies is entitled to receive New Zealand superannuation at the single living alone rate if the person is living alone.
-
-SR 1993/250 cl 4
+The appropriate rate of New Zealand superannuation to which a person who is living alone is entitled under [section 17(2)(a) or (b)](#DLM114223) is the single living alone rate.
 
 <details><summary>Amendment history</summary>
 
-- Section 18 heading: amended, on 2 September 2013, by [section 8(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365235) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Section 18 heading: amended, on 1 July 2006, by [section 6](../2006/31-new-zealand-superannuation-and-retirement-income-amendment-act-2006.md#DLM374602) of the New Zealand Superannuation and Retirement Income Amendment Act 2006 (2006 No 31).
-- Section 18 heading: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 18: amended, on 2 September 2013, by [section 8(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365235) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section 18: replaced, on 9 November 2020, by [section 17](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242799) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -550,49 +628,65 @@ SR 1993/250 cl 4
 
 #### 19 Hospital rates of New Zealand superannuation
 
-(1) For the purposes of this section, **hospital** means a hospital provided by a District Health Board within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and includes a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
+(1) For the purposes of this section, **hospital** means a hospital operated by a District Health Board within the meaning of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); and includes a psychiatric security institution within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175).
 
 (2) This section applies to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, and a single person who receives New Zealand superannuation, or who becomes entitled to receive New Zealand superannuation.
 
 (3) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for a period of 13 weeks or less is not affected.
 
-(4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate stated in clause 3 of [Schedule 1](#DLM115004).
+(4) The rate of New Zealand superannuation payable to a person who is a patient in a hospital for more than 13 weeks is, on and after the commencement of the 14th week of hospitalisation, the rate specified in clause 3 of [Schedule 1](#DLM115004).
 
-(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in [section 11](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41551) of that Act) under [section 18](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [22(2)](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41574), [26](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of that Act.
+(4A) The chief executive may pay to any patient referred to in subsection (4) a higher rate than the rate specified in clause 3 of Part 1 of [Schedule 1](#DLM115004) after having regard to the patient’s personal financial circumstances.
 
-(6) However, the chief executive may, at the chief executive’s discretion,—
+(5) Subsection (4) does not apply to a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018) who is a patient in a hospital and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in [section 11](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41551) of that Act) under [section 18](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [24](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41579), [26](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of that Act.
 
-- (a) pay to any patient to whom subsection (4) applies a higher rate than the rate stated in clause 3 of [Schedule 1](#DLM115004) after having regard to the patient’s personal financial circumstances.
-- (b) *\[Repealed\]*
+(6) *See* [section 89](../2018/32-social-security-act-2018.md#DLM6783285) of the Social Security Act 2018, under which the spouse or partner of a patient referred to in subsection (4) or (5) may be entitled to a special disability allowance for the purpose of assisting with expenses arising from the patient’s hospitalisation.
 
-(7) If, after 13 weeks’ hospitalisation, the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under subsection (4) or subsection (6)(b), and that person’s spouse or partner is either not in hospital or has been in hospital for less than 13 weeks, any New Zealand superannuation payable to or for the spouse or partner must be increased, on the same date as the effective date of that reduction, by an amount equal to the difference between—
+(7) If the New Zealand superannuation of a person who is married or in a civil union or in a de facto relationship is reduced under this section, any specified benefit of the person’s spouse or partner must be increased, starting on the date on which the person’s New Zealand superannuation is reduced, by the amount specified in subsection (7A).
 
-- (a) the maximum rate of New Zealand superannuation payable to a single person; and
-- (b) the maximum rate of New Zealand superannuation payable to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is receiving New Zealand superannuation.
+(7A) The amount by which the specified benefit of the person’s spouse or partner must be increased is an amount equal to the difference between—
+
+- (a) the maximum rate of that benefit payable to a single person; and
+- (b) the maximum rate of that benefit payable to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is receiving New Zealand superannuation.
+
+(7B) *See* [section 207](../2018/32-social-security-act-2018.md#DLM6783547) of the Social Security Act 2018, under which the specified benefit of a person’s spouse or partner is similarly increased when the person is the beneficiary of a main benefit that is payable, as a result of the person’s hospitalisation, at a reduced rate.
+
+(7C) Subsection (7) does not apply if the person’s spouse or partner is also in hospital and has been for more than 13 weeks.
 
 (8) In any case where the rate of New Zealand superannuation has been reduced in accordance with this section and the superannuitant in hospital is absent from the hospital for not more than 28 days, the rate of New Zealand superannuation payable on return to hospital must be determined as if that absence has not occurred.
 
-(9) This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation, as a result of hospitalisation, than would otherwise have been payable.
+(9) This section does not entitle a single person or a couple who are married or in a civil union or in a de facto relationship to receive a greater amount of New Zealand superannuation or of another specified benefit, as a result of hospitalisation, than would otherwise have been payable.
 
-(10) This section applies despite anything to the contrary in the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) or in the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+(10) This section applies despite anything to the contrary in this Act (other than [sections 21 to 35](#DLM114251)), the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), or the [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457).
+
+(11) In this section, **specified benefit** means—
+
+- (a) New Zealand superannuation; or
+- (b) a veteran’s pension; or
+- (c) a main benefit.
 
 1964 No 136 [s 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 9 November 2020, by [section 18(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 19(2): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 19(4): amended, on 9 November 2020, by [section 18(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(4A): inserted, on 9 November 2020, by [section 18(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 19(5): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 19(6)(a): amended, on 10 September 2008, by [section 13(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 19(6)(a): amended, on 20 September 2007, by [section 4(2)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
-- Section 19(6)(b): repealed, on 10 September 2008, by [section 13(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 19(7): substituted, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(7): amended, on 20 September 2007, by [section 4(3)](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968425) of the New Zealand Superannuation and Retirement Income Amendment Act 2007 (2007 No 70).
-- Section 19(7): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 19(7)(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Section 19(5): amended, on 9 November 2020, by [section 18(4)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(6): replaced, on 9 November 2020, by [section 18(5)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(7): replaced, on 9 November 2020, by [section 18(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(7A): inserted, on 9 November 2020, by [section 18(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(7B): inserted, on 9 November 2020, by [section 18(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(7C): inserted, on 9 November 2020, by [section 18(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(9): amended, on 9 November 2020, by [section 18(7)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 19(9): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(9): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Section 19(10): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 19(10): amended, on 9 November 2020, by [section 18(8)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 19(11): inserted, on 9 November 2020, by [section 18(9)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242800) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -600,29 +694,13 @@ SR 1993/250 cl 4
 
 #### 20 Special disability allowance
 
-(1) This section applies if—
-
-- (a) a person receives New Zealand superannuation; and
-- (b) the person's spouse or partner is either—
-  - (i) a patient in a hospital (as defined in [section 19(1)](#DLM114237)) who is in receipt of a reduced benefit under section 19(4) or (6); or
-  - (ii) a resident assessed as requiring care (as defined in [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529) of the Residential Care and Disability Support Services Act 2018), and in respect of whom a funder (as defined in that section) is paying some or all of the cost of contracted care services (as defined in [section 11](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41551) of that Act) under [section 18](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41564), [22(2)](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41574), [26](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41582), [54](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41641), or [55](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41642) of that Act.
-- (c) *\[Repealed\]*
-
-(2) The chief executive must grant a special disability allowance at the rate stated in clause 4 of [Schedule 1](#DLM115004), for the purpose of defraying expenses arising from the spouse’s or partner’s hospitalisation.
-
-(3) This section applies despite anything in [subpart 14](../2018/32-social-security-act-2018.md#DLM6783277) of Part 2 of the Social Security Act 2018 (disability allowance) but subject to [sections 186](../2018/32-social-security-act-2018.md#DLM6783493) and [310](../2018/32-social-security-act-2018.md#DLM6783779) and [clause 19](../2018/32-social-security-act-2018.md#DLM6784845) of Schedule 3 of that Act (which relate to insurance payments).
-
-1964 No 136 [s 69C(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 20(1)(b): substituted, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
-- Section 20(1)(b)(ii): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 20(1)(c): repealed, on 7 July 2010, by [section 4](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043205) of the New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010 (2010 No 75).
-- Section 20(2): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Section 20(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 20: repealed, on 9 November 2020, by [section 19](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242801) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Payment overseas of New Zealand superannuation
 
@@ -760,29 +838,18 @@ If a person who is absent from New Zealand would have become entitled to New Zea
 - (c) adding the number of calendar months and the quotient calculated under paragraph (b); and
 - (d) dividing by 540 the total calculated under paragraph (c).
 
-(2) In the determination for the purposes of subsection (1) of the periods during which a person has resided in New Zealand, no account is to be taken of—
+(2) For the purposes of subsection (1), a person must be treated as having resided in New Zealand during a period of absence from New Zealand if [section 9](#DLM113990), [10](#DLM113991), or [10A](#LMS424108) requires the person to be treated as having been resident and present in New Zealand during the period.
 
-- (a) any period of absence from New Zealand of a kind described in [section 9(1)](#DLM113990); or
-- (b) any period of absence from New Zealand—
-  - (i) while the person was engaged in missionary work as a member of, or on behalf of, any religious body; or
-  - (ii) while the person's spouse or partner was engaged in missionary work as a member of, or on behalf of, any religious body, and the person was with his or her spouse or partner; or
-- (c) any period of absence from New Zealand while the person was treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of the Social Security Act 2018 as being resident and present in New Zealand; or
-- (d) any period of absence from New Zealand while, as the spouse or partner of a person treated under [section 79(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 or regulations made under [section 421](../2018/32-social-security-act-2018.md#DLM6783991) of the Social Security Act 2018 as being resident and present in New Zealand, the person was also (by virtue of section 79(3)(b) of the Social Security Act 1964) treated as being resident and present in New Zealand.
+(3) *\[Repealed\]*
 
-(3) Subsection (2) applies to a period of absence only if the chief executive is satisfied that during it the person concerned remained ordinarily resident in New Zealand.
-
-(4) Subsection (2)(b) applies to a period of absence only if the chief executive is satisfied that the person concerned either was born in New Zealand or—
-
-- (a) in the case of a person to whom subsection (2)(b)(i) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to engage in the missionary work concerned:
-- (b) in the case of a person to whom subsection (2)(b)(ii) applies, was ordinarily resident in New Zealand immediately before leaving New Zealand to accompany or join his or her spouse or partner.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, on 5 January 2010, by [section 6](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609413) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
-- Section 26A(2)(c): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 26A(2)(c): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
-- Section 26A(2)(d): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 26A(2)(d): amended, on 10 April 2015, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
+- Section 26A(2): replaced, on 9 November 2020, by [section 20](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242802) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 26A(3): repealed, on 9 November 2020, by [section 20](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242802) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 26A(4): repealed, on 9 November 2020, by [section 20](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242802) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -1052,6 +1119,28 @@ A person being paid a benefit under [section 31](#DLM114270) is not entitled to 
 - Section 35 heading: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 35(1): amended, on 5 January 2010, by [section 8](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609417) of the New Zealand Superannuation and Retirement Income Amendment Act 2009 (2009 No 40).
 - Section 35(2): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+
+</details>
+
+### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 November 2020, by [section 21](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242804) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424893"></a>
+
+#### 35A Regulations
+
+(1) The Governor-General may, by Order in Council, make regulations for the purposes of [section 4A(2)(g)](#DLM5578822).
+
+(2) The Governor-General may, by Order in Council, make regulations providing for any other matters contemplated by this Part, necessary for its administration, or necessary for giving it full effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 9 November 2020, by [section 21](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242804) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -2161,51 +2250,275 @@ In this Part, **2018 Act** means the [Social Assistance (Residency Qualification
 
 (2) In determining whether the person has met the residential qualification in [section 8(c)](#DLM113989), the person’s residence and presence in any of the countries or the territory before the 2018 Act came into force must be taken into account.
 
+<a id="LMS424482"></a>
+
+## Part 3 Provisions relating to New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424461"></a>
+
+#### 4 Definitions
+
+In this Part,—
+
+**amending Act** means the [New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242765)
+
+**commencement date** means 9 November 2020
+
+**non-standard couple rate** means either of the following kinds of rate:
+
+- (a) a rate specified in clause 2 of [Schedule 1](#DLM115004) before the commencement date (which is the date on which that clause is repealed):
+- (b) the relationship (partner not receiving superannuation or pension) rate
+
+**old law relating to employment of a person’s spouse or partner** means—
+
+- (a) [section 12(3)](#DLM113994) of this Act (as in force immediately before the commencement date); or
+- (b) [section 172(4) and (5)](../2014/56-veterans-support-act-2014.md#DLM5640914) of the Veterans’ Support Act 2014 (as in force immediately before the commencement date)
+
+**relationship (partner not receiving superannuation or pension) rate** means the relationship (partner not receiving superannuation or pension) rate specified in regulations referred to in [section 169](../2014/56-veterans-support-act-2014.md#DLM5538031) of the Veterans’ Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+### Treatment of periods of absence for purposes of residential qualification
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424463"></a>
+
+#### 5 Residence and presence when engaged in missionary work
+
+(1) For the purposes of [section 10(1)(a)](#DLM113991) (as inserted by the amending Act), a person who was absent from New Zealand for a period that began before the commencement date is taken to have been ordinarily resident in New Zealand immediately before that period if the person was born in New Zealand.
+
+(2) [Section 10(1)(c)](#DLM113991) (as inserted by the amending Act) does not apply to missionary work that began before the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424465"></a>
+
+#### 6 Residence and presence when in overseas employment
+
+(1) [Section 10A](#LMS424108) (as inserted by the amending Act) extends to a person who made an application for New Zealand superannuation or a veteran’s pension, before the commencement date, that is finally determined on or after that date.
+
+(2) Anything done during the period of validation (for example, the granting or payment of New Zealand superannuation or a veteran’s pension) that was not validly done, but would have been validly done had [section 10A](#LMS424108) (as inserted by the amending Act) been in force when the thing was done is validated.
+
+(3) In this clause, **period of validation** means the period beginning on 26 November 2018 and ending with the close of 8 November 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 6: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+### Generally abolished rate for person with non-qualifying spouse or partner
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424472"></a>
+
+#### 7 General
+
+(1) A rate specified in clause 1 of [Part 2](#LMS424862) of Schedule 1 is the appropriate rate of New Zealand superannuation payable to a person only if—
+
+- (a) the person is married or in a civil union or in a de facto relationship; and
+- (b) immediately before the commencement date, an election of the person to receive New Zealand superannuation, or a veteran’s pension, at a non-standard couple rate was in effect (*see* [clauses 8 to 10](#LMS424477)); and
+- (c) the person is not barred from receiving New Zealand superannuation at a rate specified in clause 1 of [Part 2](#LMS424862) of Schedule 1.
+
+(2) A person is **barred** from receiving New Zealand superannuation at a rate specified in clause 1 of [Part 2](#LMS424862) of Schedule 1 if,—
+
+- (a) at any time on or after the commencement date, the person’s spouse or partner is entitled to receive New Zealand superannuation or a veteran’s pension; or
+- (b) at any time on or after the commencement date, the person elects to no longer receive—
+  - (i) New Zealand superannuation at the rate specified in that clause and does not elect, on the same date, to receive a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate; or
+  - (ii) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate and does not elect, on the same date, to receive New Zealand superannuation at the rate specified in that clause; or
+- (c) at any time on or after the commencement date, the person who was the person’s spouse or partner immediately before the commencement date—
+  - (i) ceases to be the person’s spouse and does not, on the date of ceasing to be the person’s spouse, become the person’s civil union partner; or
+  - (ii) ceases to be the person’s civil union partner and does not, on the date of ceasing to be the person’s civil union partner, become the person’s spouse; or
+  - (iii) ceases to be the person’s de facto partner and does not, on the date of ceasing to be the person’s de facto partner, become the person’s spouse or civil union partner; or
+- (d) on a specified date, the person was or is absent from New Zealand and, because of that absence,—
+  - (i) is not authorised under [Part 1](#DLM113985) of this Act or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014 to be paid New Zealand superannuation or a veteran’s pension for that date; or
+  - (ii) is authorised to be paid New Zealand superannuation or a veteran’s pension for that date but only at a reduced rate; or
+- (e) on a specified date, the person was or is in custody in prison, in custody on remand, or an escapee from prison, and both of the following apply:
+  - (i) because of the operation of [section 217](../2018/32-social-security-act-2018.md#DLM6783577) of the Social Security Act 2018, New Zealand superannuation or a veteran’s pension is not payable to the person for that date:
+  - (ii) the person, the person’s spouse or partner, or another person is not authorised under [section 218](../2018/32-social-security-act-2018.md#DLM6783583) of the Social Security Act 2018 to be paid all or any part of the New Zealand superannuation or veteran’s pension for that date.
+
+(3) In this clause,—
+
+**non-standard couple rate** means any of the following kinds of rate:
+
+- (a) a rate specified in clause 2 of [Schedule 1](#DLM115004) before the commencement date (which is the date on which that clause was repealed):
+- (b) the relationship (partner not receiving superannuation or pension) rate:
+- (c) a rate specified in clause 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 before the repeal of that schedule on 15 April 2003:
+- (d) a rate specified in clause 2(b) of [Schedule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1954/54-war-pensions-act-1954.md) of the War Pensions Act 1954 before the repeal of that schedule on 7 December 2014
+
+**specified date** means the close of 8 November 2020 or any time after that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 7: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424477"></a>
+
+#### 8 Treatment of elections
+
+(1) For the purposes of [clause 7(1)(b)](#LMS424472) of this schedule and [clause 22(1)(d)](../2014/56-veterans-support-act-2014.md#LMS416490) of Schedule 1 of the Veterans’ Support Act 2014, an election of a person to receive New Zealand superannuation, or a veteran’s pension, at a non-standard couple rate must be treated as being in effect immediately before the commencement date if—
+
+- (a) an election to receive New Zealand superannuation, or a veteran’s pension, at the non-standard couple rate was made before the commencement date; and
+- (b) the person who made the election did not, after making it,—
+  - (i) cease to be entitled to receive New Zealand superannuation at a non-standard couple rate or a standard couple rate because the person ceased to be married or in a civil union or in a de facto relationship; or
+  - (ii) cease to be entitled to receive New Zealand superannuation at a non-standard couple rate because the person’s spouse or partner became entitled to receive New Zealand superannuation or a veteran’s pension; or
+  - (iii) elect to receive New Zealand superannuation, or a veteran’s pension, at a standard couple rate; and
+- (c) the old law relating to employment of the person’s spouse or partner did not operate to prevent the election being in effect immediately before the commencement date.
+
+(2) Nothing in this clause limits [clause 9](#LMS424479) or [10](#LMS424481).
+
+(3) In this clause,—
+
+**non-standard couple rate** has the same meaning as in [clause 7(3)](#LMS424472)
+
+**standard couple rate** means a rate, other than a non-standard couple rate, of New Zealand superannuation or of a veteran’s pension prescribed before the commencement date for a person who is married or in a civil union or in a de facto relationship.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 8: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424479"></a>
+
+#### 9 When elections included in pending applications take effect
+
+(1) This clause applies to an election of a person to receive New Zealand superannuation, or a veteran’s pension, at a non-standard couple rate that is included in a pending application for New Zealand superannuation or a veteran’s pension.
+
+(2) For the purposes of [clause 7(1)(b)](#LMS424472) of this schedule and [clause 22(1)(d)](../2014/56-veterans-support-act-2014.md#LMS416490) of Schedule 1 of the Veterans’ Support Act 2014, the election may be treated as being in effect immediately before the commencement date only if the New Zealand superannuation or veteran’s pension commences on or before that date. (*See* [section 11](#DLM113993) of this Act, [section 168](../2014/56-veterans-support-act-2014.md#DLM5538030) of the Veterans’ Support Act 2014, and [section 317](../2018/32-social-security-act-2018.md#DLM6783789) of the Social Security Act 2018.)
+
+(3) The election must be treated as taking effect,—
+
+- (a) except as provided by paragraph (b), on the date on which the New Zealand superannuation or veteran’s pension commences; or
+- (b) if the old law relating to employment of the person’s spouse or partner applied to the election, on the date on which the New Zealand superannuation or veteran’s pension commences or the date determined under that old law (whichever is the later).
+
+(4) Subclause (3) applies only to the extent that it treats the election as taking effect before the commencement date.
+
+(5) In this clause, **pending application** means an application for New Zealand superannuation or a veteran’s pension that,—
+
+- (a) immediately before the commencement date, had not been finally determined or withdrawn; and
+- (b) on or after the commencement date, is finally determined by granting the application.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 9: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424481"></a>
+
+#### 10 When other elections not processed before commencement date take effect
+
+(1) This clause applies to an election of a person to receive New Zealand superannuation, or a veteran’s pension, at a non-standard couple rate (other than an election to which [clause 9](#LMS424479) applies) that, immediately before the commencement date, had been received but not yet processed by the department.
+
+(2) For the purposes of [clause 7(1)(b)](#LMS424472) of this schedule and [clause 22(1)(d)](../2014/56-veterans-support-act-2014.md#LMS416490) of Schedule 1 of the Veterans’ Support Act 2014, the election is to be treated as taking effect,—
+
+- (a) except as provided by paragraph (b), on the date on which the election was received by the department; or
+- (b) if the old law relating to employment of the person’s spouse or partner applied to the election, on the date on which the election was received by the department or the date determined under that old law (whichever is the later).
+
+(3) In this clause, **department**,—
+
+- (a) in the case of an election to receive New Zealand superannuation, has the same meaning as in section 4; and
+- (b) in the case of an election to receive a veteran’s pension,—
+  - (i) except as provided by subparagraph (ii), means Veterans’ Affairs New Zealand; or
+  - (ii) has the same meaning as in [section 4](#DLM113932) if an applicable delegation is in force under [section 160](../2014/56-veterans-support-act-2014.md#DLM5538022) of the Veterans’ Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 10: inserted, on 9 November 2020, by [section 22](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS258314) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
 <a id="DLM115004"></a>
 
 ## Schedule 1 New Zealand superannuation entitlements
 
-[ss 12](#DLM113994), [19](#DLM114237), [20](#DLM114246), [26](#DLM114259), [32](#DLM114271)
+[ss 12](#DLM113994), [19](#DLM114237), [26](#DLM114259), [32](#DLM114271), [cl 7](#LMS424472) of Sch 1AA
+
+<a id="LMS424819"></a>
+
+### Part 1 Rates generally
 
 The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a person at the single living alone rate | $490.73 a week |
-|  | - (b) to a person at the single sharing accommodation rate | $451.29 a week |
+| 1 | - (a) to a single person who is living alone | $490.73 a week |
+|  | - (b) to a single person who is not living alone | $451.29 a week |
 |  | - (c) to a person who is married or in a civil union or in a de facto relationship | $372.27 a week |
-| - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
-|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $744.54 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
-|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $705.26 a week, subject to Income Test 3 |
-| - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $46.03 a week |
-| - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $40.77 per week |
+| 3 | Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation | An amount that, after income tax is deducted under tax code M (as stated in schedule 5, part A, [clause 4](../1994/166-tax-administration-act-1994.md#LMS195594), table row 1 of the Tax Administration Act 1994) is equal to $46.03 a week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 1(a): amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Schedule 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(b): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 1(b): amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
-- Schedule 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(a): amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 2(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(b): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 2(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 3: amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
-- Schedule 1 clause 3: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Schedule 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Schedule 1 clause 3: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 3: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 4: replaced, on 1 April 2014, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md) of the Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39).
-- Schedule 1 clause 4: amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 1 heading: amended, on 9 November 2020, by [section 23(1)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 heading: amended, on 9 November 2020, by [section 23(2)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 Part 1 heading: inserted, on 9 November 2020, by [section 23(3)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 Part 1 clause 1(a): amended, on 9 November 2020, by [section 23(4)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 Part 1 clause 1(a): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 1 Part 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 1(b): amended, on 9 November 2020, by [section 23(5)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 Part 1 clause 1(b): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 1 Part 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 1(c): amended, on 1 April 2020 (immediately after being amended by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 1 Part 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 2: repealed, on 9 November 2020, by [section 23(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Schedule 1 Part 1 clause 3: amended, on 1 April 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) of the Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13).
+- Schedule 1 Part 1 clause 3: amended, on 1 April 2019, by [section 259](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12363) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Schedule 1 Part 1 clause 3: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Schedule 1 Part 1 clause 3: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 3: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
+- Schedule 1 Part 1 clause 4: repealed, on 9 November 2020, by [section 23(6)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+<a id="LMS424862"></a>
+
+### Part 2 Rates saved by Schedule 1AA
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 9 November 2020, by [section 23(7)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+
+</details>
+
+The following rates are before deduction of tax:
+
+|  |  |  |
+| --- | --- | --- |
+| 1 | Rate payable under [clause 7](#LMS424472) of Schedule 1AA to a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |
+|  | - (a) if, before 1 October 1991, the person was receiving (or had applied for and was entitled to receive) New Zealand superannuation, or a veteran’s pension, at the alternative rate specified in clause 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 | $744.54 a week (subject to Income Test 3) or the rate specified in paragraph (b), whichever is the greater |
+|  | - (b) in any other case | $705.26 a week (subject to Income Test 3) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2 clause 1: inserted, on 9 November 2020, by [section 23(7)](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242822) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 
 </details>
 
@@ -3317,6 +3630,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 1](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242823)
+
 Social Security (Rates of Benefits and Allowances) Order 2020 (LI 2020/13): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2019](../2019/77-new-zealand-superannuation-and-retirement-income-amendment-act-2019.md#LMS294679) (2019 No 77)
@@ -3345,10 +3660,6 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 1](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222917)
 
-Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
-
-Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
-
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -3369,19 +3680,13 @@ Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63): [secti
 
 Financial Reporting Amendment Act 2011 (2011 No 22): [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759)
 
-[New Zealand Superannuation and Retirement Income Amendment Act (No 2) 2010](../2010/75-new-zealand-superannuation-and-retirement-income-amendment-act-no-2-2010.md#DLM3043200) (2010 No 75)
-
 [New Zealand Superannuation and Retirement Income Amendment Act 2010](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988600) (2010 No 32)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2009](../2009/40-new-zealand-superannuation-and-retirement-income-amendment-act-2009.md#DLM1609400) (2009 No 40)
 
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 13](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404052)
-
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-[New Zealand Superannuation and Retirement Income Amendment Act 2007](../2007/70-new-zealand-superannuation-and-retirement-income-amendment-act-2007.md#DLM968418) (2007 No 70)
 
 Social Security Amendment Act 2007 (2007 No 20): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md)
 
@@ -3402,10 +3707,6 @@ Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-pub
 Social Security (Long-term Residential Care) Amendment Act 2004 (2004 No 101): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/101-social-security-long-term-residential-care-amendment-act-2004.md)
 
 Employment Relations Amendment Act (No 2) 2004 (2004 No 86): [section 72](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316477)
-
-Social Security (Working for Families) Amendment Act 2004 (2004 No 51): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md)
-
-Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 [New Zealand Superannuation (Political Commitment) Order 2003](../../../secondary-legislation/pco-drafted/2003/278-new-zealand-superannuation-political-commitment-order-2003.md#DLM216843) (SR 2003/278)
 
