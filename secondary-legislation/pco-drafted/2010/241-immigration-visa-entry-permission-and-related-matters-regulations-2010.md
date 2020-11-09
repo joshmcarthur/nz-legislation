@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-08-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 August 2020
+**Version as at:** 9 November 2020
 
 Anand Satyanand, Governor-General
 
@@ -120,7 +120,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 **prescribed fee**, in relation to any matter, means the appropriate fee for the matter ascertained under [regulation 4A](#DLM3463810)
 
-**scheduled international service** has the meaning given in [section 96(4)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act
+**scheduled international service** has the meaning given in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Act
 
 **temporary entry class visa waiver** has the meaning given in [regulation 26AAD(3)](#LMS226706)
 
@@ -154,6 +154,7 @@ These regulations come into force at 2 am on 29 November 2010.
 - Regulation 4(1) **positioning cruise ship crew**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **prescribed fee**: replaced, on 19 September 2014, by [regulation 4](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233609) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
 - Regulation 4(1) **scheduled international service**: inserted, on 8 May 2017, by [regulation 4](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177408) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
+- Regulation 4(1) **scheduled international service**: amended, on 9 November 2020, by [regulation 4](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409404) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 - Regulation 4(1) **temporary entry class visa waiver**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **transit ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Regulation 4(1) **traveller ETA**: inserted, on 1 July 2019, by [regulation 4](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210021) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
@@ -268,13 +269,15 @@ An applicant is exempt from paying the immigration levy imposed under [regulatio
   - (i) the Special Category for Victims of People Trafficking immigration instructions; or
   - (ii) *\[Revoked\]*
   - (iii) the Skilled Migrant Category Job Search immigration instructions; or
-- (g) a citizen of Samoa applying for a resident visa.
+- (g) a citizen of Samoa applying for a resident visa; or
+- (h) a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4C: inserted, on 7 December 2015, by [regulation 6](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651138) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 4C(d): revoked, on 5 November 2018, by [regulation 4](../2018/180-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2018.md#LMS87223) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2018 (LI 2018/180).
 - Regulation 4C(f)(ii): revoked, on 1 July 2019, by [regulation 22](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210071) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Regulation 4C(h): inserted, on 9 November 2020, by [regulation 5](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409405) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 
 </details>
 
@@ -472,6 +475,9 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (a) is applying for the visa on the basis that the person is a spouse, partner, or dependent child of—
   - (i) a New Zealand citizen; or
   - (ii) a person who holds a residence class visa and who, as the holder of that visa, must or may be granted entry permission under immigration instructions; or
+- (aa) is—
+  - (i) in, and intends to travel from, a COVID-19 safe travel zone; and
+  - (ii) exempt from the requirement (if any) under an order made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 to be isolated or quarantined on (or as soon as practicable after) arrival in New Zealand; or
 - (b) is a member of, or associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or is a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of the Antarctica Act 1960 applies; or
 - (c) is applying for a person who is, for the time being, accorded privileges and immunities under—
   - (i) the Vienna Convention on Diplomatic Relations in accordance with the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495); or
@@ -480,13 +486,15 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (e) is applying for a Recognised Seasonal Employer limited visa under immigration instructions; or
 - (f) may, by virtue of COVID-19 immigration instructions, apply for the visa if invited to do so and holds a current invitation to apply for the visa.
 
+(1A) In this regulation, a country or territory is a **COVID-19 safe travel zone** if all persons, or any class of persons, travelling from that country or territory are exempt from the requirement (if any) under an order made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 for persons to be isolated or quarantined on (or as soon as practicable after) arrival in New Zealand.
+
 (2) In this regulation, **dependent child**, in relation to a person, means a child who is totally or substantially reliant on the person or the person’s spouse or partner for financial support, regardless of whether the child lives with the person or the person’s spouse or partner (or both).
 
-(3) The period of the suspension under this regulation starts on 10 August 2020 and ends at the close of 9 November 2020.
+(3) The period of the suspension under this regulation starts on 10 August 2020 and ends at the close of 8 February 2021.
 
-(4) This regulation is revoked at the close of 9 November 2020.
+(4) This regulation is revoked at the close of 8 February 2021.
 
-2020-11-10
+2021-02-09
 
 [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](#DLM3148100)
 
@@ -495,6 +503,10 @@ Revocation of regulation 9A. See regulation 9A(4).
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 10 August 2020, by [regulation 5](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376152) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
+- Regulation 9A(1)(aa): inserted, on 9 November 2020, by [regulation 6(1)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 9A(1A): inserted, on 9 November 2020, by [regulation 6(2)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 9A(3): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 9A(4): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 
 </details>
 
@@ -1499,10 +1511,7 @@ A prescribed fee is imposed for the following matters:
 
 (1) A prescribed fee is not payable by a person for notifying an interest in obtaining an invitation to apply for a specified visa if the notification is associated with a request, under COVID-19 immigration instructions, by an employer or organisation for approval in principle for the person (and any spouse, partner, or dependent child of the person) to travel to New Zealand.
 
-(2) If a person is a member of, or associated with, any scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093) or is a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies, a prescribed fee is not payable by the person for either of the following:
-
-- (a) notifying an interest in obtaining an invitation to apply for a specified visa if the person may, by virtue of COVID-19 immigration instructions, apply for the visa if invited to do so:
-- (b) requesting, under COVID-19 immigration instructions, agreement to the person applying for variation of conditions imposed on their specified visa.
+(2) No prescribed fee is payable by, or in respect of, a person who is a member of, or a person associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of that Act applies.
 
 (3) This regulation has effect despite anything to the contrary in these regulations.
 
@@ -1511,6 +1520,7 @@ A prescribed fee is imposed for the following matters:
 <details><summary>Amendment history</summary>
 
 - Regulation 26AABA: inserted, on 10 August 2020, by [regulation 9](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376160) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
+- Regulation 26AABA(2): replaced, on 9 November 2020, by [regulation 7](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409408) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 
 </details>
 
@@ -2352,7 +2362,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 | 2 | Cruise ship crew travelling in the ordinary course of business of the ship if—<br>- (a) pratique has been granted to the ship (*see* [section 107](../../../act/public/1956/65-health-act-1956.md#DLM307713) of the Health Act 1956); and<br>- (b) the crew—<br>- (i) have arrived in New Zealand; and<br>- (ii) hold an ETA or are exempted by [regulation 23E(a)](#LMS261799) from the requirement to hold one | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 3 | Cargo ship passengers travelling between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
 | 4 | Cargo ship crew travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
-| 5 | Passengers or crew on a ship that is carrying passengers, cargo, or both—other than passengers or crew on another ship or vessel described in this schedule—travelling in the ordinary course of business of the ship, between any foreign port and New Zealand | Temporary visa | Until the earlier of—<br>- (a) the day and time the ship is given clearance to leave its last port of entry in New Zealand for that voyage; and<br>- (b) the expiry of 28 days (calculated on and from the day the ship arrives at its first port of entry in New Zealand on that voyage) |
+| 5 | *\[Revoked\]* |  |  |
 | 6 | Crew on a foreign ship authorised by the Minister of Transport under [section 198(2)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336787) of the Maritime Transport Act 1994 to carry coastal cargo (within the meaning of subsection (6) of that section) | Temporary visa | 28 days (the first day being the day on which the ship first arrives in New Zealand) |
 | 7 | Aircraft crew of an aircraft on a flight between any other country or territory and New Zealand in the course of a scheduled international service who—<br>- (a) have arrived in New Zealand; and<br>- (b) hold an ETA, unless exempted under [regulation 23E(a)](#LMS261799) | Temporary visa | 7 days (the first day being the day on which the aircraft first arrives in New Zealand) |
 | 8 | Aircraft crew of a private or commercial aircraft on a flight between any other country or territory and New Zealand that is not in the course of a scheduled international service | Temporary visa | 21 days (the first day being the day on which the aircraft first arrives in New Zealand) |
@@ -2369,7 +2379,7 @@ Citizens of the following countries, but only if the person concerned is seeking
 - Schedule 3 item 2: replaced, on 18 March 2020, by [regulation 6](../2020/40-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2020.md#LMS324241) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2020 (LI 2020/40).
 - Schedule 3 item 3: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 3 item 4: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
-- Schedule 3 item 5: inserted, on 1 October 2019, by [regulation 13(1)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
+- Schedule 3 item 5: revoked, on 9 November 2020, by [regulation 8](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409409) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 - Schedule 3 item 7: replaced, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
 - Schedule 3 item 7: amended, on 1 October 2019, by [regulation 13(2)](../2019/132-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2019.md#LMS210053) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2019 (LI 2019/132).
 - Schedule 3 item 8: inserted, on 8 May 2017, by [regulation 9](../2017/52-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2017.md#DLM7177415) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2017 (LI 2017/52).
@@ -2634,6 +2644,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409396) (LI 2020/277)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376139) (LI 2020/173)
 
