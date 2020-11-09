@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 9 November 2020
 
 **Assent:** 20 December 1994
 
@@ -5423,9 +5423,17 @@ The Commissioner may vary the requirements set out in this subpart and [schedule
 - (a) a schedular payment, *see* [sections 24F](#DLM1253917), [24G](#DLM1253919), and [24H](#DLM1252607), and [schedule 5](#LMS195590), part C:
 - (b) an extra pay, *see* [sections RD 7](../2007/97-income-tax-act-2007.md#DLM1519952) and [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976) of the Income Tax Act 2007.
 
-**Income-tested benefits**
+**Income-tested benefits, New Zealand superannuation, and veteran’s pension**
 
-(3) The amount of tax for a payment of an income-tested benefit is determined under [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007.
+(3) The amount of tax for a payment of any of the following is determined under [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007:
+
+- (a) an income-tested benefit:
+- (b) New Zealand superannuation:
+- (c) a veteran’s pension.
+
+**Education allowances**
+
+(3B) The amount of tax for a payment of an allowance under regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020 is determined under [section RD 11(3B)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007.
 
 **Basic tax rates**
 
@@ -5436,7 +5444,10 @@ The Commissioner may vary the requirements set out in this subpart and [schedule
 - Section 24B: replaced, on 1 April 2019, by [section 279](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175693) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 24B(1) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 24B(3) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 24B(3) heading: replaced, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3): replaced, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3B) heading: inserted, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3B): inserted, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(4) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 
 </details>
@@ -28350,6 +28361,8 @@ COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (202
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
