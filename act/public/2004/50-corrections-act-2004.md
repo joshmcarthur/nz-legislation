@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 11 November 2020
 
 **Assent:** 3 June 2004
 
@@ -372,6 +372,7 @@ This Act is the Corrections Act 2004.
 - (b) any drug, alcohol, or other intoxicating substance:
 - (ba) tobacco:
 - (bb) any equipment used for smoking tobacco or any other substance:
+- (bc) any vaping product or smokeless tobacco product within the meaning of [section 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990:
 - (c) any electronic communication device:
 - (d) any thing that could be used for the purpose of facilitating the escape from lawful custody of any person:
 - (e) in relation to any person, any thing that may not lawfully be retained in the person's possession:
@@ -450,6 +451,7 @@ This Act is the Corrections Act 2004.
 - Section 3(1) **strip search**: inserted, on 29 October 2019, by [section 4(2)](../2019/57-corrections-amendment-act-2019.md#LMS23117) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 3(1) **unauthorised item** paragraph (ba): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (bb): inserted, on 5 March 2013, by [section 4(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 3(1) **unauthorised item** paragraph (bc): inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 3(1) **unauthorised item** paragraph (c): replaced, on 3 April 2009, by [section 4(6)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 3(1) **unauthorised item** paragraph (f): amended, on 5 March 2013, by [section 4(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035927) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 3(1) **unauthorised item** paragraph (fa): inserted, on 3 April 2009, by [section 4(7)](../2009/3-corrections-amendment-act-2009.md#DLM1098314) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -4161,12 +4163,12 @@ If, under [section 124](#DLM296097), a prisoner submits to a prescribed procedur
 
 <a id="DLM296504"></a>
 
-#### 129 Offences by prisoners relating to drugs, alcohol, and smoking
+#### 129 Offences by prisoners relating to drugs, alcohol, smoking, and vaping
 
 Every prisoner commits an offence against discipline who,—
 
 - (a) without the authority of a medical officer or health centre manager or unless [section 79(3)](#DLM296011) applies, uses any drug or consumes alcohol (whether inside or outside a prison); or
-- (aa) smokes tobacco or any other substance inside a prison; or
+- (aa) smokes tobacco or any other substance, or vapes within the meaning of [section 2](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990, inside a prison; or
 - (b) having been required under [section 124](#DLM296097) to submit to a prescribed procedure,—
   - (i) refuses to comply with the requirement; or
   - (ii) without reasonable excuse, fails to comply with the requirement; or
@@ -4178,10 +4180,12 @@ Every prisoner commits an offence against discipline who,—
 
 <details><summary>Amendment history</summary>
 
+- Section 129 heading: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 129 heading: amended, on 5 March 2013, by [section 34(2)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(a): amended, on 4 June 2013, by [section 34(1)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 129(a): amended, on 3 April 2009, by [section 22](../2009/3-corrections-amendment-act-2009.md#DLM1098344) of the Corrections Amendment Act 2009 (2009 No 3).
 - Section 129(aa): inserted, on 5 March 2013, by [section 34(3)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 129(aa): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 129(c): replaced, on 4 June 2013, by [section 34(4)](../2013/5-corrections-amendment-act-2013.md#DLM4035975) of the Corrections Amendment Act 2013 (2013 No 5).
 
 </details>
@@ -7692,6 +7696,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
