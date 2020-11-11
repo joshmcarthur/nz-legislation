@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 11 November 2020
 
 **Assent:** 4 December 2002
 
@@ -513,13 +513,14 @@ A collective trade mark may be registered in the name of a collective associatio
 
 (2) The Commissioner must not register a trade mark if the application is made in bad faith.
 
-(3) Despite subsection (1)(b), the Commissioner may register a trade mark even if use of the trade mark is restricted or prohibited under the [Smoke-free Environments Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190).
+(3) Despite subsection (1)(b), the Commissioner may register a trade mark even if use of the trade mark is restricted or prohibited under the [Smokefree Environments and Regulated Products Act 1990](../1990/108-smoke-free-environments-act-1990.md#DLM223190).
 
 1953 No 66 s 16
 
 <details><summary>Amendment history</summary>
 
 - Section 17: replaced, on 15 December 2005, by [section 3](../2005/116-trade-marks-amendment-act-2005.md#DLM362636) of the Trade Marks Amendment Act 2005 (2005 No 116).
+- Section 17(3): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 </details>
 
@@ -2743,7 +2744,7 @@ A search warrant is executed when the person executing the warrant—
 
 #### 134R Compliance with certain provisions may be deferred in certain circumstances
 
-(1) A person exercising a power of entry and search or a power of entry and examination may apply to a District Court Judge for an order postponing the obligation to comply with [section 134P(4) or (5)](#DLM4124325)(in the case of a power of entry and search) or [134Q](#DLM4124337) on the grounds that compliance would—
+(1) A person exercising a power of entry and search or a power of entry and examination may apply to a District Court Judge for an order postponing the obligation to comply with [section 134P(4) or (5)](#DLM4124325) (in the case of a power of entry and search) or [134Q](#DLM4124337) on the grounds that compliance would—
 
 - (a) endanger the safety of any person; or
 - (b) prejudice ongoing investigations under this Act or exercises of the power of entry and search or the power of entry and examination on subsequent occasions.
@@ -4966,6 +4967,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
