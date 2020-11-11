@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 11 November 2020
 
 **Assent:** 17 July 2013
 
@@ -295,7 +295,8 @@ In this Act, unless the context otherwise requires,—
 - (e) a dietary supplement (within the meaning of [regulation 2A](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM2856310) of the Dietary Supplements Regulations 1985):
 - (f) anything that is ordinarily used or represented for use as food or drink for human beings:
 - (g) any alcohol, unless the alcohol contains a psychoactive substance as defined in subsection (1) or (2) that is not alcohol:
-- (h) any tobacco product (within the meaning of [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smoke-free Environments Act 1990), unless the tobacco product contains a psychoactive substance as defined in subsection (1) or (2) that is not tobacco:
+- (h) any tobacco product (within the meaning of [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990), unless the tobacco product contains a psychoactive substance as defined in subsection (1) or (2) that is not tobacco:
+- (ha) any regulated product (other than a tobacco product) within the meaning of [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smokefree Environments and Regulated Products Act 1990, unless the regulated product contains a psychoactive substance as defined in subsection (1) or (2):
 - (i) a substance, mixture, preparation, article, device, or thing that is, or that is of a kind that is, or belongs to a class that is, declared by the Governor-General by Order in Council made under [section 99](#DLM5043132) not to be a psychoactive substance for the purposes of this Act.
 
 2005 No 81 [s 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285)
@@ -304,6 +305,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9(3)(ba): inserted, on 13 August 2019, by [section 8(2)](../2019/42-misuse-of-drugs-amendment-act-2019.md#LMS167570) of the Misuse of Drugs Amendment Act 2019 (2019 No 42).
 - Section 9(3)(f): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 9(3)(h): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 9(3)(ha): inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 </details>
 
@@ -2645,6 +2648,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
