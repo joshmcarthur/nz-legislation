@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 11 November 2020
 
 David Beattie, Governor-General
 
@@ -1838,6 +1838,20 @@ Substances used to terminate a pregnancy are medicines for the purposes of the A
 <details><summary>Amendment history</summary>
 
 - Regulation 58C: inserted, on 24 March 2020, by [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625) of the Abortion Legislation Act 2020 (2020 No 6).
+
+</details>
+
+<a id="LMS425719"></a>
+
+#### 58D Non-oral products containing nicotine are medicines
+
+(1) Products containing nicotine that are not for oral use are medicines for the purposes of the Act.
+
+(2) To avoid doubt, **oral use** includes (without limitation) inhalation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58D: inserted, on 11 November 2020, by [section 30](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 </details>
 
@@ -5491,6 +5505,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Medicines Amendment Regulations 2020](../2020/262-medicines-amendment-regulations-2020.md#LMS409240) (LI 2020/262)
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Abortion Legislation Act 2020 (2020 No 6): [section 18(2)](../../../act/public/2020/6-abortion-legislation-act-2020.md#LMS237625)
 
