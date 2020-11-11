@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2020
+**Version as at:** 11 November 2020
 
 **Assent:** 8 August 1990
 
@@ -3894,22 +3894,26 @@ Any person who commits an act or omission on an aircraft in flight outside New Z
 
 <a id="DLM217134"></a>
 
-#### 65N No smoking
+#### 65N No smoking or vaping
 
-(1) Every person commits an offence who smokes—
+(1) Every person commits an offence who smokes or vapes—
 
-- (a) when instructed not to smoke by a crew member, passenger information signs, or placards; or
+- (a) when instructed not to smoke or vape by a crew member, passenger information signs, or placards; or
 - (b) while on any aircraft that is carrying passengers for hire or reward on any internal flight; or
 - (c) in contravention of [section 96A(6)](#DLM218577).
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $2,500.
 
-(3) In subsection (1), **to smoke** has the meaning set out in [section 96A(1)](#DLM218577).
+(3) In subsection (1), **to smoke** and **to vape** have the meanings set out in [section 96A(1)](#DLM218577).
 
 <details><summary>Amendment history</summary>
 
 - Section 65N: inserted, on 1 June 2004, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 65N heading: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 65N(1): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 65N(1)(a): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 65N(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 65N(3): replaced, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 </details>
 
@@ -7308,13 +7312,15 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 <a id="DLM218577"></a>
 
-#### 96A Minister may prohibit smoking on international air routes
+#### 96A Minister may prohibit smoking or vaping on international air routes
 
 (1) For the purposes of this section and [sections 96B](#DLM218586) and [96C](#DLM218589),—
 
 **New Zealand international airline** means a New Zealand air transport enterprise that is offering or operating a scheduled international air service or a non-scheduled international flight
 
-**to smoke** means to smoke, hold, or otherwise have control over an ignited product, weed, or plant; and **smoked** and **smoking** have corresponding meanings.
+**to smoke** means to smoke, hold, or otherwise have control over an ignited product, weed, or plant; and **smoked** and **smoking** have corresponding meanings
+
+**to vape** means to inhale using a vaping device or a heated tobacco product, and **vaping** has a corresponding meaning.
 
 (2) The Minister may from time to time, by notice in the *Gazette*,—
 
@@ -7325,17 +7331,23 @@ In this Part, the expression **joint venture airport** means an aerodrome or air
 
 (4) A New Zealand international airline that is operating an aircraft carrying passengers on any route designated as a non-smoking route pursuant to this section shall ensure that—
 
-- (a) there are prominent notices displayed in the aircraft indicating that smoking is not permitted; and
-- (b) an announcement is made to passengers on the aircraft at the commencement of each journey on the route advising that smoking is not permitted.
+- (a) there are prominent notices displayed in the aircraft indicating that smoking or vaping is not permitted; and
+- (b) an announcement is made to passengers on the aircraft at the commencement of each journey on the route advising that smoking or vaping is not permitted.
 
-(5) No New Zealand international airline that is operating an aircraft carrying passengers on any route designated as a non-smoking route pursuant to this section shall permit any person to smoke on that aircraft.
+(5) No New Zealand international airline that is operating an aircraft carrying passengers on any route designated as a non-smoking route pursuant to this section shall permit any person to smoke or vape on that aircraft.
 
-(6) No person shall smoke while on any aircraft operated by a New Zealand international airline carrying passengers on any route designated as a non-smoking route pursuant to this section.
+(6) No person shall smoke or vape while on any aircraft operated by a New Zealand international airline carrying passengers on any route designated as a non-smoking route pursuant to this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 96A: inserted, on 13 August 1996, by section 31 of the Civil Aviation Amendment Act 1996 (1996 No 91).
+- Section 96A heading: amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 96A(1) **to smoke**: amended, on 1 June 2004, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 96A(1) **to vape**: inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(4)(a): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(4)(b): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(5): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+- Section 96A(6): amended, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 
 </details>
 
@@ -12785,6 +12797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
