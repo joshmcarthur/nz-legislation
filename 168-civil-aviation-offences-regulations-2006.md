@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2020-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2020
+**Version as at:** 11 November 2020
 
 Dame Sian Elias, Administrator of the Government
 
@@ -2113,7 +2113,7 @@ Further details of your rights and obligations are set out in [sections 65P](htt
 - (\*1) acted in a manner that endangered the safety of the aircraft, or a person in the aircraft, in breach of [section 65F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*2) used threatening, offensive, or insulting words towards a crew member in breach of [section 65G(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*3) behaved in a threatening, offensive, insulting, or disorderly manner towards a crew member in breach of [section 65G(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (4\*) behaved in a manner that interfered with the performance by a crew member of his or her duties in breach of [section 64G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (\*4) behaved in a manner that interfered with the performance by a crew member of his or her duties in breach of [section 65G(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*5) intentionally interfered with the performance by a crew member of his or her duties in breach of [section 65G(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*6) tampered or interfered with the aircraft, a component of the aircraft, or the aircraft's equipment in breach of [section 65H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*7) boarded the aircraft while intoxicated, or became intoxicated on the aircraft, in breach of [section 65I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
@@ -2122,7 +2122,7 @@ Further details of your rights and obligations are set out in [sections 65P](htt
 - (\*10) used threatening, offensive, or insulting words in breach of [section 65K(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*11) used a portable electronic device in breach of [section 65L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*12) failed to comply with instructions of a crew member, passenger information signs, or placards to occupy a seat or berth and fasten, and keep fastened, any installed safety belt or safety harness in breach of [section 65M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (\*13) smoked on board the flight when instructed not to do so in breach of [section 65N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
+- (\*13) smoked or vaped on board the flight when instructed not to do so in breach of [section 65N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 - (\*14) carried or caused to be carried dangerous goods on the aircraft in breach of [section 65O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
 
 \[*specify any further relevant details*\].
@@ -2142,6 +2142,12 @@ Pursuant to [section 65D(1)(a)(ii)](https://github.com/joshmcarthur/nz-legislati
 | Witnessed by me at \[*place*\] on \[*date*\]: |
 | \_\_\_\_ |
 | Signature of witness |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 item 13: amended, on 11 November 2020, by [section 30](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
+
+</details>
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
@@ -2164,6 +2170,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../../../act/public/2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
 [Civil Aviation (Offences) Amendment Regulations 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/305-civil-aviation-offences-amendment-regulations-2019.md) (LI 2019/305)
 
