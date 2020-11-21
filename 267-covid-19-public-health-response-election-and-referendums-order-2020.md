@@ -10,7 +10,21 @@ gazetted: "2020-09-30"
 
 # COVID-19 Public Health Response (Election and Referendums) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/267/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/267-covid-19-public-health-response-election-and-referendums-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/267/en/2020-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 November 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- COVID-19 Public Health Response (Election and Referendums) Order 2020: revoked, on the close of 20 November 2020, by [clause 9](#LMS412669).
+
+</details>
 
 This order is made by the Minister of Health under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -172,11 +186,11 @@ This order applies to the whole of New Zealand.
 
 This order is revoked on the close of the day on which the writ for the 2020 general election is returned by the Electoral Commission.
 
-2020-11-13
+2020-11-21
 
 [COVID-19 Public Health Response (Election and Referendums) Order 2020](#LMS412602)
 
-Note: as this self revokes on the close of the day on which the writ for the 2020 general election is returned by the Electoral Commission which is 12 November 2020, there is no need for this to go in the COVID-19 Public Health Response Act 2020 under section 16 for revocation. website for the return of the writ https://www.parliament.nz/electiontimeline/index.html
+https://www.parliament.nz/en/visit-and-learn/parliament-in-election-year/return-of-the-writ/ — The last date for the writ to be returned was to be Thursday, 12 November 2020, however there was a judicial recount. So, the writ was returned instead on Friday, 20 November 2020. see clause 9 —This order is revoked on the close of the day on which the writ for the 2020 general election is returned by the Electoral Commission.
 
 <a id="LMS412672"></a>
 
@@ -534,4 +548,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 30 September 2020.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the COVID-19 Public Health Response (Election and Referendums) Order 2020 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Election and Referendums) Order 2020 (LI 2020/267): [clause 9](#LMS412669)
