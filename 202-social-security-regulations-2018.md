@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2020
+**Version as at:** 23 November 2020
 
 Patsy Reddy, Governor-General
 
@@ -3801,41 +3801,13 @@ A benefit granted to a person who is required to pay all or a part of the benefi
 
 #### 179A Exemptions from stand down: COVID-19
 
-(1) This regulation applies to a benefit if—
-
-- (a) the applicant became entitled to receive it on or after 23 March 2020 and before 23 November 2020; and
-- (b) the application for it was received on or after 23 March 2020 and before 23 November 2020.
-
-(1A) The benefit commences under subclause (2) only if the application for the benefit was received within 28 days after the date on which the applicant became entitled to receive it and the benefit is—
-
-- (a) sole parent support; or
-- (b) a supported living payment; or
-- (c) jobseeker support granted on the ground of health condition, injury, or disability; or
-- (d) jobseeker support granted to a sole parent, or to a person to whom [section 30(1)(e)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783167) of the Act (which relates to having lost the regular support of a spouse or partner who is subject to a sentence of imprisonment, etc) applies; or
-- (e) jobseeker support granted to a person who has recently lost the financial support of the person’s spouse or partner because of death, the spouses or partners commencing to live apart, or the ending of a de facto relationship; or
-- (f) a youth payment; or
-- (g) a young parent payment.
-
-(2) The benefit commences on whichever of the following occurs later:
-
-- (a) the date on which the applicant became entitled to receive it:
-- (b) the day after the date on which the applicant’s employment ceased.
-
-(3) If the benefit does not commence under subclause (2), the benefit commences on whichever of the following occurs last:
-
-- (a) the date on which the applicant became entitled to receive it:
-- (b) the day after the date on which the applicant’s employment ceased:
-- (c) the date on which the application for it was received.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 179A: inserted, on 13 March 2020, by [regulation 4](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322986) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
-- Regulation 179A heading: amended, on 9 June 2020, by [regulation 4(1)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
-- Regulation 179A(1A): inserted, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
-- Regulation 179A(2): replaced, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
-- Regulation 179A(3): replaced, on 9 June 2020, by [regulation 4(2)](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353498) of the Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020 (LI 2020/111).
+- Regulation 179A: revoked, on 23 November 2020, by [regulation 5](../2020/34-social-security-exemption-from-stand-downcoronavirus-covid-19-amendment.md#LMS322987) of the Social Security (Exemption from Stand Down—Coronavirus COVID-19) Amendment Regulations 2020 (LI 2020/34).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS399172"></a>
 
@@ -7834,8 +7806,6 @@ Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [sections 52–54](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947)
-
-[Social Security (COVID-19—Exemption from Stand Down) Amendment Regulations 2020](../2020/111-social-security-covid-19exemption-from-stand-down-amendment-regulations-2020.md#LMS353491) (LI 2020/111)
 
 [Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328709) (LI 2020/53)
 
