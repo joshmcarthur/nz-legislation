@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 November 2020
 
 **Assent:** 18 November 2002
 
@@ -3634,7 +3634,10 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 
 (2) Regulations made under subsection (1) may be made in respect of different units, transactions, persons, classes of units, subclasses of units, classes of transactions, or classes of persons.
 
-(3) Any regulation made under subsection (1)(b)(i) or (c) does not apply to the transfer of units that are held in an account in the Registry at the time that the regulation comes into force.
+(3) Any regulation made under subsection (1)(b)(i) or (c) applies to only the following units:
+
+- (a) all units that are not held in an account in the Registry at the time that the regulation comes into force; and
+- (b) approved overseas units that are issued before 1 January 2021 (the start of the third commitment period).
 
 (3A) The amount of fees set under regulations made under subsection (1)(f) must not exceed the amount necessary to enable the recovery of the direct and indirect costs of the Registrar in performing his or her functions under this Part.
 
@@ -3657,6 +3660,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 - Section 30G(1)(n): amended, on 23 June 2020, by [section 49(10)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257101) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(1)(p): repealed, on 23 June 2020, by [section 49(11)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257101) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(1)(q): repealed, on 23 June 2020, by [section 49(11)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257101) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30G(3): replaced, on 30 November 2020, by [section 203](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325797) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 30G(3A): inserted, on 5 December 2011, by [section 9](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718933) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 30G(4): amended, on 23 June 2020, by [section 49(12)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257101) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
@@ -10161,7 +10165,7 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 (2) If the EPA proposes to accept the application, the EPA must notify the applicant that—
 
 - (a) it proposes to accept the application; but
-- (b) the applicant must first, within 30 working days after receiving the notice, surrender or repay to the Crown holding account specified in the notice the number of New Zealand units specified in the notice; and
+- (b) the applicant must first, within 30 working days after receiving the notice, surrender or repay to the Crown holding account specified in the notice the number of units specified in the notice; and
 - (c) if the units are not surrendered or repaid in accordance with paragraph (b), then the application will be declined.
 
 (3) The units referred to in subsection (2) must be the same number of units that have been allocated and transferred under the pre-1990 forest land allocation plan in relation to the land concerned.
@@ -10180,6 +10184,7 @@ If regulations made under [section 163(1)(b)](#DLM1662740) require emissions or 
 
 - Section 183A: inserted, on 1 January 2013, by [section 78](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4811713) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 183A(1)(b): amended, on 23 June 2020, by [section 159(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257506) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 183A(2)(b): amended, on 30 November 2020, by [section 204](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325798) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183A(3): amended, on 23 June 2020, by [section 159(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257506) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 183A(5)(b): amended, on 23 June 2020, by [section 159(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257506) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
@@ -10507,25 +10512,29 @@ The status of pre-1990 forest land as exempt land runs with the land and is not 
 (2) If this section applies, the owner of the pre-1990 forest land must, within 30 working days of the date of notice given by the EPA,—
 
 - (a) open a holding account under [section 18A](#DLM159541) that has been approved by the Registrar if the owner does not have one; and
-- (b) surrender or repay New Zealand units equivalent to the portion of New Zealand units that are allocated, as part of the second tranche, to the pre-1990 forest land that is offset by transferring them to a Crown holding account (whether or not the allocation was actually transferred when allocated).
+- (b) surrender or repay units equivalent to the portion of units that are allocated, as part of the second tranche, to the pre-1990 forest land that is offset by transferring them to a Crown holding account (whether or not the allocation was actually transferred when allocated).
 
 (3) The notice referred to in subsection (2) must specify—
 
-- (a) the number of New Zealand units that must be repaid; and
+- (a) the number of units that must be repaid; and
 - (b) the Crown holding account to which the units must be transferred.
 
-(4) If the owner of the pre-1990 forest land complies with subsection (2), but approval is revoked under [section 186G](#DLM4973702) or treated as revoked under [section 186D(2)(a)](#DLM4973193), the EPA must, in accordance with [section 124](#DLM1662692), reimburse the owner for any New Zealand units that the owner has surrendered or repaid under subsection (2).
+(4) If the owner of the pre-1990 forest land complies with subsection (2), but approval is revoked under [section 186G](#DLM4973702) or treated as revoked under [section 186D(2)(a)](#DLM4973193), the EPA must, in accordance with [section 124](#DLM1662692), reimburse the owner for any units that the owner has surrendered or repaid under subsection (2).
 
 (5) The EPA must, upon written request by a person who owns or owned (or is a prospective transferee of) pre-1990 forest land, provide a statement to the person or prospective transferee (as the case may be) about an allocation (if any) made under the pre-1990 forest land allocation plan.
 
-(6) For the purposes of subsection (2), **second tranche**, in relation to an allocation, means the New Zealand units that are allocated to a person under the pre-1990 forest land allocation plan on or after 1 January 2013.
+(6) For the purposes of subsection (2), **second tranche**, in relation to an allocation, means the units that are allocated to a person under the pre-1990 forest land allocation plan on or after 1 January 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 186H: inserted, on 1 January 2013, by [section 81](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677279) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 - Section 186H(1)(b): amended, on 23 June 2020, by [section 163(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257532) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 186H(2)(b): amended, on 30 November 2020, by [section 205(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325800) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 186H(3)(a): amended, on 30 November 2020, by [section 205(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325800) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 186H(4): amended, on 30 November 2020, by [section 205(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325800) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 186H(5): amended, on 23 June 2020, by [section 163(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257532) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 186H(6): replaced, on 23 June 2020, by [section 163(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257532) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 186H(6): amended, on 30 November 2020, by [section 205(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325800) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
 
@@ -10894,7 +10903,7 @@ The EPA must give written or electronic notice to a participant, or former parti
 (8) A person who submits an emissions return under this section—
 
 - (a) may include in the return an assessment of the person’s net liability to surrender or repay units, or the person’s net entitlement to New Zealand units, calculated by determining the difference between the total number of units required to be surrendered for emissions from each of the carbon accounting areas covered by the return (or, if relevant, required to be repaid in respect of the carbon accounting areas covered by the return) and the total number of New Zealand units to which the person is entitled in respect of removals from each of the carbon accounting areas covered by the return (or, if relevant, is entitled to be reimbursed in respect of carbon accounting areas covered by the return); and
-- (b) may elect to surrender or repay the net number of units for which the person is liable, or to receive the net number of New Zealand units to which the person is entitled, as determined under paragraph (a); and
+- (b) may elect to surrender or repay the net number of units for which the person is liable, or to receive the net number of units to which the person is entitled, as determined under paragraph (a); and
 - (c) must, if the person makes an election under paragraph (b), indicate clearly in the return that such an election has been made; and
 - (d) must, if an assessment in the emissions return shows a liability or a net liability to—
   - (i) surrender units, surrender those units; or
@@ -10933,6 +10942,7 @@ The EPA must give written or electronic notice to a participant, or former parti
 - Section 189(6)(b)(ii): amended, on 8 December 2009, by [section 65(8)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595569) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 189(7)(d): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
 - Section 189(7A): inserted, on 8 December 2009, by [section 65(9)](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595569) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
+- Section 189(8)(b): amended, on 30 November 2020, by [section 206](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325801) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)(d)(i): amended, on 23 June 2020, by [section 167(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325720) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)(d)(ii): amended, on 23 June 2020, by [section 167(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325720) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 189(8)(d)(ii): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -11020,10 +11030,10 @@ where—
   - (i) required to be covered by the return under subsection (2), liable to surrender the unit balance of the carbon accounting area; and
   - (ii) required to be covered by the return under subsection (3),—
     - (A) liable to surrender the unit balance relating to any land removed from the carbon accounting area or on which the person has ceased to carry out the activity, plus or minus any units that the person is required to surrender for emissions or entitled to receive for removals in respect of the land remaining in the carbon accounting area, as calculated under subsection (4); or
-    - (B) entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4); and
-- (c) must, despite [section 63](#DLM1662493), use only New Zealand units to surrender the unit balance that the person is liable to surrender under paragraph (b).
+    - (B) entitled to receive the number of units assessed as the participant’s entitlement for removals from the land remaining in the carbon accounting area, less the unit balance relating to any land removed from the carbon accounting area or upon which the person has ceased to carry out the activity, calculated under subsection (4).
+- (c) *\[Repealed\]*
 
-(1A) The purpose of subsection (1)(c) is to prevent reregistration arbitrage, which was an unintended consequence in the operation of the Act before the commencement of subsection (1)(c) and arose from significant differences between the price of New Zealand units and the price of certain Kyoto units.
+(1A) *\[Repealed\]*
 
 (2) An emissions return submitted under this section—
 
@@ -11077,9 +11087,8 @@ where—
 
 - Section 191: substituted, on 8 December 2009, by [section 66](../2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595570) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Section 191(1)(a): amended, on 5 December 2011, by [section 19](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718946) of the Climate Change Response Amendment Act 2011 (2011 No 15).
-- Section 191(1)(b)(ii)(B): amended (with effect on 16 May 2014), on 20 May 2014, by [section 5(1)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
-- Section 191(1)(c): inserted (with effect on 16 May 2014), on 20 May 2014, by [section 5(2)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
-- Section 191(1A): inserted (with effect on 16 May 2014), on 20 May 2014, by [section 5(3)](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111616) of the Climate Change Response (Unit Restriction) Amendment Act 2014 (2014 No 30).
+- Section 191(1)(c): repealed, on 30 November 2020, by [section 207](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325802) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 191(1A): repealed, on 30 November 2020, by [section 207](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325802) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 191(3)(b)(i)(A): amended, on 23 June 2020, by [section 168](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325842) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 191(6): replaced, on 1 January 2013, by [section 87](../2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677297) of the Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89).
 
@@ -13848,6 +13857,37 @@ If [section 27](#DLM159556) applies to information immediately before its amendm
 
 </details>
 
+<a id="LMS431172"></a>
+
+### Subpart 2 Provisions that commence on 30 November 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA subpart 2: inserted, on 30 November 2020, by [section 208](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325819) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+<a id="LMS431175"></a>
+
+#### 14 Cancellation of historic approved overseas units
+
+(1) This clause applies to approved overseas units that were issued in the first commitment period starting on 1 January 2008 and ending on 31 December 2012, other than those that are held by the Crown in a Crown holding account or an account established under [section 7](#DLM159524).
+
+(2) If any person holds any of the approved overseas units, the Registrar must transfer the units to a cancellation account.
+
+(3) The EPA must direct the Registrar to transfer a New Zealand unit from a Crown holding account to a person’s holding account for each of that person’s approved overseas units—
+
+- (a) that is a New Zealand assigned amount unit (as defined by [regulation 3](../../../secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md#DLM1313003) of the Climate Change (Unit Register) Regulations 2008); and
+- (b) that the Registrar transfers to a cancellation account under this clause.
+
+(4) No compensation is payable for any other units that the Registrar transfers to a cancellation account under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 14: inserted, on 30 November 2020, by [section 208](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS325819) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
 <a id="DLM160014"></a>
 
 ## Schedule 1 United Nations Framework Convention on Climate Change
@@ -15647,7 +15687,7 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
-Climate Change Response (Emissions Trading Reform) Amendment Act 2020: (2020 No 22): [subpart 1](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254569) Part 1
+[Climate Change Response (Emissions Trading Reform) Amendment Act 2020](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS143382) (2020 No 22)
 
 [Climate Change Response (Zero Carbon) Amendment Act 2019](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183732) (2019 No 61)
 
