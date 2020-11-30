@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Unit Register) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/357-climate-change-unit-register-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/357/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2020
+**Version as at:** 30 November 2020
 
 Anand Satyanand, Governor-General
 
@@ -350,131 +350,67 @@ The Registrar may require an applicant to provide any additional information rea
 
 <a id="DLM1313031"></a>
 
-#### 8 Temporary certified emission reduction units
+#### 8 Approved overseas units cannot be held or transferred except by the Crown
 
-An account holder may not transfer temporary certified emission reduction units from a holding account to a surrender account.
+(1) No account holder, other than an account holder of a Crown holding account, may hold any approved overseas unit.
+
+(2) No person, other than the Registrar as administrator of a Crown holding account, may transfer any approved overseas unit into or within the unit register.
+
+(3) *See* [clause 14](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS431175) of Schedule 1AA of the Act (cancellation of historic approved overseas units).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
 
 <a id="DLM4229603"></a>
 
 #### 8A Certain industrial gas certified emission reduction units not to be transferred to surrender account
 
-(1) In this regulation, **industrial gas certified emission reduction unit** means a certified emission reduction unit generated from—
-
-- (a) the destruction of hydrofluorocarbon-23 (HFC-23); or
-- (b) the destruction of nitrous oxide (N<sub>2</sub>O) resulting from the production of adipic acid.
-
-(2) An account holder may not, after 23 December 2011, transfer an industrial gas certified emission reduction unit to a surrender account.
-
-(3) The prohibition in subclause (2) does not apply to the following:
-
-- (a) an industrial gas certified emission reduction unit held in an account in the Registry immediately before 24 December 2011:
-- (b) an industrial gas certified emission reduction unit purchased by an account holder under a forward contract if—
-  - (i) the forward contract was entered into before 23 December 2011; and
-  - (ii) the account holder has complied with subclause (4); and
-  - (iii) the industrial gas certified emission reduction unit purchased under the forward contract is transferred to a surrender account by the account holder on or before 1 June 2013.
-
-(4) An account holder complies with this subclause if the account holder provides to the Registrar by 10 February 2012—
-
-- (a) a copy of the forward contract; and
-- (b) a statutory declaration by the account holder that the forward contract was entered into before 23 December 2011.
-
-(5) If at any time the Registrar discovers that an industrial gas certified emission reduction unit appears to have been transferred to a surrender account in contravention of subclause (2), the Registrar must notify the account holder and the Environmental Protection Authority accordingly and set out in the notification the terms or effect of subclauses (6), (7), and (8).
-
-(6) If, within 20 working days after the notification under subclause (5), the account holder does not satisfy the Registrar that the transfer of the industrial gas certified emission reduction unit to a surrender account was permitted under subclause (3)(a) or (b), the Registrar must reverse the transfer of the unit.
-
-(7) If a transfer of a unit is reversed under subclause (6), the transfer is to be treated as if it had never taken place for the purpose of assessing whether the account holder has surrendered the required number of units by the due date as required under the relevant section of the Act.
-
-(8) If, within 20 working days after the notification under subclause (5), the account holder transfers a unit (a **replacement unit**) to a surrender account for the purpose of replacing the unit to which the notification relates (the **original unit**), the replacement unit is to be treated as if it had been transferred to the surrender account on the date on which the original unit was transferred to the surrender account.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8A: inserted, on 23 December 2011, by [regulation 4](../2011/431-climate-change-unit-register-amendment-regulations-2011.md#DLM4174613) of the Climate Change (Unit Register) Amendment Regulations 2011 (SR 2011/431).
+- Regulation 8A: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM4959900"></a>
 
 #### 8B Certain industrial gas ERUs and large-scale hydropower ERUs and CERs not to be transferred to surrender account
 
-(1) In this regulation,—
-
-**industrial gas ERU** means an emission reduction unit generated from—
-
-- (a) the destruction of hydrofluorocarbon-23 (HFC-23); or
-- (b) the destruction of nitrous oxide (N<sub>2</sub>O) resulting from the production of adipic acid
-
-**large-scale hydropower ERU or CER** means an emission reduction unit or a certified emission reduction unit generated from a hydropower project that—
-
-- (a) has a generation capacity of more than 20 megawatts; and
-- (b) is not listed in the [Schedule](#DLM4959909)
-
-**specified ERU or CER** means—
-
-- (a) an industrial gas ERU:
-- (b) a large-scale hydropower ERU or CER.
-
-(2) An account holder may not, on or after 18 December 2012, transfer a specified ERU or CER to a surrender account.
-
-(3) The prohibition in subclause (2) does not apply to the following:
-
-- (a) a specified ERU or CER held in an account in the Registry immediately before 18 December 2012:
-- (b) a specified ERU or CER purchased by an account holder under a forward contract if—
-  - (i) the forward contract was entered into before 17 December 2012; and
-  - (ii) the account holder has complied with subclause (4); and
-  - (iii) the specified ERU or CER purchased under the forward contract is transferred to a surrender account by the account holder on or before 1 June 2014.
-
-(4) An account holder complies with this subclause if the account holder provides to the Registrar by 11 February 2013—
-
-- (a) a copy of the forward contract; and
-- (b) a statutory declaration by the account holder that the forward contract was entered into before 17 December 2012.
-
-(5) If at any time the Registrar discovers that a specified ERU or CER appears to have been transferred to a surrender account in contravention of subclause (2), the Registrar must notify the account holder and the Environmental Protection Authority accordingly and set out in the notification the terms or effect of subclauses (6), (7), and (8).
-
-(6) If, within 20 working days after the notification under subclause (5), the account holder does not satisfy the Registrar that the transfer of the specified ERU or CER to a surrender account was permitted under subclause (3)(a) or (b), the Registrar must reverse the transfer of the unit.
-
-(7) If a transfer of a unit is reversed under subclause (6), the transfer is to be treated as if it had never taken place for the purpose of assessing whether the account holder has surrendered the required number of units by the due date as required under the relevant section of the Act.
-
-(8) If, within 20 working days after the notification under subclause (5), the account holder transfers a unit (a **replacement unit**) to a surrender account for the purpose of replacing the unit to which the notification relates (the **original unit**), the replacement unit is to be treated as if it had been transferred to the surrender account on the date on which the original unit was transferred to the surrender account.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 8B: inserted, on 18 December 2012, by [regulation 4](../2012/414-climate-change-unit-register-amendment-regulations-2012.md#DLM4934908) of the Climate Change (Unit Register) Amendment Regulations 2012 (SR 2012/414).
+- Regulation 8B: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1313032"></a>
 
 #### 9 Long-term certified emission reduction units
 
-(1) No account holder, other than an account holder of a Crown holding account, may hold long-term certified emission reduction units.
+<details><summary>Amendment history</summary>
 
-(2) No person, other than the Registrar as administrator of a Crown holding account, may transfer long-term certified emission reduction units into or within the unit register.
+- Regulation 9: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM1313033"></a>
 
 #### 10 Nuclear energy
 
-(1) No account holder may hold any units arising from—
+<details><summary>Amendment history</summary>
 
-- (a) joint implementation projects that involve nuclear energy; or
-- (b) clean development mechanism projects that involve nuclear energy.
+- Regulation 10: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
-(2) If the Registrar is satisfied that units in respect of nuclear energy are registered or otherwise recorded in the unit register, then—
+</details>
 
-- (a) the Registrar must serve notice on the account holder that—
-  - (i) the units must be transferred out of New Zealand within 30 days after the day on which the notice is served on the account holder; and
-  - (ii) the Registrar will cancel any of the units that are not transferred out of New Zealand within the period specified in subparagraph (i); and
-- (b) the account holder must transfer the units out of New Zealand within 30 days after the day on which the notice is served on the account holder; and
-- (c) the Registrar must not register any transfer of the units from the account holder’s holding account to any other holding account in the unit register; and
-- (d) if the units are not transferred out of New Zealand within 30 days after the day on which the notice is served on the account holder, the Registrar must cancel those units.
-
-(3) If units in respect of nuclear energy have been transferred to a surrender account or a cancellation account,—
-
-- (a) the Registrar must—
-  - (i) reverse the transfer; and
-  - (ii) notify the relevant account holder that the transfer has been reversed; and
-  - (iii) for the purposes of surrendering or cancelling units, treat the transfer as if it had never taken place; and
-- (b) the Registrar and the relevant account holder must comply with subclause (2).
+*\[Revoked\]*
 
 <a id="DLM1634236"></a>
 
@@ -504,30 +440,25 @@ New Zealand units may not be retired.
 
 #### 11AB Retirement of approved overseas units
 
-(1) This regulation applies if the Registrar receives an application to transfer approved overseas units held in an account holder's holding account to a retirement account.
-
-(2) The Registrar must—
-
-- (a) seek a direction from the Minister of Finance as to whether the units may be transferred to the retirement account; and
-- (b) transfer the units only if directed to do so.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11AB: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 11AB: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS362492"></a>
 
 #### 11AC Imported assigned amount units not to be surrendered
 
-No participant may surrender, or permit to be surrendered, an imported assigned amount unit to meet the participant’s obligations under [section 63](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662493) of the Act.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11AC: inserted, on 23 June 2020, by [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Regulation 11AC: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 ### Carry-over of units
 
@@ -555,25 +486,25 @@ No participant may surrender, or permit to be surrendered, an imported assigned 
 
 #### 11B Certified emission reduction units, emission reduction units, or removal units not to be transferred to surrender account or Crown holding account
 
-An account holder may not, on or after 1 June 2015, transfer certified emission reduction units, emission reduction units, or removal units from the first commitment period to a surrender account or a Crown holding account.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11B: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 11B: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM6497110"></a>
 
 #### 11C Certified emission reduction units, emission reduction units, or removal units not to be repaid to the Crown
 
-An account holder may not, on or after 1 June 2015, repay certified emission reduction units, emission reduction units, or removal units from the first commitment period to a Crown holding account or other account held by the Crown.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 11C: inserted, on 1 June 2015, by [regulation 6](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282807) of the Climate Change (Unit Register) Amendment Regulations 2014 (LI 2014/364).
+- Regulation 11C: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
+
+*\[Revoked\]*
 
 ### Conversion of New Zealand units into certain units
 
@@ -879,35 +810,9 @@ The [Climate Change (Unit Register) Regulations 2007](https://github.com/joshmca
 
 <details><summary>Amendment history</summary>
 
-- Schedule: inserted, on 18 December 2012, by [regulation 5](../2012/414-climate-change-unit-register-amendment-regulations-2012.md#DLM4934916) of the Climate Change (Unit Register) Amendment Regulations 2012 (SR 2012/414).
+- Schedule: revoked, on 30 November 2020, by [section 280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 
 </details>
-
-| **Project ID** | **Project name** | **Host country** |
-| --- | --- | --- |
-| 519 | Passo do Meio, Salto Natal, Pedrinho I, Granada, Ponte, and Salto Corgão Small Hydroelectric Power Plants—Brascan Energética S.A. Project Activity | Brazil |
-| 520 | Cachoeira Encoberta and Triunfo Small Hydroelectric Power Plants—Brascan Energética Minas Gerais S.A. (BEMG) Project Activity | Brazil |
-| 530 | ARAPUtanga Centrais ELétricas S.A.—ARAPUCEL—Small Hydroelectric Power Plants Project | Brazil |
-| 541 | La Joya Hydroelectric Project (Costa Rica) | Costa Rica |
-| 693 | Votorantim’s Hydropower Plant with existing reservoir “Pedra do Cavalo” CDM Project | Brazil |
-| 773 | Ceran's Monte Claro Run of River Hydropower Plant CDM Project Activity | Brazil |
-| 809 | Garganta da Jararaca Small Hydroelectric Power Plant (SHP) | Brazil |
-| 891 | Atiaia—Buriti Small Hydropower Plant | Brazil |
-| 1232 | UHE Mascarenhas power upgrading project | Brazil |
-| 1328 | Brasil Central Energia S.A.—Sacre II Small Hydro Power Plant Project | Brazil |
-| 1342 | São João hydro power plant | Brazil |
-| 2852 | Yunnan Saizhu Hydropower Project | China |
-| 3872 | Ngoi Phat Hydropower Project | Vietnam |
-| 4496 | Gansu Taolai River 52.8MW Dongshuixia Hydropower Project | China |
-| 4537 | DakRTih Hydropower Project, Vietnam | Vietnam |
-| 4658 | Hongkou 200MW Hydropower Project in Fujian Province | China |
-| 4921 | Bac Ha Hydropower Project, Vietnam | Vietnam |
-| 4937 | Anhanguera Hydro Power Project | Brazil |
-| 4970 | Dak Mi 4 Hydropower Project, Vietnam | Vietnam |
-| 4996 | Pampeana and Terra Santa Small Hydropower Plants Project Activity | Brazil |
-| 5115 | Srepok 4 Hydropower Project | Vietnam |
-| 5577 | Devoll Hydropower (DHP), Albania | Albania |
-| 5583 | Xekaman 3 Hydropower Project, Lao PDR | Laos |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -931,17 +836,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
+Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [sections 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262), [280](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS254576)
 
 [Climate Change (Unit Register) Amendment Regulations 2014](../2014/364-climate-change-unit-register-amendment-regulations-2014.md#DLM6282800) (LI 2014/364)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Climate Change Response (Emissions Trading and Other Matters) Amendment Act 2012 (2012 No 89): [section 103](../../../act/public/2012/89-climate-change-response-emissions-trading-and-other-matters-amendment-act-2012.md#DLM4677378)
-
-[Climate Change (Unit Register) Amendment Regulations 2012](../2012/414-climate-change-unit-register-amendment-regulations-2012.md#DLM4934900) (SR 2012/414)
-
-[Climate Change (Unit Register) Amendment Regulations 2011](../2011/431-climate-change-unit-register-amendment-regulations-2011.md#DLM4174606) (SR 2011/431)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
 
