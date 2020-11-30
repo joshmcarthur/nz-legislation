@@ -9,11 +9,19 @@ assent: "2019-11-16"
 
 # Organ Donors and Related Matters Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/65/en/2019-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/65-organ-donors-and-related-matters-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/65/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 November 2020
 
 **Assent:** 16 November 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Health.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,6 +41,12 @@ This Act is the Organ Donors and Related Matters Act 2019.
 
 - (a) a date appointed by the Governor-General by Order in Council; and
 - (b) the date that is 2 years after the day on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(a): Part 2 brought into force, on 30 November 2020, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/192-organ-donors-and-related-matters-act-2019-commencement-order-2020.md) of the Organ Donors and Related Matters Act 2019 Commencement Order 2020 (LI 2020/192).
+
+</details>
 
 <a id="LMS166644"></a>
 
@@ -353,20 +367,20 @@ May be brought into force by earlier by OIC (see section 2(2))
 > | --- | --- | --- |
 > | Australian and New Zealand Paired Kidney Exchange Program | The donor must be registered with the New Zealand Kidney Exchange Programme | Date of commencement of Part 1 of the Organ Donors and Related Matters Act 2019 |
 
-**Legislative history**
+**Reprints notes**
 
-2019-03-13 Introduction (Bill 117–1)
+### 1 General
 
-2019-04-02 First reading and referral to Health Committee
+This is a reprint of the Organ Donors and Related Matters Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-09-16 Reported from Health Committee (Bill 117–2)
+### 2 Legal status
 
-2019-11-05 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2019-11-06 Committee of the whole House
+### 3 Editorial and format changes
 
-2019-11-12 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2019-11-16 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Health.
+[Organ Donors and Related Matters Act 2019 Commencement Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/192-organ-donors-and-related-matters-act-2019-commencement-order-2020.md) (LI 2020/192)
