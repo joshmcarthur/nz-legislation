@@ -9,9 +9,9 @@ assent: "1993-05-10"
 
 # Health Sector (Transfers) Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/23-health-reforms-transitional-provisions-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/23/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 November 2020
 
 **Former title:** Health Reforms (Transitional Provisions) Act 1993
 
@@ -119,7 +119,7 @@ Title
 
 **predecessor in title**, in relation to a DHB, means any of its predecessors in title that was an area health board or a hospital board or a Crown health enterprise or a hospital and health service or a similar body established under an enactment relating to the management of public hospitals and charitable institutions
 
-**publicly-owned health and disability organisation** means any DHB, the HPA, the NZBS, Pharmac, and HQSC
+**publicly-owned health and disability organisation** means any DHB, the HPA, the NZBOS, Pharmac, and HQSC
 
 **rights** includes powers, privileges, interests, leases, licences, approvals, consents, designations, permissions, dispensations, authorisations, benefits, and equities of any kind, whether actual, contingent, or prospective
 
@@ -180,10 +180,10 @@ and the word **transferred** has a corresponding meaning
 - Section 2(1) **liabilities** paragraph (b): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 2(1) **predecessor in title**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **publicly-owned health and disability organisation**: inserted, on 1 January 2001, by [section 5(2)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
+- Section 2(1) **publicly-owned health and disability organisation**: amended, on 30 November 2020, by [section 26(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS254515) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 2(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
-- Section 2(1) **publicly-owned health and disability organisation**: amended, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) **RHMU**: repealed, on 17 May 2005, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
 - Section 2(1) **transfer** paragraph (f): amended, on 1 January 2001, by [section 5(3)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
 - Section 2(1) **transferee**: substituted, on 1 January 2001, by [section 5(1)](../2000/92-health-sector-transfers-amendment-act-2000.md#DLM83574) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
@@ -870,6 +870,12 @@ the transferee shall on and from that date be obliged to contribute to that sche
 *Amendment(s) incorporated in the Act(s).*
 
 ### Application of Commerce Act 1986
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 July 1994, pursuant to [section 2(6)](../1994/73-finance-act-1994.md#DLM332872) of the Finance Act 1994 (1994 No 73).
+
+</details>
 
 <a id="DLM295173"></a>
 
@@ -2113,6 +2119,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Organ Donors and Related Matters Act 2019 (2019 No 65): [section 26](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS254515)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
