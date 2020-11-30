@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 30 November 2020
 
 **Assent:** 14 December 2000
 
@@ -103,7 +103,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 (5) A statutory entity called the Pharmaceutical Management Agency (**Pharmac**) is established (Part 4—[sections 46 to 53](#DLM80875), and [sections 61 to 69](#DLM81227), and [Schedule 6](#DLM82833)), and takes over functions relating to the pharmaceutical schedule from the company called Pharmaceutical Management Agency Limited, which is dissolved ([Part 7](#DLM81601)).
 
-(6) A statutory entity called the New Zealand Blood Service (**NZBS**) is established (Part 4—[sections 54 to 56](#DLM80896), and [sections 61 to 69](#DLM81227), and [Schedule 6](#DLM82833)), and takes over functions relating to blood and controlled human substances from the company called New Zealand Blood Service Limited, which is dissolved ([Part 7](#DLM81601)).
+(6) A statutory entity called the New Zealand Blood and Organ Service (**NZBOS**) is established ([sections 54 to 56](#DLM80896) and [61 to 69](#DLM81227) of Part 4 and [Schedule 6](#DLM82833)). NZBOS’s functions include managing the donation, collection, processing, and supply of blood and controlled human substances, providing oversight and clinical governance of the organ donation system, and providing support to the transplantation system.
 
 (7) A Crown entity called the Health Promotion Agency (**HPA**) is established (Part 4—[sections 57 to 59](#DLM81210)).
 
@@ -121,7 +121,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 5(3)(e): amended, on 24 February 2011, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2011 No 118).
 - Section 5(3)(e): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 5(5): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(6): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(6): replaced, on 30 November 2020, by [section 14](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS235133) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 5(7): replaced, on 1 July 2012, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 5(7A): inserted, on 9 November 2010, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -202,7 +202,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **New Zealand health strategy** means a strategy referred to in [section 8(1)](#DLM80487)
 
-**NZBS** means the New Zealand Blood Service established by [section 54](#DLM80896)
+**NZBOS** means the New Zealand Blood and Organ Service established by [section 54](#DLM80896)
 
 **partner**, in the phrase “spouse or partner” and in related contexts, means a civil union partner or de facto partner
 
@@ -231,7 +231,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 **publicly available**, in relation to a document, means that the document is promptly provided on request by any person on payment of a charge, if any, that is reasonable
 
-**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBS, HPA, and HQSC
+**publicly-owned health and disability organisation** means a DHB, Pharmac, NZBOS, HPA, and HQSC
 
 **resident population**, in relation to a DHB, means the eligible people residing in the geographical area of the DHB (as specified in [Schedule 1](#DLM81650))
 
@@ -265,7 +265,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1) **annual plan**: repealed, on 24 February 2011, by [section 5(1)](../2004/115-crown-entities-act-2004.md#DLM329639) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 6(1) **annual plan**: repealed, on 24 February 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **board**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **CHFA**: repealed, on 1 July 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **conflict of interest**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -276,7 +276,7 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 6(1) **Director-General**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 6(1) **district strategic plan**: repealed, on 24 February 2011, by [section 5(1)](../2004/115-crown-entities-act-2004.md#DLM329639) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
+- Section 6(1) **district strategic plan**: repealed, on 24 February 2011, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **eligible people**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **good employer**: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -284,7 +284,10 @@ In order to recognise and respect the principles of the [Treaty of Waitangi](../
 - Section 6(1) **HPA**: inserted, on 1 July 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **HQSC**: inserted, on 9 November 2010, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **Ministry of Health**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 6(1) **NZBOS**: inserted, on 30 November 2020, by [section 15(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224114) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 6(1) **NZBS**: repealed, on 30 November 2020, by [section 15(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224114) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 6(1) **partner**: inserted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 6(1) **publicly-owned health and disability organisation**: amended, on 30 November 2020, by [section 15(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224114) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 6(1) **publicly-owned health and disability organisation**: amended, on 1 July 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 6(1) **publicly-owned health and disability organisation**: amended, on 9 November 2010, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 6(1) **RHMU**: repealed, on 17 May 2005, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/63-new-zealand-public-health-and-disability-amendment-act-2005.md) of the New Zealand Public Health and Disability Amendment Act 2005 (2005 No 63).
@@ -1366,33 +1369,32 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 <a id="DLM80896"></a>
 
-#### 54 NZBS
+#### 54 NZBOS
 
-(1) An organisation called the New Zealand Blood Service (**NZBS**) is established.
+(1) This section establishes the New Zealand Blood and Organ Service.
 
-(2) NZBS is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+(2) NZBOS is the same organisation that, immediately before the commencement of the [Organ Donors and Related Matters Act 2019](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166614), was known as the New Zealand Blood Service.
 
-(3) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to NZBS except to the extent that this Act expressly provides otherwise.
+(3) NZBOS is owned by the Crown.
 
-(4) NZBS is owned by the Crown.
+(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to NZBOS except to the extent that this Act provides otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 54(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 54(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 54: replaced, on 30 November 2020, by [section 16](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224115) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 
 </details>
 
 <a id="DLM81200"></a>
 
-#### 55 Functions of NZBS
+#### 55 Functions of NZBOS
 
-(1) The functions of NZBS are—
+(1) The functions of NZBOS are—
 
 - (a) to manage the donation, collection, processing, and supply of blood, controlled human substances, and related or incidental matters, in accordance with its statement of intent (including the statement of forecast service performance) and (subject to [section 65](#DLM81235)) any directions given under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
 - (b) if it is an appointed entity (as defined in [section 55](../2008/28-human-tissue-act-2008.md#DLM1154231) of the Human Tissue Act 2008), to perform the functions for which it is for the time being responsible under [section 63](../2008/28-human-tissue-act-2008.md#DLM1154253) of that Act; and
-- (c) to undertake any other functions it is for the time being given by or under any enactment, or authorised to perform by the Minister by written notice to the board of NZBS after consultation with it, in accordance with its statement of intent (including the statement of forecast service performance) and (subject to [section 65](#DLM81235)) any directions given under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
+- (ba) to provide oversight and clinical governance of the organ donation system, to provide support to the transplantation system, and to manage any related or incidental matters, in accordance with its statement of intent (including the statement of forecast service performance) and (subject to [section 65](#DLM81235)) any directions given under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630); and
+- (c) to undertake any other functions it is for the time being given by or under any enactment, or authorised to perform by the Minister by written notice to the board of NZBOS after consultation with it, in accordance with its statement of intent (including the statement of forecast service performance) and (subject to [section 65](#DLM81235)) any directions given under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
 (2) The Minister must, as soon as practicable after giving a notice under subsection (1), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
 
@@ -1400,8 +1402,12 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 <details><summary>Amendment history</summary>
 
+- Section 55 heading: amended, on 30 November 2020, by [section 17(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166646) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 55(1): amended, on 30 November 2020, by [section 17(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166646) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 55(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 55(1)(b): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
+- Section 55(1)(ba): inserted, on 30 November 2020, by [section 17(3)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166646) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+- Section 55(1)(c): amended, on 30 November 2020, by [section 17(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166646) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 55(1)(c): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 55(3): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 
@@ -1411,7 +1417,7 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 #### 56 Membership of board
 
-(1) The board of NZBS consists of up to 7 members appointed under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
+(1) The board of NZBOS consists of up to 7 members appointed under [section 28](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004.
 
 (2) *\[Repealed\]*
 
@@ -1419,6 +1425,7 @@ The Minister must, as soon as practicable after giving a notice under [section 4
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1): amended, on 30 November 2020, by [section 18](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224172) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 56(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 56(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 56(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1674,12 +1681,13 @@ The board of HQSC consists of at least 7 members appointed under [section 28](..
 In [sections 61 to 69](#DLM81227), **organisation** means each of the following organisations:
 
 - (a) Pharmac:
-- (b) NZBS:
+- (b) NZBOS:
 - (c) HPA:
 - (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
+- Section 60(b): amended, on 30 November 2020, by [section 19](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224173) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 60(c): replaced, on 1 July 2012, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 60(d): added, on 9 November 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -1746,15 +1754,16 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 - (a) require Pharmac to purchase a pharmaceutical from a particular source or at a particular price; or
 - (b) provide any pharmaceutical or pharmaceutical subsidy or other benefit to a named individual.
 
-(4) No direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 may be issued to NZBS unless it concerns—
+(4) No direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 may be issued to NZBOS unless it concerns—
 
+- (a) NZBOS’s role in providing oversight and clinical governance of the organ donation system and in providing support to the transplantation system; or
 - (a) *\[Repealed\]*
 - (b) protecting the gift status, donation, collection, processing, and supply of blood or controlled human substances (as defined in [section 55](../2008/28-human-tissue-act-2008.md#DLM1154231) of the Human Tissue Act 2008); or
 - (c) withdrawal of contaminated blood or contaminated controlled human substances from supply.
 
 (4A) Despite anything in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), subsection (4) does not limit—
 
-- (a) the ability of the Minister to direct NZBS under [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act; or
+- (a) the ability of the Minister to direct NZBOS under [section 147](../2004/115-crown-entities-act-2004.md#DLM330548) of that Act; or
 - (b) [section 107](../2004/115-crown-entities-act-2004.md#DLM330355) of that Act.
 
 (5) *\[Repealed\]*
@@ -1767,10 +1776,13 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 - Section 65(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 65(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 65(3): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4): amended, on 30 November 2020, by [section 20(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224179) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 65(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4)(a): inserted, on 30 November 2020, by [section 20(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224179) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 65(4)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 65(4)(b): amended, on 1 November 2008, by [section 92](../2008/28-human-tissue-act-2008.md#DLM1154311) of the Human Tissue Act 2008 (2008 No 28).
 - Section 65(4A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 65(4A)(a): amended, on 30 November 2020, by [section 20(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224179) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 65(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 65(6): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 65(6): amended, on 1 January 2001, pursuant to [section 4(3)](92-health-sector-transfers-amendment-act-2000.md#DLM83573) of the Health Sector (Transfers) Amendment Act 2000 (2000 No 92).
@@ -1779,7 +1791,7 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 
 <a id="DLM81244"></a>
 
-#### 66 Pharmac, NZBS, and HPA to operate in financially responsible manner
+#### 66 Pharmac, NZBOS, and HPA to operate in financially responsible manner
 
 (1) Every organisation must operate in a financially responsible manner and for this purpose must endeavour to cover all its annual costs (including the cost of capital) from its net annual income.
 
@@ -1789,6 +1801,7 @@ The board of an organisation has the role set out in [section 25](../2004/115-cr
 
 <details><summary>Amendment history</summary>
 
+- Section 66 heading: amended, on 30 November 2020, by [section 21](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224201) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 66 heading: amended, on 1 July 2012, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 66(1): substituted, on 9 November 2010, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 66(1A): inserted, on 9 November 2010, by [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
@@ -1844,10 +1857,11 @@ The statements of intent, annual financial statements, and annual reports of an 
 
 #### 70 Further provisions
 
-The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBS, HPA, and HQSC.
+The provisions set out in [Schedule 6](#DLM82833) apply in respect of Pharmac, NZBOS, HPA, and HQSC.
 
 <details><summary>Amendment history</summary>
 
+- Section 70: amended, on 30 November 2020, by [section 22](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224174) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Section 70: amended, on 1 July 2012, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Section 70: amended, on 9 November 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -2304,7 +2318,13 @@ The validity or enforceability of any deed, agreement, right, or obligation ente
 
 (3) Every notice, and every amendment or revocation of a notice, must be published in the *Gazette* before the notice, amendment, or revocation takes effect; and, as soon as practicable, the Minister must present a copy to the House of Representatives.
 
-(4) No notice may be issued under this section that would bind Pharmac or NZBS.
+(4) No notice may be issued under this section that would bind Pharmac or NZBOS.
+
+<details><summary>Amendment history</summary>
+
+- Section 88(4): amended, on 30 November 2020, by [section 23](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224175) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM81287"></a>
 
@@ -2579,8 +2599,14 @@ As from the commencement of this section, unless the context otherwise requires,
 
 - (a) to the Health Funding Authority must be read as a reference to the Crown (acting, in the case of any shares formerly held by the Health Funding Authority, through the Minister and, in any other case, through the Ministry of Health):
 - (b) to a hospital and health service (other than New Zealand Blood Service Limited) must be read as a reference to the DHB in whom the assets and liabilities of the hospital and health service are vested by [section 95](#DLM81621):
-- (c) to New Zealand Blood Service Limited must be read as a reference to NZBS:
+- (c) to New Zealand Blood Service Limited must be read as a reference to NZBOS:
 - (d) to the Pharmaceutical Management Agency Limited must be read as a reference to Pharmac.
+
+<details><summary>Amendment history</summary>
+
+- Section 102(c): amended, on 30 November 2020, by [section 24](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS237327) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
+
+</details>
 
 <a id="DLM81631"></a>
 
@@ -4908,12 +4934,13 @@ A mortality review committee may regulate its procedure, at its meetings and oth
 
 <a id="DLM82833"></a>
 
-## Schedule 6 Further provisions applying to Pharmac, NZBS, HPA, and HQSC
+## Schedule 6 Further provisions applying to Pharmac, NZBOS, HPA, and HQSC
 
 [s 70](#DLM81258)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 heading: amended, on 30 November 2020, by [section 25(1)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224177) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Schedule 6 heading: amended, on 1 July 2012, by [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 6 heading: amended, on 9 November 2010, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -4928,12 +4955,13 @@ A mortality review committee may regulate its procedure, at its meetings and oth
 In this schedule, unless the context otherwise requires, **organisation** means each of the following organisations:
 
 - (a) Pharmac:
-- (b) NZBS:
+- (b) NZBOS:
 - (c) HPA:
 - (d) HQSC.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 clause 1(b): amended, on 30 November 2020, by [section 25(2)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224177) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 - Schedule 6 clause 1(c): replaced, on 1 July 2012, by [section 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 6 clause 1(d): added, on 9 November 2010, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
@@ -5470,11 +5498,12 @@ In this schedule, unless the context otherwise requires, **organisation** means 
 
 #### 33 Public Records Act 2005 to apply
 
-An organisation (other than NZBS) is a public office for the purposes of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+An organisation (other than NZBOS) is a public office for the purposes of the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 6 clause 33: substituted, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
+- Schedule 6 clause 33: amended, on 30 November 2020, by [section 25(3)](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS224177) of the Organ Donors and Related Matters Act 2019 (2019 No 65).
 
 </details>
 
@@ -6211,6 +6240,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [New Zealand Public Health and Disability Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) (2020 No 61)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Organ Donors and Related Matters Act 2019 (2019 No 65): [Part 2](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166647)
 
 State Sector and Crown Entities Reform Act 2018 (2018 No 31): [section 19](../2018/31-state-sector-and-crown-entities-reform-act-2018.md#LMS11223)
 
