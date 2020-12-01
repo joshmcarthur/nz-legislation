@@ -9,11 +9,19 @@ assent: "2018-05-21"
 
 # Brokering (Weapons and Related Items) Controls Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/9/en/2018-05-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/9-brokering-weapons-and-related-items-controls-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/9/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 **Assent:** 21 May 2018
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Foreign Affairs and Trade.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -687,13 +695,19 @@ If the Secretary refuses to give a broker a permit, the Secretary must give the 
 
 #### 44 Consequential amendment
 
-Amend the enactment specified in [Schedule 2](#DLM7318309) as set out in that schedule.
-
 2019-06-01
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
 
 see section 2(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 44: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7318307"></a>
 
@@ -726,30 +740,26 @@ see section 2(2)
 
 [s 44](#DLM7318306)
 
-<a id="DLM7318310"></a>
+<details><summary>Amendment history</summary>
 
-#### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
+- Schedule 2: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
-In [Schedule 2](#DLM7318309), Part 1, after the item relating to the Births, Deaths, Marriages, and Relationships Registration Act 1995, insert:
+</details>
 
-> |  |  |
-> | --- | --- |
-> | Brokering (Weapons and Related Items) Control Act 2018 | Section 43 |
+**Reprints notes**
 
-**Legislative history**
+### 1 General
 
-2017-06-27 Introduction (Bill 280–1)
+This is a reprint of the Brokering (Weapons and Related Items) Controls Act 2018 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2017-08-15 First reading and referral to Foreign Affairs, Defence and Trade Committee
+### 2 Legal status
 
-2018-03-29 Reported from Foreign Affairs, Defence and Trade Committee (Bill 280–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2018-05-01 Second reading
+### 3 Editorial and format changes
 
-2018-05-09 Committee of the whole House (Bill 280–3)
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2018-05-15 Third reading
+### 4 Amendments incorporated in this reprint
 
-2018-05-21 Royal assent
-
-This Act is administered by the Ministry of Foreign Affairs and Trade.
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
