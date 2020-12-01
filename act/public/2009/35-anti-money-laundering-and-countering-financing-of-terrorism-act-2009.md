@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 16 October 2009
 
@@ -1320,9 +1320,9 @@ Information obtained by a third party conducting customer due diligence under [s
 - (a) identity or verification information received for the purposes of [section 32(1)(a)](#DLM2140877); or
 - (b) information received for the purposes of [section 32(1)(b)](#DLM2140877).
 
-(2) Any information supplied by any member of a designated business group to another member of that group must be subject to privacy protections at least equivalent to those set out in privacy principles 5 to 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) Any information supplied by any member of a designated business group to another member of that group must be subject to privacy protections at least equivalent to those set out in information privacy principles 5 to 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
-(3) Each member of the designated business group must agree, in writing, to comply with privacy principles 5 to 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 or their equivalent if the member is resident overseas.
+(3) Each member of the designated business group must agree, in writing, to comply with information privacy principles 5 to 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 or their equivalent if the member is resident overseas.
 
 (4) The entity that provides information to another member of its designated business group remains responsible for the use or disclosure of that information.
 
@@ -1333,6 +1333,8 @@ Information obtained by a third party conducting customer due diligence under [s
 
 <details><summary>Amendment history</summary>
 
+- Section 36(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 36(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 36(5)(a): amended, on 11 August 2017, by [section 23(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161287) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 36(5)(b): amended, on 11 August 2017, by [section 23(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161287) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -3446,7 +3448,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 
 (2) If not authorised under any other provision of this Act, disclosure of any information between a government agency, a regulator, the Commissioner, the New Zealand Customs Service, an AML/CFT supervisor, or reporting entities, or to or from any of those parties, may be made for law enforcement purposes in accordance with regulations made under [section 139A](#DLM7408249).
 
-(3) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (which permits certain disclosures in addition to those authorised under this section).
+(3) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (which permits certain disclosures in addition to those authorised under this section).
 
 <details><summary>Amendment history</summary>
 
@@ -3455,6 +3457,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 139(1): amended, on 11 August 2017, by [section 50(2)(b)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(2): inserted, on 11 August 2017, by [section 50(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 139(3): inserted, on 11 August 2017, by [section 50(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161329) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 139(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3667,7 +3670,7 @@ The financial intelligence functions of the Commissioner are to—
 
 (1) The Commissioner must, before issuing any suspicious transaction or other activity guidelines,—
 
-- (a) consult with, and invite representations from, the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and must have regard to any such representations; and
+- (a) consult with, and invite representations from, the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), and must have regard to any such representations; and
 - (b) give public notice of the Commissioner's intention to issue the guidelines, which notice must contain a statement—
   - (i) indicating the Commissioner's intention to issue the guidelines; and
   - (ii) inviting reporting entities that are likely to be affected by the proposed guidelines, and industry organisations that are representative of those reporting entities, to express to the Commissioner, within any reasonable period that is specified in the notice, their interest in being consulted in the course of the development of the guidelines; and
@@ -3682,6 +3685,7 @@ The financial intelligence functions of the Commissioner are to—
 <details><summary>Amendment history</summary>
 
 - Section 146(1): amended, on 11 August 2017, by [section 57(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161340) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 146(1)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 146(2): amended, on 11 August 2017, by [section 57(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161340) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 146(3): amended, on 11 August 2017, by [section 57(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161340) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
@@ -3884,8 +3888,8 @@ Any regulation made under section 154 expires on the day that is 5 years after t
 - Section 154(1)(ha): inserted, on 11 August 2017, by [section 61(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 154(1)(k): amended, on 12 December 2012, by [section 8](../2012/98-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2012.md#DLM4989306) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2012 (2012 No 98).
 - Section 154(2)(a): amended, on 11 August 2017, by [section 61(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(3)(c): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 154(5): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(3)(c): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 154(5): repealed, on 11 August 2017, by [section 61(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161344) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -3998,7 +4002,7 @@ The Minister is not required to comply with [section 154(3)](#DLM2141062) in res
 - Section 157(1): amended, on 11 August 2017, by [section 63(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(1)(a): amended, on 11 August 2017, by [section 63(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(1A): inserted, on 11 August 2017, by [section 63(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
-- Section 157(3)(a): repealed, on 11 August 2017, by [section 63(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 157(3)(a): repealed, on 11 August 2017, by [section 63(4)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 157(4): amended, on 11 August 2017, by [section 63(5)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340637) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 157(5): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -4062,7 +4066,7 @@ Before granting an exemption under [section 157](#DLM2141066), the Minister must
 
 <details><summary>Amendment history</summary>
 
-- Heading: repealed, on 11 August 2017, by [section 65](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340641) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Heading: repealed, on 11 August 2017, by [section 65](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340641) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -4072,7 +4076,7 @@ Before granting an exemption under [section 157](#DLM2141066), the Minister must
 
 <details><summary>Amendment history</summary>
 
-- Section 160: repealed, on 11 August 2017, by [section 65](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340641) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 160: repealed, on 11 August 2017, by [section 65](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7340641) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -4114,7 +4118,7 @@ Brought into force immediately after rest of Act commenced by cl 2(2).
 
 <details><summary>Amendment history</summary>
 
-- Section 162: repealed, on 11 August 2017, by [section 66](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161354) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 162: repealed, on 11 August 2017, by [section 66](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161354) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -4130,7 +4134,7 @@ Brought into force immediately after rest of Act commenced by cl 2(2).
 
 <details><summary>Amendment history</summary>
 
-- Section 163: repealed, on 11 August 2017, by [section 66](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161354) of the  Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 163: repealed, on 11 August 2017, by [section 66](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161354) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 
 </details>
 
@@ -4399,6 +4403,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
