@@ -10,9 +10,9 @@ gazetted: "1994-06-23"
 
 # Companies Act 1993 Liquidation Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2020
+**Version as at:** 1 December 2020
 
 Catherine A Tizard, Governor-General
 
@@ -478,7 +478,7 @@ My reference is (if applicable):
 
 \*Any personal information collected is for the purpose of administering the liquidation in accordance with the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
 
-The information will be used and retained by \[*name and address of agency collecting and holding information*\] and will be released to other parties only with your authorisation or in compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+The information will be used and retained by \[*name and address of agency collecting and holding information*\] and will be released to other parties only with your authorisation or in compliance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
 
 Under [section 304(1)](../../../act/public/1993/105-companies-act-1993.md#DLM322328) of the Companies Act 1993 any claim by an unsecured creditor against a company in liquidation must be made in this prescribed form and must—
 
@@ -489,7 +489,7 @@ You may have access to and request correction of any personal information.
 
 |  |
 | --- |
-| \*Not applicable, if creditor is not an individual within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md). |
+| \*Not applicable, if creditor is not an individual within the meaning of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193). |
 
 Name of company in liquidation: \[*company name*\] (in liquidation)
 
@@ -572,6 +572,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 1: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 1: amended, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
@@ -592,7 +593,7 @@ My reference is (if applicable):
 
 \*Any personal information collected is for the purpose of administering the liquidation in accordance with the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
 
-The information will be used and retained by \[*name and address of agency collecting and holding information*\] and will be released to other parties only with your authorisation or in compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+The information will be used and retained by \[*name and address of agency collecting and holding information*\] and will be released to other parties only with your authorisation or in compliance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
 
 Under [section 305(4)](../../../act/public/1993/105-companies-act-1993.md#DLM322329) of the Companies Act 1993 the valuation and claim made by a secured creditor claiming as an unsecured creditor against a company in liquidation for the balance due must be in this prescribed from and must—
 
@@ -604,7 +605,7 @@ You may have access to and request correction of any personal information.
 
 |  |
 | --- |
-| \*Not applicable, if creditor is not an individual within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md). |
+| \*Not applicable, if creditor is not an individual within the meaning of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193). |
 
 Name of company in liquidation: \[*company name*\] (in liquidation)
 
@@ -680,6 +681,7 @@ Date:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 2: amended, on 1 September 2020, by [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244) of the Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28).
 
 </details>
@@ -705,6 +707,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [section 58](../../../act/public/2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921244)
 
