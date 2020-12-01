@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Transport Accident Investigation Commission Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/99-transport-accident-investigation-commission-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/99/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 December 2020
 
 **Assent:** 8 August 1990
 
@@ -837,9 +837,9 @@ No Judge, Justice, Community Magistrate, or Registrar may issue a search warrant
 
 <a id="DLM221893"></a>
 
-#### 14Q Disclosure of personal information under Privacy Act 1993
+#### 14Q Disclosure of personal information under Privacy Act 2020
 
-(1) A record specified in any of paragraphs (a), (b), and (c) of [section 14B(2)](#DLM221859) or [section 14C(2)](#DLM221861) may be disclosed to the supplier of that record pursuant to a request made in accordance with principle 6 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) A record specified in any of paragraphs (a), (b), and (c) of [section 14B(2)](#DLM221859) or [section 14C(2)](#DLM221861) may be disclosed to the supplier of that record pursuant to a request made in accordance with information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (2) For the purposes of subsection (1), a person is the supplier of a record if the person—
 
@@ -849,13 +849,16 @@ No Judge, Justice, Community Magistrate, or Registrar may issue a search warrant
 
 (3) To avoid doubt, a person to whom a record is disclosed under this section may not disclose that record to any person in breach of [section 14B(1)](#DLM221859) or [section 14C(1)](#DLM221861).
 
-(4) Nothing in this section limits [sections 27 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4) Nothing in this section limits [sections 49 to 53](../2020/31-privacy-act-2020.md#LMS23392) of the Privacy Act 2020.
 
 (5) This section is subject to [section 14(3)](#DLM221842).
 
 <details><summary>Amendment history</summary>
 
 - Section 14Q: inserted, on 10 September 1999, by [section 7](../1999/113-transport-accident-investigation-commission-amendment-act-1999.md#DLM43033) of the Transport Accident Investigation Commission Amendment Act 1999 (1999 No 113).
+- Section 14Q heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 14Q(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 14Q(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1383,11 +1386,15 @@ The Chief Commissioner may delegate the Chief Commissioner's power to issue a wa
 
 see section 1(2)
 
+<a id="LMS167348"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the Transport Accident Investigation Commission Amendment Act 1992, and shall be read together with and deemed part of the Transport Accident Investigation Commission Act 1990 (hereinafter referred to as “the principal Act”).
 
 (2) Except as provided in section 3(2), this Act shall come into force on 1 April 1993.
+
+<a id="LMS167349"></a>
 
 #### 4 Appointment of assessors
 
@@ -1409,7 +1416,11 @@ see section 1(2)
 
 (2) This Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+<a id="LMS167351"></a>
+
 ## Part 1 Amendments to principal Act
+
+<a id="LMS167350"></a>
 
 #### 8 Savings provision
 
@@ -1433,6 +1444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
