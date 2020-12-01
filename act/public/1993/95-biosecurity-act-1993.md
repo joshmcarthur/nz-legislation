@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 26 August 1993
 
@@ -920,7 +920,7 @@ that the responsible Minister reasonably requires.
 
 <details><summary>Amendment history</summary>
 
-- Heading: replaced, on 18 September 2012, by [section 13](#DLM315250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Heading: replaced, on 18 September 2012, by [section 13](../2012/73-biosecurity-law-reform-act-2012.md#DLM3734633) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 
 </details>
 
@@ -3035,7 +3035,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 - (a) collect any border information:
 - (b) store any border information in a JBMS.
 
-(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 2 or 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 2 or 3](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (3) The Minister may appoint any agency (in addition to, or instead, of the Customs) to exercise any of the powers conferred on the Ministry by subsection (1).
 
@@ -3043,6 +3043,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 
 - Section 41G: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
 - Section 41G(1)(b): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 41G(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3071,7 +3072,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 
 (1) The Ministry may access any border information stored in a JBMS that is needed for, or relevant to, a Ministry-related border management function.
 
-(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) If the border information is personal information, subsection (1) applies despite anything in [information privacy principle 10](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (3) Subsections (1) and (2) apply to any border information stored in a JBMS, whether the border information was or is collected—
 
@@ -3089,6 +3090,7 @@ or on a later date by OIC (applies to sections 41B to 41E only) \| This is overr
 - Section 41I: inserted, on 6 April 2012, by [section 4](../2012/26-biosecurity-amendment-act-2012.md#DLM4330608) of the Biosecurity Amendment Act 2012 (2012 No 26).
 - Section 41I(1): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 41I(1): amended, on 24 June 2014, by [section 9](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965831) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41I(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 41I(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -5727,12 +5729,6 @@ The explanatory note of a levy order made under [section 100L](#DLM4758114) must
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-2021-07-01
-
-[Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/43-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-2020.md#LMS315332)
-
-This order deemed revoked at the close of 30 June 2021 unless confirmed prior to that date.
-
 2022-01-01
 
 [Biosecurity (American Foulbrood—Beekeeper Levy) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/155-biosecurity-american-foulbroodbeekeeper-levy-amendment-order-no-2-2020.md#LMS362148)
@@ -6277,48 +6273,6 @@ The explanatory note of a readiness or response levy order made under [section 1
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
-2021-01-01
-
-[Biosecurity (Response—Milksolids Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/181-biosecurity-responsemilksolids-levy-order-2019.md#LMS233594)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Response—Onions Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/242-biosecurity-responseonions-levy-order-2019.md#LMS258906)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Readiness and Response—Summerfruit Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/243-biosecurity-readiness-and-responsesummerfruit-levy-order-2019.md#LMS258347)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Response—Plantation Forestry Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/244-biosecurity-responseplantation-forestry-levy-order-2019.md#LMS259423)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Readiness and Response—Fresh Tomatoes Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/322-biosecurity-readiness-and-responsefresh-tomatoes-levy-order-2019.md#LMS293639)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Readiness and Response—Meat Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/323-biosecurity-readiness-and-responsemeat-levy-order-2019.md#LMS293928)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
-
-2021-01-01
-
-[Biosecurity (Readiness and Response—Citrus Fruit Levy) Order 2019](../../../secondary-legislation/pco-drafted/2019/324-biosecurity-readiness-and-responsecitrus-fruit-levy-order-2019.md#LMS293795)
-
-This order deemed revoked on close of 31 December 2020 unless confirmed prior to that date.
 
 2022-01-01
 
@@ -7546,11 +7500,11 @@ All costs recoverable by a chief technical officer, principal officer, or manage
 
 (6) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [Biosecurity Act 1993](#DLM314622)
 
-Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. . Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+Section 130A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -7730,7 +7684,7 @@ A declaration of a restricted place or a controlled area shall remain in force u
 <details><summary>Amendment history</summary>
 
 - Section 135(1): amended, on 18 September 2012, by [section 56](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388427) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 135(4): inserted, on 15 February 2014, by [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Section 135(4): inserted, on 15 February 2014, by [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
 
@@ -10732,7 +10686,7 @@ The Crown shall not be under any civil liability in respect of any loss or damag
 
 - Section 165: replaced, on 18 September 2012, by [section 78](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388523) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 165(1A): inserted, on 24 June 2014, by [section 14](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965837) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
-- Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../../../secondary-legislation/pco-drafted/2014/4-family-courts-amendment-rules-no-2-2014.md#DLM5884231) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
+- Section 165(12A): inserted, on 15 February 2014, by [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564) of the Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3).
 
 </details>
 
@@ -11890,6 +11844,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
