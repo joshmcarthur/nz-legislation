@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Motor Vehicle Sales Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/12-motor-vehicle-sales-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/12/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 9 April 2003
 
@@ -1166,7 +1166,13 @@ A search of the register may be carried out only by the following persons for th
 
 #### 59 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with [sections 56 to 58](#DLM188819) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out in accordance with [sections 56 to 58](#DLM188819) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Registrar of Motor Vehicle Traders
 
@@ -1558,7 +1564,13 @@ A search of the list may be carried out only by the following persons for the fo
 
 #### 81 When search constitutes interference with privacy of individual
 
-A search of the list for personal information that has not been carried out in accordance with [sections 78 to 80](#DLM188850) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+A search of the list for personal information that has not been carried out in accordance with [sections 78 to 80](#DLM188850) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 81: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM188854"></a>
 
@@ -2288,6 +2300,17 @@ The purpose of [section 121](#DLM188913) is to facilitate the disclosure of info
 
 (2) On receiving information from Customs under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
 
+(3) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 121(3): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM188914"></a>
 
 #### 122 Purpose of disclosure of information by Ministry of Transport
@@ -2305,9 +2328,15 @@ The purpose of [section 123](#DLM188915) is to facilitate the disclosure of info
 
 (2) On receiving information from the Registrar of Motor Vehicles under this section, the Registrar may cause a comparison of that information to be made with the information held in the register.
 
+(3) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 123: substituted, on 1 May 2011, by [section 35(4)](../2009/17-land-transport-amendment-act-2009.md#DLM2015063) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 123(3): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2387,9 +2416,15 @@ A person must not communicate to any person any information acquired in the cour
 
 - (a) in accordance with [section 128](#DLM188921); or
 - (b) for the purposes of this Act; or
-- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (d) for the purposes of any court proceedings; or
 - (e) for any purposes that may be specified in any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 129(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Search warrants
 
@@ -3504,6 +3539,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664); [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 24](../2019/56-statutes-amendment-act-2019.md#LMS59018)
 
