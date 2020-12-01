@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 5 May 2002
 
@@ -202,23 +202,23 @@ The purpose of this Act is to reform the law relating to the release from detent
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **biometric information**: inserted, on 22 August 2017, by [section 50](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887964)of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
-- Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **bodily sample**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **controlled drug**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **drug or alcohol condition**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **drug or alcohol monitoring device**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **epidemic management notice**: inserted, on 19 December 2006, by [section 4](../2006/88-parole-amendment-act-2006.md#DLM404686) of the Parole Amendment Act 2006 (2006 No 88).
 - Section 4(1) **extended supervision order**: inserted, on 7 July 2004, by [section 3](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304067) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 4(1) **home detention**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **intensive monitoring condition**: inserted, on 12 December 2014, by [section 4](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6323700) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 4(1) **interim supervision order**: inserted, on 8 September 2018, by [section 68](../2018/27-statutes-amendment-act-2018.md#DLM7227151) of the Statutes Amendment Act 2018 (2018 No 27).
-- Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **medical laboratory technologist**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **medical officer**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **medical practitioner**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **nurse**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 4(1) **psychoactive substance**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **psychoactive substance**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **release date**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **relevant activity**: inserted, on 2 September 2015, by [section 4](../2015/4-parole-amendment-act-2015.md#DLM4769552) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 4(1) **residential restrictions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
@@ -227,8 +227,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **standard detention conditions**: repealed, on 1 October 2007, by [section 4(4)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **standard extended supervision conditions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **statutory release date** paragraph (b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
-- Section 4(1) **testing**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
-- Section 4(1) **using**: inserted, on 15 May 2017, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/84-health-practitioners-quality-assurance-activitysouthern-dhb-notice-2016.md) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **testing**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
+- Section 4(1) **using**: inserted, on 15 May 2017, by [section 4](../2016/84-parole-drug-and-alcohol-testing-amendment-act-2016.md#DLM7017109) of the Parole (Drug and Alcohol Testing) Amendment Act 2016 (2016 No 84).
 - Section 4(1) **variation**: amended, on 1 October 2007, by [section 4(6)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **victim**: amended, on 6 December 2014, by [section 4](../2014/37-parole-amendment-act-2014.md#DLM6054107) of the Parole Amendment Act 2014 (2014 No 37).
 - Section 4(1) **victim**: amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
@@ -420,7 +420,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 
 (3) Despite subsection (1), the Board may, in exceptional circumstances, order that any information referred to in that subsection not be made available to an offender if, in the opinion of the relevant panel convenor, it would prejudice the mental or physical health of the offender, or endanger the safety of any person.
 
-(4) Subsections (2) and (3) apply despite anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Subsections (2) and (3) apply despite anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) Information withheld under subsection (3) may be provided to the offender's counsel.
 
@@ -441,6 +441,7 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 
 - Section 13(2)(a): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 13(2)(b): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 13(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 13(5A): inserted, on 1 October 2007, by [section 8](../2007/28-parole-amendment-act-2007.md#DLM411053) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 13(8): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 13(8): amended, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
@@ -511,12 +512,13 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 
 (3) In any court proceeding that relates to the confidentiality order or to the related current matter, a person whose identity may not be disclosed under a confidentiality order has a privilege in information that discloses, or may lead to the disclosure of, the person's identity.
 
-(4) This section has effect despite anything in [section 13](#DLM138456) or [65](#DLM138890), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) This section has effect despite anything in [section 13](#DLM138456) or [65](#DLM138890), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 13AC: inserted, on 1 October 2007, by [section 9](../2007/28-parole-amendment-act-2007.md#DLM411054) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 13AC(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13AC(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -529,11 +531,12 @@ For the avoidance of doubt, a requirement in this Part that an offender be relea
 - (a) must return to the applicant all documents constituting or relating to the application for the order; and
 - (b) must not disclose to any person, or give any person access to, any matter relating to the application.
 
-(2) This section has effect despite anything in [section 13](#DLM138456) or [65](#DLM138890), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) This section has effect despite anything in [section 13](#DLM138456) or [65](#DLM138890), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 13AD: inserted, on 1 October 2007, by [section 9](../2007/28-parole-amendment-act-2007.md#DLM411054) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 13AD(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -691,7 +694,7 @@ Biometric information collected under [section 14(1)(fb)](#DLM138469) may only b
 
 (1) The purpose of an electronic monitoring condition imposed under [section 15(3)(f)](#DLM138471) is to deter the offender from breaching conditions that relate to his or her whereabouts, and to monitor compliance with those conditions.
 
-(2) For the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information about an offender that is obtained through electronic monitoring may be used both for the purposes referred to in subsection (1) and for the following purposes:
+(2) For the purposes of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), information about an offender that is obtained through electronic monitoring may be used both for the purposes referred to in subsection (1) and for the following purposes:
 
 - (a) to verify compliance with any release conditions or conditions of an extended supervision order:
 - (b) to detect non-compliance with any conditions and the commission of offences:
@@ -717,6 +720,7 @@ Biometric information collected under [section 14(1)(fb)](#DLM138469) may only b
 
 - Section 15A: inserted, on 7 July 2004, by [section 6](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304072) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 15A(1): amended, on 1 October 2007, by [section 12(1)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15A(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 15A(2)(a): amended, on 1 October 2007, by [section 12(2)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(2)(d): added, on 1 October 2007, by [section 12(3)](../2007/28-parole-amendment-act-2007.md#DLM411064) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 15A(3): replaced, on 22 December 2016, by [section 5](../2016/46-parole-electronic-monitoring-of-offenders-amendment-act-2016.md#DLM6923511) of the Parole (Electronic Monitoring of Offenders) Amendment Act 2016 (2016 No 46).
@@ -4550,7 +4554,13 @@ For the purposes of [section 6(a)](https://github.com/joshmcarthur/nz-legislatio
 
 (2) The Department of Corrections provides administrative and training support to the Board.
 
-(3) The Board is subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) The Board is subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Section 108(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM139685"></a>
 
@@ -5191,6 +5201,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
