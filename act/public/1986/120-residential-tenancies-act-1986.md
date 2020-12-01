@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-08-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 December 1986
 
@@ -3241,7 +3241,7 @@ If a landlord or tenant breaches any provision of the tenancy agreement, the oth
 - (a) be inconsistent with this Act; or
 - (b) require or purport to permit anything that is or would be illegal and, in particular, must not—
   - (i) require or permit any form of discrimination in contravention of the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); or
-  - (ii) purport to permit anything that would breach the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+  - (ii) purport to permit anything that would breach the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) The landlord may at any time change the house rules, but a new house rule does not come into effect until the landlord has given each tenant of the boarding house at least 7 days’ written notice of the new house rule.
 
@@ -3250,6 +3250,7 @@ Residential Tenancies Act 1997 ss 126, 127 (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 66O: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66O(2)(b)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7762,6 +7763,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Urgent Management Measures) Legislation Act 2020 (2020 No 9): [Part 5](../2020/9-covid-19-response-urgent-management-measures-legislation-act-2020.md#LMS327057)
 
