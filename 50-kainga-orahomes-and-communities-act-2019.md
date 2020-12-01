@@ -9,9 +9,9 @@ assent: "2019-09-23"
 
 # Kāinga Ora–Homes and Communities Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 23 September 2019
 
@@ -686,7 +686,7 @@ In this Part, unless the context otherwise requires,—
 - (g) proceedings that may be commenced, continued, or enforced by or against the Corporation may instead be commenced, continued, or enforced by or against Kāinga Ora–Homes and Communities without amendment to the proceedings; and
 - (h) a matter or thing that could, but for this clause, have been completed by the Corporation may be completed by Kāinga Ora–Homes and Communities.
 
-(2) The transfer of information from the Corporation to Kāinga Ora–Homes and Communities under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The transfer of information from the Corporation to Kāinga Ora–Homes and Communities under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (2A) For the purposes of the Inland Revenue Acts (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994), the Corporation and Kāinga Ora–Homes and Communities are treated as the same person.
 
@@ -702,6 +702,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 3(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 1 clause 3(2A): inserted (with effect on 1 October 2019), on 6 August 2020, by [section 299(3)](../2020/42-urban-development-act-2020.md#LMS291479) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -865,7 +866,13 @@ In this Part, unless the context otherwise requires,—
 
 (3) On and after the commencement date, all information that relates solely or principally to the Ministry functions that are transferring to Kāinga Ora–Homes and Communities and that is held by the chief executive or the Ministry is held by Kāinga Ora–Homes and Communities.
 
-(4) The transfer of information from the chief executive or the Ministry to Kāinga Ora–Homes and Communities under this clause does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4) The transfer of information from the chief executive or the Ministry to Kāinga Ora–Homes and Communities under this clause does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS189683"></a>
 
@@ -1821,3 +1828,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Urban Development Act 2020 (2020 No 42): [sections 299(3)](../2020/42-urban-development-act-2020.md#LMS291479), [300](../2020/42-urban-development-act-2020.md#LMS291480)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
