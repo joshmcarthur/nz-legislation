@@ -9,9 +9,9 @@ assent: "1995-11-03"
 
 # Waikato Raupatu Claims Settlement Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 3 November 1995
 
@@ -962,21 +962,21 @@ Ko nga Rangatira o te wakaminenga.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 item 5: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 6: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 7: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 8: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 9: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 10: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 11: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 12: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 13: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 14: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 15: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 16: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 17: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 18: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
-- Schedule 2 item 19: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupata Claims Settlement Act Schedule 2 Order 1995 (SR 1995/248).
+- Schedule 2 item 5: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 6: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 7: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 8: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 9: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 10: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 11: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 12: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 13: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 14: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 15: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 16: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 17: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 18: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
+- Schedule 2 item 19: added, on 14 November 1995, by [clause 2](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207190) of the Waikato Raupatu Claims Settlement Act Second Schedule Order 1995 (SR 1995/248).
 
 </details>
 
@@ -1123,7 +1123,7 @@ In this schedule and in [section 28](#DLM370599), unless the context otherwise r
 - (a) shall be regarded as placing the Trust Board or the successor or any other person in breach of contract or confidence or as otherwise making any of them guilty of a civil wrong; or
 - (b) shall be regarded as placing the Trust Board, the successor, or any other person, in breach of—
   - (i) any enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of any property; or
-  - (ii) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
+  - (ii) the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment, rule of law, or contractual provision relating to the collection, use, or disclosure of any information; or
 - (c) shall release any surety wholly or in part from all or any of the surety's obligations; or
 - (d) shall be regarded as giving rise to a right for any person to—
   - (i) terminate or cancel or modify any contract or agreement; or
@@ -1131,6 +1131,12 @@ In this schedule and in [section 28](#DLM370599), unless the context otherwise r
   - (iii) require the performance of an obligation not otherwise arising for performance; or
 - (e) shall invalidate or discharge any contract or security; or
 - (f) shall affect the rights of the successor in respect of any promise, covenant, warranty, or guarantee given to it by any person relating to the liabilities of the Trust Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(2)(b)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM370697"></a>
 
@@ -1198,6 +1204,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534)
 
 Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md)
@@ -1210,7 +1218,7 @@ Housing Corporation Amendment Act 2001 (2001 No 37): [section 24(1)](https://git
 
 Survey Amendment Act 1996 (1996 No 55): section 5
 
-[Waikato Raupatu Claims Settlement Act Schedule 2 Order 1995](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207185) (SR 1995/248)
+[Waikato Raupatu Claims Settlement Act Second Schedule Order 1995](../../../secondary-legislation/pco-drafted/1995/248-waikato-raupatu-claims-settlement-act-second-schedule-order-1995.md#DLM207185) (SR 1995/248)
 
 [Waikato Raupatu Claims Settlement Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/247-waikato-raupatu-claims-settlement-act-commencement-order-1995.md#DLM207177) (SR 1995/247)
 
