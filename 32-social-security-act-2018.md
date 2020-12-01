@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 28 September 2018
 
@@ -3804,9 +3804,15 @@ As soon as practicable after MSD is notified of the issue of the warrant, MSD mu
 - (b) specify the steps that P may take to dispute that P is the subject of the warrant or to resolve the warrant; and
 - (c) specify the consequences if P fails to resolve the warrant within the 10-working-day period.
 
-(2) An unresolved warrant notice that involves information supplied by the Ministry of Justice under [clause 15](#DLM6784931) of Schedule 6 may be combined with a notice of adverse action given under section 103(1) of the Privacy Act 1993.
+(2) An unresolved warrant notice that involves information supplied by the Ministry of Justice under [clause 15](#DLM6784931) of Schedule 6 may be combined with a notice of adverse action given under [section 181(1)](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020.
 
 1964 No 136 [s 75B(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 212(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6783566"></a>
 
@@ -6605,10 +6611,24 @@ SR 2007/229 [r 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (2) No order may be made under [section 380](#DLM6783894) in respect of the agreement or alteration unless the Privacy Commissioner has first presented to the Minister and to the Minister of Justice a report on the following matters:
 
-- (a) whether the mutual assistance provision complies with the privacy principles set out in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), having regard to the matters set out in paragraphs (a) to (f) of [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act:
+- (a) whether the mutual assistance provision complies with the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, having regard to—
+  - (i) whether the objective of the provision relates to a matter of significant public importance:
+  - (ii) whether the use of the provision to achieve that objective will result in significant and quantifiable monetary savings, or in other comparable benefits to society:
+  - (iii) whether the use of an alternative means of achieving that objective would give either of the results referred to in paragraph (ii):
+  - (iv) whether the public interest in allowing the provision to proceed outweighs the public interest in adhering to the information privacy principles that the provision would otherwise contravene:
+  - (v) whether the provision involves information matching on a scale that is excessive, having regard to—
+    - (A) the number of agencies that will be involved; and
+    - (B) the amount of detail about an individual that will be matched under the provision:
+  - (vi) whether the provision will comply with the information matching rules in [Schedule 6](../2020/31-privacy-act-2020.md#LMS23760) of the Privacy Act 2020:
 - (b) if the mutual assistance provision is one for the Governments of New Zealand and the other country to supply each other with information for social security purposes, the adequacy of the privacy protection given in the other country to information about any individual that may be supplied by New Zealand under the provision.
 
 1990 No 26 [s 19(2A), (2B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 381(2)(a): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6783897"></a>
 
@@ -6687,9 +6707,15 @@ Reciprocity agreements with other countries may contain and include mutual assis
 - (a) making an assessment of the tax due by any person under the taxation laws of the requesting party (which, in this subsection, means the party to whom information is supplied by the requested institution of the other party):
 - (b) detecting tax fraud or tax evasion under the laws of the requesting party:
 
-(4) [Sections 100 to 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [104 to 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 apply in respect of the provision as if the provision were an authorised information matching programme and MSD were the only specified agency involved in that programme.
+(4) [Sections 179](../2020/31-privacy-act-2020.md#LMS23647), [180](../2020/31-privacy-act-2020.md#LMS23648), and [182 to 185](../2020/31-privacy-act-2020.md#LMS23656) of the Privacy Act 2020 apply in respect of the provision as if the provision were an authorised information matching programme (as that term is defined in [section 177](../2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020) and MSD were the only specified agency involved in that programme.
 
 1990 No 26 [s 19D(3)(a), (b), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 385(4): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Adverse action arising from discrepancy
 
@@ -6699,11 +6725,17 @@ Reciprocity agreements with other countries may contain and include mutual assis
 
 (1) This section applies if information received by MSD from the competent institution of the other country under a mutual assistance provision for information exchange has produced a discrepancy, and as a result MSD proposes to take an adverse action against an individual.
 
-(2) In this section, expressions defined in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 have the meanings so defined, with all necessary modifications.
+(2) In this section, expressions defined in [section 177](../2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020 have the meanings so defined, with all necessary modifications.
 
 (3) The processes to be followed (if MSD proposes, as a result of the discrepancy, to take an adverse action against the individual) are set out in regulations made under [section 450](#DLM6784023).
 
 1990 No 26 [s 19D(3)(c), (d), (4), (4A), (4B), (4C), (5), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 386(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6783921"></a>
 
@@ -7389,7 +7421,7 @@ This Part contains provisions on the following matters:
 **Schedules**
 
 - (o) [clause 11](#DLM6784827) of Schedule 3, definition of appropriate number of weeks, paragraph (b) (calculation of income: interpretation):
-- (p) [clause 10(3)](#DLM6784919) of Schedule 6 (code of conduct: relationship with Privacy Act 1993 code of practice):
+- (p) [clause 10(3)](#DLM6784919) of Schedule 6 (code of conduct: relationship with [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) code of practice):
 - (q) [clause 20(2)](#DLM6784936) of Schedule 6 (disclosure of information about people to whom service provider’s contract applies).
 
 **Regulations for other matters contemplated, necessary for administration, or necessary for giving full effect**
@@ -7401,6 +7433,7 @@ This Part contains provisions on the following matters:
 <details><summary>Amendment history</summary>
 
 - Section 418(1)(i): repealed, on 1 April 2020, by [section 7](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206292) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
+- Section 418(1)(p): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -8303,30 +8336,6 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 1964 No 136 [ss 61H(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61HA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-2021-07-01
-
-[Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md)
-
-This Order deemed revoked on close of 30 June 2021 unless confirmed prior to that date.
-
-2021-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md)
-
-unless earlier confirmed by an Act of Parliament this instrument is revoked on the close of 30 June 2021.
-
-2021-07-01
-
-[Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md)
-
-unless earlier confirmed by an Act of Parliament this instrument is revoked on the close of 30 June 2021.
-
-2021-07-01
-
-[Social Security (COVID–19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md)
-
-unless earlier confirmed by an Act of Parliament this instrument is revoked on the close of 30 June 2021.
-
 ### Repeals and revocations
 
 <a id="DLM6784033"></a>
@@ -9156,7 +9165,13 @@ The code of conduct issued under [sections 11(1)](https://github.com/joshmcarthu
 
 #### 62 Information disclosure arrangements and determinations
 
-Arrangements or determinations made under [section 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), or [126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 are saved as if they were arrangements or determinations made under (as the case requires) [clause 13](#DLM6784923), [14](#DLM6784930), or [15](#DLM6784931) of Schedule 6.
+Arrangements or determinations made under [section 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 are saved as if they were arrangements or determinations made under (as the case requires) [clause 13](#DLM6784923) or [15](#DLM6784931) of Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 62: replaced, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6784368"></a>
 
@@ -9903,8 +9918,6 @@ In this Act, unless the context otherwise requires,—
 
 **income-tested benefit** is defined in [section 349](#DLM6783836) for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845)
 
-**information-matching programme** is defined in [clause 6(4)(a)](#DLM6784912) of Schedule 6 for the purposes of clauses 6 and [7](#DLM6784914) of Schedule 6
-
 **institution for the treatment of alcoholism or drug addiction** is defined in [section 208(3)](#DLM6783550) for the purposes of section 208(1)
 
 **institutional care** is defined in [section 40(3)](#DLM6783188) for the purposes of [subpart 4](#DLM6783173) of Part 2 (supported living payment)
@@ -10368,6 +10381,7 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -11544,57 +11558,25 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 #### 6 Power to obtain for matching purposes information from employers
 
-(1) This clause applies to an employer if MSD has reason to suspect that there is, or may have been, employed by the employer, a person or people—
+<details><summary>Amendment history</summary>
 
-- (a) to whom benefits, or payments under this Act, have been paid that should not have been; or
-- (b) to whom entitlement cards have been issued that should not have been; or
-- (c) in respect of whom, or in respect of whose spouse or partner, there has been conducted under [Part 6](33-residential-care-and-disability-support-services-act-2018.md#LMS41637) or [8](33-residential-care-and-disability-support-services-act-2018.md#LMS41671) of the Residential Care and Disability Support Services Act 2018 a means assessment that is not correct.
+- Schedule 6 clause 6: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
-(2) MSD may issue a notice under [clause 2](#DLM6784901) to that employer requiring that employer to give to MSD, within a period (of 5 or more working days after the notice is given), and in the manner, stated in the notice, the following information (so that it can be used in an information-matching programme):
+</details>
 
-- (a) the names and addresses of all, or of a specified class, of that employer’s employees (including any former employees who were employed by that employer within a specified period); and
-- (b) the tax file numbers (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of those employees or former employees.
-
-(3) Subclause (2) applies whether or not MSD is able to identify any employees or former employees of that employer as being individuals who—
-
-- (a) are or have been receiving a benefit, or payment under this Act; or
-- (b) are or have been issued with entitlement cards under regulations in force under [section 437](#DLM6784009); or
-- (c) have had their financial circumstances, or the financial circumstances of their spouse or partner, assessed under either or both of [Parts 6](33-residential-care-and-disability-support-services-act-2018.md#LMS41637) and [8](33-residential-care-and-disability-support-services-act-2018.md#LMS41671) of the Residential Care and Disability Support Services Act 2018.
-
-(4) In this clause and [clause 7](#DLM6784914),—
-
-- (a) **information-matching programme** means the comparison of information obtained under subclause (2) with other personal information held by MSD for the purpose of producing or verifying information about an identifiable individual; and
-- (b) expressions otherwise defined in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 have the meanings so defined, with all necessary modifications.
-
-(5) This clause does not authorise MSD to issue a notice to an employer more than once in a 12-month period.
-
-1964 No 136 [s 11A(1)–(3), (8), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6784914"></a>
 
 #### 7 Matching of information obtained from employer
 
-(1) If MSD obtains information under a notice issued under [clause 2](#DLM6784901), and that information, when used in an information-matching programme, produces a discrepancy, MSD must not take adverse action against an individual in relation to that discrepancy—
+<details><summary>Amendment history</summary>
 
-- (a) unless MSD has given that individual written notice—
-  - (i) specifying particulars of the discrepancy and of the adverse action MSD proposes to take; and
-  - (ii) stating that the individual has 5 working days from the receipt of the notice in which to show cause why the action should not be taken; and
-- (b) until the expiration of those 5 working days.
+- Schedule 6 clause 7: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
-(2) Subclause (1) does not prevent MSD from taking adverse action against an individual if compliance with the requirements of that subclause would prejudice any investigation into the commission, or possible commission, of an offence.
+</details>
 
-(3) [Sections 100 to 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [104 to 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and the information matching rules specified in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act, apply, with all necessary modifications, to any information obtained by MSD under [clause 6](#DLM6784912) and to any information-matching programme using that information.
-
-(4) Despite rule 4 of those rules as applied by subclause (3),—
-
-- (a) MSD must not be required to prepare more than 1 technical standards report in respect of information received from any employer or employers under [clause 6](#DLM6784912) if the standards in that report are to apply to information so obtained from any employers generally; and
-- (b) MSD must not be required to make that report available to any employer given notice under [clause 6](#DLM6784912), and nor must any employer of that kind be required to hold a copy of that report.
-
-(5) If MSD fails to comply, in relation to an individual, with subclause (1) or with any of the sections or rules applied by subclause (3), the failure must, for the purposes of [Part 8 of the Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), be taken to constitute a failure to comply with [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
-
-(6) This clause does not limit [section 103(1A) of the Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
-1964 No 136 [s 11A(4)–(7), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 ### Code of conduct for information or documents requirements
 
@@ -11602,7 +11584,7 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 #### 8 General
 
-(1) MSD must, in consultation with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), ensure there is in force at all times after the commencement of this clause a code of conduct that is issued by MSD, and that applies in respect of requirements under [clause 2](#DLM6784901) for a person to give MSD information or documents.
+(1) MSD must, in consultation with the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), ensure there is in force at all times after the commencement of this clause a code of conduct that is issued by MSD, and that applies in respect of requirements under [clause 2](#DLM6784901) for a person to give MSD information or documents.
 
 (2) MSD must in making a requirement under [clause 2](#DLM6784901) comply with every issued code of conduct.
 
@@ -11617,6 +11599,12 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 (4) MSD may from time to time, in consultation with the Privacy Commissioner, amend, revoke, or revoke and replace an issued code of conduct.
 
 1964 No 136 [s 11B(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 8(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6784917"></a>
 
@@ -11640,19 +11628,27 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 <a id="DLM6784919"></a>
 
-#### 10 Relationship with Privacy Act 1993 code of practice
+#### 10 Relationship with Privacy Act 2020 code of practice
 
-(1) Nothing in the code of conduct can affect any code of practice issued by the Privacy Commissioner under Part 6 of the Privacy Act 1993 that applies to the information required under [clause 2](#DLM6784901), and MSD, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any code of practice of that kind.
+(1) Nothing in the code of conduct can affect any code of practice issued by the Privacy Commissioner under [Part 3](../2020/31-privacy-act-2020.md#LMS23376) of the Privacy Act 2020 that applies to the information required under [clause 2](#DLM6784901), and MSD, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any code of practice of that kind.
 
 (2) Subclause (1) is subject to regulations made under subclause (3).
 
-(3) The Governor-General may, on the advice of the Minister given after consultation with the Privacy Commissioner, by Order in Council, make regulations under [section 418(1)(p)](#DLM6783988) authorising MSD to obtain all or any of the following using a requirement under [clause 2](#DLM6784901), even though the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
+(3) The Governor-General may, on the advice of the Minister given after consultation with the Privacy Commissioner, by Order in Council, make regulations under [section 418(1)(p)](#DLM6783988) authorising MSD to obtain all or any of the following using a requirement under [clause 2](#DLM6784901), even though the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [Part 3](../2020/31-privacy-act-2020.md#LMS23376) of the Privacy Act 2020:
 
 - (a) any specified class of information or document:
 - (b) information or documents from any specified class of persons:
 - (c) information or documents in any specified manner.
 
 1964 No 136 s 11B(4), (5)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 10 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Schedule 6 clause 10(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Schedule 6 clause 10(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6784920"></a>
 
@@ -11678,9 +11674,15 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 (2) The person may make a complaint to the Privacy Commissioner that the requirement breaches the code of conduct issued under [clause 8](#DLM6784916).
 
-(3) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies to the complaint as if the code of conduct were a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(3) [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020 apply to the complaint as if the code of conduct were a code of practice issued under [Part 3](../2020/31-privacy-act-2020.md#LMS23376) of that Act.
 
 1964 No 136 [s 11B(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 12(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Information disclosure
 
@@ -11700,6 +11702,11 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 - (a) to a Ministry of Justice officer or employee whom the chief executive of the Ministry of Justice has authorised to receive that information; and
 - (b) in a form determined by the chief executive of the Ministry of Justice and MSD.
+
+(5A) On or after 1 December 2020, no information may be supplied under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 (6) In this clause, unless the context otherwise requires,—
 
@@ -11726,20 +11733,23 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 1964 No 136 [s 126A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 13(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM6784930"></a>
 
 #### 14 Address details for birth registration purposes
 
-(1) The purpose of this clause is to assist in locating and contacting the mothers of children whose births are unregistered, so that the births may be registered (and this clause for that purpose authorises the disclosure of information by MSD, and to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995).
+<details><summary>Amendment history</summary>
 
-(2) The Registrar-General may for the purpose of this clause request MSD to supply, from information held for the purposes of this Act by MSD, the postal address and residential address (if different from the postal address) of a person who the Registrar-General believes on reasonable grounds may be the mother of a child whose birth is unregistered.
+- Schedule 6 clause 14: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
-(3) But the Registrar-General cannot make the request unless—
+</details>
 
-- (a) there is an agreement under [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 between MSD and the Registrar-General; and
-- (b) the request is in accordance with the agreement.
-
-1964 No 136 [s 126AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+*\[Repealed\]*
 
 <a id="DLM6784931"></a>
 
@@ -11767,13 +11777,24 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 - (a) an MSD employee; and
 - (b) authorised by the chief executive to receive it.
 
+(7) On or after 1 December 2020, no information may be given under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1964 No 136 [s 126AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 15(7): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6784932"></a>
 
 #### 16 Disclosure for services to young people not in education or training
 
-(1) MSD may enter into an agreement under [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 with the chief executive of the Ministry of Education relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 365(1)(a)](#DLM6783871), of information about young people who have ceased to be enrolled at 1 or both of the following:
+(1) MSD may enter into an agreement under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020 with the chief executive of the Ministry of Education relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 365(1)(a)](#DLM6783871), of information about young people who have ceased to be enrolled at 1 or both of the following:
 
 - (a) a registered school (as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of the Education and Training Act 2020); or
 - (b) a tertiary education organisation (being an organisation as defined in [section 10(1)](../2020/38-education-and-training-act-2020.md#LMS171311) of that Act).
@@ -11789,6 +11810,7 @@ Information may be obtained under [clause 2](#DLM6784901) for all or any of the 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 clause 16(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 6 clause 16(1)(a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 6 clause 16(1)(b): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 6 clause 16(3): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -11878,12 +11900,18 @@ The purpose of [clause 20](#DLM6784936) is—
 - (a) the requirements of [clause 18](#DLM6784934); or
 - (b) regulations of the kind referred to in [clause 20](#DLM6784936).
 
-(3) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993—
+(3) [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020—
 
-- (a) applies to a complaint under subclause (1) as if the information-sharing agreement concerned were a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
-- (b) applies to a complaint under subclause (2) as if [clause 18](#DLM6784934) and the regulations concerned together constituted a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+- (a) apply to a complaint under subclause (1) as if the information sharing agreement concerned were a code of practice issued under [Part 3](../2020/31-privacy-act-2020.md#LMS23376) of that Act; and
+- (b) apply to a complaint under subclause (2) as if [clause 18](#DLM6784934) and the regulations concerned together constituted a code of practice issued under [Part 3](../2020/31-privacy-act-2020.md#LMS23376) of that Act.
 
 1964 No 136 [s 125I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 21(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6784942"></a>
 
@@ -14815,6 +14843,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 3](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242840)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Social Security (COVID-19 Increase to Rates of Orphan’s Benefit and Unsupported Child’s Benefit) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/126-social-security-covid-19-increase-to-rates-of-orphans-benefit-and-unsupported.md) (LI 2020/126)
 
