@@ -9,9 +9,9 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 11 December 2014
 
@@ -984,10 +984,10 @@ The chief executive must take all practicable steps to ensure that,—
 
 (2) An authorised person may disclose a resident call if the authorised person believes on reasonable grounds that the disclosure—
 
-- (a) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
+- (a) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
 - (b) is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
 - (c) is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
-- (d) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (d) has been authorised by the Privacy Commissioner under [section 30](../2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020.
 
 (3) An authorised person may disclose a resident call to the resident concerned.
 
@@ -999,11 +999,18 @@ The chief executive must take all practicable steps to ensure that,—
 
 2004 No 50 [s 117](../2004/50-corrections-act-2004.md#DLM296089)
 
+<details><summary>Amendment history</summary>
+
+- Section 56(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 56(2)(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM4751180"></a>
 
 #### 57 Restrictions on disclosure of information
 
-(1) An authorised person must not knowingly disclose a resident call otherwise than under [section 56](#DLM4751179) or in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) An authorised person must not knowingly disclose a resident call otherwise than under [section 56](#DLM4751179) or in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) An authorised person who is listening to a resident call must not knowingly allow any other person to listen to it, except under [section 56](#DLM4751179).
 
@@ -1013,13 +1020,23 @@ The chief executive must take all practicable steps to ensure that,—
 
 2004 No 50 s 118
 
+<details><summary>Amendment history</summary>
+
+- Section 57(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM4751181"></a>
 
-#### 58 Application of Privacy Act 1993
+#### 58 Application of Privacy Act 2020
 
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) applies to the monitoring of resident calls under [sections 51 to 61](#DLM4751173).
+The [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) applies to the monitoring of resident calls under [sections 51 to 61](#DLM4751173).
 
-2004 No 50 [s 119](../2004/50-corrections-act-2004.md#DLM296091)
+<details><summary>Amendment history</summary>
+
+- Section 58: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM4751182"></a>
 
@@ -1032,9 +1049,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
   - (i) required for the purposes of an investigation into an offence or possible offence; or
   - (ii) required for the purposes of an investigation into the possibility that an offence may be committed in the future; or
   - (iii) required for evidence in a prosecution or possible prosecution for an offence; or
-  - (iv) required to be disclosed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+  - (iv) required to be disclosed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-(2) Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
+(2) Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
@@ -1061,6 +1078,8 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1)(b)(iv): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 59(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 59(8): inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
@@ -2737,6 +2756,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
