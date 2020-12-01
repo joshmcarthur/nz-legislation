@@ -9,9 +9,9 @@ assent: "2010-10-05"
 
 # Electricity Industry Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/116-electricity-industry-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/116-electricity-industry-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/116-electricity-industry-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/116/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 5 October 2010
 
@@ -2706,7 +2706,7 @@ In this subpart, unless the context otherwise requires,—
 
 (2) Despite anything in subsection (1), the Authority may appoint a new chief executive or general manager to commence on or after the commencement date.
 
-(3) The transfer of information from the Electricity Commission to the Authority under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(3) The transfer of information from the Electricity Commission to the Authority under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (4) The dissolution of the Electricity Commission does not, by itself, affect any of the following matters:
 
@@ -2721,6 +2721,12 @@ In this subpart, unless the context otherwise requires,—
 - (c) for the purpose of effectively managing the transition of functions from the Electricity Commission to the Authority.
 
 2008 No 47 [Schedule 2 cl 26](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313715)
+
+<details><summary>Amendment history</summary>
+
+- Section 134(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3019747"></a>
 
@@ -4073,9 +4079,15 @@ The provider of the approved scheme must ensure that, at least once every 5 year
 - (a) matters relating to the most recent annual report:
 - (b) the scheme's compliance with the principles listed in [clause 5(2)](#DLM2634713).
 
-(2) Nothing in this clause or [clause 16](#DLM2634724) authorises a breach of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any obligation of confidentiality.
+(2) Nothing in this clause or [clause 16](#DLM2634724) authorises a breach of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any obligation of confidentiality.
 
 2008 No 97 [s 69](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585430)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 17(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Regulated scheme: rules of scheme and appointment of provider
 
@@ -4417,6 +4429,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
