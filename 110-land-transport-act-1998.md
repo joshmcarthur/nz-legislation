@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 8 December 1998
 
@@ -984,7 +984,7 @@ used on a road for the purpose of traffic control
 
 #### 2A Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in [Schedule 1](#DLM435679) have effect according to their terms.
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7417424) have effect according to their terms.
 
 <details><summary>Amendment history</summary>
 
@@ -2504,8 +2504,8 @@ If the Agency proposes to take into account any information that is or may be pr
 (2) If the Agency determines not to disclose any information in reliance on subsection (1), the Agency must inform the person of the fact of non-disclosure and,—
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information has been withheld in reliance on [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information has been withheld in reliance on [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld in reliance on [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -2518,6 +2518,8 @@ If the Agency proposes to take into account any information that is or may be pr
 - Section 30I heading: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30I(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 30I(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 30I(2)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 30I(2)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -11274,7 +11276,7 @@ The functions of the Minister under this Act are—
 
 - (a) subsections (2), (3), and (4):
 - (b) [section 141](../2017/10-intelligence-and-security-act-2017.md#DLM6921164) of the Intelligence and Security Act 2017:
-- (c) [Part 10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (c) [subpart 2](../2020/31-privacy-act-2020.md#LMS23615) of Part 7 of the Privacy Act 2020.
 
 (2) A person who is acting in the course of the person’s official duties as an employee of the Department of Internal Affairs may access or use any photographic image stored under [section 28(5)](#DLM434559) to verify the identity of a particular individual.
 
@@ -11304,6 +11306,7 @@ The functions of the Minister under this Act are—
 - Section 200: replaced, on 22 August 2017, by [section 41](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887942) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 200(1): replaced, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 200(1A): inserted, on 28 September 2017, by [section 282](../2017/10-intelligence-and-security-act-2017.md#DLM6921399) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 200(1A)(c): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -11869,12 +11872,12 @@ OIC
 
 (1) A person may apply to the Commissioner for a copy of any traffic accident report and is, on payment of the prescribed fee (if any), entitled to obtain a copy of the report.
 
-(2) The Commissioner may delete or omit from a copy of a report required to be supplied under subsection (1) any information that may be withheld in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) but, if any such deletion or omission occurs,—
+(2) The Commissioner may delete or omit from a copy of a report required to be supplied under subsection (1) any information that may be withheld in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) but, if any such deletion or omission occurs,—
 
 - (a) the Commissioner must inform the applicant that information has been deleted or omitted from the copy of the report; and
-- (b) the provisions of the Official Information Act 1982 and the Privacy Act 1993 apply to the deletion or omission as if, following a request under that Act for the information deleted or omitted, the information had been withheld in reliance on that Act.
+- (b) the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) apply to the deletion or omission as if, following a request under that Act for the information deleted or omitted, the information had been withheld in reliance on that Act.
 
-(3) The fee referred to in subsection (1) is, despite [section 24(1)](../1982/156-official-information-act-1982.md#DLM65637) of the Official Information Act 1982 and [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
+(3) The fee referred to in subsection (1) is, despite [section 24(1)](../1982/156-official-information-act-1982.md#DLM65637) of the Official Information Act 1982 and [section 66](../2020/31-privacy-act-2020.md#LMS150768) of the Privacy Act 2020, payable by every person (including a natural person to whom the report relates) applying for a copy of a traffic accident report.
 
 (4) In this section, **traffic accident report** means a written report prepared by an enforcement officer who is a Police employee that relates to an investigation of a traffic accident.
 
@@ -11882,6 +11885,9 @@ OIC
 
 <details><summary>Amendment history</summary>
 
+- Section 211(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 211(2)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 211(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 211(4): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -12451,7 +12457,7 @@ The purposes of the register are to facilitate—
 
 - (a) the name of any person to whom personal information about the individual has been disclosed under—
   - (i) subsection (2)(c); or
-  - (ii) subsection (2)(d), but only if the enactment in question was the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+  - (ii) subsection (2)(d), but only if the enactment in question was the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (b) the purpose of any such disclosure.
 
 1986 No 6 [s 19(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/6-transport-vehicle-and-driver-registration-and-licensing-act-1986.md)
@@ -12459,6 +12465,7 @@ The purposes of the register are to facilitate—
 <details><summary>Amendment history</summary>
 
 - Section 237: inserted, on 1 May 2011, by [section 32(3)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
+- Section 237(4)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -14098,6 +14105,8 @@ Land Transport (NZTA) Legislation Amendment Act 2020 (2020 No 48): [Part 2](../2
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): [sections 18](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286635), [19](../2020/33-land-transport-rail-legislation-act-2020.md#LMS328699)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Land Transport (Wheel Clamping) Amendment Act 2019](../2019/70-land-transport-wheel-clamping-amendment-act-2019.md#LMS174597) (2019 No 70)
 
