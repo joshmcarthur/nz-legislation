@@ -10,9 +10,9 @@ gazetted: "2017-06-29"
 
 # Health and Safety at Work (Hazardous Substances) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 December 2020
 
 Patsy Reddy, Governor-General
 
@@ -1891,11 +1891,12 @@ A person may apply to WorkSafe under this subpart to be authorised as a complian
 (5) If WorkSafe withholds information from the applicant under subclause (4), it must inform the applicant of the right to seek a review of that decision by—
 
 - (a) an Ombudsman under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); or
-- (b) the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (b) the Privacy Commissioner under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6.7(1)(c): amended, on 1 July 2019, by [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
+- Regulation 6.7(5)(b): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2118,11 +2119,17 @@ A compliance certifier must, as soon as practicable, notify WorkSafe in writing 
 (5) If WorkSafe withholds any evidence or information in reliance on subclause (4), it must inform the certifier of the fact of non-disclosure, and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
+  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
 - (b) in any other case,—
-  - (i) WorkSafe must inform the compliance certifier that the certifier may seek a review by an Ombudsman of that non-disclosure under the [Ofﬁcial Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
+  - (i) WorkSafe must inform the compliance certifier that the certifier may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../../../act/public/1982/156-official-information-act-1982.md#DLM65366) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6.18(5)(a)(i): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7309810"></a>
 
@@ -2280,14 +2287,14 @@ A compliance certificate comes into force on the date specified in the certifica
 
 (4) The following persons may search the register for the following purposes:
 
-- (a) an individual, or a person with the written consent of an individual, for the purpose of obtaining information about that individual under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) an individual, or a person with the written consent of an individual, for the purpose of obtaining information about that individual under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - (b) a compliance certifier, for a purpose relating to the performance of the certifier’s functions:
 - (c) an individual engaged by a compliance certifier that is not an individual to perform the functions of a compliance certifier, for a purpose relating to the performance of the certifier’s functions:
 - (d) an approved person, if the search—
   - (i) relates to the purpose of the register; or
   - (ii) is necessary to prevent or reduce a serious and imminent threat to the health or safety of any person; or
   - (iii) is necessary for the enforcement of the Act or these regulations or for the conduct of proceedings for an offence against the Act or these regulations; or
-  - (iv) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (iv) has been authorised by the Privacy Commissioner under [section 30](../../../act/public/2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020; or
   - (v) is necessary to plan for responses to any workplace emergency.
 
 (5) An approved person within the meaning of paragraph (b), (d), or (e) of the definition of that term in subclause (6) may, in writing, delegate to another person the approved person's power to search the register.
@@ -2299,6 +2306,13 @@ A compliance certificate comes into force on the date specified in the certifica
 - (c) an enforcement officer within the meaning of [section 98](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384669) or [99(3)](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384675) of the HSNO Act:
 - (d) an authorised person (under [section 23](../../../act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM7072940) of the Fire and Emergency New Zealand Act 2017) nominated by Fire and Emergency New Zealand:
 - (e) the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Agricultural Compounds and Veterinary Medicines Act 1997](../../../act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6.26(4)(a): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 6.26(4)(d)(iv): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7309822"></a>
 
@@ -2371,11 +2385,17 @@ A compliance certifier who issues a compliance certificate may vary that certifi
 (5) If WorkSafe withholds any evidence or information in reliance on subclause (4), it must inform the certiﬁcate holder of the fact of non-disclosure, and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
+  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
 - (b) in any other case,—
-  - (i) WorkSafe must inform the certificate holder that the certificate holder may seek a review by an Ombudsman of that non-disclosure under the [Ofﬁcial Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
+  - (i) WorkSafe must inform the certificate holder that the certificate holder may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../../../act/public/1982/156-official-information-act-1982.md#DLM65366) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6.31(5)(a)(i): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7309828"></a>
 
@@ -2719,16 +2739,22 @@ SR 2001/122 [r 6D](../2001/122-hazardous-substances-and-new-organisms-personnel-
 (6) If WorkSafe withholds any evidence or information in reliance on subclause (5), it must inform the licence holder of the fact of non-disclosure, and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
+  - (i) WorkSafe must inform the individual that he or she may, under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
 - (b) in any other case,—
-  - (i) WorkSafe must inform the licence holder that the licence holder may seek a review by an Ombudsman of that non-disclosure under the [Ofﬁcial Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
+  - (i) WorkSafe must inform the licence holder that the licence holder may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../../../act/public/1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../../../act/public/1982/156-official-information-act-1982.md#DLM65366) of that Act.
 
 (7) On completion of the investigation, WorkSafe must—
 
 - (a) reinstate the licence and return the licence document to the licence holder (if satisfied that the holder continues to meet the requirements of [regulation 7.2](#DLM7309848)); or
 - (b) cancel the licence under [regulation 7.8](#DLM7309854).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7.6(6)(a)(i): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7309853"></a>
 
@@ -2838,11 +2864,11 @@ If WorkSafe grants a controlled substance licence under this Part, it must enter
 
 (5) In addition, the following persons may search the register for the following purposes:
 
-- (a) an individual, or a person with the written consent of an individual, for the purpose of obtaining information about that individual under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) an individual, or a person with the written consent of an individual, for the purpose of obtaining information about that individual under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - (b) an approved person, for a purpose that—
   - (i) is necessary to prevent or reduce a serious and imminent threat to the health or safety of any person; or
   - (ii) is necessary for the enforcement of the Act or these regulations or the conduct of proceedings for an offence against the Act or these regulations; or
-  - (iii) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (iii) has been authorised by the Privacy Commissioner under [section 30](../../../act/public/2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020; or
   - (iv) is necessary to plan for responses to any workplace emergency.
 
 (6) In subclause (5)(b), **approved person** means—
@@ -2851,6 +2877,13 @@ If WorkSafe grants a controlled substance licence under this Part, it must enter
 - (b) the Commissioner of Police:
 - (c) the chief executive of Fire and Emergency New Zealand:
 - (d) the chief executive of the New Zealand Security Intelligence Service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7.13(5)(a): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 7.13(5)(b)(iii): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7309862"></a>
 
@@ -19111,6 +19144,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 Family Violence Act 2018 (2018 No 46): [section 259(2)](../../../act/public/2018/46-family-violence-act-2018.md#LMS113400)
 
