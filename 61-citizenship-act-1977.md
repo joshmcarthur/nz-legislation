@@ -9,9 +9,9 @@ assent: "1977-12-01"
 
 # Citizenship Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/61-citizenship-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/61-citizenship-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/61-citizenship-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/61/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 1 December 1977
 
@@ -746,11 +746,11 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 <a id="DLM444014"></a>
 
-#### 26A Disclosure of citizenship information to certain specified agencies for certain purposes
+#### 26A Disclosure of citizenship information to certain agencies for certain purposes
 
-(1) The purpose of this section is to authorise the disclosure of citizenship information to certain specified agencies for certain purposes.
+(1) The purpose of this section is to authorise the disclosure of citizenship information to certain agencies for certain purposes.
 
-(2) The Secretary and the chief executive of a specified agency listed in the first column of [Schedule 4](#DLM444045) may enter into an agreement for the disclosure by the Secretary to the chief executive of citizenship information only for the purpose described in the second column in relation to the specified agency.
+(2) The Secretary and the chief executive of an agency listed in the first column of [Schedule 4](#DLM444045) may enter into an agreement for the disclosure by the Secretary to the chief executive of citizenship information only for the purpose described in the second column in relation to the agency.
 
 (3) For the purposes of subsection (2), an agreement made in relation to citizenship information to be used to verify whether a person is eligible to hold a New Zealand passport, must be entered into by the Secretary in his or her capacity as the holder of citizenship information with himself or herself in the capacity as the holder of information under the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432).
 
@@ -760,18 +760,27 @@ A person who ceases to be a New Zealand citizen shall not thereby be discharged 
 
 (5A) Despite anything in this section, the Secretary may disclose information about a person's citizenship status or the citizenship status of a person's parent or parents to the Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 for the purpose of recording that person's citizenship status on his or her birth record.
 
-(6) In this section,—
+(5B) On or after 1 December 2020, no information may be supplied under this section except under—
 
-**citizenship information** means information held by the Secretary that relates to the acquisition or loss of citizenship by, or the citizenship status of, any person; and includes information as to any change of identity or gender
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an information matching agreement entered into under [subpart 4](../2020/31-privacy-act-2020.md#LMS23666) of Part 7 of the Privacy Act 2020; or
+- (c) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
-**specified agency** has the meaning given to it by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(6) In this section, **citizenship information**—
+
+- (a) means information held by the Secretary that relates to the acquisition or loss of citizenship by, or the citizenship status of, any person; and
+- (b) includes information as to any change of identity or gender.
 
 <details><summary>Amendment history</summary>
 
 - Section 26A: inserted, 27 September 2001, by [section 3](../2001/58-citizenship-amendment-act-2001.md#DLM110985) of the Citizenship Amendment Act 2001 (2001 No 58).
+- Section 26A heading: amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 26A(1): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 26A(2): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 26A(5A): inserted, on 21 April 2005, by [section 12(2)](../2005/43-citizenship-amendment-act-2005.md#DLM346757) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Section 26A(5A): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 26A(6) **citizenship information**: amended, on 21 April 2005, by [section 12(1)](../2005/43-citizenship-amendment-act-2005.md#DLM346757) of the Citizenship Amendment Act 2005 (2005 No 43).
+- Section 26A(5B): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 26A(6): replaced, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1054,17 +1063,18 @@ So help me God.
 
 <a id="DLM444045"></a>
 
-## Schedule 4 Disclosure of information to specified agencies
+## Schedule 4 Disclosure of information to agencies
 
 [s 26A](#DLM444014)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4: inserted, on 27 September 2001, by [section 4](../2001/58-citizenship-amendment-act-2001.md#DLM110991) of the Citizenship Amendment Act 2001 (2001 No 58).
+- Schedule 4 heading: amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
-| **Specified agency** | **Purpose** |
+| **Agency** | **Purpose** |
 | --- | --- |
 | Department of Internal Affairs | To verify whether a person is eligible to hold a New Zealand passport |
 | Registrar-General appointed under [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 | For the Registrar-General to be satisfied whether or not a person is a New Zealand citizen |
@@ -1075,6 +1085,7 @@ So help me God.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Schedule 4: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Schedule 4: amended, on 21 April 2005, by [section 15](../2005/43-citizenship-amendment-act-2005.md#DLM346763) of the Citizenship Amendment Act 2005 (2005 No 43).
 - Schedule 4: amended (with effect on 1 October 2001), on 2 August 2003, pursuant to [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
@@ -1155,6 +1166,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 190](../2020/31-privacy-act-2020.md#LMS23664)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 6](../2019/56-statutes-amendment-act-2019.md#LMS58908)
 
