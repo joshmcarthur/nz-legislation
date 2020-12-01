@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 6 June 2014
 
@@ -7501,7 +7501,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (2) The information is—
 
-- (a) personal information as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (a) personal information as defined in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (b) information about a food business that includes, to avoid doubt, confidential information or commercially sensitive information, or both.
 
 (3) The agencies are those that perform functions under, or administer, any of the following Acts:
@@ -7549,6 +7549,7 @@ The chief executive must enter the outcome of each review of a decision describe
 
 <details><summary>Amendment history</summary>
 
+- Section 368(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 368(3)(g): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 368(3)(l): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
@@ -7594,13 +7595,19 @@ The chief executive must enter the outcome of each review of a decision describe
 
 (2) The information that may be disclosed is—
 
-- (a) personal information, as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), that is supplied or obtained under or for the purposes of this Act; and
+- (a) personal information, as defined in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), that is supplied or obtained under or for the purposes of this Act; and
 - (b) information about a food business that includes, to avoid doubt, confidential information or commercially sensitive information, or both.
 
 (3) The disclosure may be made only if—
 
 - (a) [section 371](#DLM2996510) is satisfied; or
 - (b) [section 373](#DLM2996512) is satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Section 370(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM2996510"></a>
 
@@ -10866,11 +10873,11 @@ In this schedule, unless the context otherwise requires,—
 
 (7) This clause is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-02-23
+2021-05-22
 
 [Food Act 2014](#DLM2995802)
 
-Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires or is revoked. Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020.
+Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires or is revoked. Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020.
 
 <details><summary>Amendment history</summary>
 
@@ -12074,6 +12081,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
