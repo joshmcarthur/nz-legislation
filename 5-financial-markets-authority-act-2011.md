@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2017-09-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 September 2017
+**Version as at:** 1 December 2020
 
 **Assent:** 18 April 2011
 
@@ -567,13 +567,19 @@ In any proceeding under this Act or any other enactment, a certificate purportin
   - (i) the law enforcement or regulatory agency in the performance or exercise of the law enforcement or regulatory agency's functions, powers, or duties under any enactment; or
   - (ii) the overseas regulator in the performance or exercise of the overseas regulator's functions, powers, or duties under foreign law.
 
-(2) However, the FMA may provide information, or a copy of a document, to an overseas regulator under this section only if the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(2) However, the FMA may provide information, or a copy of a document, to an overseas regulator under this section only if the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 (3) The FMA may use any information, or a copy of any document, provided to it by a law enforcement or regulatory agency under any enactment, or by an overseas regulator, in the FMA's performance or exercise of its functions, powers, or duties under this Act or any other enactment.
 
 (4) This section applies despite anything to the contrary in any contract, deed, or document.
 
 1978 No 103 [ss 17A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), [17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Power to act on requests of overseas regulators
 
@@ -601,7 +607,7 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 (1) The FMA may comply with a request under [section 31](#DLM3231707) only if the FMA is satisfied that—
 
 - (a) compliance will not substantially affect the performance of its other functions; and
-- (b) appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)); and
+- (b) appropriate protections are or will be in place for the purpose of maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)); and
 - (c) it is appropriate to do so after taking into account any matters the FMA thinks relevant.
 
 (2) The matters the FMA may take into account under subsection (1) include, without limitation,—
@@ -615,6 +621,12 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 1978 No 103 [s 69G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 32(1)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 ### Conditions
 
 <a id="DLM3231710"></a>
@@ -627,12 +639,18 @@ In any proceeding under this Act or any other enactment, a certificate purportin
 
 (3) Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, the use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided:
 - (d) payment of the costs incurred by the FMA in providing anything or in generally complying with a request.
 
 1978 No 103 [s 69H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3231711"></a>
 
@@ -814,9 +832,15 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 - (a) from the commencement of any inquiry, investigation, or other proceeding of the FMA to the end of that inquiry, investigation, or proceeding; or
 - (b) for any shorter period.
 
-(4) At the end of the inquiry, investigation, or proceeding, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) apply to any information or document or evidence that was the subject of the order under subsection (1).
+(4) At the end of the inquiry, investigation, or proceeding, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) apply to any information or document or evidence that was the subject of the order under subsection (1).
 
 1978 No 103 [s 69N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 44(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3231727"></a>
 
@@ -1082,12 +1106,13 @@ If the FMA applies for the leave of the High Court to commence proceedings under
 
 - (a) to the FMA; or
 - (b) as directed by the FMA in accordance with [section 59(3)](#DLM3565224); or
-- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) A person authorised under [section 52](#DLM3231742) who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $200,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 54(2): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1186,7 +1211,13 @@ Without limiting any other statutory protection from liability, no person is lia
 - (f) the publication or disclosure of the information or document is to a person who the FMA is satisfied has a proper interest in receiving the information or document; or
 - (g) the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-(4) The FMA must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (3)(f) unless the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(4) The FMA must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (3)(f) unless the FMA is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
+
+<details><summary>Amendment history</summary>
+
+- Section 59(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3565226"></a>
 
@@ -1198,7 +1229,7 @@ Without limiting any other statutory protection from liability, no person is lia
 
 (3) Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, the use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided.
 
@@ -1206,6 +1237,7 @@ Without limiting any other statutory protection from liability, no person is lia
 
 <details><summary>Amendment history</summary>
 
+- Section 60(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 60(4): amended, on 1 July 2013, by [section 413](81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1316,9 +1348,15 @@ This Part does not limit any power that the FMA or any other person has under an
 
 <a id="DLM3231759"></a>
 
-#### 66 Part does not limit Privacy Act 1993
+#### 66 Part does not limit Privacy Act 2020
 
-Nothing in this Part limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+Nothing in this Part limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Section 66: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3231760"></a>
 
@@ -1474,7 +1512,7 @@ In this subpart, unless the context otherwise requires,—
 - (h) the commencement, continuation, or enforcement of proceedings by or against the Commission may instead be commenced, continued, or enforced by or against the FMA without amendment to the proceedings; and
 - (i) the completion of a matter or thing that would, but for this section, have been completed by the Commission may be completed by the FMA.
 
-(2) The transfer of information from the Commission to the FMA under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The transfer of information from the Commission to the FMA under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (3) The disestablishment of the Commission does not, by itself, affect any of the following matters:
 
@@ -1483,6 +1521,12 @@ In this subpart, unless the context otherwise requires,—
 - (c) any other matter or thing arising out of the Commission’s performance or exercise, or purported performance or exercise, of its functions, powers, or duties under any enactment.
 
 (4) Despite subsection (1)(a), it is a function of the FMA to perform or exercise any functions, powers, or duties of the Commission that are necessary or desirable for it to perform or exercise, on a temporary basis, for the purpose of effectively managing the transition of functions from the Commission to the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Section 72(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3231782"></a>
 
@@ -1574,7 +1618,7 @@ Nothing effected or authorised by [sections 71 to 74](#DLM3231780)—
 - (c) the commencement, continuation, or enforcement of proceedings by or against the Government Actuary may instead be commenced, continued, or enforced by or against the chief executive of the department without amendment to the proceedings; and
 - (d) the completion of a matter or thing that would, but for this section, have been completed by the Government Actuary may be completed by the chief executive of the department.
 
-(3) The transfer of information from the Government Actuary to the FMA under subsection (1)(a), or from the Government Actuary to the department under subsection (2)(a), does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(3) The transfer of information from the Government Actuary to the FMA under subsection (1)(a), or from the Government Actuary to the department under subsection (2)(a), does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (4) The disestablishment of the office of the Government Actuary does not, by itself, affect any of the following matters:
 
@@ -1583,6 +1627,12 @@ Nothing effected or authorised by [sections 71 to 74](#DLM3231780)—
 - (c) any other matter or thing arising out of the Government Actuary’s performance or exercise, or purported performance or exercise, of his or her functions, powers, or duties under any enactment.
 
 (5) This section is subject to [section 80](#DLM3565228).
+
+<details><summary>Amendment history</summary>
+
+- Section 78(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3231789"></a>
 
@@ -3788,6 +3838,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971700)
 
