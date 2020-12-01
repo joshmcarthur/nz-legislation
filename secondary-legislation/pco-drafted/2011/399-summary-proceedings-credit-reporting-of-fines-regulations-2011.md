@@ -10,7 +10,9 @@ gazetted: "2011-11-03"
 
 # Summary Proceedings (Credit Reporting of Fines) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/399/en/2011-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/399-summary-proceedings-credit-reporting-of-fines-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/399/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,13 @@ At Wellington this 31st day of October 2011
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Summary Proceedings Act 1957, Her Excellency the Administrator of the Government makes the following regulations, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), Her Excellency the Administrator of the Government makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Courts made in accordance with [section 92I(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of that Act.
@@ -47,7 +55,7 @@ These regulations come into force on 13 February 2012.
 
 **Act** means the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742)
 
-**code** means the credit reporting code of practice (as defined in section 92A(1) of the Act)
+**code** means the credit reporting code of practice (as defined in [section 92A(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Act)
 
 **recorded defendant** means a defendant who is recorded in the fines enforcement records as having a default balance
 
@@ -60,7 +68,7 @@ These regulations come into force on 13 February 2012.
 - (e) previous addresses (if any):
 - (f) driver licence number (if any) as defined in the code.
 
-(2) Unless the context otherwise requires, a term that is defined in the [Act](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) and used, but not defined, in these regulations has the meaning given to it by the Act.
+(2) Unless the context otherwise requires, a term that is defined in the Act and used, but not defined, in these regulations has the meaning given to it by the Act.
 
 <a id="DLM4131821"></a>
 
@@ -74,7 +82,7 @@ These regulations come into force on 13 February 2012.
 
 (1) The purpose of this regulation is to—
 
-- (a) specify a class of persons that come within paragraph (b) of the definition of recognised user in section 92A(1) of the Act; and
+- (a) specify a class of persons that come within paragraph (b) of the definition of recognised user in [section 92A(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Act; and
 - (b) identify agencies that are members of that class as recognised users.
 
 (2) The class referred to in subclause (1) is the class of persons—
@@ -84,32 +92,39 @@ These regulations come into force on 13 February 2012.
   - (ii) could have credit information disclosed to them under rule 11(2)(b) of the code if they enter into a subscriber agreement required by the code; and
 - (b) that require information contained in a fine status response in order to assess the creditworthiness of any person.
 
-(3) Agencies that are members of the class specified in subclause (2) are recognised users for the purposes of sections 92A to [92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act.
+(3) Agencies that are members of the class specified in subclause (2) are recognised users for the purposes of [sections 92A to 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Act.
 
 <a id="DLM4131824"></a>
 
 #### 5 Criteria for authorising agencies as recognised users
 
-(1) The purpose of this regulation is to prescribe the criteria that, under paragraph (c) of the definition of recognised user in section 92A(1) of the Act, the Minister for Courts must take into account in considering an application from an agency (the **applicant**) to be authorised as a recognised user.
+(1) The purpose of this regulation is to prescribe the criteria that, under paragraph (c) of the definition of recognised user in [section 92A(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Act, the Minister for Courts must take into account in considering an application from an agency (the **applicant**) to be authorised as a recognised user.
 
 (2) The criteria are as follows:
 
 - (a) the applicant requires information contained in a fine status response in order to assess the creditworthiness of any person:
-- (b) the applicant has appropriate measures in place for ensuring compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
-- (c) the applicant is not an undischarged bankrupt or subject to [subpart 4](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707) of Part 5 of the Insolvency Act 2006:
-- (d) the applicant has not been convicted of a crime involving dishonesty (as defined in [section 2(1)](../../../act/public/1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961) or of a crime committed overseas that, if committed in New Zealand, would be a crime involving dishonesty:
-- (e) the applicant has not, within 5 years before the date of the application, been found, in the opinion of the Privacy Commissioner, to have breached the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (b) the applicant has appropriate measures in place for ensuring compliance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
+- (c) the applicant is not an undischarged bankrupt or subject to [subpart 4 of Part 5 of the Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM387707):
+- (d) the applicant has not been convicted of a crime involving dishonesty (as defined in [section 2(1) of the Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327394)) or of a crime committed overseas that, if committed in New Zealand, would be a crime involving dishonesty:
+- (e) the applicant has not, within 5 years before the date of the application, been found, in the opinion of the Privacy Commissioner, to have breached the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - (f) the applicant has not, within 5 years before the date of the application, breached—
-  - (i) any provision of the [Act](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742) relating to credit reporting; or
+  - (i) any provision of the Act relating to credit reporting; or
   - (ii) any provision of these regulations; or
   - (iii) any provision of any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act:
-- (g) if the applicant was previously authorised as a recognised user, the applicant has not, within 5 years before the date of the application, failed to comply with any conditions or restrictions relating to access codes imposed under section 92C(2) of the Act.
+- (g) if the applicant was previously authorised as a recognised user, the applicant has not, within 5 years before the date of the application, failed to comply with any conditions or restrictions relating to access codes imposed under [section 92C(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(b): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 5(2)(e): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM4131826"></a>
 
 #### 6 Termination of status as recognised user
 
-(1) The purpose of this regulation is to provide for an agency's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that agency comes within the definition of recognised user in section 92A(1) of the Act.
+(1) The purpose of this regulation is to provide for an agency's status as a recognised user to be terminated by the Minister for Courts in specified circumstances, even though that agency comes within the definition of recognised user in [section 92A(1)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294431) of the Act.
 
 (2) The Minister for Courts may terminate an agency's status as a recognised user if—
 
@@ -144,9 +159,9 @@ These regulations come into force on 13 February 2012.
 
 #### 7 Circumstance when access code may be suspended immediately pending proposed cancellation
 
-(1) The purpose of this regulation is to prescribe the circumstance when an access code may be suspended immediately pending its proposed cancellation under section 92C(3) of the Act.
+(1) The purpose of this regulation is to prescribe the circumstance when an access code may be suspended immediately pending its proposed cancellation under [section 92C(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act.
 
-(2) The circumstance is where the chief executive has reasonable grounds to suspect that a recognised user has breached section 92F of the Act (which sets out restrictions on the disclosure and use by a recognised user of information contained in a fine status response).
+(2) The circumstance is where the chief executive has reasonable grounds to suspect that a recognised user has breached [section 92F](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294458) of the Act (which sets out restrictions on the disclosure and use by a recognised user of information contained in a fine status response).
 
 (3) If the circumstance in subclause (2) exists, the chief executive may suspend the access code issued to the recognised user immediately.
 
@@ -159,10 +174,10 @@ These regulations come into force on 13 February 2012.
 
 #### 8 Procedure for cancellation of access code
 
-(1) The purpose of this regulation is to prescribe, for the purposes of section 92C(3) of the Act, the procedure for the cancellation of an access code if the chief executive has reasonable grounds to suspect that a recognised user has—
+(1) The purpose of this regulation is to prescribe, for the purposes of [section 92C(3)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act, the procedure for the cancellation of an access code if the chief executive has reasonable grounds to suspect that a recognised user has—
 
 - (a) breached any provision of the Act relating to credit reporting or of these regulations or any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act; or
-- (b) failed to comply with any conditions or restrictions imposed under section 92C(2) of the Act.
+- (b) failed to comply with any conditions or restrictions imposed under [section 92C(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act.
 
 (2) The procedure for the cancellation of an access code referred to in subclause (1) is as follows:
 
@@ -174,7 +189,7 @@ These regulations come into force on 13 February 2012.
 - (d) if the chief executive decides to cancel the access code, the chief executive must give the recognised user a further written or electronic notice that—
   - (i) specifies the reason for the cancellation; and
   - (ii) states the date on which the cancellation takes effect; and
-  - (iii) summarises the effect of section 92C(4) of the Act (which states that the chief executive may issue to the recognised user another access code if the chief executive is satisfied that the access code should not have been cancelled or that any breach on the part of the recognised user is unlikely to recur).
+  - (iii) summarises the effect of [section 92C(4)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act (which states that the chief executive may issue to the recognised user another access code if the chief executive is satisfied that the access code should not have been cancelled or that any breach on the part of the recognised user is unlikely to recur).
 
 (3) If the chief executive decides not to cancel the access code issued to the recognised user, the chief executive must give the recognised user a further written or electronic notice of that decision.
 
@@ -243,7 +258,7 @@ A recognised user must keep each record evidencing the consent given by a query 
 
 #### 12 Criteria for assessing whether query subject's identifying particulars correspond with those of recorded defendant
 
-The criteria for assessing whether, under section 92E(1)(c) of the Act, the identifying particulars of a query subject in a fine status query correspond with those of a recorded defendant are as follows:
+The criteria for assessing whether, under [section 92E(1)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294457) of the Act, the identifying particulars of a query subject in a fine status query correspond with those of a recorded defendant are as follows:
 
 - (a) if applicable, the query subject's driver licence number and driver licence card number have been verified in accordance with the code or with [regulation 13](#DLM4127104); and
 - (b) the query subject's identifying particulars in the fine status query and the recorded defendant's relevant particulars shown in the fines enforcement records correspond in the manner described in [regulation 14](#DLM4127106) or [15](#DLM4127108) (as the case may be).
@@ -271,7 +286,7 @@ The criteria for assessing whether, under section 92E(1)(c) of the Act, the iden
 
 #### 14 Corresponding identifying particulars: individual
 
-(1) For the purposes of section 92E(1)(c) of the Act, the identifying particulars of a query subject that is an individual included in a fine status query may be taken to correspond with those of a recorded defendant if, in a case where the details of the defendant's driver licence are not recorded or do not match,—
+(1) For the purposes of [section 92E(1)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294457) of the Act, the identifying particulars of a query subject that is an individual included in a fine status query may be taken to correspond with those of a recorded defendant if, in a case where the details of the defendant's driver licence are not recorded or do not match,—
 
 - (a) either of the following applies:
   - (i) the query subject's full name corresponds with the recorded defendant's full name, former name, or alias:
@@ -283,7 +298,7 @@ The criteria for assessing whether, under section 92E(1)(c) of the Act, the iden
   - (iii) any of the query subject's previous addresses corresponds with the recorded defendant's current address:
   - (iv) any of the query subject's previous addresses corresponds with any of the recorded defendant's previous addresses.
 
-(2) For the purposes of section 92E(1)(c) of the Act, the identifying particulars of a query subject that is an individual included in a fine status query may be taken to correspond with those of a recorded defendant if, in a case where the details of the defendant's driver licence are recorded,—
+(2) For the purposes of [section 92E(1)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294457) of the Act, the identifying particulars of a query subject that is an individual included in a fine status query may be taken to correspond with those of a recorded defendant if, in a case where the details of the defendant's driver licence are recorded,—
 
 - (a) the query subject's driver licence number matches exactly the recorded defendant's driver licence number; and
 - (b) either of the following applies:
@@ -294,7 +309,7 @@ The criteria for assessing whether, under section 92E(1)(c) of the Act, the iden
 
 #### 15 Corresponding identifying particulars: non-individual
 
-For the purposes of section 92E(1)(c) of the Act, the identifying particulars of a query subject that is not an individual included in a fine status query may be taken to correspond with those of a recorded defendant if—
+For the purposes of [section 92E(1)(c)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294457) of the Act, the identifying particulars of a query subject that is not an individual included in a fine status query may be taken to correspond with those of a recorded defendant if—
 
 - (a) either of the following applies:
   - (i) the query subject's full name corresponds with the recorded defendant's full name:
@@ -311,7 +326,7 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 
 #### 16 Combining identifying particulars with fines enforcement records
 
-(1) For the purposes of section 92G of the Act, the chief executive may treat the identifying particulars of a query subject as diverging particulars under that section if—
+(1) For the purposes of [section 92G](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294459) of the Act, the chief executive may treat the identifying particulars of a query subject as diverging particulars under that section if—
 
 - (a) identifying particulars of the query subject correspond with those of the recorded defendant under [regulation 14](#DLM4127106) or [15](#DLM4127108) (as the case may be) or under subclause (2) or (3) (as the case may be); but
 - (b) 1 or more of the identifying particulars of the query subject diverge from those of the recorded defendant.
@@ -336,7 +351,7 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 
 #### 17 How fine status response may be disclosed to recognised user, etc
 
-(1) The purpose of this regulation is to prescribe, for the purposes of section 92E of the Act, how the chief executive may—
+(1) The purpose of this regulation is to prescribe, for the purposes of [section 92E](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294457) of the Act, how the chief executive may—
 
 - (a) send a fine status response to a recognised user that states that a query subject has a default balance and the amount of that balance; or
 - (b) send a fine status response to a recognised user that states that the identifying particulars of a query subject do not correspond with the relevant particulars of a recorded defendant; or
@@ -353,7 +368,7 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 - (a) hold that information separate from any other information; and
 - (b) not combine that information with any other information (whether in a written or an electronic form in a database).
 
-(2) If a recognised user or a credit reporter discloses information contained in a fine status response under section 92F(1)(a) or (2) of the Act, the recognised user or, as the case may be, the credit reporter must include the date of the fine status response in the information to be disclosed.
+(2) If a recognised user or a credit reporter discloses information contained in a fine status response under [section 92F(1)(a) or (2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294458) of the Act, the recognised user or, as the case may be, the credit reporter must include the date of the fine status response in the information to be disclosed.
 
 <a id="DLM4131844"></a>
 
@@ -363,12 +378,12 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 
 #### 19 Recognised users must keep fine status queries for audit purposes
 
-(1) For the purposes of section 92H of the Act, a recognised user must keep each fine status query that the recognised user submits to the chief executive for a period of not less than 2 years after the date on which it was submitted.
+(1) For the purposes of [section 92H](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294460) of the Act, a recognised user must keep each fine status query that the recognised user submits to the chief executive for a period of not less than 2 years after the date on which it was submitted.
 
 (2) However, a recognised user may dispose of every fine status query retained under subclause (1) after the earlier of—
 
 - (a) the date on which the period referred to in subclause (1) expires; and
-- (b) the date on which an audit under section 92H of the Act is completed in respect of that fine status query.
+- (b) the date on which an audit under [section 92H](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294460) of the Act is completed in respect of that fine status query.
 
 (3) Nothing in this regulation prevents a recognised user that is a credit reporter from keeping any identifying particulars contained in a fine status query as credit information under the code.
 
@@ -376,17 +391,17 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 
 #### 20 Recognised users must submit report to chief executive annually
 
-(1) For the purposes of section 92H of the Act, a recognised user must submit to the chief executive a report by no later than 30 September in each year for the period beginning on 1 July of the previous year and ending on 30 June of the year the report is submitted (the **applicable period**).
+(1) For the purposes of [section 92H](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294460) of the Act, a recognised user must submit to the chief executive a report by no later than 30 September in each year for the period beginning on 1 July of the previous year and ending on 30 June of the year the report is submitted (the **applicable period**).
 
 (2) The report must provide a reasonable assurance to the chief executive that, for the applicable period, the recognised user—
 
-- (a) had policies, internal procedures, and controls in place to give effect to the provisions of the Act relating to credit reporting, and of these regulations and any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act, and relating to any conditions imposed under section 92C(2) of the Act in respect of the issue of access codes; and
+- (a) had policies, internal procedures, and controls in place to give effect to the provisions of the Act relating to credit reporting, and of these regulations and any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act, and relating to any conditions imposed under [section 92C(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act in respect of the issue of access codes; and
 - (b) provided information and training to its staff to ensure compliance with the policies, internal procedures, and controls referred to in paragraph (a); and
-- (c) undertook monitoring activities to ensure its reasonable compliance with the provisions of the Act relating to credit reporting, and of these regulations and any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act, and relating to any conditions imposed under section 92C(2) of the Act in respect of the issue of access codes, including the following:
+- (c) undertook monitoring activities to ensure its reasonable compliance with the provisions of the Act relating to credit reporting, and of these regulations and any other regulations made under [section 92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Act, and relating to any conditions imposed under [section 92C(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294455) of the Act in respect of the issue of access codes, including the following:
   - (i) the recognised user followed the policies, internal procedures, and controls referred to in paragraph (a); and
   - (ii) information held by the recognised user was protected by reasonable security safeguards; and
   - (iii) the recognised user can demonstrate that the method for satisfying itself that the query subject consented to the submission of a fine status query is based on informed consent; and
-  - (iv) if the recognised user is a credit reporter, the recognised user can demonstrate compliance with section 92F(2) of the Act when disclosing and using information contained in a fine status response; and
+  - (iv) if the recognised user is a credit reporter, the recognised user can demonstrate compliance with [section 92F(2)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294458) of the Act when disclosing and using information contained in a fine status response; and
 - (d) investigated a breach of any agreement, or the policies, internal procedures, and controls referred to in paragraph (a) if the recognised user identified the breach during its systematic reviews, monitoring activities, or as a result of a complaint and, if appropriate, took prompt remedial action for the breach; and
 - (e) took prompt remedial action, if appropriate, if a deficiency was identified in the previous year's report.
 
@@ -394,7 +409,7 @@ For the purposes of section 92E(1)(c) of the Act, the identifying particulars of
 
 #### 21 Recognised users must make other records available for audit purposes
 
-For the purposes of section 92H of the Act, a recognised user must provide all or any of the following to the chief executive if requested to do so by the chief executive:
+For the purposes of [section 92H](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294460) of the Act, a recognised user must provide all or any of the following to the chief executive if requested to do so by the chief executive:
 
 - (a) records evidencing the consent given by query subjects to the submission of fine status queries:
 - (b) records of identifying particulars (except those disposed of in accordance with [regulation 10(2)](#DLM4128607)):
@@ -405,31 +420,28 @@ For the purposes of section 92H of the Act, a recognised user must provide all o
 
 #### 22 Timing of audits
 
-The chief executive may audit the records of recognised users under section 92H(1)(b) at any time.
+The chief executive may audit the records of recognised users under [section 92H(1)(b)](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM4294460) at any time.
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4131849"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 13 February 2012, prescribe various matters for the purposes of sections 92A to [92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the Summary Proceedings Act 1957 (the **principal Act**), as amended by the [Summary Proceedings Amendment Act 2011](../../../act/public/2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941).
-
-Sections 92A to [92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the principal Act authorise the routine disclosure of amounts of overdue penalties (**default balances**) to recognised users (generally credit reporting agencies) for inclusion in credit reports and other documents about the creditworthiness of individuals or organisations.
-
-Section 92B of the principal Act states that the purpose of the disclosure is to provide incentives to defendants who have default balances to pay or resolve the required payments in accordance with that Act. In order to achieve that purpose, sections 92C to [92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the principal Act authorise, among other things,—
-
-- the chief executive of the Ministry of Justice to disclose information about a person's default balance to recognised users to enable them to assess the creditworthiness of the person and to protect themselves against the possible subordination of their security interests; and
-- the chief executive of the Ministry of Justice to use information received from recognised users (for example, updated information about a person's address, employer, or occupation) to enhance the accuracy and completeness of fines enforcement records and, therefore, to facilitate the collection of fines.
-
-Sections 92A to [92I](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM3912964) of the principal Act underpin the other provisions in the [Summary Proceedings Amendment Act 2011](../../../act/public/2011/32-summary-proceedings-amendment-act-2011.md#DLM3557941) that allow a District Court to be given priority over a secured creditor for proceeds from the sale of seized property if the creditor could have used the new credit reporting legislative framework to discover that a default balance was owed by the defendant, before the creditor advanced money to the defendant to finance that property, and some or all of that default balance is still owing by the defendant when the property is seized.
-
-These regulations set out provisions that are required for the proper implementation and operation of the credit reporting measures in the principal [Act](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742), including the detailed framework governing the exchange of information between the Ministry of Justice and the credit industry for credit reporting purposes.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 November 2011.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Summary Proceedings (Credit Reporting of Fines) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
