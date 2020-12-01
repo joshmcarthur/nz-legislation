@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 October 1994
 
@@ -39,7 +39,7 @@ An Act to promote and protect the rights of health consumers and disability serv
 
 (2) Except as provided in subsection (3), this Act shall come into force on the day after the date on which it receives the Royal assent.
 
-(3) [Part 4](#DLM333950) and [sections 76(1)](#DLM334174), [76(2)](#DLM334174), [81(1)](#DLM334184), and [81(3)](#DLM334184) shall come into force on a date to be appointed by the Governor-General by Order in Council.
+(3) [Part 4](#DLM333950) and [sections 76(1)](#DLM334174), 76(2), [81(1)](#DLM334184), and 81(3) shall come into force on a date to be appointed by the Governor-General by Order in Council.
 
 <details><summary>Amendment history</summary>
 
@@ -510,7 +510,7 @@ The provisions of [Schedule 2](#DLM334193) shall have effect in relation to the 
 - (a) the principle that, except where any enactment or any provision of the Code otherwise provides, no health care procedure shall be carried out without informed consent:
 - (b) the duties and obligations of health care providers as they relate to the principle set out in paragraph (a):
 - (c) the rights of health consumers and disability services consumers, and the duties and obligations of health care providers and disability services providers, as they relate to—
-  - (i) matters of privacy (other than matters that may be the subject of a complaint under [Part 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 or matters to which [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act relates):
+  - (i) matters of privacy (other than matters that may be the subject of a complaint under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020 or matters to which [subpart 4](../2020/31-privacy-act-2020.md#LMS23666) of Part 7 of that Act relates):
   - (ii) health teaching and health research:
   - (iii) the provision of services that take into account the needs, values, and beliefs of different cultural, religious, social, and ethnic groups:
 - (d) the duties of health care providers and disability services providers as they relate to the measures (including the provision of interpreters) necessary to enable health consumers and disability services consumers to communicate effectively with health care providers and disability services providers:
@@ -522,6 +522,12 @@ The provisions of [Schedule 2](#DLM334193) shall have effect in relation to the 
 
 - (a) any matter relating to the rights of disability services consumers that the Commissioner considers is of particular importance to such consumers:
 - (b) any matter incidental or ancillary to the rights of health consumers or disability services consumers, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 20(1)(c)(i): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM333935"></a>
 
@@ -2055,6 +2061,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 3](../2020/6-abortion-legislation-act-2020.md#LMS237624)
 
