@@ -10,9 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (General Risk and Workplace Management) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2017-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2017
+**Version as at:** 1 December 2020
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
+These regulations are made under [sections 211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with [sections 213(3)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), [217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219), and [219](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977221) of that Act.
@@ -1116,7 +1116,7 @@ SR 1995/167 [rr 58](../1995/167-health-and-safety-in-employment-regulations-1995
   - (i) the worker has validated the information contained in the vet; or
   - (ii) the worker has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
 
-(2) In subclause (1), **adverse action** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) In subclause (1), **adverse action** has the same meaning as in [section 177](../../../act/public/2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020.
 
 (3) A PCBU who contravenes subclause (1) commits an offence and is liable on conviction,—
 
@@ -1124,6 +1124,12 @@ SR 1995/167 [rr 58](../1995/167-health-and-safety-in-employment-regulations-1995
 - (b) for any other person, to a fine not exceeding $50,000.
 
 1992 No 96 [s 13E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6727523"></a>
 
@@ -1178,5 +1184,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 Health and Safety at Work (Hazardous Substances) Regulations 2017 (LI 2017/131): [regulation 20.1](../2017/131-health-and-safety-at-work-hazardous-substances-regulations-2017.md#DLM7311106)
