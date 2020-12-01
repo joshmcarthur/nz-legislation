@@ -9,9 +9,9 @@ assent: "2011-05-19"
 
 # Auditor Regulation Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/21-auditor-regulation-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/21-auditor-regulation-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/21/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 1 December 2020
 
 **Assent:** 19 May 2011
 
@@ -1150,14 +1150,16 @@ The Registrar may refuse to accept a document received by the Registrar under th
 
 (3) The register may be searched for the following purposes:
 
-- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193):
 - (b) by a person for a purpose referred to in [section 40](#DLM3231474).
 
-(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 46(2)(d): amended, on 1 April 2014, by [section 128(2)](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740668) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 46(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 46(4): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2271,7 +2273,7 @@ Definition of **law enforcement or regulatory agency** in [section 4](5-financia
 
 <a id="DLM3616785"></a>
 
-#### [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) (1982 No 118)
+#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
 
 [Section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737): insert in their appropriate alphabetical order:
 
@@ -2438,6 +2440,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
