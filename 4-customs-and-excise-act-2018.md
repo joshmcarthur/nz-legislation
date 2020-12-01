@@ -9,9 +9,9 @@ assent: "2018-03-29"
 
 # Customs and Excise Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/4-customs-and-excise-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/4-customs-and-excise-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/4/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 29 March 2018
 
@@ -2447,29 +2447,35 @@ No person may interfere with a Customs-approved export seal that has been applie
 
 1996 No 27 [ss 54(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [54A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56(2)(a), (b), (2A), (2G)–(4), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [56A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
-2021-01-01
+2023-01-01
 
-[Customs Export Prohibition (Green-lipped Mussel Spat) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/209-customs-export-prohibition-green-lipped-mussel-spat-order-2019.md)
+[Customs Import Prohibition (Trout) Order 2021](../../../secondary-legislation/pco-drafted/2021/217-customs-import-prohibition-trout-order-2021.md#LMS531143)
 
-Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
 
-2021-01-01
+2023-01-01
 
-[Customs Import Prohibition (Coins and Bank Notes) Order 2019](../../../secondary-legislation/pco-drafted/2019/210-customs-import-prohibition-coins-and-bank-notes-order-2019.md#LMS240990)
+[Customs Export Prohibition (Strategic Goods) Order 2021](../../../secondary-legislation/pco-drafted/2021/216-customs-export-prohibition-strategic-goods-order-2021.md#LMS531263)
 
-Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
 
-2021-01-01
+2023-01-01
 
-[Customs Import Prohibition (Goods Produced by Prison Labour) Order 2019](../../../secondary-legislation/pco-drafted/2019/211-customs-import-prohibition-goods-produced-by-prison-labour-order-2019.md#LMS240928)
+[Customs Import Prohibition (Offensive Weapons) Order 2021](../../../secondary-legislation/pco-drafted/2021/215-customs-import-prohibition-offensive-weapons-order-2021.md#LMS532039)
 
-Revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
 
-2021-01-01
+2023-01-01
 
-[Customs Import Prohibition (High-power Laser Pointers) Order 2019](../../../secondary-legislation/pco-drafted/2019/294-customs-import-prohibition-high-power-laser-pointers-order-2019.md#LMS283355)
+[Customs Export Prohibition (Pounamu) Order 2021](../../../secondary-legislation/pco-drafted/2021/214-customs-export-prohibition-pounamu-order-2021.md#LMS531099)
 
-revoked at the close of 31 December 2020 unless earlier confirmed by an Act of Parliament
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
+
+2023-01-01
+
+[Customs Import Prohibition (Motor Vehicles) Order 2021](../../../secondary-legislation/pco-drafted/2021/213-customs-import-prohibition-motor-vehicles-order-2021.md#LMS531118)
+
+This order is a confirmable instrument and will be revoked at the close of 31 December 2022, unless confirmed by an Act of Parliament..
 
 <a id="DLM7039316"></a>
 
@@ -7105,7 +7111,7 @@ In this subpart,—
 - (a) collect any border information; and
 - (b) store any border information in a Joint Border Management System.
 
-(2) Information privacy principles 2 and 3 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 do not restrict the collection or storage of personal information under subsection (1).
+(2) Information privacy principles 2 and 3 in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 do not restrict the collection or storage of personal information under subsection (1).
 
 (3) A person who is required to provide any border information to Customs may comply with that requirement by providing the border information to the Ministry, or an agency other than Customs, acting under [section 41G](../1993/95-biosecurity-act-1993.md#DLM4417033) of the Biosecurity Act 1993.
 
@@ -7152,6 +7158,12 @@ In this subpart,—
 
 1996 No 27 [ss 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [282D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [282J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [282K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 302(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM7245183"></a>
 
 #### 303 Relationship between this Act and other law relating to information use and disclosure
@@ -7161,7 +7173,13 @@ In this subpart,—
 - (a) is authorised or required under any other enactment; or
 - (b) is permitted under any other enactment.
 
-(2) Nothing in the information privacy principles in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 limits the use or disclosure of personal information by Customs in the carrying out of its functions under this Act.
+(2) Nothing in the information privacy principles in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 limits the use or disclosure of personal information by Customs in the carrying out of its functions under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 303(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039665"></a>
 
@@ -7215,7 +7233,7 @@ In this subpart, unless the context otherwise requires,—
   - (ii) the Government Communications Security Bureau; and
   - (iii) the New Zealand Security Intelligence Service; and
   - (iv) Statistics New Zealand:
-- (b) a Crown agent named in [Part 1 of Schedule 1](../2004/115-crown-entities-act-2004.md#LMS117664) of the Crown Entities Act 2004:
+- (b) a Crown agent named in [Part 1](../2004/115-crown-entities-act-2004.md#DLM331114) of Schedule 1 of the Crown Entities Act 2004:
 - (c) an independent Crown entity named in [Part 3](../2004/115-crown-entities-act-2004.md#DLM331121) of Schedule 1 of the Crown Entities Act 2004:
 - (d) the New Zealand Police:
 - (e) the New Zealand Defence Force
@@ -7268,6 +7286,11 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
 
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) In this section,—
 
 **borrower** has the meaning given to that term in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
@@ -7279,6 +7302,12 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 **unpaid amount** has the meaning given to that term in [section 5](../2011/62-student-loan-scheme-act-2011.md#DLM3885511) of the Student Loan Scheme Act 2011.
 
 1996 No 27 [ss 280G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); 2011 No 62 [s 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423)
+
+<details><summary>Amendment history</summary>
+
+- Section 306(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039701"></a>
 
@@ -7305,6 +7334,11 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
 
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) In this section,—
 
 **financial support debt** means an amount, owing to the Commissioner, of—
@@ -7315,6 +7349,12 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 **serious default** means the state of having an amount of financial support debt due and owing to the Commissioner and satisfying criteria agreed by the Commissioner and the Privacy Commissioner in consultation with the chief executive.
 
 1996 No 27 [ss 280J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 307(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039706"></a>
 
@@ -7337,6 +7377,11 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (a) the frequency with which information may be supplied; and
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
+
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 (6) In this section,—
 
@@ -7364,6 +7409,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 <details><summary>Amendment history</summary>
 
+- Section 308(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 308(6) **benefit**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 308(6) **benefit** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 308(6) **department**: replaced, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
@@ -7392,6 +7438,11 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (a) may use that information for the purposes set out in subsections (3) and (4):
 - (b) may not supply that information to any other country without the prior written consent of the chief executive of the department, and that supply or consent may be subject to any conditions that the chief executive of the department considers appropriate to impose.
 
+(6A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (7) In this section,—
 
 **department** means the department for the time being responsible for the administration of the [Social Security Act 2018](32-social-security-act-2018.md#DLM6783102)
@@ -7404,6 +7455,7 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 
 - Section 309(1): amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 309(4): amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 309(6A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 309(7) **department**: amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 309(7) **social security agreement**: amended, on 26 November 2018, by [section 459](32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
@@ -7429,6 +7481,11 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (a) the frequency with which information may be supplied; and
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
+
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 (6) In this section,—
 
@@ -7457,6 +7514,12 @@ Nothing in this subpart limits, or prevents, the disclosure of information that 
 - (c) the warrant has not been withdrawn or executed.
 
 1996 No 27 [ss 280C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [280D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 310(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039729"></a>
 
@@ -7955,9 +8018,15 @@ A person must not access a registered user system, or transmit documents to, or 
 
 (4) The Director-General of Biosecurity may, for the purposes of any enactment, assign the same unique identifier to a person that has been assigned to that person by the chief executive under this section.
 
-(5) Information privacy principle 12(2) in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 does not restrict the power of the Director-General of Biosecurity under subsection (4).
+(5) Information privacy principle 13(2) in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 does not restrict the power of the Director-General of Biosecurity under subsection (4).
 
 1996 No 27 [s 133](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 326(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039777"></a>
 
@@ -8509,11 +8578,17 @@ The function of a Customs Appeal Authority is to sit as a judicial authority for
 - (d) the protection of border security:
 - (e) the protection of the health and safety of members of the public.
 
-(6) Information privacy principles 2 and 3 in section 6 of the Privacy Act 1993 do not restrict the powers of the chief executive and Customs under this section in relation to personal information.
+(6) Information privacy principles 2 and 3 in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 do not restrict the powers of the chief executive and Customs under this section in relation to personal information.
 
 (7) This section does not limit [section 354(1)(b)](#DLM7039809).
 
 1996 No 27 [ss 95A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md), [282A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 357(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7039818"></a>
 
@@ -16077,6 +16152,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16): [Part 1](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344542)
 
