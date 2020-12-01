@@ -9,9 +9,9 @@ assent: "2019-11-16"
 
 # Criminal Cases Review Commission Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/66/en/2020-04-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/66-criminal-cases-review-commission-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/66/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 April 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 16 November 2019
 
@@ -428,7 +428,13 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 
 (2) A person who wilfully contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $20,000.
 
-(3) This section does not affect an individual’s entitlement to request access to information under information privacy principle 6 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) This section does not affect an individual’s entitlement to request access to information under information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 35(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS90665"></a>
 
@@ -444,13 +450,19 @@ Nothing in this Act limits or affects the Royal prerogative of mercy.
 - (d) as part of a statement or report required to be made or provided under this Act; or
 - (e) in connection with the performance or exercise of the Commission’s functions, duties, or powers; or
 - (f) for the purposes of the Police or any other enforcement authority investigating an offence or deciding whether to prosecute an offence, provided that the disclosure is not, or would not be, prevented by some obligation of secrecy or limitation on disclosure (including an obligation or limitation imposed by an enactment) other than the obligation imposed by [section 35](#LMS90664); or
-- (g) in order to prevent or lessen a serious threat (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) to—
+- (g) in order to prevent or lessen a serious threat (as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) to—
   - (i) public health or public safety; or
   - (ii) the life or health of any individual.
 
 (3) The Commission may disclose information, or a member of the Commission may authorise the disclosure of information, if a person with the right to consent to disclosure of that information gives that consent.
 
 (4) A member or an employee of the Commission, or a specialist adviser to the Commission, may disclose information to any other member or employee of, or specialist adviser to, the Commission, for the purpose of performing their functions or duties or exercising their powers in that capacity.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(2)(g): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS90666"></a>
 
@@ -744,5 +756,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Criminal Cases Review Commission Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/12-criminal-cases-review-commission-act-commencement-order-2020.md#LMS312006) (LI 2020/12)
