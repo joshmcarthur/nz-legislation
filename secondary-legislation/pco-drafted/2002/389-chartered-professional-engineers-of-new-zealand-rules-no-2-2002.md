@@ -10,9 +10,9 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Institution of Professional Engineers New Zealand Incorporated.
 
-Pursuant to [section 40](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the Chartered Professional Engineers of New Zealand Act 2002, the Institution of Professional Engineers New Zealand Incorporated makes the following rules (which, in the case of the rules containing CPEng standards, have been prepared, and approved by the Chartered Professional Engineers Council, in accordance with [section 41](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144877) of that Act).
+Pursuant to [section 40](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144872) of the [Chartered Professional Engineers of New Zealand Act 2002](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380), the Institution of Professional Engineers New Zealand Incorporated makes the following rules (which, in the case of the rules containing CPEng standards, have been prepared, and approved by the Chartered Professional Engineers Council, in accordance with [section 41](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144877) of that Act).
 
 **Rules**
 
@@ -757,12 +757,13 @@ The Registration Authority must amend the register to—
 - (a) the time limit for an appeal under [sections 35](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144865) and [38](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144868) of the Act has expired without an appeal being made; or
 - (b) all appeals on the assessment decision are completed.
 
-(2) The Registration Authority may continue to hold 1 copy of the information after the dates in subclause (1) provided that it holds that information in compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) The Registration Authority may continue to hold 1 copy of the information after the dates in subclause (1) provided that it holds that information in compliance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Rule 42 heading: amended, on 1 January 2005, by [rule 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
 - Rule 42(2): substituted, on 1 January 2005, by [rule 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/413-chartered-professional-engineers-of-new-zealand-amendment-rules-2004.md) of the Chartered Professional Engineers of New Zealand Amendment Rules 2004 (SR 2004/413).
+- Rule 42(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1673,7 +1674,7 @@ The [Chartered Professional Engineers of New Zealand Rules 2002](https://github.
 
 #### 1 Initial registrations in progress at 1 January 2015
 
-If an application for registration is made prior to 1 January 2015 but no decision is made until after that date, the Registration Authority must rebate to the applicant any part of the registration application charge for which a rebate applies under [Schedule 2](#DLM4235826) (if not already rebated) as though the [Chartered Professional Engineers of New Zealand Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) had not been made.
+If an application for registration is made prior to 1 January 2015 but no decision is made until after that date, the Registration Authority must rebate to the applicant any part of the registration application charge for which a rebate applies under [Schedule 2](#DLM172598) (if not already rebated) as though the [Chartered Professional Engineers of New Zealand Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) had not been made.
 
 <a id="DLM172594"></a>
 
@@ -1828,15 +1829,21 @@ Pursuant to section 40(2) of the Chartered Professional Engineers of New Zealand
 
 **Rules**
 
+<a id="LMS172622"></a>
+
 #### 1 Title
 
 These rules are the [Chartered Professional Engineers of New Zealand Amendment Rules 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/408-chartered-professional-engineers-of-new-zealand-amendment-rules-2011.md).
+
+<a id="LMS172623"></a>
 
 #### 2 Commencement
 
 (1) Rule 20 comes into force on 1 January 2013.
 
 (2) The rest of these rules come into force on 1 January 2012.
+
+<a id="LMS172624"></a>
 
 #### 21 Transitional provisions
 
@@ -1875,6 +1882,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) (LI 2016/121)
 
