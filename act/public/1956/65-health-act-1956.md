@@ -9,9 +9,9 @@ assent: "1956-10-24"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 25 October 1956
 
@@ -713,7 +713,7 @@ The fact that any medical officer of health or any health protection officer exe
 
 In this section and [sections 22C to 22H](#DLM306636), unless the context otherwise requires,—
 
-**agency** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**agency** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **document** has the same meaning as in [section 2](../1982/156-official-information-act-1982.md#DLM64790) of the Official Information Act 1982
 
@@ -743,6 +743,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 - Section 22B: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22B: amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22B **agency**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22B **Crown health enterprise**: repealed, on 1 July 1998, by section 5(4) of the Health and Disability Services Amendment Act 1998 (1998 No 74).
 - Section 22B **disability services**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 22B **funder**: repealed, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
@@ -768,8 +769,8 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
   - (i) is required by any person specified in subsection (2); and
   - (ii) is required (or, in the case of the purpose set out in paragraph (j) of that subsection, is essential) for the purpose set out in that subsection in relation to the person so specified; or
 - (b) if that disclosure is permitted—
-  - (i) by or under a code of practice issued under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
-  - (ii) if no such code of practice applies in relation to the information, by any of the information privacy principles set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+  - (i) by or under a code of practice issued under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020; or
+  - (ii) if no such code of practice applies in relation to the information, by any of the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of that Act.
 
 (2) The persons and purposes referred to in subsection (1)(a) are as follows:
 
@@ -786,7 +787,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - (i) any employee of the New Zealand Transport Agency, for statistical or research purposes in relation to road safety or the environment:
 - (j) any employee of a district health board, for the purposes of exercising or performing any of that board's powers, duties, or functions under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
 
-(3) For the purposes of [principle 11(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, the disclosure of health information about an individual may be authorised—
+(3) For the purposes of information privacy principle 11(1)(c) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, the disclosure of health information about an individual may be authorised—
 
 - (a) by that individual personally, if he or she has attained the age of 16 years; or
 - (b) by a representative of that individual.
@@ -797,6 +798,8 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 
 - Section 22C: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22C(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(1)(b)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 22C(1)(b)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22C(2)(a): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 22C(2)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 22C(2)(b): amended, on 30 June 2002, by [section 186](../2002/9-sentencing-act-2002.md#DLM137267) of the Sentencing Act 2002 (2002 No 9).
@@ -807,6 +810,7 @@ In this section and [sections 22C to 22H](#DLM306636), unless the context otherw
 - Section 22C(2)(h): replaced, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 22C(2)(i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 22C(2)(j): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22C(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 22C(4): inserted, on 4 January 2017, by [section 6](../2016/35-health-protection-amendment-act-2016.md#DLM6459803) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 
 </details>
@@ -863,17 +867,17 @@ The Minister may, at any time, by notice in writing, require a district health b
 
 - (a) that person has a lawful excuse for not disclosing that information; or
 - (b) where the information is requested by someone other than the individual about whom it is held (not being a representative of that individual), the holder of the information has reasonable grounds for believing that that individual does not wish the information to be disclosed; or
-- (c) refusal is authorised by a code of practice issued under [section 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (c) refusal is authorised by a code of practice issued under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020.
 
 (3) For the purposes of subsection (2)(a), neither—
 
 - (a) the fact that any payment due to the holder of any information or to any other person has not been made; nor
 - (b) the need to avoid prejudice to the commercial position of the holder of any information or of any other person; nor
-- (c) the fact that disclosure is not permitted under any of the information privacy principles set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993—
+- (c) the fact that disclosure is not permitted under any of the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020—
 
 shall constitute a lawful excuse for not disclosing information under this section.
 
-(4) Where any person refuses to disclose health information in response to a request made under this section, the person whose request is refused may make a complaint to the Privacy Commissioner under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and that Part of that Act, so far as applicable and with all necessary modifications, shall apply in relation to that complaint as if the refusal to which the complaint relates were a refusal to make information available in response to an information privacy request within the meaning of that Act.
+(4) Where any person refuses to disclose health information in response to a request made under this section, the person whose request is refused may make a complaint to the Privacy Commissioner under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020, and that Part of that Act, so far as applicable and with all necessary modifications, shall apply in relation to that complaint as if the refusal to which the complaint relates were a refusal to make information available in response to an information privacy request within the meaning of that Act.
 
 (5) Nothing in subsection (4) limits any other remedy that is available to any person who is aggrieved by any refusal to disclose information under this section.
 
@@ -881,6 +885,9 @@ shall constitute a lawful excuse for not disclosing information under this secti
 
 - Section 22F: replaced, on 1 July 1993, by section 2 of the Health Amendment Act (No 2) 1993 (1993 No 32).
 - Section 22F(1): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
+- Section 22F(2)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 22F(3)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 22F(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5145,7 +5152,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 
 (8) If the Director-General so requires, the medical officer of health must send him or her a copy of all or any of the directions given by the medical officer of health under this section.
 
-(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+(9) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), if a person requires another person to provide information under this section,—
 
 - (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
 - (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
@@ -5153,6 +5160,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 <details><summary>Amendment history</summary>
 
 - Section 92I: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92I(9): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5197,7 +5205,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 
 (8) If the Director-General so requires, the medical officer of health must send him or her a copy of all or any of the directions given by the medical officer of health under this section.
 
-(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+(9) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), if a person requires another person to provide information under this section,—
 
 - (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
 - (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
@@ -5205,6 +5213,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 <details><summary>Amendment history</summary>
 
 - Section 92J: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92J(9): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5254,7 +5263,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 
 (8) The medical officer of health must send to the Director-General a copy of every direction given under this section.
 
-(9) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+(9) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), if a person requires another person to provide information under this section,—
 
 - (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
 - (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
@@ -5262,6 +5271,7 @@ Measures applied to an individual under this Part must not be applied longer tha
 <details><summary>Amendment history</summary>
 
 - Section 92K: replaced, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92K(9): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5431,11 +5441,12 @@ A medical officer of health may at any time, by notice to the individual concern
 
 #### 92U Confidentiality
 
-Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained under a direction under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), information provided or obtained under a direction under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 92U: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92U: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5954,11 +5965,12 @@ The consultation under [section 92ZO](#DLM7086360) may, at the discretion of the
 
 #### 92ZS Confidentiality
 
-Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained under an order under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), information provided or obtained under an order under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 92ZS: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZS: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6235,9 +6247,9 @@ Contact tracing, in respect of an individual with an infectious disease or suspe
 - (c) any business or other organisation that the individual has dealt with:
 - (d) an event co-ordinator or other person likely to have a list of persons attending an event.
 
-(3) A person referred to in subsection (2) must provide information in response to a request made under subsection (1) despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) A person referred to in subsection (2) must provide information in response to a request made under subsection (1) despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-(4) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if a person requires another person to provide information under this section,—
+(4) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), if a person requires another person to provide information under this section,—
 
 - (a) the person required to provide the information must comply with the requirement and be advised that the information must be provided for the effective management of infectious diseases; and
 - (b) nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
@@ -6245,6 +6257,8 @@ Contact tracing, in respect of an individual with an infectious disease or suspe
 <details><summary>Amendment history</summary>
 
 - Section 92ZZF: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZZF(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 92ZZF(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6257,11 +6271,12 @@ Contact tracing, in respect of an individual with an infectious disease or suspe
 - (a) transmitted the infectious disease to the contact; or
 - (b) exposed the contact to the risk of contracting the infectious disease.
 
-(2) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information provided or obtained by a contact tracer under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
+(2) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), information provided or obtained by a contact tracer under this Part may not be used or disclosed by anyone except for the effective management of infectious diseases, but nothing in this section limits the right of an individual to access or disclose information about him or her under that Act or any other Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 92ZZG: inserted, on 4 January 2017, by [section 11](../2016/35-health-protection-amendment-act-2016.md#DLM6223037) of the Health (Protection) Amendment Act 2016 (2016 No 35).
+- Section 92ZZG(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -9742,6 +9757,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Infectious and Notifiable Diseases Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/31-infectious-and-notifiable-diseases-order-no-2-2020.md#LMS321203) (LI 2020/31)
 
