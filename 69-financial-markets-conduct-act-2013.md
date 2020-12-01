@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 13 September 2013
 
@@ -12755,9 +12755,15 @@ Each register established under this schedule (the **register**) must be kept by
 - (b) a person, for the purpose of advising another person in connection with any of the purposes referred to in this subclause:
 - (c) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual.
 
-(4) A person who searches the register for personal information in breach of this clause must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under section 66(1)(a)(i) of that Act.
+(4) A person who searches the register for personal information in breach of this clause must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
 1978 No 103 [s 43S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12(4): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Miscellaneous
 
@@ -14267,6 +14273,18 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
 
+2024-05-02
+
+[Financial Markets Conduct Amendment Regulations 2020](../../../secondary-legislation/pco-drafted/2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314184)
+
+See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
+
+2024-05-02
+
+[Financial Service Providers (Registration) Regulations 2020](../../../secondary-legislation/pco-drafted/2020/316-financial-service-providers-registration-regulations-2020.md#LMS252643)
+
+See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or earlier by OIC.
+
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 90: inserted, on 9 April 2019, by [section 59(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
@@ -14290,6 +14308,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
