@@ -10,9 +10,9 @@ gazetted: "2008-07-24"
 
 # Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These rules are administered by the Ministry of Justice.
 
-Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) of the Lawyers and Conveyancers Act 2006, the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
+Pursuant to [sections 94](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366122) and [95](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366123) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the New Zealand Law Society, with the approval of the Minister of Justice and after consultation in accordance with [section 100](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM366128) of that Act, makes the following rules.
 
 <a id="DLM1437809"></a>
 
@@ -414,10 +414,16 @@ the lawyer must immediately report the matter to the Law Society and, unless it 
 
 (4.4) A lawyer has no proprietary interest in a client and must not exert undue pressure on a client not to terminate a retainer or to re-engage the lawyer after termination of the retainer.
 
-- (4.4.1) Subject to any statutory provisions to the contrary, upon changing lawyers a client has the right either in person or through the new lawyer to uplift all documents, records, funds, or property held on the client's behalf. The former lawyer must act upon any written request to uplift documents without undue delay subject only to any lien (footnote: A lien is a legal claim of a person against the property of another person that secures the payment of a debt or the fulfilment of an obligation owed by the other person.) that the former lawyer may claim. (footnote: This rule does not limit any legal rights that a client may have to copies of documents, for example under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).)
+- (4.4.1) Subject to any statutory provisions to the contrary, upon changing lawyers a client has the right either in person or through the new lawyer to uplift all documents, records, funds, or property held on the client's behalf. The former lawyer must act upon any written request to uplift documents without undue delay subject only to any lien (footnote: A lien is a legal claim of a person against the property of another person that secures the payment of a debt or the fulfilment of an obligation owed by the other person.) that the former lawyer may claim. (footnote: This rule does not limit any legal rights that a client may have to copies of documents, for example under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).)
 - (4.4.2) If the matter in issue is urgent, the former lawyer who holds a lien over documents must make the documents available to the client's new lawyer on receipt of an undertaking from the new lawyer that the former lawyer’s fee will be paid in priority to the fee of the new lawyer.
 - (4.4.3) Where a client changes lawyers, and funds, documents, or property of the former client are the subject of an undertaking given by the former lawyer to a third party, the former lawyer may decline to release the funds, documents, or property concerned to the new lawyer or client until the former lawyer is discharged from the undertaking to the third party.
 - (4.4.4) Subject to the former lawyer’s legal right to a lien, the interests of the client must be foremost in facilitating the transfer of the client’s documents and records.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 4.4.1 footnote 6: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 (4.5) Rule 4.4 and this rule do not prevent—
 
@@ -1345,6 +1351,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827815) (LI 2016/157)
 
