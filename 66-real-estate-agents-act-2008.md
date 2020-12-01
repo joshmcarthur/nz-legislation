@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Real Estate Agents Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/66-real-estate-agents-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/66-real-estate-agents-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/66/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 16 September 2008
 
@@ -719,7 +719,7 @@ The applicant must advertise the application for a licence in the prescribed man
 
 <details><summary>Amendment history</summary>
 
-- Section 41(3): inserted, on 5 December 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/129-securities-act-overseas-issuersaudit-requirement-exemption-notice-2013.md) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
+- Section 41(3): inserted, on 5 December 2013, by [section 5](../2013/129-real-estate-agents-amendment-act-2013.md#DLM5624109) of the Real Estate Agents Amendment Act 2013 (2013 No 129).
 
 </details>
 
@@ -1144,7 +1144,13 @@ The Registrar may at any time make any amendments to the register that are neces
 
 #### 70 When search constitutes interference with privacy of individual
 
-A person who searches the register for a purpose that is not a purpose set out in [section 64](#DLM1152045) must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as if that person has breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+A person who searches the register for a purpose that is not a purpose set out in [section 64](#DLM1152045) must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 70: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1152053"></a>
 
@@ -1389,9 +1395,15 @@ A Committee—
 
 (2) Subsection (1) does not require a person to provide any information or produce any document that would be privileged in a court of law.
 
-(3) No person is required to produce to the Committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than this Act, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(3) No person is required to produce to the Committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than this Act, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 2003 No 48 [s 78](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203884)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1152072"></a>
 
@@ -3181,6 +3193,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
