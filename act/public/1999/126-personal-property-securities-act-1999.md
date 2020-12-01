@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Personal Property Securities Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/126-personal-property-securities-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/126-personal-property-securities-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/126/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 14 October 1999
 
@@ -439,7 +439,7 @@ The car in which a replacement motor is installed.
 
 **perfected security interest**, in relation to a security interest, means the security interest is perfected by possession or by registration or is temporarily perfected, as the case may be
 
-**personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **personal property** includes chattel paper, documents of title, goods, intangibles, investment securities, money, and negotiable instruments
 
@@ -556,6 +556,7 @@ A loan by a bank for the purchase of a car where the loan is secured over the ca
 - Section 16(1) **greenhouse gas**: inserted, on 24 November 2009, by [section 4(2)](../2009/55-personal-property-securities-amendment-act-2009.md#DLM2498318) of the Personal Property Securities Amendment Act 2009 (2009 No 55).
 - Section 16(1) **investment security** paragraph (a): substituted, on 26 September 2008, by [section 81(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131412) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 16(1) **investment security** paragraph (a)(i): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 16(1) **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 16(1) **registered trader**: inserted, on 15 December 2003, by [section 145](../2003/12-motor-vehicle-sales-act-2003.md#DLM188945) of the Motor Vehicle Sales Act 2003 (2003 No 12).
 - Section 16(1) **related company**: inserted, on 15 April 2004, by [section 5](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244539) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 16(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -3600,7 +3601,7 @@ The register may be searched only by reference to the following criteria:
 
 A search of the register may be carried out only by the following persons for the following purposes:
 
-- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193):
 - (b) a debtor or secured party for a purpose that relates to the debtor's or secured party's security interest in respect of which a financing statement has been registered:
 - (c) a person for the purpose of—
   - (i) establishing whether or not personal property that is to be purchased or otherwise dealt with by the person is subject to a security interest:
@@ -3621,6 +3622,7 @@ A search of the register may be carried out only by the following persons for th
 
 <details><summary>Amendment history</summary>
 
+- Section 173(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 173(c)(iia): inserted, on 15 April 2004, by [section 25(1)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244576) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 173(c)(iv): added, on 15 April 2004, by [section 25(2)](../2004/30-personal-property-securities-amendment-act-2004.md#DLM244576) of the Personal Property Securities Amendment Act 2004 (2004 No 30).
 - Section 173(j): amended, on 15 December 2005, by [section 4](../2005/110-personal-property-securities-amendment-act-2005.md#DLM362258) of the Personal Property Securities Amendment Act 2005 (2005 No 110).
@@ -3633,9 +3635,13 @@ A search of the register may be carried out only by the following persons for th
 
 #### 174 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with [sections 171 to 173](#DLM47608) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out in accordance with [sections 171 to 173](#DLM47608) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
-Personal Property Security Act 1993 s 48(1), (2) (New Brunswick)
+<details><summary>Amendment history</summary>
+
+- Section 174: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM47616"></a>
 
@@ -4527,6 +4533,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 10](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85720)
 
