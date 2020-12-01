@@ -9,9 +9,9 @@ assent: "1995-03-31"
 
 # Births, Deaths, Marriages, and Relationships Registration Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/16/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Former title:** Births, Deaths, and Marriages Registration Act 1995
 
@@ -85,7 +85,7 @@ In this Act, unless the context otherwise requires,—
 
 **adoption information** means information relating to an adoption; and, in relation to any adoption, means information relating to that adoption
 
-**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**approved information sharing agreement** and **information sharing agreement** have the meanings given to them by section 138 of the Privacy Act 2020
 
 **birth** includes a still-birth; but does not include a miscarriage
 
@@ -199,7 +199,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 
 **prescribed fee** includes a fee calculated or ascertained in accordance with regulations made under this Act
 
-**Privacy Commissioner** means the Privacy Commissioner holding that office under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner holding that office under [section 13](../2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020
 
 **record** includes to cause to be recorded
 
@@ -238,6 +238,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 <details><summary>Amendment history</summary>
 
 - Section 2 **approved information sharing agreement** and **information sharing agreement**: inserted, on 22 August 2017, by [section 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887860) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
+- Section 2 **approved information sharing agreement** and **information sharing agreement**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2 **celebrant**: substituted, on 26 April 2005, by [section 38(1)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
 - Section 2 **Chief Archivist**: amended, on 21 April 2005, by [section 67(1)](../2005/40-public-records-act-2005.md#DLM346105) of the Public Records Act 2005 (2005 No 40).
 - Section 2 **civil union certificate**: inserted, on 26 April 2005, by [section 38(2)](../2004/102-civil-union-act-2004.md#DLM323459) of the Civil Union Act 2004 (2004 No 102).
@@ -261,6 +262,7 @@ and, in relation to any marriage, means a marriage certificate containing regist
 - Section 2 **name change information**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **non-disclosure direction**: inserted, on 22 August 2017, by [section 11](../2017/42-enhancing-identity-verification-and-border-processes-legislation-act-2017.md#DLM6887860) of the Enhancing Identity Verification and Border Processes Legislation Act 2017 (2017 No 42).
 - Section 2 **Privacy Commissioner**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 2 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2 **record**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **register**: substituted, on 24 January 2009, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 2 **source document**: inserted, on 24 January 2009, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -2226,7 +2228,7 @@ In [sections 74 to 75G](#DLM364734),—
 
 #### 75E Public sector agencies may search access register
 
-(1) Despite [section 75A(2)(a)](#DLM1806039), a public sector agency (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) may request the Registrar-General to provide a copy of all entries made in the access register in relation to any person if it is necessary to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences).
+(1) Despite [section 75A(2)(a)](#DLM1806039), a public sector agency (within the meaning of section 7(1) of the Privacy Act 2020) may request the Registrar-General to provide a copy of all entries made in the access register in relation to any person if it is necessary to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences).
 
 (2) The Registrar-General must comply with a request under subsection (1) as soon as practicable after it is made.
 
@@ -2235,6 +2237,7 @@ In [sections 74 to 75G](#DLM364734),—
 <details><summary>Amendment history</summary>
 
 - Section 75E: inserted, on 24 January 2009, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 75E(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2469,11 +2472,11 @@ In [sections 74 to 75G](#DLM364734),—
 
 <a id="DLM364750"></a>
 
-#### 78A Disclosure of birth information, death information, marriage information, civil union information, and name change information to certain specified agencies for certain purposes
+#### 78A Disclosure of birth information, death information, marriage information, civil union information, and name change information to certain agencies for certain purposes
 
-(1) The purpose of this section is to authorise the disclosure of birth information, death information, marriage information, civil union information, and name change information to certain specified agencies for certain purposes.
+(1) The purpose of this section is to authorise the disclosure of birth information, death information, marriage information, civil union information, and name change information to certain  agencies for certain purposes.
 
-(2) The Registrar-General and the chief executive of a specified agency listed in the first column of [Schedule 1A](#DLM364792) may enter into an agreement for the disclosure by the Registrar-General to the chief executive of any information described in the second column of that schedule in relation to the specified agency only for the purpose described in the third column of that schedule in relation to the information.
+(2) The Registrar-General and the chief executive of an agency listed in the first column of [Schedule 1A](#DLM364792) may enter into an agreement for the disclosure by the Registrar-General to the chief executive of any information described in the second column of that schedule in relation to the agency only for the purpose described in the third column of that schedule in relation to the information.
 
 (3) An agreement entered into under subsection (2) may be varied by the Registrar-General and the chief executive.
 
@@ -2481,22 +2484,34 @@ In [sections 74 to 75G](#DLM364734),—
 
 (4A) [Sections 74](#DLM364734), [75A(2)(b)](#DLM1806039), [75B(2)](#DLM1806040), and [75D(2)](#DLM1806042) do not apply if this section applies.
 
-(5) In this section, **specified agency** has the meaning given to it by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4B) On or after 1 December 2020, no information may be supplied under this section except under—
 
-(6) In this section, a reference to the **chief executive of a specified agency** means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
+- (a) an information matching agreement entered into under Part 10 of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an information matching agreement entered into under [subpart 4](../2020/31-privacy-act-2020.md#LMS23666) of Part 7 of the Privacy Act 2020; or
+- (c) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
+(5) *\[Repealed\]*
+
+(6) In this section, a reference to the **chief executive of an agency** means, in the case of the Government Superannuation Fund Authority or the National Provident Fund, a reference to the Board of the Government Superannuation Fund Authority or, as the context requires, the Board of Trustees of the National Provident Fund.
 
 <details><summary>Amendment history</summary>
 
 - Section 78A: inserted, on 27 September 2001, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/56-births-deaths-and-marriages-registration-amendment-act-2001.md) of the Births, Deaths, and Marriages Registration Amendment Act 2001 (2001 No 56).
+- Section 78A heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 78A heading: amended, on 24 January 2009, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A heading: amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 78A(1): amended, on 24 January 2009, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(1): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
+- Section 78A(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 78A(4): amended, on 27 February 2013, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/3-births-deaths-marriages-and-relationships-registration-amendment-act-2013.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2013 (2013 No 3).
 - Section 78A(4): amended, on 24 January 2009, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 78A(4): amended, on 26 April 2005, by [section 46](../2004/102-civil-union-act-2004.md#DLM323483) of the Civil Union Act 2004 (2004 No 102).
 - Section 78A(4A): inserted, on 24 January 2009, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A(4B): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 78A(5): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 78A(6): added, on 24 January 2009, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 78A(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2576,27 +2591,13 @@ In [sections 74 to 75G](#DLM364734),—
 
 #### 78B Information matching to trace unregistered births
 
-(1) The purpose of this section is to authorise the Registrar-General to obtain information from the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) (the **department**) in order to assist in locating and contacting the mothers of children whose births are unregistered so that their births may be registered.
-
-(2) The Registrar-General may request the department to supply the postal address and residential address (if different from the postal address) of a person—
-
-- (a) in respect of whom that information is held for the purposes of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102); and
-- (b) who the Registrar-General has grounds to believe may be the mother of a child whose birth is unregistered.
-
-(3) No request may be made unless—
-
-- (a) there is an agreement between the department and the Registrar-General in accordance with [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
-- (b) the request is in accordance with the agreement.
-
-(4) The Registrar-General may cause a comparison to be made between information supplied as a result of a request under this section and other information held by the Registrar-General for the purposes of this Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 78B: inserted, on 24 January 2009, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 78B(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 78B(2)(a): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 78B: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1806406"></a>
 
@@ -3358,17 +3359,18 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <a id="DLM364792"></a>
 
-## Schedule 1A Disclosure of information to specified agencies
+## Schedule 1A Disclosure of information to agencies
 
 [s 78A](#DLM364750)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1A: substituted, on 24 January 2009, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Schedule 1A heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
-| **Specified agency** | **Type of information** | **Purpose** |
+| **Agency** | **Type of information** | **Purpose** |
 | --- | --- | --- |
 | Accident Compensation Corporation | Birth information and name change information | To verify the identity of a claimant, and a claimant's eligibility or continuing eligibility for a benefit |
 |  | Marriage information, civil union information, and name change information | To verify a claimant's change of name |
@@ -3395,6 +3397,7 @@ The enactments specified in [Schedule 2](#DLM365014) are hereby repealed.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 1A: amended, on 1 April 2015, by [section 36(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837656) of the Child Support Amendment Act 2013 (2013 No 12).
 - Schedule 1A: amended, on 5 December 2013, by [section 5](../2013/127-passports-amendment-act-2013.md#DLM5623912) of the Passports Amendment Act 2013 (2013 No 127).
 - Schedule 1A: amended, on 13 June 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
@@ -3578,6 +3581,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Family Violence (Amendments) Act 2018 (2018 No 47): [sections 33](../2018/47-family-violence-amendments-act-2018.md#LMS113499), [34](../2018/47-family-violence-amendments-act-2018.md#LMS113501)
 
