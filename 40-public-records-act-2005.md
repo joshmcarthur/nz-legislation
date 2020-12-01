@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Public Records Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/40-public-records-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/40-public-records-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/40-public-records-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 April 2005
 
@@ -685,7 +685,7 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 
 - (a) the Chief Archivist considers that the public record is suitable to be discharged; and
 - (b) the public record is an open access record that is not in current use; and
-- (c) the release of the public record is consistent with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (c) the release of the public record is consistent with the principles of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (d) the public record is not subject to a request under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
 - (e) the administrative head of the controlling public office agrees to the public record being discharged; and
 - (f) the person to whom the public record is to be discharged is not a Minister of the Crown, the Chief Archivist, an employee in the department, the Archives Council, a member of the Archives Council, or an employee of the controlling public office.
@@ -696,7 +696,7 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 - (b) the administrative head of the controlling public office agrees to the class of public records being discharged; and
 - (c) the Chief Archivist and the administrative head have entered into an agreement for the discharge of the class of public records on a record by record basis; and
 - (d) there are appropriate procedures to ensure that a record is discharged only to the person who is the subject of the information, or to the duly authorised agent of that person; and
-- (e) the discharge of the class of records is consistent with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (e) the discharge of the class of records is consistent with the principles of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) A public record that is discharged—
 
@@ -707,7 +707,9 @@ If the administrative head of a controlling public office satisfies the Chief Ar
 
 <details><summary>Amendment history</summary>
 
+- Section 25(1)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 25(1)(f): amended, on 1 February 2011, by [section 14](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431131) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 25(2)(e): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1031,11 +1033,12 @@ Despite [section 66(b)](#DLM346104) (which repeals [Part 17](../1974/66-local-go
 
 (7) A restriction on public access to a public record must be noted in the public access register, in accordance with [section 19(1)(d)](#DLM345733).
 
-(8) Every controlling public office is responsible for dealing with requests for official information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and requests for personal information under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(8) Every controlling public office is responsible for dealing with requests for official information under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and requests for personal information under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 44(6): amended, on 1 February 2011, by [section 16](../2010/133-public-records-amendment-act-no-2-2010.md#DLM3431133) of the Public Records Amendment Act (No 2) 2010 (2010 No 133).
+- Section 44(8): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1604,6 +1607,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Intelligence and Security Act 2017 (2017 No 10): [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475)
 
