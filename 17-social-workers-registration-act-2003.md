@@ -9,9 +9,9 @@ assent: "2003-04-09"
 
 # Social Workers Registration Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2019-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/17-social-workers-registration-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/17-social-workers-registration-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/17/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 May 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 9 April 2003
 
@@ -1217,7 +1217,7 @@ The Board must take all practicable steps to ensure that copies of all competenc
   - (i) the Board has directed that the information be disclosed to the other person; or
   - (ii) the other person has asked for it.
 
-(2) Subsection (1) does not affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) Subsection (1) does not affect the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) Subsection (4) applies to all information, statements, and admissions relating to the conduct of a person undertaking a competence assessment (whether that conduct occurred before or during the assessment) that—
 
@@ -1228,6 +1228,12 @@ The Board must take all practicable steps to ensure that copies of all competenc
 
 - (a) may be used or disclosed for any purpose other than the purposes of the competence assessment during which it was disclosed or made; or
 - (b) is admissible against the person who disclosed or made it, or any other person, in any proceedings in any court or before a person acting judicially.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Fitness to practise and serious misconduct
 
@@ -1979,11 +1985,12 @@ A professional conduct committee may appoint a legal adviser, who—
 (3) A person who receives a production notice is not required to produce any paper, document, record, or thing—
 
 - (a) if it would be privileged in a court of law; or
-- (b) if disclosure would breach an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+- (b) if disclosure would breach an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 <details><summary>Amendment history</summary>
 
 - Section 68B: inserted, on 28 February 2019, by [section 95](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396692) of the Social Workers Registration Legislation Act 2019 (2019 No 3).
+- Section 68B(3)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5106,6 +5113,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Social Workers Registration Legislation Act 2019 (2019 No 3): [Part 1](../2019/3-social-workers-registration-legislation-act-2019.md#DLM7396619)
 
