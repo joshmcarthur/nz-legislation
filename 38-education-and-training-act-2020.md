@@ -9,9 +9,9 @@ assent: "2020-07-31"
 
 # Education and Training Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/38-education-and-training-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/38-education-and-training-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/38-education-and-training-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 31 July 2020
 
@@ -62,7 +62,7 @@ This Act is the Education and Training Act 2020.
 - (b) the statement of national education and learning priorities:
 - (c) the statement of expectations for agencies serving the system:
 - (d) the strategies for tertiary education and international education:
-- (e) Te Tiriti o Waitangi:
+- (e) [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
 - (f) the defined terms used in this Act:
 - (g) the transitional and savings provisions needed for this Act:
 - (h) the extent to which this Act binds the Crown.
@@ -88,7 +88,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (a) provides New Zealanders and those studying in New Zealand with the skills, knowledge, and capabilities that they need to fully participate in the labour market, society, and their communities; and
 - (b) supports their health, safety, and well-being; and
 - (c) assures the quality of the education provided and the institutions and educators that provide and support it; and
-- (d) honours Te Tiriti o Waitangi and supports Māori-Crown relationships.
+- (d) honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and supports Māori-Crown relationships.
 
 1989 No 80 [ss 145AAA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [160](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [377](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md); 1992 No 55 [s 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md)
 
@@ -118,7 +118,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (c) to instil, in each child and young person, an appreciation of the importance of—
   - (i) the inclusion of different groups and persons with different personal characteristics:
   - (ii) diversity, cultural knowledge, identity, and the different official languages:
-  - (iii) Te Tiriti o Waitangi and te reo Māori.
+  - (iii) [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and te reo Māori.
 
 (5) Before issuing a statement, the Minister must comply with subsection (6) and consult those involved in early childhood education, primary education, and secondary education that the Minister thinks fit to consult.
 
@@ -160,7 +160,7 @@ The purpose of this Act is to establish and regulate an education system that—
 - (a) serving the education system; and
 - (b) for which the Minister is responsible.
 
-(2) The statement must specify what those agencies must do to give effect to public service objectives (set out in any enactment) that relate to Te Tiriti o Waitangi.
+(2) The statement must specify what those agencies must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 (3) Before issuing the statement, the Ministers must consult Māori.
 
@@ -211,28 +211,28 @@ The purpose of this Act is to establish and regulate an education system that—
 
 #### 9 Te Tiriti o Waitangi
 
-(1) The main provisions of this Act that recognise and respect the Crown’s responsibility to give effect to Te Tiriti o Waitangi are—
+(1) The main provisions of this Act that recognise and respect the Crown’s responsibility to give effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) are—
 
-- (a) [section 4](#LMS170680), which states that the purpose of this Act includes establishing and regulating an education system that honours Te Tiriti o Waitangi and supports Māori-Crown relationships; and
-- (b) [section 5(4)(c)(iii)](#LMS261289), which provides that any statement of national education and learning priorities issued by the Minister must be consistent with objectives for early childhood, primary, and secondary education and learning that include instilling in each child and young person an appreciation of the importance of Te Tiriti o Waitangi and te reo Māori; and
-- (c) [section 6](#LMS274511), which provides that the Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purpose of providing equitable outcomes for all students, and after consulting with Māori, jointly issue and publish a statement that specifies what the agencies serving the education system, and for which the Minister is responsible, must do to give effect to public service objectives (set out in any enactment) that relate to Te Tiriti o Waitangi; and
-- (d) [section 127(1)(d)](#LMS274508), which provides that one of a board’s primary objectives in governing a school is to ensure that the school gives effect to Te Tiriti o Waitangi, including by—
+- (a) [section 4](#LMS170680), which states that the purpose of this Act includes establishing and regulating an education system that honours [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and supports Māori-Crown relationships; and
+- (b) [section 5(4)(c)(iii)](#LMS261289), which provides that any statement of national education and learning priorities issued by the Minister must be consistent with objectives for early childhood, primary, and secondary education and learning that include instilling in each child and young person an appreciation of the importance of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and te reo Māori; and
+- (c) [section 6](#LMS274511), which provides that the Minister and the Minister for Māori Crown Relations: Te Arawhiti may, for the purpose of providing equitable outcomes for all students, and after consulting with Māori, jointly issue and publish a statement that specifies what the agencies serving the education system, and for which the Minister is responsible, must do to give effect to public service objectives (set out in any enactment) that relate to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
+- (d) [section 127(1)(d)](#LMS274508), which provides that one of a board’s primary objectives in governing a school is to ensure that the school gives effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), including by—
   - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
   - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
   - (iii) achieving equitable outcomes for Māori students; and
 - (e) [subpart 6](#LMS171718) of Part 3, which provides for the establishment and operation of Kura Kaupapa Māori, Te Aho Matua, and te kaitiaki o Te Aho Matua; and
 - (f) [subpart 3](#LMS202419) of Part 4, which provides for the establishment and operation of wānanga; and
-- (g) clause 4(b) and (d) of [Schedule 13](#LMS253892), which provides that Te Pūkenga—New Zealand Institute of Skills and Technology must operate in a way that allows it to develop meaningful partnerships with Māori employers and communities and to reflect Māori-Crown partnerships to ensure that its governance, management, and operations give effect to Te Tiriti o Waitangi and to respond to the needs of, and improve outcomes for, Māori learners, whānau, hapū, and iwi.
+- (g) clause 4(b) and (d) of [Schedule 13](#LMS253892), which provides that Te Pūkenga—New Zealand Institute of Skills and Technology must operate in a way that allows it to develop meaningful partnerships with Māori employers and communities and to reflect Māori-Crown partnerships to ensure that its governance, management, and operations give effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and to respond to the needs of, and improve outcomes for, Māori learners, whānau, hapū, and iwi.
 
-(2) Other provisions related to Te Tiriti o Waitangi in the context of the regulation of the education system include—
+(2) Other provisions related to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) in the context of the regulation of the education system include—
 
 - (a) the definition of **school community** in [section 10(1)](#LMS171311), which includes a Māori community associated with a school; and
 - (b) [section 17(2)(a)](#LMS274559), which provides that before the Minister may approve a licence for an early childhood education and care centre, the Minister must take into account the availability of services in the area with different offerings, for example, the provision of te reo Māori; and
 - (c) [sections 278(2)(a)](#LMS267894), [320(1)(c)](#LMS253373), [325(1) and (3)](#LMS267753), [326(2)](#LMS267754), and [363(3)(b)](#LMS253764), which provide for Māori contribution to decision making in tertiary education and vocational education and training; and
-- (d) [section 281(1)(b)](#LMS202320), which provides that councils of institutions have a duty, in the performance of their functions and the exercise of their powers, to acknowledge the principles of Te Tiriti o Waitangi; and
+- (d) [section 281(1)(b)](#LMS202320), which provides that councils of institutions have a duty, in the performance of their functions and the exercise of their powers, to acknowledge the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (e) [section 315(f)](#LMS253355), which provides that one of the functions of Te Pūkenga—New Zealand Institute of Skills and Technology is to improve outcomes for Māori learners and Māori communities in collaboration with Māori and iwi partners and interested persons or bodies; and
 - (f) [section 402](#LMS172350), which provides that TEC comprises members appointed in accordance with [section 28(1)(a)](../2004/115-crown-entities-act-2004.md#DLM329954) of the Crown Entities Act 2004 after consultation with the Minister for Māori Development; and
-- (g) [section 476(4)(b)(v)](#LMS172255), which provides that when considering whether to appoint a person as a member of the Teaching Council, the Minister must have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including understanding of the partnership principles of Te Tiriti o Waitangi; and
+- (g) [section 476(4)(b)(v)](#LMS172255), which provides that when considering whether to appoint a person as a member of the Teaching Council, the Minister must have regard to the collective skills, experience, and knowledge making up the overall composition of the Teaching Council, including understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
 - (h) [section 597(2)(d)](#LMS242159), which provides that a good employer in the education service is an employer who operates an employment policy containing provisions requiring recognition of the aims and aspirations of Māori, the employment requirements of Māori, and the need for greater involvement of Māori in the education service.
 
 <details><summary>Amendment history</summary>
@@ -1352,7 +1352,7 @@ The purpose of this Part is to establish a schooling system that supports all le
 - (e) establishing and managing a network of State schools that allows every student to access quality schooling and provides choice about the types of education they receive; and
 - (f) regulating the teaching profession to ensure the quality of teaching in the schooling system, including (without limitation) setting standards for the registration of teachers; and
 - (g) providing for the efficient and effective administration of the schooling system; and
-- (h) honouring Te Tiriti o Waitangi and supporting Māori-Crown relationships that make a difference to learning; and
+- (h) honouring [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and supporting Māori-Crown relationships that make a difference to learning; and
 - (i) reflecting and integrating te reo Māori, tikanga Māori, mātauranga Māori, and te ao Māori in the schooling system.
 
 <a id="LMS171410"></a>
@@ -2387,7 +2387,7 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 - (c) setting out the steps to be taken by the principal and board, respectively, when a student has been stood down, suspended, excluded, or expelled:
 - (d) specifying the notices to be given when a decision not to lift a suspension, or a decision to extend a suspension or expel a student, is made and the particulars to be set out in each notice:
 - (e) specifying time limits within which specified things are to be done and the reports that are to be produced and the persons who are to produce them:
-- (f) providing reasonable measures (which must not be inconsistent with the Privacy Act 1993) to protect the privacy of individuals:
+- (f) providing reasonable measures (which must not be inconsistent with the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193)) to protect the privacy of individuals:
 - (g) providing for any other matters that the Secretary considers desirable in the interests of natural justice.
 
 (2) Before making any rules under this section, the Secretary must—
@@ -2399,6 +2399,12 @@ The purpose of [sections 79 to 89](#LMS176232) relating to the standing-down, su
 (3) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 1989 No 80 [s 18AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1)(f): amended, on 1 December 2020, by [section 667(3)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS171526"></a>
 
@@ -3100,7 +3106,7 @@ Other provisions relating to boards are set out in the following schedules:
   - (ii) gives effect to relevant student rights set out in this Act, the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791), and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211); and
   - (iii) takes all reasonable steps to eliminate racism, stigma, bullying, and any other forms of discrimination within the school; and
 - (c) the school is inclusive of, and caters for, students with differing needs; and
-- (d) the school gives effect to Te Tiriti o Waitangi, including by—
+- (d) the school gives effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834), including by—
   - (i) working to ensure that its plans, policies, and local curriculum reflect local tikanga Māori, mātauranga Māori, and te ao Māori; and
   - (ii) taking all reasonable steps to make instruction available in tikanga Māori and te reo Māori; and
   - (iii) achieving equitable outcomes for Māori students.
@@ -3780,7 +3786,7 @@ A board, by resolution, may specify additional standards of conduct for its memb
 - (b) a proper consideration of the matter; and
 - (c) the requirements of this section.
 
-(7) In this section, **just cause** includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of the council or the individual duties of members (depending on the seriousness of the breach).
+(7) In this section, **just cause** includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of board members or the individual duties of members (depending on the seriousness of the breach).
 
 1989 No 80 [ss 176C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), [176D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -5897,7 +5903,7 @@ The functions of an institution’s council are—
 (1) It is the duty of an institution’s council, in performing its functions and exercising its powers,—
 
 - (a) to strive to ensure that the institution attains the highest standards of excellence in education, training, and research:
-- (b) to acknowledge the principles of Te Tiriti o Waitangi:
+- (b) to acknowledge the principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834):
 - (c) to encourage the greatest possible participation by the communities served by the institution so as to maximise the educational potential of all members of those communities, with particular emphasis on groups in those communities that are under-represented among the students of the institution:
 - (d) to ensure that the institution does not discriminate unfairly against any person:
 - (e) to ensure that the institution operates in a financially responsible manner that ensures the efficient use of resources and maintains the institution’s long-term viability:
@@ -10072,7 +10078,7 @@ A review officer who exercises any power under [section 472](#LMS172341) must, b
   - (ii) governance:
   - (iii) leadership experience and skills:
   - (iv) financial skills:
-  - (v) understanding of the partnership principles of Te Tiriti o Waitangi.
+  - (v) understanding of the partnership principles of [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 1989 No 80 [Schedule 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 1
 
@@ -11810,7 +11816,7 @@ A teacher who is provided with a teacher’s residence in respect of the teacher
 
 (7) If land, interests in land, licences, permits, or rights created on terms and conditions wholly or partly set out in any Act are transferred to an institution under this section, and the Governor-General has by Order in Council declared that this subsection applies in respect of that land or those interests, licences, permits, or rights, then the terms and conditions set out in the Act (whether or not repealed) and that are specified in the order (with all necessary modifications) continue to apply in respect of that land or those interests, licences, permits, or rights after the transfer unless the institution and the holders of that land or those interests, licences, permits, or rights otherwise agree.
 
-(8) If any requirement has been made under section 168 of the Resource Management Act 1991 in respect of any work that has been transferred to an institution under this Act, the procedures specified in the Resource Management Act 1991 may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
+(8) If any requirement has been made under [section 168](../1991/69-resource-management-act-1991.md#DLM236221) of the Resource Management Act 1991 in respect of any work that has been transferred to an institution under this Act, the procedures specified in the Resource Management Act 1991 may be completed as if a Minister of the Crown continued to be financially responsible for the work and as if the work were a public work.
 
 1989 No 80 [s 206](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
@@ -13481,7 +13487,7 @@ The Governor-General may, by Order in Council made on the recommendation of the 
 
 - (a) authorising the chief executive of MSD, for the purposes of assessing the eligibility of any person for an allowance, to take into account the income of that person's parents, spouse, or partner:
 - (b) defining parent, spouse, and partner, and any related terms, for the purposes of the regulations:
-- (c) stating when and to what extent income referred to in paragraph (b) is to be taken into account.
+- (c) stating when and to what extent income referred to in paragraph (a) is to be taken into account.
 
 (10) In this section,—
 
@@ -14084,6 +14090,12 @@ In this schedule, unless the context otherwise requires,—
 (5) Any regulations made under this clause before 1 January 2023 are revoked on 1 January 2023.
 
 1989 No 80 [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) cl 73; 2018 No 4 [Schedule 1](../2018/4-customs-and-excise-act-2018.md#DLM7039958) cl 37; 2018 No 32 [cl 68](../2018/32-social-security-act-2018.md#DLM6784374)
+
+2023-01-01
+
+[Student Allowances Amendment Regulations 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/19-student-allowances-amendment-regulations-2021.md)
+
+refer to Schedule 1 clause 6(5) for revocation date (Doreen 25/2/2021)
 
 <a id="LMS277923"></a>
 
@@ -15505,7 +15517,7 @@ The Teaching Council must deregister a person if—
   - (iii) the status and currency of the person’s practising certificate; and
 - (b) the Ministry, in relation to regular teachers and relieving teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility (if any) for an allowance on the basis of their registration or practising certificate (if any).
 
-(2) For the purpose set out in subclause (1)(a), the Teaching Council may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the Secretary and the Teaching Council,—
+(2) For the purpose set out in subclause (1)(a), the Teaching Council may, in accordance with arrangements under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) previously agreed between the Secretary and the Teaching Council,—
 
 - (a) require the Secretary to supply any or all of the following information about any or all regular teachers and relieving teachers in receipt of salaries at payrolled schools:
   - (i) surname:
@@ -15519,7 +15531,7 @@ The Teaching Council must deregister a person if—
   - (ix) number of half-days employed in a teaching position in any calendar year; and
 - (b) compare the information supplied under paragraph (a) with the information contained in the register.
 
-(3) For the purpose set out in subclause (1)(b), the Secretary may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the Secretary and the Teaching Council,—
+(3) For the purpose set out in subclause (1)(b), the Secretary may, in accordance with arrangements under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) previously agreed between the Secretary and the Teaching Council,—
 
 - (a) require the Teaching Council to supply any or all of the following information about any or all people registered as teachers:
   - (i) surname:
@@ -15533,7 +15545,20 @@ The Teaching Council must deregister a person if—
   - (ix) registration or practising certificate classification; and
 - (b) compare the information supplied under paragraph (a) with the information held by the Ministry about regular teachers and relieving teachers in receipt of salaries at payrolled schools.
 
+(4) On or after 1 December 2020, no information may be supplied under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1989 No 80 [s 360](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 9(2): amended, on 1 December 2020, by [section 667(3)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3 clause 9(3): amended, on 1 December 2020, by [section 667(3)(c)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 3 clause 9(4): inserted, on 1 December 2020, by [section 667(4)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS171860"></a>
 
@@ -17516,12 +17541,23 @@ MSD may use the following information as specified:
 
 #### 7 Details of academic performance
 
-The Ministry may, on request by MSD, supply details of the academic performance of any person for the purpose of verifying—
+(1) The Ministry may, on request by MSD, supply details of the academic performance of any person for the purpose of verifying—
 
 - (a) the entitlement or eligibility of the person to or for any benefit, allowance, or student loan; or
 - (b) the amount of any benefit, allowance, or student loan to which any person is or was entitled or for which any person is or was eligible.
 
+(2) On or after 1 December 2020, no information may be supplied under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1989 No 80 [s 307D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 7(2): inserted, on 1 December 2020, by [section 667(5)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS276106"></a>
 
@@ -17532,7 +17568,7 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 - (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
 - (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
 
-(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the institution to supply any or all of the information set out in subclause (5) in respect of people—
+(2) For the purpose of this clause, the chief executive may, by notice in writing or electronically, require the institution to supply any or all of the information set out in subclause (5) in respect of people—
 
 - (a) who are (or were in any specified period) enrolled as students at the institution; or
 - (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the institution by the chief executive, together with the notice.
@@ -17563,11 +17599,26 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 
 (6) As soon as possible after the time or times specified in a requirement under subclause (3), an institution must supply the information required to the chief executive or any employee or agent of MSD authorised by the chief executive to receive the information.
 
-(7) Information supplied by an institution under subclause (6) must be in a form previously agreed between the institution and the chief executive, or, if they are unable to agree, settled by the Privacy Commissioner, and may include coded information.
+(7) Information supplied by an institution under subclause (6) must be in a form previously agreed between the institution and the chief executive under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193), or, if they are unable to agree, settled by the Privacy Commissioner, and may include coded information.
 
-(8) Section 104 of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in this section, the Privacy Commissioner, before seeking a report on any of the matters in [section 104(2)(a), (d), or (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 from an institution, must first seek a report on the matter from MSD.
+(8) [Section 182](31-privacy-act-2020.md#LMS23656) of the Privacy Act 2020 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in this section, the Privacy Commissioner, before seeking a report on any of the matters in [section 182(2)(a), (d), or (e)](31-privacy-act-2020.md#LMS23656) of the Privacy Act 2020 from an institution, must first seek a report on the matter from MSD.
+
+(9) On or after 1 December 2020, no information may be supplied under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 1989 No 80 [s 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 8(2): amended, on 1 December 2020, by [section 667(6)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 8(7): amended, on 1 December 2020, by [section 667(6)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(i)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 8(8): amended, on 1 December 2020, by [section 667(6)(c)(ii)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 8(9): inserted, on 1 December 2020, by [section 667(7)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS276108"></a>
 
@@ -17578,7 +17629,7 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 - (a) the entitlement or eligibility of any person to or for any benefit or allowance or student loan; or
 - (b) the amount of any benefit or allowance or student loan to which any person is or was entitled or for which any person is or was eligible.
 
-(2) For the purpose of this clause, the chief executive may, in accordance with arrangements under the Privacy Act 1993 previously agreed between the chief executive and any institution or, if they are unable to agree, settled by the Privacy Commissioner, by notice in writing or electronically require the private training establishment to supply any or all of the information set out in subclause (5) in respect of people—
+(2) For the purpose of this clause, the chief executive may, by notice in writing or electronically, require the private training establishment to supply any or all of the information set out in subclause (5) in respect of people—
 
 - (a) who are (or were in any specified period) enrolled as students at the private training establishment; or
 - (b) whose name and date of birth (being the name and date of birth of any person who is, or was during any specified period, receiving a benefit or allowance or student loan) is supplied to the private training establishment by the chief executive, together with the notice.
@@ -17609,11 +17660,26 @@ The Ministry may, on request by MSD, supply details of the academic performance 
 
 (6) As soon as possible after the time or times specified in a requirement under subclause (2), a private training establishment must supply the information required to the chief executive or any employee or agent of MSD authorised by the chief executive to receive the information.
 
-(7) Information supplied by a private training establishment under subclause (6) must be in a form previously agreed between the private training establishment and the chief executive or, if they are unable to agree, settled by the Privacy Commissioner, and may include coded information.
+(7) Information supplied by a private training establishment under subclause (6) must be in a form previously agreed between the private training establishment and the chief executive under the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193) or, if they are unable to agree, settled by the Privacy Commissioner, and may include coded information.
 
-(8) [Section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [clause 8](#LMS276106), the Privacy Commissioner, before seeking a report on any of the matters in [section 104(2)(a), (d), and (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 from a private training establishment, must first seek a report on the matter from MSD.
+(8) [Section 182](31-privacy-act-2020.md#LMS23656) of the Privacy Act 2020 applies as if subsection (1) of that section also provided that, in relation to the information matching programme in [clause 8](#LMS276106), the Privacy Commissioner, before seeking a report on any of the matters in [section 182(2)(a), (d), or (e)](31-privacy-act-2020.md#LMS23656) of the Privacy Act 2020 from a private training establishment, must first seek a report on the matter from MSD.
+
+(9) On or after 1 December 2020, no information may be supplied under this clause except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 1989 No 80 [s 235F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 9(2): amended, on 1 December 2020, by [section 667(8)(a)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 9(7): amended, on 1 December 2020, by [section 667(8)(b)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(i)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 9(8): amended, on 1 December 2020, by [section 667(8)(c)(ii)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 9 clause 9(9): inserted, on 1 December 2020, by [section 667(9)](#LMS272352) of the Education and Training Act 2020 (2020 No 38).
+
+</details>
 
 <a id="LMS281828"></a>
 
@@ -18467,7 +18533,7 @@ Subject to any other enactment, the Vice-Chancellors Committee may invest any of
     - (iii) align education and training delivery to support the unique social and economic goals of local communities; and
     - (iv) work towards equity for learners and staff of different genders, ethnicities, cultures, and abilities; and
   - (d) reflect Māori-Crown partnerships in order to—
-    - (i) ensure that its governance, management, and operations give effect to Te Tiriti o Waitangi; and
+    - (i) ensure that its governance, management, and operations give effect to [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834); and
     - (ii) recognise that Māori are key actors in regional social, environmental, and economic development; and
     - (iii) respond to the needs of and improve outcomes for Māori learners, whānau, hapū and iwi, and employers; and
   - (e) hold inclusivity and equity as core principles, recognising and valuing the diversity of all of its learners, and providing the unique types of support different learners need to succeed; and
@@ -20912,7 +20978,7 @@ In an election for parent representatives on a combined board,—
 
 (6) A parent representative who, in accordance with subclause (5), is to stand down at a mid-term election goes out of office at the close of the day before the day on which the successor takes office following the election.
 
-(7) A board that has a staggered election cycle may decide to revert to holding elections only in election years. In that case, at the next election held in an election year, all the parent representatives go out of office in accordance with [clause 8(7)](#LMS172421).
+(7) A board that has a staggered election cycle may decide to revert to holding elections only in election years. In that case, at the next election held in an election year, all the parent representatives go out of office in accordance with [clause 8(7)](#LMS177814).
 
 (8) For the purposes of subclause (2), if there is an odd number of parent representatives on the board, **half the number of its parent representatives** means the highest whole number less than half the total number of parent representatives.
 
@@ -23958,3 +24024,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](40-public-service-act-2020.md#LMS176959)
+
+Education and Training Act 2020 (2020 No 38): [section 667(3)-(9)](#LMS272352)
