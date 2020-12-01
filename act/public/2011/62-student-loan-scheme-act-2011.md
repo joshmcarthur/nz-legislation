@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 29 August 2011
 
@@ -4956,12 +4956,18 @@ A loan contract entered into by a borrower (whether before or after the commence
 
 (4) Subsection (2) applies despite any obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information.
 
+(5) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1992 No 141 [s 62A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 208(1): replaced, on 30 March 2013, by [section 37](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683007) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 208(1)(c): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 208(5): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7076,6 +7082,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 190](../2020/31-privacy-act-2020.md#LMS23664)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 2](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217791)
 
