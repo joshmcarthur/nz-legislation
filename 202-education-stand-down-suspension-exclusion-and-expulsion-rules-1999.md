@@ -10,9 +10,9 @@ gazetted: "1999-06-17"
 
 # Education (Stand-Down, Suspension, Exclusion, and Expulsion) Rules 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/202/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/202-education-stand-down-suspension-exclusion-and-expulsion-rules-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/202/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -263,11 +263,17 @@ A principal who has suspended a student must ensure that a report that contains 
 
 - (a) information on the procedures the board follows at suspension meetings; and
 - (b) advice that the student and the student's parents may attend the meeting and speak at it about the suspension; and
-- (c) those parts of the following that, in the board's opinion, it would have no ground to withhold if the student made a request for the following under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (c) those parts of the following that, in the board's opinion, it would have no ground to withhold if the student made a request for the following under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
   - (i) the principal's report to the board on the suspension; and
   - (ii) any other material about the suspension to be presented by the principal or the board at the meeting.
 
 (3) The material must be given to the student and the student's parents at a time that enables it to reach them at least 48 hours before the meeting (or within a shorter time agreed by all the parties).
+
+<details><summary>Amendment history</summary>
+
+- Rule 15(2)(c): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM288466"></a>
 
@@ -354,11 +360,17 @@ A principal who has suspended a student must ensure that a report that contains 
 
 - (a) information on the procedures the board follows at reconsideration meetings; and
 - (b) advice that the student and a parent of the student may attend the meeting and speak at it about the reconsideration of the suspension; and
-- (c) those parts of the following that, in the board's opinion, it would have no ground to withhold if the student made a request for the following under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (c) those parts of the following that, in the board's opinion, it would have no ground to withhold if the student made a request for the following under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
   - (i) the principal's report to the board on the reconsideration of the suspension; and
   - (ii) any other material about the reconsideration of the suspension to be presented by the principal or the board at the meeting.
 
 (3) The material must be given to the student and the parent at a time that enables it to reach them at least 48 hours before the meeting (or within a shorter time agreed by all the parties).
+
+<details><summary>Amendment history</summary>
+
+- Rule 20(2)(c): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM288475"></a>
 
@@ -415,3 +427,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
