@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 February 2012
 
@@ -176,7 +176,7 @@ In this Act, unless the context otherwise requires,—
 
 **other location** means a place, other than a NAIT location, where 1 or more NAIT animals are kept or held
 
-**personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **PICA** means a natural person or body corporate in day-to-day charge of a NAIT animal
 
@@ -213,6 +213,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **animal movement**: replaced, on 23 August 2018, by [section 4(1)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72281) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
 - Section 4 **other location**: inserted, on 23 August 2018, by [section 4(2)](../2018/26-national-animal-identification-and-tracing-amendment-act-2018.md#LMS72281) of the National Animal Identification and Tracing Amendment Act 2018 (2018 No 26).
+- Section 4 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 4 **PICA**: replaced, on 14 December 2019, by [section 5(2)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230980) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 4 **public sector organisation**: inserted, on 14 December 2019, by [section 5(1)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230980) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
 - Section 4 **registered location**: inserted, on 14 December 2019, by [section 5(1)](../2019/74-national-animal-identification-and-tracing-amendment-act-2019.md#LMS230980) of the National Animal Identification and Tracing Amendment Act 2019 (2019 No 74).
@@ -2510,7 +2511,7 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 (3) Every person commits an offence who, contrary to the provisions of this Act, knowingly accesses, uses, or discloses information on the NAIT information system that is—
 
-- (a) personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+- (a) personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (b) commercially sensitive within the meaning of [section 9(2)(b)(ii)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982.
 
 (4) Every person commits an offence who, in the circumstances set out in subclause (5),—
@@ -2818,11 +2819,11 @@ Any duty imposed on a NAIT officer under this Part may be carried out instead by
 
 (4) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [National Animal Identification and Tracing Act 2012](#DLM3430202)
 
-Schedule 2 clause 22A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) comes into force on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is renewed (by https://www.gazette.govt.nz/notice/id/2020-go4143) under section 7 of that Act.
+Schedule 2 clause 22A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006
 
 <details><summary>Amendment history</summary>
 
@@ -3180,6 +3181,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
