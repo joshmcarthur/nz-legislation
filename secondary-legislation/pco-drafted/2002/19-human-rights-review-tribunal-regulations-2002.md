@@ -10,9 +10,9 @@ gazetted: "2002-02-21"
 
 # Human Rights Review Tribunal Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/19-human-rights-review-tribunal-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/19/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 December 2020
 
 Silvia Cartwright, Governor-General
 
@@ -62,13 +62,13 @@ These regulations come into force on 21 March 2002.
 
 **Health and Disability Commissioner** means the Health and Disability Commissioner appointed under [section 8](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner appointed under [section 13](../../../act/public/2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020
 
 **proceedings**—
 
 - (a) means proceedings under—
   - (i) [section 92B](../../../act/public/1993/82-human-rights-act-1993.md#DLM304921) or [section 92E](../../../act/public/1993/82-human-rights-act-1993.md#DLM304929) or [section 97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act; or
-  - (ii) [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (ii) [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472), [98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473), [104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480), [105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482), [130](../../../act/public/2020/31-privacy-act-2020.md#LMS23523), or [131](../../../act/public/2020/31-privacy-act-2020.md#LMS23524) of the Privacy Act 2020; or
   - (iii) [section 50](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334107) or [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994; but
 - (b) does not include proceedings under [section 95](../../../act/public/1993/82-human-rights-act-1993.md#DLM304990) of the Act
 
@@ -83,6 +83,9 @@ SR 1996/226 r 2
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **Chairperson**: revoked, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 3(1) **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 3(1) **proceedings** paragraph (a)(ii): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 3(1) **proceedings** paragraph (a)(ii): amended, on 1 December 2020, by [regulation 4](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381826) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
 - Regulation 3(1) **Secretary**: amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Regulation 3(2): revoked, on 29 October 2019, by [regulation 4](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256111) of the Human Rights Review Tribunal Amendment Regulations 2019 (LI 2019/227).
 
@@ -144,14 +147,20 @@ The table referred to in [regulation 5(1)](#DLM110841) is as follows:
 |  | a person or persons against whom a complaint under [section 76(2)(a)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304679) of the Act has been made |
 |  | *or* |
 |  | a person who is the subject of an inquiry under [section 5(2)(h)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304276) of the Act |
-| Under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 | the Director of Human Rights Proceedings |
-| Under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 | the aggrieved individual |
+| Under [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472) of the Privacy Act 2020 | the Director of Human Rights Proceedings |
+| Under [section 98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473) of the Privacy Act 2020 | the aggrieved individual |
+| Under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) of the Privacy Act 2020 | the aggrieved individual |
+| Under [section 105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482) of the Privacy Act 2020 | the agency against which an access direction has been made |
+| Under [section 130](../../../act/public/2020/31-privacy-act-2020.md#LMS23523) of the Privacy Act 2020 | the Privacy Commissioner |
+| Under [section 131](../../../act/public/2020/31-privacy-act-2020.md#LMS23524) of the Privacy Act 2020 | the agency that has been issued with a compliance notice |
 | Under [section 50](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334107) of the Health and Disability Commissioner Act 1994 | the Director of Proceedings |
 | Under [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994 | the aggrieved person |
 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: amended, on 29 October 2019, by [regulation 6](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256115) of the Human Rights Review Tribunal Amendment Regulations 2019 (LI 2019/227).
+- Regulation 6 table: amended, on 1 December 2020, by [regulation 5](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381828) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 6 table: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -197,14 +206,33 @@ SR 1996/226 r 5(1)
 
 <a id="DLM110848"></a>
 
-#### 10 Proceedings under section 82 or section 83 of Privacy Act 1993
+#### 10 Proceedings under section 97, 98, 104, 105, 130, or 131 of the Privacy Act 2020
 
-The Tribunal may determine that proceedings under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 have been commenced by an application in writing made by, or on behalf of,—
+The Tribunal may determine that proceedings under [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472), [98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473), [104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480), [105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482), [130](../../../act/public/2020/31-privacy-act-2020.md#LMS23523), or [131](../../../act/public/2020/31-privacy-act-2020.md#LMS23524) of the Privacy Act 2020 have been commenced by an application in writing made by, or on behalf of,—
 
-- (a) the Director of Human Rights Proceedings, if the proceedings are brought under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; or
-- (b) the aggrieved individual, if he or she is entitled to bring the proceedings under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+- (a) the Director of Human Rights Proceedings, if the proceedings are brought under [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472) of that Act; or
+- (b) the aggrieved individual, if he or she is entitled to bring the proceedings under [section 98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473) of that Act; or
+- (c) the aggrieved individual, if the proceedings are brought under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) of that Act; or
+- (d) the agency against which an access direction has been made, if the proceedings are brought under [section 105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482) of that Act; or
+- (e) the Privacy Commissioner, if the proceedings are brought under [section 130](../../../act/public/2020/31-privacy-act-2020.md#LMS23523) of that Act; or
+- (f) the agency issued with a compliance notice, if the proceedings are brought under [section 131](../../../act/public/2020/31-privacy-act-2020.md#LMS23524) of that Act.
 
 SR 1996/226 r 5(2)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10 heading: amended, on 1 December 2020, by [regulation 6(1)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 10 heading: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 10: amended, on 1 December 2020, by [regulation 6(2)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 10: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 10(a): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 10(b): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 10(c): inserted, on 1 December 2020, by [regulation 6(3)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 10(d): inserted, on 1 December 2020, by [regulation 6(3)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 10(e): inserted, on 1 December 2020, by [regulation 6(3)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 10(f): inserted, on 1 December 2020, by [regulation 6(3)](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381829) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+
+</details>
 
 <a id="DLM110849"></a>
 
@@ -269,14 +297,23 @@ The table referred to in [regulation 12(b)(ii)](#DLM110851) is as follows:
 | Under [section 92B](../../../act/public/1993/82-human-rights-act-1993.md#DLM304921) or [97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act, brought by a person or body other than the Commission | the Commission |
 | Under [section 97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act, for a declaration under that section, brought by the Commission | the person whose act, omission, practice, requirement, or condition would be the subject of the declaration |
 | Under [section 97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act, for a declaration under that section, brought by a person who is the subject of an inquiry under [section 5(2)(h)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304276) of the Act | persons who the secretary considers should be notified of the proceedings because he or she knows that they are directly affected by the act, omission, practice, requirement, or condition that would be the subject of the declaration |
-| Under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, brought by the aggrieved individual | the Director of Human Rights Proceedings |
+| Under [section 98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473) of the Privacy Act 2020, brought by the aggrieved individual | the Director of Human Rights Proceedings |
 |  | *and* |
 |  | the Privacy Commissioner |
+| Under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) of the Privacy Act 2020, brought by the aggrieved individual | the Privacy Commissioner |
+| Under [section 105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482) of the Privacy Act 2020, brought by the agency against which an access direction has been made | the Privacy Commissioner |
 | Under [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994, brought by the aggrieved person | the Director of Proceedings |
 |  | *and* |
 |  | the Health and Disability Commissioner |
 
 SR 1996/226 r 6(c)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14 table: amended, on 1 December 2020, by [regulation 7](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381831) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 14 table: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Before any hearing
 
@@ -289,7 +326,7 @@ SR 1996/226 r 6(c)
 - (a) must, within 22 working days after the day on which the notice of proceeding is served on the defendant, file with the Ministry of Justice a statement of reply to the plaintiff’s claim;
 - (b) must serve a copy of the statement of reply on the plaintiff and any other party.
 
-(2) Despite subclause (1), in proceedings involving an alleged breach of information privacy principle 6 (set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) of the Privacy Act 1993, the Chairperson or a Deputy Chairperson may shorten the time for the filing of a statement of reply if, on an application for the purpose by the plaintiff in the proceedings, the Chairperson or a Deputy Chairperson is satisfied that the urgency of the case requires the Chairperson or a Deputy Chairperson to do so.
+(2) Despite subclause (1), in proceedings involving an alleged breach of information privacy principle 6 (set out in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342)) of the Privacy Act 2020, including proceedings under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) of that Act, the Chairperson or a Deputy Chairperson may shorten the time for the filing of a statement of reply if, on an application for the purpose by the plaintiff in the proceedings, the Chairperson or a Deputy Chairperson is satisfied that the urgency of the case requires the Chairperson or a Deputy Chairperson to do so.
 
 (3) A defendant who fails to file a statement of reply within the time required by or under subclause (1) or (2) may do so only with the leave of the Tribunal.
 
@@ -300,6 +337,8 @@ SR 1996/226 r 7
 <details><summary>Amendment history</summary>
 
 - Regulation 15(1)(a): replaced, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 15(2): amended, on 1 December 2020, by [regulation 8](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381832) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 15(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Regulation 15(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -311,7 +350,7 @@ SR 1996/226 r 7
 (1) Subject to decisions of the Tribunal, the Chairperson or a Deputy Chairperson may give any directions and do any other things—
 
 - (a) that are necessary or desirable for the proceedings to be heard, determined, or otherwise dealt with, as fairly, efficiently, simply, and speedily as is consistent with justice; and
-- (b) that are not inconsistent with the Act or, as the case requires, the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or the [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), or with these regulations.
+- (b) that are not inconsistent with the Act or, as the case requires, the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) or the [Health and Disability Commissioner Act 1994](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM333583), or with these regulations.
 
 (2) For example, the Chairperson or a Deputy Chairperson may direct that separate proceedings be heard, determined, or otherwise dealt with, together, if—
 
@@ -322,7 +361,7 @@ SR 1996/226 r 7
 (3) The provisions referred to in subclause (2) are—
 
 - (a) [section 92B](../../../act/public/1993/82-human-rights-act-1993.md#DLM304921) or [section 92E](../../../act/public/1993/82-human-rights-act-1993.md#DLM304929) or [section 97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act:
-- (b) [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
+- (b) [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472), [98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473), [104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480), [105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482), [130](../../../act/public/2020/31-privacy-act-2020.md#LMS23523), or [131](../../../act/public/2020/31-privacy-act-2020.md#LMS23524) of the Privacy Act 2020:
 - (c) [section 50](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334107) or [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994.
 
 SR 1996/226 r 8
@@ -330,7 +369,10 @@ SR 1996/226 r 8
 <details><summary>Amendment history</summary>
 
 - Regulation 16(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 16(1)(b): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Regulation 16(2): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 16(3)(b): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 16(3)(b): amended, on 1 December 2020, by [regulation 9](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381833) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
 
 </details>
 
@@ -344,7 +386,7 @@ SR 1996/226 r 8
 - (b) to determine whether or not it is necessary or desirable to give directions or do other things, under [regulation 16](#DLM110857); and
 - (c) to ascertain, if possible, a suitable time and place for the hearing of the proceedings.
 
-(2) Every person who has a right to appear in those proceedings, under any provision (for example, under [section 92G](../../../act/public/1993/82-human-rights-act-1993.md#DLM304933) or [section 92H](../../../act/public/1993/82-human-rights-act-1993.md#DLM304936)) of the Act or, as the case requires, under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 or [section 55](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334118) of the Health and Disability Commissioner Act 1994, may also attend the meeting.
+(2) Every person who has a right to appear in those proceedings, under any provision (for example, under [section 92G](../../../act/public/1993/82-human-rights-act-1993.md#DLM304933) or [section 92H](../../../act/public/1993/82-human-rights-act-1993.md#DLM304936)) of the Act or, as the case requires, under [section 99](../../../act/public/2020/31-privacy-act-2020.md#LMS23474) or [108](../../../act/public/2020/31-privacy-act-2020.md#LMS23487) of the Privacy Act 2020 or [section 55](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334118) of the Health and Disability Commissioner Act 1994, may also attend the meeting.
 
 (3) The meeting must be presided over by the Chairperson or a Deputy Chairperson.
 
@@ -358,6 +400,8 @@ SR 1996/226 r 9
 <details><summary>Amendment history</summary>
 
 - Regulation 17(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 17(2): amended, on 1 December 2020, by [regulation 10](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381834) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+- Regulation 17(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Regulation 17(3): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
 
 </details>
@@ -375,9 +419,10 @@ SR 1996/226 r 9
 - (c) if the proceedings are under [section 92B](../../../act/public/1993/82-human-rights-act-1993.md#DLM304921) or [section 92E](../../../act/public/1993/82-human-rights-act-1993.md#DLM304929) or [section 97](../../../act/public/1993/82-human-rights-act-1993.md#DLM304993) of the Act, on—
   - (i) the Attorney-General, if he or she has chosen to exercise his or her right, under [section 92G](../../../act/public/1993/82-human-rights-act-1993.md#DLM304933) of the Act, to appear and be heard in them; and
   - (ii) the Commission, if it is not the plaintiff or defendant in the proceedings but has chosen to exercise its right, under [section 92H](../../../act/public/1993/82-human-rights-act-1993.md#DLM304936) of the Act, to appear and be heard in them; and
-- (d) if the proceedings are under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, on—
+- (d) if the proceedings are under [section 98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473) of the Privacy Act 2020, on—
   - (i) the Director of Human Rights Proceedings; and
   - (ii) the Privacy Commissioner; and
+- (da) if the proceedings are under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) or [105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482) of the Privacy Act 2020, on the Privacy Commissioner; and
 - (e) if the proceedings are under [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994, on—
   - (i) the Director of Proceedings; and
   - (ii) the Health and Disability Commissioner.
@@ -387,6 +432,8 @@ SR 1996/226 r 10
 <details><summary>Amendment history</summary>
 
 - Regulation 18(1): amended, on 29 October 2019, by [section 340(3)](../../../act/public/2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725) of the Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51).
+- Regulation 18(2)(d): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 18(2)(da): inserted, on 1 December 2020, by [regulation 11](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381835) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
 
 </details>
 
@@ -433,10 +480,11 @@ SR 1996/226 r 11
 - (b) to the defendant; and
 - (c) to every other person (being a person who had a right to appear, or who was allowed to appear, before the Tribunal) who appeared before the Tribunal; and
 - (d) if the proceedings are under the Act, to every other person to whom decisions of the Tribunal must, under [section 116(3)](../../../act/public/1993/82-human-rights-act-1993.md#DLM305429) of the Act, be notified (that is, to any other parties, to the Attorney-General, and to the Commission); and
-- (e) if the proceedings are under [section 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, to the Privacy Commissioner; and
-- (f) if the proceedings are under [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, to—
+- (e) if the proceedings are under [section 97](../../../act/public/2020/31-privacy-act-2020.md#LMS23472) of the Privacy Act 2020, to the Privacy Commissioner; and
+- (f) if the proceedings are under [section 98](../../../act/public/2020/31-privacy-act-2020.md#LMS23473) of the Privacy Act 2020, to—
   - (i) the Director of Human Rights Proceedings; and
   - (ii) the Privacy Commissioner; and
+- (fa) if the proceedings are under [section 104](../../../act/public/2020/31-privacy-act-2020.md#LMS23480) or [105](../../../act/public/2020/31-privacy-act-2020.md#LMS23482) of the Privacy Act 2020, to the Privacy Commissioner; and
 - (g) if the proceedings are under [section 50](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334107) of the Health and Disability Commissioner Act 1994, to the Health and Disability Commissioner; and
 - (h) if the proceedings are under [section 51](../../../act/public/1994/88-health-and-disability-commissioner-act-1994.md#DLM334110) of the Health and Disability Commissioner Act 1994, to—
   - (i) the Director of Proceedings; and
@@ -445,6 +493,14 @@ SR 1996/226 r 11
 (2) Each copy of the decision must contain, or have attached to it, a statement informing the parties of the right to appeal to the High Court and the procedure for exercising that right.
 
 SR 1996/226 r 12
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1)(e): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 21(1)(f): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 21(1)(fa): inserted, on 1 December 2020, by [regulation 12](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381836) of the Human Rights Review Tribunal Amendment Regulations 2020 (LI 2020/195).
+
+</details>
 
 ### Revocation
 
@@ -475,6 +531,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Human Rights Review Tribunal Amendment Regulations 2020](../2020/195-human-rights-review-tribunal-amendment-regulations-2020.md#LMS381818) (LI 2020/195)
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Human Rights Review Tribunal Amendment Regulations 2019](../2019/227-human-rights-review-tribunal-amendment-regulations-2019.md#LMS256104) (LI 2019/227)
 
