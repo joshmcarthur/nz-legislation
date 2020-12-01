@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Registered Architects Rules 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/161-registered-architects-rules-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/161/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -791,7 +791,13 @@ The Board must amend the register to—
 - (a) the time limit for an appeal under [section 38](../../../act/public/2005/38-registered-architects-act-2005.md#DLM344038) of the Act has expired without an appeal being made; or
 - (b) all appeals on the assessment decision are completed.
 
-(2) The Board may continue to hold 1 copy of the information after the dates in subclause (1) provided that it holds that information in compliance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) The Board may continue to hold 1 copy of the information after the dates in subclause (1) provided that it holds that information in compliance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Rule 45(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM388932"></a>
 
@@ -2151,6 +2157,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Registered Architects Amendment Rules 2020](../2020/38-registered-architects-amendment-rules-2020.md#LMS320785) (LI 2020/38)
 
