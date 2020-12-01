@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 August 1993
 
@@ -4723,7 +4723,7 @@ The objectives of [sections 111B to 111F](#DLM309154) are—
 - (b) to ensure that registers of iwi affiliations are established and maintained by a body which—
   - (i) is accountable to the organisations to which it is authorised to supply information; and
   - (ii) is financially viable and well managed; and
-  - (iii) manages information in compliance with the requirements of this Act and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+  - (iii) manages information in compliance with the requirements of this Act and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
   - (iv) makes iwi affiliation information available to iwi organisations and other Maori organisations at a reasonable cost; and
   - (v) except as required for the purpose of establishing and maintaining the register or registers of iwi affiliations, does not create or maintain information on whakapapa; and
 - (c) to enable information from a register of iwi affiliations to be supplied to iwi organisations and other Maori organisations for the purposes of those organisations; and
@@ -4734,6 +4734,7 @@ The objectives of [sections 111B to 111F](#DLM309154) are—
 <details><summary>Amendment history</summary>
 
 - Section 111A: inserted, on 10 November 2003, by [section 35](../2002/1-electoral-amendment-act-2002.md#DLM130260) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 111A(b)(iii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -4852,7 +4853,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 
 - (a) the person or body of persons has adequate procedures in place to ensure that it is accountable to the organisations to which it is authorised to supply information under [section 111F](#DLM309168); and
 - (b) the person or body of persons is financially viable and can demonstrate prudent and adequate management policies and practices, including in matters of financial management; and
-- (c) the person’s or body of persons’ information management policies and practices are adequate to ensure compliance with this Act and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (c) the person’s or body of persons’ information management policies and practices are adequate to ensure compliance with this Act and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (d) the person or body of persons has the ability to fund the establishment and maintenance of the register of iwi affiliations; and
 - (e) the person or body of persons meets any other criteria that may be specified in regulations made under [section 267(c)](#DLM310486).
 
@@ -4861,6 +4862,7 @@ For the purposes of [sections 111C to 111F](#DLM309162),—
 <details><summary>Amendment history</summary>
 
 - Section 111E: inserted, on 10 November 2003, by [section 35](../2002/1-electoral-amendment-act-2002.md#DLM130260) of the Electoral Amendment Act 2002 (2002 No 1).
+- Section 111E(3)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -9169,11 +9171,12 @@ In this Part, unless the context otherwise requires,—
 - (a) begins on the day the Electoral Commission receives the document; and
 - (b) ends on the day after the day for the return of the writ for the election to which the advertisement relates.
 
-(7) Subsection (4) overrides the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(7) Subsection (4) overrides the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 204I: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204I(7): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -9442,11 +9445,11 @@ A person may search the register for a purpose set out in [section 204S](#DLM348
 
 #### 204X When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out for a purpose specified in [section 204S](#DLM3486981) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out for a purpose specified in [section 204S](#DLM3486981) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
-- Section 204X: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
+- Section 204X: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -13313,6 +13316,11 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 - (a) if the person has applied to be (but is not yet) registered as an elector for the district, follow the procedure specified in [section 87](#DLM3955636); or
 - (b) if the person is registered as an elector for the district and the name of the person is on the roll for the district, object under [section 96](#DLM309117) to the name of that person being on the roll for the district.
 
+(7) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 <details><summary>Amendment history</summary>
 
 - Section 263A: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
@@ -13323,6 +13331,7 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 - Section 263A(4): amended, on 1 July 2012, by [section 52(18)(g)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263A(5): replaced, on 21 March 2017, by [section 109](../2017/9-electoral-amendment-act-2017.md#DLM6963882) of the Electoral Amendment Act 2017 (2017 No 9).
 - Section 263A(6): replaced, on 21 March 2017, by [section 109](../2017/9-electoral-amendment-act-2017.md#DLM6963882) of the Electoral Amendment Act 2017 (2017 No 9).
+- Section 263A(7): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -13366,6 +13375,11 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 
 (5) If, in relation to any person, information is supplied to the Electoral Commission under subsection (4), the Electoral Commission may cause a comparison of that information to be made with any information that is held by the Electoral Commission and that relates to that person.
 
+(5A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) In this section, **Registrar of Motor Vehicles** has the same meaning as **Registrar** in [section 233(1)](../1998/110-land-transport-act-1998.md#DLM2214228) of the Land Transport Act 1998.
 
 <details><summary>Amendment history</summary>
@@ -13382,6 +13396,7 @@ At the conclusion of the trial of an election petition to which [section 258](#D
 - Section 263B(4)(c): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 263B(4)(d): substituted, on 17 August 2011, by [section 27](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367637) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
 - Section 263B(5): amended, on 1 July 2012, by [section 52(18)(h)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367681) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
+- Section 263B(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 263B(6): inserted, on 25 March 2014, by [section 45](../2014/8-electoral-amendment-act-2014.md#DLM5559852) of the Electoral Amendment Act 2014 (2014 No 8).
 
 </details>
@@ -15125,6 +15140,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 [Electoral (Registration of Sentenced Prisoners) Amendment Act (No 2) 2020](../2020/34-electoral-registration-of-sentenced-prisoners-amendment-act-no-2-2020.md#LMS363969) (2020 No 34)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Electoral (Registration of Sentenced Prisoners) Amendment Act 2020](../2020/26-electoral-registration-of-sentenced-prisoners-amendment-act-2020.md#LMS314848) (2020 No 26)
 
