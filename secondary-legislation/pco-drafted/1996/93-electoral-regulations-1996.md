@@ -10,9 +10,9 @@ gazetted: "1996-05-09"
 
 # Electoral Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/93-electoral-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/93/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 November 2020
+**Version as at:** 1 December 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -796,43 +796,17 @@ An application for a special vote may be made—
 
 #### 24C Special vote by person in isolation or quarantine
 
-(1) This regulation applies to any person in New Zealand who is qualified to vote at an election in any district as a special voter because the person—
-
-- (a) intends to be absent, or is absent, from that district on polling day by reason of being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment; or
-- (b) is unable to attend to vote at any polling place in that district by reason of having COVID-19 and being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment; or
-- (c) satisfies the Electoral Commission that, by reason of being in a place of isolation or quarantine in accordance with the requirements of a COVID-19 order or other enactment, it will not be practicable for the person to vote at a polling place in a district without incurring hardship or serious inconvenience.
-
-(2) A person to whom this regulation applies may make a request to the Electoral Commission to vote by dictation.
-
-(3) A request under subclause (2) may be made during the period—
-
-- (a) beginning on 5 October 2020; and
-- (b) ending at 5 pm on polling day.
-
-(4) If the Electoral Commission grants a request under subclause (2) and allows a person to vote by dictation, [regulation 23A(5) to (7)](#DLM6141803) applies with all necessary modifications.
-
-(5) In this regulation,—
-
-**COVID-19 order** has the meaning given to it by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
-
-**place of isolation or quarantine**, for a person, means—
-
-- (a) a facility that is allocated or determined as that person’s place of isolation or quarantine under [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020; or
-- (b) a ship on which the person has arrived in New Zealand and on which the person is required to remain in accordance with the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
-
-**polling day** means polling day for the 2020 general election.
-
-(6) This regulation is revoked on 1 December 2020.
-
 2020-12-01
 
 [Electoral Regulations 1996](#DLM209677)
 
 <details><summary>Amendment history</summary>
 
-- Regulation 24C: inserted, on 11 September 2020, by [regulation 4](../2020/244-electoral-amendment-regulations-no-4-2020.md#LMS403055) of the Electoral Amendment Regulations (No 4) 2020 (LI 2020/244).
+- Regulation 24C: revoked, on 1 December 2020, by regulation 24C(6).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM210066"></a>
 
@@ -2523,7 +2497,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 ### 19 Declaration by resident or former resident of Campbell Island or Raoul Island
 
-[rr 21(5)(a)(i)](#DLM210048), [25(2)](#DLM210066), [35(2)(b)](#DLM210092), [55(1)(c)](#DLM210546), 55(2)(b)
+[rr 21(5)(a)(i)](#DLM210048), [25(2)](#DLM210066), [35(2)(b)](#DLM210092), [55(1)(c)](#DLM210546), [55(2)(b)](#DLM210546)
 
 <details><summary>Amendment history</summary>
 
@@ -2547,7 +2521,7 @@ The regulations specified in [Schedule 2](#DLM211046) are hereby revoked.
 
 ### 21 Declaration by special voter who is overseas or on fishing vessel
 
-[rr 25(3)](#DLM210066), [43(2)(c)](#DLM210511), 43(3)(b), [45(2)(b)](#DLM210519), [55(1)(c)](#DLM210546), 55(2)(b)
+[rr 25(3)](#DLM210066), [43(2)(c)](#DLM210511), [43(3)(b)](#DLM210511), [45(2)(b)](#DLM210519), [55(1)(c)](#DLM210546), [55(2)(b)](#DLM210546)
 
 <details><summary>Amendment history</summary>
 
@@ -2687,8 +2661,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Electoral Amendment Regulations (No 4) 2020](../2020/244-electoral-amendment-regulations-no-4-2020.md#LMS403041) (LI 2020/244)
-
 [Electoral Amendment Regulations 2020](../2020/122-electoral-amendment-regulations-2020.md#LMS356289) (LI 2020/122)
 
 Electoral Amendment Act 2020 (2020 No 2): [sections 19–25](../../../act/public/2020/2-electoral-amendment-act-2020.md#LMS234396)
@@ -2719,4 +2691,4 @@ Court Martial Act 2007 (2007 No 101): [section 87](../../../act/public/2007/101-
 
 [Electoral Amendment Regulations 2002](../2002/56-electoral-amendment-regulations-2002.md#DLM114775) (SR 2002/56)
 
-Electoral Regulations 1996 (SR 1996/93): [regulation 42A(5)](#LMS389466)
+Electoral Regulations 1996 (SR 1996/93): [regulations 24C(6)](#LMS406305), [42A(5)](#LMS389466)
