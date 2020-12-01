@@ -9,9 +9,9 @@ assent: "2008-04-18"
 
 # Human Tissue Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/28-human-tissue-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/28-human-tissue-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/28-human-tissue-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/28/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 18 April 2008
 
@@ -397,7 +397,7 @@ This Act binds the Crown.
 
 #### 15 Responsible person must help if consulted
 
-The responsible person must, if consulted under [section 14(2)(a)](#DLM1154165) by a person who proposes to collect or use human tissue, take all reasonably practicable steps to help that person to comply with [section 14(1)](#DLM1154165).
+The responsible person must, if consulted under [section 14(2)(a)](#DLM1154165) by a person who proposes to collect or use human tissue, take all reasonably practicable steps to help that person to comply with section 14(1).
 
 <a id="DLM1154167"></a>
 
@@ -477,7 +477,7 @@ Nothing in this subpart—
 - (b) makes unlawful collection or use of human tissue for a particular purpose if collection or use of tissue for that purpose is lawful apart from this subpart; or
 - (c) makes lawful collection or use of human tissue for a particular purpose if collection or use of tissue for that purpose is unlawful apart from this subpart.
 
-1964 No 19 [ss 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), (7), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
+1964 No 19 [ss 3(3), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), [7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
 
 <a id="DLM1154175"></a>
 
@@ -556,7 +556,7 @@ It is a defence in a prosecution for an offence against [section 22](#DLM1154177
 
 A person who proposes to collect or use human tissue is, unless that person is aware of evidence to the contrary, entitled to assume that a person who is 16 years old or older is capable.
 
-1988 No 4 [s 5](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126576); SR 1996/78 r 2, Schedule, right 7(2)
+1988 No 4 [s 5](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126576); SR 1996/78 [r 2](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209084), [Schedule, right 7(2)](../../../secondary-legislation/pco-drafted/1996/78-health-and-disability-commissioner-code-of-health-and-disability-services.md#DLM209085)
 
 <a id="DLM1154185"></a>
 
@@ -756,7 +756,7 @@ A member of an individual’s immediate family may only give informed consent, o
 - (a) any collection or use of tissue that is, or is from, the body of a dead individual; or
 - (b) any use for a secondary purpose of tissue that is from a living individual.
 
-(2) An objection to that collection or use, or to that use for a secondary purpose, of that tissue, may be raised by a person referred to in the paragraph of [section 10(1)](#DLM1154067) or (2) that refers to the close available relative.
+(2) An objection to that collection or use, or to that use for a secondary purpose, of that tissue, may be raised by a person referred to in the paragraph of [section 10(1) or (2)](#DLM1154067) that refers to the close available relative.
 
 (3) For the purposes of [sections 14](#DLM1154165), [22](#DLM1154177), [24](#DLM1154181), and [25](#DLM1154183), an objection raised under this section overrides the informed consent given by the close available relative.
 
@@ -951,7 +951,7 @@ Informed consent or an informed objection given or raised in writing, in accorda
 - (a) the person intentionally or knowingly does an act; and
 - (b) that act contravenes subsection (1).
 
-1964 No 19 [ss 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), [12(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), (c)
+1964 No 19 [ss 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md), [12(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md)
 
 <details><summary>Amendment history</summary>
 
@@ -992,7 +992,7 @@ A person who performs a post-mortem or anatomical examination, or collects tissu
 
 #### 55 Interpretation
 
-In [sections 57](#DLM1154241) to [65](#DLM1154255), unless the context otherwise requires,—
+In [sections 57 to 65](#DLM1154241), unless the context otherwise requires,—
 
 **appointed entity** means an entity appointed under [section 63](#DLM1154253)
 
@@ -1005,7 +1005,7 @@ In [sections 57](#DLM1154241) to [65](#DLM1154255), unless the context otherwise
   - (iv) human haematopoietic stem cells, or a constituent of human haematopoietic stem cells, that may be used therapeutically or in the preparation of a substance for therapeutic use:
 - (b) does not include the following:
   - (i) any substance derived from blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that is intended for use in quality control or as a diagnostic product:
-  - (ii) any substance containing a fraction of blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that the Governor-General by Order in Council declares not to be blood for the purposes of [sections 57](#DLM1154241) to [65](#DLM1154255)
+  - (ii) any substance containing a fraction of blood, a human organ, human bone marrow, human tissue, or human haematopoietic stem cells that the Governor-General by Order in Council declares not to be blood for the purposes of [sections 57 to 65](#DLM1154241)
 
 **controlled human substance**—
 
@@ -1015,7 +1015,7 @@ In [sections 57](#DLM1154241) to [65](#DLM1154255), unless the context otherwise
   - (iii) any other substance of the human body that may be used therapeutically or in the preparation of a substance for therapeutic use and that the Governor-General by Order in Council declares to be included in this definition; but
 - (b) does not include—
   - (i) a product derived from any controlled human substance that is intended for use in quality control or as a diagnostic product; or
-  - (ii) a substance containing a fraction of any controlled human substance that the Governor-General by Order in Council declares not to be a controlled human substance for the purposes of [sections 57](#DLM1154241) to [65](#DLM1154255).
+  - (ii) a substance containing a fraction of any controlled human substance that the Governor-General by Order in Council declares not to be a controlled human substance for the purposes of [sections 57 to 65](#DLM1154241).
 
 1956 No 65 [s 92A](../1956/65-health-act-1956.md#DLM307400)
 
@@ -1179,7 +1179,7 @@ In [sections 57](#DLM1154241) to [65](#DLM1154255), unless the context otherwise
 
 #### 62 Liability of employers, principals, and directors
 
-(1) This section applies to an offence against [section 56(2)](#DLM1154238), [57(2)](#DLM1154241), [58(2)](#DLM1154242), [59(2)](#DLM1154243), or [61(2)](#DLM1154245) and involving a contravention of [section 56(1)](#DLM1154238), [57(1)](#DLM1154241), [58(1)](#DLM1154242), [59(1)](#DLM1154243), or [61(1)](#DLM1154245) (which relate to unlawful or prohibited trading in, or actions involving, human tissue, blood, and controlled human substances).
+(1) This section applies to an offence against [section 56(2)](#DLM1154238), [57(2)](#DLM1154241), [58(2)](#DLM1154242), [59(2)](#DLM1154243), or [61(2)](#DLM1154245) and involving a contravention of section 56(1), 57(1), 58(1), 59(1), or 61(1) (which relate to unlawful or prohibited trading in, or actions involving, human tissue, blood, and controlled human substances).
 
 (2) An act done by a person as the employee (the **employee**) of another person (the **employer**) is, for the purposes of an offence to which this section applies, to be treated as done by the employer as well as by the employee, if—
 
@@ -1482,7 +1482,7 @@ The Governor-General may, by Order in Council, authorise the establishment of a 
 
 (3) The regulations may also require the register to be capable of, and to be maintained for, recording 1 or more specified classes, descriptions, or kinds of other donor information.
 
-(4) The regulations do not affect the application of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to the collection, use, and disclosure of personal information by and for the purposes of the register.
+(4) The regulations do not affect the application of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) to the collection, use, and disclosure of personal information by and for the purposes of the register.
 
 (5) In particular, the regulations cannot authorise or require the recording in the register of personal information—
 
@@ -1490,6 +1490,12 @@ The Governor-General may, by Order in Council, authorise the establishment of a 
 - (b) until he or she cancels, or otherwise opts out of, the recording in the register of that information.
 
 (6) Subsection (5) does not limit subsection (4).
+
+<details><summary>Amendment history</summary>
+
+- Section 78(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1182003"></a>
 
@@ -1531,7 +1537,7 @@ See s 79(2) above
 An inspector continues in office until some other person is appointed in his or her place, unless the inspector ceases to hold that office earlier because he or she—
 
 - (a) resigns from it with the consent of the Director-General; or
-- (b) was appointed to it under [section 80(1)](#DLM1154286) and (2)(a) and ceases to be a member of the police; or
+- (b) was appointed to it under [section 80(1) and (2)(a)](#DLM1154286) and ceases to be a member of the police; or
 - (c) dies; or
 - (d) is removed from it under [section 82](#DLM1154288).
 
@@ -1541,7 +1547,7 @@ An inspector continues in office until some other person is appointed in his or 
 
 #### 82 Removal of inspectors who are not members of police
 
-(1) If satisfied that 1 or more of the grounds for removal exist in relation to the inspector, the Director-General may at any time, by notice to the inspector, remove from office an inspector appointed under [section 80(1)](#DLM1154286) and (2)(b).
+(1) If satisfied that 1 or more of the grounds for removal exist in relation to the inspector, the Director-General may at any time, by notice to the inspector, remove from office an inspector appointed under [section 80(1) and (2)(b)](#DLM1154286).
 
 (2) The grounds for removal are incapacity affecting performance of duty, neglect of duty, and misconduct.
 
@@ -1676,7 +1682,7 @@ Section 89 of this Act is the commencement prov for this section.
 
 (1) Subsections (1) and (5) of [section 87](#DLM1154299) (which repeal a provision under which medical practitioners are entitled, without payment of a fee, to organ donor information from the national register of all driver licences) come into force on a date to be appointed by the Governor-General by Order in Council.
 
-(2) [Sections 87(2)](#DLM1154299) to (4) and (6) and [88](#DLM1154301) and the heading above [section 87](#DLM1154299) (which repeal organ donor provisions in driver licensing legislation) come into force on a date to be appointed by the Governor-General by Order in Council.
+(2) [Sections 87(2) to (4) and (6)](#DLM1154299) and [88](#DLM1154301) and the heading above section 87 (which repeal organ donor provisions in driver licensing legislation) come into force on a date to be appointed by the Governor-General by Order in Council.
 
 (3) The date appointed under subsection (2) must be the same as, or after, the date appointed under subsection (1).
 
@@ -1825,8 +1831,8 @@ OIC SR 2008/311 2008-11-01
 
 (3) Every inspector of a school of anatomy who was in office immediately before the repeal of the [Human Tissue Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) continues in office after that repeal as if appointed by the Director-General—
 
-- (a) under [section 80(1)](#DLM1154286) and (2)(a), if the inspector is a member of the police; and
-- (b) under [section 80(1)](#DLM1154286) and (2)(b), in every other case.
+- (a) under [section 80(1) and (2)(a)](#DLM1154286), if the inspector is a member of the police; and
+- (b) under [section 80(1) and (2)(b)](#DLM1154286), in every other case.
 
 (4) Every direction by the Minister to an inspector of a school of anatomy under [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/19-human-tissue-act-1964.md) of the Human Tissue Act 1964 and in force on the repeal of that Act must after that repeal be treated as a direction by the Director-General under [section 83](#DLM1154289), and may be amended, revoked, or revoked and replaced under that section accordingly.
 
@@ -2140,6 +2146,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
