@@ -9,9 +9,9 @@ assent: "2005-06-03"
 
 # Prisoners' and Victims' Claims Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2019-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/74-prisoners-and-victims-claims-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/74/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 October 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 3 June 2005
 
@@ -53,7 +53,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 (2A) [Subpart 2](#DLM351434) of Part 2 must be read with the following related enactments:
 
 - (a) the [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702), which facilitates the granting of legal aid in respect of victims’ claims proceedings under [subpart 2](#DLM351434) of Part 2 of this Act; and
-- (b) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
+- (b) the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), which enables the Ministry of Justice to have access to Police records on offender identity and victim identity for the purpose of providing assistance to victims in accordance with this Act; and
 - (c) the [Victims' Rights Act 2002](../2002/39-victims-rights-act-2002.md#DLM157812), which requires the Secretary for Justice to request, for the purposes of a notice under section 20 of this Act, the current address (including the full name) of a victim who has asked for notice of certain matters under that Act.
 
 (3) The purpose of [subpart 3](#DLM351701) of Part 2 is to suspend the running of limitation periods for certain claims by victims.
@@ -66,6 +66,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 <details><summary>Amendment history</summary>
 
 - Section 3(2A): inserted, on 1 July 2013, by [section 5(1)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913020) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 3(2A)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 3(4): replaced, on 1 July 2013, by [section 5(2)](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913020) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
 
 </details>
@@ -273,7 +274,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a breach of, or interference with, a right contained in and affirmed by the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); or
 - (b) a breach of [Part 1A](../1993/82-human-rights-act-1993.md#DLM304457) or [Part 2](../1993/82-human-rights-act-1993.md#DLM304467) of the Human Rights Act 1993; or
-- (c) an interference with the privacy of an individual (within the meaning of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993)
+- (c) an interference with the privacy of an individual (within the meaning of [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020)
 
 **Crown** includes a contractor or security contractor as defined in—
 
@@ -283,6 +284,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6(1)(a)(ii): amended (with effect on 4 June 2005), on 1 July 2013, by [section 7](../2013/36-prisoners-and-victims-claims-continuation-and-reform-amendment-act-2013.md#DLM4913024) of the Prisoners' and Victims' Claims (Continuation and Reform) Amendment Act 2013 (2013 No 36).
+- Section 6(2) **a breach of, or interference with, a specified right** paragraph (c): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1745,6 +1747,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Statutes Amendment Act 2019 (2019 No 56): [section 112](../2019/56-statutes-amendment-act-2019.md#LMS59047)
 
