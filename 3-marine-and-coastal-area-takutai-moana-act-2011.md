@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 31 March 2011
 
@@ -682,7 +682,7 @@ Nothing in this Act limits or affects—
 
 #### 25 Local authorities may apply to Minister for redress for loss of divested areas
 
-(1) A local authority that, as a result of the operation of [section 11(3) or (4)](#DLM3213282)or [17](#DLM3213289), loses its title to any land in the common marine and coastal area that it had acquired by purchase may apply to the Minister of Conservation for redress.
+(1) A local authority that, as a result of the operation of [section 11(3) or (4)](#DLM3213282) or [17](#DLM3213289), loses its title to any land in the common marine and coastal area that it had acquired by purchase may apply to the Minister of Conservation for redress.
 
 (2) In considering an application by a local authority under subsection (1), the Minister of Conservation must be guided by whichever of the following criteria is applicable:
 
@@ -1523,7 +1523,7 @@ If the Director-General is advised by iwi, hapū, or whānau and accepts, or det
 
 #### 63 Interpretation
 
-In this section and in sections 64 and 65,—
+In this section and in [sections 64](#DLM3597268) and [65](#DLM3597270),—
 
 **accommodated activities** are activities that are—
 
@@ -2158,7 +2158,7 @@ If a customary marine title group lodges a planning document with Heritage New Z
 
 #### 92 Interpretation
 
-In this section and section 93, unless the context otherwise requires,—
+In this section and [section 93](#DLM3597408), unless the context otherwise requires,—
 
 **regional document** means any of the following:
 
@@ -2632,7 +2632,13 @@ A recognition order must be sealed—
 
 #### 117 Application of Privacy Act 1993
 
-The register is a public register within the meaning of [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+<details><summary>Amendment history</summary>
+
+- Section 117: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM3213464"></a>
 
@@ -3133,7 +3139,7 @@ In applying under this Part, the applicant must provide to the Minister the foll
 
 #### 4
 
-Upon receipt of an application under clause 3, the Minister must consider and decide to—
+Upon receipt of an application under [clause 3](#DLM3597429), the Minister must consider and decide to—
 
 - (a) make an initial decision on whether there is sufficient information to demonstrate that all of those requirements and criteria have been adequately addressed; or
 - (b) seek more information from the applicant; or
@@ -3321,7 +3327,7 @@ In this Part,—
 >
 > **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-[Section 7(1)](../1987/65-conservation-act-1987.md#DLM104251) and (1A): omit “or foreshore” in each place it appears.
+[Section 7(1) and (1A)](../1987/65-conservation-act-1987.md#DLM104251): omit “or foreshore” in each place it appears.
 
 [Section 17H](../1987/65-conservation-act-1987.md#DLM104613): add:
 
@@ -3952,6 +3958,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
