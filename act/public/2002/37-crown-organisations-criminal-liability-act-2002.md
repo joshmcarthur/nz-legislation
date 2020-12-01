@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 October 2002
 
@@ -194,7 +194,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 - (b) to supply information or make a statement in response to any request or requirement to supply information or make a statement made under—
   - (i) [section 168](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977151) of the Health and Safety at Work Act 2015; or
   - (ii) [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975; or
-  - (iii) [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (iii) [section 86](../2020/31-privacy-act-2020.md#LMS23459) or [87](../2020/31-privacy-act-2020.md#LMS23460) of the Privacy Act 2020; or
   - (iv) section 26 of the Public Finance Act 1977; or
   - (v) [section 133](../2004/115-crown-entities-act-2004.md#DLM330501) of the Crown Entities Act 2004; or
   - (vi) [clauses 3](../2020/40-public-service-act-2020.md#LMS356980) and [4](../2020/40-public-service-act-2020.md#LMS170335) of Schedule 3 of the Public Service Act 2020; or
@@ -209,6 +209,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 <details><summary>Amendment history</summary>
 
 - Section 10(1)(b)(i): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 10(1)(b)(iii): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 10(1)(b)(v): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)(b)(vi): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 10(1)(b)(vii): added, on 1 October 2009, by [section 163(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
@@ -392,6 +393,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [sections 110](../2020/40-public-service-act-2020.md#LMS356952), [135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Children's Amendment Act 2018 (2018 No 58): [section 10(1)](../2018/58-childrens-amendment-act-2018.md#LMS131640)
 
