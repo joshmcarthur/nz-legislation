@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 24 December 2002
 
@@ -3772,7 +3772,7 @@ If a local authority carries out consultation in relation to an amendment to a l
 - Section 97(1)(d): repealed, on 27 November 2010, by [section 15](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922434) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 97(2)(a): amended, on 27 November 2010, by [section 49](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922484) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 97(2)(a): amended, on 28 June 2006, by [section 10](../2006/26-local-government-act-2002-amendment-act-2006.md#DLM373927) of the Local Government Act 2002 Amendment Act 2006 (2006 No 26).
-- Section 97(2)(b): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 97(2)(b): amended, on 8 August 2014, by [section 75](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6150405) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 97(3): replaced, on 22 October 2019, by [section 28](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM7290972) of the Local Government Act 2002 Amendment Act 2019 (2019 No 54).
 
 </details>
@@ -4093,7 +4093,7 @@ Section 98A is repealed on 1 February 2021.
 - Section 103(2)(ia): inserted, on 27 June 2018, by [section 10(2)](../2018/15-land-transport-management-regional-fuel-tax-amendment-act-2018.md#LMS24704) of the Land Transport Management (Regional Fuel Tax) Amendment Act 2018 (2018 No 15).
 - Section 103(3): amended, on 27 November 2010, by [section 20(2)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
 - Section 103(4): added, on 27 November 2010, by [section 20(3)](../2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922442) of the Local Government Act 2002 Amendment Act 2010 (2010 No 124).
-- Section 103(4): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 103(4): amended, on 8 August 2014, by [section 75](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6150405) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -9277,7 +9277,7 @@ The Minister must notify any change in the membership of a Ministerial body by n
 
 #### 258Z Disclosure of information held by local authority
 
-(1) For the purposes of this Part, information held by a local authority may be disclosed to the Minister or a Ministerial body despite anything to the contrary in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) For the purposes of this Part, information held by a local authority may be disclosed to the Minister or a Ministerial body despite anything to the contrary in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) However, the Minister, the Ministerial body, or a Ministerial appointee must not publish or disclose that information to any other person except in accordance with those Acts.
 
@@ -9286,6 +9286,7 @@ The Minister must notify any change in the membership of a Ministerial body by n
 <details><summary>Amendment history</summary>
 
 - Section 258Z: inserted, on 5 December 2012, by [section 31](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499246) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 258Z(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -9434,7 +9435,7 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 <details><summary>Amendment history</summary>
 
 - Section 259C: inserted, on 5 December 2012, by [section 33](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4838012) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 259C(2): amended, on 8 August 2014, by [section 75](#DLM172316) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+- Section 259C(2): amended, on 8 August 2014, by [section 75](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM6150405) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 
 </details>
 
@@ -9442,7 +9443,7 @@ The Secretary may refund the whole or any part of the levy if the Secretary is s
 
 #### 259D Regulations may incorporate financial reporting standards by reference
 
-(1) Regulations made under [section 259(1)(dc)](#DLM174083) may incorporate financial reporting standards in effect under the Financial Reporting Act 2013, as those standards are defined in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of that Act.
+(1) Regulations made under [section 259(1)(dc)](#DLM174083) may incorporate financial reporting standards in effect under the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), as those standards are defined in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of that Act.
 
 (2) Financial reporting standards may be incorporated by reference in the regulations—
 
@@ -13835,7 +13836,13 @@ The Remuneration Authority must—
   - (i) in performing or exercising those responsibilities, duties, and powers; or
   - (ii) under subsection (3).
 
-(3) The Remuneration Authority is required to comply with information privacy [principles 6, 7, and 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and disclose personal information as necessary.
+(3) The Remuneration Authority is required to comply with information privacy principles 6, 7, 11, and 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 and disclose personal information as necessary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 11(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM175662"></a>
 
@@ -14266,11 +14273,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-03-22
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020-go4143) now expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020-go5735) now expires on 22 March 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -21080,6 +21087,8 @@ Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-developm
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
