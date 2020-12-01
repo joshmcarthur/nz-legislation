@@ -9,9 +9,9 @@ assent: "2016-03-07"
 
 # Radiation Safety Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2017-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/6-radiation-safety-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/6-radiation-safety-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/6-radiation-safety-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/6/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2017
+**Version as at:** 1 December 2020
 
 **Assent:** 7 March 2016
 
@@ -715,7 +715,7 @@ A person who has management or control of a controlled radiation source must,—
 - (a) for a purpose specified in [section 30(3)(a) to (c)](#DLM6339654); or
 - (b) if it is necessary to prevent or lessen a serious and imminent threat to the health or safety of people or to the environment; or
 - (c) if it is necessary to avoid prejudice to the maintenance of the law (including the prevention, detection, investigation, prosecution, and punishment of offences); or
-- (d) for a purpose authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+- (d) for a purpose authorised by the Privacy Commissioner under [section 30](../2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020; or
 - (e) if the information from the search is needed to plan for responses to any emergency.
 
 (2) In this section, **approved person** means—
@@ -727,6 +727,7 @@ A person who has management or control of a controlled radiation source must,—
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1)(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 34(2)(c): replaced, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 
 </details>
@@ -3072,6 +3073,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Fire and Emergency New Zealand Act 2017 (2017 No 17): [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752)
 
