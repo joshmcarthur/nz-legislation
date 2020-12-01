@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2020-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2020
+**Version as at:** 1 December 2020
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -1533,14 +1533,14 @@ When either of the circumstances in [section 24P(b)(i) or (ii)](#DLM3219807) has
 (1) Subject to subsections (2) to (5), no person may have access to any information stored on a Part 2B temporary databank, and no person may disclose any of that information, except for 1 or more of the following purposes:
 
 - (a) to compare with unidentified DNA information obtained from the scenes of offences under investigation or otherwise in respect of which a conviction or further conviction is yet to be obtained, for the purpose of a criminal investigation by the Police into the triggering offence or any other offence:
-- (b) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the person to whom the information relates:
+- (b) for the purpose of making the information available, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), to the person to whom the information relates:
 - (c) for the purpose of administering the Part 2B temporary databank.
 
 (2) For the purposes of subsection (1)(a), DNA information is unidentified if no Police investigation has established the particular person to whom the DNA information relates.
 
 (3) Nothing in this section applies in relation to information that does not identify any person.
 
-(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to investigate any complaint made under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) to investigate any complaint made under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act.
 
 (5) Nothing in this section prohibits access to, or the disclosure of, any information for the purposes of—
 
@@ -1551,6 +1551,8 @@ When either of the circumstances in [section 24P(b)(i) or (ii)](#DLM3219807) has
 <details><summary>Amendment history</summary>
 
 - Section 24R: inserted, on 6 September 2010, by [section 7](../2009/46-criminal-investigations-bodily-samples-amendment-act-2009.md#DLM1829246) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 (2009 No 46).
+- Section 24R(1)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 24R(4): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1731,7 +1733,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 (1) Subject to subsections (2) to (4), no person may have access to any information stored on a DNA profile databank, and no person shall disclose any such information, except for 1 or more of the following purposes:
 
 - (a) for the purpose of forensic comparison in the course of a criminal investigation by the Police:
-- (b) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the person to whom the information relates:
+- (b) for the purpose of making the information available, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), to the person to whom the information relates:
 - (c) for the purpose of administering the DNA profile databank:
 - (d) for the purpose of responding to a request under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) if—
   - (i) access to the information requested is authorised by the Attorney-General; and
@@ -1739,7 +1741,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 (2) Nothing in this section applies in relation to information that does not identify any person.
 
-(3) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to investigate any complaint made under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(3) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) to investigate any complaint made under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act.
 
 (4) Nothing in this section prohibits access to, or the disclosure of, any information for the purposes of—
 
@@ -1749,7 +1751,9 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 27(1)(d): inserted, on 4 February 2016, by [section 4](../2015/98-criminal-investigations-bodily-samples-amendment-act-2015.md#DLM6602708) of the Criminal Investigations (Bodily Samples) Amendment Act 2015 (2015 No 98).
+- Section 27(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 27(4)(ab): inserted, on 15 April 2004, by [section 20](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222110) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 </details>
@@ -4662,6 +4666,7 @@ This Act is the [Criminal Investigations (Bodily Samples) Amendment Act 2009](..
 <details><summary>Amendment history</summary>
 
 - Section 2(1): Criminal Investigations (Bodily Samples) Amendment Act 2009 (except Part 2), brought into force, on 6 September 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/220-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3115206) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2010 (SR 2010/220).
+- Section 2(2): Part 2 brought into force, on 5 December 2011, by [clause 2](../../../secondary-legislation/pco-drafted/2011/313-criminal-investigations-bodily-samples-amendment-act-2009-commencement-order.md#DLM3982013) of the Criminal Investigations (Bodily Samples) Amendment Act 2009 Commencement Order 2011 (SR 2011/313).
 
 </details>
 
@@ -4692,6 +4697,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Arms Legislation Act 2020 (2020 No 23): [section 109](../2020/23-arms-legislation-act-2020.md#LMS256877)
 
