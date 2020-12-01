@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 29 August 2006
 
@@ -681,11 +681,11 @@ A coroner is not required to view any body.
 
 (3) This section is repealed immediately after the expiry of the 30-day period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-01-22
+2022-01-18
 
 [Coroners Act 2006](#DLM377056)
 
-Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked (currently 23 December 2020 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) - see Explanatory note when notice now expires on 23 December 2020 or is revoked earlier \[new section inserted by COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13)\]
+Section 21B is repealed by subsection (3) 30 days after notice expires or is revoked; currently 19 December 2021 after being renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) (can be further renewed under section 7 of Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -872,7 +872,7 @@ Section 21B is repealed by subsection (3) 30 days after notice expires or is rev
 
 (2) The availability of documents requested under subsection (1) must be determined,—
 
-- (a) in the case of a request made by the individual to whom the information concerned relates, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+- (a) in the case of a request made by the individual to whom the information concerned relates, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (b) in any other case, in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 (3) Nothing in this section authorises—
@@ -886,6 +886,12 @@ Section 21B is repealed by subsection (3) 30 days after notice expires or is rev
 - (b) any document that is not a certificate or notice specified in [section 28(3)](#DLM377549) but was given by a coroner to the Secretary under the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md).
 
 1988 No 111 [s 44(2)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 29(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM377551"></a>
 
@@ -3812,6 +3818,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
