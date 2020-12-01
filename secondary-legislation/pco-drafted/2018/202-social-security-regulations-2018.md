@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-11-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 November 2020
+**Version as at:** 1 December 2020
 
 Patsy Reddy, Governor-General
 
@@ -5252,16 +5252,25 @@ A health practitioner who is any of the following, acting within their scope of 
 - (d) every request for and supply of information made by and to the competent institutions of the parties must be made in terms of an agreement between the competent institutions of the parties that—
   - (i) specifies the types of information that the competent institutions may supply to each other; and
   - (ii) limits the supply of information to the types of information specified; and
-  - (iii) in relation to New Zealand, contains, with all necessary modifications, the safeguards (subject to subparagraph (iv)) required to be set out in an information matching agreement within the meaning of [section 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
-  - (iv) in relation to New Zealand, requires the information matching rules set out in clause 4 of [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, with all necessary modifications, to be applied; and
-  - (v) in relation to New Zealand, has been agreed to by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the Commissioner having had regard to the information matching guidelines in [section 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act:
+  - (iii) in relation to New Zealand, contains, with all necessary modifications, the safeguards (subject to subparagraph (iv)) required to be set out in an information matching agreement within the meaning of [section 178](../../../act/public/2020/31-privacy-act-2020.md#LMS23646) of the Privacy Act 2020; and
+  - (iv) in relation to New Zealand, requires the information matching rules set out in [clause 3](../../../act/public/2020/31-privacy-act-2020.md#LMS23755) of Schedule 6 of the Privacy Act 2020, with all necessary modifications, to be applied; and
+  - (v) in relation to New Zealand, has been agreed to by the Privacy Commissioner, the Commissioner having had regard to the matters in [section 381(2)(a)](../../../act/public/2018/32-social-security-act-2018.md#DLM6783896) of the Act:
 - (e) any information supplied by a party to the other party must be subject to the same privacy protections (subject to paragraphs (b) and (c)) as any other personal information obtained under the social security laws of the other party:
 - (f) no party that receives, under the agreement, personal information about any individual from the competent institution of the other party may supply that information to any other country without the prior written consent of that competent institution or the individual concerned:
 - (g) a party must supply the competent institution of the other party with any information required by that institution to answer any questions or to make any report or return required by a person or body authorised to monitor compliance with that party’s privacy laws.
 
-(2) In relation to New Zealand, section 99(4) of the Privacy Act 1993 applies, with any necessary modifications, to an agreement under subclause (1)(d) between the competent institutions of the parties.
+(2) In relation to New Zealand, [section 178(3)](../../../act/public/2020/31-privacy-act-2020.md#LMS23646) of the Privacy Act 2020 applies, with any necessary modifications, to an agreement under subclause (1)(d) between the competent institutions of the parties.
 
 1990 No 26 [s 19C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 242(1)(d)(iii): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 242(1)(d)(iv): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 242(1)(d)(v): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 242(2): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Adverse action arising from discrepancy
 
@@ -5280,13 +5289,21 @@ A health practitioner who is any of the following, acting within their scope of 
 
 (4) Subclauses (2) and (3) do not prevent MSD from taking adverse action against an individual if compliance with the requirements of subclause (2) would prejudice an investigation into the commission, or the possible commission, of an offence.
 
-(5) A written notice to be given under subclause (2) may be given as specified in [section 103(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and is subject to the postal presumption in [section 103(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), of the Privacy Act 1993.
+(5) A written notice to be given under subclause (2) may be given as specified in regulations made under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) for the giving of notices under [section 181](../../../act/public/2020/31-privacy-act-2020.md#LMS23655) of that Act.
 
-(6) A failure by MSD to comply, in relation to an individual, with subclause (2) is taken, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, to constitute a failure to comply with the provisions of Part 10 of that Act.
+(6) A failure by MSD to comply, in relation to an individual, with subclause (2) is taken for the purposes of [Part 5](../../../act/public/2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020, to constitute a failure to comply with the provisions of [subpart 4](../../../act/public/2020/31-privacy-act-2020.md#LMS23666) of Part 7 of that Act.
 
-(7) In this regulation and [regulation 244](#LMS96862), expressions defined in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 have the meanings so defined, with any necessary modifications.
+(7) In this regulation and [regulation 244](#LMS96862), expressions defined in [section 177](../../../act/public/2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020 have the meanings so defined, with any necessary modifications.
 
 1990 No 26 [s 19D(3)(c), (d), (4), (5), (6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 243(5): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 243(6): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Regulation 243(7): replaced, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS96862"></a>
 
@@ -5780,7 +5797,7 @@ SR 2012/210 r 5F
 
 (3) In this regulation and [Schedule 7](#LMS96990),—
 
-**agency** has the meaning given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**agency** has the meaning given by [section 7(1)](../../../act/public/2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **health practitioner** means a person who is, or is deemed to be, registered with an authority established or continued by [section 114](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
@@ -5798,6 +5815,7 @@ SR 2012/209 rr 3, 4
 
 <details><summary>Amendment history</summary>
 
+- Regulation 273(3) **agency**: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Regulation 273(3) **registered school**: amended, on 1 August 2020, by [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -5911,7 +5929,7 @@ SR 2012/210 r 11
 
 Personal information may be released or disclosed under clause 20 of [Schedule 6](../../../act/public/2018/32-social-security-act-2018.md#DLM6784897) of the Act if the following conditions are met:
 
-- (a) the party releasing or disclosing the information and the party receiving it comply with their obligations under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and any other applicable legislation; and
+- (a) the party releasing or disclosing the information and the party receiving it comply with their obligations under the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193) and any other applicable legislation; and
 - (b) the contract—
   - (i) describes the information or type of information that one party may disclose to the other party; and
   - (ii) states the purposes for which the information may be disclosed; and
@@ -5927,6 +5945,12 @@ Personal information may be released or disclosed under clause 20 of [Schedule 6
   - (xii) includes a process for dealing with any breach of the contract.
 
 SR 2012/210 r 12
+
+<details><summary>Amendment history</summary>
+
+- Regulation 281(a): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS96965"></a>
 
@@ -7806,6 +7830,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-
 Education and Training Act 2020 (2020 No 38): [section 668](../../../act/public/2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [sections 52–54](../../../act/public/2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS286947)
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328709) (LI 2020/53)
 
