@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Human Assisted Reproductive Technology Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/92-human-assisted-reproductive-technology-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/92/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 1 December 2020
 
 **Assent:** 21 November 2004
 
@@ -285,7 +285,7 @@ This Act binds the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by [section 5](../2010/128-electoral-disqualification-of-sentenced-prisoners-amendment-act-2010.md#DLM3240202) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
+- Section 10: substituted (with effect on 22 November 2004), on 16 October 2010, by [section 5](../2010/117-human-assisted-reproductive-technology-storage-amendment-act-2010.md#DLM2398914) of the Human Assisted Reproductive Technology (Storage) Amendment Act 2010 (2010 No 117).
 - Section 10(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1413,13 +1413,19 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
 
 </details>
 
-### Application of Privacy Act 1993
+### Application of Privacy Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM319394"></a>
 
-#### 66 Application of Privacy Act 1993
+#### 66 Application of Privacy Act 2020
 
-(1) Any person may make a complaint to the Privacy Commissioner holding that office under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 if—
+(1) Any person may make a complaint to the Privacy Commissioner holding that office under [section 13](../2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020 if—
 
 - (a) the person is dissatisfied with any decision, action, or failure to act by a provider or the Registrar-General in relation to—
   - (i) a request under this Act for information or access to information; or
@@ -1428,11 +1434,21 @@ The provisions of this Part, other than this section and [sections 43](#DLM31936
   - (i) has been obtained, kept, or disclosed otherwise than in accordance with this Act; or
   - (ii) has not been obtained, accepted, kept, or given, as required by this Act.
 
-(2) [Sections 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection (1)(a).
+(2) [Sections 44 to 48](../2020/31-privacy-act-2020.md#LMS153150) of the Privacy Act 2020, so far as applicable and with any necessary modifications, apply to any request of a kind referred to in subsection (1)(a).
 
-(3) [Parts 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, so far as applicable and with any necessary modifications, apply to the making of a complaint under subsection (1) as if the matter to which the complaint relates were an interference with privacy within the meaning of [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(3) [Parts 5](../2020/31-privacy-act-2020.md#LMS23492), [6](../2020/31-privacy-act-2020.md#LMS23530), and [9](../2020/31-privacy-act-2020.md#LMS23708) of the Privacy Act 2020, so far as applicable and with any necessary modifications, apply to the making of a complaint under subsection (1) as if the matter to which the complaint relates were an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
-(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) to investigate any complaint made under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(4) Nothing in this section limits the jurisdiction of the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) to investigate any complaint made under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 66 heading: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66(4): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM319395"></a>
 
@@ -1915,6 +1931,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
