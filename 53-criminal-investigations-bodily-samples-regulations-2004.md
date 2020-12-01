@@ -10,9 +10,9 @@ gazetted: "2004-03-18"
 
 # Criminal Investigations (Bodily Samples) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2019-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/53-criminal-investigations-bodily-samples-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/53/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2019
+**Version as at:** 1 December 2020
 
 Silvia Cartwright, Governor-General
 
@@ -353,7 +353,7 @@ I consent to give a bodily sample (please write “yes” or “no”)
 - Schedule form 1: amended, on 4 February 2016, by [regulation 4](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671007) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 1: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 1: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form 1: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 1: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -560,7 +560,7 @@ I consent to a bodily sample being taken from \[*specify name of suspect*\] (ple
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 2: amended, on 1 October 2008, pursuant to [section 116(d)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form 2: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 2: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 
 </details>
 
@@ -805,7 +805,7 @@ Dated at \[*place*\] this \[*date*\] day of \[*month*\] 20
 - Schedule form 3: amended, on 5 December 2011, by [regulation 4](../2011/314-criminal-investigations-bodily-samples-amendment-regulations-2011.md#DLM3983305) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2011 (SR 2011/314).
 - Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Schedule form 3: amended, on 1 October 2008, pursuant to [section 116(b)](../../../act/public/2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
-- Schedule form 3: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigation (Bodily Samples) Amendment Act 2005 (2005 No 98).
+- Schedule form 3: amended, on 15 December 2005, by [section 6](../../../act/public/2005/98-criminal-investigations-bodily-samples-amendment-act-2005.md#DLM361193) of the Criminal Investigations (Bodily Samples) Amendment Act 2005 (2005 No 98).
 - Schedule form 3: amended, on 1 June 2005, pursuant to [section 235(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM297177) of the Corrections Act 2004 (2004 No 50).
 
 </details>
@@ -1345,7 +1345,7 @@ A DNA profile derived under [Part 2B](../../../act/public/1995/55-criminal-inves
 Yes, there are controls. No one may have access to or may disclose information stored on a DNA databank except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile in the course of a criminal investigation:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -1415,6 +1415,7 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 
 - Schedule form 5A: inserted, on 6 September 2010, by [regulation 4(a)](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126709) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2010 (SR 2010/221).
 - Schedule form 5A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5A: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 5A: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5A: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5A: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1544,7 +1545,7 @@ A DNA profile derived under [Part 2B](../../../act/public/1995/55-criminal-inves
 Yes, there are controls. No one may have access to or may disclose information stored on a DNA databank except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile in the course of a criminal investigation:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -1588,6 +1589,7 @@ Upon signing, the original should be placed on the DNA file and copies given to 
 - Schedule form 5B: inserted, on 6 September 2010, by [regulation 4(a)](../2010/221-criminal-investigations-bodily-samples-amendment-regulations-2010.md#DLM3126709) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2010 (SR 2010/221).
 - Schedule form 5B heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5B heading: amended, on 1 July 2019, by [section 64(2)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 5B: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 5B: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5B: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 5B: amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
@@ -1638,7 +1640,7 @@ The results of the analysis may result in you being charged with a criminal offe
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -1766,6 +1768,7 @@ I consent to give a bodily sample (please write “yes” or “no”)
 <details><summary>Amendment history</summary>
 
 - Schedule form 6 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 6: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 6: amended, on 1 September 2019, by [regulation 4](../2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md#LMS231997) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2019 (LI 2019/162).
 - Schedule form 6: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 6: amended, on 4 February 2016, by [regulation 10(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671013) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2019,7 +2022,7 @@ If you want to apply to a court for this notice to be varied, talk to your lawye
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -2035,6 +2038,7 @@ Information stored on a DNA profile databank may also be used—
 <details><summary>Amendment history</summary>
 
 - Schedule form 8 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 8: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 8: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 8: amended, on 4 February 2016, by [regulation 11(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671014) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 8: amended, on 4 February 2016, by [regulation 11(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671014) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2220,7 +2224,7 @@ If you want to apply to the District Court for this notice to be varied, talk to
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -2237,6 +2241,7 @@ Information stored on a DNA profile databank may also be used—
 
 - Schedule form 8A: inserted, on 26 November 2015, by [regulation 4](../2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md#DLM6666107) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2015 (LI 2015/286).
 - Schedule form 8A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 8A: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 8A: amended, on 4 February 2016, by [regulation 12](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671015) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 
 </details>
@@ -2443,7 +2448,7 @@ If you want to apply to a court for this notice to be varied, talk to your lawye
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -2459,6 +2464,7 @@ Information stored on a DNA profile databank may also be used—
 <details><summary>Amendment history</summary>
 
 - Schedule form 9 heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 9: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 9: amended, on 1 July 2019, by [section 64(1)](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS189517) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
 - Schedule form 9: amended, on 4 February 2016, by [regulation 13(1)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671016) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 - Schedule form 9: amended, on 4 February 2016, by [regulation 13(2)](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671016) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
@@ -2654,7 +2660,7 @@ If you want to apply to the District Court for this order to be varied, talk to 
 Yes, there are controls. No one may have access to, or may disclose information stored on, a DNA profile databank, except for 1 or more of the following purposes:
 
 - comparing a DNA profile on the databank with another DNA profile, in the course of a criminal investigation by the Police:
-- making your information available to you in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- making your information available to you in accordance with the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - administering the DNA profile databank:
 - responding to a request by a foreign country under the [Mutual Assistance in Criminal Matters Act 1992](../../../act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) for assistance to investigate or prosecute a criminal offence in that country, but only if the offence corresponds to an offence in New Zealand punishable by a term of imprisonment of more than 1 year.
 
@@ -2671,6 +2677,7 @@ Information stored on a DNA profile databank may also be used—
 
 - Schedule form 9A: inserted, on 26 November 2015, by [regulation 4](../2015/286-criminal-investigations-bodily-samples-amendment-regulations-2015.md#DLM6666107) of the Criminal Investigations (Bodily Samples) Amendment Regulations 2015 (LI 2015/286).
 - Schedule form 9A heading: amended, on 1 July 2019, by [section 62](../../../act/public/2019/30-oranga-tamariki-legislation-act-2019.md#LMS168741) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
+- Schedule form 9A: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule form 9A: amended, on 4 February 2016, by [regulation 14](../2015/302-criminal-investigations-bodily-samples-amendment-regulations-no-2-2015.md#DLM6671017) of the Criminal Investigations (Bodily Samples) Amendment Regulations (No 2) 2015 (LI 2015/302).
 
 </details>
@@ -2914,6 +2921,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Criminal Investigations (Bodily Samples) Amendment Regulations 2019](../2019/162-criminal-investigations-bodily-samples-amendment-regulations-2019.md#LMS231990) (LI 2019/162)
 
