@@ -10,9 +10,9 @@ gazetted: "2016-03-10"
 
 # Education (Pastoral Care of International Students) Code of Practice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/57-education-pastoral-care-of-international-students-code-of-practice-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/57/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -37,6 +37,12 @@ This code is the Education (Pastoral Care of International Students) Code of Pra
 #### 2 Commencement
 
 This code comes into force on 1 July 2016.
+
+2022-01-01
+
+[Education (Pastoral Care of International Students) Code of Practice 2016](#DLM6748146)
+
+The Education (Pastoral Care of International Students) Code of Practice 2016 is revoked on 1 January 2022 by clause 93 of the Education (Pastoral Care of Tertiary and International Learners) Code of Practice 2021 (see https://www.education.govt.nz/further-education/information-for-tertiary-students/code-of-practice-pastoral-care-domestic-tertiary/)
 
 <a id="DLM6748153"></a>
 
@@ -560,7 +566,7 @@ Each signatory must—
 
 - (a) appropriate measures are put in place to address the needs and issues of international students at risk or with special needs; and
 - (b) the parent or legal guardian of a student under 18 years or the next of kin of a student 18 years or over is aware of any situation where the student is at risk or has special needs; and
-- (c) where appropriate and in compliance with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), issues relating to the students are reported to relevant agencies such as the New Zealand Police and the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and to the code administrator.
+- (c) where appropriate and in compliance with the principles of the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193), issues relating to the students are reported to relevant agencies such as the New Zealand Police and the department responsible for administering the [Oranga Tamariki Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087), and to the code administrator.
 
 (2) A student is at risk if the signatory has reasonable grounds to believe that there is a serious issue relating to the student’s health, safety, or well-being, including, for example, —
 
@@ -576,6 +582,7 @@ Each signatory must—
 
 <details><summary>Amendment history</summary>
 
+- Clause 25(1)(c): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Clause 25(1)(c): amended, on 14 July 2017, by [section 150(2)](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Clause 25(2)(a): amended, on 1 July 2019, by [clause 16(1)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
 - Clause 25(2)(b): amended, on 1 July 2019, by [clause 16(2)](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106092) of the Education (Pastoral Care of International Students) Code of Practice Amendments 2019 (LI 2019/64).
@@ -921,6 +928,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Education (Pastoral Care of International Students) Code of Practice Amendments 2019](../2019/64-education-pastoral-care-of-international-students-code-of-practice-amendments.md#LMS106109) (LI 2019/64)
 
