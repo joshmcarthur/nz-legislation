@@ -9,9 +9,9 @@ assent: "2003-11-25"
 
 # Children's Commissioner Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/121-childrens-commissioner-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/121/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 25 November 2003
 
@@ -391,7 +391,7 @@ In conducting an investigation, the Commissioner must have regard to the questio
 
 - (a) this Act; or
 - (b) the Commissioner's obligations under any other enactment; or
-- (c) information privacy principle 6 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (c) [information privacy principle 6](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (3) The power conferred by subsection (2)(a) does not extend to—
 
@@ -402,9 +402,16 @@ In conducting an investigation, the Commissioner must have regard to the questio
 - (b) any matter that might involve the disclosure of the deliberations of Cabinet; or
 - (c) any information, answer, document, paper, or thing obtained by the Commissioner by reason only of compliance with a requirement made under [section 20(1)](#DLM230483).
 
-(4) The power conferred by subsection (2)(c) is subject to [sections 27 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4) The power conferred by subsection (2)(c) is subject to [sections 49 to 53](../2020/31-privacy-act-2020.md#LMS23392) of the Privacy Act 2020.
 
 1993 No 28 [s 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 22(2)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 22(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM230486"></a>
 
@@ -1525,6 +1532,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 3](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158711)
 
