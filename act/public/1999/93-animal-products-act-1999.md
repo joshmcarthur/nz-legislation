@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 8 September 1999
 
@@ -5035,6 +5035,18 @@ The explanatory note of regulations made under [section 118](#DLM35725) must ind
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
+2023-01-01
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/285-animal-products-fees-charges-and-levies-amendment-regulations-2021.md#LMS548929)
+
+These regulations deemed revoked on close of 31 December 2022, unless confirmed prior to that date.
+
+2023-01-01
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2021](../../../secondary-legislation/pco-drafted/2021/286-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#LMS548968)
+
+These regulations deemed revoked on close of 31 December 2022, unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -5949,7 +5961,7 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 - (b) the fitness for intended purpose of animal products; or
 - (c) the integrity and reputation of New Zealand exports of animal material and products, and the integrity of official assurances given under this Act.
 
-(2) Despite privacy [principles 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, an approved agency or an officer or employee of an approved agency may disclose to any other approved agency, or officer or employee of that agency, any information supplied or obtained under or for the purposes of any of the enactments specified in subsection (5)(a), if the disclosure of that information is necessary or desirable for any of the purposes specified in subsection (1).
+(2) Despite information privacy principles 2 and 11 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, an approved agency or an officer or employee of an approved agency may disclose to any other approved agency, or officer or employee of that agency, any information supplied or obtained under or for the purposes of any of the enactments specified in subsection (5)(a), if the disclosure of that information is necessary or desirable for any of the purposes specified in subsection (1).
 
 (3) Nothing in subsection (2) authorises the disclosure of any information to the persons or bodies listed in paragraphs (b) to (f) of subsection (5) unless the disclosure is necessary to enable them to properly discharge their obligations under this Act.
 
@@ -5992,6 +6004,7 @@ In addition to all other powers conferred by the [District Court Act 2016](../20
 <details><summary>Amendment history</summary>
 
 - Section 161(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 161(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 161(5)(a)(ii): repealed, on 1 June 2005, by [section 24(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(iva): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
@@ -6756,6 +6769,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
