@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 30 March 2002
 
@@ -722,8 +722,8 @@ A report complies with this section if—
 (6) The rating information database must be maintained so that it may be searched according to—
 
 - (a) the reference number of the unit; or
-- (b) the address of the unit; or
-- (c) any other search reference that is set out in a code of practice issued under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (b) the address of the unit.
+- (c) *\[Repealed\]*
 
 (7) This section does not prevent a regional council from—
 
@@ -737,6 +737,7 @@ A report complies with this section if—
 - Section 27(4)(b)(iii): amended, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)(c): added, on 28 June 2006, by [section 5](../2006/28-local-government-rating-amendment-act-2006.md#DLM374308) of the Local Government (Rating) Amendment Act 2006 (2006 No 28).
 - Section 27(4)(d): inserted, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
+- Section 27(6)(c): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -4933,6 +4934,8 @@ Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../202
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Local Government Regulatory Systems Amendment Act 2019 (2019 No 6): [Part 6](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49091)
 
