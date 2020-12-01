@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 10 August 1993
 
@@ -4575,13 +4575,14 @@ Every person commits an offence against this Act and is liable on conviction to 
 
 (3) Every person who, immediately before the commencement of this section, held office as Commissioner under [section 7(1)(e)](#DLM304284) (as it read immediately before the commencement of this section) is taken to have been appointed to the office of Commissioner under [section 8(1)(d)](#DLM304289) (as substituted by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001).
 
-(4) The Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and the Commissioner appointed to be Proceedings Commissioner under [section 7(1)(d)](#DLM304284) (as it read before the commencement of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)) cease to be Human Rights Commissioners on the commencement of this section.
+(4) The Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and the Commissioner appointed to be Proceedings Commissioner under [section 7(1)(d)](#DLM304284) (as it read before the commencement of the [Human Rights Amendment Act 2001](../2001/96-human-rights-amendment-act-2001.md#DLM121284)) cease to be Human Rights Commissioners on the commencement of this section.
 
 (5) Every person who is taken to have been appointed to the office of Commissioner under this section is appointed on the same terms and conditions and for the remainder of the term for which the person was appointed under [section 7(1)](#DLM304284) (as it read immediately before the commencement of this section).
 
 <details><summary>Amendment history</summary>
 
 - Section 148A: inserted, on 1 January 2002, by [section 40](../2001/96-human-rights-amendment-act-2001.md#DLM122194) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 148A(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -4961,7 +4962,7 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA Part 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51010) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -4973,7 +4974,7 @@ In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-p
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 1A: inserted, on 1 April 2019, by [section 40(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51010) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 
 </details>
 
@@ -4981,7 +4982,7 @@ In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-p
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA heading: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA heading: inserted, on 1 April 2019, by [section 40(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51010) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Schedule 1AA heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
 </details>
@@ -4994,7 +4995,7 @@ In this Part, **2018 Part** means [Part 3](../2018/21-domestic-violencevictims-p
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1B: inserted, on 1 April 2019, by [section 40(3)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374228) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
+- Schedule 1AA clause 1B: inserted, on 1 April 2019, by [section 40(3)](../2018/21-domestic-violencevictims-protection-act-2018.md#LMS51010) of the Domestic Violence—Victims' Protection Act 2018 (2018 No 21).
 - Schedule 1AA clause 1B heading: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Schedule 1AA clause 1B: amended, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 
@@ -5525,6 +5526,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
