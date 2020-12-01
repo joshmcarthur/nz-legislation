@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 24 October 1957
 
@@ -128,7 +128,7 @@ Title
 - (jd) [section 125B](../1999/93-animal-products-act-1999.md#LMS19233) of the Animal Products Act 1999; or
 - (je) [section 96B](../2003/114-wine-act-2003.md#LMS20118) of the Wine Act 2003; or
 - (jf) [section 30Q](../2002/40-climate-change-response-act-2002.md#LMS365106) of the Climate Change Response Act 2002; or
-- (jg) section 89 of the Smokefree Environments and Regulated Products Act 1990; or
+- (jg) [section 89](../1990/108-smoke-free-environments-act-1990.md#LMS428806) of the Smokefree Environments and Regulated Products Act 1990; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
 
 **infringement offence** means any offence under any Act in respect of which a person may be issued with an infringement notice
@@ -3538,17 +3538,20 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 **access code** means any form of data that enables a recognised user to submit a fine status query
 
-**agency** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**agency**—
+
+- (a) means any person or body of persons whether incorporated or not, and whether in the public sector or the private sector; and
+- (b) for the avoidance of doubt, includes a department
 
 **credit reporter** has the same meaning as in the credit reporting code of practice, but regardless of whether payment for information about creditworthiness is involved and whether that information is in respect of individuals or bodies corporate
 
-**credit reporting code of practice** means a code of practice relating to credit reporting for the time being issued under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+**credit reporting code of practice** means a code of practice relating to credit reporting for the time being issued under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)
 
 **fine status query** means a query as to whether a query subject has a default balance and, if so, the amount of that balance
 
 **fine status response** means a response to a fine status query
 
-**fines enforcement records** means the records of the Ministry of Justice described in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 in the item relating to the enforcement of fines and other orders
+**fines enforcement records** means the records of the Ministry of Justice described in [Schedule 4](../2020/31-privacy-act-2020.md#LMS23750) of the Privacy Act 2020 in the item relating to the enforcement of fines and other orders
 
 **identifying particulars** means,—
 
@@ -3584,6 +3587,9 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 <details><summary>Amendment history</summary>
 
 - Section 92A: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92A(1) **agency**: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 92A(1) **credit reporting code of practice**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 92A(1) **fines enforcement records**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3676,17 +3682,19 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 
 (1) A recognised user may not disclose the information contained in a fine status response unless the decision is made—
 
-- (a) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the query subject to whom the information relates; or
+- (a) for the purpose of making the information available, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), to the query subject to whom the information relates; or
 - (b) for the purposes of an audit conducted under [section 92H](#DLM4294460) or to a Registrar under [section 100K](#DLM2603837); or
 - (c) in accordance with subsection (2), in any case where the recognised user is a credit reporter.
 
 (2) A credit reporter may only disclose the information contained in a fine status response to the subscriber who requested the information, and only if the disclosure is made not later than 24 hours after receipt, under [section 92E](#DLM4294457), of that response.
 
-(3) A person who contravenes this section or who discloses or uses information in contravention of any regulations made under [section 92I](#DLM3912964) is, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, taken to have breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(3) A person who contravenes this section or who discloses or uses information in contravention of any regulations made under [section 92I](#DLM3912964) must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 92F: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92F(1)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 92F(3): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3700,9 +3708,9 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 - (b) the chief executive nevertheless has reason to believe that the identifying particulars are those of that defendant; and
 - (c) the chief executive proposes to combine the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant.
 
-(2) Before the chief executive combines the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant, the chief executive must first comply with [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 as if the diverging particulars were a discrepancy and the proposed combination were an adverse action taken against the query subject.
+(2) Before the chief executive combines the diverging particulars with the identifying particulars shown in the fines enforcement records about the defendant, the chief executive must first comply with [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020 as if the diverging particulars were a discrepancy and the proposed combination were an adverse action taken against the query subject.
 
-(3) If, following the chief executive's compliance with [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, any information in the fine status response sent to a recognised user about a query subject is shown to be incorrect, the chief executive must notify the recognised user of the corrected information.
+(3) If, following the chief executive's compliance with [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020, any information in the fine status response sent to a recognised user about a query subject is shown to be incorrect, the chief executive must notify the recognised user of the corrected information.
 
 (4) If the recognised user is a credit reporter who has disclosed the information contained in the fine status response to a subscriber, the credit reporter must promptly advise the subscriber of the corrected information.
 
@@ -3711,6 +3719,8 @@ A warrant of commitment issued under [section 83(2)(b)](#DLM311891) or [section 
 <details><summary>Amendment history</summary>
 
 - Section 92G: inserted, on 13 February 2012, by [section 31](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558636) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 92G(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 92G(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7893,6 +7903,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
 
