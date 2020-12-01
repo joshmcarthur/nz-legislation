@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Electronic Identity Verification Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/123-electronic-identity-verification-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/123-electronic-identity-verification-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/123/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 18 December 2012
 
@@ -205,13 +205,13 @@ In this Act, unless the context otherwise requires,—
 
 **participating agency** means a body, office, or officer declared by the Governor-General, by regulations made under [section 67](#DLM1777916), to be a participating agency for the purposes of this Act
 
-**personal information** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the meaning given to it by [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **photograph** includes any electronic record of the photograph
 
 **pre-commencement electronic identity credential** has the meaning given to it by [section 73](#DLM1777921)
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner appointed under [section 13](../2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020
 
 **record of usage history** means the record that the chief executive is required to keep under [section 44](#DLM1777896) about the usage history of each electronic identity credential and each electronic identity photograph
 
@@ -256,6 +256,8 @@ In this Act, unless the context otherwise requires,—
 
 - Section 7 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 7 **electronic identity photograph**: inserted, on 16 December 2017, by [section 28(1)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
+- Section 7 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 7 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 7 **record of usage history**: amended, on 16 December 2017, by [section 28(2)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 - Section 7 **State services**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 7 **usage history** paragraph (a): amended, on 16 December 2017, by [section 28(3)](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962153) of the Electronic Interactions Reform Act 2017 (2017 No 50).
@@ -883,13 +885,31 @@ The purpose of [section 39](#DLM1798206) is to facilitate the disclosure of iden
 
 (4) The chief executive or the Service may cause a comparison to be made of any identity-related information disclosed under an agreement entered into under subsection (1) with information held in the Service database.
 
+(5) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an information matching agreement entered into under [subpart 4](../2020/31-privacy-act-2020.md#LMS23666) of Part 7 of the Privacy Act 2020; or
+- (c) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(5): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM1798207"></a>
 
 #### 40 Use of results of information matching
 
 (1) The chief executive may keep and maintain information produced by a comparison undertaken in accordance with [section 39(4)](#DLM1798206) for use in auditing the access and use of that information by the Service or employees of the department for the purposes of this Act.
 
-(2) This section applies despite [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the information matching rules set out in Schedule 4 of the Privacy Act 1993.
+(2) This section applies despite rule 5 of the information matching rules set out in [Schedule 6](../2020/31-privacy-act-2020.md#LMS23760) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Functions of chief executive
 
@@ -1275,26 +1295,39 @@ The following provisions apply to the relationship between this Act and the [Off
 
 <a id="DLM1777902"></a>
 
-#### 59 Privacy Act 1993
+#### 59 Privacy Act 2020
 
-(1) In this section, **PA** means the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) In this section, **PA** means the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-(2) When an individual's application to amend his or her electronic identity credential is refused, the right in [section 30(6)](#DLM1777883) applies instead of information privacy principle 7(3) in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the PA.
+(2) When an individual's application to amend his or her electronic identity credential is refused, the right in [section 30(6)](#DLM1777883) applies instead of information privacy principle 7 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the PA.
 
 (3) [Section 40(2)](#DLM1798207) excludes a provision of the PA.
 
-(4) If regulations are made under [section 70(3)](#DLM4529016), the regulations apply instead of information privacy principle 9 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the PA.
+(4) If regulations are made under [section 70(3)](#DLM4529016), the regulations apply instead of information privacy principle 9 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the PA.
 
-(5) If core identity information held in electronic identity credentials, photographs, and records of usage history held in accordance with the provisions of this Act are to be disclosed, the disclosure is made in accordance with this Act, instead of information privacy principle 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the PA, as required by the precedence given to this Act by [section 7(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the PA.
+(5) If core identity information held in electronic identity credentials, photographs, and records of usage history held in accordance with the provisions of this Act are to be disclosed, the disclosure is made in accordance with this Act, instead of information privacy principle 11 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the PA, as required by the precedence given to this Act by [section 24(1)](../2020/31-privacy-act-2020.md#LMS23345) of the PA.
 
-(6) For the purposes of the PA, [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a person is taken to have breached an information privacy principle under its [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) if the person contravenes a provision of this Act that—
+(6) For the purposes of the PA, [Part 5](../2020/31-privacy-act-2020.md#LMS23492), a person is taken to have breached an information privacy principle under its [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) if the person contravenes a provision of this Act that—
 
 - (a) imposes a prohibition or restriction in relation to the use or availability of personal information; or
 - (b) regulates the manner in which personal information may be obtained, used, or made available.
 
-(7) [Section 65(2)](#DLM1777912) saves the PA, [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), from the exclusion of civil liability.
+(7) [Section 65(2)](#DLM1777912) saves the PA, [Part 5](../2020/31-privacy-act-2020.md#LMS23492), from the exclusion of civil liability.
 
-(8) Neither the Service database nor the record of usage history is a public register within the meaning of [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the PA.
+(8) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 59 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(7): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 59(8): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Offences and penalties
 
@@ -1439,7 +1472,7 @@ The following provisions apply to the relationship between this Act and the [Off
 - (a) performing functions or duties or exercising powers under this Act; or
 - (b) purporting to perform functions or duties or exercise powers under this Act.
 
-(2) The persons referred to in subsection (1) are subject to [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 in respect of the act or omission, but—
+(2) The persons referred to in subsection (1) are subject to [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020 in respect of the act or omission, but—
 
 - (a) have no other civil liability for the act or omission; and
 - (b) have no criminal liability for the act or omission.
@@ -1458,6 +1491,7 @@ The following provisions apply to the relationship between this Act and the [Off
 
 <details><summary>Amendment history</summary>
 
+- Section 65(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 65(3): replaced, on 16 December 2017, by [section 40](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962172) of the Electronic Interactions Reform Act 2017 (2017 No 50).
 
 </details>
@@ -1965,6 +1999,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Electronic Interactions Reform Act 2017 (2017 No 50): [Part 2](../2017/50-electronic-interactions-reform-act-2017.md#DLM6962149)
 
