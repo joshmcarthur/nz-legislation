@@ -9,9 +9,9 @@ assent: "2005-04-20"
 
 # Charities Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/39-charities-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/39-charities-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/39-charities-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/39/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 April 2005
 
@@ -164,7 +164,7 @@ The purpose of this Act is—
 (2) However,—
 
 - (a) the purpose of a trust, society, or institution is a charitable purpose under this Act if the purpose would satisfy the public benefit requirement apart from the fact that the beneficiaries of the trust, or the members of the society or institution, are related by blood; and
-- (b) a marae has a charitable purpose if the physical structure of the marae is situated on land that is a Maori reservation referred to in [Te Ture Whenua Maori Act 1993 (Maori Land Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)) and the funds of the marae are not used for a purpose other than—
+- (b) a marae has a charitable purpose if the physical structure of the marae is situated on land that is a Maori reservation referred to in [Te Ture Whenua Maori Act 1993 (Maori Land Act 1993)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)and the funds of the marae are not used for a purpose other than—
   - (i) the administration and maintenance of the land and of the physical structure of the marae:
   - (ii) a purpose that is a charitable purpose other than under this paragraph.
 
@@ -819,7 +819,13 @@ A search of the register may be carried out only by the following persons for th
 
 #### 29 When search constitutes interference with privacy of individual
 
-A search of the register for personal information that has not been carried out in accordance with [sections 27](#DLM345042) and [28](#DLM345043) constitutes an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+A search of the register for personal information that has not been carried out in accordance with [sections 27](#DLM345042) and [28](#DLM345043) constitutes an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 29: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Supply of register information and documents
 
@@ -2471,36 +2477,6 @@ In [clauses 23 to 25](#DLM4572475),—
 
 (2) In subclause (1), **fees framework** means the framework determined by the Government from time to time for the classification and remuneration of statutory and other bodies in which the Crown has an interest.
 
-**Income Tax Act 2007**
-
-2007-11-01
-
-see section A 2
-
-<a id="LMS167763"></a>
-
-#### A 1 Title
-
-This Act is the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
-
-2004 No 35 s A 1
-
-<a id="LMS167765"></a>
-
-#### A 2 Commencement
-
-**1 April 2008**
-
-(1) This Act comes into force on 1 April 2008.
-
-**Act effective for 2008–09 income year and later**
-
-(2) However, except when the context requires otherwise, this Act applies only with respect to the tax on income derived in the 2008–09 income year and later income years.
-
-income year, tax
-
-2004 No 35 s A 2
-
 **Charities Amendment Act 2012**
 
 2012-02-24
@@ -2741,6 +2717,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Charities Amendment Act 2017](../2017/1-charities-amendment-act-2017.md#DLM6873200) (2017 No 1)
 
