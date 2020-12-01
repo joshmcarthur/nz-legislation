@@ -9,9 +9,9 @@ assent: "2019-06-17"
 
 # Insolvency Practitioners Regulation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/29-insolvency-practitioners-regulation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/29/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 June 2019
 
@@ -684,12 +684,19 @@ The Registrar must amend the register if—
 
 (3) The register may be searched by—
 
-- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+- (a) an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (b) a person for a purpose referred to in [section 29](#LMS205609).
 
-(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as having breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(4) A person who searches the register for personal information in breach of this section must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
 2011 No 21 [s 46](../2011/21-auditor-regulation-act-2011.md#DLM3231481)
+
+<details><summary>Amendment history</summary>
+
+- Section 33(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 33(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS205636"></a>
 
@@ -1260,9 +1267,15 @@ Every person required to provide information and documents to the Registrar unde
 - (e) the publication or disclosure of the information or document is to a person who the Registrar is satisfied has a proper interest in receiving the information or document; or
 - (f) the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-(3) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) In relation to personal information, this section applies subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 2011 No 5 [s 59](../2011/5-financial-markets-authority-act-2011.md#DLM3565224)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS205658"></a>
 
@@ -1274,13 +1287,19 @@ Every person required to provide information and documents to the Registrar unde
 
 (3) Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, the use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided.
 
 (4) A person who refuses or fails, without reasonable excuse, to comply with a condition commits an offence and is liable on conviction to a fine not exceeding $75,000.
 
 2011 No 5 [s 60](../2011/5-financial-markets-authority-act-2011.md#DLM3565226)
+
+<details><summary>Amendment history</summary>
+
+- Section 63(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS205660"></a>
 
@@ -1841,6 +1860,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Insolvency Practitioners Regulation Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/144-insolvency-practitioners-regulation-act-commencement-order-2020.md#LMS358663) (LI 2020/144)
 
