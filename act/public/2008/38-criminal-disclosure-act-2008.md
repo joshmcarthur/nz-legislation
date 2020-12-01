@@ -9,9 +9,9 @@ assent: "2008-06-25"
 
 # Criminal Disclosure Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/38-criminal-disclosure-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/38-criminal-disclosure-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 25 June 2008
 
@@ -127,7 +127,7 @@ This Act binds the Crown.
 
 **publicly available information** means information that is contained in a publicly available publication
 
-**publicly available publication** means a magazine, book, newspaper, website, or other publication that is or will be generally available to members of the public, and includes a public register as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**publicly available publication** means a publication (including a register, list, or roll of data) in printed or electronic form that is, or will be, generally available to members of the public free of charge or on payment of a fee
 
 **Registrar**—
 
@@ -155,6 +155,7 @@ This Act binds the Crown.
 - Section 6(1) **defendant**: repealed, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **prosecutor** paragraph (b): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
 - Section 6(1) **prosecutor** paragraph (c): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
+- Section 6(1) **publicly available publication**: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 6(1) **working day**: inserted, on 1 July 2013, by [section 4](../2013/28-criminal-disclosure-amendment-act-2013.md#DLM5189043) of the Criminal Disclosure Amendment Act 2013 (2013 No 28).
 - Section 6(1) **young person**: amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 6(3): amended, on 1 July 2013, by [section 8](../2011/86-criminal-disclosure-amendment-act-2011.md#DLM4058014) of the Criminal Disclosure Amendment Act 2011 (2011 No 86).
@@ -465,7 +466,7 @@ For the purposes of this Act, criminal proceedings are commenced at the earliest
 
 (1) The prosecutor must, on request by the defendant,—
 
-- (a) allow the defendant to inspect any exhibit in the possession or control of the prosecutor that is specified by the defendant and is referred to in a list of exhibits supplied under [section 13(3)(e)](#DLM1378865) or (f), unless subsection (3) applies; and
+- (a) allow the defendant to inspect any exhibit in the possession or control of the prosecutor that is specified by the defendant and is referred to in a list of exhibits supplied under [section 13(3)(e) or (f)](#DLM1378865), unless subsection (3) applies; and
 - (b) if that exhibit is reasonably capable of reproduction, disclose a copy of it to the defendant.
 
 (2) The inspection by the defendant under subsection (1) is subject to—
@@ -1004,6 +1005,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
 
