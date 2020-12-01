@@ -9,9 +9,9 @@ assent: "2017-03-28"
 
 # Intelligence and Security Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/10-intelligence-and-security-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/10-intelligence-and-security-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/10/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 28 March 2017
 
@@ -183,7 +183,7 @@ In this Act, unless the context otherwise requires,—
 
 **permanent resident of New Zealand** means a person who is the holder, or is deemed to be the holder, of a permanent resident visa under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300)
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** means the Privacy Commissioner appointed under [section 13](../2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020
 
 **public authority** means a person or body that performs or exercises any public function, duty, or power conferred on that person or body by or under the law, and includes—
 
@@ -213,6 +213,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **interdepartmental venture**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 4 **Public Service Commissioner**: inserted, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 4 **State Services Commissioner**: repealed, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 
@@ -1224,7 +1225,7 @@ The Director-General of an intelligence and security agency must take all reason
 
 (3) A person who assists is subject to the control of the Director-General of the intelligence and security agency and may exercise the same powers as the intelligence and security agency.
 
-(4) A person who assists has the same immunities as an employee of an intelligence and security agency (*see* [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020 and [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of this Act).
+(4) A person who assists has the same immunities as an employee of an intelligence and security agency (*see* [section 104](../2020/40-public-service-act-2020.md#LMS356944) of the Public Service Act 2020 and [section 111](#DLM7118971) of this Act).
 
 (5) In this section, **organisation** includes a body corporate, an unincorporated body, an association of persons, a department, an interdepartmental venture, and a Crown entity or other instrument of the Crown.
 
@@ -2231,7 +2232,13 @@ In this Part, unless the context otherwise requires,—
 This Part does not limit the collection, use, or disclosure of personal information that—
 
 - (a) is authorised or required by or under any enactment; or
-- (b) is permitted by the information privacy principles in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (b) is permitted by the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 119(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6921141"></a>
 
@@ -2270,7 +2277,7 @@ The purpose of this subpart is—
 - (a) on the request of an intelligence and security agency; or
 - (b) on its own initiative.
 
-(3) For the purpose of enabling an agency to decide whether to disclose any information under subsection (1) (including the application of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993), the Director-General of an intelligence and security agency may certify that he or she believes on reasonable grounds that the disclosure of the information is necessary for the performance of any of the agency’s functions.
+(3) For the purpose of enabling an agency to decide whether to disclose any information under subsection (1) (including the application of [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020), the Director-General of an intelligence and security agency may certify that he or she believes on reasonable grounds that the disclosure of the information is necessary for the performance of any of the agency’s functions.
 
 (4) This section is subject to—
 
@@ -2279,6 +2286,12 @@ The purpose of this subpart is—
   - (ii) regulates the manner in which the information may be obtained or made available to an intelligence and security agency; and
 - (b) a provision contained in any contract, agreement, or other document relating to the disclosure of the information; and
 - (c) any obligation of confidence.
+
+<details><summary>Amendment history</summary>
+
+- Section 122(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Register of section 122 certificates
 
@@ -3869,13 +3882,19 @@ A ministerial policy statement is—
 - (b) any other security clearance assessment:
 - (c) counter-intelligence.
 
-(2) Subsection (1) applies despite anything in information privacy principle 10 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) Subsection (1) applies despite anything in information privacy principle 10 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (3) In this section,—
 
 **counter-intelligence** means the intelligence activities carried out to identify and counteract the threat, or potential threat, of unauthorised disclosure of official information by a person who holds, or has held, a New Zealand Government-sponsored national security clearance
 
 **security clearance assessment** means an assessment conducted by the New Zealand Security Intelligence Service in the performance of its function under [section 11](#DLM6920930) for the purpose of making a recommendation as to an individual’s suitability to hold a New Zealand Government-sponsored national security clearance.
+
+<details><summary>Amendment history</summary>
+
+- Section 220(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Annual reports
 
@@ -6648,6 +6667,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 22](../2019/56-statutes-amendment-act-2019.md#LMS58994)
 
