@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -1505,7 +1505,7 @@ Section 56(2) — Part 7 is brought into force on 14 April 2014 by SR 2013/480. 
 
 <details><summary>Amendment history</summary>
 
-- Part 6: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
+- Part 6: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1513,102 +1513,49 @@ Section 56(2) — Part 7 is brought into force on 14 April 2014 by SR 2013/480. 
 
 #### 66 Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**benefit** means any of the following:
-
-- (a) a benefit as defined in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018:
-- (b) a funeral grant lump sum payable under [section 90](../2018/32-social-security-act-2018.md#DLM6783287) of that Act:
-- (c) any special assistance payable under a programme approved under [section 100](../2018/32-social-security-act-2018.md#DLM6783310) or [101](../2018/32-social-security-act-2018.md#DLM6783311) of that Act:
-- (d) an allowance established by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
-
-**department** means the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102)
-
-**partner**, in the phrase “spouse or partner” and in related contexts, means, in relation to any person (**A**), a person—
-
-- (a) who is A's civil union partner or de facto partner; and
-- (b) who is not, in the opinion of Kāinga Ora–Homes and Communities, living apart from A.
-
 <details><summary>Amendment history</summary>
 
-- Section 66: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 66 **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 66 **benefit** paragraph (d): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
-- Section 66 **Corporation**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 66 **Corporation housing**: repealed, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 66 **department**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 66 **partner** paragraph (b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 66: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269890"></a>
 
 #### 67 Purpose of section 68
 
-The purpose of [section 68](#DLM269892) is to facilitate the disclosure of information by Kāinga Ora–Homes and Communities to the department for the purpose of helping the department to—
-
-- (a) verify the entitlement or eligibility of any person to or for any benefit; and
-- (b) verify the amount of any benefit to which any person is or was entitled or to which any person is or was eligible; and
-- (c) recover debts due to the Crown (acting by and through the department) in respect of benefits.
-
 <details><summary>Amendment history</summary>
 
-- Section 67: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 67: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 67: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269892"></a>
 
 #### 68 Disclosure of tenancy information for benefit purposes
 
-(1) For the purpose stated in [section 67](#DLM269890), the chief executive of the department may from time to time request Kāinga Ora–Homes and Communities to supply, in respect of persons who are tenants in relation to Kāinga Ora housing, or were tenants of Housing New Zealand Corporation or Housing New Zealand Limited on or after 1 July 2006,—
-
-- (a) the biographical information held by Kāinga Ora–Homes and Communities that is sufficient to identify those persons, including their addresses; and
-- (b) the details of the tenancies of those persons held by Kāinga Ora–Homes and Communities that are necessary for the purpose stated in [section 67](#DLM269890).
-
-(2) A request under subsection (1) must be made in accordance with arrangements made from time to time between the chief executive of the department and Kāinga Ora–Homes and Communities.
-
-(3) On receipt of a request under subsection (1), Kāinga Ora–Homes and Communities may supply the information requested to any person who is an officer or employee or agent—
-
-- (a) of the chief executive of the department; and
-- (b) authorised for the purpose by that chief executive.
-
-(4) Information supplied under a request under subsection (1) may be supplied in a form determined by agreement between Kāinga Ora–Homes and Communities and the chief executive of the department.
-
 <details><summary>Amendment history</summary>
 
-- Section 68: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 68(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 68(1)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 68(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 68(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 68(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 68(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 68: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM269894"></a>
 
 #### 69 Information and details to be disclosed
 
-Examples of the information and details referred to in [section 68(1)(a) and (b)](#DLM269892) are, for every tenant or former tenant,—
-
-- (a) his or her full name, any other names used by him or her, and his or her date of birth; and
-- (b) the full name, any other names used by, and the date of birth of, his or her spouse or partner (if any) and the full names, any other names used by, and the dates of birth of, any dependent children of the tenant or his or her spouse or partner (if any); and
-- (c) the physical address of Kāinga Ora–Homes and Communities housing that is the subject of the tenancy; and
-- (d) the start date, end date (if any), and weekly rent of the tenancy; and
-- (e) his or her income, and the components of it, as advised by him or her on any form or forms, or in any other information, supplied to Kāinga Ora–Homes and Communities for the purposes of enabling it to determine his or her rental, and the period or periods to which that income, or a component of it, relates; and
-- (f) any address or other details supplied to Kāinga Ora–Homes and Communities for the purposes of enabling it to contact him or her after the tenancy has ended.
-
 <details><summary>Amendment history</summary>
 
-- Section 69: added, on 1 July 2006, by [section 6](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374681) of the Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006 (2006 No 34).
-- Section 69(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 69(e): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
-- Section 69(f): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 69: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6089236"></a>
 
@@ -1880,7 +1827,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
   - (i) a copy of any document or other written information; or
   - (ii) a printout of any information stored digitally.
 
-(2) The person does not have to comply with the request but (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
+(2) The person does not have to comply with the request but (for the purposes of [section 24](../2020/31-privacy-act-2020.md#LMS23345) of the Privacy Act 2020) this subsection authorises the person to make personal information available in response to the request.
 
 <details><summary>Amendment history</summary>
 
@@ -1889,6 +1836,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
 - Section 79(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 79(1)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 79(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 79(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1912,7 +1860,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
 - (a) no later than 5 working days after the notice was given; and
 - (b) in the manner specified in the notice, without charge to Kāinga Ora–Homes and Communities.
 
-(5) This subsection authorises (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
+(5) This subsection authorises (for the purposes of [section 24](../2020/31-privacy-act-2020.md#LMS23345) of the Privacy Act 2020) any person who is required to provide information under subsection (1) or advice under subsection (3) to make personal information available in response to the requirement.
 
 (6) Subsection (1) does not—
 
@@ -1947,6 +1895,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
 - Section 80(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 80(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 80(4)(b): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 80(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 80(8)(a): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -2151,7 +2100,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
 
 (3) Kāinga Ora–Homes and Communities may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
 
-(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that applies to the information required under [section 80](#DLM6089254), and Kāinga Ora–Homes and Communities, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 88](#DLM6089271).
+(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020 that applies to the information required under [section 80](#DLM6089254), and Kāinga Ora–Homes and Communities, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 88](#DLM6089271).
 
 (5) As soon as practicable after issuing any code of conduct and any amendment to it under this section, Kāinga Ora–Homes and Communities must arrange for it to be published on an Internet site that is publicly available at all reasonable times or published in a form that is otherwise accessible to the public.
 
@@ -2164,6 +2113,7 @@ Nothing in this Act requires Kāinga Ora–Homes and Communities to provide any 
 - Section 86: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 86(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 86(3): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 86(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 86(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 86(5): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
@@ -2200,12 +2150,13 @@ The following persons must comply with the code of conduct when requiring inform
 - (b) information from any specified class of persons; or
 - (c) information in any specified manner.
 
-(2) Subsection (1) applies despite the fact that the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) Subsection (1) applies despite the fact that the making of that requirement would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 88: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 - Section 88(1): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 88(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2215,11 +2166,12 @@ The following persons must comply with the code of conduct when requiring inform
 
 (1) Any person who is required to provide any information under [section 80](#DLM6089254), or who is the subject of that information, may make a complaint to the Privacy Commissioner that the requirement breaches the code of conduct.
 
-(2) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies to any such complaint as if the code of conduct were a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(2) [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020 apply to any such complaint as if the code of conduct were a code of practice issued under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 89: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 89(2): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3180,11 +3132,12 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
   - (i) a copy of any document or other written information; or
   - (ii) a printout of any information stored digitally.
 
-(2) The person does not have to comply with the request, but (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) this subsection authorises the person to make personal information available in response to the request.
+(2) The person does not have to comply with the request, but (for the purposes of [section 24](../2020/31-privacy-act-2020.md#LMS23345) of the Privacy Act 2020) this subsection authorises the person to make personal information available in response to the request.
 
 <details><summary>Amendment history</summary>
 
 - Section 124: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 124(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3212,7 +3165,7 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
 - (a) no later than 5 working days after the notice was given; and
 - (b) in the manner specified in the notice, without charge to the agency.
 
-(5) This subsection authorises (for the purposes of [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) any person who is required to provide information under subsection (1) or (3) to make personal information available in response to the requirement.
+(5) This subsection authorises (for the purposes of [section 24](../2020/31-privacy-act-2020.md#LMS23345) of the Privacy Act 2020) any person who is required to provide information under subsection (1) or (3) to make personal information available in response to the requirement.
 
 (6) Subsection (1) does not—
 
@@ -3240,6 +3193,7 @@ For the purpose of any investigation conducted under [section 119](#DLM6091007),
 <details><summary>Amendment history</summary>
 
 - Section 125: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 125(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3612,7 +3566,7 @@ The agency may, for the purposes of and in accordance with a direction under [se
 
 (3) The agency may from time to time, in consultation with the Privacy Commissioner, amend the code of conduct, or revoke the code of conduct and issue a new code of conduct.
 
-(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 that applies to the information required under [section 125](#DLM6091013), and the agency, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 140](#DLM6091129).
+(4) Nothing in the code of conduct may derogate from any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020 that applies to the information required under [section 125](#DLM6091013), and the agency, in consultation with the Privacy Commissioner, must amend the code of conduct to conform with any such code of practice. This subsection is affected by [section 140](#DLM6091129).
 
 (5) As soon as practicable after issuing any code of conduct and any amendment to it under this section, the agency must arrange for it to be published on an Internet site that is publicly available at all reasonable times or published in a form that is otherwise accessible to the public.
 
@@ -3624,6 +3578,7 @@ The agency may, for the purposes of and in accordance with a direction under [se
 <details><summary>Amendment history</summary>
 
 - Section 138: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 138(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3654,11 +3609,12 @@ The following persons must comply with the code of conduct when requiring inform
 - (b) information from any specified class of persons; or
 - (c) information in any specified manner.
 
-(2) Subsection (1) applies despite the fact that the making of that requirement under that section would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) Subsection (1) applies despite the fact that the making of that requirement under that section would otherwise be in breach of any code of practice issued by the Privacy Commissioner under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 140: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 140(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3668,11 +3624,12 @@ The following persons must comply with the code of conduct when requiring inform
 
 (1) Any person who is required to provide any information under [section 125](#DLM6091013) or who is the subject of that information may make a complaint to the Privacy Commissioner that the requirement breaches the code of conduct.
 
-(2) [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies to the complaint as if the code of conduct were a code of practice issued under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020 apply to the complaint as if the code of conduct were a code of practice issued under [section 32](../2020/31-privacy-act-2020.md#LMS23365) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 141: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 141(2): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5765,6 +5722,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
+
 Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64): [Part 1](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86366)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [sections 31](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191134), [32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135)
@@ -5796,8 +5755,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [section 295](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172333)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176)
-
-[Housing Restructuring and Tenancy Matters (Information Matching) Amendment Act 2006](../2006/34-housing-restructuring-and-tenancy-matters-information-matching-amendment-act.md#DLM374671) (2006 No 34)
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
