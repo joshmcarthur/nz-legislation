@@ -9,9 +9,9 @@ assent: "2013-02-26"
 
 # Privacy Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/1-privacy-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/1-privacy-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/1/en/2013-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/1-privacy-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/1-privacy-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/1/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 October 2013
+**Version as at:** 1 December 2020
 
 **Assent:** 26 February 2013
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Privacy Amendment Act 2013: repealed, on 1 December 2020, pursuant to [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -75,8 +81,6 @@ section 11 (which inserts Schedule 2A); brought into force on 3 October 2013 by 
 > - (b) the severity of the consequences if the threat is realised; and
 > - (c) the time at which the threat may be realised
 
-.
-
 <a id="DLM3941919"></a>
 
 #### 5 Information privacy principles
@@ -112,8 +116,6 @@ section 11 (which inserts Schedule 2A); brought into force on 3 October 2013 by 
 
 > - (iia) the action breaches an information privacy principle or a code of practice as modified by an Order in Council made under section 96J; or
 > - (iib) the provisions of an information sharing agreement approved by an Order in Council made under section 96J have not been complied with; or
-
-.
 
 <a id="DLM3941927"></a>
 
@@ -571,8 +573,6 @@ The following Part is inserted after [Part 9](https://github.com/joshmcarthur/nz
 
 > - (aa) prescribing the matters that the Commissioner may specify to a lead agency as matters that are to be included in a report by the lead agency under section 96S(1)(b):
 
-.
-
 <a id="DLM5020242"></a>
 
 #### 10 New sections 129A and 129B inserted
@@ -614,7 +614,6 @@ The Schedule 2A set out in the [Schedule](#DLM3942204) is inserted after [Schedu
 > |  |  |  |  |  |
 > | --- | --- | --- | --- | --- |
 > | **Name of agreement** | **Public service(s) to be facilitated by agreement** | **Internet address where copy of agreement can be accessed** | **Lead agency for agreement** | **Description of personal information or type of personal information to be shared under agreement** |
-> |  |  |  |  |  |
 
 **Reprints notes**
 
@@ -631,5 +630,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705)
 
 [Privacy Amendment Act 2013 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/341-privacy-amendment-act-2013-commencement-order-2013.md) (SR 2013/341)
