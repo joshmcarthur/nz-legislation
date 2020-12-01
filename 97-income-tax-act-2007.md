@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 1 November 2007
 
@@ -671,7 +671,7 @@ Commissioner, income tax, tax avoidance arrangement
 
 **Overriding effect**
 
-(4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) or [GB 54](#LMS66439) (which relate to tax avoidance) or, or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), a double tax agreement has effect in relation to—
+(4) Despite anything in this Act, except subsection (5), or [section RF 11C](#LMS58049) (Interest paid by non-resident companies to non-residents) or (5B) or [section BG 1](#DLM1512382) or [GB 54](#LMS66439) (which relate to tax avoidance) or, or in any other Inland Revenue Act or the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), a double tax agreement has effect in relation to—
 
 - (a) income tax:
 - (b) any other tax imposed by this Act:
@@ -701,6 +701,7 @@ associated, business, double tax agreement, income, income tax, Inland Revenue A
 
 - Section BH 1(1)(b)(i): amended (with effect on 21 October 2013), on 21 February 2017, by [section 4](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912423) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section BH 1(3): replaced, on 30 March 2017, by [section 6(1)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
+- Section BH 1(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section BH 1(4): amended, on 1 July 2018, by [section 4(2)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(4)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended (with effect on 1 April 2008), on 27 June 2018, by [section 4(1)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) (and see [section 4(3)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505813) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section BH 1(4): amended, on 30 March 2017, by [section 6(2)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832321) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
@@ -134990,6 +134991,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [sections 45](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242857), [46](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS250763)
 
 [Income Tax (Deemed Rate of Return on Attributing Interests in Foreign Investment Funds, 2019–20 Income Year) Order 2020](../../../secondary-legislation/pco-drafted/2020/151-income-tax-deemed-rate-of-return-on-attributing-interests-in-foreign-investment.md#LMS369922) (LI 2020/151)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
