@@ -9,9 +9,9 @@ assent: "1987-07-17"
 
 # Local Government Official Information and Meetings Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/174-local-government-official-information-and-meetings-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/174/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 July 1987
 
@@ -77,7 +77,7 @@ and, in both cases, includes—
   - (i) information contained in library or museum material made or acquired and preserved solely for reference or exhibition purposes; or
   - (ii) information which is held by a local authority solely as an agent or for the sole purpose of safe custody and which is so held on behalf of a person other than a local authority; or
   - (iii) information contained in any correspondence or communication that has taken place between the office of the Ombudsmen and any local authority and that relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
-- (c) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any local authority and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation
+- (c) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any local authority and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), other than information that came into existence before the commencement of that investigation
 
 **Ombudsmen** means the Ombudsmen holding office under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
 
@@ -129,6 +129,7 @@ and, in both cases, includes—
 - Section 2(1) **Internet site**: inserted, on 21 March 2019, by [section 29(1)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **official information** paragraph (b): amended, on 1 July 1993, by [section 2(1)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
 - Section 2(1) **official information** paragraph (c): added, on 1 July 1993, by [section 2(2)](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300503) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 2(1) **official information** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **publicly notified**: replaced, on 21 March 2019, by [section 29(2)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 21 March 2019, by [section 29(3)](../2019/6-local-government-regulatory-systems-amendment-act-2019.md#LMS49085) of the Local Government Regulatory Systems Amendment Act 2019 (2019 No 6).
@@ -291,7 +292,7 @@ but not so as to give any party any information that that party would not, apart
 - (a) may be made in any form and communicated by any means (including orally); and
 - (b) does not need to refer to this Act.
 
-(1A) Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to subclause (1)(b) of [principle 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and shall be dealt with accordingly, and nothing in this Part or in [Part 5](#DLM123032) shall apply in relation to any such request.
+(1A) Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to information privacy principle 6(1)(b) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, and shall be dealt with accordingly, and nothing in this Part or in [Part 5](#DLM123032) shall apply in relation to any such request.
 
 (2) The official information requested shall be specified with due particularity in the request.
 
@@ -307,6 +308,7 @@ but not so as to give any party any information that that party would not, apart
 
 - Section 10(1AA): inserted, on 26 March 2015, by [section 6(1)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 10(1A): inserted, on 1 July 1993, by [section 3](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300504) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 10(1A): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 10(4): inserted, on 26 March 2015, by [section 6(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 - Section 10(5): inserted, on 26 March 2015, by [section 6(2)](../2015/23-local-government-official-information-and-meetings-amendment-act-2015.md#DLM6403822) of the Local Government Official Information and Meetings Amendment Act 2015 (2015 No 23).
 
@@ -815,11 +817,12 @@ Where a request is made under [section 23(1)](#DLM123023), the local authority�
 
 #### 29A Consultation with Privacy Commissioner
 
-Where an Ombudsman investigates a complaint made under [section 27](#DLM123034) in relation to a refusal to make official information available in reliance on [section 7(2)(a)](#DLM122287), the Ombudsman shall, before forming a final opinion under [section 30](#DLM123043) in relation to the merits of refusing that request on that ground, consult with the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+Where an Ombudsman investigates a complaint made under [section 27](#DLM123034) in relation to a refusal to make official information available in reliance on [section 7(2)(a)](#DLM122287), the Ombudsman shall, before forming a final opinion under [section 30](#DLM123043) in relation to the merits of refusing that request on that ground, consult with the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 1 July 1993, by [section 7](../1993/37-local-government-official-information-and-meetings-amendment-act-1993.md#DLM300508) of the Local Government Official Information and Meetings Amendment Act 1993 (1993 No 37).
+- Section 29A: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1324,11 +1327,11 @@ The only provisions of this Part that apply to the following local authorities a
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1359,11 +1362,11 @@ Except as otherwise provided by this Part, every meeting of a local authority sh
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1471,11 +1474,11 @@ and shall be dealt with by that local authority accordingly.
 
 (3) This section is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [Local Government Official Information and Meetings Act 1987](#DLM122241)
 
-Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2020-go4143) expires on 23 December 2020, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subsection (3): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368, renewed by 2021-go3885) expires on 19 December 2021, UNLESS an earlier expiry date is notified; or the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -1691,7 +1694,7 @@ The Wairarapa Cadet Training Farm Trust Board
 - Schedule 1 Part 2: amended, on 8 October 1998, by [section 20(2)](../../local/1992/4-selwyn-plantation-board-empowering-act-1992.md#DLM80697) of the Selwyn Plantation Board Empowering Act 1992 (1992 No 4 (L)).
 - Schedule 1 Part 2: amended, on 1 July 1996, by section 11(2) of the Marlborough Forestry Corporation Act Repeal Act 1996 (1996 No 2 (L)).
 - Schedule 1 Part 2: amended, on 1 November 1995, by [section 33](../1995/41-chatham-islands-council-act-1995.md#DLM368048) of the Chatham Islands Council Act 1995 (1995 No 41).
-- Schedule 1 Part 2: amended, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act (1992 No 56).
+- Schedule 1 Part 2: amended, on 7 October 1994, by [section 96(1)](../1992/56-energy-companies-act-1992.md#DLM268395) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 2: amended, on 26 October 1993, by [section 79(2)](../1992/56-energy-companies-act-1992.md#DLM268363) of the Energy Companies Act 1992 (1992 No 56).
 - Schedule 1 Part 2: amended, on 1 October 1993, by [section 95(2)](../1992/56-energy-companies-act-1992.md#DLM268394) of the Energy Companies Act 1992 (1992 No 56).
 
@@ -2083,6 +2086,8 @@ Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../202
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
