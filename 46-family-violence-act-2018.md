@@ -9,9 +9,9 @@ assent: "2018-11-12"
 
 # Family Violence Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/46-family-violence-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/46-family-violence-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/46-family-violence-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/46/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 12 November 2018
 
@@ -527,7 +527,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a person who has inflicted, or may have inflicted, family violence (even if no offence involving the violence was, is, or is to be, admitted or prosecuted):
 - (b) a person who is inflicting, or may be inflicting, family violence (even if no offence involving the violence is, or is to be, admitted or prosecuted)
 
-**personal information** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **recipient agency or practitioner**, for a holder agency or practitioner and personal information, means any, or any other, family violence agency or social services practitioner to whom the information is to be disclosed by the holder agency or practitioner
 
@@ -566,6 +566,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 19 **licensed early childhood service**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Section 19 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 19 **school board**: replaced, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 19 **social services practitioner** paragraph (a): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 19 **specified government agency** paragraph (f): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
@@ -607,7 +608,13 @@ In this Part, unless the context otherwise requires,—
 (2) The holder agency or practitioner must have regard to the principle that helping to ensure that a victim is protected from family violence should usually take precedence over both—
 
 - (a) any applicable duty to keep the information confidential; and
-- (b) any applicable limit under information privacy principle 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 on disclosure of the information.
+- (b) any applicable limit under information privacy principle 11 or 12 in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 on disclosure of the information.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(2)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS113034"></a>
 
@@ -627,9 +634,15 @@ In this Part, unless the context otherwise requires,—
 - (b) [section 173](../2016/48-senior-courts-act-2016.md#DLM5759546) or [174](../2016/48-senior-courts-act-2016.md#DLM6143310) of the Senior Courts Act 2016; or
 - (c) any other enactment.
 
-(2) [Section 20](#LMS113032) does not affect or limit any collection, use, or disclosure of the information authorised or required by or under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment.
+(2) [Section 20](#LMS113032) does not affect or limit any collection, use, or disclosure of the information authorised or required by or under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment.
 
 (3) Disclosure under [section 20](#LMS113032) does not limit the right, under a privilege or right referred to in [section 53(5)](../2006/69-evidence-act-2006.md#DLM393658), [54](../2006/69-evidence-act-2006.md#DLM393659), [56](../2006/69-evidence-act-2006.md#DLM393663), [57](../2006/69-evidence-act-2006.md#DLM393664), [58](../2006/69-evidence-act-2006.md#DLM393665), [59](../2006/69-evidence-act-2006.md#DLM393667), [60](../2006/69-evidence-act-2006.md#DLM393672), or [68](../2006/69-evidence-act-2006.md#DLM393681) of the Evidence Act 2006, to refuse to disclose any communication or information sought by a requirement to provide information.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS113036"></a>
 
@@ -3730,9 +3743,15 @@ In complying with [section 201(1) or (2)](#LMS113307), the service provider must
 - (c) regulations made under [section 249(d)](#LMS113382) of this Act; or
 - (d) any other enactment.
 
-(5) This section does not affect or limit any collection, use, or disclosure of the information authorised or required by or under the Privacy Act 1993 or any other enactment.
+(5) This section does not affect or limit any collection, use, or disclosure of the information authorised or required by or under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment.
 
 1995 No 86 [s 51S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 205(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Enforcement and powers when matter referred back to court
 
@@ -4098,13 +4117,23 @@ In this Part, unless the context otherwise requires,—
 
 **direction** means a direction made under [section 232](#LMS113358)
 
-**Privacy Commissioner** means the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+**Privacy Commissioner** means the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)
 
-**public register** has the same meaning as in [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**public register** means a register, roll, list, or other publication containing personal information that—
+
+- (a) is established and maintained in any form under an enactment; and
+- (b) is, or will be, generally available to members of the public free of charge or on payment of a fee
 
 **relevant information**, for a person, means information that discloses, or is likely to disclose, that person’s whereabouts.
 
 1995 No 86 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 230 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 230 **public register**: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Applications for directions
 
@@ -4344,9 +4373,15 @@ On completing any investigation conducted under [section 245(1)](#LMS113377), th
 - (a) the making of a complaint under [section 245](#LMS113377); and
 - (b) any investigation conducted by the Privacy Commissioner under [section 245](#LMS113377) or [246](#LMS113378).
 
-(2) The provisions referred to in subsection (1) are [sections 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), [75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and [Parts 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), of the Privacy Act 1993.
+(2) The provisions referred to in subsection (1) are [sections 72 to 74](../2020/31-privacy-act-2020.md#LMS23445), [80](../2020/31-privacy-act-2020.md#LMS23454), [81](../2020/31-privacy-act-2020.md#LMS23456), [82](../2020/31-privacy-act-2020.md#LMS23457), [86 to 90](../2020/31-privacy-act-2020.md#LMS23459), [96](../2020/31-privacy-act-2020.md#LMS23469), [205](../2020/31-privacy-act-2020.md#LMS23687), [206](../2020/31-privacy-act-2020.md#LMS23688), and [208 to 212](../2020/31-privacy-act-2020.md#LMS23690) of the Privacy Act 2020.
 
 1995 No 86 [s 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 247(2): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS112998"></a>
 
@@ -4514,11 +4549,18 @@ Before recommending regulations be made under [section 249(b) or (d)](#LMS113382
 
 <a id="LMS113395"></a>
 
-#### 256 Application of certain provisions of Privacy Act 1993
+#### 256 Application of certain provisions of Privacy Act 2020
 
-[Sections 47 to 52](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 apply, so far as applicable and with all necessary modifications, to the issuing of a code of practice under [section 255](#LMS113394), and to a code of practice issued under section 255, as if the issuing were done, or, as the case may be, the code were issued, under that Act.
+[Sections 33 to 37](../2020/31-privacy-act-2020.md#LMS23369) of the Privacy Act 2020 apply, so far as applicable and with all necessary modifications, to the issuing of a code of practice under [section 255](#LMS113394), and to a code of practice issued under section 255, as if the issuing were done, or, as the case may be, the code were issued, under that Act.
 
 1995 No 86 [s 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 256 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 256: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="LMS113396"></a>
 
@@ -5508,6 +5550,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
