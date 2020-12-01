@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 6 April 2001
 
@@ -410,9 +410,15 @@ The chief executive and the governing body of a public entity must ensure that t
 
 - (a) advise the person in writing of the nature of the information; and
 - (b) state that it is required under this section; and
-- (c) if the person is an individual and the information required is personal information about that individual, comply with information privacy principle 3 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (c) if the person is an individual and the information required is personal information about that individual, comply with information privacy principle 3 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (3) The Auditor-General may pay the person referred to in subsection (2) the reasonable costs and disbursements of providing the information and may recover those costs and disbursements from the public entity to which the information relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM88911"></a>
 
@@ -474,7 +480,13 @@ For the purpose of obtaining documents, information, or other evidence relevant 
 - (b) an auditor’s professional obligations concerning confidentiality of information:
 - (c) the interests described in [sections 6](../1982/156-official-information-act-1982.md#DLM65366), [7](../1982/156-official-information-act-1982.md#DLM65368), and [9(2)](../1982/156-official-information-act-1982.md#DLM65371) of the Official Information Act 1982.
 
-(4) This section does not affect an individual’s entitlement to request access to information under information privacy principle 6 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM88916"></a>
 
@@ -1965,6 +1977,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(c)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
 
