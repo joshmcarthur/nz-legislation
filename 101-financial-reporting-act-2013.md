@@ -9,9 +9,9 @@ assent: "2013-12-03"
 
 # Financial Reporting Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/101-financial-reporting-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/101-financial-reporting-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/101-financial-reporting-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/101/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 3 December 2013
 
@@ -442,11 +442,18 @@ In [sections 22 to 26](#DLM4632924),—
 
 **amendment** means an amendment of a standard or an authoritative notice
 
-**personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
-**Privacy Commissioner** has the same meaning as Commissioner in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** has the same meaning as Commissioner in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **revocation** means a revocation of a standard or an authoritative notice or of any amendment of a standard or an authoritative notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 21 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 21 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM4632924"></a>
 
@@ -464,13 +471,17 @@ In [sections 22 to 26](#DLM4632924),—
 
 <a id="DLM4632925"></a>
 
-#### 23 Disclosure required to comply with standards does not breach privacy principles
+#### 23 Disclosure required to comply with standards does not breach information privacy principles
 
-(1) The disclosure of personal information is not a breach of principle 10 or 11 of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) if the disclosure is required for compliance with a standard or an authoritative notice.
+(1) The disclosure of personal information is not a breach of information privacy principle 10, 11, or 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 if the disclosure is required for compliance with a standard or an authoritative notice.
 
 (2) Subsection (1) does not apply to standards issued or approved before the commencement of the [Financial Reporting Amendment Act 2001](../2001/21-financial-reporting-amendment-act-2001.md#DLM90713).
 
-1993 No 106 [s 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md)
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM4632926"></a>
 
@@ -1858,6 +1869,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 6](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85604)
 
