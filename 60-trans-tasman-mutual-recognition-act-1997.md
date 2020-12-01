@@ -9,9 +9,9 @@ assent: "1997-08-20"
 
 # Trans-Tasman Mutual Recognition Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/60-trans-tasman-mutual-recognition-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/60/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 August 1997
 
@@ -749,7 +749,7 @@ Trans-Tasman Mutual Recognition Bill 1996 cl 32 (Aust)
   - (iii) actual or possible disciplinary action against the individual; and
 - (b) either,—
   - (i) if the requirement relates to a notice given by an individual seeking registration, the equivalent authority of the other participating jurisdiction notifies the local registration authority that the individual seeking registration has, in the notice, authorised the furnishing of the information; or
-  - (ii) if the requirement relates to an individual's deemed registration or actual or possible disciplinary action against the individual, the furnishing of the information does not contravene the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+  - (ii) if the requirement relates to an individual's deemed registration or actual or possible disciplinary action against the individual, the furnishing of the information does not contravene the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) This section applies notwithstanding any law of New Zealand relating to secrecy or confidentiality.
 
@@ -757,13 +757,25 @@ Trans-Tasman Mutual Recognition Bill 1996 cl 32 (Aust)
 
 Trans-Tasman Mutual Recognition Bill 1996 cl 37 (Aust)
 
+<details><summary>Amendment history</summary>
+
+- Section 33(1)(b)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM411318"></a>
 
 #### 34 Receiving information
 
-If a local registration authority receives information under a provision of a law of an Australian jurisdiction corresponding to [section 33](#DLM411317), the information is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other law relating to secrecy or confidentiality to the same extent as it would be if the information had been provided under the law of New Zealand.
+If a local registration authority receives information under a provision of a law of an Australian jurisdiction corresponding to [section 33](#DLM411317), the information is subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other law relating to secrecy or confidentiality to the same extent as it would be if the information had been provided under the law of New Zealand.
 
 Trans-Tasman Mutual Recognition Bill 1996 cl 38 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 34: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM411319"></a>
 
@@ -1801,6 +1813,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise (Tobacco) Amendment Act 2020 (2020 No 16): [section 17](../2020/16-customs-and-excise-tobacco-amendment-act-2020.md#LMS344543)
 
