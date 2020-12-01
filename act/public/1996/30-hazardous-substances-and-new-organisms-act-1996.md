@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 10 June 1996
 
@@ -330,7 +330,7 @@ and **explosion** has a corresponding meaning
 
 **qualifying organism** means a new organism that is or is contained in a qualifying medicine or qualifying veterinary medicine
 
-**qualifying veterinary medicine** means a veterinary medicine (as defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997) that—
+**qualifying veterinary medicine** means a veterinary medicine (as defined in [section 2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997) that—
 
 - (a) is or contains a new organism; and
 - (b) meets the criteria set out in [section 38I(3)](#DLM383553)
@@ -2425,7 +2425,7 @@ In [sections 49B to 49K](#DLM384019),—
 
 **adverse event** includes, but is not limited to, any of the events or emergencies specified in [section 46(1)](#DLM383593)
 
-**agricultural compound** means an agricultural compound (as defined in section 2(1) of the Agricultural Compounds and Veterinary Medicines Act 1997) that is or contains a hazardous substance or a new organism
+**agricultural compound** means an agricultural compound (as defined in [section 2(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414583) of the Agricultural Compounds and Veterinary Medicines Act 1997) that is or contains a hazardous substance or a new organism
 
 **government agency** means—
 
@@ -2867,6 +2867,10 @@ the information shall be held by the Authority on behalf of that person; and the
 - (a) the hazardous substance or new organism to which the application relates is or has been the subject of an innovative TNP application; and
 - (b) the confidential information is about that substance or organism; and
 - (c) the Director-General is, at the time the Authority wants to disclose or use the information, required under [Part 6](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415152) of the Agricultural Compounds and Veterinary Medicines Act 1997 to protect information provided in support of the innovative TNP application.
+
+(4A) *\[Repealed\]*
+
+(4B) *\[Repealed\]*
 
 (5) Despite subsections (3) and (4),—
 
@@ -4021,8 +4025,8 @@ Regulations made under this Act, EPA notices, approvals granted by the Authority
 (6) If the Authority determines not to disclose any information in reliance on subsection (5), the Authority must inform the certificate holder of the fact of non-disclosure, and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) the Authority must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) the Authority must inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) the Authority must inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -4050,6 +4054,8 @@ Regulations made under this Act, EPA notices, approvals granted by the Authority
 - Section 82C(2): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(2)(a): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(2)(e): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 82C(6)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 82C(6)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 82C(8): amended, on 1 December 2017, by [section 31(2)](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564985) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 - Section 82C(9): repealed, on 20 April 2010, by [section 22(4)](../2010/18-hazardous-substances-and-new-organisms-amendment-act-2010.md#DLM2853407) of the Hazardous Substances and New Organisms Amendment Act 2010 (2010 No 18).
 
@@ -4530,7 +4536,7 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 
 **enforcement agency** means the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622)
 
-**unwanted organism** has the same meaning as in section 2(1) of the Biosecurity Act 1993.
+**unwanted organism** has the same meaning as in [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629) of the Biosecurity Act 1993.
 
 <details><summary>Amendment history</summary>
 
@@ -4617,13 +4623,14 @@ An inspector appointed under [section 163](../2015/70-health-and-safety-at-work-
 
 (3) In this section, **enforcement agency** means the New Zealand Customs Service and any entity referred to in [section 97](#DLM384649).
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) This section applies despite anything to the contrary in any contract, deed, or document.
 
 <details><summary>Amendment history</summary>
 
 - Section 97C: inserted, on 1 December 2017, by [section 39](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564994) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Section 97C(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -9940,18 +9947,13 @@ Subsections (1) and (2) of [section 76C](#DLM6582768) are satisfied in relation 
 
 #### 8 Transitional matters may be provided for in regulations
 
-(1) The Governor-General may, by Order in Council, make regulations providing for transitional and savings matters that are in addition to, or in place of, the provisions of this schedule and that are necessary because of the coming into force of the [Hazardous Substances and New Organisms Amendment Act 2015](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564902).
-
-(2) Transitional and savings provisions enacted under this clause are revoked at the close of whichever of the following periods ends first:
-
-- (a) the period during which the provisions are stated to be in force:
-- (b) the period of 3 years from the commencement of this schedule.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 8: inserted, on 1 December 2017, by [section 53](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6565018) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
+- Schedule 7 clause 8: repealed, on 1 December 2020, by Schedule 7 [clause 9](#DLM7503980).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM7503980"></a>
 
@@ -10179,6 +10181,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
 [Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133822) (LI 2018/256)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
@@ -10271,7 +10275,7 @@ District Courts Amendment Act 1998 (1998 No 76): [section 7](https://github.com/
 
 [Hazardous Substances and New Organisms Act Commencement Order 1996](../../../secondary-legislation/pco-drafted/1996/217-hazardous-substances-and-new-organisms-act-commencement-order-1996.md#DLM217339) (SR 1996/217)
 
-Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 142A(6)](#DLM385136), [152(1)](#DLM385166)
+Hazardous Substances and New Organisms Act 1996 (1996 No 30): [sections 142A(6)](#DLM385136), [152(1)](#DLM385166), Schedule 7 [clause 9](#DLM7503980)
 
 Customs and Excise Act 1996 (1996 No 27): [section 294(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)
 
