@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 3 June 2004
 
@@ -3650,10 +3650,10 @@ An authorised person must not disclose any information obtained from corresponde
   - (ii) mail that is withheld under [section 108(1)](#DLM296051) should be forwarded to an enforcement officer under section 108(2); or
   - (iii) paragraph (c) applies; or
 - (b) the authorised person believes on reasonable grounds that the disclosure—
-  - (i) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
+  - (i) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
   - (ii) is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
   - (iii) is necessary to prevent or lessen a serious and imminent threat to public health, public safety, or the life or health of any person; or
-  - (iv) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (iv) has been authorised by the Privacy Commissioner under [section 30](../2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020; or
 - (c) the disclosure is required by any enactment or rule of law.
 
 <details><summary>Amendment history</summary>
@@ -3662,6 +3662,8 @@ An authorised person must not disclose any information obtained from corresponde
 - Section 110A: amended, on 4 June 2013, by [section 30(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 110A(a): amended, on 4 June 2013, by [section 30(1)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 110A(b): amended, on 4 June 2013, by [section 30(2)](../2013/5-corrections-amendment-act-2013.md#DLM4777710) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 110A(b)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 110A(b)(iv): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3684,13 +3686,15 @@ The chief executive must take all practicable steps to ensure that when, or reas
 
 <a id="DLM1955269"></a>
 
-#### 110C Application of Privacy Act 1993
+#### 110C Application of Privacy Act 2020
 
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) applies to any activity authorised under any of [sections 104 to 110B](#DLM296047) relating to correspondence to or from a prisoner.
+The [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) applies to any activity authorised under any of [sections 104 to 110B](#DLM296047) relating to correspondence to or from a prisoner.
 
 <details><summary>Amendment history</summary>
 
 - Section 110C: inserted, on 3 April 2009, by [section 19](../2009/3-corrections-amendment-act-2009.md#DLM1098338) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 110C heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 110C: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3869,12 +3873,12 @@ The chief executive must take all practicable steps to ensure that—
 
 (2) An authorised person may disclose a prisoner call if the authorised person believes on reasonable grounds that the disclosure—
 
-- (a) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
+- (a) is necessary to avoid prejudice to the maintenance of the law by a public sector agency (within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)), including the prevention, detection, investigation, prosecution, and punishment of offences; or
 - (b) is necessary for the conduct of proceedings (already commenced or reasonably in contemplation) before a court or tribunal; or
-- (c) is necessary to prevent or lessen a serious threat (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) to—
+- (c) is necessary to prevent or lessen a serious threat (as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) to—
   - (i) public health or public safety; or
   - (ii) the life or health of any person; or
-- (d) has been authorised by the Privacy Commissioner under [section 54(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (d) has been authorised by the Privacy Commissioner under [section 30](../2020/31-privacy-act-2020.md#LMS23350) of the Privacy Act 2020.
 
 (2A) An authorised person may disclose a prisoner call to an intelligence and security agency only if the authorised person believes, on reasonable grounds, that the disclosure is necessary to enable the agency to perform any of its functions under [section 10](../2017/10-intelligence-and-security-act-2017.md#DLM6920928), [11](../2017/10-intelligence-and-security-act-2017.md#DLM6920930), [13](../2017/10-intelligence-and-security-act-2017.md#DLM6920933), or [14](../2017/10-intelligence-and-security-act-2017.md#DLM6920934) of the Intelligence and Security Act 2017.
 
@@ -3893,7 +3897,10 @@ The chief executive must take all practicable steps to ensure that—
 <details><summary>Amendment history</summary>
 
 - Section 117(1AAA): inserted, on 28 September 2017, by [section 252(1)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 117(2)(c): replaced, on 28 September 2017, by [section 252(2)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
+- Section 117(2)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 117(2)(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 117(2A): inserted, on 28 September 2017, by [section 252(3)](../2017/10-intelligence-and-security-act-2017.md#DLM7119062) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 117(7): repealed, on 29 October 2019, by [section 29](../2019/57-corrections-amendment-act-2019.md#LMS265438) of the Corrections Amendment Act 2019 (2019 No 57).
 
@@ -3921,11 +3928,18 @@ The chief executive must take all practicable steps to ensure that—
 
 <a id="DLM296091"></a>
 
-#### 119 Application of Privacy Act 1993
+#### 119 Application of Privacy Act 2020
 
-The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) applies to the monitoring of prisoner calls under [sections 112 to 122](#DLM296083).
+The [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) applies to the monitoring of prisoner calls under [sections 112 to 122](#DLM296083).
 
 1954 No 51 s 21V
+
+<details><summary>Amendment history</summary>
+
+- Section 119 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 119: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM296092"></a>
 
@@ -3937,12 +3951,12 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
   - (i) required for the purposes of an investigation into an offence or possible offence; or
   - (ii) required for the purposes of an investigation into the possibility that an offence may be committed in the future; or
   - (iii) required for evidence in a prosecution or possible prosecution for an offence, or in disciplinary proceedings, or in proceedings against a prisoner for a disciplinary offence; or
-  - (iv) required to be disclosed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+  - (iv) required to be disclosed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (b) within a time prescribed in regulations (being a time not later than 2 years after the call was made) if any circumstances prescribed in regulations apply.
 
 (1A) If a recording of a prisoner call is held by the chief executive for any reason specified in subsection (1)(a), the chief executive must, as soon as he or she is satisfied that the information contained in the recording is no longer likely to be required for that reason, take all practicable steps to ensure the recording is destroyed or completely erased.
 
-(2) Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
+(2) Despite subsection (1), if the Privacy Commissioner has notified the chief executive in writing that a complaint has been made under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) in relation to the recording, the recording must not be destroyed or erased in accordance with that subsection until the Privacy Commissioner has notified the chief executive in writing that the complaint has—
 
 - (a) not been proceeded with; or
 - (b) been finally disposed of.
@@ -3972,7 +3986,9 @@ The [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide
 <details><summary>Amendment history</summary>
 
 - Section 120(1): replaced, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(1)(a)(iv): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 120(1A): inserted, on 4 June 2013, by [section 31](../2013/5-corrections-amendment-act-2013.md#DLM4777711) of the Corrections Amendment Act 2013 (2013 No 5).
+- Section 120(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 120(3): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 120(3): amended, on 29 October 2019, by [section 31(1)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
 - Section 120(3A): inserted, on 29 October 2019, by [section 31(2)](../2019/57-corrections-amendment-act-2019.md#LMS265440) of the Corrections Amendment Act 2019 (2019 No 57).
@@ -4414,11 +4430,11 @@ Any hearing or application under any of [sections 133 to 138](#DLM296508) may be
 
 (5) This section is repealed on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2020-12-23
+2021-12-19
 
 [Corrections Act 2004](#DLM294848)
 
-Section 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 was renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is further renewed under section 7 of that Act.
+Section 139A is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -5419,11 +5435,17 @@ In this section and [sections 179D](#DLM1955940) and [179E](#DLM1955941), unless
 - (a) an officer or employee of the requesting department; and
 - (b) authorised for the purpose by the chief executive of the requesting department.
 
+(4) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1954 No 51 s 36F
 
 <details><summary>Amendment history</summary>
 
 - Section 180A: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180A(4): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5458,30 +5480,36 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (2) In this section and [section 180D](#DLM1275317),—
 
-**adverse action** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**adverse action** has the same meaning as in [section 177](../2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020
 
 **allowance** means an allowance established (whether established for the first time or continued) by regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020
 
 **benefit** has the same meaning as in [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
 
-**discrepancy** has the same meaning as in [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**discrepancy** has the same meaning as in [section 177](../2020/31-privacy-act-2020.md#LMS23645) of the Privacy Act 2020
 
 **student loan** has the meaning given to it by [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011
 
-**working day** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+**working day** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020.
 
-(3) A notice under subsection (1) may also be used to give the person concerned notice under [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 in relation to some proposed adverse action other than the suspension or suspensions concerned; but in that case that section applies to the taking of that action.
+(3) A notice under subsection (1) may also be used to give the person concerned notice under [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020 in relation to some proposed adverse action other than the suspension or suspensions concerned; but in that case that section applies to the taking of that action.
 
-(4) Subsection (1) overrides [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4) Subsection (1) overrides [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020.
 
-(5) Nothing in this section prevents any adverse action from being taken in respect of benefits, allowances, or student loans in accordance with [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 instead of this section.
+(5) Nothing in this section prevents any adverse action from being taken in respect of benefits, allowances, or student loans in accordance with [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020 instead of this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 180C: inserted, on 9 April 2008, by [section 5](../2008/24-corrections-social-assistance-amendment-act-2008.md#DLM1149894) of the Corrections (Social Assistance) Amendment Act 2008 (2008 No 24).
+- Section 180C(2) **adverse action**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 180C(2) **allowance**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Section 180C(2) **benefit**: amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 180C(2) **discrepancy**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 180C(2) **student loan**: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section 180(2) **working day**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 180C(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 180C(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 180C(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5542,6 +5570,11 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (5) Information supplied under subsection (4) may be supplied in any form that is determined by agreement between the Chief Executive of the responsible department and the chief executive.
 
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) In this section **identifying information** in relation to any person includes the person's full name, date and place of birth, gender, location, citizenship, unique identifying number used by the department, and any known alias.
 
 <details><summary>Amendment history</summary>
@@ -5554,6 +5587,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 - Section 181(2)(b): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 181(5): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 181(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5571,7 +5605,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (1) A specified agency that enters into an information sharing agreement under [section 182D](#DLM296587) (as modified by subsection (5)) with another specified agency is authorised to disclose to that agency any personal information about a highest-risk offender, but only if the disclosure is for, or relates to, a purpose listed in subsection (3).
 
-(2) Nothing in subsection (1) limits the operation of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 182](#DLM296576) of this Act.
+(2) Nothing in subsection (1) limits the operation of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or [section 182](#DLM296576) of this Act.
 
 (3) The purposes for which personal information about highest-risk offenders may be disclosed under an information sharing agreement between specified agencies are—
 
@@ -5589,7 +5623,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 - (a) the Department of Corrections:
 - (b) the New Zealand Police:
-- (c) any public sector agency (as that term is defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency for the purposes of this section by notice in the *Gazette*.
+- (c) any public sector agency (as that term is defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency for the purposes of this section by notice in the *Gazette*.
 
 (5) [Sections 182D](#DLM296587) and [182E](#DLM296589) apply to information sharing agreements about highest-risk offenders as if every reference in those sections to a child sex offender were a reference to a highest-risk offender.
 
@@ -5600,6 +5634,8 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 181A: inserted, on 3 April 2009, by [section 31](../2009/3-corrections-amendment-act-2009.md#DLM1098373) of the Corrections Amendment Act 2009 (2009 No 3).
+- Section 181A(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 181A(4) **specified agency** paragraph (c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5653,7 +5689,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (1) A specified agency that enters into an information sharing agreement under [section 182D](#DLM296587) with another specified agency is authorised to disclose to that agency any personal information about a child sex offender, but only if the disclosure is for, or relates to, a purpose listed in subsection (3).
 
-(2) Nothing in subsection (1) limits the operation of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [section 182](#DLM296576) of this Act.
+(2) Nothing in subsection (1) limits the operation of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or [section 182](#DLM296576) of this Act.
 
 (3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
@@ -5667,6 +5703,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 182A: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182A(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 182A(3)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182A(3)(a): amended, on 17 December 2016, by [section 36](../2016/104-statutes-amendment-act-2016.md#DLM6623792) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 182A(3)(a): amended, on 14 October 2016, by [section 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
@@ -5712,13 +5749,14 @@ For the purposes of [section 182A](#DLM296579), **specified agency** means—
 - (c) Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171):
 - (d) the Ministry of Social Development:
 - (e) the New Zealand Police:
-- (f) any public sector agency (as that term is defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
+- (f) any public sector agency (as that term is defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) that the Minister of Justice, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
 - Section 182C: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182C(b): amended, on 14 July 2017, by [section 150(2)](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287402) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section 182C(c): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 182C(f): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5732,13 +5770,14 @@ For the purposes of [section 182A](#DLM296579), **specified agency** means—
 
 - (a) specify the nature of the information to be disclosed; and
 - (b) specify the manner in which the information may be disclosed; and
-- (c) set out how the information privacy principles, as set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, will be complied with.
+- (c) set out how the information privacy principles, as set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, will be complied with.
 
 (3) Before an information sharing agreement is concluded, reviewed, or substantially amended, the specified agencies concerned must consult with the Privacy Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 182D: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182D(2)(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7702,6 +7741,8 @@ Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
