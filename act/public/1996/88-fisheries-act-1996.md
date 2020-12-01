@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 13 August 1996
 
@@ -607,7 +607,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - (a) add to [Schedule 4B](#DLM401701) the name of any species or stock that, based on its range and biological characteristics, is highly migratory (including any new species or stock that results from a change in taxonomic classification):
 - (b) omit from that schedule the name of any species or stock if the criteria set out in paragraph (a) cease to apply to that species or stock.
 
-1977 No 28 [s 2(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587); 1983 No 14 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 2; 1989 No 159 s 48; 1990 No 29 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/85-fisheries-amendment-act-no-2-1990.md); 1990 No 31 [s 129](../1990/31-conservation-law-reform-act-1990.md#DLM209426); 1992 No 90 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md); 1993 No 67 s 2
+1977 No 28 [s 2(1)](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442587); 1983 No 14 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md); 1986 No 34 s 2; 1989 No 159 s 48; 1990 No 29 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/29-fisheries-amendment-act-1990.md); 1990 No 31 [s 129](../1990/31-conservation-law-reform-act-1990.md#DLM209426); 1992 No 90 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/90-fisheries-amendment-act-no-2-1992.md); 1993 No 67 s 2
 
 <details><summary>Amendment history</summary>
 
@@ -630,7 +630,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **deemed value amount**: substituted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **deemed value rate**: substituted, on 9 September 1999, by [section 2(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **determination**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
-- Section 2(1) **dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **exclusive economic zone of New Zealand** or **exclusive economic zone**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **farmed fish**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 2(1) **financial year**: inserted, on 9 September 1999, by [section 2(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -646,8 +646,8 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **fishing year** paragraph (a): amended, on 23 June 1998, by [section 2(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427235) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) **fishing year** paragraph(aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
 - Section 2(1) **foreign-owned New Zealand fishing vessel**: amended, on 1 May 2016, by [section 7](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794422) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 2(1) **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **fresh water eel**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 2(1) **green-lipped mussel**: inserted, on 1 October 2004, by [section 3(3)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310551) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 2(1) **harvestable spat**: inserted, on 1 January 2005, by [section 4(4)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324125) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
@@ -679,7 +679,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **protected customary right**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **protected customary rights order** and **agreement**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 2(1) **publicly notify**: amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 2(1) **quota weight equivalent**: amended, on 1 April 1998, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 2(1) **quota weight equivalent**: amended, on 1 April 1998, by [section 3(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **regional council**: inserted, on 1 October 2011, by [section 4(2)](../2011/68-fisheries-amendment-act-2011.md#DLM3960726) of the Fisheries Amendment Act 2011 (2011 No 68).
 - Section 2(1) **Registrar**: repealed, on 9 September 1999, by [section 2(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39255) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 2(1) **relevant Ministers**: inserted, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
@@ -2975,7 +2975,7 @@ An interest in fishing quota that is forfeited under [section 58](#DLM396325) or
 <details><summary>Amendment history</summary>
 
 - Section 59(6): repealed (without coming into force), on 1 October 2001, by [section 9(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
-- Section 59(6A): inserted, on 1 April 1998, by [section 4](#DLM395375) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 59(6A): inserted, on 1 April 1998, by [section 4](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424417) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 59(8): amended, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(8A): inserted, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Section 59(9): repealed (without coming into force), on 1 October 2001, by [section 9(1)](../2001/65-fisheries-amendment-act-2001.md#DLM112184) of the Fisheries Amendment Act 2001 (2001 No 65).
@@ -4849,9 +4849,9 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 <a id="DLM396966"></a>
 
-#### 102 Access to registers and application of Privacy Act 1993
+#### 102 Access to registers
 
-(1) The Permit Register, the Fishing Vessel Register, and the High Seas Permit Register are public registers for the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and shall be open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under [section 98(5)](#DLM396955).
+(1) The Permit Register, the Fishing Vessel Register, and the High Seas Permit Register are open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under [section 98(5)](#DLM396955).
 
 (2) Subject to subsection (3), the chief executive shall, upon request and payment of a reasonable charge fixed by the chief executive, supply to any person copies of all or any part of a register.
 
@@ -4861,6 +4861,8 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 <details><summary>Amendment history</summary>
 
+- Section 102 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 102(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 102(1): amended, on 1 October 2001, by [section 11](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41094) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 102(2): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 102(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -6474,7 +6476,9 @@ and is satisfied that, in the circumstances of the dispute, the importance of pr
 
 #### 129 Registers to be open for inspection
 
-(1) The registers kept under this Part are public registers for the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and, subject to [section 130](#DLM397636), shall be open for inspection on payment of the prescribed fee (if any) during ordinary office hours; and the chief executive shall, on request and on payment of a reasonable charge, supply to any person copies of all or part of a register.
+(1) The registers kept under this Part must be open for inspection by members of the public on payment of the prescribed fee (if any) during ordinary office hours, and the chief executive must, on request and on payment of a reasonable charge, supply to any person copies of all or any part of a register.
+
+(1A) Subsection (1) is subject to [section 130](#DLM397636).
 
 (2) The Crown is not liable in damages for any loss or damage resulting from any inaccuracy in any search of a register or a correct search of an inaccurate entry in a register, including any search by, or on behalf of, the chief executive.
 
@@ -6484,7 +6488,8 @@ and is satisfied that, in the circumstances of the dispute, the importance of pr
 
 <details><summary>Amendment history</summary>
 
-- Section 129(1): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 129(1): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 129(1A): inserted, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 129(2): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 129(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 
@@ -7751,7 +7756,7 @@ Under section 186A(5)(a) of the Fisheries Act 1996, this notice is revoked 2 yea
 
 <details><summary>Amendment history</summary>
 
-- Section 186B: inserted, on 1 October 1998, by [section 311](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430226) of the Ngai Tahu Claims Settlement Act 1998 (1998 No 97).
+- Section 186B: inserted, on 1 October 1998, by [section 311](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430226) of the Ngāi Tahu Claims Settlement Act 1998 (1998 No 97).
 - Section 186B(4)(a): replaced, on 17 December 2016, by [section 48](../2016/104-statutes-amendment-act-2016.md#DLM6623809) of the Statutes Amendment Act 2016 (2016 No 104).
 
 </details>
@@ -8067,7 +8072,7 @@ The Fish Farmer Register must contain the information required by regulations ma
 
 #### 186M Access to Fish Farmer Register
 
-(1) The Fish Farmer Register is a public register for the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) *\[Repealed\]*
 
 (2) The Fish Farmer Register must be open for inspection by members of the public on payment of the prescribed fee (if any) during the hours stated by notice in the *Gazette* under [section 186K(5)](#DLM398308).
 
@@ -8083,6 +8088,7 @@ The Fish Farmer Register must contain the information required by regulations ma
 <details><summary>Amendment history</summary>
 
 - Section 186M: inserted, on 1 January 2005, by [section 8](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324153) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
+- Section 186M(1): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -8929,8 +8935,8 @@ In this subpart, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 188(1): amended, on 23 June 1998, by [section 18](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427252) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 188(5): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 188(6): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(5): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 188(6): added, on 1 April 1998, by [section 7](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424421) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 </details>
 
@@ -9041,8 +9047,8 @@ taken by the commercial fisher to any person who is not a licensed fish receiver
 <details><summary>Amendment history</summary>
 
 - Section 191(1A): inserted, on 1 October 2001, by [section 18(1)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 191(2)(b): substituted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
-- Section 191(2)(ba): inserted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 191(2)(b): substituted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 191(2)(ba): inserted, on 1 April 1998, by [section 8](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424422) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 191(5)(c): amended, on 1 October 2001, by [section 18(2)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)(d): added, on 1 October 2001, by [section 18(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41959) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 - Section 191(5)(d): amended, on 1 October 2001, by [section 22](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92748) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
@@ -10551,7 +10557,7 @@ If it is provided in this Act that any presumption is to apply in respect of any
 - Section 252(5)(he): inserted, on 1 January 2005, by [section 11(2)](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324310) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 252(5)(j): amended, on 1 October 2001, by [section 58(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39978) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 252(5)(la): inserted, on 1 October 2001, by [section 21(3)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Section 252(5)(m): added, on 1 April 1998, by [section 9](#DLM395394) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 252(5)(m): added, on 1 April 1998, by [section 9](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424423) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 252(5)(o): added, on 1 October 2001, by [section 21(4)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427255) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 252(6): substituted, on 1 October 2001, by [section 23(3)](../2001/65-fisheries-amendment-act-2001.md#DLM112722) of the Fisheries Amendment Act 2001 (2001 No 65).
 - Section 252(6)(c): amended, on 1 October 2004, by [section 47(2)](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310925) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -12562,13 +12568,14 @@ An auditor must, before disclosing information to the Minister under [section 29
 - (a) to enable approved service delivery organisations to assign to any person specified in [section 189](#DLM398377) unique identifiers that have been assigned by the chief executive; and
 - (b) to restrict approved service delivery organisations from using such unique identifiers for purposes other than carrying out the specified functions, duties, or powers transferred to them under [section 296B](#DLM399509).
 
-(2) Despite Information Privacy Principle 12(2) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), an approved service delivery organisation may assign to any person specified in [section 189](#DLM398377) any unique identifier assigned to that person by the chief executive.
+(2) Despite information privacy principle 13(2) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, an approved service delivery organisation may assign to any person specified in [section 189](#DLM398377) any unique identifier assigned to that person by the chief executive.
 
 (3) This section does not authorise an approved service delivery organisation to use a unique identifier assigned by the chief executive, except for the purpose of carrying out the specified functions, duties, or powers that have been transferred to that approved service delivery organisation under [section 296B](#DLM399509).
 
 <details><summary>Amendment history</summary>
 
 - Section 296ZH: inserted, on 9 September 1999, by [section 65](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40315) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 296ZH(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -12710,7 +12717,7 @@ An auditor must, before disclosing information to the Minister under [section 29
 - Section 297(1)(q): amended, on 1 January 2005, by [section 17](../2004/104-fisheries-amendment-act-no-3-2004.md#DLM324317) of the Fisheries Amendment Act (No 3) 2004 (2004 No 104).
 - Section 297(1)(qa): inserted, on 26 May 2001, by [section 25](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92751) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 297(1)(r): repealed, on 9 September 1999, by [section 66(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 297(1)(s): amended, on 1 May 2001, by [section 26(3)](#DLM395578) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
+- Section 297(1)(s): amended, on 1 May 2001, by [section 26(3)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) Act 1999 (1999 No 103).
 - Section 297(1)(sa): inserted, on 9 September 1999, by [section 66(6)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40366) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(1)(t): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 297(3): substituted, on 1 May 2001, by [section 26(4)](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41971) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -14170,7 +14177,7 @@ Every consent granted under [section 28W(3)](https://github.com/joshmcarthur/nz-
 
 <details><summary>Amendment history</summary>
 
-- Section 368A: inserted, on 1 April 1998, by [section 10](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424424) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Section 368A: inserted, on 1 April 1998, by [section 10](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424424) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 368A(6)(a): amended, on 26 May 2001, by [section 40(1)](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92772) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 368A(6)(b): amended, on 26 May 2001, by [section 40(2)](../2001/33-fisheries-remedial-issues-amendment-act-2001.md#DLM92772) of the Fisheries (Remedial Issues) Amendment Act 2001 (2001 No 33).
 - Section 368A(10): substituted, on 9 September 1999, by [section 82](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM40397) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
@@ -14661,7 +14668,7 @@ This Act continues to apply, as if [Part 12](../2016/104-statutes-amendment-act-
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: inserted, on 1 May 2001, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/14-fisheries-act-1983.md) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
+- Schedule 1A: inserted, on 1 May 2001, by [section 34](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41980) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
 
 </details>
 
@@ -16279,7 +16286,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 - Schedule 1 Part 3: amended, on 23 June 1998, by [section 33(2)(d)(ii)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427269) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Schedule 1 Part 3: amended, on 23 June 1998, by [section 33(2)(d)(iii)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427269) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Schedule 1 Part 3: amended, on 23 June 1998, by [section 33(2)(e)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427269) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
-- Schedule 1 Part 3: amended, on 1 April 1998, by [section 11](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424425) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 1 Part 3: amended, on 1 April 1998, by [section 11](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424425) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 </details>
 
@@ -16912,7 +16919,7 @@ Sea moss (*Gracilaria* spp.)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 heading: amended, on 1 April 1998, by [section 14(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424428) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 9 heading: amended, on 1 April 1998, by [section 14(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424428) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 </details>
 
@@ -17221,7 +17228,7 @@ Sea moss (*Gracilaria* spp.)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9 Part 5: added, on 1 April 1998, by [section 14(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424428) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
+- Schedule 9 Part 5: added, on 1 April 1998, by [section 14(2)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424428) of the Fisheries (Foveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 
 </details>
 
@@ -19036,6 +19043,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 2](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342584)
 
