@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 8 August 1990
 
@@ -524,8 +524,8 @@ An Act—
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and,—
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -545,6 +545,8 @@ An Act—
 - Section 10(5): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(6): amended, on 10 August 1992, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 10(7): substituted, on 1 June 2004, by [section 7(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 10(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 10(7)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1123,7 +1125,7 @@ to undergo or carry out such inspections and such monitoring as the Director con
 
 <details><summary>Amendment history</summary>
 
-- Section 17(1)(c): substituted, on 10 August 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Act 1992 (1992 No 75).
+- Section 17(1)(c): substituted, on 10 August 1992, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 17(1)(d): amended, on 30 March 2007, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(1)(e): added, on 30 March 2007, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
 - Section 17(3): substituted, on 1 June 2002, by [section 6(1)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143148) of the Civil Aviation Amendment Act 2002 (2002 No 15).
@@ -1198,8 +1200,8 @@ to undergo or carry out such inspections and such monitoring as the Director con
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and,—
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) inform the individual that the individual may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) inform the individual that the individual may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -1216,6 +1218,8 @@ to undergo or carry out such inspections and such monitoring as the Director con
 - Section 19(5): amended, on 10 August 1992, by [section 13(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 19(6): substituted, on 1 June 2002, by [section 8(3)](../2002/15-civil-aviation-amendment-act-2002.md#DLM143151) of the Civil Aviation Amendment Act 2002 (2002 No 15).
 - Section 19(7): substituted, on 1 June 2004, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 19(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 19(7)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3026,7 +3030,7 @@ any aircraft, aeronautical product, or aviation related service, either without 
 
 <details><summary>Amendment history</summary>
 
-- Section 47(1): amended, on 10 August 1992, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment 1992 (1992 No 75).
+- Section 47(1): amended, on 10 August 1992, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 
 </details>
 
@@ -4679,7 +4683,7 @@ whether the direction has been given or the appointment has been made before the
 
 (3) Documents kept at the Registry shall be made available by the Authority, in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), for inspection by the public free of charge.
 
-(4) Subsection (3) is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Subsection (3) is subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
@@ -4692,6 +4696,7 @@ whether the direction has been given or the appointment has been made before the
 - Section 74(2)(i): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 74(3): amended, on 10 August 1992, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
 - Section 74(4): added, on 1 June 2004, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/8-civil-aviation-amendment-act-2004.md) of the Civil Aviation Amendment Act 2004 (2004 No 8).
+- Section 74(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -12803,6 +12808,8 @@ Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 [Civil Aviation (Montreal Convention) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/163-civil-aviation-montreal-convention-order-2020.md) (LI 2020/163)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Legislation (Repeals and Amendments) Act 2019 (2019 No 59): [section 4](../2019/59-legislation-repeals-and-amendments-act-2019.md#LMS265604)
 
