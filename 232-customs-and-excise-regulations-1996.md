@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 1 December 2020
 
 Michael Hardie Boys, Governor General
 
@@ -5780,7 +5780,7 @@ Signature of Customs officer:
 
 Date:
 
-**Privacy Act 1993**
+**Privacy Act 2020**
 
 This personal information collected by the New Zealand Customs Service may be held pursuant to the [Customs and Excise Act 2018](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7038920). Under the Privacy Act you have certain rights of access to and correction of personal information held about you by the New Zealand Customs Service. Access may be sought from:
 
@@ -5796,6 +5796,7 @@ Wellington
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form 10: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 form 10: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -6603,6 +6604,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2020](../2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#LMS389011) (LI 2020/201)
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Customs and Excise (Refunds and Remissions) Amendment Regulations 2020](../2020/99-customs-and-excise-refunds-and-remissions-amendment-regulations-2020.md#LMS345432) (LI 2020/99)
 
