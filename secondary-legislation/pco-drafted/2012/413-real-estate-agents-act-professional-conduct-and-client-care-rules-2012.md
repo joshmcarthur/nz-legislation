@@ -10,9 +10,17 @@ gazetted: "2012-12-13"
 
 # Real Estate Agents Act (Professional Conduct and Client Care) Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/413/en/2012-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/413-real-estate-agents-act-professional-conduct-and-client-care-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/413/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 14](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151987) of the Real Estate Agents Act 2008, the Real Estate Agents Authority, with the approval of the Minister of Justice given in accordance with [section 17](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151990) of that Act, and after consultation in accordance with [section 16](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151989) of that Act, makes the following rules.
+**Version as at:** 1 December 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Real Estate Agents Authority.
+
+Pursuant to [section 14](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151987) of the [Real Estate Agents Act 2008](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), the Real Estate Agents Authority, with the approval of the Minister of Justice given in accordance with [section 17](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151990) of that Act, and after consultation in accordance with [section 16](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151989) of that Act, makes the following rules.
 
 **Rules**
 
@@ -38,7 +46,7 @@ These rules come into force on 8 April 2013.
 
 (3.3) These practice rules are not an exhaustive statement of the conduct expected of licensees. They set minimum standards that licensees must observe and are a reference point for discipline. A charge of misconduct or unsatisfactory conduct may be brought and dealt with despite the charge not being based on a breach of any specific rule.
 
-(3.4) These practice rules must be read in conjunction with the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900) and regulations, and do not repeat duties and obligations that are included in the Act or regulations.
+(3.4) These practice rules must be read in conjunction with the Act and regulations, and do not repeat duties and obligations that are included in the Act or regulations.
 
 <a id="DLM4932007"></a>
 
@@ -52,9 +60,9 @@ These rules come into force on 8 April 2013.
 
 **prospective client** means a person who is considering or intending to enter into an agency agreement with an agent to carry out real estate agency work
 
-**regulations** means regulations made pursuant to the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+**regulations** means regulations made pursuant to the Act.
 
-(4.2) Unless the context otherwise requires, terms used in these rules have the same meaning as in the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900).
+(4.2) Unless the context otherwise requires, terms used in these rules have the same meaning as in the Act.
 
 <a id="DLM4932016"></a>
 
@@ -62,7 +70,7 @@ These rules come into force on 8 April 2013.
 
 (5.1) A licensee must exercise skill, care, competence, and diligence at all times when carrying out real estate agency work.
 
-(5.2) A licensee must have a sound knowledge of the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), regulations, rules issued by the Authority (including these rules), and other legislation relevant to real estate agency work.
+(5.2) A licensee must have a sound knowledge of the Act, regulations, rules issued by the Authority (including these rules), and other legislation relevant to real estate agency work.
 
 <a id="DLM4932017"></a>
 
@@ -104,7 +112,7 @@ These rules come into force on 8 April 2013.
 
 **Ensuring knowledge of regulatory framework and promoting continuing education**
 
-(8.4) An agent who is operating as a business must ensure that all licensees employed or engaged by the agent have a sound knowledge of the [Act](../../../act/public/2008/66-real-estate-agents-act-2008.md#DLM1151900), regulations, rules issued by the Authority (including these rules), and other legislation relevant to real estate agency work.
+(8.4) An agent who is operating as a business must ensure that all licensees employed or engaged by the agent have a sound knowledge of the Act, regulations, rules issued by the Authority (including these rules), and other legislation relevant to real estate agency work.
 
 (8.5) An agent who is operating as a business must ensure that licensees employed or engaged by the agent are aware of and have the opportunity to undertake any continuing education required by the Authority.
 
@@ -164,9 +172,15 @@ These rules come into force on 8 April 2013.
 - (a) the client consents in writing; or
 - (b) disclosure is necessary to answer or defend any complaint, claim, allegation, or proceedings against the licensee by the client; or
 - (c) the licensee is required by law to disclose the information; or
-- (d) the disclosure is consistent with the information privacy principles in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+- (d) the disclosure is consistent with the information privacy principles set out in [section 22](../../../act/public/2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
 (9.18) Where a licensee discloses information under rule 9.17(b), (c) or (d), it may be only to the appropriate person or entity and only to the extent necessary for the permitted purpose.
+
+<details><summary>Amendment history</summary>
+
+- Rule 9.17(d): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM4932024"></a>
 
@@ -280,29 +294,24 @@ The Common Seal of the Real Estate Agents Authority was affixed in the presence 
 
 <br>Peter McDermott,<br>Board member.
 
-<a id="DLM4932031"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 8 April 2013, replace the [Real Estate Agents Act (Professional Conduct and Client Care) Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/304-real-estate-agents-act-professional-conduct-and-client-care-rules-2009.md) (the **2009 Rules**). They set out the standard of conduct and care that agents, branch managers, and salespersons are required to meet when carrying out real estate agency work.
-
-In comparison with the [2009 rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/304-real-estate-agents-act-professional-conduct-and-client-care-rules-2009.md), these rules—
-
-- make changes to licensees' obligations to provide information to prospective clients, clients, or consumers, including changes that require licensees to—
-  - recommend that a person obtains legal advice before signing an agency agreement, sale and purchase agreement, or other contractual document:
-  - explain the risks of double commission to all prospective clients:
-  - explain to a prospective client, before an agency agreement is signed, the relationship between choices that the person may make about how to sell that person's property or business and the individual benefits that the licensee may receive:
-  - provide a former client with a list of all persons in respect of whom the agent would claim a commission were the former client to conclude a transaction with that person, in the situation where the agent under an agency agreement receives notice of cancellation of that agreement from the client:
-- set out client and customer care rules that apply in the situation where an agreement authorising an agent to act for a client in relation to the purchase of a property or business (referred to in the rules as a buyer's agency agreement) is being entered into or has been entered into:
-- require agents to ensure that salespersons employed by them are properly supervised and managed:
-- make a number of other changes concerning licensee's obligations.
-
-Further information about these changes and the new rules can be found at http://www.reaa.govt.nz/
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 13 December 2012.
 
-These rules are administered by the Real Estate Agents Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Real Estate Agents Act (Professional Conduct and Client Care) Rules 2012 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
