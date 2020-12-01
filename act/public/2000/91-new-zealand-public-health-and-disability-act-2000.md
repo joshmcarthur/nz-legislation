@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 14 December 2000
 
@@ -668,7 +668,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 (2) The Minister must, as soon as practicable after giving a notice to a DHB under subsection (1)(n), publish in the *Gazette*, and present to the House of Representatives, a copy of the notice.
 
-(3) Subsection (1)(c), (f), and (k) is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) Subsection (1)(c), (f), and (k) is subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (4) Subsection (1)(c) and (f) does not require a DHB to provide any information that could properly be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), if a request for that information were made under that Act.
 
@@ -685,6 +685,7 @@ to consider matters specified by the Minister and to report to the Minister or a
 - Section 23(1)(ba): inserted, on 9 November 2010, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 - Section 23(1)(j): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 23(1)(l): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 23(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 23(8): added, on 9 November 2010, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/118-new-zealand-public-health-and-disability-amendment-act-2010.md) of the New Zealand Public Health and Disability Amendment Act 2010 (2010 No 118).
 
 </details>
@@ -859,7 +860,13 @@ to consider matters specified by the Minister and to report to the Minister or a
 
 (5) A Crown monitor may provide to the Minister any information that the Crown monitor obtains in the course of acting as such.
 
-(6) Subsection (5) is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(6) Subsection (5) is subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM80830"></a>
 
@@ -2159,11 +2166,17 @@ In any inquiry, the inquiry board must—
 - (a) the inquiry board's reasons for making the order; and
 - (b) in the case of an order made under subsection (3)(b) or (c), the time (if any) at which, or the circumstances (if any) in which, the order ceases to have effect.
 
-(6) If an inquiry board makes an order, under subsection (3)(b) or (c), in respect of information, that information must not while that order has effect be made available under any of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(6) If an inquiry board makes an order, under subsection (3)(b) or (c), in respect of information, that information must not while that order has effect be made available under any of the [Local Government Official Information and Meetings Act 1987](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM122241), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (7) An inquiry board may at any time deliberate in private as to its decision on any matter or question arising in the course of the inquiry.
 
 (8) Nothing in this section prevents an inquiry board from at any time seeking information or questioning people outside a hearing as to where information relevant to the inquiry might be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM81277"></a>
 
@@ -3460,10 +3473,16 @@ The reasons referred to in [clause 8(1)(b)](#DLM82052) are—
 
 (5) If any person requests a copy of the minutes of any meeting or part of a meeting from which the public was excluded, the board must deal with the request as follows:
 
-- (a) if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under subclause (1)(b) of [principle 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
+- (a) if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under information privacy principle 6(1)(b) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020:
 - (b) in any other case, as if it were a request for access to official information made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 1987 No 174 [s 51](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123600)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 21(5)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM82078"></a>
 
@@ -3594,10 +3613,16 @@ A board may by resolution exclude the public from the whole or any part of any m
   - (i) be contrary to the provisions of a specified enactment; or
   - (ii) constitute contempt of court or of the House of Representatives:
 - (c) that the purpose of the whole or the relevant part of the meeting is to consider a recommendation of an Ombudsman made under [section 30(1)](../1982/156-official-information-act-1982.md#DLM65663) or [section 35(2)](../1982/156-official-information-act-1982.md#DLM65679) of the Official Information Act 1982 to the board:
-- (d) that the purpose of the whole or the relevant part of the meeting is to consider a communication from the Privacy Commissioner arising out of an investigation under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
+- (d) that the purpose of the whole or the relevant part of the meeting is to consider a communication from the Privacy Commissioner arising out of an investigation under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020:
 - (e) that the exclusion of the public from the whole or the relevant part of the meeting is necessary to enable the board to deliberate in private on a decision or recommendation as to whether any of the grounds in paragraphs (a) to (d) are established in relation to all or any part of any meeting of the board.
 
 1987 No 174 [s 48(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 32(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM82091"></a>
 
@@ -4366,10 +4391,16 @@ A chairperson or deputy chairperson of the committee—
 
 (5) If any person requests a copy of the minutes of any meeting or part of a meeting from which the public was excluded, the committee must deal with the request as follows:
 
-- (a) if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under subclause (1)(b) of [principle 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993:
+- (a) if it is made by or on behalf of a natural person, and is for access to any personal information that is about that person, as if it were a request made under information privacy principle 6(1)(b) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020:
 - (b) in any other case, as if it were a request for access to official information made under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
 
 1987 No 174 [s 51](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123600)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 23(5)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM82591"></a>
 
@@ -4495,10 +4526,16 @@ A committee may by resolution exclude the public from the whole or any part of a
   - (i) be contrary to the provisions of a specified enactment; or
   - (ii) constitute contempt of court or of the House of Representatives:
 - (c) that the purpose of the whole or the relevant part of the meeting is to consider a recommendation of an Ombudsman made under [section 30(1)](../1982/156-official-information-act-1982.md#DLM65663) or [section 35(2)](../1982/156-official-information-act-1982.md#DLM65679) of the Official Information Act 1982 to the committee:
-- (d) that the purpose of the whole or the relevant part of the meeting is to consider a communication from the Privacy Commissioner arising out of an investigation under [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 to the committee:
+- (d) that the purpose of the whole or the relevant part of the meeting is to consider a communication from the Privacy Commissioner arising out of an investigation under [Part 5](../2020/31-privacy-act-2020.md#LMS23492) of the Privacy Act 2020 to the committee:
 - (e) that the exclusion of the public from the whole or the relevant part of the meeting is necessary to enable the committee to deliberate in private on a decision or recommendation as to whether any of the grounds in paragraphs (a) to (d) are established in relation to all or any part of any meeting of the committee.
 
 1987 No 174 [s 48(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123095)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 34(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM82803"></a>
 
@@ -4863,8 +4900,14 @@ In this schedule, unless the context otherwise requires,—
 
 In [clauses 4 to 6](#DLM82828), **information** means any information—
 
-- (a) that is personal information within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
+- (a) that is personal information within the meaning of [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020; and
 - (b) that became known to any member or executive officer or agent of a mortality review committee only because of the committee's functions being carried out (for example, because it is contained in a document created, and made available to the member or executive officer or agent, only because of those functions being carried out), whether or not the carrying out of those functions is completed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM82828"></a>
 
@@ -6240,6 +6283,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [New Zealand Public Health and Disability Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/61-new-zealand-public-health-and-disability-amendment-act-2020.md) (2020 No 61)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Organ Donors and Related Matters Act 2019 (2019 No 65): [Part 2](../2019/65-organ-donors-and-related-matters-act-2019.md#LMS166647)
 
