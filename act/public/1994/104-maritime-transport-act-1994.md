@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 November 1994
 
@@ -3175,8 +3175,8 @@ For the purposes of granting or renewing maritime documents in respect of person
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) the Director must inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -3186,6 +3186,8 @@ For the purposes of granting or renewing maritime documents in respect of person
 <details><summary>Amendment history</summary>
 
 - Section 49(7): substituted, on 15 December 2005, by [section 5](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362230) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 49(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 49(7)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3226,8 +3228,8 @@ For the purposes of granting or renewing maritime documents in respect of person
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) the Director must inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -3237,6 +3239,8 @@ For the purposes of granting or renewing maritime documents in respect of person
 <details><summary>Amendment history</summary>
 
 - Section 50(7): substituted, on 15 December 2005, by [section 6](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362231) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 50(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 50(7)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5892,14 +5896,15 @@ the means required by the Authority, its employees, the Director, or their respe
 
 (3) Documents kept at the Registry shall be made available by the Authority, in accordance with the provisions of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), for inspection by the public free of charge.
 
-(4) Subsection (3) is subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Subsection (3) is subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 1990 No 98 [s 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 189(2)(h): repealed, on 1 July 2014, by [section 72](../2013/51-crown-entities-amendment-act-2013.md#DLM5327162) of the Crown Entities Amendment Act 2013 (2013 No 51).
-- Section 189(4): added, on 15 December 2005, by [section 7](../2005/59-maritime-transport-amendment-act-2005.md#DLM348428) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 189(4): added, on 15 December 2005, by [section 7](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362232) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 189(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -8499,8 +8504,8 @@ if he or she considers such action necessary in the interests of protecting the 
 (7) If the Director determines not to disclose any information in reliance on subsection (6), the Director must inform the person of the fact of non-disclosure and the following provisions apply:
 
 - (a) in the case of non-disclosure to an individual of information about the individual,—
-  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), complain to the Privacy Commissioner about that non-disclosure; and
-  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 27(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act; and
+  - (i) the Director must inform the individual that he or she may, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), complain to the Privacy Commissioner about that non-disclosure; and
+  - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 49(1)(a)(i)](../2020/31-privacy-act-2020.md#LMS23392) of that Act; and
 - (b) in any other case,—
   - (i) the Director must inform the person that the person may seek a review by an Ombudsman of that non-disclosure under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784); and
   - (ii) the provisions of that Act apply to that non-disclosure as if, following a request under that Act for the information withheld, the information had been withheld under [section 6(d)](../1982/156-official-information-act-1982.md#DLM65366) of that Act.
@@ -8514,6 +8519,8 @@ if he or she considers such action necessary in the interests of protecting the 
 - Section 276(2)(b): amended, on 8 September 2017, by [section 86(9)](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388532) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 276(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by [section 10](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362235) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
+- Section 276(7)(a)(i): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 276(7)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -14976,7 +14983,7 @@ CONSIDERING that the international publicizing and wide implementation of the Co
 
 <details><summary>Amendment history</summary>
 
-- Schedule 8: inserted, on 23 October 2013, by [section 84](#DLM335790) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Schedule 8: inserted, on 23 October 2013, by [section 84](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698964) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Schedule 8: amended by [Schedule 9](#DLM5693375): Protocol of 1996 to Amend the Convention on the Limitation of Liability for Maritime Claims (1976).
 
 </details>
@@ -15273,7 +15280,7 @@ IN WITNESS WHEREOF the undersigned being duly authorized for that purpose have s
 
 <details><summary>Amendment history</summary>
 
-- Schedule 9: inserted, on 23 October 2013, by [section 84](#DLM335790) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Schedule 9: inserted, on 23 October 2013, by [section 84](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698964) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
 
@@ -15653,6 +15660,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Maritime Transport (Offshore Installations) Amendment Act 2019](../2019/80-maritime-transport-offshore-installations-amendment-act-2019.md#LMS212410) (2019 No 80)
 
