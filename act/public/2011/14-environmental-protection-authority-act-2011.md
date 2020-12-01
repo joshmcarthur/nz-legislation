@@ -9,9 +9,9 @@ assent: "2011-05-17"
 
 # Environmental Protection Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/14-environmental-protection-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/14-environmental-protection-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/14/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 May 2011
 
@@ -382,9 +382,15 @@ The Environmental Protection Authority established by [section 42B](../1991/69-r
 - (g) the commencement, continuation, or enforcement of proceedings by or against the former EPA may instead be carried out by or against the EPA without amendment to the proceedings; and
 - (h) a matter or thing that would, but for this section, have been completed by the former EPA may be completed by the EPA.
 
-(2) The transfer of information from the former EPA to the EPA under subsection (1)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The transfer of information from the former EPA to the EPA under subsection (1)(a) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (3) On and from the commencement of [section 23](#DLM3366880), property owned by the Ministry for the Environment solely or principally for the purposes of the former EPA and identified as such by the chief executive of the Ministry is vested in the EPA.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3366882"></a>
 
@@ -441,9 +447,15 @@ The Crown is not liable to make a payment to, or otherwise compensate, any perso
 - (i) the commencement, continuation, or enforcement of proceedings by or against ERMA may instead be carried out by or against to EPA without amendment to the proceedings; and
 - (j) a matter or thing that would, but for this section, have been completed by ERMA may be completed by the EPA.
 
-(2) The transfer of information from ERMA to the EPA under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The transfer of information from ERMA to the EPA under subsection (1)(c) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
 
 (3) This section applies subject to [section 32](#DLM3366892).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3366891"></a>
 
@@ -658,7 +670,13 @@ The appointment of a person holding the office of Registrar under [section 11](.
 
 (4) On and from the commencement of the [Climate Change Response Amendment Act 2011](15-climate-change-response-amendment-act-2011.md#DLM3718904), property owned by a former agency solely or principally for the purposes of the function and identified as such by the former agency is vested in the EPA.
 
-(5) The transfer of information from a former agency to the EPA under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(5) The transfer of information from a former agency to the EPA under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3366914"></a>
 
@@ -735,7 +753,13 @@ Despite the amendments made to [section 93](../2002/40-climate-change-response-a
 
 (4) On and from the commencement of the [Imports and Exports (Restrictions) Amendment Act 2011](17-imports-and-exports-restrictions-amendment-act-2011.md#DLM3719062) or the [Ozone Layer Protection Amendment Act 2011](18-ozone-layer-protection-amendment-act-2011.md#DLM3719302) (as applicable), property owned by a former agency solely or principally for the purposes of the function and identified as such by the former agency is vested in the EPA.
 
-(5) The transfer of information from a former agency to the EPA under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(5) The transfer of information from a former agency to the EPA under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Transfer of contracts
 
@@ -1065,9 +1089,9 @@ Heading to [regulation 13](../../../secondary-legislation/pco-drafted/2008/357-c
 
 #### Hazardous Substances and New Organisms (Methodology) Order 1998 (SR 1998/217)
 
-Clause 1 of Schedule: omit “under clause 43 of Schedule 1 of the Act” and substitute “by the Authority”.
+Clause 1 of [Schedule](../../../secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md#DLM254576): omit “under clause 43 of Schedule 1 of the Act” and substitute “by the Authority”.
 
-Clause 6 of Schedule: revoke and substitute:
+Clause 6 of [Schedule](../../../secondary-legislation/pco-drafted/1998/217-hazardous-substances-and-new-organisms-methodology-order-1998.md#DLM254576): revoke and substitute:
 
 > - (6(1) The Authority may appoint a committee under clause 14 of Schedule 5 of the Crown Entities Act 2004 to advise it on any matter relating to its responsibilities under Part 5 of the Act.
 > - (2) The Authority may seek the advice of the Māori Advisory Committee established by section 18 of the Environmental Protection Authority Act 2011 on issues that may arise in taking into account the matters referred to in sections 6(d) and 8 of the Act.
@@ -1467,6 +1491,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [sections 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356), [285](../2017/15-resource-legislation-amendment-act-2017.md#DLM7132790)
 
