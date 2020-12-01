@@ -9,9 +9,9 @@ assent: "1992-06-15"
 
 # Crown Research Institutes Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/47-crown-research-institutes-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/47-crown-research-institutes-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/47/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 15 June 1992
 
@@ -468,10 +468,6 @@ and any board to whom such a notice is given shall comply with the notice.
 
 #### 17A Extension of time limit for 2019/20 financial year reports and audits: COVID-19
 
-(1) Despite the time limit in [section 17(1)](#DLM265189), in relation to the financial year ending with 30 June 2020, the information specified in section 17(1) must be delivered to the shareholding Ministers before the close of 30 November 2020.
-
-(2) This section is repealed on 1 December 2020.
-
 2020-12-01
 
 [Crown Research Institutes Act 1992](#DLM264291)
@@ -480,9 +476,11 @@ Section 17A is repealed on 1 December 2020
 
 <details><summary>Amendment history</summary>
 
-- Section 17A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 17A: repealed, on 1 December 2020, by section 17A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM265197"></a>
 
@@ -1284,8 +1282,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
-
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
@@ -1313,3 +1309,5 @@ Public Audit Act 2001 (2001 No 10): [section 53](../2001/10-public-audit-act-200
 Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87): [section 86(1)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415184)
 
 Survey Amendment Act 1996 (1996 No 55): section 5
+
+Crown Research Institutes Act 1992 (1992 No 47): [section 17A(2)](#LMS402228)
