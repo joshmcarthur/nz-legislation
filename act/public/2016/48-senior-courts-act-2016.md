@@ -9,9 +9,9 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 October 2016
 
@@ -2817,9 +2817,15 @@ A Judge or Registrar of a senior court may, subject to any terms or conditions t
 
 (2) Access to judicial information is not subject to any enactment that applies to the provision of, or access to, any other information.
 
-(3) Any person may have access to any Ministry of Justice information to the extent provided by, and in accordance with, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528), or any other enactment providing for or regulating access to the information.
+(3) Any person may have access to any Ministry of Justice information to the extent provided by, and in accordance with, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528), or any other enactment providing for or regulating access to the information.
 
 (4) In this section, **court information**, **judicial information**, and **Ministry of Justice information** mean the documents and information described as such in [Schedule 2](#DLM5760342).
+
+<details><summary>Amendment history</summary>
+
+- Section 173(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6143310"></a>
 
@@ -2827,15 +2833,23 @@ A Judge or Registrar of a senior court may, subject to any terms or conditions t
 
 (1) This section applies to permitted information specified in [Part B](#DLM6926032) of the items relating to court information in Schedule 2, regardless of whether the information is controlled by the judiciary.
 
-(2) In response to a request from an agency for information to which this section applies, the Ministry of Justice may, by way of an approved information sharing agreement under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), share any permitted information with the agency.
+(2) In response to a request from an agency for information to which this section applies, the Ministry of Justice may, by way of an approved information sharing agreement under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), share any permitted information with the agency.
 
-(3) The Ministry of Justice holds permitted information solely for the purpose of entering into approved information sharing agreements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and that information is not otherwise subject to the Privacy Act 1993 and is not subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
+(3) The Ministry of Justice holds permitted information solely for the purpose of entering into approved information sharing agreements under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), and that information is not otherwise subject to the Privacy Act 2020 and is not subject to the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528).
 
-(4) Nothing in this section or an approved information sharing agreement under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) requires the Ministry of Justice to disclose any matter suppressed by or under a court order or any enactment.
+(4) Nothing in this section or an approved information sharing agreement under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) requires the Ministry of Justice to disclose any matter suppressed by or under a court order or any enactment.
 
 (5) The Governor-General may, by Order in Council made on the recommendation of the Minister of Justice, amend or replace [Part B](#DLM6926032) of the items relating to court information in Schedule 2.
 
 (6) The Minister of Justice may make a recommendation under subsection (5) only after consultation with the Attorney-General and with the consent of the Chief Justice.
+
+<details><summary>Amendment history</summary>
+
+- Section 174(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 174(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 174(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6143311"></a>
 
@@ -3214,7 +3228,7 @@ Revoke [rule 7.1(5)(g)](../../../secondary-legislation/pco-drafted/2016/225-high
 
 In [rule 7.16](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6951621), replace “section 19A” with “section 16”.
 
-In rule [7.49(2)(b)](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6951664), delete “; or”.
+In [rule 7.49(2)(b)](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6951664), delete “; or”.
 
 Revoke [rule 7.49(2)(c)](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6951664).
 
@@ -4887,6 +4901,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 39](../2019/56-statutes-amendment-act-2019.md#LMS59105)
 
