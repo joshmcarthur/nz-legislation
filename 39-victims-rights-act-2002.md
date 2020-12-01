@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 October 2002
 
@@ -142,7 +142,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 4 **address**: inserted, on 6 December 2014, by [section 4(1)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942615) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 - Section 4 **child**: amended, on 1 July 2019, by [section 60(1)](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158760) of the Oranga Tamariki Legislation Act 2019 (2019 No 30).
-- Section 4 **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the  Family Violence Act 2018 (2018 No 46).
+- Section 4 **domestic violence**: repealed, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **facility**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4 **family violence**: inserted, on 1 July 2019, by [section 259(1)](../2018/46-family-violence-act-2018.md#LMS113400) of the Family Violence Act 2018 (2018 No 46).
 - Section 4 **immediate family** paragraph (b): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -347,11 +347,19 @@ Information required to be given under [section 11](#DLM157864) or [section 12](
 
 <a id="DLM157871"></a>
 
-#### 15 Victim's rights under Privacy Act 1993
+#### 15 Victim's rights under Privacy Act 2020
 
-(1) No person may interfere with the privacy of a victim contrary to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(1) No person may interfere with the privacy of a victim contrary to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
-(2) This section is not limited by [section 7](#DLM157859), and does not limit or affect, or give any person any rights separate from, or additional to, the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) This section is not limited by [section 7](#DLM157859), and does not limit or affect, or give any person any rights separate from, or additional to, the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 15(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 15(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM157872"></a>
 
@@ -640,7 +648,13 @@ In determining the weight to give to a victim impact statement, the judicial off
 
 (3) Nothing in this section permits a person to show part of a victim impact statement to an offender or a lawyer representing an offender contrary to an order made under [section 25](#DLM157886).
 
-(4) Despite anything in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), no offender may have access to a victim impact statement relating to the offender under that Act.
+(4) Despite anything in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), no offender may have access to a victim impact statement relating to the offender under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM157884"></a>
 
@@ -1438,7 +1452,7 @@ A victim to whom this section applies may make submissions to the Minister of Im
 - (a) the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right:
 - (b) an Ombudsman, in accordance with the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, may be the subject of a complaint under that Act:
 - (c) the Independent Police Conduct Authority, in accordance with the [Independent Police Conduct Authority Act 1988](../1988/2-police-complaints-authority-act-1988.md#DLM126221), if the person who, under the relevant specified provisions, appears to be required to accord the victim or person the right, is a constable:
-- (d) the Privacy Commissioner, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
+- (d) the Privacy Commissioner, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), if the matter involves, or may involve, an action that is, or appears to be, an interference with the privacy of the victim or person.
 
 (3) Any person who receives a complaint under subsection (2)(a) must deal with the complaint promptly and fairly.
 
@@ -1446,6 +1460,7 @@ A victim to whom this section applies may make submissions to the Minister of Im
 
 - Section 49(2)(c): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 49(2)(c): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
+- Section 49(2)(d): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 49(3): inserted, on 6 December 2014, by [section 27](../2014/35-victims-rights-amendment-act-2014.md#DLM3942688) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
 
 </details>
@@ -1458,7 +1473,13 @@ A victim to whom this section applies may make submissions to the Minister of Im
 
 (2) No person (for example, the Crown in right of New Zealand) may be required (for example, by any court, tribunal, or other body) to pay any money (whether by way of damages, compensation, or otherwise) to any other person just because of a breach of any of the specified provisions.
 
-(3) An example of the operation of subsection (2) is that the Human Rights Review Tribunal (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) may require the payment of money in respect of conduct that is, or may be, a breach of any of the specified provisions, if that conduct also constitutes an interference with the privacy of an individual.
+(3) An example of the operation of subsection (2) is that the Human Rights Review Tribunal (as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) may require the payment of money in respect of conduct that is, or may be, a breach of any of the specified provisions, if that conduct also constitutes an interference with the privacy of an individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 50(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6361341"></a>
 
@@ -1726,6 +1747,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-criminal-cases-review-commission-act-2019.md#LMS90680)
 
