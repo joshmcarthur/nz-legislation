@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2020-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2020
+**Version as at:** 1 December 2020
 
 Anand Satyanand, Governor-General
 
@@ -1093,7 +1093,7 @@ The questions are as follows:
   - (i) the fact that the register was the source of the information; and
   - (ii) what you use the information for; and
   - (iii) the fact that the persons can notify the Registrar that they do not wish to have their names and addresses made available under an authorisation; and
-- (k) have you ever been found to have breached any of the information privacy principles in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (k) have you ever been found to have breached any of the information privacy principles in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193); and
 - (l) have you ever been found, in proceedings of any kind, to have breached any confidentiality obligation; and
 - (m) do you have a credit rating and, if so, what is it; and
 - (n) for how long, up to 5 years, do you want the authorisation to last; and
@@ -1107,6 +1107,12 @@ The questions are as follows:
   - (i) what is the nature of the business; and
   - (ii) what locations does the business operate from; and
   - (iii) how long has the business existed?
+
+<details><summary>Amendment history</summary>
+
+- Regulation 57(k): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM2938404"></a>
 
@@ -2300,6 +2306,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Land Transport (Motor Vehicle Registration and Licensing) (COVID-19—Extension of Duration of Motor Vehicle Licences) Amendment Regulations 2020](../2020/56-land-transport-motor-vehicle-registration-and-licensing-covid-19extension-of.md#LMS331550) (LI 2020/56)
 
