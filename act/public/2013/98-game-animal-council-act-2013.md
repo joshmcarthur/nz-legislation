@@ -9,9 +9,9 @@ assent: "2013-11-27"
 
 # Game Animal Council Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/98-game-animal-council-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/98-game-animal-council-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/98-game-animal-council-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/98/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 27 November 2013
 
@@ -575,10 +575,16 @@ A person must not export a game trophy from New Zealand that is a souvenir of an
 
 (6) No request may be made to, or information provided by, Customs under this section unless there is a current memorandum of understanding between the Council and Customs that—
 
-- (a) relates to the provision, storage, and destruction of information in a manner that is consistent with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (a) relates to the provision, storage, and destruction of information in a manner that is consistent with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (b) contains requirements for reviewing the effectiveness of the information sharing.
 
 (7) The Council must provide details in its annual reports on the operation of information sharing under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(6)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM5738101"></a>
 
@@ -1051,6 +1057,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
