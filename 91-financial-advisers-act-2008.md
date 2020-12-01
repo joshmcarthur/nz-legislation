@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 27 September 2008
 
@@ -5479,7 +5479,7 @@ A provision that is implied into an agreement by the regulations—
 
 (5) The FMA may impose any conditions in relation to communicating information to an agency to which this section applies, including (without limitation) conditions relating to—
 
-- (a) maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of the information (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, use of, or access to the information:
 - (c) the copying, returning, or disposing of the information:
 - (d) payment of the costs incurred by the FMA in communicating the information.
@@ -5491,6 +5491,7 @@ A provision that is implied into an agreement by the regulations—
 - Section 151(2): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 151(2): amended, on 1 May 2011, by [section 84(5)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section 151(5): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 151(5)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 151(5)(d): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
 
 </details>
@@ -5920,6 +5921,8 @@ Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https:
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
