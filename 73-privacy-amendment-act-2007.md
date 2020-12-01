@@ -9,11 +9,21 @@ assent: "2007-09-19"
 
 # Privacy Amendment Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/73-privacy-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/73-privacy-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/73/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/73-privacy-amendment-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/73-privacy-amendment-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/73-privacy-amendment-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/73/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 **Assent:** 19 September 2007
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Privacy Amendment Act 2007: repealed, on 1 December 2020, pursuant to [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -55,16 +65,22 @@ This Act amends the Privacy Act 1993.
 
 > - (a) section 69(1) of the Land Transport Management Act 2003:
 
-.
-
 (4) The item relating to records of prisoners under the heading Department of Corrections records in Schedule 5 is omitted and the following item substituted:
 
 > |  |  |  |
 > | --- | --- | --- |
 > | Records of prisoners | Particulars of prisoners in a prison, including the date of release from the prison | Police (access is limited to the location and the date of release of the prisoner) Ministry of Justice |
 
-**Legislative history**
+**Reprint notes**
 
-11 September 2007 Divided from Statutes Amendment Bill (Bill 107-2) by committee of the whole House
+### 1 General
 
-11 September 2007 Third reading
+This is a reprint of the Privacy Amendment Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705)
