@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Health and Safety at Work Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/70-health-and-safety-at-work-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/70/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 4 September 2015
 
@@ -465,7 +465,7 @@ In this Act, unless the context otherwise requires,—
 
 **person conducting a business or undertaking** or **PCBU** has the meaning given in [section 17](#DLM5976849)
 
-**personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **personal protective equipment**—
 
@@ -575,6 +575,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 16 **importation**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 16 **New Zealand Fire Service**: repealed, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
+- Section 16 **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 16 **regulatory agency** paragraph (h): amended, on 1 July 2017, by [section 197](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678752) of the Fire and Emergency New Zealand Act 2017 (2017 No 17).
 - Section 16 **relevant health and safety legislation** paragraph (b)(iiia): inserted, on 21 December 2017, by [section 92(2)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966569) of the Outer Space and High-altitude Activities Act 2017 (2017 No 29).
 
@@ -3851,9 +3852,15 @@ Model Work Health and Safety Act (Aust) s 208
 
 (3) However, if ACC receives any information or document from the regulator under subsection (1), it must not use that information or document in connection with making decisions about cover or entitlements under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) This section applies despite anything to the contrary in any contract, deed, or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 197(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM5977193"></a>
 
@@ -3882,7 +3889,13 @@ Model Work Health and Safety Act (Aust) s 208
   - (i) the name of the person who suffers or suffered from the notifiable disease or injury caused by the hazardous substance; and
   - (ii) the nature of the disease or injury.
 
-(3) Except as required by subsection (2)(b), the medical officer of health must comply with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and any relevant code of practice issued under that Act.
+(3) Except as required by subsection (2)(b), the medical officer of health must comply with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and any relevant code of practice issued under that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 199(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM5977195"></a>
 
@@ -4102,9 +4115,15 @@ Model Work Health and Safety Act (Aust) s 268
   - (iv) with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential; or
   - (v) required or authorised by law.
 
-(3) The person must not publish or disclose, or direct a person to publish or disclose, any information or document under subsection (2)(c)(iii) unless the person is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(3) The person must not publish or disclose, or direct a person to publish or disclose, any information or document under subsection (2)(c)(iii) unless the person is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 Model Work Health and Safety Act (Aust) s 271
+
+<details><summary>Amendment history</summary>
+
+- Section 210(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM5977212"></a>
 
@@ -5057,7 +5076,7 @@ The functions of a health and safety representative for a work group are—
 
 (1) A health and safety representative may, at any reasonable time, enter and inspect any area of a workplace to perform the functions, or exercise the powers, of the health and safety representative.
 
-(2) Before exercising the power under subclause (1), the health and safety representative must give reasonable notice to the PCBU at that workplace, including reasonable notice of whether the health and safety representative intends to be accompanied by another person in accordance with clause 5(1).
+(2) Before exercising the power under subclause (1), the health and safety representative must give reasonable notice to the PCBU at that workplace, including reasonable notice of whether the health and safety representative intends to be accompanied by another person in accordance with [clause 5(1)](#DLM6385206).
 
 (3) In exercising the power under this clause, the health and safety representative must comply with any reasonable procedures and requirements that relate to work health and safety.
 
@@ -7069,6 +7088,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5): [section 418](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12407)
 
