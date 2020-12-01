@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Oranga Tamariki Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Other title:** Children’s and Young People’s Well-being Act 1989
 
@@ -1856,7 +1856,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 39 Place of safety warrants
 
-(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
+(1) Any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) who, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, is satisfied that there are reasonable grounds for suspecting that a child or young person is suffering, or is likely to suffer, ill-treatment, neglect, deprivation, abuse, or harm may issue a warrant authorising any constable, either by name or generally, or the chief executive, to search for the child or young person.
 
 (1A) The function of executing a warrant issued in the name of the chief executive may be performed by a social worker or any other person authorised under a delegation to carry out that function (*see* [section 7C](#DLM7220902)).
 
@@ -1890,7 +1890,7 @@ unless the Police consider that it is impracticable, unreasonable, or clearly in
 
 #### 40 Warrant to remove child or young person
 
-(1) Where an application for a care or protection order has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](#DLM150416) of that Act, where there are reasonable grounds for believing that the child or young person is—
+(1) Where an application for a care or protection order has been made in respect of a child or young person, any District Court Judge or, if no District Court Judge is available, any issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) may, on application in writing verified in accordance with [section 99](../2012/24-search-and-surveillance-act-2012.md#DLM2136790) of that Act, where there are reasonable grounds for believing that the child or young person is—
 
 - (a) suffering, or is likely to suffer, ill-treatment, serious neglect, abuse, serious deprivation, or serious harm; or
 - (b) so seriously disturbed as to be likely—
@@ -2426,7 +2426,7 @@ A person to whom a document is produced for inspection under [section 61](#DLM15
 
 #### 66 Agencies to supply information
 
-(1) Every agency (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, which includes a person) must, on request, supply to the chief executive, a care and protection co-ordinator, or a constable any information held by the agency that may relate to or affect the safety or well-being of a child or young person, if the information is—
+(1) Every agency (within the meaning of [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020, which includes a person) must, on request, supply to the chief executive, a care and protection co-ordinator, or a constable any information held by the agency that may relate to or affect the safety or well-being of a child or young person, if the information is—
 
 - (a) required to determine whether a child or young person is in need of care or protection or assistance under [section 17(2) and (2A)](#DLM149470); or
 - (b) required for the purposes of any proceedings under this Part (including a family group conference).
@@ -2441,6 +2441,7 @@ A person to whom a document is produced for inspection under [section 61](#DLM15
 <details><summary>Amendment history</summary>
 
 - Section 66: replaced, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 66(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2758,17 +2759,20 @@ The Code is a legislative instrument and a disallowable instrument for the purpo
   - (i) authorised or required under any other enactment; or
   - (ii) permitted under any other enactment.
 
-(2) The collection, storage, and use of information under [sections 66 to 66J](#DLM150049) of this Act must comply with principles 1, 4, 5, 6, 7, 8, 9, and 12 of [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The collection, storage, and use of information under [sections 66 to 66J](#DLM150049) of this Act must comply with principles 1, 4, 5, 6, 7, 8, 9, and 13 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020.
 
-(3) [Sections 66 to 66P](#DLM150049) do not limit principle 11 in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (which permits certain disclosures in addition to those authorised under those sections).
+(3) [Sections 66 to 66P](#DLM150049) do not limit principles 11 and 12 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (which permit certain disclosures in addition to those authorised under those sections).
 
-(4) However, if there is any other inconsistency between [sections 66 to 66P](#DLM150049) of this Act and any provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), sections 66 to 66P prevail.
+(4) However, if there is any other inconsistency between [sections 66 to 66P](#DLM150049) of this Act and any provisions of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), sections 66 to 66P prevail.
 
 (5) Despite [clause 4(1)(c)](../2020/38-education-and-training-act-2020.md#LMS267886) of Schedule 24 of the Education and Training Act 2020, the chief executive of the Ministry of Education may use national student numbers to gather information for any of the purposes set out in [section 66A(1)](#LMS219573), and the information so gathered may be used for any of those purposes.
 
 <details><summary>Amendment history</summary>
 
 - Section 66Q: inserted, on 1 July 2019, by [section 41](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7064591) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
+- Section 66Q(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66Q(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 66Q(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 66Q(5): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 
 </details>
@@ -14624,7 +14628,7 @@ The enactments specified in [Schedule 2](#DLM155349) are hereby consequentially 
 
 (1) The enactments specified in [Schedule 3](#DLM155363) are hereby repealed.
 
-(2) The repeal of the Children and Young Persons Amendment Act 1982 by subsection (1) shall not affect the amendment made by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md) of that Act to the [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).
+(2) The repeal of the Children and Young Persons Amendment Act 1982 by subsection (1) shall not affect the amendment made by section 20 of that Act to the [Department of Social Welfare Act 1971](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/60-department-of-social-welfare-act-1971.md).
 
 ### 2010 Amendment Act
 
@@ -15738,6 +15742,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Public Health Response Act 2020 (2020 No 12): [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md)
 
