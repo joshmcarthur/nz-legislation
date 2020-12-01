@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 12 November 2003
 
@@ -238,7 +238,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 
 **passenger service** has the same meaning as in [section 2(1)](../1998/110-land-transport-act-1998.md#DLM433619) of the Land Transport Act 1998
 
-**personal information** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**personal information** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **Police** means the Police of New Zealand within the meaning of the [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100)
 
@@ -456,6 +456,7 @@ In order to recognise and respect the Crown’s responsibility to take appropria
 - Section 5(1) **outcome**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **passenger service**: inserted, on 13 June 2013, by [section 6(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662922) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 5(1) **performance agreement**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1) **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 5(1) **Police**: inserted, on 1 August 2008, by [section 6(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313312) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 5(1) **Police**: amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 5(1) **procurement procedure**: replaced, on 1 July 2020, by [section 4(2)](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286606) of the Land Transport (Rail) Legislation Act 2020 (2020 No 33).
@@ -2427,7 +2428,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - (c) grant exemptions from the obligation to pay tolls under the scheme (whether on a basis referred to in paragraph (b) or on any other basis specified in the order), and empower the public road controlling authority or toll operator to grant exemptions (which power is subject to any limitations set out in the order):
 - (d) state how the tolls are to be collected:
 - (e) specify any information that the toll operator or the public road controlling authority is required to provide to the Minister or any other specified person or organisation:
-- (f) authorise the enforcement authority to have access to law enforcement information held by a holder agency under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), and set out terms and conditions governing that access:
+- (f) authorise the enforcement authority to have access to law enforcement information held by a holder agency under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), and set out terms and conditions governing that access:
 - (g) specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
 - (h) specify civil penalties for breach of conditions referred to in subsection (2)(b)(ii), and establish a procedure for resolving disputes about the application of those penalties:
 - (i) require notice of the Minister's confirmation of the matters referred to in subsection (2)(c) to be published in the manner set out in the order.
@@ -2440,6 +2441,7 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 
 <details><summary>Amendment history</summary>
 
+- Section 46(3)(f): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 46(3)(g): replaced, on 13 June 2013, by [section 40](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662999) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 46(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
@@ -2543,7 +2545,7 @@ Despite [section 46(1)](#DLM227550), the Governor-General may, by Order in Counc
 
 (3) The enforcement authority must not use any personal information to which this section applies except for the purpose of enforcing the toll offence provisions of this Act.
 
-(4) The disclosure of personal information to which this section applies on any of the grounds set out in [principle 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in the Privacy Act 1993 is not prohibited by subsection (2) or subsection (3).
+(4) The disclosure of personal information to which this section applies on any of the grounds set out in information privacy principle 11 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 is not prohibited by subsection (2) or subsection (3).
 
 Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
@@ -2559,6 +2561,7 @@ Linked to s 6 of the Privacy Act, which contains Info. Privacy Principles (SH)
 
 <details><summary>Amendment history</summary>
 
+- Section 50(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 50(6): inserted, on 13 June 2013, by [section 44](../2013/35-land-transport-management-amendment-act-2013.md#DLM5051109) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 50(7): inserted, on 13 June 2013, by [section 44](../2013/35-land-transport-management-amendment-act-2013.md#DLM5051109) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
@@ -7335,6 +7338,8 @@ Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../202
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Land Transport (Rail) Legislation Act 2020 (2020 No 33): [Part 1](../2020/33-land-transport-rail-legislation-act-2020.md#LMS286633)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 40](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS230207), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
