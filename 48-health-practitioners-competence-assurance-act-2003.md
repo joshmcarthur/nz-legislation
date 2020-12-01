@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Health Practitioners Competence Assurance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2020-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/48-health-practitioners-competence-assurance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/48/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 18 September 2003
 
@@ -1019,7 +1019,7 @@ An authority that is reviewing the competence of a health practitioner or that h
   - (i) the authority directs that the information be made available; or
   - (ii) the person requests access to the information.
 
-(2) Subsection (1)(c)(ii) does not affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) Subsection (1)(c)(ii) does not affect the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who discloses any information in contravention of subsection (1).
 
@@ -1032,6 +1032,7 @@ An authority that is reviewing the competence of a health practitioner or that h
 
 <details><summary>Amendment history</summary>
 
+- Section 44(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 44(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1320,6 +1321,12 @@ The purpose of [sections 54 to 63](#DLM203852) is to encourage effective quality
 (4A) Subsection (4) does not prevent the Minister from issuing another notice in respect of the same quality assurance activity.
 
 (5) The Director-General of Health may from time to time, by notice in the *Gazette*, state requirements relating to the form, content, and quality standards of an application under subsection (1); and such requirements may, without limitation, require statements in the application to be verified by statutory declaration.
+
+2025-12-23
+
+[Health Practitioners (Protected Quality Assurance Activity—Bridgewater Surgical Services Limited) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/335-health-practitioners-protected-quality-assurance-activitybridgewater-surgical.md) [Health Practitioners (Protected Quality Assurance Activity—Forensic Pathology South Island, Canterbury DHB) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/336-health-practitioners-protected-quality-assurance-activityforensic-pathology.md) [Health Practitioners (Protected Quality Assurance Activity—Waikato DHB) Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/337-health-practitioners-protected-quality-assurance-activitywaikato-dhb-notice-2020.md)
+
+Every notice issued under subsection (3), unless sooner revoked, remains in force for a period of 5 years and is revoked at the end of that 5-year period.
 
 2024-11-22
 
@@ -2041,7 +2048,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 (2) Subsection (1) does not require a person to provide any information or produce any document that would be privileged in a court of law.
 
-(3) No person is required to produce to a committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(3) No person is required to produce to a committee any papers, records, documents, or things if compliance with that requirement would be in breach of an obligation of secrecy or non-disclosure imposed on the person by an enactment (other than the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 (4) Every person commits an offence, and is liable on conviction to a fine not exceeding $10,000, who, when required to comply with a notice given under [section 77](#DLM203883),—
 
@@ -2050,6 +2057,7 @@ A registrar of a court in New Zealand who knows that a person convicted in the c
 
 <details><summary>Amendment history</summary>
 
+- Section 78(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 78(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3846,10 +3854,16 @@ On payment of the fee (if any) set by the Registrar's authority, the Registrar m
 
 Nothing in this Act requires an authority to make available to an individual information that could be withheld,—
 
-- (a) in the case of personal information about the individual, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (a) in the case of personal information about the individual, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (b) in any other case, under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (as if it were official information).
 
 1995 No 95 s 134
+
+<details><summary>Amendment history</summary>
+
+- Section 154(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM204387"></a>
 
@@ -4063,12 +4077,13 @@ A naming policy comes into force on the day after the date on which it is issued
 A naming policy must be consistent with—
 
 - (a) this Act; and
-- (b) the information privacy principles in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
+- (b) the information privacy principles in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020; and
 - (c) the general law (including natural justice rights).
 
 <details><summary>Amendment history</summary>
 
 - Section 157G: inserted, on 12 April 2019, by [section 46](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS12024) of the Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11).
+- Section 157G(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6554,6 +6569,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Abortion Legislation Act 2020 (2020 No 6): Part 2 [subpart 2](../2020/6-abortion-legislation-act-2020.md#LMS237620)
 
