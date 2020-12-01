@@ -9,11 +9,17 @@ assent: "2011-06-17"
 
 # Westpac New Zealand Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2011/1-westpac-new-zealand-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2011/1-westpac-new-zealand-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2011/1-westpac-new-zealand-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/private/2011/1/en/2011-06-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2011/1-westpac-new-zealand-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/2011/1-westpac-new-zealand-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/2011/1-westpac-new-zealand-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/private/2011/1/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 **Assent:** 17 June 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 <a id="DLM3389207"></a>
 
@@ -435,9 +441,15 @@ The purpose of [sections 22](#DLM3389275) and [23](#DLM3389281) is to ensure tha
 
 (4) Subsections (1) and (2) apply despite—
 
-- (a) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) the [Privacy Act 2020](../../public/2020/31-privacy-act-2020.md#LMS23193):
 - (b) any other enactment or rule of law:
 - (c) the provisions of any contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(4)(a): amended, on 1 December 2020, by [section 217](../../public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3389290"></a>
 
@@ -448,13 +460,19 @@ Nothing effected, authorised, or required by this Act—
 - (a) places Westpac Banking Corporation, Westpac New Zealand, or any other person—
   - (i) in breach of, or default under, any contract, or in breach of trust, or in breach of confidence, or in the position of having committed a civil wrong; or
   - (ii) in breach of an enactment, rule of law, or contractual provision prohibiting, restricting, or regulating the assignment or transfer of an asset or liability; or
-  - (iii) in breach of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment, rule of law, or contractual provision relating to the collection, use, disclosure, or sending of any information; or
+  - (iii) in breach of the [Privacy Act 2020](../../public/2020/31-privacy-act-2020.md#LMS23193) or any other enactment, rule of law, or contractual provision relating to the collection, use, disclosure, or sending of any information; or
 - (b) releases any surety or other person (other than Westpac Banking Corporation) wholly or in part from all or any of the surety's or other person's liabilities; or
 - (c) gives rise to a right for any person to—
   - (i) terminate, cancel, suspend, or modify a contract or instrument; or
   - (ii) enforce, accelerate, suspend, or postpone the performance of an obligation or liability; or
   - (iii) require the performance of an obligation not otherwise arising for performance; or
 - (d) invalidates or discharges any contract or instrument.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(a)(iii): amended, on 1 December 2020, by [section 217](../../public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3389291"></a>
 
@@ -486,18 +504,20 @@ Nothing in this Act exempts Westpac Banking Corporation or Westpac New Zealand f
 
 [Westpac New Zealand Act 2006](../2006/3-westpac-new-zealand-act-2006.md#DLM123117)
 
-**Legislative history**
+**Reprints notes**
 
-2010-11-23 Introduction (Bill 255–1)
+### 1 General
 
-2010-12-08 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Westpac New Zealand Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-03-30 Reported from Finance and Expenditure Committee
+### 2 Legal status
 
-2011-05-04 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2011-05-18 Committee of the whole House
+### 3 Editorial and format changes
 
-2011-06-15 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2011-06-17 Royal assent
+### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../public/2020/31-privacy-act-2020.md#LMS23706)
