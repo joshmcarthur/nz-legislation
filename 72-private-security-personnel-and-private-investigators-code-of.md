@@ -10,7 +10,9 @@ gazetted: "2011-03-31"
 
 # Private Security Personnel and Private Investigators (Code of Conduct—Surveillance of Individuals) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/72/en/2011-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/72-private-security-personnel-and-private-investigators-code-of.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/72/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 28th day of March 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 115(1)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840750) of the Private Security Personnel and Private Investigators Act 2010, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Justice, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
+
+Pursuant to [section 115(1)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840750) of the [Private Security Personnel and Private Investigators Act 2010](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Justice, makes the following regulations.
 
 **Regulations**
 
@@ -112,8 +120,14 @@ This code applies to the following persons:
 
 (2) Without limiting the generality of subclause (1), the application of the following enactments to private investigators and private investigator employees is not limited or affected by the code:
 
-- (a) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) the [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193):
 - (b) the [Crimes Act 1961](../../../act/public/1961/43-crimes-act-1961.md#DLM327381) (including [Part 9A](../../../act/public/1961/43-crimes-act-1961.md#DLM329802)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3609033"></a>
 
@@ -145,32 +159,24 @@ This code applies to the following persons:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3609035"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2011, are made under [section 115(1)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840750) of the Private Security Personnel and Private Investigators Act 2010 (the **Act**). That section allows for regulations to be made prescribing codes of conduct under the [Act](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400).
-
-[Section 115(3)](../../../act/public/2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM2840750) of the Act requires that regulations under subsection (1) set out a code of conduct in relation to the surveillance of individuals by private investigators and private investigator employees. These regulations prescribe such a code of conduct.
-
-The code imposes requirements on private investigators and private investigator employees when undertaking surveillance of an individual, and these requirements differ according to whether the individual is—
-
-- in a private dwelling:
-- in, or on, private property (which excludes a private dwelling):
-- in a public place.
-
-The effect of these requirements is, for example, that a private investigator may not, without the consent of the occupants, photograph an individual who is in a house but may, with or without the consent of the occupants of the house, photograph an individual working in the garden if the individual can be seen from the street without using any visual surveillance device. Further, a private investigator may not, without the consent of an employer, enter a work place that is on private property to photograph an employee but may, with or without the consent of an employer, photograph an employee who is working in a public place or who can be seen from a public place without using any visual surveillance device.
-
-The code also imposes requirements on private investigators and private investigator employees in relation to the installation of surveillance equipment. These requirements differ according to where it is proposed to install the equipment. In any case where it is proposed to install surveillance equipment in a private dwelling or on or in any property, the lawful occupiers of the private dwelling or private property must consent. In the case of personal property, such as a motor vehicle, a private investigator may not install surveillance equipment, for example, a tracking device on the vehicle, without the consent of either the owner of the vehicle or the person who has lawful possession of the vehicle.
-
-Private investigators and private investigator employees may not undertake surveillance of an individual if that surveillance is not permitted by the code.
-
-The code does not limit or affect any other enactment. For example, the code does not override the existing law regarding trespass or the use of interception devices. Existing laws continue to apply to private investigators and private investigator employees in the same way that they apply to all other persons.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 March 2011.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Private Security Personnel and Private Investigators (Code of Conduct—Surveillance of Individuals) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
