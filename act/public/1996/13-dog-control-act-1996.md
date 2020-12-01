@@ -9,9 +9,9 @@ assent: "1996-05-02"
 
 # Dog Control Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2019-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/13-dog-control-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/13-dog-control-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/13-dog-control-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/13/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 December 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 2 May 1996
 
@@ -152,7 +152,7 @@ but does not include any person who has seized or taken custody of the dog under
 - Section 2 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **veterinarian**: inserted, on 28 June 2006, by section 4(2) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 2 **working dog** paragraph (a): substituted, on 28 June 2006, by section 4(3) of the Dog Control Amendment Act 2006 (2006 No 23).
-- Section 2 **working dog** paragraph (b)(i): amended, on 1 March 1998, pursuant to [section 5(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/100-food-fees-and-charges-regulations-1997.md) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
+- Section 2 **working dog** paragraph (b)(i): amended, on 1 March 1998, pursuant to [section 5(1)(c)](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418619) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Section 2 **working dog** paragraph (b)(i): amended, on 1 October 1996, pursuant to [section 294(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2 **working dog** paragraph (b)(iv): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 2 **working dog** paragraph (b)(iva): inserted, on 1 December 2003, by [section 3(3)](../2003/119-dog-control-amendment-act-2003.md#DLM229329) of the Dog Control Amendment Act 2003 (2003 No 119).
@@ -1452,7 +1452,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - (d) in order to advise the owner of the destruction of the dog under [section 59](#DLM375417) or [section 60](#DLM375418):
 - (e) in order to make a complaint under [section 61(1)](#DLM375419):
 - (f) any other purpose specified in relation to the dogs register—
-  - (i) in a code of practice issued, in relation to that register, under [section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+  - (i) *\[Repealed\]*
   - (ii) in regulations made under [section 78](#DLM375473).
 
 (6) A territorial authority that complies with [section 34(6)](#DLM375130) is not required to answer any request made under subsection (2)(c). Instead the request must be treated as a request made to the territorial authority referred to in [section 35A(2)](#DLM375144).
@@ -1465,6 +1465,7 @@ requests, for any lawful purpose, the name and address of the registered owner o
 - Section 35(2)(f): amended, on 28 June 2006, by section 29(6) of the Dog Control Amendment Act 2006 (2006 No 23).
 - Section 35(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 35(5)(a): amended, on 1 January 2000, pursuant to [section 198](../1999/142-animal-welfare-act-1999.md#DLM51970) of the Animal Welfare Act 1999 (1999 No 142).
+- Section 35(5)(f)(i): repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 35(6): added, on 7 July 2004, by [section 14(2)](../2004/61-dog-control-amendment-act-2004.md#DLM303131) of the Dog Control Amendment Act 2004 (2004 No 61).
 
 </details>
@@ -3220,6 +3221,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Dog Control (Category 1 Offences) Amendment Act 2019](../2019/75-dog-control-category-1-offences-amendment-act-2019.md#LMS40351) (2019 No 75)
 
