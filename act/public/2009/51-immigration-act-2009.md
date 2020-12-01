@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 16 November 2009
 
@@ -699,7 +699,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) make any further inquiries in respect of any information provided by, or in respect of, the person or any other person; and
 - (c) whether the purported application is considered or not,—
   - (i) the decision maker is not obliged to give reasons for any decision relating to the purported application, other than the reason that this section applies; and
-  - (ia) privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
+  - (ia) privacy principle 6 (which relates to access to personal information and is set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020) does not apply to any reasons for any decision relating to the purported application; and
   - (ii) [section 27](#DLM1440622) of this Act and [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 do not apply in respect of the purported application.
 
 (2) Subsection (1)(c)(ia) applies to any decision made in relation to a purported application, whether the decision was made before or after the commencement of that subsection.
@@ -709,6 +709,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(c)(ia): inserted, on 7 May 2015, by [section 9(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 11(1)(c)(ia): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 11(2): inserted, on 7 May 2015, by [section 9(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655043) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -1210,9 +1211,15 @@ Biometric information required from persons in accordance with this Act may be u
 - (a) an immigration officer or a refugee and protection officer; or
 - (b) an agent or person on behalf of an immigration officer or a refugee and protection officer.
 
-(2) Biometric information must be dealt with in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) Biometric information must be dealt with in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) Subsection (2) is for the avoidance of doubt.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1440630"></a>
 
@@ -1286,10 +1293,16 @@ Biometric information required from persons in accordance with this Act may be u
 
 (2) Subsection (1)—
 
-- (a) does not limit or affect the application of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); but
+- (a) does not limit or affect the application of the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784), or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); but
 - (b) otherwise applies despite any other enactment or rule of law to the contrary.
 
 (3) Neither the Tribunal nor any court may require or compel the chief executive of the relevant agency, the Minister, or any other person to disclose any classified information in any proceedings under this Act (but without derogating from [sections 241(1)](#DLM1440969) and [259(1)](#DLM1440994)).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1440635"></a>
 
@@ -4100,7 +4113,7 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 (3) In determining whether information may be released under subsection (2)(e), the person considering whether to disclose the information may have regard to the protections that the person, agency, or body to whom the information is disclosed may apply to the information, including—
 
-- (a) any applicable requirements of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (a) any applicable requirements of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); and
 - (b) any orders of the Tribunal or other court; and
 - (c) any protection mechanisms that the person, agency, or body itself must or may apply.
 
@@ -4120,6 +4133,12 @@ When making a determination under [section 143](#DLM1440823), [145](#DLM1440825)
 
 - (a) has expressly waived his or her right to confidentiality under this section; or
 - (b) by his or her words or actions, impliedly waived his or her right to confidentiality under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 151(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1440837"></a>
 
@@ -4752,7 +4771,7 @@ A deportation liability notice must be signed by the Minister or an immigration 
 (4) Whether or not an immigration officer considers cancelling a deportation order,—
 
 - (a) he or she is not obliged to give reasons for any decision, other than the reason that this subsection applies; and
-- (ab) privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision relating to the purported application; and
+- (ab) information privacy principle 6 (which relates to access to personal information and is set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020) does not apply to any reasons for any decision relating to the purported application; and
 - (b) [section 23](../1982/156-official-information-act-1982.md#DLM65628) of the Official Information Act 1982 does not apply in respect of the decision.
 
 (5) However, to the extent that an immigration officer does have regard to any international obligations, the officer is obliged to record—
@@ -4763,6 +4782,7 @@ A deportation liability notice must be signed by the Minister or an immigration 
 <details><summary>Amendment history</summary>
 
 - Section 177(4)(ab): inserted, on 7 May 2015, by [section 50](../2015/48-immigration-amendment-act-2015.md#DLM6110611) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 177(4)(ab): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5948,13 +5968,19 @@ The Minister, the chief executive, or a refugee and protection officer, as the c
 
 (1) The Tribunal may require the chief executive to seek and provide information relevant to an appeal or matter, and the chief executive must comply, to the extent practicable, with such a requirement.
 
-(2) Where the chief executive provides information to the Tribunal under subsection (1), the chief executive must be treated as an agent of the Tribunal for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) Where the chief executive provides information to the Tribunal under subsection (1), the chief executive must be treated as an agent of the Tribunal for the purposes of the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) No party to the appeal or matter may request the Tribunal to exercise its powers under this section.
 
 (4) This section is subject to [section 35(3)](#DLM1440634).
 
 1987 No 74 [ss 18F(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md), [129P(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 229(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1440949"></a>
 
@@ -7501,6 +7527,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
 
+(4A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (5) In this section,—
 
 **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to receive information from the chief executive of the Department in accordance with this section
@@ -7517,6 +7548,12 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (h) alias or aliases.
 
 1987 No 74 [s 141AC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 294(4A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1441050"></a>
 
@@ -7543,6 +7580,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (a) the frequency with which information may be supplied; and
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
+
+(3A) On or after 1 December 2020, no information may be exchanged under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 (4) In this section and section 296, unless the context otherwise requires,—
 
@@ -7574,6 +7616,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 <details><summary>Amendment history</summary>
 
+- Section 295(3A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 295(4) **amount of reparation**: inserted, on 13 February 2012, by [section 4(3)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) **fine**: replaced, on 13 February 2012, by [section 4(1)](../2011/39-immigration-amendment-act-2011.md#DLM3556900) of the Immigration Amendment Act 2011 (2011 No 39).
 - Section 295(4) **fine** paragraph (d): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -7659,6 +7702,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
 
+(6A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (7) In this section,—
 
 **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of that department to receive information from the chief executive of the Department in accordance with this section
@@ -7682,6 +7730,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 
 - Section 298(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 298(4)(g): amended, on 7 May 2015, by [section 76](../2015/48-immigration-amendment-act-2015.md#DLM5655154) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 298(6A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 298(7) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -7716,6 +7765,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the form in which information may be supplied; and
 - (c) the method by which information may be supplied.
 
+(5A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) In this section,—
 
 **authorised officer** means an officer, employee, or agent of the Department who is authorised by the chief executive of the Department to receive information from the chief executive of the responsible department in accordance with this section
@@ -7736,6 +7790,7 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 <details><summary>Amendment history</summary>
 
 - Section 299(1): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 299(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 - Section 299(6) **benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 
 </details>
@@ -7796,6 +7851,11 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 - (b) the form in which the information may be supplied; and
 - (c) the method by which the information may be supplied.
 
+(8A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (9) In this section,—
 
 **authorised officer** means an officer, employee, or agent of the responsible department who is authorised by the chief executive of the responsible department to receive information from the chief executive of the Department in accordance with this section
@@ -7805,6 +7865,12 @@ For the purposes of this Act, a constable has all the powers of an immigration o
 **publicly funded health and disability support services** means health services and disability support services funded under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md)
 
 **responsible department** means the department of State for the time being responsible for the administration of the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 300(8A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1441086"></a>
 
@@ -8241,7 +8307,13 @@ For the purposes of this Act, a constable has all the powers of an immigration o
   - (i) the duration of the entitlement; and
   - (ii) any conditions imposed on that entitlement.
 
-(5) Where the chief executive discloses information under this section to an employer, the employer must be informed of the requirement to comply with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to that information.
+(5) Where the chief executive discloses information under this section to an employer, the employer must be informed of the requirement to comply with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) in relation to that information.
+
+<details><summary>Amendment history</summary>
+
+- Section 304(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1441094"></a>
 
@@ -12107,13 +12179,13 @@ For the purposes of this Act, any person who has been nominated as a responsible
 - (a) may continue to make removal orders under that section if the making of an order is necessary for the purposes of completing any matter to which this Part applies; and
 - (b) may continue to cancel removal orders under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act if the cancelling of an order is necessary for the purposes of completing any matter to which this Part applies.
 
-(1A) Privacy principle 6 (which relates to access to personal information and is set out in [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) does not apply to any reasons for any decision made by an immigration officer under [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act.
+(1A) Information privacy principle 6 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 (which relates to access to personal information) does not apply to any reasons for any decision made by an immigration officer under section 58 of the former Act.
 
 (2) To avoid doubt, this section applies to an immigration officer only if his or her designation is current immediately before the commencement of [section 404](#DLM1441345) of this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 463(1A): inserted, on 7 May 2015, by [section 108](../2015/48-immigration-amendment-act-2015.md#DLM6110619) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 463(1A): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -14593,6 +14665,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Immigration (COVID-19 Response) Amendment Act 2020](../2020/15-immigration-covid-19-response-amendment-act-2020.md#LMS342869) (2020 No 15)
 
