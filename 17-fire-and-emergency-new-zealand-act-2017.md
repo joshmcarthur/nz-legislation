@@ -9,9 +9,9 @@ assent: "2017-05-11"
 
 # Fire and Emergency New Zealand Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/17-fire-and-emergency-new-zealand-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/17/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 11 May 2017
 
@@ -1182,11 +1182,11 @@ The authorised person may, instead of acting personally, direct any personnel to
 
 1977 No 52 [ss 20(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md), [21(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/52-forest-and-rural-fires-act-1977.md)
 
-2020-12-23
+2021-12-19
 
 [Fire and Emergency New Zealand Act 2017](#DLM6712700)
 
-Subsections (2A) and (2B) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 was renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2020 (https://www.gazette.govt.nz/notice/id/2020-go4143) on 23 September 2020. Under section 5(3) of the Epidemic Preparedness Act 2006, the notice expires on the day that is 3 months after its commencement, unless—•an earlier expiry date is notified; or •the notice is further renewed under section 7 of that Act.
+Subsections (2A) and (2B) are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -2055,9 +2055,15 @@ Every person required to provide information and documents to FENZ under [sectio
 - (d) the publication or disclosure of the information or document is to a person who FENZ is satisfied has a proper interest in receiving the information or document; or
 - (e) the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-(3) FENZ must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (2)(c) unless FENZ is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)).
+(3) FENZ must not publish or disclose, or direct an authorised person to publish or disclose, any information or document under subsection (2)(c) unless FENZ is satisfied that appropriate protections are or will be in place for the purpose of maintaining the confidentiality of the information or document (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)).
 
 2011 No 5 [s 59](../2011/5-financial-markets-authority-act-2011.md#DLM3565224)
+
+<details><summary>Amendment history</summary>
+
+- Section 97(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6888357"></a>
 
@@ -2069,7 +2075,7 @@ Every person required to provide information and documents to FENZ under [sectio
 
 (3) Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, the use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided.
 
@@ -2079,6 +2085,12 @@ Every person required to provide information and documents to FENZ under [sectio
 - (b) in any other case, to a fine not exceeding $50,000.
 
 2011 No 5 [s 60](../2011/5-financial-markets-authority-act-2011.md#DLM3565226)
+
+<details><summary>Amendment history</summary>
+
+- Section 98(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### False or misleading information
 
@@ -4020,7 +4032,13 @@ Every reference in any enactment (other than this Act), or in any document, to t
 
 (1) FENZ may inspect and copy all relevant records and documentary information held by an affected rural fire authority, other than records that have been transferred, or copies of which have been given, to FENZ under [clause 6](#DLM6888496) or [7](#DLM6888497).
 
-(2) The inspection and copying of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The inspection and copying of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6888496"></a>
 
@@ -4028,7 +4046,13 @@ Every reference in any enactment (other than this Act), or in any document, to t
 
 (1) All relevant records and documentary information, so far as they relate to the main and additional functions of FENZ, held by a rural fire committee immediately before the commencement of this clause must be transferred to FENZ.
 
-(2) The transfer of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The transfer of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6888497"></a>
 
@@ -4039,7 +4063,13 @@ Every reference in any enactment (other than this Act), or in any document, to t
 - (a) to the extent that the records and information relate to the main and additional functions of FENZ; and
 - (b) to the extent that is reasonably practicable after the commencement of this clause.
 
-(2) The giving of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(2) The giving of information under subclause (1) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Other consequences of continuation of FENZ
 
@@ -5225,6 +5255,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
