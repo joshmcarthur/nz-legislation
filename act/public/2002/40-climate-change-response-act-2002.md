@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 18 November 2002
 
@@ -4738,7 +4738,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 
 - (a) whether or not the information to be collected under the regulations is reasonably available to the inventory agency by other means, including, but not limited to,—
   - (i) voluntary collection; or
-  - (ii) collection from a government agency that holds the information (provided that the release of the information by that government agency complies with the principles of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and any provisions of the enactment under which the information was collected); and
+  - (ii) collection from a government agency that holds the information (provided that the release of the information by that government agency complies with the information privacy principles set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 and any provisions of the enactment under which the information was collected); and
 - (b) any deficiencies with collecting the information using those other means, including, but not limited to,—
   - (i) deficiencies in obtaining the required quality of information; and
   - (ii) the lack of certainty that all the required information can be provided; and
@@ -4757,6 +4757,7 @@ For the purpose of reporting to the Secretariat in accordance with international
 
 - Section 52 heading: amended, on 26 September 2008, by [section 49(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131122) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(1): amended, on 26 September 2008, by [section 49(2)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131122) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 52(1)(a)(ii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 52(3): amended, on 26 September 2008, by [section 49(3)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131122) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 52(3)(b): amended, on 23 June 2020, by [section 63(1)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257149) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 52(4): amended, on 23 June 2020, by [section 63(2)](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257149) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
@@ -5457,7 +5458,7 @@ Affects 4 sections: 63A, 64A, 84A, 235.
 (2) The records specified in subsection (1) must—
 
 - (a) include the records specified in [section 62(d)](#DLM1662492); and
-- (b) in the case where they relate to an activity listed in [Part 1](#DLM1662842) of Schedule 3 or [4](#DLM1662864), be retained for a period of at least 20 years after the end of the year to which they relate; and
+- (b) in the case where they relate to an activity listed in Part 1 of [Schedule 3](#DLM1662841) or [4](#DLM1662864), be retained for a period of at least 20 years after the end of the year to which they relate; and
 - (c) in every other case, be retained for a period of at least 7 years after the end of the year to which they relate.
 
 <details><summary>Amendment history</summary>
@@ -15686,6 +15687,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Climate Change Response (Emissions Trading Reform) Amendment Act 2020](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS143382) (2020 No 22)
 
