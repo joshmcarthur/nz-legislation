@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 6 September 2006
 
@@ -254,7 +254,7 @@ This Act is the KiwiSaver Act 2006.
 
 **permitted withdrawal** means a withdrawal that is permitted under the [KiwiSaver scheme rules](#DLM379487)
 
-**personal information** has the same meaning as in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+**personal information** has the same meaning as in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)
 
 **personal representative**, in relation to a deceased person, means a person to whom probate of the will of the deceased person, letters of administration of the estate of the deceased person, or any other similar grant, has been granted, whether in New Zealand or anywhere else
 
@@ -373,6 +373,7 @@ This Act is the KiwiSaver Act 2006.
 - Section 4(1) **payday**: inserted, on 1 April 2020, by [section 4(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217722) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 4(1) **PAYE period**: substituted (with effect on 1 April 2009), on 6 October 2009, by [section 715(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178967) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 4(1) **PAYE rules**: amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 4(1) **personal information**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 4(1) **private domestic worker**: substituted, on 1 April 2008, by [section 27(12)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107191) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 4(1) **product disclosure statement**: inserted, on 1 December 2014, by [section 75(2)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 4(1) **promoter**: repealed, on 1 December 2014, by [section 75(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561331) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1184,8 +1185,14 @@ Every information pack supplied by the Commissioner under this subpart must cont
   - (iii) choosing a KiwiSaver scheme or investment product of a KiwiSaver scheme; or
   - (iv) the overall KiwiSaver scheme or its financial concepts; and
 - (f) an opt-out notice form; and
-- (g) a statement about collection of personal information that complies with principle 3 of the information privacy principles in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); and
+- (g) a statement about collection of personal information that complies with information privacy principle 3 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020; and
 - (h) any other prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 41(g): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM378884"></a>
 
@@ -4879,7 +4886,7 @@ The FMA must give notice to the Commissioner as soon as practicable after an emp
 
 (3) Those conditions may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided.
 
@@ -4888,6 +4895,7 @@ The FMA must give notice to the Commissioner as soon as practicable after an emp
 <details><summary>Amendment history</summary>
 
 - Section 158: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 158(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -5582,12 +5590,18 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 - (a) a provider is required to exercise or carry out for the purposes of this Act; or
 - (b) are reasonably necessary for the effective administration of the overall KiwiSaver scheme.
 
-(2) Despite [Information Privacy Principle 12(2) or (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, a provider of a KiwiSaver scheme may—
+(2) Despite information privacy principle 13(2) or (5) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, a provider of a KiwiSaver scheme may—
 
 - (a) require an individual to disclose any unique identifier that has been assigned to that person by the Commissioner for the purposes of carrying out specified functions, duties, or powers; and
 - (b) assign to a proposed member, or member, of the KiwiSaver scheme any unique identifier assigned to that person by the Commissioner.
 
 (3) This section does not authorise a provider of a KiwiSaver scheme to use a unique identifier assigned by the Commissioner, except for the purpose of carrying out the specified functions, duties, or powers.
+
+<details><summary>Amendment history</summary>
+
+- Section 207(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM379449"></a>
 
@@ -7272,6 +7286,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 1](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217766)
 
