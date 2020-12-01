@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Outer Space and High-altitude Activities Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/29-outer-space-and-high-altitude-activities-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/29/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 10 July 2017
 
@@ -1542,9 +1542,15 @@ All infringement fees paid in respect of infringement offences must be paid into
 - (a) the storage and use of, or access to, anything provided:
 - (b) the copying, returning, or disposing of copies of any documents provided.
 
-(4) Nothing in this section limits access to information under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits access to information under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) This section applies despite anything to the contrary in any contract, deed, or document.
+
+<details><summary>Amendment history</summary>
+
+- Section 85(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Review of this Act
 
@@ -1882,3 +1888,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
