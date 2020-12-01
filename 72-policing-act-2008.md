@@ -9,9 +9,9 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 16 September 2008
 
@@ -1125,9 +1125,16 @@ Except as expressly provided in this Act, the [Employment Relations Act 2000](..
 
 <a id="DLM1102270"></a>
 
-#### 57 Application of Privacy Act 1993 to assessment for suitability for employment
+#### 57 Application of Privacy Act 2020 to assessment for suitability for employment
 
-Nothing in [principles 2, 3, or 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 applies in relation to information collected, obtained, held, used, disclosed by, or disclosed to the Police for the purpose of any assessment by the Commissioner of the suitability of any particular person for employment with the Police.
+Nothing in information privacy principles 2, 3, and 10 set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020 applies in relation to information collected, obtained, held, used, disclosed by, or disclosed to the Police for the purpose of any assessment by the Commissioner of the suitability of any particular person for employment with the Police.
+
+<details><summary>Amendment history</summary>
+
+- Section 57 heading: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 57: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1102271"></a>
 
@@ -1907,11 +1914,12 @@ In this section and in [sections 95B to 95F](#DLM6651515), unless the context ot
 
 (5) Subsections (1) to (4) do not affect any other enactment that requires or allows disclosure of personal information (whether or not of a particular kind and whether or not disclosure is required to be made in a prescribed manner).
 
-(6) For the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, a person is taken to have breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act if the person contravenes a provision of this section.
+(6) A person who contravenes a provision of this section must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 95B: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+- Section 95B(6): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2065,7 +2073,7 @@ In any proceedings,—
 (1) No constable, authorised officer, or supervisor may take part in any election of a member of the House of Representatives other than—
 
 - (a) by voting; or
-- (b) as a candidate in accordance with sections [52](../1993/87-electoral-act-1993.md#DLM308524) and [53](../1993/87-electoral-act-1993.md#DLM308526) of the Electoral Act 1993; or
+- (b) as a candidate in accordance with [sections 52](../1993/87-electoral-act-1993.md#DLM308524) and [53](../1993/87-electoral-act-1993.md#DLM308526) of the Electoral Act 1993; or
 - (c) in the discharge of his or her duties as a constable, authorised officer, or supervisor.
 
 (2) *\[Repealed\]*
@@ -3569,6 +3577,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 24](../2018/27-statutes-amendment-act-2018.md#DLM7227162)
 
