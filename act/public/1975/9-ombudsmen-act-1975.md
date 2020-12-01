@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 26 June 1975
 
@@ -382,15 +382,17 @@ Nothing in [section 13](#DLM431123) shall permit an Ombudsman to investigate any
 
 #### 17A Referral of complaint to Privacy Commissioner
 
-(1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the Ombudsman shall forthwith consult with the Privacy Commissioner in order to determine the appropriate means of dealing with the complaint.
+(1) Where, on receiving a complaint under this Act, an Ombudsman considers that the complaint relates, in whole or in part, to a matter that is more properly within the jurisdiction of the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), the Ombudsman shall forthwith consult with the Privacy Commissioner in order to determine the appropriate means of dealing with the complaint.
 
 (2) As soon as practicable after consulting with the Privacy Commissioner under subsection (1), the Ombudsman shall determine whether the complaint should be dealt with, in whole or in part, under this Act.
 
-(3) If the Ombudsman determines that the complaint should be dealt with, in whole or in part, under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the Ombudsman shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Privacy Commissioner to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
+(3) If the Ombudsman determines that the complaint should be dealt with, in whole or in part, under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), the Ombudsman shall forthwith refer the complaint or, as the case requires, the appropriate part of the complaint to the Privacy Commissioner to be dealt with accordingly, and shall notify the complainant of the action that has been taken.
 
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 1 July 1993, by section 2 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 17A(1): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 17A(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -572,7 +574,7 @@ an Ombudsman shall not require the information or answer to be given or, as the 
 
 #### 21A Consultation with Privacy Commissioner
 
-Notwithstanding anything in [section 21](#DLM431157), an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
+Notwithstanding anything in [section 21](#DLM431157), an Ombudsman may from time to time undertake consultation with the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) in relation to any matter relating to the functions of the Ombudsman, including (without limitation) consultation—
 
 - (a) for the purposes of making a determination under [section 17A](#DLM431138):
 - (b) in relation to any matter arising out of or in the course of an investigation under this Act or any other enactment:
@@ -583,6 +585,7 @@ and for the purposes of any such consultation, an Ombudsman may disclose to the 
 <details><summary>Amendment history</summary>
 
 - Section 21A: inserted, on 1 July 1993, by section 3 of the Ombudsmen Amendment Act 1993 (1993 No 34).
+- Section 21A: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2159,6 +2162,8 @@ Public Service Act 2020 (2020 No 40): [sections 113–116](../2020/40-public-ser
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Greater Christchurch Regeneration Amendment Act 2020 (2020 No 27): [section 18(2)](../2020/27-greater-christchurch-regeneration-amendment-act-2020.md#LMS312453)
 
