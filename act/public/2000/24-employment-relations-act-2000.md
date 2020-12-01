@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 19 August 2000
 
@@ -96,7 +96,7 @@ The object of this Act is—
 
 - (a) subsection (1B) does not affect an employer's obligations under—
   - (i) the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (despite [section 52(3)](../1982/156-official-information-act-1982.md#DLM65917) of that Act); or
-  - (ii) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (despite [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act):
+  - (ii) the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) (despite [section 24(1)](../2020/31-privacy-act-2020.md#LMS23345) of that Act):
 - (b) an employer must not refuse to provide access to information under subsection (1A)(c) merely because the information is contained in a document that includes confidential information.
 
 (1D) For the purposes of subsections (1B) and (1C), **confidential information** means information that is provided in circumstances where there is a mutual understanding (whether express or implied) of secrecy.
@@ -139,6 +139,7 @@ The object of this Act is—
 - Section 4(1A): inserted, on 1 December 2004, by [section 5(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 4(1B): replaced, on 6 March 2015, by [section 4](../2014/61-employment-relations-amendment-act-2014.md#DLM5160213) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 4(1C): replaced, on 6 March 2015, by [section 4](../2014/61-employment-relations-amendment-act-2014.md#DLM5160213) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 4(1C)(a)(ii): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 4(1D): inserted, on 6 March 2015, by [section 4](../2014/61-employment-relations-amendment-act-2014.md#DLM5160213) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 4(4)(ba): inserted, on 1 December 2004, by [section 5(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 4(4)(bb): inserted, on 1 December 2004, by [section 5(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315916) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
@@ -1107,9 +1108,15 @@ The object of this Part is—
 - (b) must be treated as confidential by the persons conducting the bargaining concerned; and
 - (c) must not be disclosed by those persons to anyone else, including persons who would be bound by the collective agreement being bargained for.
 
-(8) This section does not limit or affect the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(8) This section does not limit or affect the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (9) Nothing in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (except [section 6](../1982/156-official-information-act-1982.md#DLM65366)) enables an employer that is subject to that Act to withhold information that is required under [section 32(1)(e)](#DLM58662).
+
+<details><summary>Amendment history</summary>
+
+- Section 34(8): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Codes of good faith
 
@@ -3785,7 +3792,7 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 - (e) notice in writing—
   - (i) that employee transfer costs information and individualised employee information (as those terms are defined in [section 69OB](#DLM59663)) relating to employees who elect to transfer will be provided to the new employer; and
   - (ii) that explains that individualised employee information includes (but is not limited to) information about any disciplinary matters relating to those employees and any personal grievances raised by those employees against the employer; and
-  - (iii) that those employees are entitled to access the information, and to request correction of the information, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+  - (iii) that those employees are entitled to access the information, and to request correction of the information, in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) The employees' employer must send an election that complies with subsections (1)(d) and (2)(d) to the new employer as soon as practicable, but no later than 5 working days after the day on which that election is received by the employees' employer.
 
@@ -3805,6 +3812,7 @@ To avoid doubt, any failure by an employee's employer to comply with the obligat
 <details><summary>Amendment history</summary>
 
 - Section 69G: replaced, on 6 May 2019, by [section 40](../2018/53-employment-relations-amendment-act-2018.md#LMS8184) of the Employment Relations Amendment Act 2018 (2018 No 53).
+- Section 69G(2)(e)(iii): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -4339,11 +4347,12 @@ The object of this subpart is to make provision for the disclosure of employee t
 
 (6) Every employer who fails to comply with subsections (2) to (5) is liable to a penalty imposed by the Authority.
 
-(7) To avoid doubt, the new employer may keep, use, or disclose individualised employee information only in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(7) To avoid doubt, the new employer may keep, use, or disclose individualised employee information only in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 69OEA: inserted, on 6 March 2015, by [section 47](../2014/61-employment-relations-amendment-act-2014.md#DLM5728349) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 69OEA(7): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6149,7 +6158,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
 - (h) that the employee has been disadvantaged by the employee’s employment agreement not being in accordance with [section 67C](#DLM6803000), [67D](#DLM6803002), [67G](#DLM6803008), or [67H](#DLM6803010); or
-- (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(3)](#DLM6803008).
+- (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(3)](#DLM6803008); or
 - (j) that the employee’s employer has, in relation to the employee,—
   - (i) engaged in adverse conduct for a prohibited health and safety reason; or
   - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement).
@@ -6180,7 +6189,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(h): replaced, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): amended, on 17 December 2016, by [section 44](../2016/104-statutes-amendment-act-2016.md#DLM6875704) of the Statutes Amendment Act 2016 (2016 No 104).
-- Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73) (as amended by the Employment Relations Amendment Act 2016 (2016 No 9)).
+- Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 103(4): inserted, on 27 June 2020, by [section 5](../2019/36-employment-relations-triangular-employment-amendment-act-2019.md#LMS133075) of the Employment Relations (Triangular Employment) Amendment Act 2019 (LI 2019 No 36).
 
 </details>
@@ -7047,7 +7056,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 <details><summary>Amendment history</summary>
 
 - Section 135A: inserted, on 1 April 2016, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 135A: amended, on 1 March 2017, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
+- Section 135A: amended, on 1 March 2017, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -7508,7 +7517,7 @@ The chief executive or a Labour Inspector may recover in the District Court as a
 <details><summary>Amendment history</summary>
 
 - Section 142H: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 142H: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
+- Section 142H: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -7710,7 +7719,7 @@ A person who breaches a banning order commits an offence and is liable on convic
 <details><summary>Amendment history</summary>
 
 - Section 142R: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 142R: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49)).
+- Section 142R: amended, on 1 March 2017, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8641,7 +8650,7 @@ The Authority may not, under [section 162](#DLM60945) or any other provision of 
 
 #### 164 Application to individual employment agreements of law relating to contracts
 
-Where the Authority, has, under [section 69(1)(b)](#DLM59171) or [section 162](#DLM60945), the power to make an order cancelling or varying an individual employment agreement or any term of such an agreement, the Authority may make such an order only if—
+Where the Authority has, under [section 69(1)(b)](#DLM59171) or [section 162](#DLM60945), the power to make an order cancelling or varying an individual employment agreement or any term of such an agreement, the Authority may make such an order only if—
 
 - (a) the Authority (whether or not it gave any direction under [section 159(1)(b)](#DLM60936) in relation to the matter)—
   - (i) has identified the problem in relation to the agreement; and
@@ -10035,7 +10044,7 @@ proceedings in the court under those sections are to be regulated by the rules a
 <details><summary>Amendment history</summary>
 
 - Section 214AA: inserted, on 1 April 2016, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9).
-- Section 214AA(3): amended, on 1 March 2017, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9) (as amended by [section 183(b)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48)).
+- Section 214AA(3): amended, on 1 March 2017, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -10572,7 +10581,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 <details><summary>Amendment history</summary>
 
-- Section 228(1): amended, on 1 April 2016, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 228(1): amended, on 1 April 2016, by [section 31](../2016/9-employment-relations-amendment-act-2016.md#DLM6774220) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 228(1): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 228(2): substituted, on 1 April 2011, by [section 38](../2010/125-employment-relations-amendment-act-2010.md#DLM3172574) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
@@ -10777,7 +10786,7 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 - (a) the storage and use of, or access to, anything provided:
 - (b) the copying, returning, or disposing of any documents provided.
 
-(4) This section applies subject to any other enactment, including the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) This section applies subject to any other enactment, including the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) This section overrides provisions in contracts, deeds, and other documents that are inconsistent with this section.
 
@@ -10795,6 +10804,7 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 <details><summary>Amendment history</summary>
 
 - Section 233B: inserted, on 1 April 2016, by [section 34](../2016/9-employment-relations-amendment-act-2016.md#DLM6774223) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 233B(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -11915,7 +11925,7 @@ The operation of meat inspection services associated with the slaughtering or su
 
 ## Schedule 1A Employees to whom subpart 1 of Part 6A applies
 
-[ss 69C](#DLM59604), [237A](#DLM61482)
+[ss 69C](#DLM59604), [237A](#LMS148619)
 
 <details><summary>Amendment history</summary>
 
@@ -13921,6 +13931,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
 Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63): Part 1 [subpart 1](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83686)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
@@ -13955,13 +13967,13 @@ District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-ac
 
 Senior Courts Act 2016 (2016 No 48): [section 183(b), (c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
-[Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9)
+[Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9) (as amended by the [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) (2016 No 48) and the [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) (2016 No 49))
 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 31](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009)
 
-[Employment Relations Amendment Act 2015](../2015/73-employment-relations-amendment-act-2015.md#DLM6565302) (2015 No 73)
+[Employment Relations Amendment Act 2015](../2015/73-employment-relations-amendment-act-2015.md#DLM6565302) (2015 No 73) (as amended by the [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9))
 
 [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201) (2014 No 61)
 
