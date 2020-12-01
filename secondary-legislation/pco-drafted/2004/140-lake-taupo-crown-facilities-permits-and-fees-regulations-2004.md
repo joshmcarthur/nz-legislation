@@ -10,9 +10,9 @@ gazetted: "2004-06-03"
 
 # Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/140-lake-taupo-crown-facilities-permits-and-fees-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/140/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2019
+**Version as at:** 1 December 2020
 
 **Former title:** Lake Taupo (Crown Facilities, Permits and Fees) Regulations 2004
 
@@ -645,10 +645,11 @@ Please retain and produce when requesting position on waiting list, etc.
 - 4 A berthing facility can only be applied for if the size and type of craft is stated on the application. A change to a craft of different dimensions renders this application invalid. A fresh application is required and a new fee is payable.
 - 5 Your acceptance is required immediately you are advised that a berthing facility has been allocated to you. The craft must be ready to occupy the berthing facility. If it is not, or if you decline the berthing facility offered, your application goes to the bottom of the list. If you request another berthing facility after being allocated one, you must make a fresh application and pay the appropriate fee.
 - 6 Once allocated, a berthing facility is not transferable. If you change or vary the ownership of the craft, you may have to vacate the existing berthing facility and make a fresh application for a berthing permit. However, this does not prevent a permit holder from planning to acquire a craft not suitable for the existing berthing facility or from applying for an additional berthing facility, while remaining in the existing berthing facility with the original craft until the application is decided.
-- 7 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): The particulars in this form that relate to individuals is personal information in terms of the Privacy Act 1993. This information is collected by the Lake Taupō harbourmaster so that your application for a berthing facility can be considered under the Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004. You have the right to access and correct this personal information. The use of unique identifiers is necessary to ensure that your privacy is protected while allowing us to operate efficiently.
+- 7 [Privacy Act 2020](../../../act/public/2020/31-privacy-act-2020.md#LMS23193): The particulars in this form that relate to individuals is personal information in terms of the Privacy Act 2020. This information is collected by the Lake Taupō harbourmaster so that your application for a berthing facility can be considered under the Lake Taupō (Crown Facilities, Permits, and Fees) Regulations 2004. You have the right to access and correct this personal information. The use of unique identifiers is necessary to ensure that your privacy is protected while allowing us to operate efficiently.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 form: amended, on 1 December 2020, by [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Schedule 2 form: amended, on 1 November 2019, by [regulation 14(a)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Schedule 2 form: amended, on 1 November 2019, by [regulation 14(b)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
 - Schedule 2 form: amended, on 1 November 2019, by [regulation 14(c)(i)](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254161) of the Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019 (LI 2019/217).
@@ -680,6 +681,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../../../act/public/2020/31-privacy-act-2020.md#LMS23706)
 
 [Lake Taupō (Crown Facilities, Permits, and Fees) Amendment Regulations 2019](../2019/217-lake-taupo-crown-facilities-permits-and-fees-amendment-regulations-2019.md#LMS254128) (LI 2019/217)
 
