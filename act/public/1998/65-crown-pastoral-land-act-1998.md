@@ -9,9 +9,9 @@ assent: "1998-06-23"
 
 # Crown Pastoral Land Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/65-crown-pastoral-land-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/65-crown-pastoral-land-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/65/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 23 June 1998
 
@@ -1500,7 +1500,7 @@ the Minister of Conservation must refuse consent to it unless the Commissioner h
 - (c) any measures that can reasonably and practicably be taken to avoid, remedy, or mitigate any adverse effects of each activity:
 - (d) any relevant environmental impact assessment, including any audit or review:
 - (e) any relevant matters contained in the information sent to the Minister under [section 45(b)](#DLM427040) in relation to the preliminary proposal concerned:
-- (f) any relevant information that may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (f) any relevant information that may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (3) The Minister of Conservation may refuse consent to a substantive proposal containing a concession designation if the Minister considers that—
 
@@ -1534,6 +1534,12 @@ the Minister of Conservation must refuse consent to it unless the Commissioner h
 (8) For the purposes of subsection (7), the competent operation of an activity includes the necessity for the activity to achieve adequate investment and maintenance.
 
 1987 No 65 [s 17U](../1987/65-conservation-act-1987.md#DLM104648)
+
+<details><summary>Amendment history</summary>
+
+- Section 51(2)(f): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM427049"></a>
 
@@ -2420,6 +2426,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
