@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 29 September 2008
 
@@ -1006,17 +1006,27 @@ The register may be searched only by reference to the criteria specified in [sec
 
 The register may be searched for the following purposes:
 
-- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+- (a) by an individual, or a person with the consent of the individual, for the purpose of searching for information about that individual in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193):
 - (b) by a person for a purpose referred to in [section 26](#DLM1109529):
 - (c) by a person for the purpose of advising another person in connection with any of the purposes referred to in this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1109537"></a>
 
 #### 33 When search breaches information privacy principle
 
-A person who searches a public register for personal information for a purpose that is not a purpose set out in [section 32](#DLM1109536) must be treated, for the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, as if that person has breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+A person who searches a public register for personal information for a purpose that is not a purpose set out in [section 32](#DLM1109536) must be treated, for the purposes of [Parts 5](../2020/31-privacy-act-2020.md#LMS23492) and [6](../2020/31-privacy-act-2020.md#LMS23530) of the Privacy Act 2020, as having breached an information privacy principle under [section 69(2)(a)(i)](../2020/31-privacy-act-2020.md#LMS23442) of that Act.
 
-2006 No 55 [s 456](../2006/55-insolvency-act-2006.md#DLM387874)
+<details><summary>Amendment history</summary>
+
+- Section 33: replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Information sharing
 
@@ -1467,7 +1477,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49: replaced, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49: replaced, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49(2)(b): repealed, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(2)(d): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 49(2)(e): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -1492,7 +1502,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49A: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49A: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1513,7 +1523,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49B: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49B: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1527,7 +1537,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49C: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49C: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1547,7 +1557,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49D: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49D: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1565,7 +1575,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49E: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49E: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 
 </details>
 
@@ -1586,7 +1596,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49F: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49F: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49F(1): amended, on 1 July 2014, by [section 29](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109852) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 49F(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 49F(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1604,7 +1614,7 @@ The purpose of this Part is to promote confidence in financial service providers
 
 <details><summary>Amendment history</summary>
 
-- Section 49G: inserted, on 1 July 2010, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 49G: inserted, on 1 July 2010, by [section 27](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053665) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 49G(1): amended, on 1 July 2014, by [section 30](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109853) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 49G(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 49G(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
@@ -1880,7 +1890,7 @@ The person responsible for an approved dispute resolution scheme must maintain a
 - (r) that the person responsible for the scheme and the scheme’s members must inform the people referred to in paragraph (c) about the scheme:
 - (s) any other prescribed matters.
 
-(2) The compensation referred to in subsection (1)(i) that the scheme can impose on a member must be able to include, in the case of a complaint relating to a repossession under Part 3A of the Credit Contracts and Consumer Finance Act 2003, compensation for non-financial loss, stress, humiliation, and inconvenience up to a certain amount stated in the rules.
+(2) The compensation referred to in subsection (1)(i) that the scheme can impose on a member must be able to include, in the case of a complaint relating to a repossession under [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of the Credit Contracts and Consumer Finance Act 2003, compensation for non-financial loss, stress, humiliation, and inconvenience up to a certain amount stated in the rules.
 
 (3) The rules about an approved dispute resolution scheme must be treated as containing any provision that is implied into those rules by regulations made under this Act.
 
@@ -1946,7 +1956,7 @@ The person responsible for an approved dispute resolution scheme must notify the
 
 (1) The person responsible for an approved dispute resolution scheme must—
 
-- (a) co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (disclosing personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protecting information that is subject to an obligation of confidence); and
+- (a) co-operate with other approved dispute resolution schemes if a complaint involves members of those other schemes (disclosing personal information in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and protecting information that is subject to an obligation of confidence); and
 - (b) co-operate with the Registrar, including by communicating information to the Registrar in accordance with [sections 17](#DLM1109516) and [34](#DLM1109539); and
 - (c) if there is a series of material complaints about a particular licensed provider or class of licensed provider, communicate that fact to the relevant licensing authority; and
 - (ca) if there is a series of material complaints about a particular creditor under a consumer credit contract or class of such creditors, communicate that fact to the Commerce Commission; and
@@ -1955,10 +1965,11 @@ The person responsible for an approved dispute resolution scheme must notify the
 (2) In subsection (1)(ca), **consumer credit contract**—
 
 - (a) has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003; and
-- (b) includes a credit contract to which Part 3A of that Act applies.
+- (b) includes a credit contract to which [Part 3A](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501334) of that Act applies.
 
 <details><summary>Amendment history</summary>
 
+- Section 67(1)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 67(1)(a): amended, on 1 July 2014, by [section 38(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 67(1)(ca): inserted, on 1 July 2014, by [section 38(2)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109862) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 67(1)(d): inserted, on 1 July 2010, by [section 29](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053680) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -1984,7 +1995,13 @@ The person responsible for an approved dispute resolution scheme must supply to 
 - (a) any further information requested by the Minister about the information that is required by regulations to be in an annual report; and
 - (b) any information requested by the Minister about the scheme's compliance with the principles listed in [section 52(2)](#DLM1109563).
 
-(2) In supplying the information to the Minister, the person must disclose personal information in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and protect information that is subject to an obligation of confidentiality.
+(2) In supplying the information to the Minister, the person must disclose personal information in accordance with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and protect information that is subject to an obligation of confidentiality.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM1109585"></a>
 
@@ -2482,6 +2499,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [sections 88](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386605), [94](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS50860), and [95](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386620)
 
