@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 21 June 2005
 
@@ -2037,13 +2037,14 @@ A person who is required to provide information or a document under any of [sect
 - (e) the publication or disclosure of the information or document is to a person who the regulator is satisfied has a proper interest in receiving the information or document; or
 - (f) the publication or disclosure of the information or document is with the consent of the person to whom the information or document relates or of the person to whom the information or document is confidential.
 
-(3) In relation to personal information, this section applies subject to the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(3) In relation to personal information, this section applies subject to the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 2011 No 5 [s 59](../2011/5-financial-markets-authority-act-2011.md#DLM3565224)
 
 <details><summary>Amendment history</summary>
 
 - Section 41D: inserted, on 22 October 2018, by [section 35](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512999) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 41D(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2057,7 +2058,7 @@ A person who is required to provide information or a document under any of [sect
 
 (3) Conditions imposed under subsection (1) may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, the use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided.
 
@@ -2068,6 +2069,7 @@ A person who is required to provide information or a document under any of [sect
 <details><summary>Amendment history</summary>
 
 - Section 41E: inserted, on 22 October 2018, by [section 35](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512999) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 41E(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6439,6 +6441,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Overseas Investment (Urgent Measures) Amendment Act 2020](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342267) (2020 No 21)
 
