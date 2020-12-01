@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # WorkSafe New Zealand Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 18 November 2013
 
@@ -321,7 +321,13 @@ The employment of a transferred employee by WorkSafe New Zealand is to be treate
 
 (3) On and after the commencement of this Act, property identified by MBIE as being owned by the chief executive or MBIE solely or principally for the purposes of the function and that should be transferred to WorkSafe New Zealand is vested in WorkSafe New Zealand.
 
-(4) The transfer of information from the chief executive or MBIE to WorkSafe New Zealand under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(4) The transfer of information from the chief executive or MBIE to WorkSafe New Zealand under subsection (2)(a) does not constitute an action that is an interference with the privacy of an individual under [section 69](../2020/31-privacy-act-2020.md#LMS23442) of the Privacy Act 2020.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM5649400"></a>
 
@@ -1025,7 +1031,7 @@ In [regulation 58(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### Health and Safety in Employment (Pipelines) Regulations 1999 (SR 1999/350)
 
-In regulations 2, [9](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298892), [11](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299606), [12](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299609), [13](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299610), and [17](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299615), replace “the Secretary” with “WorkSafe” in each place.
+In [regulations 2](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298853), [9](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298892), [11](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299606), [12](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299609), [13](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299610), and [17](../../../secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM299615), replace “the Secretary” with “WorkSafe” in each place.
 
 In regulation 9, replace “The Secretary” with “WorkSafe” in each place.
 
@@ -1160,5 +1166,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [WorkSafe New Zealand Amendment Act 2015](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565402) (2015 No 74)
