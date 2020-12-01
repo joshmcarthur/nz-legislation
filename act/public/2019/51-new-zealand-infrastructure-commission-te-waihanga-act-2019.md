@@ -9,9 +9,9 @@ assent: "2019-09-25"
 
 # New Zealand Infrastructure Commission/Te Waihanga Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 25 September 2019
 
@@ -309,7 +309,7 @@ The Commission must publish every report that is provided to the Minister under 
 
 (7) In subsection (1), **information** does not include—
 
-- (a) personal information as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+- (a) personal information as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020; or
 - (b) information held by the Government Statistician that was collected under the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md); or
 - (c) information that a revenue officer must keep confidential under [section 18(1)](../1994/166-tax-administration-act-1994.md#DLM350412) of the Tax Administration Act 1994.
 
@@ -319,6 +319,7 @@ The Commission must publish every report that is provided to the Minister under 
 
 - Section 23(6)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 23(6)(b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 23(7)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -499,3 +500,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
