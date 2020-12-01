@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Takeovers Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2020-01-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/107-takeovers-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/107-takeovers-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/107-takeovers-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/107/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 January 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 28 September 1993
 
@@ -598,11 +598,12 @@ The object of this Act is to—
 
 (3) This section applies despite anything to the contrary in any contract, deed, or document.
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 15A: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15A(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -619,11 +620,12 @@ The object of this Act is to—
 
 (3) This section applies despite anything to the contrary in any contract, deed, or document.
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 15B: replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 15B(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -640,11 +642,12 @@ The object of this Act is to—
 
 (3) This section applies despite anything to the contrary in any contract, deed, or document.
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 15C: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 15C(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1080,7 +1083,7 @@ A person must not communicate to any other person any information acquired in th
 
 - (a) in accordance with [section 31C](#DLM326101); or
 - (b) for the purposes of this Act, the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), or any of the Acts listed in [Schedule 1](../2011/5-financial-markets-authority-act-2011.md#DLM3232235) of that Act; or
-- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md); or
+- (c) in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193); or
 - (d) in the course of any criminal proceedings (but subject to the limitation in [section 31C(1)(b)](#DLM326101)).
 
 1978 No 103 [s 67A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
@@ -1089,6 +1092,7 @@ A person must not communicate to any other person any information acquired in th
 
 - Section 31E: inserted, on 1 June 2001, by [section 9](../2001/30-takeovers-amendment-act-2001.md#DLM91729) of the Takeovers Amendment Act 2001 (2001 No 30).
 - Section 31E(b): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 31E(c): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 31E(d): amended, on 1 December 2002, by [section 25(2)](../2002/45-takeovers-amendment-act-2002.md#DLM163008) of the Takeovers Amendment Act 2002 (2002 No 45).
 
 </details>
@@ -1409,7 +1413,7 @@ The Panel may receive in evidence, whether admissible in a court of law or not, 
 
 (2) Those conditions may include, without limitation, conditions relating to—
 
-- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)):
+- (a) maintaining the confidentiality of anything provided (in particular, information that is personal information within the meaning of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193)):
 - (b) the storing of, use of, or access to anything provided:
 - (c) the copying, returning, or disposing of copies of documents provided:
 - (d) payment of the costs incurred by the Panel in providing anything or in generally complying with a request.
@@ -1417,6 +1421,7 @@ The Panel may receive in evidence, whether admissible in a court of law or not, 
 <details><summary>Amendment history</summary>
 
 - Section 31R: inserted, on 1 December 2002, by [section 33](../2002/45-takeovers-amendment-act-2002.md#DLM163019) of the Takeovers Amendment Act 2002 (2002 No 45).
+- Section 31R(2)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -3379,6 +3384,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 12](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85744)
 
