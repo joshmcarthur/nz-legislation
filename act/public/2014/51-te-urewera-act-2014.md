@@ -9,9 +9,9 @@ assent: "2014-07-27"
 
 # Te Urewera Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/51-te-urewera-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/51-te-urewera-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/51-te-urewera-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 27 July 2014
 
@@ -3173,7 +3173,13 @@ In considering an application for a concession, the Board must, in addition to t
 - (d) any information received under [clause 10](#DLM6184009), [11](#DLM6184010), or [12](#DLM6184011):
 - (e) any relevant environmental impact assessment, including any audit or review:
 - (f) any relevant oral or written submissions received as a result of a public notice issued under [clause 13](#DLM6184012):
-- (g) any relevant information that may be withheld from any person in accordance with the Official Information Act 1982 or the Privacy Act 1993.
+- (g) any relevant information that may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 14(g): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6184014"></a>
 
@@ -4196,5 +4202,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
