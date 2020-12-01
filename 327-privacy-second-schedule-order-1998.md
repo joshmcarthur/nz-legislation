@@ -10,7 +10,9 @@ gazetted: "1998-10-22"
 
 # Privacy (Second Schedule) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/327/en/1998-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/327-privacy-second-schedule-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/327/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 Michael Hardie Boys, Governor-General
 
@@ -20,7 +22,17 @@ At Wellington this 19th day of October 1998
 
 Present:<br>The Right Hon Jenny Shipley presiding in Council
 
-Pursuant to [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the advice of the Minister of Justice given after consultation by the Minister with the Privacy Commissioner, makes the following order.
+Changes authorised by [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019 have been made in this consolidation. See the notes at the end of this consolidation for further details.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Privacy (Second Schedule) Order 1998: revoked, on 1 December 2020, pursuant to [section 216(1)](../../../act/public/2020/31-privacy-act-2020.md#LMS23705) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
+Pursuant to [section 65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, and on the advice of the Minister of Justice given after consultation by the Minister with the Privacy Commissioner, makes the following order.
 
 **Order**
 
@@ -44,8 +56,6 @@ Pursuant to [section 65](https://github.com/joshmcarthur/nz-legislation/blob/gui
 > | Physiotherapy Act 1949 | section 9 |
 > | Dietitians Act 1950 | section 9 |
 
-.
-
 (2) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by inserting in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Electoral Act 1993, the following items:
 
 > |  |  |
@@ -53,15 +63,11 @@ Pursuant to [section 65](https://github.com/joshmcarthur/nz-legislation/blob/gui
 > | Land Transfer Regulations 1966 | Regulation 5 |
 > | Medical Auxiliaries Act 1966 | section 19 |
 
-.
-
 (3) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by inserting in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Insolvency Act 1967, the following item:
 
 > |  |  |
 > | --- | --- |
 > | Pharmacy Act 1970 | section 17 |
-
-.
 
 (4) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by inserting in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Local Elections and Polls Act 1976, the following items:
 
@@ -74,23 +80,17 @@ Pursuant to [section 65](https://github.com/joshmcarthur/nz-legislation/blob/gui
 > | Psychologists Act 1981 | section 12 |
 > | Chiropractors Act 1982 | section 12 |
 
-.
-
 (5) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by inserting in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Transport (Vehicle and Driver Registration and Licensing) Act 1986, the following item:
 
 > |  |  |
 > | --- | --- |
 > | Dental Act 1988 | section 27 |
 
-.
-
 (6) [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 is amended by inserting in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), after the item relating to the Companies Act 1993, the following item:
 
 > |  |  |
 > | --- | --- |
 > | Medical Practitioners Act 1995 | section 37 |
-
-.
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
@@ -125,8 +125,20 @@ Regulation 5 of the Land Transfer Regulations 1966 relates to the index and jour
 
 This order comes into force on 19 November 1998.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 22 October 1998.
 
-This order is administered by the Ministry of Justice.
+**Consolidation notes**
+
+### 1 General
+
+This is a consolidation of the Privacy (Second Schedule) Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this consolidation
+
+This consolidation is not an official version of the legislation under [section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019.
+
+### 3 Amendments incorporated in this consolidation
+
+Privacy Act 2020 (2020 No 31): [section 216(1)](../../../act/public/2020/31-privacy-act-2020.md#LMS23705)
