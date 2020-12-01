@@ -9,9 +9,9 @@ assent: "1987-03-31"
 
 # Conservation Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/65-conservation-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/65-conservation-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/65-conservation-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/65/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 31 March 1987
 
@@ -2051,7 +2051,7 @@ Every application for a concession must include the following information:
 - (d) any information received by the Minister under [sections 17S](#DLM104644), [17SD](#DLM7475510), and [17SE](#DLM7475511):
 - (e) any relevant environmental impact assessment, including any audit or review:
 - (f) any relevant oral or written submissions received as a result of any relevant public notice issued under [section 49](#DLM106907):
-- (g) any relevant information which may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (g) any relevant information which may be withheld from any person in accordance with the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) The Minister may decline any application if the Minister considers that—
 
@@ -2090,6 +2090,7 @@ Every application for a concession must include the following information:
 
 - Section 17U: inserted, on 1 July 1996, by [section 7(1)](../1996/1-conservation-amendment-act-1996.md#DLM372895) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 17U(1)(d): amended, on 18 October 2017, by [section 203(1)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669554) of the Resource Legislation Amendment Act 2017 (2017 No 15).
+- Section 17U(1)(g): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 17U(8): inserted, on 18 October 2017, by [section 203(2)](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669554) of the Resource Legislation Amendment Act 2017 (2017 No 15).
 
 </details>
@@ -5552,7 +5553,7 @@ issue permits for hunting in the area or any specified part of it.
 
 <details><summary>Amendment history</summary>
 
-- Section 39(1): amended, on 1 July 1996, by [section 34(1)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment act 1996 (1996 No 1).
+- Section 39(1): amended, on 1 July 1996, by [section 34(1)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(b): amended, on 13 March 1996, by [section 34(2)(a)](../1996/1-conservation-amendment-act-1996.md#DLM373324) of the Conservation Amendment Act 1996 (1996 No 1).
 - Section 39(1)(ba): replaced, on 25 October 2013, by [section 5(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
 - Section 39(1)(bb): inserted, on 25 October 2013, by [section 5(1)](../2013/89-conservation-natural-heritage-protection-act-2013.md#DLM5469502) of the Conservation (Natural Heritage Protection) Act 2013 (2013 No 89).
@@ -8309,6 +8310,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Conservation (Indigenous Freshwater Fish) Amendment Act 2019](../2019/55-conservation-indigenous-freshwater-fish-amendment-act-2019.md#LMS73105) (2019 No 55)
 
