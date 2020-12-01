@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Earthquake Commission Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/84-earthquake-commission-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/84/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 10 August 1993
 
@@ -572,7 +572,7 @@ In addition to all other conditions imposed by this Act or by regulations made u
 
 (1) If—
 
-- (a) the insurance of any residential building or residential land is cancelled under [clause 4](#DLM307102) of Schedule 3; or
+- (a) the insurance of any residential building or residential land is cancelled under [clause 4](#DLM307151) of Schedule 3; or
 - (b) the Commission issues a limitation of liability notice under subclause (1) or subclause (2) of [clause 5](#DLM307152) of Schedule 3 in respect of any residential building or residential land—
 
 the Commission shall forward a certificate to that effect to the Registrar-General of Land who shall, without fee, register it against the title to the land on which the residential building is or was situated or the residential land, as the case may be.
@@ -668,7 +668,7 @@ Where there is expressed or implied in any mortgage, lease, instrument, or docum
 
 (3) The Commission may make available any information in its possession if it believes on reasonable grounds that doing so is necessary to prevent or lessen a serious threat to public health or public safety or to the life or health of any individual.
 
-(4) This section does not limit the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other right the Commission may have to collect or disclose information.
+(4) This section does not limit the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other right the Commission may have to collect or disclose information.
 
 (5) In this section,—
 
@@ -677,11 +677,13 @@ Where there is expressed or implied in any mortgage, lease, instrument, or docum
 - (a) natural disaster damage to the property; and
 - (b) any claims made under this Act in relation to the property (including information about the assessed cost of replacing or reinstating damaged property, reinstatement methods, and settlement amounts)
 
-**serious threat** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+**serious threat** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 31A: inserted, on 19 February 2019, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) of the Earthquake Commission Amendment Act 2019 (2019 No 1).
+- Section 31A(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 31A(5) **serious threat**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1652,6 +1654,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Earthquake Commission Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/1-earthquake-commission-amendment-act-2019.md) (2019 No 1)
 
