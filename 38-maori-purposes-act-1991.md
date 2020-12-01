@@ -9,9 +9,9 @@ assent: "1991-06-20"
 
 # Māori Purposes (Wi Pere Trust) Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 1 December 2020
 
 **Former title:** Maori Purposes Act 1991
 
@@ -1469,11 +1469,12 @@ Headings are for ease of reference only and must be ignored in interpreting this
 
 (9.7) Subject to clause 9.8, every beneficiary is entitled at all reasonable times to inspect this constitution, the register, and any annual report, or to request to be supplied with copies of or extracts from such documents at the beneficiary's own expense, provided that the register or any original documents may not leave the office of the trust.
 
-(9.8) The board must not release information if doing so would infringe the provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), provided that in the case of access to the register, the board is entitled to release the names, addresses, and other details of the beneficial interests of the beneficiaries to other beneficiaries and to any tribunal or court as required.
+(9.8) The board must not release information if doing so would infringe the provisions of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), provided that in the case of access to the register, the board is entitled to release the names, addresses, and other details of the beneficial interests of the beneficiaries to other beneficiaries and to any tribunal or court as required.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 9: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+- Schedule 1 clause 9.8: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -2231,5 +2232,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 1](../2017/18-maori-purposes-act-2017.md#DLM6532220)
