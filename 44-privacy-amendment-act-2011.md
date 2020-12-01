@@ -9,9 +9,9 @@ assent: "2011-07-22"
 
 # Privacy Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/44-privacy-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/44-privacy-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/44/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/44-privacy-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/44-privacy-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/44-privacy-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/44/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 1 December 2020
 
 **Assent:** 22 July 2011
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Privacy Amendment Act 2011: repealed, on 1 December 2020, pursuant to [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -76,15 +82,11 @@ section 5 and the Schedule (The rest of this Act)
 > - (d) a fine to which section 28I of the District Courts Act 1947 applies:
 > - (e) any amount payable under section 138A(1) of the Sentencing Act 2002
 
-.
-
 (2) [Section 103(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by repealing the definition of **reparation**.
 
 (3) [Section 103(5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)) is amended by inserting the following definition in its appropriate alphabetical order:
 
 > **amount of reparation** has the same meaning as in section 79 of the Summary Proceedings Act 1957
-
-.
 
 <a id="DLM3558213"></a>
 
@@ -119,6 +121,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705)
 
 [Privacy Amendment Act 2011 Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/416-privacy-amendment-act-2011-commencement-order-2013.md) (SR 2013/416)
 
