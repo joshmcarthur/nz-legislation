@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 December 1982
 
@@ -100,7 +100,7 @@ An Act to make official information more freely available, to provide for proper
   - (i) any matter subject to an order under [section 15(1)(a)](../2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013; or
   - (ii) documents referred to in [section 32(2)(b)](../2013/60-inquiries-act-2013.md#DLM1566180) of the Inquiries Act 2013; and
 - (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any public service agency or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
-- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any public service agency or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation; and
+- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any public service agency or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), other than information that came into existence before the commencement of that investigation; and
 - (k) does not include information contained in a victim impact statement (as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims' Rights Act 2002); and
 - (l) does not include any evidence, submissions, or other information given or made to—
   - (i) the Judicial Conduct Commissioner, the Deputy Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552); or
@@ -203,6 +203,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (i): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (i): amended, on 1 July 1993, by [section 2(1)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 2(1) **official information** paragraph (j): inserted, on 1 July 1993, by [section 2(2)](../1993/36-official-information-amendment-act-1993.md#DLM299187) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 2(1) **official information** paragraph (j): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **official information** paragraph (j): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (k): inserted, on 17 December 2002, by [section 53](../2002/39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
 - Section 2(1) **official information** paragraph (k): amended, on 6 December 2014, by [section 31(2)](../2014/35-victims-rights-amendment-act-2014.md#DLM3942803) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
@@ -321,7 +322,7 @@ Good reason for withholding information exists, for the purpose of [section 5](#
 
 <details><summary>Amendment history</summary>
 
-- Section 8: repealed, on 1 April 1987, by [section 4(1)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 8: repealed, on 1 April 1987, by [section 4(1)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 
 </details>
 
@@ -360,12 +361,12 @@ Good reason for withholding information exists, for the purpose of [section 5](#
 
 <details><summary>Amendment history</summary>
 
-- Section 9(2): amended, on 1 April 1987, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(b): replaced, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(ba): inserted, on 1 April 1987, by [section 5(1)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2): amended, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(b): replaced, on 1 April 1987, by [section 5(1)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(ba): inserted, on 1 April 1987, by [section 5(1)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(g)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
-- Section 9(2)(g)(i): amended, on 1 April 1987, by [section 5(2)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 9(2)(g)(ii): amended, on 1 April 1987, by [section 5(3)](../1993/36-official-information-amendment-act-1993.md#DLM299190) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(g)(i): amended, on 1 April 1987, by [section 5(2)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 9(2)(g)(ii): amended, on 1 April 1987, by [section 5(3)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(i): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 9(2)(i): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 9(2)(j): replaced, on 1 April 1987, by [section 5(4)](../1987/8-official-information-amendment-act-1987.md#DLM101329) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -433,7 +434,7 @@ may request a department (for itself and for a departmental agency hosted by it 
 - (a) may be made in any form and communicated by any means (including orally); and
 - (b) does not need to refer to this Act.
 
-(1A) Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to subclause (1)(b) of [principle 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, and shall be dealt with accordingly, and nothing in this Part or in [Part 5](#DLM65652) shall apply in relation to any such request.
+(1A) Notwithstanding subsection (1), a request made, on or after the date of commencement of this subsection, by or on behalf of a natural person for access to any personal information which is about that person shall be deemed to be a request made pursuant to information privacy principle 6(1)(b) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, and shall be dealt with accordingly, and nothing in this Part or in [Part 5](#DLM65652) shall apply in relation to any such request.
 
 (2) The official information requested shall be specified with due particularity in the request.
 
@@ -449,6 +450,7 @@ may request a department (for itself and for a departmental agency hosted by it 
 - Section 12(1): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 12(1AA): inserted, on 26 March 2015, by [section 4(1)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
 - Section 12(1A): inserted, on 1 July 1993, by [section 3](../1993/36-official-information-amendment-act-1993.md#DLM299188) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 12(1A): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 12(4): inserted, on 26 March 2015, by [section 4(2)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
 - Section 12(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 12(5): inserted, on 26 March 2015, by [section 4(2)](../2015/29-official-information-amendment-act-2015.md#DLM6403863) of the Official Information Amendment Act 2015 (2015 No 29).
@@ -1024,7 +1026,7 @@ Where a request is made under [section 24(1)](#DLM65637), the department (for it
 - Section 27(1)(e): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1)(f): repealed, on 1 July 1993, by [section 7(1)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 27(1A): inserted, on 1 April 1987, by [section 15(2)](../1987/8-official-information-amendment-act-1987.md#DLM101342) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 27(2): replaced, on 1 July 1993, by [section 7(2)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Act 1993 (1993 No 36).
+- Section 27(2): replaced, on 1 July 1993, by [section 7(2)](../1993/36-official-information-amendment-act-1993.md#DLM299192) of the Official Information Amendment Act 1993 (1993 No 36).
 
 </details>
 
@@ -1121,11 +1123,12 @@ Where a request is made under [section 24(1)](#DLM65637), the department (for it
 
 #### 29B Consultation with Privacy Commissioner
 
-Where an Ombudsman investigates a complaint made under [section 28](#DLM65654) in relation to a refusal to make official information available in reliance on [section 9(2)(a)](#DLM65371), the Ombudsman shall, before forming a final opinion under [section 30](#DLM65663) in relation to the merits of refusing that request on that ground, consult with the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+Where an Ombudsman investigates a complaint made under [section 28](#DLM65654) in relation to a refusal to make official information available in reliance on [section 9(2)(a)](#DLM65371), the Ombudsman shall, before forming a final opinion under [section 30](#DLM65663) in relation to the merits of refusing that request on that ground, consult with the Privacy Commissioner under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 1 July 1993, by [section 8](../1993/36-official-information-amendment-act-1993.md#DLM299193) of the Official Information Amendment Act 1993 (1993 No 36).
+- Section 29B: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1493,7 +1496,7 @@ The Ministry of Justice may, for the purpose of assisting any other public servi
 
 <details><summary>Amendment history</summary>
 
-- Section 46: replaced, on 1 December 1989, by [section 4](../1989/122-official-information-amendment-act-1989.md#DLM194219) of the Official Information Act 1989 (1989 No 122).
+- Section 46: replaced, on 1 December 1989, by [section 4](../1989/122-official-information-amendment-act-1989.md#DLM194219) of the Official Information Amendment Act 1989 (1989 No 122).
 - Section 46 heading: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 46: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 46: amended, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
@@ -2014,6 +2017,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [sections 111](../2020/40-public-service-act-2020.md#LMS358148), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
