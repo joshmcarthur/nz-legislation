@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 1 December 2020
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -6270,7 +6270,12 @@ SR 1999/196 r 27
 
 (6) Any information provided by the Commissioner under this section must be provided under an agreement between the chief executive of the Corporation and the Commissioner.
 
-(7) If a determination of a levy payable to the Corporation is based on information received from the Commissioner under this section, and the notice of the determination given to the individual concerned specifies the particular information received from the Commissioner, and that notice advises the individual of a right to show why that information should not be used as the Corporation is using it in the determination, then that notice satisfies the requirements of [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993.
+(7) If a determination of a levy payable to the Corporation is based on information received from the Commissioner under this section, and the notice of the determination given to the individual concerned specifies the particular information received from the Commissioner, and that notice advises the individual of a right to show why that information should not be used as the Corporation is using it in the determination, then that notice satisfies the requirements of [section 181](../2020/31-privacy-act-2020.md#LMS23655) of the Privacy Act 2020.
+
+(8) On or after 1 December 2020, no information may be requested or provided under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 1998 No 114 s 281G
 
@@ -6286,6 +6291,8 @@ SR 1999/196 r 27
 - Section 246(4A)(a): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(d)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(4A)(b): amended (with effect on 30 March 2017), on 29 March 2018, by [section 410(e)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS12398) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 246(4B): inserted, on 3 March 2010, by [section 40](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417557) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 246(7): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 246(8): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7114,28 +7121,35 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (1) In this section, unless the context otherwise requires, **payment** means any payment under this Act; and includes any provisions in respect of rehabilitation.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, health and safety regulators, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
+(2) The purpose of this section is to facilitate the disclosure of information by the Department of Corrections (the **Department**) to the Corporation for the purpose of verifying—
 
 - (a) the entitlement or eligibility of any person to or for any payment; or
 - (b) the amount of any payment to which any person is or was entitled or for which any person is or was eligible.
 
-(3) For the purpose of this section, the Corporation may from time to time, in accordance with arrangements made between the Corporation and the Department concerned, request the Department to supply, in respect of persons who are receiving, have received, or have applied to receive any payment—
+(3) For the purpose of this section, the Corporation may from time to time, in accordance with arrangements made between the Corporation and the Department, request the Department to supply, in respect of persons who are receiving, have received, or have applied to receive any payment—
 
 - (a) such biographical information as is sufficient to identify those persons, including their addresses; and
-- (b) such details of those persons held by that Department as are necessary for the purposes of this section; and
+- (b) such details of those persons held by the Department as are necessary for the purposes of this section; and
 - (c) such information and details referred to in paragraphs (a) and (b) as may be necessary for the purposes of this section in respect of persons who are receiving, have received, or have applied to receive any rehabilitation.
 
 (4) On receipt of a request made under subsection (3), the Department may supply the information requested to any officer or employee or agent of the Corporation who is authorised in that behalf by the Corporation.
 
-(5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the Department concerned.
+(5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the Department.
+
+(6) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
 
 1998 No 114 s 353
 
 <details><summary>Amendment history</summary>
 
-- Section 280(2): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
-- Section 280(2): amended, on 4 April 2016, by [section 14](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564829) of the Accident Compensation Amendment Act 2015 (2015 No 71).
-- Section 280(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 280(2): replaced, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 280(3): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 280(3)(b): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 280(5): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+- Section 280(6): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7165,6 +7179,11 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (5) Information supplied under a request made under subsection (3) may be supplied in such form as is determined by agreement between the Corporation and the chief executive of the department for the time being responsible for the administration of the [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102).
 
+(6) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 1998 No 114 s 354
 
 <details><summary>Amendment history</summary>
@@ -7177,6 +7196,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - Section 281(3): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 281(4): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 281(5): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 281(6): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -7368,7 +7388,7 @@ Injury-related statistics are a separate class of official statistics under [sec
 
 (6) In exercising the powers conferred by subsection (3), a manager must—
 
-- (a) comply with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and the Health Information Privacy Code and any other codes issued under that Act; and
+- (a) comply with the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and the Health Information Privacy Code and any other codes issued under that Act; and
 - (b) ensure that standards set for the purpose of this Part are complied with; and
 - (c) comply with [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975.
 
@@ -7379,6 +7399,12 @@ Injury-related statistics are a separate class of official statistics under [sec
 - (a) subsections (2) to (7) and [sections 290](#DLM103418) and [292](#DLM103421) do not apply; but
 - (b) nothing in this section limits or affects anything in the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
 
+<details><summary>Amendment history</summary>
+
+- Section 289(6)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="DLM103418"></a>
 
 #### 290 Information manager can require government agencies to provide injury-related information
@@ -7387,7 +7413,13 @@ Injury-related statistics are a separate class of official statistics under [sec
 
 (2) The manager and the agency must enter into an understanding or arrangement with each other governing the provision of the information.
 
-(3) For the purposes of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) and any other enactment relating to the provision of information, a requirement under subsection (1) is sufficient authority for an agency to provide specified information to a manager.
+(3) For the purposes of the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) and any other enactment relating to the provision of information, a requirement under subsection (1) is sufficient authority for an agency to provide specified information to a manager.
+
+<details><summary>Amendment history</summary>
+
+- Section 290(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM103419"></a>
 
@@ -7467,7 +7499,13 @@ An information manager's operations are to be funded by either or both of the fo
 
 (4) If the claimant wishes to seek review under [Part 5](#DLM101816) of a decision by the insurer or the Corporation, in relation to either the previous injury or the subsequent injury, both the insurer and the Corporation have the right to be present and be heard at the review.
 
-(5) Despite the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), both the insurer and the Corporation must exchange personal information about the claimant necessary to enable them to reach an appropriate agreement and to provide entitlements.
+(5) Despite the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), both the insurer and the Corporation must exchange personal information about the claimant necessary to enable them to reach an appropriate agreement and to provide entitlements.
+
+<details><summary>Amendment history</summary>
+
+- Section 295(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM103430"></a>
 
@@ -8685,13 +8723,19 @@ The purpose of this Part is to ensure that, despite the repeal of the 1998 Act a
 
 #### 343 Saving in respect of other ongoing matters under 1998 Act
 
-(1) Sections 194 and 195 and Parts 8 (except section 236), 9, and 12 (except sections 360 to 363, 382, and 399 to 417) of the 1998 Act continue to apply for the purposes of this Part—
+(1) Sections 194 and 195 and Parts 8 (except section 236), 9, and 12 (except sections 360 to 363, 370, 371, 382, and 399 to 417) of the 1998 Act continue to apply for the purposes of this Part—
 
 - (a) despite their repeal by this Act; and
 - (b) as amended by this Part; and
 - (c) with any other necessary modifications.
 
 (2) Despite subsection (1), section 236 continues to apply for the purposes of this Part until the levy for the 2000/01 year has been paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 343(1): amended, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM104135"></a>
 
@@ -11483,7 +11527,7 @@ the Corporation may recover the difference, either as a debt due to it or by ded
 
 (3) A person who suffers treatment injury or personal injury caused by medical misadventure is not entitled to lump sum compensation for permanent impairment under this schedule if the date of the treatment which caused the personal injury was before 1 April 2002.
 
-(4) If a person's eligibility for lump sum compensation for permanent impairment under this schedule is excluded by this clause and the person has suffered personal injury for which the person has cover because of [section 36](#DLM100952) or [section 37](#DLM100954) or [section 38](#DLM100956), Part 4 of the Accident Insurance Act 1998 applies to the person for the purpose of deciding whether the person has an entitlement to an independence allowance.
+(4) If a person's eligibility for lump sum compensation for permanent impairment under this schedule is excluded by this clause and the person has suffered personal injury for which the person has cover because of [section 36](#DLM100952) or [section 37](#DLM100954) or [section 38](#DLM100956), Part 4 of Schedule 1 of the Accident Insurance Act 1998 applies to the person for the purpose of deciding whether the person has an entitlement to an independence allowance.
 
 (5) This clause overrides [sections 36 to 38](#DLM100952).
 
@@ -13643,6 +13687,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [section 275](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217932)
 
