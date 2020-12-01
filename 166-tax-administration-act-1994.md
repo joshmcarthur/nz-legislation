@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 20 December 1994
 
@@ -1302,7 +1302,7 @@ under the tax law
 - Section 3(1) **record holder**: amended, on 1 April 2020, by [section 261(18)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **Regional Controller of Inland Revenue** or **Regional Controller**: repealed, on 10 April 1995, by section 3(6) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **registered person**: replaced, on 29 March 2018, by [section 261(19)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
-- Section 3(1) **registration Act**: inserted, on 25 November 2003, by [section 103(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman, Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 3(1) **registration Act**: inserted, on 25 November 2003, by [section 103(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) **registration Act to which the property is subject**: repealed, on 25 November 2003, by [section 103(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232668) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 3(1) **reject**: inserted, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(50)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **relative**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(5)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -1445,7 +1445,7 @@ under the tax law
 - Section 3(1) **taxation law**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **taxpayer**: replaced, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxpayer identification number**: inserted, on 21 February 2017, by [section 9(12)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912431) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
-- Section 3(1) **taxpayer's paying rate**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) Act 1996 (1996 No 56).
+- Section 3(1) **taxpayer's paying rate**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(62)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxpayer's tax position**: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(e)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **taxpayer's tax position** paragraph (a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(7)(a)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **taxpayer’s tax position** paragraph (a)(ii): replaced, on 1 April 2019, by [section 5(66)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -3473,10 +3473,10 @@ The purposes of this subpart are—
 
 **Approved information-sharing agreements**
 
-(2) The Commissioner may provide information under an information-sharing agreement approved by an Order in Council made under [section 96J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993. The information-sharing agreement—
+(2) The Commissioner may provide information under an information-sharing agreement approved by an Order in Council made under [section 145](../2020/31-privacy-act-2020.md#LMS23577) of the Privacy Act 2020. The information-sharing agreement—
 
 - (a) may relate to information that is sensitive revenue information, being personal information and other non-personal information:
-- (b) may extend a restricted information-sharing provision in an Inland Revenue Act, as contemplated by the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), without further authority than this section:
+- (b) may extend a restricted information-sharing provision in an Inland Revenue Act, as contemplated by the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), without further authority than this section:
 - (c) includes an existing approved information-sharing agreement made under the authority of this Act that continues to be in force.
 
 **Disclosure by agreement when consent obtained**
@@ -3507,14 +3507,14 @@ The purposes of this subpart are—
 
 **Meaning of agency**
 
-(6) For the purposes of this section and [section 18F](#LMS181148), **agency**—
-
-- (a) has the meaning given in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 as it applies for the purposes of [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act:
-- (b) includes a private sector agency and a public sector agency as those terms are defined in [section 96C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+(6) For the purposes of this section and section 18F, **agency** has the meaning given in [section 138](../2020/31-privacy-act-2020.md#LMS23568) of the Privacy Act 2020.
 
 <details><summary>Amendment history</summary>
 
 - Section 18E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 18E(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 18E(2)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 18E(6): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -8298,49 +8298,13 @@ A person that uses the AIM method as described in [section RC 5(5B)](../2007/97-
 
 #### 46A Accident Rehabilitation and Compensation Insurance Corporation to provide information as to recipients of weekly compensation
 
-(1) The purpose of this section is to facilitate the exchange of information between the Corporation and the department for the purpose of verifying entitlement to the child tax credit.
-
-(2) For the purpose of this section, the Corporation or any authorised officer of the Corporation must, when notified by the Commissioner, provide the following information:
-
-- (a) the name and address of a person who has been in continuous receipt of weekly compensation for the continuation period or longer; and
-- (b) the tax file number of the person; and
-- (c) the date of birth of the person; and
-- (d) the dates of the periods where the person has received weekly compensation for a continuous period of 3 months or more.
-
-(3) Where the Commissioner receives information from the Corporation, the Commissioner may cause a comparison of the information to be made with the information held by the Commissioner which relates to that person in order to assess the entitlement of that person, or of the person with whom that person lives in a marriage, civil union, or de facto relationship, to the child tax credit.
-
-(4) Notwithstanding [section 18(1)](#DLM350412), access by a person to information in respect of that person provided to the Commissioner by the Corporation shall be governed by the provisions of the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
-(5) In this section,—
-
-**child tax credit** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
-
-**continuation period**, in relation to a person receiving weekly compensation, means the period beginning on the first day of the person's eligibility for weekly compensation and ending on the earlier of—
-
-- (a) the day having the same date as the first day of the person's continuous period of eligibility for weekly compensation and occurring in the third calendar month after that first day; and
-- (b) the last day of the third calendar month after the first day of the person's continuous period of eligibility for weekly compensation
-
-**Corporation** means the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation
-
-**weekly compensation** means compensation of the kind referred to in [section RD 5(6)(b) and (7)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007 paid by the Accident Rehabilitation and Compensation Insurance Corporation or the Accident Compensation Corporation or its agent.
-
 <details><summary>Amendment history</summary>
 
-- Section 46A: inserted, on 1 July 1996, by section 10(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
-- Section 46A(1): amended, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(1)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(2): amended, on 2 June 2016, by [section 115](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516164) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
-- Section 46A(3): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 46A(3): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 46A(3): amended, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(1)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(4): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Section 46A(5) **child tax credit**: inserted, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(2)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(5) **child tax credit**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 46A(5) **Corporation**: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
-- Section 46A(5) **independent family tax credit**: repealed, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(2)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(5) **weekly compensation**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 46A(5) **weekly compensation**: amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
+- Section 46A: repealed, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
+
+*\[Repealed\]*
 
 ### Fringe benefits
 
@@ -21830,7 +21794,7 @@ but does not include money deposited in any account that is—
 - Section 157(10) **income tax** paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 157(10) **income tax** paragraph (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2001 (2001 No 130).
+- Section 157(10) **income tax** paragraph (b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **income tax** paragraph (b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
@@ -23238,10 +23202,10 @@ even if other GST liabilities of the person in respect of the GST return period 
 - Section 180(1): amended, on 26 July 1996, by [section 58(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 180(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 180(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 180(1)(b): amended(with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
+- Section 180(1)(b): amended(with effect on 17 August 1995), on 12 December 1995, by section 11(1) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(1)(c): amended, on 1 April 2017, by [section 341](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832894) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 180(1)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 180(1)(c): inserted (with effect on 17 August 1995), on 12 December 1995, by [section 11(1)](#DLM350150) of the Tax Administration Act (No 3) 1995 (1995 No 77).
+- Section 180(1)(c): inserted (with effect on 17 August 1995), on 12 December 1995, by section 11(1) of the Tax Administration Act (No 3) 1995 (1995 No 77).
 - Section 180(2): amended, on 26 July 1996, by [section 58(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 180(3): amended, on 26 July 1996, by [section 58(3)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM393211) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 
@@ -26622,7 +26586,7 @@ This schedule contains the following parts:
 
 #### 29 Government agencies: voice recognition analysis
 
-[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person (the **officer**) who is an officer or employee of a public sector agency, as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information if—
+[Section 18](#DLM350412) does not prevent the Commissioner communicating to a person (the **officer**) who is an officer or employee of a public sector agency, as defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020, information if—
 
 - (a) the officer is authorised by the public sector agency to receive the information; and
 - (b) the information relates to a record of the voice of a person (the **client**), used by the Commissioner to verify the identity of the client, or relates to an analysis of the record; and
@@ -26633,6 +26597,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 29: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 29: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -26961,6 +26926,11 @@ This schedule contains the following parts:
 
 (8) The provisions of this clause shall apply notwithstanding any other provision of this Act.
 
+(8A) On or after 1 December 2020, no information may be disclosed under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (9) In this clause, unless the context otherwise requires,—
 
 **authorised officer** means any officer, employee, or agent of the Corporation who is authorised by the Managing Director or chief executive of the Corporation to receive information supplied by the Commissioner under this clause
@@ -26986,6 +26956,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 41: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 41(8A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -27008,6 +26979,11 @@ This schedule contains the following parts:
   - (i) the individual’s date of death; and
   - (ii) the name and contact details of the administrator or executor of the individual’s estate.
 
+(2A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (3) In this clause,—
 
 **earnings as a self-employed person** has the meaning given to it by [section 6](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100103) of the Accident Compensation Act 2001
@@ -27019,6 +26995,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 42: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 42(2A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -27047,6 +27024,11 @@ This schedule contains the following parts:
 
 (6) For each item of information to be supplied under subclause (5), the Commissioner must include the date when the information was most recently updated.
 
+(6A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (7) The provisions of this clause apply despite any other provision of this Act.
 
 (8) In this clause, unless the context otherwise requires,—
@@ -27072,6 +27054,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 43: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 43(6A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -27148,6 +27131,11 @@ This schedule contains the following parts:
 
 (5) Where the Commissioner has supplied information under subclause (4) to an authorised officer of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the department may supply that information to the competent institution of the Government of the other country in accordance with the mutual assistance provision of the social security agreement.
 
+(5A) On or after 1 December 2020, no information may be supplied under this section except under—
+
+- (a) an information matching agreement entered into under [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and continued by [clause 11](../2020/31-privacy-act-2020.md#LMS261719) of Schedule 1 of the Privacy Act 2020; or
+- (b) an approved information sharing agreement entered into under [subpart 1](../2020/31-privacy-act-2020.md#LMS23595) of Part 7 of the Privacy Act 2020.
+
 (6) The provisions of this clause apply despite any other provision of this Act.
 
 (7) In this clause, unless the context otherwise requires,—
@@ -27172,6 +27160,7 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 45: inserted, on 18 March 2019, by [section 111(a)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55455) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 7 clause 45(5A): inserted, on 1 December 2020, by [section 190](../2020/31-privacy-act-2020.md#LMS23664) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -28363,6 +28352,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427)
+
+Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS23664), [217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
