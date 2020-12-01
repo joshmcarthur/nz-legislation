@@ -9,9 +9,9 @@ assent: "2018-04-09"
 
 # Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/7/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/7/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 9 April 2018
 
@@ -84,7 +84,7 @@ In this Act, unless the context otherwise requires,—
 
 **law enforcement agency** means—
 
-- (a) an agency that holds, or has access to, information described in [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; and
+- (a) an agency that holds, or has access to, information described in [Schedule 4](../2020/31-privacy-act-2020.md#LMS23750) of the Privacy Act 2020; and
 - (b) the Ministry of Business, Innovation, and Employment, the Inland Revenue Department, and the New Zealand Customs Service
 
 **legal proceeding** means—
@@ -110,6 +110,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4 **government department**: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 4 **law enforcement agency** paragraph (a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -212,9 +213,15 @@ Sentencing Act 1991 s 105J (Vict)
 
 (2) This Act does not limit or affect the application to the convicted person of the Royal prerogative of mercy.
 
-(3) This Act does not limit or affect the convicted person’s rights under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment to request information about, or a copy of, the convicted person’s own criminal record.
+(3) This Act does not limit or affect the convicted person’s rights under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment to request information about, or a copy of, the convicted person’s own criminal record.
 
 2002 No 9 [s 144](../2002/9-sentencing-act-2002.md#DLM136878); 2004 No 36 [s 21(3)](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293519)
+
+<details><summary>Amendment history</summary>
+
+- Section 10(3): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM7293294"></a>
 
@@ -259,7 +266,7 @@ Sentencing Act 1991 s 105J (Vict)
 
 (3) Subsection (2) does not apply to or prevent disclosure of the criminal record, or information about the criminal record, and that is all or any of the following:
 
-- (a) any disclosure or communication of (or of information about) criminal records of an expunged conviction, when the convicted person expressly requests the convicted person’s criminal history, including any expunged conviction of the convicted person, be disclosed directly to the convicted person under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment referred to in [section 10(3)](#DLM7293293):
+- (a) any disclosure or communication of (or of information about) criminal records of an expunged conviction, when the convicted person expressly requests the convicted person’s criminal history, including any expunged conviction of the convicted person, be disclosed directly to the convicted person under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment referred to in [section 10(3)](#DLM7293293):
 - (b) any research, or publication, that relates to historical offences, expunged convictions, or both, and that is anonymised (because it does not identify, and is not likely to lead to the identification of, any person who has an expunged conviction):
 - (c) any disclosure or communication of (or of information about) criminal records of expunged convictions, when those criminal records are classified as open access records, and made available for inspection by members of the public, publication, or copying, under the [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528):
 - (d) any disclosure or communication necessary or desirable for the administration of this Act (including for recording in criminal records that a conviction has become an expunged conviction).
@@ -268,6 +275,12 @@ Sentencing Act 1991 s 105J (Vict)
 
 2004 No 36 [s 17](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293512); Sentencing Act 1991 s 105K(6)–(8) (Vict)
 
+<details><summary>Amendment history</summary>
+
+- Section 13(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
+
 <a id="LMS9551"></a>
 
 #### 14 Offence to require or request that individual disregard expungement
@@ -275,11 +288,17 @@ Sentencing Act 1991 s 105J (Vict)
 (1) A person commits an offence if the person requires or requests that an individual—
 
 - (a) disregard the effect of expungement under this Act when answering a question about the individual’s criminal history, or disclosing information concerning any convictions of the individual, or both; or
-- (b) disregard the effect of expungement under this Act and disclose, or give consent to the disclosure of, any criminal records of an expunged conviction of the individual that are or may be disclosed to the individual under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) or any other enactment referred to in [section 10(3)](#DLM7293293).
+- (b) disregard the effect of expungement under this Act and disclose, or give consent to the disclosure of, any criminal records of an expunged conviction of the individual that are or may be disclosed to the individual under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193) or any other enactment referred to in [section 10(3)](#DLM7293293).
 
 (2) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $10,000.
 
 2004 No 36 [s 18](../2004/36-criminal-records-clean-slate-act-2004.md#DLM293513)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(1)(b): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Process for making and deciding application
 
@@ -515,3 +534,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
