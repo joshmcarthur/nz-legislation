@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Criminal Procedure (Mentally Impaired Persons) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2018-11-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/115/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 November 2018
+**Version as at:** 1 December 2020
 
 **Assent:** 30 October 2003
 
@@ -1007,13 +1007,14 @@ An order under [section 34(1)(b)(ii)](#DLM224504) is to be regarded as a compuls
 - (e) an officer or employee of the Department of Corrections or of the Ministry of Justice or of the Ministry of Health who requires access to the report for the purposes of his or her official duties:
 - (f) a health assessor who, in accordance with a direction under [section 39(1)](#DLM224511), is to provide a second opinion on the subject.
 
-(2) If, because of an order under [section 45(3)](#DLM224522), a subject may not be shown a part of a report, the subject may not have access to that part of the report under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(2) If, because of an order under [section 45(3)](#DLM224522), a subject may not be shown a part of a report, the subject may not have access to that part of the report under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 1985 No 120 [s 123](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 46(1)(b): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 46(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1248,6 +1249,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 6](../2018/50-courts-matters-act-2018.md#DLM7371826)
 
