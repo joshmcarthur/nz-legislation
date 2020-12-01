@@ -9,11 +9,19 @@ assent: "2012-12-18"
 
 # Identity Information Confirmation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/124-identity-information-confirmation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/124/en/2012-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/124-identity-information-confirmation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/124-identity-information-confirmation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/124/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 **Assent:** 18 December 2012
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -108,7 +116,7 @@ In this Act, unless the context otherwise requires,—
 - (a) is a party to a confirmation agreement with the responsible officials; and
 - (b) submits, on behalf of an agency, an individual's identity information for an identity information check in accordance with a separate agreement between the intermediary and the agency (whether or not for reward or in conjunction with any other business or activity)
 
-**Privacy Commissioner** means the person who holds that office under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**Privacy Commissioner** means the person who holds that office under [section 13](../2020/31-privacy-act-2020.md#LMS23322) of the Privacy Act 2020
 
 **recorded information** means information that is recorded in or on any or all of the applicable databases
 
@@ -118,6 +126,12 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the Registrar-General:
 - (b) the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **Privacy Commissioner**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM3136845"></a>
 
@@ -395,11 +409,17 @@ The Privacy Commissioner may, at intervals not shorter than 12 months, require t
 - (a) the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 - (b) the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683):
 - (c) the [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432):
-- (d) the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+- (d) the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (2) However, despite subsection (1), this Act must be read subject to [sections 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), [77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), and [86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995. Accordingly, nothing in this Act authorises the giving of permission to inspect, or the disclosure of, any document containing information to which those sections apply.
 
 (3) [Sections 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) and [78(6) to (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Births, Deaths, Marriages, and Relationships Registration Act 1995 apply for the purposes, and in connection with the operation, of the confirmation service.
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1)(d): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 ### Consequential amendments to other enactments
 
@@ -421,7 +441,7 @@ The amendments specified in the [Schedule](#DLM3136869) are amended in the manne
 
 <a id="DLM3136870"></a>
 
-#### [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) (1995 No 16)
+#### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
 
 New section 78K: insert after [section 78J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md):
 
@@ -442,7 +462,7 @@ New section 87AB: insert after [section 87A](https://github.com/joshmcarthur/nz-
 
 <a id="DLM3136873"></a>
 
-#### [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) (1977 No 61)
+#### Citizenship Act 1977 (1977 No 61)
 
 New section 26C: insert after [section 26B](../1977/61-citizenship-act-1977.md#DLM444022):
 
@@ -452,7 +472,7 @@ New section 26C: insert after [section 26B](../1977/61-citizenship-act-1977.md#D
 
 <a id="DLM3136875"></a>
 
-#### [Passports Act 1992](../1992/92-passports-act-1992.md#DLM277432) (1992 No 92)
+#### Passports Act 1992 (1992 No 92)
 
 New section 37A: insert after [section 37](../1992/92-passports-act-1992.md#DLM278329):
 
@@ -460,20 +480,20 @@ New section 37A: insert after [section 37](../1992/92-passports-act-1992.md#DLM2
 >
 > Nothing in this Act limits access to information that is recorded under this Act if the access is for the purposes of, and in accordance with, the Identity Information Confirmation Act 2012.
 
-**Legislative history**
+**Reprints notes**
 
-2010-08-24 Introduction (Bill 187–1)
+### 1 General
 
-2010-10-19 First reading and referral to Government Administration Committee
+This is a reprint of the Identity Information Confirmation Act 2012 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-04-18 Reported from Government Administration Committee (Bill 187–2)
+### 2 Legal status
 
-2012-08-29 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2012-11-13 Committee of the whole House
+### 3 Editorial and format changes
 
-2012-12-11 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2012-12-18 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Internal Affairs.
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
