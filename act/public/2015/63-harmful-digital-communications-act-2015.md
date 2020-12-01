@@ -9,9 +9,9 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 2 July 2015
 
@@ -615,11 +615,18 @@ A digital communication should not denigrate an individual by reason of his or h
 - (b) whether the author consents to personal information that identifies the author being released to the complainant; and
 - (c) whether the author consents to the removal of the specific content.
 
-(5) An online content host must not disclose any personal information about the complainant or author under privacy principle 11(e)(iv) in section 6 of the Privacy Act 1993, except by order of a District Court Judge or a High Court Judge made on an application under this subsection.
+(5) An online content host must not disclose any personal information about the complainant or author under information privacy principle 11(1)(e)(iv) set out in [section 22](../2020/31-privacy-act-2020.md#LMS23342) of the Privacy Act 2020, except by order of a District Court Judge or a High Court Judge made on an application under this subsection.
 
-(6) Nothing in subsection (5) affects the application of any other provision in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(6) Nothing in subsection (5) affects the application of any other provision in the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (7) This section is subject to [section 25(5)](#DLM6512507).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(5): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 24(6): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 <a id="DLM6512507"></a>
 
@@ -870,6 +877,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Harmful Digital Communications Act Commencement Order (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/226-harmful-digital-communications-act-commencement-order-no-2-2016.md#DLM6978423) (LI 2016/226)
 
