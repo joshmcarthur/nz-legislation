@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2017-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 March 2017
+**Version as at:** 1 December 2020
 
 **Assent:** 27 May 1989
 
@@ -102,7 +102,7 @@ An Act—
 - (a) in the definition of advertising programme and in [sections 8](#DLM157421) and [21](#DLM157457), means a programme broadcast under [Part 6](#DLM158148); and
 - (b) in [Part 6](#DLM158148), has the meaning given to it by [section 69](#DLM158150)
 
-**individual** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993
+**individual** has the same meaning as in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020
 
 **Minister** means, in relation to a Part of this Act, the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the Part
 
@@ -149,10 +149,11 @@ An Act—
 - Section 2(1) **content**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **election programme**: inserted, on 20 December 2007, by [section 4](../2007/112-broadcasting-amendment-act-no-2-2007.md#DLM1093328) of the Broadcasting Amendment Act (No 2) 2007 (2007 No 112).
 - Section 2(1) **individual**: inserted, on 1 July 2000, by [section 3(1)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 2(1) **individual**: amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 2(1) **liquor**: repealed, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
 - Section 2(1) **Minister**: substituted, on 1 July 2000, by [section 3(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53452) of the Broadcasting Amendment Act 2000 (2000 No 3).
 - Section 2(1) **series**: inserted, on 1 July 1996, by [section 2](../1996/53-broadcasting-amendment-act-1996.md#DLM392909) of the Broadcasting Amendment Act 1996 (1996 No 53).
-- Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037)of the Broadcasting Amendment Act 2007 (2007 No 42).
+- Section 2(1) **total operating revenue**: repealed, on 20 September 2007, by [section 4(1)](../2007/42-broadcasting-amendment-act-2007.md#DLM968037) of the Broadcasting Amendment Act 2007 (2007 No 42).
 - Section 2(1) **total revenue**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **transmit on demand**: inserted, on 14 March 2008, by [section 4](../2008/3-broadcasting-amendment-act-2008.md#DLM1123212) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
@@ -273,7 +274,7 @@ This Part is based on the following principles:
 
 #### 8 Right of complainant to refer formal complaint to Authority
 
-(1) A complainant must refer the complaint directly to the Authority if the complaint is that an election programme did not meet 1 or more of the standards in [section 4(1)(a)](#DLM157413) to (c) and (e).
+(1) A complainant must refer the complaint directly to the Authority if the complaint is that an election programme did not meet 1 or more of the standards in [section 4(1)(a) to (c) and (e)](#DLM157413).
 
 (1A) A complainant may refer the complaint directly to the Authority if—
 
@@ -675,7 +676,7 @@ shall be admissible in evidence against any person in any court or in any inquir
 
 (3) Nothing in subsection (1) shall relate to advertising programmes or any credit in respect of a sponsorship or underwriting arrangement entered into in relation to a programme except where neither the broadcaster nor the advertiser recognise, in relation to a specific complaint, the jurisdiction of the Advertising Standards Complaints Board (a board appointed by the Advertising Standards Authority Incorporated).
 
-(4) When performing its functions under subsection (1)(e), (f), or (g) in relation to a code of practice of the kind described in subsection (1)(e)(vii), the Authority must consult with the Privacy Commissioner appointed under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) When performing its functions under subsection (1)(e), (f), or (g) in relation to a code of practice of the kind described in subsection (1)(e)(vii), the Authority must consult with the Privacy Commissioner appointed under the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 (5) Except as expressly provided otherwise in this or any other Act, the Authority must act independently in performing its statutory functions and duties, and exercising its statutory powers, under—
 
@@ -691,6 +692,7 @@ shall be admissible in evidence against any person in any court or in any inquir
 - Section 21(2): amended, on 14 March 2008, by [section 14](../2008/3-broadcasting-amendment-act-2008.md#DLM1123228) of the Broadcasting Amendment Act 2008 (2008 No 3).
 - Section 21(3): inserted, on 1 July 1993, by [section 5](../1993/69-broadcasting-amendment-act-1993.md#DLM303780) of the Broadcasting Amendment Act 1993 (1993 No 69).
 - Section 21(4): inserted, on 1 July 2000, by [section 4(2)](../2000/3-broadcasting-amendment-act-2000.md#DLM53457) of the Broadcasting Amendment Act 2000 (2000 No 3).
+- Section 21(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 - Section 21(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -2512,7 +2514,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 #### 80E Return of party’s allocation expenses
 
-A party secretary must file with the Electoral Commission under section 206IA of the Electoral Act 1993 a return of expenses incurred by the party that have been funded from the party’s allocation.
+A party secretary must file with the Electoral Commission under [section 206IA](../1993/87-electoral-act-1993.md#DLM7205964) of the Electoral Act 1993 a return of expenses incurred by the party that have been funded from the party’s allocation.
 
 <details><summary>Amendment history</summary>
 
@@ -2682,7 +2684,7 @@ If the Electoral Commission believes that any person has committed an offence ag
 
 <details><summary>Amendment history</summary>
 
-- Section 83: repealed, on 1 January 1991, by [section 46](../1986/5-commerce-act-1986.md#DLM88416) of the Commerce Amendment Act 1990 (1990 No 41).
+- Section 83: repealed, on 1 January 1991, by [section 46](../1990/41-commerce-amendment-act-1990.md#DLM210900) of the Commerce Amendment Act 1990 (1990 No 41).
 
 </details>
 
@@ -3190,6 +3192,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 [Broadcasting (Election Programmes and Election Advertising) Amendment Act 2017](../2017/8-broadcasting-election-programmes-and-election-advertising-amendment-act-2017.md#DLM7009401) (2017 No 8)
 
