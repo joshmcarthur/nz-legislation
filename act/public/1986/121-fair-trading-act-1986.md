@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2020
+**Version as at:** 1 December 2020
 
 **Assent:** 17 December 1986
 
@@ -649,7 +649,7 @@ Trade Practices Act 1974 s 53A (Aust)
 - Section 15(3)(a): replaced, on 30 May 2017, by [section 40(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971689) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 15(3)(b): substituted, on 27 April 1995, by [section 4(3)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
 - Section 15(3)(ba): inserted, on 27 April 1995, by [section 4(3)](../1995/13-newspapers-and-printers-act-repeal-act-1995.md#DLM359363) of the Newspapers and Printers Act Repeal Act 1995 (1995 No 13).
-- Section 15(3)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) 1994 (1994 No 16).
+- Section 15(3)(c): substituted, on 1 July 1994, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/16-company-law-reform-transitional-provisions-act-1994.md) of the Company Law Reform (Transitional Provisions) Act 1994 (1994 No 16).
 - Section 15(3)(c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 
 </details>
@@ -3382,7 +3382,7 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 
 <details><summary>Amendment history</summary>
 
-- Section 47F: replaced, on 18 December 2013, by [section 37](#DLM96981) of the Fair Trading Amendment Act 2013 (2013 No 143).
+- Section 47F: replaced, on 18 December 2013, by [section 37](../2013/143-fair-trading-amendment-act-2013.md#DLM3673096) of the Fair Trading Amendment Act 2013 (2013 No 143).
 
 </details>
 
@@ -3622,11 +3622,12 @@ Without limiting [section 46I](#DLM6410738), the following are examples of the k
 
 (3) This section applies despite anything to the contrary in any contract, deed, or document.
 
-(4) Nothing in this section limits the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+(4) Nothing in this section limits the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193).
 
 <details><summary>Amendment history</summary>
 
 - Section 48A: substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 48A(4): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -4220,6 +4221,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): Part 2 [subpart 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184321)
 
