@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 14 September 2016
 
@@ -889,11 +889,11 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 - (d) Kāinga Ora–Homes and Communities established by the [Kāinga Ora–Homes and Communities Act 2019](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS169171):
 - (e) the Department of Internal Affairs:
 - (f) the New Zealand Customs Service:
-- (g) any public sector agency (as that term is defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993) that the Minister, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
+- (g) any public sector agency (as that term is defined in [section 7(1)](../2020/31-privacy-act-2020.md#LMS23312) of the Privacy Act 2020) that the Minister, after consultation with the Privacy Commissioner, identifies as a specified agency by notice in the *Gazette*.
 
 (3) Nothing in this section limits or affects—
 
-- (a) the ability of an agency to access law enforcement information in accordance with [section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
+- (a) the ability of an agency to access law enforcement information in accordance with [section 172](../2020/31-privacy-act-2020.md#LMS23625) of the Privacy Act 2020; or
 - (b) the ability of an agency to disclose personal information about a child sex offender in accordance with [section 182A](../2004/50-corrections-act-2004.md#DLM296579) of the Corrections Act 2004.
 
 2004 No 50 [ss 182A(3)(b), 182C](../2004/50-corrections-act-2004.md#DLM296579); 2014 No 40 [s 5(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501627)
@@ -901,6 +901,8 @@ Child Protection (Offenders Registration) Act 2000 s 19A (NSW)
 <details><summary>Amendment history</summary>
 
 - Section 43(2)(d): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 43(2)(g): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Section 43(3)(a): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -1329,6 +1331,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
