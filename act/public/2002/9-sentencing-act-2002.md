@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2019-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2019
+**Version as at:** 1 December 2020
 
 **Assent:** 5 May 2002
 
@@ -1123,7 +1123,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - (d) a member of the New Zealand Parole Board:
 - (e) the prosecutor appearing on sentence or on appeal against sentence.
 
-(2) Despite anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), no person may have access under either of those Acts to a report or any part of a report that a court has ordered under [section 28](#DLM135584) or [section 34](#DLM136001) not to be disclosed to that person.
+(2) Despite anything in the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or the [Privacy Act 2020](../2020/31-privacy-act-2020.md#LMS23193), no person may have access under either of those Acts to a report or any part of a report that a court has ordered under [section 28](#DLM135584) or [section 34](#DLM136001) not to be disclosed to that person.
 
 1985 No 120 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
@@ -1135,6 +1135,7 @@ No sentence of any kind may be imposed cumulatively on an indeterminate sentence
 - Section 29(1)(ba): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 29(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 29(1)(c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Section 29(2): amended, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
 
@@ -6168,7 +6169,7 @@ In this section and [sections 123B to 123H](#DLM3051172), unless the context oth
 **family violence offence** means an offence—
 
 - (a) against any enactment (including the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300)); and
-- (b) involving family violence (as defined in [section 9](#DLM135545) of that Act)
+- (b) involving family violence (as defined in [section 9](../2018/46-family-violence-act-2018.md#LMS112966) of that Act)
 
 **family violence proceedings** means proceedings in the Family Court under the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) that relate wholly or partly to an application for a protection order
 
@@ -9092,6 +9093,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Oranga Tamariki Legislation Act 2019 (2019 No 30): Part 2 [subpart 8](../2019/30-oranga-tamariki-legislation-act-2019.md#LMS158745)
 
