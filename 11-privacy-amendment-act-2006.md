@@ -9,11 +9,21 @@ assent: "2006-04-09"
 
 # Privacy Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/11-privacy-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/11-privacy-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/11/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/11-privacy-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/11-privacy-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/11-privacy-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/11/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2020
 
 **Assent:** 9 April 2006
 
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
 This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Privacy Amendment Act 2006: repealed, on 1 December 2020, pursuant to [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705) of the Privacy Act 2020 (2020 No 31).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -39,9 +49,9 @@ This Act amends the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legisl
 
 #### 4 Notice of adverse action proposed
 
-(1) Section [103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by omitting “subsections (1A), (1B), and (2)” and substituting “subsections (1A) to (2A)”.
+(1) [Section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by omitting “subsections (1A), (1B), and (2)” and substituting “subsections (1A) to (2A)”.
 
-(2) Section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by inserting the following subsection after subsection [(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md):
+(2) [Section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by inserting the following subsection after subsection (2):
 
 > (2A) Nothing in subsection (1) prevents any sworn member of the police or any bailiff from immediately executing a warrant to arrest an individual in respect of the non-payment of the whole or any part of a fine if the discrepancy arises in respect of arrival and departure information supplied under section 280D of the Customs and Excise Act 1996 and if, before executing the warrant, the individual concerned is—
 >
@@ -52,7 +62,7 @@ This Act amends the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legisl
 >     - (A) the fine has been paid:
 >     - (B) an arrangement to pay the fine over time has been entered into.
 
-(3) Section [103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by adding the following subsection:
+(3) [Section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by adding the following subsection:
 
 > (5) In this section,—
 >
@@ -73,21 +83,21 @@ This Act amends the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legisl
 
 #### 5 Schedule 3 amended
 
-Schedule [3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by—
+[Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) is amended by—
 
 - (a) omitting from the item relating to the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) “Sections 280 and 280B” and substituting “Sections 280 to 280D”; and
 - (b) omitting from the item relating to the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) “141A” and substituting “141A, 141 AD, and 141AE”.
 
-**Legislative history**
+**Reprint notes**
 
-14 May 2003 Introduction (Bill 41-1)
+### 1 General
 
-19 June 2003 First reading and referral to Law and Order Committee
+This is a reprint of the Privacy Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-26 July 2004 Reported from Law and Order Committee (Bill 41-2)
+### 2 About this reprint
 
-14 June 2005, 23 June 2005, 22 March 2006, 28 March 2006 Committee of the whole House
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-28 March 2006 Divided from the Courts and Criminal Matters Bill (Bill 41-2) as Bill 41-3F
+### 3 Amendments incorporated in this reprint
 
-30 March 2006 Third reading
+Privacy Act 2020 (2020 No 31): [section 216(1)](../2020/31-privacy-act-2020.md#LMS23705)
