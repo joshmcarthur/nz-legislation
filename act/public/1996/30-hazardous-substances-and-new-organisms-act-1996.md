@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 3 December 2020
 
 **Assent:** 10 June 1996
 
@@ -8462,6 +8462,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether <br>CAS No: 1163-19-5 | Production | As allowed for the Parties listed in the Register |
 | Use | In accordance with Part IX of this Annex:<br>- Parts for use in vehicles specified in paragraph 2 of Part IX of this Annex<br>- Aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft<br>- Textile products that require anti-flammable characteristics, excluding clothing and toys<br>- Additives in plastic housings and parts used for heating home appliances, irons, fans, immersion heaters that contain or are in direct contact with electrical parts or are required to comply with fire retardancy standards, at concentrations lower than 10 per cent by weight of the part<br>- Polyurethane foam for building insulation |  |
+| Dicofol <br>CAS No. 115-32-2 <br>CAS No. 10606-46-9 | Production | None |
+| Use | None |  |
 | Dieldrin\*<br>CAS No: 60-57-1 | Production | None |
 | Use | In agricultural operations |  |
 | Endrin\*<br>CAS No: 72-20-8 | Production | None |
@@ -8486,6 +8488,8 @@ Done at Stockholm on this twenty-second day of May, two thousand and one.
 | Use | None |  |
 | Pentachlorophenol and its salts and esters | Production | As allowed for the parties listed in the Register in accordance with the provisions of Part VIII of this Annex |
 | Use | Pentachlorophenol for utility poles and cross-arms in accordance with the provisions of Part VIII of this Annex |  |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds<br>“Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds” means the following:<br>- (i) Perfluorooctanoic acid (PFOA; CAS No. 335-67-1), including any of its branched isomers:<br>- (ii) Its salts:<br>- (iii) PFOA-related compounds which, for the purposes of the Convention, are any substances that degrade to PFOA, including any substances (including salts and polymers) having a linear or branched perfluoroheptyl group with the moiety (C<sub>7</sub>F<sub>15</sub>)C as one of the structural elements.<br>The following compounds are not included as PFOA-related compounds:<br>- (a) C<sub>8</sub>F<sub>17</sub>-X, where X= F, Cl, Br;<br>- (b) Fluoropolymers that are covered by CF<sub>3</sub>\[CF<sub>2</sub>\]<sub>n</sub>-R’, where R’=any group, n\>16;<br>- (c) Perfluoroalkyl carboxylic and phosphonic acids (including their salts, esters, halides and anhydrides) with ≥8 perfluorinated carbons;<br>- (d) Perfluoroalkane sulfonic acids (including their salts, esters, halides and anhydrides) with ≥9 perfluorinated carbons;<br>- (e) Perfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF), as listed in Annex B to the Convention. | Production | - Fire-fighting foam: None<br>- For other production, as allowed for the Parties listed in the Register in accordance with the provisions of Part X of this Annex |
+| Use | In accordance with the provisions of Part X of this Annex:<br>- Photolithography or etch processes in semiconductor manufacturing<br>- Photographic coatings applied to films<br>- Textiles for oil and water repellency for the protection of workers from dangerous liquids that comprise risks to their health and safety<br>- Invasive and implantable medical devices<br>- Fire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 2 of Part X of this Annex<br>- Use of perfluorooctyl iodide for the production of perfluorooctyl bromide for the purpose of producing pharmaceutical products, in accordance with the provisions of paragraph 3 of Part X of this Annex<br>- Manufacture of polytetrafluoroethylene (PTFE) and polyvinylidene fluoride (PVDF) for the production of:<br>- High-performance, corrosion-resistant gas filter membranes, water filter membranes and membranes for medical textiles<br>- Industrial waste heat exchanger equipment<br>- Industrial sealants capable of preventing leakage of volatile organic compounds and PM2.5 particulates<br>- Manufacture of polyfluoroethylene propylene (FEP) for the production of high-voltage electrical wire and cables for power transmission<br>- Manufacture of fluoroelastomers for the production of O-rings, v-belts and plastic accessories for car interiors |  |
 | Polychlorinated Biphenyls (PCB)\* | Production | None |
 | Use | Articles in use in accordance with the provisions of Part II of this Annex |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene | Production | Intermediates in production of polyfluorinated naphthalenes, including octafluoronaphthalene |
@@ -8511,6 +8515,7 @@ Notes:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1AA Annex A Part I table: amended, on 3 December 2020, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426309) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
 - Schedule 1AA Annex A Part I table: amended, on 18 December 2018, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133835) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 1AA Annex A Part I table: amended, on 15 December 2016, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050708) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
 - Schedule 1AA Annex A Part I table: amended, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
@@ -8722,6 +8727,40 @@ The specific exemptions for parts specified in paragraph 2 (b) above shall expir
 
 The specific exemptions for spare parts for aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 shall expire at the end of the service life of those aircraft.
 
+<a id="LMS438920"></a>
+
+### Part X Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex A Part X: inserted, on 3 December 2020, by [clause 4(2)](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426309) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+
+</details>
+
+<a id="LMS438917"></a>
+
+#### 1.
+
+The production and use of perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds shall be eliminated except for Parties that have notified the Secretariat of their intention to produce and/or use them in accordance with Article 4 of the Convention.
+
+<a id="LMS438918"></a>
+
+#### 2.
+
+Each Party that has registered for a specific exemption pursuant to Article 4 for the use of PFOA, its salts and PFOA-related compounds for fire-fighting foam shall:
+
+- (a) Notwithstanding paragraph 2 of Article 3, ensure that fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds shall not be exported or imported except for the purpose of environmentally sound disposal as set forth in paragraph 1 (d) of Article 6;
+- (b) Not use fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds for training;
+- (c) Not use fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds for testing unless all releases are contained;
+- (d) By the end of 2022, if it has the capacity to do so, but no later than 2025, restrict uses of fire-fighting foam that contains or may contain PFOA, its salts and PFOA-related compounds to sites where all releases can be contained;
+- (e) Make determined efforts designed to lead to the environmentally sound management of fire-fighting foam stockpiles and wastes that contain or may contain PFOA, its salts and PFOA-related compounds, in accordance with paragraph 1 of Article 6, as soon as possible.
+
+<a id="LMS438919"></a>
+
+#### 3.
+
+With regard to the specific exemption for the use of perfluorooctyl iodide for the production of perfluorooctyl bromide for the purpose of producing pharmaceutical products, at its thirteenth ordinary meeting and at every second ordinary meeting thereafter, the Conference of the Parties shall review the continued need for this specific exemption. This specific exemption shall in any case expire at the latest in 2036.
+
 <a id="DLM386017"></a>
 
 ## Annex B Restriction
@@ -8736,11 +8775,11 @@ The specific exemptions for spare parts for aircraft for which type approval has
 |  |  | Specific exemption:<br>Intermediate in production of dicofol<br>Intermediate |
 |  | Use | Acceptable purpose:<br>Disease vector control in accordance with Part II of this Annex |
 |  |  | Specific exemption:<br>Production of dicofol<br>Intermediate |
-| Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts<sup>a</sup> and perfluorooctane sulfonyl fluoride (CAS No: 307-35-7) | Production | Acceptable purpose:<br>In accordance with Part III of this Annex, production of other chemicals to be used solely for the uses below. Production for uses listed below. |
+| Perfluorooctane sulfonic acid (CAS No. 1763-23-1), its salts<sup>a</sup> and perfluorooctane sulfonyl fluoride (CAS No. 307-35-7) | Production | Acceptable purpose:<br>In accordance with Part III of this Annex, production of other chemicals to be used solely for the use below. Production for uses listed below. |
 |  |  |  |
-| <sup>a</sup>For example: potassium perfluorooctane sulfonate (CAS No: 2795-39-3); lithium perfluorooctane sulfonate (CAS No: 29457-72-5); ammonium perfluorooctane sulfonate (CAS No: 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No: 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No: 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No: 251099-16-8) |  | Specific exemption:<br>As allowed for Parties listed in the Register |
-|  | Use | Acceptable purpose:<br>In accordance with Part III of this Annex for the following acceptable purposes, or as an intermediate in the production of chemicals with the following acceptable purposes:<br>- Photo-imaging<br>- Photo-resist and anti-reflective coatings for semiconductors<br>- Etching agent for compound semiconductors and ceramic filters<br>- Aviation hydraulic fluids<br>- Metal plating (hard metal plating) only in closed-loop systems<br>- Certain medical devices (such as ethylene tetrafluoroethylene copolymer (ETFE) layers and radio-opaque ETFE production, in-vitro diagnostic medical devices, and CCD colour filters)<br>- Fire-fighting foam<br>- Insect baits for control of leaf-cutting ants from *Atta spp.* and *Acromyrmex spp.* |
-|  |  | Specific exemption:<br>For the following specific uses, or as an intermediate in the production of chemicals with the following specific uses:<br>- Photo masks in the semiconductor and liquid crystal display (LCD) industries<br>- Metal plating (hard metal plating)<br>- Metal plating (decorative plating)<br>- Electric and electronic parts for some colour printers and colour copy machines<br>- Insecticides for control of red imported fire ants and termites<br>- Chemically driven oil production<br>- Carpets<br>- Leather and apparel<br>- Textiles and upholstery<br>- Paper and packaging<br>- Coatings and coating additives<br>- Rubber and plastics |
+| <sup>a</sup>For example: potassium perfluorooctane sulfonate (CAS No. 2795-39-3); lithium perfluorooctane sulfonate (CAS No. 29457-72-5); ammonium perfluorooctane sulfonate (CAS No. 29081-56-9); diethanolammonium perfluorooctane sulfonate (CAS No. 70225-14-8); tetraethylammonium perfluorooctane sulfonate (CAS No. 56773-42-3); didecyldimethylammonium perfluorooctane sulfonate (CAS No. 251099-16-8) |  | Specific exemption:<br>None |
+|  | Use | Acceptable purpose:<br>In accordance with Part III of this Annex for the following acceptable purpose, or as an intermediate in the production of chemicals with the following acceptable purpose:<br>- Insect baits with sulfluramid (CAS No. 4151-50-2) as an active ingredient for control of leaf-cutting ants from *Atta* spp. and *Acromyrmex* spp. for agricultural use only |
+|  |  | Specific exemption:<br>- Metal plating (hard-metal plating) only in closed-loop systems<br>- Fire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 10 of Part III of this Annex |
 
 Notes:
 
@@ -8752,6 +8791,7 @@ Notes:
 <details><summary>Amendment history</summary>
 
 - Schedule 1AA Annex B Part I table: substituted, on 18 August 2011, by [clause 3](../../../secondary-legislation/pco-drafted/2011/255-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2011.md#DLM3867071) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2011 (SR 2011/255).
+- Schedule 1AA Annex B Part I table: amended, on 3 December 2020, by [clause 4(3)](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426309) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
 
 </details>
 
@@ -8847,6 +8887,24 @@ A Party may, at any time, withdraw its name from the Register of acceptable purp
 #### 9.
 
 The provisions of note (iii) of Part I of Annex B shall not apply to these chemicals.
+
+<a id="LMS438922"></a>
+
+#### 10.
+
+Each Party that has registered for an exemption pursuant to Article 4 for the use of PFOS, its salts and PFOSF for fire-fighting foam shall:
+
+- (a) Notwithstanding paragraph 2 of Article 3, ensure that fire-fighting foam that contains or may contain PFOS, its salts and PFOSF shall not be exported or imported except for the purpose of environmentally sound disposal as set forth in paragraph 1 (d) of Article 6;
+- (b) Not use fire-fighting foam that contains or may contain PFOS, its salts and PFOSF for training;
+- (c) Not use fire-fighting foam that contains or may contain PFOS, its salts and PFOSF for testing unless all releases are contained;
+- (d) By the end of 2022, if it has the capacity to do so, restrict uses of fire-fighting foam that contains or may contain PFOS, its salts and PFOSF to sites where all releases can be contained;
+- (e) Make determined efforts designed to lead to the environmentally sound management of fire-fighting foam stockpiles and wastes that contain or may contain PFOS, its salts and PFOSF, in accordance with paragraph 1 of Article 6, as soon as possible.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Annex B Part III paragraph 10: inserted, on 3 December 2020, by [clause 4(4)](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426309) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (LI 2020/286).
+
+</details>
 
 <a id="DLM386028"></a>
 
@@ -9137,6 +9195,7 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | Chlordecone<br>CAS No: 143-50-0 |  |  |  |
 | DDT (1,1,1-trichloro-2,2-bis(4-chlorophenyl)ethane)<br>CAS No: 50-29-3 |  |  |  |
 | Decabromodiphenyl ether (BDE-209) present in commercial decabromodiphenyl ether <br>CAS No: 1163-19-5 | - (a) parts for use in vehicles, including vehicles containing those parts:<br>- (b) aircraft for which type approval has been applied for before December 2018 and has been received before December 2022 and spare parts for those aircraft:<br>- (c) articles where DecaBDE has been used as an additive in plastics (such as in electrical and electronic equipment, wires, cables, and pipes), in textiles (such as in carpets, upholstery, window blinds and curtains, and mattresses), and in adhesives, sealants, and coatings—present in New Zealand before 18 December 2018 |  | - (a) end of the service life of vehicles or in 2036, whichever comes earlier:<br>- (b) end of the service life of those aircraft:<br>- (c) (no expiry date) |
+| Dicofol <br>CAS No. 115-32-2 <br>CAS No. 10606-46-9 |  |  |  |
 | Dieldrin<br>CAS No: 60-57-1 |  |  |  |
 | Endrin<br>CAS No: 72-20-8 |  |  |  |
 | Heptachlor<br>CAS No: 76-44-8 |  |  |  |
@@ -9150,6 +9209,8 @@ An evaluation should be undertaken regarding possible control measures for chemi
 | Pentachlorobenzene<br>CAS No: 608-93-5 |  |  |  |
 | Pentachlorophenol and its salts and esters |  |  |  |
 | Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, where X = halide, amide, esters, and other derivatives including polymers |  |  |  |
+| Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds<br>“Perfluorooctanoic acid (PFOA), its salts and PFOA-related compounds” means the following:<br>- (a) perfluorooctanoic acid (PFOA; CAS No. 335-67-1), including any of its branched isomers:<br>- (b) its salts:<br>- (c) PFOA-related compounds which, for the purposes of the Stockholm Convention, are any substances that degrade to PFOA, including any substances (including salts and polymers) having a linear or branched perfluoroheptyl group with the moiety (C<sub>7</sub>F<sub>15</sub>)C as one of the structural elements | - (a) photographic coatings applied to films:<br>- (b) fire-fighting foam for liquid fuel vapour suppression and liquid fuel fires (Class B fires) in installed systems, including both mobile and fixed systems, in accordance with paragraph 2 of Part X of Annex A of the Stockholm Convention:<br>- (c) articles where PFOA, its salts and PFOA-related compounds have been in use, such as in coated textiles, papers, fluoropolymer membranes, or medical devices, in New Zealand on or before 3 December 2020 |  | - (a) 3 December 2025<br>- (b) 3 December 2025<br>- (c) no expiry date |
+| The following compounds are not included as PFOA-related compounds:<br>- (a) C<sub>8</sub>F<sub>17</sub>-X, where X= F, Cl, Br:<br>- (b) fluoropolymers that are covered by CF<sub>3</sub>\[CF<sub>2</sub>\]<sub>n</sub>-R’, where R’=any group, n\>16:<br>- (c) perfluoroalkyl carboxylic and phosphonic acids (including their salts, esters, halides and anhydrides) with ≥8 perfluorinated carbons:<br>- (d) perfluoroalkane sulfonic acids (including their salts, esters, halides and anhydrides) with ≥9 perfluorinated carbons:<br>- (e) perfluorooctane sulfonic acid (PFOS), its salts and perfluorooctane sulfonyl fluoride (PFOSF), as listed in Annex B to the Stockholm Convention |  |  |  |
 | Polychlorinated Biphenyls (PCB) | in accordance with an exemption—<br>- (a) granted under regulation 49I or regulation 49J of the Toxic Substances Regulations 1983; and<br>- (b) that is in force immediately before the commencement of the [Hazardous Substances and New Organisms (Stockholm Convention) Amendment Act 2003](../2003/37-hazardous-substances-and-new-organisms-stockholm-convention-amendment-act-2003.md#DLM198983) |  | at the expiry of—<br>- (a) the exemption; or<br>- (b) an extension of the expiry of the exemption (being not later than the close of 2016) granted by the Authority |
 | Polychlorinated dibenzo-p-dioxins and dibenzofurans (PCDD/PCDF) |  |  |  |
 | Polychlorinated naphthalenes, including dichlorinated naphthalenes, trichlorinated naphthalenes, tetrachlorinated napthalenes, pentachlorinated napthalenes, hexachlorinated naphthalenes, heptachlorinated naphthalenes, octachlorinated naphthalene |  |  |  |
@@ -9160,6 +9221,7 @@ An evaluation should be undertaken regarding possible control measures for chemi
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 3 December 2020, by [clause 5](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426310) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020 (SR 2020/286).
 - Schedule 2A: amended, on 18 December 2018, by [clause 5(1)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133837) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 2A: amended, on 18 December 2018, by [clause 5(2)](../../../secondary-legislation/pco-drafted/2018/256-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2018.md#LMS133837) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2018 (LI 2018/256).
 - Schedule 2A: amended, on 15 December 2016, by [clause 5](../../../secondary-legislation/pco-drafted/2016/299-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2016.md#DLM7050712) of the Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2016 (LI 2016/299).
@@ -10178,6 +10240,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Hazardous Substances and New Organisms (Schedules 1AA and 2A) Order 2020](../../../secondary-legislation/pco-drafted/2020/286-hazardous-substances-and-new-organisms-schedules-1aa-and-2a-order-2020.md#LMS426296) (LI 2020/286)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
