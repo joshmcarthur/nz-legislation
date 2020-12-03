@@ -10,9 +10,9 @@ gazetted: "2011-09-22"
 
 # Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2020-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/327-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/327/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2020
+**Version as at:** 3 December 2020
 
 Jerry Mateparae, Governor-General
 
@@ -357,6 +357,8 @@ Chlordecone
 
 DDT including DDD (also known as TDE) and DDE
 
+Dicofol
+
 Dieldrin
 
 Technical endosulfan and its related isomers
@@ -381,6 +383,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 3 December 2020, by [regulation 4](../2020/290-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS426341) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations (No 2) 2020 (LI 2020/290).
 - Schedule 1: amended, on 15 December 2016, by [regulation 4](../2016/301-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#DLM7048614) of the Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2016  (LI 2016/301).
 
 </details>
@@ -480,6 +483,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations (No 2) 2020](../2020/290-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS426334) (LI 2020/290)
 
 [Agricultural Compounds and Veterinary Medicines (Exemptions and Prohibited Substances) Amendment Regulations 2020](../2020/130-agricultural-compounds-and-veterinary-medicines-exemptions-and-prohibited.md#LMS355857) (LI 2020/130)
 
