@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2019-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 November 2019
+**Version as at:** 3 December 2020
 
 Dame Sian Elias, Administrator of the Government
 
@@ -316,7 +316,7 @@ The importation of hazardous waste and household waste is prohibited, except as 
 
 <details><summary>Amendment history</summary>
 
-- Clause 12: replaced, on 16 August 2013, by [clause 7](#DLM271754) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 12: replaced, on 16 August 2013, by [clause 7](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477624) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 
 </details>
 
@@ -381,6 +381,8 @@ DDT
 
 Decabromodiphenyl ether
 
+Dicofol
+
 Dieldrin
 
 Endrin
@@ -407,6 +409,8 @@ Pentachlorophenol and its salts and esters
 
 Perfluorooctane sulfonic acid (CAS No: 1763-23-1), its salts, and any derivatives of the formula C<sub>8</sub>F<sub>17</sub>SO<sub>2</sub>X, where X = halide, amide, esters, and other derivatives including polymers
 
+Perfluorooctanoic acid (PFOA; CAS No: 335-67-1), including any of its branched isomers, its salts, and PFOA-related compounds, which include any substances having a linear or branched perfluoroheptyl group with moiety (C<sub>7</sub>F<sub>15</sub>)C as one of the structural elements
+
 Polychlorinated biphenyls (PCB)
 
 Polychlorinated dibenzo-p-dioxins (PCDD)
@@ -425,6 +429,7 @@ Toxaphene
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 3 December 2020, by [clause 4](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426285) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020 (LI 2020/289).
 - Schedule 1: amended, on 18 December 2018, by [clause 6(1)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Schedule 1: amended, on 18 December 2018, by [clause 6(2)](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133875) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Schedule 1: amended, on 15 December 2016, by [clause 4](../2016/300-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM7051208) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2016 (LI 2016/300).
@@ -926,6 +931,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426278) (LI 2020/289)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2019](../2019/251-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS254108) (LI 2019/251)
 
