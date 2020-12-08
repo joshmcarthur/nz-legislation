@@ -9,9 +9,9 @@ assent: "1975-10-09"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2020-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 8 December 2020
 
 **Assent:** 10 October 1975
 
@@ -74,6 +74,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 
 **designated prescriber** has the same meaning as it has in [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981
 
+**drug and substance checking service provider** or **service provider** means a person appointed as a drug and substance checking service provider under [section 35DA](#LMS437503)
+
 **Medical Officer of Health** means a Medical Officer of Health within the meaning of the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839); and includes the officers referred to in [section 22](../1956/65-health-act-1956.md#DLM306574) of that Act
 
 **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
@@ -120,6 +122,8 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - (d) any plant of the species *Lophophora williamsii* or *Lophophora lewinii*:
 - (e) any fungus of the genera *Conocybe*, *Panaeolus*, or *Psilocybe* from which a controlled drug can be produced or which contains a controlled drug:
 - (f) any other plant which is declared to be a prohibited plant by regulations made under this Act
+
+**psychoactive substance** has the same meaning as in [section 9](../2013/53-psychoactive-substances-act-2013.md#DLM5278431) of the Psychoactive Substances Act 2013
 
 **registered health professional** means a health practitioner who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
 
@@ -169,6 +173,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **controlled drug analogue** paragraph (d): inserted, on 18 December 2018, by [section 4(2)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
 - Section 2(1) **dentist**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **designated prescriber**: inserted, on 15 October 1999, by [section 16](../1999/117-medicines-amendment-act-1999.md#DLM43992) of the Medicines Amendment Act 1999 (1999 No 117).
+- Section 2(1) **drug and substance checking service provider** or **service provider**: inserted, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) **medical practitioner**: replaced, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **non-psychoactive THC analogue**: inserted, on 18 December 2018, by [section 4(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518714) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -180,6 +185,7 @@ An Act to consolidate and amend the Narcotics Act 1965 and to make further provi
 - Section 2(1) **precursor substance**: inserted, on 12 May 1998, by [section 2](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425317) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 2(1) **precursor substance**: amended, on 22 June 2005, by [section 3(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356230) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 2(1) **prohibited plant** paragraph (e): replaced, on 13 January 1988, by section 2(2) of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
+- Section 2(1) **psychoactive substance**: inserted, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 2(1) **registered health professional**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered midwife**: repealed, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **registered nurse**: inserted, on 31 January 2018, by [section 4(1)](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984408) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
@@ -603,7 +609,7 @@ For the purposes of this Act, the functions of the Minister include the provisio
 
 #### 6 Dealing with controlled drugs
 
-(1) Except as provided in [section 8](#DLM436242), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+(1) Except as provided in [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
 - (a) import into or export from New Zealand any controlled drug; or
 - (b) produce or manufacture any controlled drug; or
@@ -645,6 +651,7 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 8 December 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 6(1)(a): replaced, on 31 January 2018, by [section 5](../2016/80-misuse-of-drugs-amendment-act-2016.md#DLM6984414) of the Misuse of Drugs Amendment Act 2016 (2016 No 80).
 - Section 6(2): replaced, on 16 October 1978, by [section 3(1)](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23077) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 6(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -665,7 +672,7 @@ the Judge or court shall impose a sentence of imprisonment (within the meaning o
 
 #### 7 Possession and use of controlled drugs
 
-(1) Except as provided in [section 8](#DLM436242), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
+(1) Except as provided in [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508), or pursuant to a licence under this Act, or as otherwise permitted by regulations made under this Act, no person shall—
 
 - (a) procure or have in his possession, or consume, smoke, or otherwise use, any controlled drug; or
 - (b) supply or administer, or offer to supply or administer, any Class C controlled drug to any other person, or otherwise deal in any such controlled drug.
@@ -694,6 +701,7 @@ provided that, where any person is convicted of an offence against subsection (1
 
 <details><summary>Amendment history</summary>
 
+- Section 7(1): amended, on 8 December 2020, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 7(2) proviso: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 7(2) proviso: amended, on 1 April 1980, pursuant to [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/125-district-courts-amendment-act-1979.md) of the District Courts Amendment Act 1979 (1979 No 125).
 - Section 7(3A): inserted, on 18 December 2018, by [section 6(1)](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518719) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
@@ -861,6 +869,8 @@ provided that, where any person is convicted of an offence against subsection (1
 
 (1) Every person commits an offence against this Act who knowingly permits any premises or any vessel, aircraft, hovercraft, motor vehicle, or other mode of conveyance to be used for the purpose of the commission of an offence against this Act.
 
+(1A) It is not an offence against subsection (1) for a person to permit any premises to be used by a drug and substance checking service provider for the purpose of performing the functions specified in [section 35DB](#LMS437505) knowing that the service provider will be providing services to individuals who may be committing offences against this Act.
+
 (2) Every person who commits an offence against this section is liable on conviction to imprisonment for a term—
 
 - (a) not exceeding 10 years where a Class A controlled drug was the controlled drug or one of the controlled drugs in relation to which the offence was committed:
@@ -875,6 +885,7 @@ provided that, where any person is convicted of an offence against subsection (1
 
 - Section 12 heading: amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
 - Section 12(1): amended, on 16 October 1978, by[section 6](../1978/65-misuse-of-drugs-amendment-act-1978.md#DLM23083) of the Misuse of Drugs Amendment Act 1978 (1978 No 65).
+- Section 12(1A): inserted, on 8 December 2020, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 12(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 12(3): repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1244,11 +1255,11 @@ with the intention that the equipment, material, or substance is to be used in, 
 <details><summary>Amendment history</summary>
 
 - Section 13(1)(a): replaced, on 13 January 1988, by section 3 of the Misuse of Drugs Amendment Act (No 2) 1987 (1987 No 193).
-- Section 13(1)(aa): replaced, on 22 June 2005, by [section 13(1)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(1)(aa): replaced, on 22 June 2005, by [section 13(1)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356242) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(1A): inserted, on 18 December 2018, by [section 8](../2018/54-misuse-of-drugs-medicinal-cannabis-amendment-act-2018.md#DLM7518720) of the Misuse of Drugs (Medicinal Cannabis) Amendment Act 2018 (2018 No 54).
-- Section 13(2A): inserted, on 22 June 2005, by [section 13(2)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(2A): inserted, on 22 June 2005, by [section 13(2)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356242) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 - Section 13(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 13(4): inserted, on 22 June 2005, by [section 13(3)](#DLM436407) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 13(4): inserted, on 22 June 2005, by [section 13(3)](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356242) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
 
 </details>
 
@@ -1401,7 +1412,7 @@ Every person commits an offence against this Act who wilfully obstructs, hinders
 <details><summary>Amendment history</summary>
 
 - Section 20(3)(a): replaced, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
-- Section 20(3)(aa): repealed, on 1 July 1993, by [section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Reforms (Transfers) Act 1993 (1993 No 23).
+- Section 20(3)(aa): repealed, on 1 July 1993, by[section 32](../1993/23-health-reforms-transitional-provisions-act-1993.md#DLM295182) of the Health Sector (Transfers) Act 1993 (1993 No 23).
 - Section 20(3)(b): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 20(3)(c): replaced, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 20(3)(d): replaced, on 21 February 2018, by [section 122(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609286) of the Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4).
@@ -1795,12 +1806,13 @@ It shall be a defence to a charge relating to the possession of any controlled d
 
 #### 30 Burden of proof
 
-In any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said section 8 or to any such licence or as so permitted shall lie on him.
+In any proceedings against any person in respect of any offence against this Act or against any regulations made under this Act in which it is proved that he had in his possession any controlled drug, or did any act in relation to a controlled drug which would have amounted to that offence if such act were not done pursuant to [section 8](#DLM436242), [35DC](#LMS437507), or [35DD](#LMS437508) or to a licence under this Act or as otherwise permitted by regulations under this Act, the burden of proving that he had such controlled drug in his possession, or did such act, pursuant to the said section 8, 35DC, or 35DD or to any such licence or as so permitted shall lie on him.
 
 1965 No 45 s 17
 
 <details><summary>Amendment history</summary>
 
+- Section 30: amended, on 8 December 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 30: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2039,6 +2051,164 @@ is sufficient evidence of that fact.
 <details><summary>Amendment history</summary>
 
 - Section 35D: inserted, on 16 March 1999, by [section 10](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425327) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
+
+</details>
+
+### Drug and substance checking
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437503"></a>
+
+#### 35DA Drug and substance checking service providers
+
+(1) The Director-General of Health may, by notice in the *Gazette*,—
+
+- (a) appoint drug and substance checking service providers to perform the functions specified in [section 35DB](#LMS437505); and
+- (b) specify reasonable terms and conditions that an appointment is subject to.
+
+(2) The Ministry of Health must publish on its Internet site a list of service providers appointed under subsection (1) and the terms and conditions to which a service provider’s appointment is subject.
+
+(3) A notice given by the Director-General in the *Gazette* for the purpose of subsection (1)—
+
+- (a) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
+- (c) is a regulation for the purposes of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DA: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437505"></a>
+
+#### 35DB Functions of service provider
+
+(1) The functions of a service provider are to—
+
+- (a) provide information and harm reduction advice to help individuals make informed decisions about drug and psychoactive substance use:
+- (b) test any drug or substance (which may be a controlled drug or psychoactive substance) that an individual presents for checking to ascertain the composition and likely identity of the drug or substance:
+- (c) advise the individual who presented a drug or substance for checking of the outcome of the testing:
+- (d) return a drug or substance to the individual who presented it for checking:
+- (e) dispose of any sample of a controlled drug or substance used in testing:
+- (f) dispose of, or arrange for the disposal of, any drug or substance surrendered by any individual for disposal:
+- (g) arrange for a sample of a drug or substance to be tested by an approved laboratory.
+
+(2) A service provider must perform the functions referred to in subsection (1)(e) and (f) in accordance with the terms and conditions of their appointment.
+
+(3) In this section and [sections 35DG](#LMS437511) and [35DI](#LMS437514), **drug or substance** includes a sample of a drug or substance.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DB: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437507"></a>
+
+#### 35DC Possession or supply of controlled drug for purpose of performing functions
+
+(1) A service provider may, for the purpose of performing the provider’s functions,—
+
+- (a) possess a controlled drug:
+- (b) return a controlled drug to the individual who submitted it for checking:
+- (c) send a controlled drug to an approved laboratory for testing.
+
+(2) Subsection (1) is subject to the service provider’s terms and conditions of appointment.
+
+(3) In this section and [section 35DD](#LMS437508), **controlled drug** includes a sample of a controlled drug.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DC: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437508"></a>
+
+#### 35DD Supplying or surrendering controlled drug to service provider
+
+An individual may—
+
+- (a) supply a controlled drug to a service provider for the purpose of checking:
+- (b) surrender a controlled drug to a service provider for the purpose of disposal.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DD: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437509"></a>
+
+#### 35DE Offence relating to breach of terms or conditions of appointment
+
+(1) A person appointed as a service provider must not breach any terms or conditions of their appointment.
+
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $5,000 if the person, without reasonable excuse, contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DE: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437510"></a>
+
+#### 35DF Offence to provide checking services, etc, without being appointed under section 35DA
+
+(1) A person must not carry out any of the functions specified in [section 35DB(1)(b) to (e)](#LMS437505) without being appointed as a service provider under [section 35DA](#LMS437503).
+
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $5,000 if the person, without reasonable excuse, contravenes subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DF: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437511"></a>
+
+#### 35DG Service providers not to collect, etc, personal information
+
+A service provider must not collect, maintain, use, or disclose any personal information relating to an individual from whom the service provider receives any drug or substance for checking or disposal.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DG: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437513"></a>
+
+#### 35DH Protections from liabilities of service provider
+
+(1) An employee or a volunteer of a service provider is not liable for anything they do or fail to do in the course of the performance or intended performance of the service provider’s functions, unless it is shown that they acted in bad faith or without reasonable care.
+
+(2) An employee or a volunteer of a service provider is not liable for any liability of the service provider.
+
+(3) In this section, **volunteer** means a person who is acting on a voluntary basis (whether or not the person receives out-of-pocket expenses).
+
+<details><summary>Amendment history</summary>
+
+- Section 35DH: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
+
+<a id="LMS437514"></a>
+
+#### 35DI Test result not admissible in criminal proceedings
+
+The result of a test carried out by a service provider in relation to any drug or substance is not admissible as evidence in any criminal proceedings against the individual from whom the drug or substance was received.
+
+<details><summary>Amendment history</summary>
+
+- Section 35DI: inserted, on 8 December 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 
 </details>
 
@@ -2979,7 +3149,7 @@ The esters and ethers of the substances mentioned in this Part and the esters an
 
 #### 4
 
-The salts of the substances mentioned in this Part and the salts of the isomers, esters, and ethers mentioned in [clause 2](#DLM436734) or clause [3](#DLM436735).
+The salts of the substances mentioned in this Part and the salts of the isomers, esters, and ethers mentioned in [clause 2](#DLM436734) or [clause 3](#DLM436735).
 
 <a id="DLM436737"></a>
 
@@ -3626,7 +3796,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 (3) For the purposes of section 12,—
 
-**craft**, **goods**, **package**, and **vehicle** have the same meanings as in section 2(1) of the Customs and Excise Act 1996.
+**craft**, **goods**, **package**, and **vehicle** have the same meanings as in section 5(1) of the Customs and Excise Act 2018.
 
 <details><summary>Amendment history</summary>
 
@@ -3644,6 +3814,7 @@ in relation to a Class A controlled drug or a Class B controlled drug
 - Section 10(1) **prescribed cannabis offence**: inserted, on 1 February 1998, by [section 3(2)](../1997/96-misuse-of-drugs-amendment-act-no-2-1997.md#DLM418044) of the Misuse of Drugs Amendment Act (No 2) 1997 (1997 No 96).
 - Section 10(1) **private communication**: replaced, on 1 October 2003, by [section 35](../2003/39-crimes-amendment-act-2003.md#DLM200438) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 10(3): replaced, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 10(3): amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 10(3): amended, on 31 October 2003, by [section 3(2)](../2003/107-misuse-of-drugs-amendment-act-no-2-2003.md#DLM219987) of the Misuse of Drugs Amendment Act (No 2) 2003 (2003 No 107).
 - Section 10(3) **postal article**: repealed, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
 - Section 10(3) **proper officer of Customs**: repealed, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
@@ -3654,12 +3825,12 @@ in relation to a Class A controlled drug or a Class B controlled drug
 
 #### 11 Application of Part
 
-This Part shall apply notwithstanding anything in the Postal Services Act 1998 or the Customs and Excise Act 1996.
+This Part shall apply notwithstanding anything in the Postal Services Act 1998 or the Customs and Excise Act 2018.
 
 <details><summary>Amendment history</summary>
 
+- Section 11: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 - Section 11: amended, on 1 April 1998, by [section 62(1)](../1998/2-postal-services-act-1998.md#DLM423785) of the Postal Services Act 1998 (1998 No 2).
-- Section 11: amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 
 </details>
 
@@ -4490,6 +4661,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 1 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
