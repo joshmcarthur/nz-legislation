@@ -9,9 +9,9 @@ assent: "2020-05-13"
 
 # COVID-19 Public Health Response Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2020-08-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/12-covid-19-public-health-response-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/12/en/2020-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 August 2020
+**Version as at:** 8 December 2020
 
 **Assent:** 13 May 2020
 
@@ -54,17 +54,17 @@ This Act comes into force on Royal assent.
 
 (3) If not repealed sooner under subsection (1), this Act is repealed on the date that is 2 years after the date of its commencement.
 
-2021-01-15
+2022-01-01
 
 [COVID-19 Public Health Response Act 2020](#LMS344121)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 3(2)(b) — Parliament agreed to extend Act on 5/08/2020 to the later of 1 December 2020 or the 10th sitting day following the first meeting of Parliament after the 2020 general election (https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_32). Note. see also section 3(3) — if not repealed sooner, it is repealed on the date that is 2 years after the date of its commencement.
+See section 3(2)(b) — on 15 April 2021 Parliament agreed to motion that relevant period under section 3(2)(b) is the period ending on 31 December 2021. (so 1 January 2022 is expiry of relevant period). https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20 Note. see also section 3(3) — if not repealed sooner, it is repealed on the date that is 2 years after the date of its commencement (13 May 2022).
 
-2021-01-15
+2022-01-01
 
 [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Act. Parliament agreed to extend that Act on 5/08/2020 to the later of 1 December 2020 or the 10th sitting day following the first meeting of Parliament after the 2020 general election https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20200804\_20200805\_32
+See sections 36–39. The amendments made to the Civil Defence Act are repealed on the repeal of this COVID-19 Public Health Response Act 2020. Parliament agreed to extend that Act on 15/4/2021 to the period ending on 31 December 2021. (1 January 2022 is expiry of relevant period) https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_20
 
 <a id="LMS344139"></a>
 
@@ -117,7 +117,7 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 
 **MBIE** means the Ministry of Business, Innovation, and Employment
 
-**Minister** means the Minister of Health
+**Minister** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of this Act
 
 **MIQF costs** means costs incurred by the New Zealand Government in respect of persons staying at MIQFs
 
@@ -144,6 +144,7 @@ The purpose of this Act is to support a public health response to COVID-19 that�
 - Section 5(1) **COVID-19 order**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **managed isolation or quarantine facility** or **MIQF**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **MBIE**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 5(1) **Minister**: replaced, on 8 December 2020, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 - Section 5(1) **MIQF costs**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **prescribed charge**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 5(1) **relevant Minister**: inserted, on 6 August 2020, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
@@ -206,7 +207,9 @@ A COVID-19 order may be made under this Act only—
   - (ii) the nature and extent of measures (whether voluntary or enforceable) that are appropriate to address those risks; and
 - (b) the Minister may have had regard to any decision by the Government on the level of public health measures appropriate to respond to those risks and avoid, mitigate, or remedy the effects of the outbreak or spread of COVID-19 (which decision may have taken into account any social, economic, or other factors); and
 - (ba) the Minister must be satisfied that the order does not limit or is a justified limit on the rights and freedoms in the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791); and
-- (c) the Minister must have consulted the Prime Minister and the Minister of Justice, and may have consulted any other Minister that the Minister of Health thinks fit; and
+- (c) the Minister—
+  - (i) must have consulted the Prime Minister, the Minister of Justice, and the Minister of Health; and
+  - (ii) may have consulted any other Minister that the Minister (as defined in this Act) thinks fit; and
 - (d) before making the order, the Minister must be satisfied that the order is appropriate to achieve the purpose of this Act.
 
 (2) Nothing in this section requires the Minister to receive specific advice from the Director-General about the content of a proposed order or proposal to amend, extend, or revoke an order.
@@ -216,6 +219,7 @@ A COVID-19 order may be made under this Act only—
 - Section 9 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 9(1)(ba): inserted, on 6 August 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 9(1)(c): replaced, on 8 December 2020, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 
 </details>
 
@@ -361,7 +365,10 @@ The Director-General may make a COVID-19 order that meets both of the following 
 - (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
 - (b) be notified in the *Gazette*.
 
-(3) However, the Minister or Director-General (as the case may be) need not comply with the 48-hour time limit in subsection (2) if satisfied that the order should come into force urgently to prevent or contain the outbreak or spread of COVID-19, but in that case must comply with subsection (2)(a) and (b) as soon as practicable.
+(3) However, the Minister or Director-General (as the case may be) need not comply with the 48-hour time limit in subsection (2) if satisfied that—
+
+- (a) the order should come into force urgently to prevent or contain the outbreak or spread of COVID-19 (but in that case must comply with subsection (2)(a) and (b) as soon as practicable); or
+- (b) the effect of the order is only to remove or reduce requirements imposed by a COVID-19 order.
 
 (4) A COVID-19 order made by the Director-General expires 1 month after the date on which it comes into force, unless it is sooner revoked or extended.
 
@@ -372,6 +379,7 @@ The Director-General may make a COVID-19 order that meets both of the following 
 - Section 14 heading: amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 14(1): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 14(2): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 14(3): replaced, on 8 December 2020, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 - Section 14(4): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 - Section 14(5): amended, on 6 August 2020, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
 
@@ -451,91 +459,199 @@ Order revoked by LI 2020/231 on 30/08/2020 and ED entry closed off.
 
 [COVID-19 Public Health Response (Required Testing) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/230-covid-19-public-health-response-required-testing-order-2020.md)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked. Order made LI 2020/230 on 27 August 2020. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2021-01-15
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked. Order made LI 2020/231 on 28 August 2020. See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/239 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/240 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/241 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/242-covid-19-public-health-response-required-testing-amendment-order-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/242 on 4 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/246-covid-19-public-health-response-required-testing-amendment-order-no-2-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/246 on 11 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Alert Level Requirements) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/253-covid-19-public-health-response-alert-level-requirements-amendment-order-2020.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/253 on 18 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (order made LI 2020/254 on 18 September 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-16
 
 [COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/257-covid-19-public-health-response-alert-level-requirements-amendment-order-no-2.md)
 
-Date is a placeholder as sitting calendar not known (22/10). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/257 on 21 September 2020 is 21 November 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2021-01-15
 
 [COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/273 on 2 October 2020 is 2 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2021-01-15
 
 [COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/275-covid-19-public-health-response-alert-level-requirements-amendment-order-no-3.md)
 
-Date is a placeholder as 2021 sitting calendar not confirmed (as at 19/11). See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/275 on 5 October 2020 is 5 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2020-12-30
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md)
 
-See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/280 on 30 October 2020 is 30 December 2020). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2021-01-16
 
 [COVID-19 Public Health Response (Alert Level Requirements) Amendment Order (No 4) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/283-covid-19-public-health-response-alert-level-requirements-amendment-order-no-4.md)
 
-See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/283 on 16 November 2020 is 16 January 2021). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
 
 2021-01-18
 
 [COVID-19 Public Health Response (Required Testing) Amendment Order (No 3) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/284-covid-19-public-health-response-required-testing-amendment-order-no-3-2020.md)
 
-See section 16(1): Unless a resolution of the House of Representatives is passed to approve the order within relevant period, order is revoked (close of 60 days after order made LI 2020/284 on 18 November 2020 is 18 January 2021). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House.
+Order approved by Parliament on 8/12/2020 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20201208\_20201208\_14 and https://www.parliament.nz/resource/en-NZ/OrderPaper\_20201208/2c7cc1ec0f11356e9b43e03a44baec8691e43ab2
+
+2021-03-10
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/329-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2020.md)
+
+Order approved by Parliament on 9/3/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210309\_20210309\_38
+
+2021-03-10
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020](../../../secondary-legislation/pco-drafted/2020/330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437597)
+
+Order approved by Parliament on 9/3/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210309\_20210309\_38
+
+2021-03-10
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 Amendment Order 2020](../../../secondary-legislation/pco-drafted/2020/331-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS438727)
+
+Order approved by Parliament on 9/3/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210309\_20210309\_38
+
+2021-03-14
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/1-covid-19-public-health-response-air-border-order-no-2-amendment-order-2021.md)
+
+Order approved by Parliament on 9/3/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210309\_20210309\_38
+
+2021-04-16
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 April 2021 is expiry of 60 days after order made on 14 February 2021.
+
+2021-04-19
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/7-covid-19-public-health-response-alert-level-requirements-order-no-2-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 19 April 2021 is expiry of 60 days after order made on 17 February 2021.
+
+2021-04-24
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/13-covid-19-public-health-response-alert-level-requirements-order-no-3-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 24 April 2021 is expiry of 60 days after order made on 22 February 2021.
+
+2021-04-29
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 4) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/31-covid-19-public-health-response-alert-level-requirements-order-no-4-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 29 April 2021 is expiry of 60 days after order made on 27 February 2021.
+
+2021-05-02
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md)
+
+Order approved by Parliament on 15/4/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_28
+
+2021-05-05
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 5) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/37-covid-19-public-health-response-alert-level-requirements-order-no-5-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 5 May 2021 is expiry of 60 days after order made on 5 March 2021.
+
+2021-05-12
+
+[COVID-19 Public Health Response (Alert Level Requirements) Order (No 6) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/40-covid-19-public-health-response-alert-level-requirements-order-no-6-2021.md)
+
+Order approved by Parliament on 15/4/2021 and ED entry closed off. See https://www.parliament.nz/en/pb/hansard-debates/rhr/combined/HansDeb\_20210415\_20210415\_28
+
+2021-06-06
+
+[COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/62-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 6 June 2021 is expiry of 60 days after order made on 6 April 2021.
+
+2021-06-09
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 2) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/64-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-2-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 June 2021 is expiry of 60 days after order made on 9 April 2021.
+
+2021-06-09
+
+[COVID-19 Public Health Response (Point-of-care Tests) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/66-covid-19-public-health-response-point-of-care-tests-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 9 June 2021 is expiry of 60 days after order made on 9 April 2021.
+
+2021-06-13
+
+[COVID-19 Public Health Response (Required Testing) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/65-covid-19-public-health-response-required-testing-amendment-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 13 June 2021 is expiry of 60 days after order made on 13 April 2021.
+
+2021-06-16
+
+[COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/73-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 16 June 2021 is expiry of 60 days after order made on 16 April 2021.
+
+2021-06-26
+
+[COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order (No 3) 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/91-covid-19-public-health-response-air-border-order-no-2-amendment-order-no-3-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 26 June 2021 is expiry of 60 days AFTER order made on 26 April 2021.
+
+2021-06-28
+
+[COVID-19 Public Health Response (Vaccinations) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/94-covid-19-public-health-response-vaccinations-order-2021.md)
+
+s 16(1): section 11 order made by the Minister is revoked (unless it is earlier revoked) on the expiry of the relevant period if no resolution of the House of Representatives is passed to approve the order within that period). See section 16(2) for relevant period: the longer of 10 sitting days of Parliament after order was made; 60 days after order was made; or period specified by resolution of the House. 28 June 2021 is expiry of 60 days AFTER order made on 28 April 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -968,7 +1084,7 @@ The Governor-General may, by Order in Council, make regulations—
 
 #### 33A Regulations relating to cost recovery
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister made after consultation with the Minister of Health,—
+(1) The Governor-General may, by Order in Council made on the recommendation of the relevant Minister made after consultation with the Minister (as defined in this Act),—
 
 - (a) make regulations prescribing charges for MIQF costs in accordance with the provisions of [subpart 3A](#LMS390412):
 - (b) make regulations for the purposes of [section 32E](#LMS390407):
@@ -992,6 +1108,7 @@ The Governor-General may, by Order in Council, make regulations—
 <details><summary>Amendment history</summary>
 
 - Section 33A: inserted, on 6 August 2020, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) of the COVID-19 Public Health Response Amendment Act 2020 (2020 No 57).
+- Section 33A(1): amended, on 8 December 2020, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) of the COVID-19 Public Health Response Amendment Act (No 2) 2020 (2020 No 64).
 
 </details>
 
@@ -1412,5 +1529,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response Amendment Act (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/64-covid-19-public-health-response-amendment-act-no-2-2020.md) (2020 No 64)
 
 [COVID-19 Public Health Response Amendment Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/57-covid-19-public-health-response-amendment-act-2020.md) (2020 No 57)
