@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2020-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 8 December 2020
 
 **Assent:** 17 July 2013
 
@@ -155,6 +155,8 @@ In this Act, unless the context otherwise requires,—
 
 **approved evidence of age system** has the same meaning as in [section 5(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339341) of the Sale and Supply of Alcohol Act 2012
 
+**approved laboratory** means a laboratory for the time being approved under [section 87](#DLM5043123)
+
 **approved product** means a psychoactive product approved by the Authority under [section 37](#DLM5043057)
 
 **Authority** means the Psychoactive Substances Regulatory Authority established by [section 10](#DLM5043009)
@@ -166,6 +168,8 @@ In this Act, unless the context otherwise requires,—
 **Customs officer** has the same meaning as in [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971) of the Customs and Excise Act 2018
 
 **district**, in relation to a territorial authority, has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**drug and substance checking service provider** has the same meaning as in [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106) of the Misuse of Drugs Act 1975
 
 **enforcement officer** means a person appointed by the Authority under [section 76](#DLM5043109)
 
@@ -267,7 +271,9 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 8 **approved laboratory**: inserted, on 8 December 2020, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 8 **Customs officer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 8 **drug and substance checking service provider**: inserted, on 8 December 2020, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
 - Section 8 **importation** and **importer**: amended, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -1375,10 +1381,22 @@ A local approved products policy may include policies on 1 or more of the follow
 
 (2) Subsection (1) does not apply to a person who holds a licence to sell psychoactive substances that are not approved products that applies to the psychoactive substance.
 
+(2A) Subsection (1) also does not apply to—
+
+- (a) a person who gives a psychoactive substance that is not an approved product to a drug and substance checking service provider for the purpose of checking or for disposal:
+- (b) a drug and substance checking service provider who returns a psychoactive substance that is not an approved product to the person who submitted it for checking:
+- (c) a drug and substance checking service provider who supplies a psychoactive substance that is not an approved product to an approved laboratory for testing.
+
 (3) A person who commits an offence against subsection (1) is liable on conviction,—
 
 - (a) in the case of an individual, to a term of imprisonment not exceeding 2 years:
 - (b) in the case of a body corporate, to a fine not exceeding $500,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(2A): inserted, on 8 December 2020, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
 
 <a id="DLM5043097"></a>
 
@@ -1388,7 +1406,18 @@ A local approved products policy may include policies on 1 or more of the follow
 
 (2) Subsection (1) does not apply to a person who holds a licence in respect of the psychoactive substance.
 
+(2A) Subsection (1) also does not apply to a drug and substance checking service provider if the provider has possession of the psychoactive substance in the course of performing the provider’s functions.
+
+(2B) Subsection (2A) is subject to the service provider’s terms and conditions of appointment.
+
 (3) A person who commits an offence against subsection (1) is liable on conviction to a fine not exceeding $500.
+
+<details><summary>Amendment history</summary>
+
+- Section 71(2A): inserted, on 8 December 2020, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+- Section 71(2B): inserted, on 8 December 2020, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md) of the Drug and Substance Checking Legislation Act 2020 (2020 No 63).
+
+</details>
 
 ### Infringement offences
 
@@ -2648,6 +2677,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Drug and Substance Checking Legislation Act 2020 (2020 No 63): Part 2 [subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/63-drug-and-substance-checking-legislation-act-2020.md)
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
 
