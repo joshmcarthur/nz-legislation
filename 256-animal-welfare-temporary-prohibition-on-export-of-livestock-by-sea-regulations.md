@@ -10,7 +10,9 @@ gazetted: "2020-09-21"
 
 # Animal Welfare (Temporary Prohibition on Export of Livestock by Sea) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/256/en/2020-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/256-animal-welfare-temporary-prohibition-on-export-of-livestock-by-sea-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/256/en/2020-12-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 8 December 2020
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,18 @@ Patsy Reddy, Governor-General
 At Wellington this 21st day of September 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Animal Welfare (Temporary Prohibition on Export of Livestock by Sea) Regulations 2020: revoked, on 8 December 2020, by [regulation 7](#LMS409820).
+
+</details>
 
 These regulations are made under [section 183C](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM6476324) of the [Animal Welfare Act 1999](../../../act/public/1999/142-animal-welfare-act-1999.md#DLM49663)—
 
@@ -114,4 +128,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 21 September 2020.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Animal Welfare (Temporary Prohibition on Export of Livestock by Sea) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Animal Welfare (Temporary Prohibition on Export of Livestock by Sea) Regulations 2020 (LI 2020/256): [regulation 7](#LMS409820)
