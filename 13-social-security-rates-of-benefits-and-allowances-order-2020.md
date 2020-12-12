@@ -10,9 +10,9 @@ gazetted: "2020-02-27"
 
 # Social Security (Rates of Benefits and Allowances) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/13/en/2020-03-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/13-social-security-rates-of-benefits-and-allowances-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/13/en/2020-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 March 2020
+**Version as at:** 12 December 2020
 
 Patsy Reddy, Governor-General
 
@@ -53,6 +53,7 @@ This order is the Social Security (Rates of Benefits and Allowances) Order 2020.
 
 <details><summary>Amendment history</summary>
 
+- Order: confirmed, on 12 December 2020, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md) of the Subordinate Legislation Confirmation Act 2020 (2020 No 66).
 - Clause 2(2)(d): amended, on 27 March 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) of the Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020 (LI 2020/49).
 
 </details>
@@ -382,5 +383,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation Confirmation Act 2020 (2020 No 66): [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/66-subordinate-legislation-confirmation-act-2020.md)
 
 [Social Security (Rates of Benefits and Allowances) (COVID-19 Recovery Package) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/49-social-security-rates-of-benefits-and-allowances-covid-19-recovery-package.md) (LI 2020/49)
