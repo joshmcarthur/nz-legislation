@@ -10,9 +10,9 @@ gazetted: "1996-08-22"
 
 # Customs and Excise Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/232-customs-and-excise-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/232/en/2020-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 13 December 2020
 
 Michael Hardie Boys, Governor General
 
@@ -3668,6 +3668,47 @@ In [regulation 51ZZF](#LMS151061), unless the context otherwise requires,—
 
 </details>
 
+### Provisions relating to PACER Plus parties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 13 December 2020, by [regulation 4](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425338) of the Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020 (LI 2020/291).
+
+</details>
+
+<a id="LMS438603"></a>
+
+#### 51ZZG Interpretation
+
+In this regulation and [regulation 51ZZH](#LMS438604), unless the context otherwise requires,—
+
+**PACER Plus** means the Pacific Agreement on Closer Economic Relations Plus done at Nuku’alofa, Tonga, on 14 June 2017
+
+**PACER Plus party** means a country that is declared by Order in Council under [section 7A(1)(bb)](../../../act/public/1988/155-tariff-act-1988.md#DLM137084) of the Tariff Act 1988 to be a specified PACER Plus party for the purposes of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZG: inserted, on 13 December 2020, by [regulation 4](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425338) of the Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020 (LI 2020/291).
+
+</details>
+
+<a id="LMS438604"></a>
+
+#### 51ZZH Originating goods
+
+Particular goods are treated for the purposes of the Act and the [Tariff Act 1988](../../../act/public/1988/155-tariff-act-1988.md#DLM136767) as being the produce or manufacture of a PACER Plus party if the goods meet all applicable requirements set out in the following provisions of PACER Plus:
+
+- (a) Chapter 3, Section A: Rules of Origin, Articles 1 to 14; and
+- (b) Chapter 3, Section B: Origin Procedures, Articles 15 to 25; and
+- (c) Annex 3-A: Declaration of Origin Requirements; and
+- (d) Annex 3-B: Schedule of Product Specific Rules.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51ZZH: inserted, on 13 December 2020, by [regulation 4](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425338) of the Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020 (LI 2020/291).
+
+</details>
+
 <a id="DLM221240"></a>
 
 ## Part 7 Excise and excise-equivalent duties
@@ -6602,6 +6643,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Rules of Origin for PACER Plus Goods) Amendment Regulations 2020](../2020/291-customs-and-excise-rules-of-origin-for-pacer-plus-goods-amendment-regulations.md#LMS425324) (LI 2020/291)
 
 [Customs and Excise (Rules of Origin for Malaysia Free Trade Agreement Goods) Amendment Regulations 2020](../2020/201-customs-and-excise-rules-of-origin-for-malaysia-free-trade-agreement-goods.md#LMS389011) (LI 2020/201)
 
