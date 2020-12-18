@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2020
+**Version as at:** 18 December 2020
 
 Anand Satyanand, Governor-General
 
@@ -475,9 +475,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (a) is applying for the visa on the basis that the person is a spouse, partner, or dependent child of—
   - (i) a New Zealand citizen; or
   - (ii) a person who holds a residence class visa and who, as the holder of that visa, must or may be granted entry permission under immigration instructions; or
-- (aa) is—
-  - (i) in, and intends to travel from, a COVID-19 safe travel zone; and
-  - (ii) exempt from the requirement (if any) under an order made under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020 to be isolated or quarantined on (or as soon as practicable after) arrival in New Zealand; or
+- (aa) is in, and intends to travel from, a COVID-19 safe travel zone; or
 - (b) is a member of, or associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)) or is a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of the Antarctica Act 1960 applies; or
 - (c) is applying for a person who is, for the time being, accorded privileges and immunities under—
   - (i) the Vienna Convention on Diplomatic Relations in accordance with the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495); or
@@ -503,7 +501,7 @@ Revocation of regulation 9A. See regulation 9A(4).
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 10 August 2020, by [regulation 5](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376152) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
-- Regulation 9A(1)(aa): inserted, on 9 November 2020, by [regulation 6(1)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 9A(1)(aa): replaced, on 18 December 2020, by [regulation 4(1)](../2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS432796) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020 (LI 2020/323).
 - Regulation 9A(1A): inserted, on 9 November 2020, by [regulation 6(2)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 - Regulation 9A(3): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
 - Regulation 9A(4): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
@@ -2644,6 +2642,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020](../2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS432789) (LI 2020/323)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409396) (LI 2020/277)
 
