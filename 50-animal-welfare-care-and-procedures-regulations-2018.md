@@ -10,9 +10,9 @@ gazetted: "2018-03-29"
 
 # Animal Welfare (Care and Procedures) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2020-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/50-animal-welfare-care-and-procedures-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/50/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2020
+**Version as at:** 18 December 2020
 
 Patsy Reddy, Governor-General
 
@@ -510,41 +510,73 @@ where—
 
 <a id="LMS22867"></a>
 
-#### 26 Farrowing crate requirements
+#### 26 Farrowing requirements
 
-(1) The owner of, and every person in charge of, a pig must not keep the pig in a farrowing crate unless the crate allows the pig to avoid all of the following:
+(1) The owner of, and every person in charge of, a pig must ensure that—
 
-- (a) touching both sides of the crate simultaneously; and
-- (b) touching the front and the back of the crate simultaneously; and
-- (c) touching the top of the crate when standing.
+- (a) sows, in any farrowing system constructed after 3 December 2010, are provided with material that can be manipulated until farrowing:
+- (b) a sow in a farrowing crate is able to avoid all of the following:
+  - (i) touching both sides of the crate simultaneously:
+  - (ii) touching the front and the back of the crate simultaneously:
+  - (iii) touching the top of the crate when standing:
+- (c) a sow is not confined in a farrowing crate for more than 5 days before farrowing:
+- (d) if a sow is confined in a farrowing crate for lactation, it is not confined for more than 4 weeks after farrowing unless—
+  - (i) it is a nurse sow confined in the farrowing crate for fostering purposes, in which case it may be confined for a further week; and
+  - (ii) no more than 5% of sows in any herd at any one time are being retained as nurse sows.
 
-(2) A person who fails to comply with this regulation commits an offence and is liable on conviction,—
+(2) A person who fails to comply with subclause (1)(b) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $3,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $15,000.
 
+(3) This regulation is revoked on 18 December 2025.
+
+2025-12-18
+
+[Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
+
+Regulation 26 is revoked on 18 December 2025
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26: replaced, on 18 December 2020, by [regulation 4](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437159) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020 (LI 2020/310).
+
+</details>
+
 <a id="LMS22868"></a>
 
-#### 27 Prohibition of stalls other than for mating
+#### 27 Other requirements relating to management of pigs
 
-(1) The owner of, and every person in charge of, a pig must not confine the pig, or allow the pig to be confined, to a stall unless—
+(1) The owner of, and every person in charge of, a pig must ensure that—
 
-- (a) the pig is confined to the stall for the purpose of mating; and
-- (b) the confinement is for no more than 7 days per reproductive cycle; and
-- (c) the pig is released from the stall as soon as practicable after mating.
+- (a) pigs are not restrained by tethering:
+- (b) pigs are not confined in stalls unless—
+  - (i) the confinement is for the purpose of mating; and
+  - (ii) the confinement is for no more than 7 days per reproductive cycle; and
+  - (iii) the pigs are released from the stalls as soon as practicable after mating:
+- (c) sows and gilts confined in stalls for the purpose of mating—
+  - (i) are able to stand without contact with any side of the stall; and
+  - (ii) are able to lie on their sides without disturbing neighbouring sows or gilts; and
+  - (iii) have a dry, smooth, non-slip sleeping area.
 
-(2) The owner of, and every person in charge of, a pig that is confined to a stall must keep records that document compliance with subclause (1).
+(2) The owner of, and every person in charge of, a pig confined in a stall must keep records that document compliance with subclause (1)(b).
 
-(3) A person who fails to comply with subclause (1) commits an offence and is liable on conviction,—
+(3) A person who fails to comply with subclause (1)(b) commits an offence and is liable on conviction,—
 
 - (a) in the case of an individual, to a fine not exceeding $5,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $25,000.
 
+(4) This regulation is revoked on 18 December 2025.
+
+2025-12-18
+
+[Animal Welfare (Care and Procedures) Regulations 2018](#LMS22788)
+
+Regulation 27 is revoked on 18 December 2025
+
 <details><summary>Amendment history</summary>
 
-- Regulation 27 heading: replaced, on 1 October 2018, by [regulation 6(1)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
-- Regulation 27(1): amended, on 1 October 2018, by [regulation 6(2)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
-- Regulation 27(2): amended, on 1 October 2018, by [regulation 6(2)](181-animal-welfare-care-and-procedures-amendment-regulations-2018.md#LMS81970) of the Animal Welfare (Care and Procedures) Amendment Regulations 2018 (LI 2018/181).
+- Regulation 27: replaced, on 18 December 2020, by [regulation 4](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437159) of the Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020 (LI 2020/310).
 
 </details>
 
@@ -1425,6 +1457,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Animal Welfare (Care and Procedures) Amendment Regulations (No 2) 2020](../2020/310-animal-welfare-care-and-procedures-amendment-regulations-no-2-2020.md#LMS437150) (LI 2020/310)
 
 [Animal Welfare (Care and Procedures) Amendment Regulations 2020](../2020/172-animal-welfare-care-and-procedures-amendment-regulations-2020.md#LMS329845) (LI 2020/172)
 
