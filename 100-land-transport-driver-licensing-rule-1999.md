@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing) Rule 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2019-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/100-land-transport-driver-licensing-rule-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/100/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2019
+**Version as at:** 18 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -3074,9 +3074,40 @@ If a driver licence expires during the period while the licence is suspended, or
 
 (4) In this clause, **international driving permit** means a valid and current international driving permit as specified in Annex 10 of the United Nations Convention on Road Traffic signed at Geneva on 19 September 1949 or Annex 7 of the United Nations Convention on Road Traffic signed at Vienna on 8 November 1968 and issued overseas in accordance with the provisions of the appropriate convention.
 
+(5) If this subclause applies to a person, that person may drive under the New Zealand driver licence that they were deemed by subclause (1) to hold on their arrival in New Zealand during the temporary extended period specified in subclause (7).
+
+(6) Subclause (5) applies—
+
+- (a) to any person who—
+  - (i) arrived in New Zealand after 1 January 2019 and before 18 December 2020 and has remained continuously in New Zealand since the date of their arrival; and
+  - (ii) on arrival was deemed by subclause (1) to hold a New Zealand driver licence; but
+- (b) only if none of the situations specified in subclause (3)(b) to (d) occurred after the person’s arrival in New Zealand and before 18 December 2020.
+
+(7) The temporary extended period begins on 18 December 2020 and ends on the earliest of the following dates:
+
+- (a) the date that is 24 months after the date of the person’s arrival in New Zealand:
+- (b) the date on which a situation specified in subclause (3)(b) or (c) occurs:
+- (c) the date on which the person completes the appropriate practical driving test or tests under [clauses 48](#DLM281540) or [49](#DLM281546) to obtain a full New Zealand licence of the relevant class:
+- (d) 31 March 2022.
+
+(8) Subclause (5) overrides subclause (3)(a).
+
+(9) This subclause and subclauses (5) to (8) are revoked on 31 March 2022.
+
+2022-03-31
+
+[Land Transport (Driver Licensing) Rule 1999](#DLM280561)
+
+See clause 88(9): subclauses 88(5) to 88(9) are revoked.
+
 <details><summary>Amendment history</summary>
 
 - Clause 88: substituted, on 1 October 2011, by [clause 36](../2011/306-land-transport-driver-licensing-amendment-rule-2011.md#DLM3956741) of the Land Transport (Driver Licensing) Amendment Rule 2011 (SR 2011/306).
+- Clause 88(5): inserted, on 18 December 2020, by [clause 6](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436148) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88(6): inserted, on 18 December 2020, by [clause 6](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436148) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88(7): inserted, on 18 December 2020, by [clause 6](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436148) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88(8): inserted, on 18 December 2020, by [clause 6](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436148) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88(9): inserted, on 18 December 2020, by [clause 6](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436148) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
 
 </details>
 
@@ -3108,9 +3139,40 @@ If a driver licence expires during the period while the licence is suspended, or
 - (a) to drive a vehicle other than an agricultural motor vehicle; or
 - (b) to apply for, or be issued with, a New Zealand driver licence.
 
+(6) If this subclause applies to a person, that person may drive under the New Zealand class 1 driver licence that they were deemed by subclause (2) to hold on their arrival in New Zealand during the temporary extended period specified in subclause (8).
+
+(7) Subclause (6) applies—
+
+- (a) to any person who—
+  - (i) arrived in New Zealand after 1 January 2019 and before 18 December 2020 and has remained continuously in New Zealand since the date of their arrival; and
+  - (ii) on arrival was deemed by subclause (2) to hold a New Zealand class 1 driver licence; but
+- (b) only if none of the situations specified in subclause (4)(b) to (d) occurred after the person’s arrival in New Zealand and before 18 December 2020.
+
+(8) The temporary extended period begins on 18 December 2020 and ends on the earliest of the following dates:
+
+- (a) the date that is 24 months after the date of the person’s arrival in New Zealand:
+- (b) the date on which a situation specified in subclause (4)(b) or (c) occurs:
+- (c) the date on which the person completes the appropriate practical driving test or tests under [clauses 48](#DLM281540) or [49](#DLM281546) to obtain a full New Zealand licence of the relevant class:
+- (d) 31 March 2022.
+
+(9) Subclause (6) overrides subclause (4)(a).
+
+(10) This subclause and subclauses (6) to (9) are revoked on 31 March 2022.
+
+2022-03-31
+
+[Land Transport (Driver Licensing) Rule 1999](#DLM280561)
+
+See clause 88A(10): subclauses 88A(6) to 88A(10) are revoked.
+
 <details><summary>Amendment history</summary>
 
 - Clause 88A: inserted, on 1 June 2013, by [clause 8](../2013/100-land-transport-driver-licensing-amendment-rule-2013.md#DLM5102244) of the Land Transport (Driver Licensing) Amendment Rule 2013 (SR 2013/100).
+- Clause 88A(6): inserted, on 18 December 2020, by [clause 7](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436149) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88A(7): inserted, on 18 December 2020, by [clause 7](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436149) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88A(8): inserted, on 18 December 2020, by [clause 7](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436149) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88A(9): inserted, on 18 December 2020, by [clause 7](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436149) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
+- Clause 88A(10): inserted, on 18 December 2020, by [clause 7](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436149) of the Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020 (LI 2020/322).
 
 </details>
 
@@ -4125,7 +4187,7 @@ Republic of Korea
 
 ## Schedule 9 Evidence of identity
 
-[cl 11](../2014/265-land-transport-driver-licensing-amendment-rule-2014.md#DLM6216924)
+[cl 11](#DLM281336)
 
 <details><summary>Amendment history</summary>
 
@@ -4303,6 +4365,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Driver Licensing) (COVID-19—Temporary Extension of Deemed Licences) Amendment Rule 2020](../2020/322-land-transport-driver-licensing-covid-19temporary-extension-of-deemed-licences.md#LMS436139) (LI 2020/322)
 
 [Land Transport (Driver Licensing) Amendment Rule (No 2) 2019](../2019/259-land-transport-driver-licensing-amendment-rule-no-2-2019.md#LMS264750) (LI 2019/259)
 
