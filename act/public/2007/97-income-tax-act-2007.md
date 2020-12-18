@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2020
+**Version as at:** 18 December 2020
 
 **Assent:** 1 November 2007
 
@@ -118399,6 +118399,8 @@ Education Payroll Limited
 
 New Zealand Green Investment Finance Limited
 
+Ngāpuhi Investment Fund Limited
+
 Ōtākaro Limited
 
 Provincial Growth Fund Limited
@@ -118416,6 +118418,7 @@ The Network for Learning Limited
 <details><summary>Amendment history</summary>
 
 - Schedule 35 New Zealand Green Investment Finance Limited: inserted, on 31 May 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/119-income-tax-new-zealand-green-investment-finance-limited-order-2019.md#LMS200712) of the Income Tax (New Zealand Green Investment Finance Limited) Order 2019 (LI 2019/119).
+- Schedule 35 Ngāpuhi Investment Fund Limited: inserted, on 18 December 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433603) of the Income Tax (Ngāpuhi Investment Fund Limited) Order 2020 (LI 2020/308).
 - Schedule 35 Provincial Growth Fund Limited: inserted, on 4 October 2019, by [clause 3](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259364) of the Income Tax (Provincial Growth Fund Limited) Order 2019 (LI 2019/240).
 
 </details>
@@ -134982,6 +134985,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Income Tax (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433598) (LI 2020/308)
 
 Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [sections 37](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430798), [38](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430800)
 
