@@ -10,9 +10,17 @@ gazetted: "2008-07-31"
 
 # Lawyers and Conveyancers Act (Lawyers) Constitution 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/216/en/2008-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/216-lawyers-and-conveyancers-act-lawyers-constitution-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/216/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 70](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365793) of the Lawyers and Conveyancers Act 2006, the Constitution in the Schedule is the Constitution of the New Zealand Law Society made by the New Zealand Law Society on 18 July 2008.
+**Version as at:** 18 December 2020
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This secondary legislation is administered by the Ministry of Justice.
+
+Pursuant to [section 70](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365793) of the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the Constitution in the Schedule is the Constitution of the New Zealand Law Society made by the New Zealand Law Society on 18 July 2008.
 
 <a id="DLM1456104"></a>
 
@@ -546,7 +554,7 @@ who are all members of the Board by virtue of their office.
 
 **Central North Island branch** means a branch in the North Island other than the Auckland and Wellington branches
 
-**constituent** means a branch, section, and body referred to in rule 4.1(f) and (g)
+**constituent** means a branch, section, and body referred to in rule 4.1(f) to (i)
 
 **Council** means the Council of the Law Society
 
@@ -592,6 +600,12 @@ as the case may be
 - (c) words in the singular include the plural, and words in the plural include the singular.
 
 (1.4) This Part of the Constitution comes into effect on the relevant date, and on that date Part A of the Constitution ceases to have any further force or effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part B rule 1.1 **constituent**: amended, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+
+</details>
 
 <a id="DLM1456217"></a>
 
@@ -651,13 +665,24 @@ as the case may be
 - (d) a representative of each branch:
 - (e) the chair or president of each section or a nominee of that person:
 - (f) the chair or president of the Bar Association or a nominee of that person:
-- (g) a representative of the large firm corporation.
+- (g) a representative of the large firm corporation:
+- (h) a representative of Te Hunga Rōia Māori o Aotearoa (the Māori Law Society):
+- (i) a representative of the Pacific Lawyers Association.
 
 (4.2) A constituent may at any time select a new representative on the Council in place of its previous representative. Immediately after it does so, the constituent must notify the executive director in writing of the name of its new representative.
 
 (4.3) The president, any vice-president, or any member of the Council may resign from office and from the Council by notice in writing addressed to the executive director.
 
-(4.4) Any vacancy occurring among the members of the Council appointed pursuant to rule 4.1(d), (e), (f), or (g) must be filled by the constituent that appointed the member who has ceased to hold office appointing a replacement member.
+(4.4) Any vacancy occurring among the members of the Council appointed pursuant to rule 4.1(d), (e), (f), (g), (h), or (i) must be filled by the constituent that appointed the member who has ceased to hold office appointing a replacement member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part B rule 4.1(g): amended, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+- Schedule Part B rule 4.1(h): inserted, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+- Schedule Part B rule 4.1(i): inserted, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+- Schedule Part B rule 4.4: amended, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+
+</details>
 
 <a id="DLM1456220"></a>
 
@@ -767,7 +792,7 @@ as the case may be
 (7.8)
 
 - (a) Any vice-president who is unable to attend a meeting of the Council may appoint in writing any member of the Council as an alternate to act in the place of that vice-president at that meeting of the Council. An alternate is not eligible to chair the meeting pursuant to rule 7.5 unless specifically elected to that post by the Council.
-- (b) Where a member of the Council referred to in rule 4.1(d), (e), (f), or (g) is unable to attend a meeting of the Council, the constituent that the member represents may appoint an alternate representative to act in the place of that member at that meeting of the Council.
+- (b) Where a member of the Council referred to in rule 4.1(d), (e), (f), (g), (h), or (i) is unable to attend a meeting of the Council, the constituent that the member represents may appoint an alternate representative to act in the place of that member at that meeting of the Council.
 
 (7.9) Despite rule 7.2, the contemporaneous linking together by telephone, video conference, or other electronic means (teleconference meeting) of members of the Council being not less than a quorum constitutes a meeting of the Council so long as the following conditions are met:
 
@@ -785,6 +810,12 @@ as the case may be
 - (d) Any resolution made pursuant to this rule must be placed before the next meeting of the Council for confirmation as if it were a minute of a resolution passed at a meeting of the Council duly convened.
 
 (7.11) The president or any vice-president is entitled to invite a person to attend any meeting or any part of any meeting of the Council as an observer. With the leave of the meeting the observer may be given the right to speak at the meeting.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part B rule 7.8(b): amended, on 18 December 2020, by [clause 3](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432390) of the Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020 (LI 2020/302).
+
+</details>
 
 <a id="DLM1456223"></a>
 
@@ -1059,6 +1090,24 @@ The Common Seal of the New Zealand Law Society was affixed in the presence of:
 
 <br>C Grice,<br>Executive Director.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 July 2008.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers) Constitution 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Lawyers and Conveyancers Act (Lawyers) Amendments to Constitution 2020](../2020/302-lawyers-and-conveyancers-act-lawyers-amendments-to-constitution-2020.md#LMS432384) (LI 2020/302)
