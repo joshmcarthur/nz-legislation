@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2020-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/241/en/2020-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2020
+**Version as at:** 20 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -51,10 +51,12 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 (1) In this order, unless the context otherwise requires,—
 
-**aircrew member**—
+**aircrew member** means any person who—
 
-- (a) means a person who is identified as a crew member on the crew manifest for the aircraft on which they arrive in New Zealand; but
-- (b) in [clause 11(4B)(a)](#LMS401717), means a person who is identified as a crew member on the crew manifest for the aircraft on which they are to depart New Zealand
+- (a) is identified as a crew member on the crew manifest for the aircraft on which they arrive in New Zealand; or
+- (b) is not identified as a crew member on that manifest but is on the aircraft at the direction of an airline for which they work as a pilot, co-pilot, or flight attendant
+
+**airside**, of an airport, means any part of the airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers
 
 **fellow resident**, of any person (**person A**),—
 
@@ -101,15 +103,19 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **site manager**, for an MIQF, means a person appointed as a site manager or deputy site manager under [clause 16](#LMS401727).
 
-(2) In this order, a reference to a person’s **arrival in New Zealand** is a reference to the person’s most recent arrival in New Zealand from a country outside New Zealand.
+(2) In this order, a reference to a person’s **arrival in New Zealand** is a reference to the person’s most recent arrival in New Zealand from—
+
+- (a) a country outside New Zealand; or
+- (b) the Ross Dependency or any other place outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Clause 4(1) **aircrew member**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **aircrew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 9(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **airside**: inserted, at 11.59 pm on 20 December 2020, by [clause 9(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **fellow resident**: replaced, at 11.59 pm on 4 October 2020, by [clause 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **period of self-isolation**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **relevant worker**: inserted, at 11.59 pm on 4 October 2020, by [clause 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 4(2): inserted, at 11.59 pm on 4 October 2020, by [clause 12(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(2): replaced, at 11.59 pm on 20 December 2020, by [clause 9(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437675) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -141,11 +147,11 @@ This order applies to the whole of New Zealand.
 
 (1) This Part applies to a person who is required by or under a COVID-19 order or another enactment to be isolated or quarantined in accordance with this order (a **relevant person**).
 
-(2) However, this Part does not apply to a relevant worker.
+(2) However, this Part applies to a relevant worker only to the extent provided in [clauses 15DA](#LMS439201) and [15DB](#LMS439257).
 
 <details><summary>Amendment history</summary>
 
-- Clause 7(2): inserted, at 11.59 pm on 4 October 2020, by [clause 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 7(2): replaced, at 11.59 pm on 20 December 2020, by [clause 10](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437676) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -217,9 +223,9 @@ A relevant person must report for, and undergo, medical examination and testing 
 - (a) it is a practical time for the person to leave the MIQF; and
 - (b) the person meets the low-risk indicators, based on the advice of a suitably qualified health practitioner.
 
-**Exception for people in transit**
+**Exception for people on short-term stay**
 
-(3) Subclause (4) applies to a person who is scheduled to depart New Zealand during the period under [clause 10(1)](#LMS401711) (a **scheduled departer**), other than—
+(3) Subclause (4) applies to a person who is scheduled to depart from New Zealand during the period under [clause 10(1)](#LMS401711) (a **scheduled departer**), other than—
 
 - (a) an aircrew member; or
 - (b) a person who assisted, or is to assist, as a medical attendant as described by subclause (4A)(b).
@@ -240,10 +246,7 @@ A relevant person must report for, and undergo, medical examination and testing 
   - (i) while assisting, as a medical attendant, with a medical air transfer to New Zealand; or
   - (ii) to assist, as a medical attendant, with a medical air transfer from New Zealand.
 
-(4B) Their **period of isolation or quarantine** ends—
-
-- (a) when they are required to travel in order to carry out their duties as an aircrew member, or a medical attendant, on an aircraft that is scheduled for departure; or
-- (b) if paragraph (a) does not apply, 12 hours before their scheduled departure from New Zealand, as long as they leave their place of isolation or quarantine only to travel to the place of departure and depart accordingly.
+(4B) Their **period of isolation or quarantine** ends 12 hours before their scheduled departure from New Zealand, as long as they leave their place of isolation or quarantine only to travel to the place of departure and depart accordingly.
 
 (4C) A scheduled departer whose period of isolation or quarantine ends under subclause (4) or (4B) must comply with any directions of the chief executive of MBIE (given on the advice of a medical officer of health or a health protection officer) relating to the travel of the scheduled departer to the place of departure.
 
@@ -254,9 +257,11 @@ A relevant person must report for, and undergo, medical examination and testing 
 <details><summary>Amendment history</summary>
 
 - Clause 11(3): replaced, at 11.59 pm on 4 October 2020, by [clause 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 11(3) heading: amended, at 11.59 pm on 20 December 2020, by [clause 11(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 11(3): amended, at 11.59 pm on 20 December 2020, by [clause 11(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 11(4A) heading: inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 11(4A): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 11(4B): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 11(4B): replaced, at 11.59 pm on 20 December 2020, by [clause 11(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437678) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 11(4C): inserted, at 11.59 pm on 4 October 2020, by [clause 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 
 </details>
@@ -272,16 +277,27 @@ A relevant person must report for, and undergo, medical examination and testing 
 
 (2) However, a medical officer of health may instead determine for any reason (for example, for medical evacuation) that a person’s **place of isolation or quarantine** is any other facility or place.
 
+(2A) In determining that a person’s place of isolation or quarantine is any other facility or place under subclause (2), the medical officer of health must consider—
+
+- (a) relevant individual and operational implications; and
+- (b) whether the other facility or place is able to meet the person’s particular physical or other needs.
+
 (3) A medical officer of health need not consider making a determination under subclause (2) for a person if the chief executive of MBIE—
 
 - (a) consults, and considers the advice of, a suitably qualified health practitioner or of a person who is registered or licensed as an equivalent health professional overseas; and
 - (b) determines that the person does not have particular physical or other needs that require another type of facility or place.
 
+<details><summary>Amendment history</summary>
+
+- Clause 12(2A): inserted, at 11.59 pm on 20 December 2020, by [clause 12](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437679) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
 <a id="LMS401721"></a>
 
 #### 13 Leaving place of isolation or quarantine
 
-A person is permitted to leave their room at their place of isolation or quarantine—
+(1) A person is permitted to leave their room at their place of isolation or quarantine—
 
 - (a) to do any activity (for example, exercise) of a type, and in accordance with any conditions, authorised by the chief executive of MBIE; or
 - (aa) to visit the room of a fellow resident; or
@@ -295,10 +311,13 @@ A person is permitted to leave their room at their place of isolation or quarant
   - (i) a court order; or
   - (ii) any other obligation imposed by or under an enactment that is related to the detention of the person (for example, a direction of the New Zealand Parole Board or a probation officer).
 
+(2) However, a person leaving their place of isolation or quarantine under this clause must comply with any directions of, or conditions imposed by, the chief executive of MBIE.
+
 <details><summary>Amendment history</summary>
 
-- Clause 13(a): amended, at 11.59 pm on 4 October 2020, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 13(aa): inserted, at 11.59 pm on 4 October 2020, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 13(1)(a): amended, at 11.59 pm on 4 October 2020, by [clause 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 13(1)(aa): inserted, at 11.59 pm on 4 October 2020, by [clause 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 13(2): inserted, at 11.59 pm on 20 December 2020, by [clause 13](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437680) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -441,13 +460,23 @@ A person is permitted to leave their room at their place of isolation or quarant
 
 - (a) is required by the Air Border Order to be isolated or quarantined in accordance with this order; and
 - (b) is ordinarily resident in New Zealand; and
-- (c) is a relevant crew member or a relevant medical attendant.
+- (c) is any of the following:
+  - (i) a relevant crew member:
+  - (ii) a relevant medical attendant:
+  - (iii) a Police escort.
 
-(2) In this clause,—
+(2) However, this Part does not apply to the extent provided in [clauses 15DA](#LMS439201) and [15DB](#LMS439257).
+
+(3) In this Part,—
 
 **Air Border Order** means the [COVID-19 Public Health Response (Air Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md)
 
-**relevant crew member** means an aircrew member who travelled on a higher-risk route (within the meaning of the Air Border Order) within the 7 days immediately before their arrival by air in New Zealand
+**Police escort** means a Police escort to whom [clause 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order applies (duties in connection with extradition to or deportation from New Zealand)
+
+**relevant crew member** means an aircrew member who—
+
+- (a) travelled on a higher-risk route (within the meaning of the Air Border Order) within the 7 days immediately before their arrival by air in New Zealand; or
+- (b) on arrival by air in New Zealand, was returning from a period of flight simulator training in Australia that is not available in New Zealand
 
 **relevant medical attendant** means a person who, on arrival by air in New Zealand,—
 
@@ -456,7 +485,7 @@ A person is permitted to leave their room at their place of isolation or quarant
 
 <details><summary>Amendment history</summary>
 
-- Clause 15B: inserted, at 11.59 pm on 4 October 2020, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 15B: replaced, at 11.59 pm on 20 December 2020, by [clause 14](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437691) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -464,7 +493,7 @@ A person is permitted to leave their room at their place of isolation or quarant
 
 #### 15C Requirement to notify Ministry of Health
 
-(1) Before departing the security designated aerodrome at which they arrive in New Zealand, a relevant worker must notify the Ministry of Health, in the manner approved by the Director-General, of—
+(1) Before departing from the security designated aerodrome at which they arrive in New Zealand, a relevant worker must notify the Ministry of Health, in the manner approved by the Director-General, of—
 
 - (a) the address of the residence or other accommodation that they intend to be their place of self-isolation; and
 - (b) an email address and telephone number at which they may be contacted.
@@ -474,6 +503,7 @@ A person is permitted to leave their room at their place of isolation or quarant
 <details><summary>Amendment history</summary>
 
 - Clause 15C: inserted, at 11.59 pm on 4 October 2020, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 15C(1): amended, at 11.59 pm on 20 December 2020, by [clause 15](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437692) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -497,6 +527,65 @@ A person is permitted to leave their room at their place of isolation or quarant
 <details><summary>Amendment history</summary>
 
 - Clause 15D: inserted, at 11.59 pm on 4 October 2020, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+
+</details>
+
+<a id="LMS439201"></a>
+
+#### 15DA Part 1 applies if relevant worker had high risk of exposure to COVID-19
+
+(1) A relevant worker who is determined to have had a high risk of exposure to COVID-19 during their most recent absence from New Zealand is, on their arrival in New Zealand by air, subject to [Part 1](#LMS401726) (isolation and quarantine) rather than this Part.
+
+(2) A relevant worker is determined to have had a high risk of exposure to COVID-19 during their most recent absence from New Zealand if—
+
+- (a) a medical officer of health has assessed that there is a high risk that, during that absence, the worker has been exposed to COVID-19; and
+- (b) that assessment was made by the medical officer of health no earlier than 7 days before the relevant worker’s arrival by air in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 15DA: inserted, at 11.59 pm on 20 December 2020, by [clause 16](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437698) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439257"></a>
+
+#### 15DB Other circumstances in which Part 1 applies
+
+**Relevant crew members**
+
+(1) A relevant crew member is subject to [Part 1](#LMS401726) rather than this Part if they—
+
+- (a) were outside New Zealand for a continuous period of at least 7 days immediately before arriving in New Zealand by air; or
+- (b) have travelled domestically outside New Zealand within the 7 days immediately before that arrival (*see* [clause 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order).
+
+(2) A relevant crew member **travels domestically outside New Zealand** if—
+
+- (a) they travel by aircraft on a domestic route in a country outside New Zealand; and
+- (b) there are other persons travelling on the aircraft who are not—
+  - (i) the pilot or a co-pilot of the aircraft; or
+  - (ii) a person who works as a pilot, co-pilot, or flight attendant for the same airline as the aircrew member.
+
+**Relevant workers**
+
+(3) A relevant worker is subject to [Part 1](#LMS401726) (isolation and quarantine) rather than this Part if a suitably qualified health practitioner responsible for the medical examination and testing of the worker under [clause 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order is not satisfied that the worker is at a low risk of having or transmitting COVID-19 (*see* [clause 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order).
+
+(4) A relevant worker is subject to [Part 1](#LMS401726) rather than this Part if a medical officer of health determines (on the basis of information brought to that officer’s attention) that there are reasonable grounds to believe that, within the 7 days immediately before arriving in New Zealand by air and while outside New Zealand, the worker has failed to meet 1 or more of the relevant key safety standards (*see* [clause 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) of the Air Border Order).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15DB: inserted, at 11.59 pm on 20 December 2020, by [clause 16](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437698) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439259"></a>
+
+#### 15DC Key safety standards
+
+The **key safety standards**, for a relevant crew member, a relevant medical attendant, or a Police escort, are set out in the relevant part of [Schedule 2](#LMS439246).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15DC: inserted, at 11.59 pm on 20 December 2020, by [clause 16](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437698) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -536,6 +625,7 @@ A relevant worker’s **period of self-isolation** is the period—
 A relevant worker is permitted to leave the accommodation notified to the Ministry of Health as their place of self-isolation—
 
 - (a) to report for, and undergo, medical examination required by this Part; or
+- (ab) to do any outdoor exercise (except at any shared exercise facility, such as a swimming pool); or
 - (b) if they need to leave to preserve or protect their own or another person’s life, health, or safety in an emergency; or
 - (c) to access medical services; or
 - (d) to attend any court, tribunal, New Zealand Parole Board hearing, or other judicial institution that they are required or permitted to attend by that institution; or
@@ -547,6 +637,7 @@ A relevant worker is permitted to leave the accommodation notified to the Minist
 <details><summary>Amendment history</summary>
 
 - Clause 15G: inserted, at 11.59 pm on 4 October 2020, by [clause 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 15G(ab): inserted, at 11.59 pm on 20 December 2020, by [clause 17](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437699) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -665,6 +756,402 @@ Any authorisation given, condition imposed, or direction made in accordance with
 
 Any appointment made, approval given, or condition or requirement imposed in accordance with the former security order must be treated as if it were made, given, or imposed in accordance with [Part 2](#LMS401731) of this order.
 
+<a id="LMS439246"></a>
+
+## Schedule 2 Key safety standards
+
+[cl 15DC](#LMS439259)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439220"></a>
+
+## Part 1 Relevant crew members
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439214"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**dedicated relaxation area**, at the accommodation where a relevant crew member is staying,—
+
+- (a) means any place while it is set aside for the exclusive use of pilots, co-pilots, or flight attendants of the airline for which the crew member works; but
+- (b) does not include a restaurant, cafe, bar, or shared exercise facility
+
+**fellow worker**, of a relevant crew member, means a person who works as a pilot, co-pilot, or flight attendant for the same airline as the crew member
+
+**specified place**, at the accommodation where a relevant crew member is staying, means—
+
+- (a) the crew member’s allocated room; or
+- (b) the allocated room of a fellow worker of the crew member; or
+- (c) a dedicated relaxation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439215"></a>
+
+#### 2 Personal protective equipment
+
+It is a key safety standard for a relevant crew member that, while outside New Zealand, they wear personal protective equipment at all times (to the greatest extent practicable) while at any place other than—
+
+- (a) the cockpit of an aircraft; or
+- (b) a place on an aircraft that is set aside for operating crew to rest, or take breaks, away from passengers; or
+- (c) an aircraft on which the only other persons are—
+  - (i) the pilot or co-pilot of that aircraft; or
+  - (ii) fellow workers of the crew member; or
+- (d) a specified place at any accommodation where they are staying; or
+- (e) a place in Australia where they are undertaking flight simulator training that is not available in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439216"></a>
+
+#### 3 Physical distancing
+
+It is a key safety standard for a relevant crew member that, while outside New Zealand, they maintain physical distancing from all other persons (to the greatest extent practicable) other than—
+
+- (a) persons on an aircraft on which the crew member is travelling; or
+- (b) fellow workers of the crew member; or
+- (c) persons at any place in Australia where the crew member is undertaking flight simulator training that is not available in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 3: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439217"></a>
+
+#### 4 Remaining airside
+
+(1) It is a key safety standard for a relevant crew member who arrives in a country outside New Zealand by air that, until they depart from the country, they remain on the airside of—
+
+- (a) the airport at which they arrive in that country; and
+- (b) any other airport through which they transit in that country.
+
+(2) However, that key safety standard applies to the relevant crew member only if they—
+
+- (a) are not staying in any accommodation before departing from the country; or
+- (b) are staying in accommodation on the airside of an airport before departing from the country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 4: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439218"></a>
+
+#### 5 Travel to accommodation or flight simulator training
+
+(1) It is a key safety standard for a relevant crew member that, as soon as practicable after arriving in a country outside New Zealand, they travel as directly as practicable to—
+
+- (a) any accommodation where they are staying; or
+- (b) any place where they are undertaking flight simulator training.
+
+(2) It is a key safety standard for a relevant crew member that, if undertaking flight simulator training in a country outside New Zealand, they travel as directly as practicable between—
+
+- (a) any accommodation where they are staying; and
+- (b) any place where they are required to travel to undertake the training.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439219"></a>
+
+#### 6 Isolation at accommodation
+
+(1) It is a key safety standard for a relevant crew member that they do not leave their allocated room at any accommodation where they are staying in a country outside New Zealand except—
+
+- (a) to preserve or protect their own or another person’s life, health, or safety in an emergency; or
+- (b) to access medical services; or
+- (c) to collect food from a place at the accommodation; or
+- (d) to exercise at the accommodation (except at any shared exercise facility at the accommodation, such as a swimming pool or gym); or
+- (e) to visit a specified place at the accommodation; or
+- (f) to travel from the accommodation to a place where they are undertaking flight simulator training; or
+- (g) to travel from the accommodation to an aircraft—
+  - (i) that is scheduled for departure; and
+  - (ii) that the airline for which they work directs them to travel on.
+
+(2) It is a key safety standard for a relevant crew member that, while at any accommodation where they are staying in a country outside New Zealand, they do not permit any other person to enter their room except—
+
+- (a) a person entering for medical, emergency, or law enforcement purposes; or
+- (b) a fellow worker of the crew member.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439233"></a>
+
+## Part 2 Medical attendants
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 2: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439227"></a>
+
+#### 7 Interpretation
+
+In this Part,—
+
+**dedicated relaxation area**, at the accommodation where a relevant medical attendant is staying,—
+
+- (a) means any place while it is set aside for the exclusive use of medical attendants; but
+- (b) does not include a restaurant, cafe, bar, or shared exercise facility
+
+**fellow medical attendant**, of a relevant medical attendant, means a person who works as a medical attendant alongside the relevant medical attendant
+
+**specified place**, at the accommodation where a relevant medical attendant is staying, means—
+
+- (a) the medical attendant’s allocated room; or
+- (b) the allocated room of a fellow medical attendant; or
+- (c) a dedicated relaxation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439228"></a>
+
+#### 8 Personal protective equipment
+
+It is a key safety standard for a relevant medical attendant that, while outside New Zealand, they wear personal protective equipment at all times (to the greatest extent practicable) while at any place (other than a specified place at any accommodation where the medical attendant is staying).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 8: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439229"></a>
+
+#### 9 Physical distancing
+
+It is a key safety standard for a relevant medical attendant that, while outside New Zealand, they maintain physical distancing from all other persons (to the greatest extent practicable) other than—
+
+- (a) persons on an aircraft on which the medical attendant is travelling; or
+- (b) fellow medical attendants; or
+- (c) other persons during the course of the medical attendant’s work.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439230"></a>
+
+#### 10 Remaining airside
+
+(1) It is a key safety standard for a relevant medical attendant who arrives in a country outside New Zealand by air that, until they depart from the country, they remain on the airside of—
+
+- (a) the airport at which they arrive in that country; and
+- (b) any other airport through which they transit in that country.
+
+(2) However, that key safety standard applies to the relevant medical attendant only if they—
+
+- (a) are not staying in any accommodation before departing from the country; or
+- (b) are staying in accommodation on the airside of an airport before departing from the country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 10: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439231"></a>
+
+#### 11 Travel after arrival
+
+It is a key safety standard for a relevant medical attendant that, as soon as practicable after arriving in a country outside New Zealand, they travel as directly as practicable to—
+
+- (a) any accommodation where they are staying; or
+- (b) any place in the course of their work as a medical attendant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439232"></a>
+
+#### 12 Isolation at accommodation
+
+(1) It is a key safety standard for a relevant medical attendant that they do not leave their allocated room at any accommodation where they are staying in a country outside New Zealand except—
+
+- (a) to preserve or protect their own or another person’s life, health, or safety in an emergency; or
+- (b) to access medical services; or
+- (c) to collect food from a place at the accommodation; or
+- (d) to exercise at the accommodation (except at any shared exercise facility at the accommodation, such as a swimming pool or gym); or
+- (e) to visit a specified place at the accommodation; or
+- (f) to travel from the accommodation to any place in the course of their work as a medical attendant; or
+- (g) to travel from the accommodation to an aircraft that is scheduled for departure.
+
+(2) It is a key safety standard for a relevant medical attendant that, while at any accommodation where they are staying in a country outside New Zealand, they do not permit any other person to enter their allocated room except—
+
+- (a) a person entering for medical, emergency, or law enforcement purposes; or
+- (b) a fellow medical attendant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 12: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439245"></a>
+
+## Part 3 Police escorts
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439239"></a>
+
+#### 13 Interpretation
+
+In this Part,—
+
+**dedicated relaxation area**, at the accommodation where a Police escort is staying,—
+
+- (a) means any place while it is set aside for the exclusive use of members of the New Zealand Police; but
+- (b) does not include a restaurant, cafe, bar, or shared exercise facility
+
+**fellow member of the New Zealand Police**, of a Police escort, means a member of the New Zealand Police who works alongside the Police escort
+
+**specified place**, at the accommodation where a Police escort is staying, means—
+
+- (a) the Police escort’s allocated room; or
+- (b) the allocated room of a fellow member of the New Zealand Police who is staying at the accommodation in the course of official duties; or
+- (c) a dedicated relaxation area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 13: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439240"></a>
+
+#### 14 Personal protective equipment
+
+It is a key safety standard for a Police escort that, while outside New Zealand, they wear personal protective equipment at all times (to the greatest extent practicable) while at any place (other than a specified place at any accommodation where the Police escort is staying).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 14: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439241"></a>
+
+#### 15 Physical distancing
+
+It is a key safety standard for a Police escort that, while outside New Zealand, they maintain physical distancing from all other persons (to the greatest extent practicable) other than—
+
+- (a) persons on an aircraft on which the Police escort is travelling; or
+- (b) fellow members of the New Zealand Police; or
+- (c) other persons during the course of the Police escort’s work.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439242"></a>
+
+#### 16 Remaining airside
+
+(1) It is a key safety standard for a Police escort who arrives in a country outside New Zealand by air that, until they depart from the country, they remain on the airside of—
+
+- (a) the airport at which they arrive in that country; and
+- (b) any other airport through which they transit in that country.
+
+(2) However, that key safety standard applies to the Police escort only if they—
+
+- (a) are not staying in any accommodation before departing from the country; or
+- (b) are staying in accommodation on the airside of an airport before departing from the country.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 16: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439243"></a>
+
+#### 17 Travel after arrival
+
+It is a key safety standard for a Police escort that, as soon as practicable after arriving in a country outside New Zealand, they travel as directly as practicable to—
+
+- (a) any accommodation where they are staying; or
+- (b) any place in the course of their work as a Police escort.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 17: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439244"></a>
+
+#### 18 Isolation at accommodation
+
+(1) It is a key safety standard for a Police escort that they do not leave their allocated room at any accommodation where they are staying in a country outside New Zealand except—
+
+- (a) to preserve or protect their own or another person’s life, health, or safety in an emergency; or
+- (b) to access medical services; or
+- (c) to collect food from a place at the accommodation; or
+- (d) to exercise at the accommodation (except at any shared exercise facility at the accommodation, such as a swimming pool or gym); or
+- (e) to visit a specified place at the accommodation; or
+- (f) to travel from the accommodation to any place in the course of their work as a Police escort; or
+- (g) to travel from the accommodation to an aircraft that is scheduled for departure.
+
+(2) It is a key safety standard for a Police escort that, while at any accommodation where they are staying in a country outside New Zealand, they do not permit any other person to enter their allocated room except—
+
+- (a) a person entering for medical, emergency, or law enforcement purposes; or
+- (b) a fellow member of the New Zealand Police who is staying at the accommodation in the course of official duties.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 18: inserted, at 11.59 pm on 20 December 2020, by [clause 18](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437700) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
 Dated at Wellington this 4th day of September 2020.
 
 Hon Chris Hipkins,<br>Minister of Health.
@@ -688,6 +1175,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [Part 2](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437701)
 
 COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273): [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md)
 
