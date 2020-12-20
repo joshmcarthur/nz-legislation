@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Air Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2020-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/239-covid-19-public-health-response-air-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/239/en/2020-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 November 2020
+**Version as at:** 20 December 2020
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -60,25 +60,19 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - (b) if the owner or charterer is not in New Zealand, includes the agent in New Zealand of the owner or charterer; and
 - (c) if there is no agent in New Zealand, includes the person in charge of the aircraft
 
-**aircrew member**—
+**aircrew member** means any person who—
 
-- (a) means a person who is identified as a crew member on the crew manifest for the aircraft on which they arrive in New Zealand; but
-- (b) in [clause 11A(4)(e)](#LMS415124), means a person who is identified as a crew member on the crew manifest for the aircraft on which they are to depart a country outside New Zealand
+- (a) is identified as a crew member on the crew manifest for the aircraft on which they arrive in New Zealand; or
+- (b) is not identified as a crew member on that manifest but is on the aircraft at the direction of an airline for which they work as a pilot, co-pilot, or flight attendant
 
 **airport** has the meaning given by subclause (2)
 
-**airside**, of an airport, means any part of the airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers
-
-**airside condition** has the meaning given by [clause 8A](#LMS415136)
-
-**confirmed allocation** means a confirmed allocation in the managed isolation allocation system to enter a managed isolation or quarantine facility in New Zealand
+**confirmed allocation** means a confirmed allocation in the managed isolation allocation system to enter an MIQF in New Zealand
 
 **evidence of a confirmed allocation** means—
 
 - (a) written evidence of a confirmed allocation (for example, a voucher); or
 - (b) evidence of a confirmed allocation by any other means, as long as the evidence is supplied by the New Zealand Government
-
-**exempt person** means a person who is exempted by or under this order or the Isolation and Quarantine Order from a requirement to enter a managed isolation or quarantine facility
 
 **fellow traveller**, of any person arriving in New Zealand, means,—
 
@@ -87,7 +81,7 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 
 **health protection officer** has the meaning given by [section 2(1)](../../../act/public/1956/65-health-act-1956.md#DLM305845) of the Health Act 1956
 
-**higher-risk route** means a route of travel that is designated in accordance with [clause 8C](#LMS415140)
+**higher-risk route** means a route of travel that is designated in accordance with [clause 9](#LMS439158)
 
 **Isolation and Quarantine Order** means the [COVID-19 Public Health Response (Isolation and Quarantine) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md)
 
@@ -100,29 +94,39 @@ The purpose of this order is to prevent, and limit the risk of, the outbreak or 
 - (c) carrying out chest auscultation:
 - (d) taking nose swabs or mouth swabs (or both)
 
-**overseas airside condition** has the meaning given by [clause 8B](#LMS415138)
+**MIQF** means a managed isolation or quarantine facility as defined by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
 
 **physical distancing**, from other persons, means remaining at least 2 metres away from them
 
-**place of isolation or quarantine**, for a person, has the meaning given by the Isolation and Quarantine Order.
+**place of isolation or quarantine**,—
+
+- (a) for a person to whom [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order applies, has the meaning given by [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of that order; or
+- (b) for a person to whom [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of the Isolation and Quarantine Order applies, means the accommodation notified to the Ministry of Health under that Part as the person’s place of self-isolation
+
+**specified aircrew member** has the meaning given by [clause 19(1)](#LMS439181).
 
 (2) A reference in this order to an **airport** that is in New Zealand is a reference to a security designated aerodrome within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990.
 
 <details><summary>Amendment history</summary>
 
 - Clause 4(1) **air carrier**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
-- Clause 4(1) **aircrew member**: replaced, at 11.59 pm on 4 October 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **aircrew member**: replaced, at 11.59 pm on 20 December 2020, by [clause 4(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **airport**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 4(1) **airside**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-- Clause 4(1) **airside condition**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **airside**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **airside condition**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **confirmed allocation**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
+- Clause 4(1) **confirmed allocation**: amended, at 11.59 pm on 20 December 2020, by [clause 4(3)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **evidence of a confirmed allocation**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
-- Clause 4(1) **exempt person**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
+- Clause 4(1) **exempt person**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **fellow traveller**: replaced, at 11.59 pm on 4 October 2020, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 4(1) **higher-risk route**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **higher-risk route**: amended, at 11.59 pm on 20 December 2020, by [clause 4(4)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **managed isolation allocation system**: inserted, on 3 November 2020, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
-- Clause 4(1) **overseas airside condition**: inserted, at 11.59 pm on 4 October 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **MIQF**: inserted, at 11.59 pm on 20 December 2020, by [clause 4(5)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **overseas airside condition**: revoked, at 11.59 pm on 20 December 2020, by [clause 4(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+- Clause 4(1) **place of isolation or quarantine**: replaced, at 11.59 pm on 20 December 2020, by [clause 4(6)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(1) **security designated aerodrome**: revoked, at 11.59 pm on 4 October 2020, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 4(1) **specified aircrew member**: inserted, at 11.59 pm on 20 December 2020, by [clause 4(5)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437619) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 4(2): inserted, at 11.59 pm on 4 October 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 
 </details>
@@ -159,11 +163,14 @@ Nothing in this order limits or affects the immunities of any foreign military a
 
 #### 7A Air carrier must not cause aircraft to arrive in New Zealand without complying with requirement
 
-An air carrier must not cause an aircraft to arrive in New Zealand unless it has taken reasonable steps to ensure that each person on board the aircraft (other than an exempt person) has evidence of a confirmed allocation.
+(1) An air carrier must not cause an aircraft to arrive in New Zealand unless it has taken reasonable steps to ensure that each person on board the aircraft (other than an exempt person) has evidence of a confirmed allocation.
+
+(2) In this clause, **exempt person** means a person who is exempt from [clause 8(2A)](#LMS403374) by or under this order.
 
 <details><summary>Amendment history</summary>
 
 - Clause 7A: inserted, on 3 November 2020, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
+- Clause 7A(2): inserted, at 11.59 pm on 20 December 2020, by [clause 5](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437621) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
@@ -179,7 +186,7 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 
 (2) The person must report for and undergo medical examination and testing for COVID-19, as soon as practicable after their arrival, at the airport at which they arrive.
 
-(2A) The person must (unless they are an exempt person)—
+(2A) The person must—
 
 - (a) have a confirmed allocation; and
 - (b) produce evidence of a confirmed allocation when requested by—
@@ -188,6 +195,8 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
   - (iii) an immigration officer (as that term is defined in [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009).
 
 (3) The person must be isolated or quarantined (commencing as soon as practicable after arriving in New Zealand) in accordance with the Isolation and Quarantine Order, subject to any IQ exemption applying in relation to the person.
+
+(3A) If the person’s place of isolation or quarantine is an MIQF, the person must travel from the airport to the MIQF in accordance with directions of the chief executive of MBIE.
 
 (4) Throughout the period while the person is at the airport and travelling from the airport to their place of isolation or quarantine, they must,—
 
@@ -202,68 +211,40 @@ An air carrier must not cause an aircraft to arrive in New Zealand unless it has
 
 - Clause 8(2): amended, at 11.59 pm on 4 October 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 8(2A): inserted, on 3 November 2020, by [clause 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
+- Clause 8(2A): amended, at 11.59 pm on 20 December 2020, by [clause 6(1)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437622) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 8(3): amended, at 11.59 pm on 20 September 2020, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
+- Clause 8(3A): inserted, at 11.59 pm on 20 December 2020, by [clause 6(2)](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437622) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 - Clause 8(4): amended, at 11.59 pm on 4 October 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
 - Clause 8(4A): inserted, on 3 November 2020, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) of the COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020 (LI 2020/280).
 - Clause 8(5): inserted, at 11.59 pm on 20 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
 
 </details>
 
-<a id="LMS403389"></a>
+<a id="LMS439200"></a>
 
 ## Part 3 Exemptions
 
-### Airside conditions
-
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Part 3: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS415136"></a>
+<a id="LMS439159"></a>
 
-#### 8A Airside condition
-
-For the purposes of this Part, a person who arrives in New Zealand by air **meets the airside condition** if, until they depart New Zealand, they remain on the airside of—
-
-- (a) the airport at which they arrive in New Zealand; and
-- (b) any other airport through which they transit.
+### Subpart 1 Designation of higher-risk routes
 
 <details><summary>Amendment history</summary>
 
-- Clause 8A: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Subpart 1: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS415138"></a>
+<a id="LMS439158"></a>
 
-#### 8B Overseas airside condition
+#### 9 Designation of higher-risk routes
 
-For the purposes of this Part, a person who arrives in a country outside New Zealand by air **meets the overseas airside condition** if, until they depart the country, they remain on the airside of—
-
-- (a) the airport at which they arrive in that country; and
-- (b) any other airport through which they transit in that country.
-
-<details><summary>Amendment history</summary>
-
-- Clause 8B: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-
-</details>
-
-### Designation of higher-risk routes
-
-<details><summary>Amendment history</summary>
-
-- Heading: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-
-</details>
-
-<a id="LMS415140"></a>
-
-#### 8C Designation of higher-risk routes
-
-(1) For the purposes of this Part, the Director-General may, by notice published and notified in accordance with this clause, designate a route of travel between a place outside New Zealand and another place (in or outside New Zealand) as a higher-risk route.
+(1) For the purposes of this Part, the Director-General may designate a route of travel between a place outside New Zealand and another place (in or outside New Zealand) as a higher-risk route.
 
 (2) The notice must—
 
@@ -272,130 +253,75 @@ For the purposes of this Part, a person who arrives in a country outside New Zea
 
 <details><summary>Amendment history</summary>
 
-- Clause 8C: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 9: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-### Exemptions
+<a id="LMS439178"></a>
+
+### Subpart 2 Arrivals generally
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, at 11.59 pm on 4 October 2020, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Subpart 2: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS403377"></a>
+### Exemptions from whole of clause 8
 
-#### 9 Transit passengers
+<details><summary>Amendment history</summary>
 
-(1) Any transit passenger is exempt from [clause 8](#LMS403374), except for a transit passenger who is given permission to enter New Zealand in accordance with [section 89(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440714) or [91](../../../act/public/2009/51-immigration-act-2009.md#DLM1440717) of the Immigration Act 2009.
+- Heading: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
-(2) In this clause, **transit passenger** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
+</details>
 
-<a id="LMS403378"></a>
+<a id="LMS439165"></a>
 
-#### 10 Diplomatic and consular officials, and New Zealand Defence Force
+#### 10 Arrivals remaining airside until departure from New Zealand
+
+(1) A person arriving in New Zealand is exempt from [clause 8](#LMS403374) if, until they depart from New Zealand, they remain on the airside of—
+
+- (a) the airport at which they arrive in New Zealand; and
+- (b) any other airport through which they transit.
+
+(2) Without limiting subclause (1), any transit passenger is exempt from [clause 8](#LMS403374).
+
+(3) However, a transit passenger who is given permission to enter New Zealand in accordance with [section 89(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440714) or [91](../../../act/public/2009/51-immigration-act-2009.md#DLM1440717) of the Immigration Act 2009 is not exempt from [clause 8](#LMS403374).
+
+(4) In this clause,—
+
+**airside**, of an airport, means any part of the airport that is inaccessible to the general public but that is accessible to international arriving or international transiting passengers
+
+**transit passenger** has the meaning given by [section 4](../../../act/public/2009/51-immigration-act-2009.md#DLM1440311) of the Immigration Act 2009.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439166"></a>
+
+#### 11 Diplomatic and consular officials, and New Zealand Defence Force
 
 The following persons arriving by air in New Zealand are exempt from [clause 8](#LMS403374):
 
-- (a) any person who is entitled to any immunity from jurisdiction by or under—
+- (a) a person who is entitled to any immunity from jurisdiction by or under—
   - (i) the [Diplomatic Privileges and Immunities Act 1968](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM387495) (other than a person referred to in [section 10D(2)(d)](../../../act/public/1968/36-diplomatic-privileges-and-immunities-act-1968.md#DLM388064) of that Act) or the [Consular Privileges and Immunities Act 1971](../../../act/public/1971/11-consular-privileges-and-immunities-act-1971.md#DLM397288); or
   - (ii) any order under either of those Acts:
-- (b) any person who is a member of the New Zealand Defence Force and returning from service outside New Zealand.
+- (b) a person who is a member of the New Zealand Defence Force and returning from service outside New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Clause 10(b): amended, at 11.59 pm on 4 October 2020, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 11: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS403379"></a>
-
-#### 11 Aircrew members who meet airside condition
-
-Any aircrew member arriving in New Zealand by air who meets the airside condition is exempt from [clause 8](#LMS403374).
-
-<details><summary>Amendment history</summary>
-
-- Clause 11: replaced, at 11.59 pm on 4 October 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-
-</details>
-
-<a id="LMS415124"></a>
-
-#### 11A Aircrew members who do not meet airside condition
-
-**Exemption generally if ordinarily resident**
-
-(1) Any aircrew member arriving in New Zealand by air who does not meet the airside condition, but is ordinarily resident in New Zealand, is exempt from [clause 8(3)](#LMS403374).
-
-**Exception: higher-risk route**
-
-(2) However, they are not exempt from [clause 8(3)](#LMS403374) if they have travelled on a higher-risk route within the 7 days immediately before that arrival.
-
-**Exception: failure to meet key safety standards**
-
-(3) They are also not exempt from [clause 8(3)](#LMS403374) if a medical officer of health determines (on the basis of information brought to that officer’s attention) that there are reasonable grounds to believe that, within the 7 days immediately before that arrival and while outside New Zealand, the aircrew member has failed to meet 1 or more of the key safety standards.
-
-(4) An aircrew member **meets the key safety standards** if, while outside New Zealand, they—
-
-- (a) wear personal protective equipment at all times (to the greatest extent practicable)—
-  - (i) while working in a role involving direct interaction with aircraft passengers; or
-  - (ii) while in any place other than on an aircraft or in a specified room at any accommodation where the aircrew member is staying; and
-- (b) maintain physical distancing from all other persons (to the greatest extent practicable) other than—
-  - (i) persons on an aircraft on which the crew member is working; or
-  - (ii) fellow crew members of the aircrew member; and
-- (c) meet the overseas airside condition after arriving in a country outside New Zealand if—
-  - (i) not staying in any accommodation before departing the country; or
-  - (ii) staying in any accommodation on the airside of an airport before departing the country; and
-- (d) travel as directly as practicable to any accommodation where they are staying; and
-- (e) meet the self-isolation standards at that accommodation until they are required to travel from it to carry out their duties as an aircrew member.
-
-(5) An aircrew member **meets the self-isolation standards** if—
-
-- (a) they do not leave their allocated room at any accommodation where they are staying except—
-  - (i) to preserve or protect their own or another person’s life, health, or safety in an emergency; or
-  - (ii) to access medical services; or
-  - (iii) to visit a specified room at that accommodation; and
-- (b) they do not permit any other persons to enter their allocated room except—
-  - (i) for medical, emergency, or law enforcement purposes; or
-  - (ii) fellow crew members of the aircrew member.
-
-(6) In this clause,—
-
-**fellow crew member**, of an aircrew member in a country outside New Zealand, means a person who is identified (along with the aircrew member) as being a crew member on the crew manifest for the aircraft on which both arrive in that country
-
-**specified room**, at the accommodation where an aircrew member is staying, means—
-
-- (a) the aircrew member’s allocated room at the accommodation; or
-- (b) the allocated room, at the accommodation, of a fellow crew member of the aircrew member.
-
-<details><summary>Amendment history</summary>
-
-- Clause 11A: inserted, at 11.59 pm on 4 October 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-
-</details>
-
-<a id="LMS415142"></a>
-
-#### 11B Medical attendants who meet airside condition
-
-The following persons arriving by air in New Zealand are exempt from [clause 8](#LMS403374) if they meet the airside condition:
-
-- (a) any person assisting, as a medical attendant, with a medical air transfer to New Zealand:
-- (b) any person arriving in New Zealand to assist, as a medical attendant, with a medical transfer from New Zealand.
-
-<details><summary>Amendment history</summary>
-
-- Clause 11B: inserted, at 11.59 pm on 4 October 2020, by [clause 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
-
-</details>
-
-<a id="LMS403383"></a>
+<a id="LMS439170"></a>
 
 #### 12 Crew of ship
 
-(1) Any person arriving by air in New Zealand who is a member of the crew of a ship is exempt from [clause 8](#LMS403374), subject to the following conditions:
+(1) A person arriving by air in New Zealand who is a member of the crew of a ship is exempt from [clause 8](#LMS403374), subject to the following conditions:
 
 - (a) immediately after leaving the airport at which the person arrives in New Zealand, the person must travel (whether by air or by any other form or forms of transport) to and then board the ship; and
 - (b) the ship must be scheduled to depart from New Zealand as soon as is reasonably practicable after the person boards the ship.
@@ -404,35 +330,257 @@ The following persons arriving by air in New Zealand are exempt from [clause 8](
 
 <details><summary>Amendment history</summary>
 
-- Clause 12(1)(a): amended, at 11.59 pm on 4 October 2020, by [clause 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 12: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS403384"></a>
+<a id="LMS439171"></a>
 
-#### 13 Designated persons
+#### 13 Arrivals from Antarctica
 
-Any person arriving by air in New Zealand who, immediately before the commencement of this order, was designated by the Director-General as critical to providing services to assist with the response to COVID-19 is exempt from [clause 8](#LMS403374).
+(1) A person arriving in New Zealand by air from Antarctica is exempt from [clause 8](#LMS403374) if the person is—
 
-<a id="LMS403387"></a>
+- (a) a member of, or associated with, a scientific programme or expedition under the auspices of a Contracting Party to the Antarctic Treaty (within the meaning of the [Antarctica Act 1960](../../../act/public/1960/47-antarctica-act-1960.md#DLM325093)); or
+- (b) a person to whom [section 5](../../../act/public/1960/47-antarctica-act-1960.md#DLM325218) of the Antarctica Act 1960 applies.
 
-#### 14 Minister may replace exemptions under clauses 11 to 13
+(2) However, the person is not exempt from [clause 8(2), (3), or (4)](#LMS403374) if a medical officer of health has assessed that there is a more than negligible risk that the group of arrivals from Antarctica to which the person belongs has been exposed to COVID-19 within 14 days before that arrival.
 
-(1) The Minister may make an exemption (a **replacement exemption**) under [clause 15](#LMS403388) that applies (with or without conditions) to a person, or class of persons, to whom a specified exemption applies.
-
-(2) A specified exemption ceases to apply to a person on the commencement of a replacement exemption that applies to the person or to a class of persons to which the person belongs.
-
-(3) In this clause, **specified exemption** means an exemption under [clause 11](#LMS403379), [11A](#LMS415124), [11B](#LMS415142), [12](#LMS403383), or [13](#LMS403384).
+(3) An assessment made before the person’s arrival does not have effect for the purposes of subclause (2) unless it is made no earlier than 7 days before that arrival.
 
 <details><summary>Amendment history</summary>
 
-- Clause 14(3): amended, at 11.59 pm on 4 October 2020, by [clause 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/273-covid-19-public-health-response-air-border-isolation-and-quarantine-and.md) of the COVID-19 Public Health Response (Air Border, Isolation and Quarantine, and Required Testing) Amendment Order 2020 (LI 2020/273).
+- Clause 13: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
 
-<a id="LMS403388"></a>
+<a id="LMS439172"></a>
 
-#### 15 Power for Minister to grant exemptions from this order
+#### 14 Aircraft turned back to New Zealand
+
+(1) A person arriving by air in New Zealand is exempt from [clause 8](#LMS403374) if the aircraft on which the person arrives did not land in a place outside New Zealand after it most recently departed from New Zealand (for example, it may have been necessary for the aircraft to return to New Zealand because of a mechanical fault).
+
+(2) However, this clause does not exempt the person from [clause 8](#LMS403374) if the person was in New Zealand for less than 14 days immediately before the aircraft’s most recent departure from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439173"></a>
+
+#### 15 Designated persons
+
+A person arriving by air in New Zealand who, immediately before the commencement of this order, was designated by the Director-General as critical to providing services to assist with the response to COVID-19 is exempt from [clause 8](#LMS403374).
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+### Exemptions relating to confirmed allocation only
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439175"></a>
+
+#### 16 Exemption under Isolation and Quarantine Order
+
+(1) A person who arrives in New Zealand by air is exempt from [clause 8(2A)](#LMS403374) if the person is exempt from any requirement for the person’s place of isolation or quarantine to be an MIQF because of an exemption made by or under the Isolation and Quarantine Order.
+
+(2) Nothing in this clause limits any other exemption from [clause 8(2A)](#LMS403374) that may be provided for by or under this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439176"></a>
+
+#### 17 Medical attendants
+
+The following persons arriving in New Zealand by air are exempt from [clause 8(2A)](#LMS403374):
+
+- (a) any person who is assisting, as a medical attendant, with a medical transfer to New Zealand:
+- (b) any person who is arriving in New Zealand to assist, as a medical attendant, with a medical transfer from New Zealand:
+- (c) any person who is returning from assisting, as a medical attendant, with a medical transfer from New Zealand and is ordinarily resident in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 17: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439177"></a>
+
+#### 18 Police escorts of extradited or deported persons
+
+A member of the New Zealand Police arriving in New Zealand by air is exempt from [clause 8(2A)](#LMS403374) if the member—
+
+- (a) is escorting a person in connection with that person’s extradition to New Zealand; or
+- (b) is returning from escorting a person in connection with that person’s deportation from New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 18: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439192"></a>
+
+### Subpart 3 Specified aircrew members
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+### Application
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439181"></a>
+
+#### 19 Application of subpart
+
+(1) This subpart applies to an aircrew member (a **specified aircrew member**) arriving in New Zealand by air who is ordinarily resident in New Zealand.
+
+(2) This subpart does not apply to a specified aircrew member to whom [clause 10(1)](#LMS439165) or [13](#LMS439171) applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 19: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439183"></a>
+
+#### 20 Exemption from requirement for confirmed allocation
+
+A specified aircrew member is exempt from [clause 8(2A)](#LMS403374).
+
+<details><summary>Amendment history</summary>
+
+- Clause 20: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439184"></a>
+
+#### 21 Exemption from requirement to be isolated or quarantined
+
+(1) A specified aircrew member is exempt from [clause 8(3)](#LMS403374) if a suitably qualified health practitioner responsible for the medical examination and testing of the member under clause 8(2) is satisfied that the member is at a low risk of having or transmitting COVID-19.
+
+(2) The exemption provided for in this clause does not apply in the circumstances set out in [clauses 22 to 25](#LMS439186).
+
+<details><summary>Amendment history</summary>
+
+- Clause 21: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+### Exceptions to exemption from requirement to be isolated or quarantined
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439186"></a>
+
+#### 22 Higher-risk route
+
+A specified aircrew member is not exempt from [clause 8(3)](#LMS403374) if they have travelled on a higher-risk route within the 7 days immediately before arriving in New Zealand by air.
+
+<details><summary>Amendment history</summary>
+
+- Clause 22: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439187"></a>
+
+#### 23 Pilots returning from flight simulator training
+
+A specified aircrew member is not exempt from [clause 8(3)](#LMS403374) if they are returning from a period of flight simulator training in a country outside New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Clause 23: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439189"></a>
+
+#### 24 Absences of at least 7 days or overseas domestic travel
+
+(1) A specified aircrew member is not exempt from [clause 8(3)](#LMS403374) if they—
+
+- (a) were outside New Zealand for a continuous period of at least 7 days immediately before arriving in New Zealand by air; or
+- (b) have travelled domestically outside New Zealand within the 7 days immediately before arriving in New Zealand by air.
+
+(2) A specified aircrew member **travels domestically outside New Zealand** if—
+
+- (a) they travel by aircraft on a domestic route in a country outside New Zealand; and
+- (b) there are other persons travelling on the aircraft who are not—
+  - (i) the pilot or a co-pilot of the aircraft; or
+  - (ii) a person who works as a pilot, co-pilot, or flight attendant for the same airline as the aircrew member.
+
+<details><summary>Amendment history</summary>
+
+- Clause 24: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439191"></a>
+
+#### 25 Failure to meet key safety standards
+
+(1) A specified aircrew member is not exempt from [clause 8(3)](#LMS403374) if a medical officer of health determines (on the basis of information brought to that officer’s attention) that there are reasonable grounds to believe that, within the 7 days immediately before arriving in New Zealand by air and while outside New Zealand, the aircrew member has failed to meet 1 or more of the key safety standards.
+
+(2) The **key safety standards** are set out in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/241-covid-19-public-health-response-isolation-and-quarantine-order-2020.md) of Schedule 2 of the Isolation and Quarantine Order.
+
+(3) For the purposes of this clause, a reference in that Part to a relevant crew member is to be treated as if it were a reference to a specified aircrew member.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439199"></a>
+
+### Subpart 4 Powers to grant exemptions
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS439193"></a>
+
+#### 26 Power for Minister to grant exemptions from this order
 
 (1) The Minister may exempt any person or class of persons from the requirement to comply with any provision of this order or the application of any provision of this order if the Minister is satisfied that—
 
@@ -441,34 +589,248 @@ Any person arriving by air in New Zealand who, immediately before the commenceme
 
 (2) The Minister may impose conditions on the exemption as the Minister considers necessary.
 
-(2A) The Minister must take into account the advice of the Director-General when deciding—
+(3) The Minister must take into account the advice of the Director-General when deciding—
 
 - (a) whether to grant an exemption; and
 - (b) what (if any) conditions to impose on an exemption.
 
-(3) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
+(4) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
 
-(4) An exemption for any class of persons must—
+(5) An exemption for any class of persons must—
 
 - (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
 - (b) be notified in the *Gazette*.
 
 <details><summary>Amendment history</summary>
 
-- Clause 15(1)(b): amended, at 11.59 pm on 20 September 2020, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
-- Clause 15(2A): inserted, at 11.59 pm on 20 September 2020, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/254-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order 2020 (LI 2020/254).
+- Clause 26: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
 
 </details>
+
+<a id="LMS439198"></a>
+
+#### 27 Power for Director-General to grant exemptions from this order to emergency workers
+
+(1) The Director-General may exempt any person or class of persons arriving in Zealand for the purposes of assisting in the response to an emergency in respect of which a state of emergency is declared.
+
+(2) The Director-General must be satisfied that—
+
+- (a) the exemption is necessary or desirable in order to promote the purposes of the Act or the purposes of this order; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters giving rise to the exemption; and
+- (c) based on the advice of the National Emergency Management Agency, the person or class of persons is critical to assisting in the response to the emergency.
+
+(3) The Director-General may impose conditions on the exemption as the Director-General considers necessary.
+
+(4) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
+
+(5) An exemption for any class of persons must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+(6) In this clause,—
+
+**emergency** includes an emergency that may occur
+
+**state of emergency** has the meaning given by the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md).
+
+<details><summary>Amendment history</summary>
+
+- Clause 27: inserted, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS403389"></a>
+
+## Part 3 Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Part 3: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+### Airside conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS415136"></a>
+
+#### 8A Airside condition
+
+<details><summary>Amendment history</summary>
+
+- Clause 8A: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS415138"></a>
+
+#### 8B Overseas airside condition
+
+<details><summary>Amendment history</summary>
+
+- Clause 8B: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+### Designation of higher-risk routes
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS415140"></a>
+
+#### 8C Designation of higher-risk routes
+
+<details><summary>Amendment history</summary>
+
+- Clause 8C: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+<a id="LMS403377"></a>
+
+#### 9 Transit passengers
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403378"></a>
+
+#### 10 Diplomatic and consular officials, and New Zealand Defence Force
+
+<details><summary>Amendment history</summary>
+
+- Clause 10: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403379"></a>
+
+#### 11 Aircrew members who meet airside condition
+
+<details><summary>Amendment history</summary>
+
+- Clause 11: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS415124"></a>
+
+#### 11A Aircrew members who do not meet airside condition
+
+<details><summary>Amendment history</summary>
+
+- Clause 11A: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS415142"></a>
+
+#### 11B Medical attendants who meet airside condition
+
+<details><summary>Amendment history</summary>
+
+- Clause 11B: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403383"></a>
+
+#### 12 Crew of ship
+
+<details><summary>Amendment history</summary>
+
+- Clause 12: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403384"></a>
+
+#### 13 Designated persons
+
+<details><summary>Amendment history</summary>
+
+- Clause 13: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403387"></a>
+
+#### 14 Minister may replace exemptions under clauses 11 to 13
+
+<details><summary>Amendment history</summary>
+
+- Clause 14: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS403388"></a>
+
+#### 15 Power for Minister to grant exemptions from this order
+
+<details><summary>Amendment history</summary>
+
+- Clause 15: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS403396"></a>
 
 ## Part 4 Revocation and consequential amendments
 
+<details><summary>Amendment history</summary>
+
+- Part 4: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
 <a id="LMS403390"></a>
 
 #### 16 Revocation
-
-The [COVID-19 Public Health Response (Air Border) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/120-covid-19-public-health-response-air-border-order-2020.md) (LI 2020/120) is revoked.
 
 2020-09-06
 
@@ -476,31 +838,31 @@ The [COVID-19 Public Health Response (Air Border) Order 2020](https://github.com
 
 at 11.59 pm on 6 September 2020
 
+<details><summary>Amendment history</summary>
+
+- Clause 16: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
+
 <a id="LMS403395"></a>
 
 #### 17 Consequential amendments to COVID-19 Public Health Response (Alert Level Requirements) Order 2020
-
-(1) This clause amends the [COVID-19 Public Health Response (Alert Level Requirements) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md).
-
-(2) Replace [clause 29(q)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md) with:
-
-> - (q) to people while they are required to be in isolation or quarantine in accordance with either of the following:
->   - (i) the Isolation and Quarantine Order:
->   - (ii) the Maritime Border Order:
-
-(3) In [clause 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md), insert as subclause (2):
-
-> (2) In this clause,—
->
-> **Isolation and Quarantine Order** means the COVID-19 Public Health Response (Isolation and Quarantine) Order 2020
->
-> **Maritime Border Order** means the COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020.
 
 2020-09-06
 
 [COVID-19 Public Health Response (Alert Level Requirements) Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/231-covid-19-public-health-response-alert-level-requirements-order-2020.md)
 
 at 11.59 pm on 6 September 2020
+
+<details><summary>Amendment history</summary>
+
+- Clause 17: revoked, at 11.59 pm on 20 December 2020, by [clause 7](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437666) of the COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="LMS403399"></a>
 
@@ -537,6 +899,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [Part 1](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437667)
 
 [COVID-19 Public Health Response (Air Border) Order (No 2) Amendment Order 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/280-covid-19-public-health-response-air-border-order-no-2-amendment-order-2020.md) (LI 2020/280)
 
