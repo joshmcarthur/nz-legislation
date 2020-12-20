@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2020-06-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2020-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 June 2020
+**Version as at:** 20 December 2020
 
 Catherine A Tizard, Governor-General
 
@@ -1958,24 +1958,6 @@ A licensed dealer is not entitled to receive compensation in their capacity as a
 
 #### 28WA Certain provisions not to apply to other specified persons
 
-(1) In addition to the transitional provision in [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act, the following persons do not commit an offence under [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), or [50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act for the continued possession of a prohibited item:
-
-- (a) a person referred to in [regulation 28L(1), (3), or (4A)](#LMS215944) who, during the amnesty period, applied for the following in respect of the prohibited item and has not, before the close of 20 November 2019, received notification from a member of the Police as to whether their application has been approved or declined:
-  - (i) an endorsement to be made on their firearms licence under [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permitting them to possess a prohibited firearm or prohibited magazine in their capacity as an exempt person; or
-  - (ii) a permit issued under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act to possess the prohibited firearm or prohibited magazine:
-- (b) a person who, before the end of the amnesty period, applied for compensation under [regulation 28L(2), (4), or (4B)](#LMS215944) in respect of the prohibited item and a member of the Police has agreed to collect that item:
-- (c) a person referred to in [regulation 28LB(4)](#LMS289359):
-- (d) a person who, before the end of the amnesty period, applied under [regulation 28P](#LMS215946) to have the amount of compensation for the item determined by the Commissioner and has not, by the close of 20 November 2019, received written notice of the Commissioner's determination:
-- (e) a licensed dealer who, before the end of the amnesty period, applied for compensation under [regulation 28R(2)](#LMS216052) in respect of the prohibited item and a member of the Police has agreed to collect that item:
-- (f) a licensed dealer to whom [regulation 28RA](#LMS289473) applies:
-- (g) a person who, before the end of the amnesty period, arranges with an approved gunsmith under [regulation 28U](#LMS216072) to have a firearm and its non-detachable magazine or magazines converted to non-prohibited items and who,—
-  - (i) after 20 November 2019, receives notification from the gunsmith that the modification to the firearm cannot in fact be made; or
-  - (ii) is, at the end of the amnesty period, still in possession of the items before they have been delivered to, or collected by, the gunsmith.
-
-(2) Subclause (1) is subject to the conditions set out in [regulation 28G](#LMS215938), and the references in regulation 28G(1) to the amnesty period must be read as references to the period beginning at 3 pm on 21 March 2019 and ending on 20 December 2020.
-
-(3) This regulation ceases to have effect on 20 December 2020.
-
 2020-12-20
 
 [Arms Regulations 1992](#DLM168888)
@@ -1984,9 +1966,11 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 <details><summary>Amendment history</summary>
 
-- Regulation 28WA: inserted, on 29 November 2019, by [regulation 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 28WA: revoked, on 20 December 2020, by regulation 28WA(3).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS216087"></a>
 
@@ -2335,5 +2319,7 @@ Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-cor
 [Arms Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/466-arms-amendment-regulations-1998.md) (SR 1998/466)
 
 [Arms Amendment Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/155-arms-amendment-regulations-1998.md) (SR 1998/155)
+
+Arms Regulations 1992 (SR 1992/346): [regulation 28WA(3)](#LMS289567)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942)
