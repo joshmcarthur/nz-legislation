@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2020-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 24 December 2020
 
 **Former title:** District Courts Rules 2014
 
@@ -10924,7 +10924,7 @@ A person who becomes a defendant to a proceeding by being served under a directi
 - (a) [sections 3](../../../act/public/1955/93-adoption-act-1955.md#DLM293128), [8](../../../act/public/1955/93-adoption-act-1955.md#DLM293149), [12](../../../act/public/1955/93-adoption-act-1955.md#DLM293166), [13](../../../act/public/1955/93-adoption-act-1955.md#DLM293169), and [20](../../../act/public/1955/93-adoption-act-1955.md#DLM293308) of the Adoption Act 1955:
 - (b) [sections 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md), of the Alcoholism and Drug Addiction Act 1966:
 - (c) [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276) (other than a proceeding to enforce an award by way of action—*see* [rule 20.101](#DLM4891244)):
-- (d) [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
+- (d) sections [62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), [63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md), and [65](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983:
 - (e) [Auctioneers Act 1928](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1928/29-auctioneers-act-1928.md):
 - (f) [sections 126](../../../act/public/2004/72-building-act-2004.md#DLM307302), [130](../../../act/public/2004/72-building-act-2004.md#DLM307306), [156](../../../act/public/2004/72-building-act-2004.md#DLM307340), [158](../../../act/public/2004/72-building-act-2004.md#DLM307342), [227](../../../act/public/2004/72-building-act-2004.md#DLM307876), [330](../../../act/public/2004/72-building-act-2004.md#DLM308657), and [381](../../../act/public/2004/72-building-act-2004.md#DLM309033) of the Building Act 2004:
 - (g) [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
@@ -10958,6 +10958,7 @@ SR 2009/257 [r 6.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 <details><summary>Amendment history</summary>
 
+- Rule 20.13(1)(d): replaced, on 24 December 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
 - Rule 20.13(1)(o): amended, on 4 January 2017, by [section 20(1)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
 - Rule 20.13(1)(r): revoked, on 14 August 2018, by [section 38](../../../act/public/2018/22-minors-court-consent-to-relationships-legislation-act-2018.md#LMS25422) of the Minors (Court Consent to Relationships) Legislation Act 2018 (2018 No 22).
 - Rule 20.13(1)(x): revoked, on 4 January 2017, by [section 20(2)](../../../act/public/2016/35-health-protection-amendment-act-2016.md#DLM6459818) of the Health (Protection) Amendment Act 2016 (2016 No 35).
@@ -19066,6 +19067,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 [District Court (Contempt of Court) Amendment Rules 2020](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355385) (LI 2020/123)
 
