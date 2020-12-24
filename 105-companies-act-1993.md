@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 24 December 2020
 
 **Assent:** 28 September 1993
 
@@ -17809,6 +17809,7 @@ A person who wishes to rely on a provision of this schedule in a proceeding for,
 <details><summary>Amendment history</summary>
 
 - Schedule 13 clause 3: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 13 clause 3(3)(b): 31 October 2021 is prescribed as the last date on which an entity may enter into BDH, on 24 December 2020, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) of the Companies (COVID-19—Business Debt Hibernation) Regulations 2020 (LI 2020/294).
 
 </details>
 
@@ -17966,6 +17967,7 @@ A person who wishes to rely on a provision of this schedule in a proceeding for,
 <details><summary>Amendment history</summary>
 
 - Schedule 13 clause 5: inserted, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Schedule 13 clause 5(2)(c): 31 July 2022 is the date prescribed for the purposes of clause 5(2)(c) of Schedule 13, on 24 December 2020, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) of the Companies (COVID-19—Business Debt Hibernation) Regulations 2020 (LI 2020/294).
 
 </details>
 
@@ -19430,6 +19432,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Companies (COVID-19—Business Debt Hibernation) Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) (LI 2020/294)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
