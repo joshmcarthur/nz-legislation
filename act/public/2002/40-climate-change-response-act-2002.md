@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2020-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 31 December 2020
 
 **Assent:** 18 November 2002
 
@@ -14413,13 +14413,19 @@ United Kingdom of Great Britain and Northern Ireland
 
 United States of America
 
-<a id="DLM160087"></a>
+<a id="LMS440279"></a>
 
 ## Schedule 2 Kyoto Protocol to the United Nations Framework Convention on Climate Change
 
 [s 4](#DLM158592)
 
-*The Parties to this Protocol,*
+<details><summary>Amendment history</summary>
+
+- Schedule 2: replaced, on 31 December 2020, by [clause 4](../../../secondary-legislation/pco-drafted/2020/301-climate-change-kyoto-protocol-order-2020.md#LMS431054) of the Climate Change (Kyoto Protocol) Order 2020 (LI 2020/301).
+
+</details>
+
+*The Parties to this Protocol*,
 
 *Being* Parties to the United Nations Framework Convention on Climate Change, hereinafter referred to as “the Convention”,
 
@@ -14429,11 +14435,11 @@ United States of America
 
 *Being guided* by Article 3 of the Convention,
 
-*Pursuant to* the Berlin Mandate adopted by decision 1/CP.1 of the Conference of the Parties to the Convention at its first session,
+*Pursuant* to the Berlin Mandate adopted by decision 1/CP.1 of the Conference of the Parties to the Convention at its first session,
 
 Have agreed as follows:
 
-<a id="DLM2481843"></a>
+<a id="LMS440249"></a>
 
 ### Article 1
 
@@ -14447,7 +14453,7 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
 - (6.) “Party” means, unless the context otherwise indicates, a Party to this Protocol.
 - (7.) “Party included in Annex I” means a Party included in Annex I to the Convention, as may be amended, or a Party which has made a notification under Article 4, paragraph 2(g), of the Convention.
 
-<a id="DLM2481844"></a>
+<a id="LMS440250"></a>
 
 ### Article 2
 
@@ -14466,37 +14472,45 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
 - (3.) The Parties included in Annex I shall strive to implement policies and measures under this Article in such a way as to minimize adverse effects, including the adverse effects of climate change, effects on international trade, and social, environmental and economic impacts on other Parties, especially developing country Parties and in particular those identified in Article 4, paragraphs 8 and 9, of the Convention, taking into account Article 3 of the Convention. The Conference of the Parties serving as the meeting of the Parties to this Protocol may take further action, as appropriate, to promote the implementation of the provisions of this paragraph.
 - (4.) The Conference of the Parties serving as the meeting of the Parties to this Protocol, if it decides that it would be beneficial to coordinate any of the policies and measures in paragraph 1(a) above, taking into account different national circumstances and potential effects, shall consider ways and means to elaborate the coordination of such policies and measures.
 
-<a id="DLM2481845"></a>
+<a id="LMS440251"></a>
 
 ### Article 3
 
 - (1.) The Parties included in Annex I shall, individually or jointly, ensure that their aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A do not exceed their assigned amounts, calculated pursuant to their quantified emission limitation and reduction commitments inscribed in Annex B and in accordance with the provisions of this Article, with a view to reducing their overall emissions of such gases by at least 5 per cent below 1990 levels in the commitment period 2008 to 2012.
+- (1 bis.) The Parties included in Annex I shall, individually or jointly, ensure that their aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A do not exceed their assigned amounts, calculated pursuant to their quantified emission limitation and reduction commitments inscribed in the third column of the table contained in Annex B and in accordance with the provisions of this Article, with a view to reducing their overall emissions of such gases by at least 18 per cent below 1990 levels in the commitment period 2013 to 2020.
+- (1 ter.) A Party included in Annex B may propose an adjustment to decrease the percentage inscribed in the third column of Annex B of its quantified emission limitation and reduction commitment inscribed in the third column of the table contained in Annex B. A proposal for such an adjustment shall be communicated to the Parties by the secretariat at least three months before the meeting of the Conference of the Parties serving as the meeting of the Parties to this Protocol at which it is proposed for adoption.
+- (1 quater.) An adjustment proposed by a Party included in Annex I to increase the ambition of its quantified emission limitation and reduction commitment in accordance with Article 3, paragraph 1 ter, above shall be considered adopted by the Conference of the Parties serving as the meeting of the Parties to this Protocol unless more than three-fourths of the Parties present and voting object to its adoption. The adopted adjustment shall be communicated by the secretariat to the Depositary, who shall circulate it to all Parties, and shall enter into force on 1 January of the year following the communication by the Depositary. Such adjustments shall be binding upon Parties.
 - (2.) Each Party included in Annex I shall, by 2005, have made demonstrable progress in achieving its commitments under this Protocol.
 - (3.) The net changes in greenhouse gas emissions by sources and removals by sinks resulting from direct human-induced land-use change and forestry activities, limited to afforestation, reforestation and deforestation since 1990, measured as verifiable changes in carbon stocks in each commitment period, shall be used to meet the commitments under this Article of each Party included in Annex I. The greenhouse gas emissions by sources and removals by sinks associated with those activities shall be reported in a transparent and verifiable manner and reviewed in accordance with Articles 7 and 8.
 - (4.) Prior to the first session of the Conference of the Parties serving as the meeting of the Parties to this Protocol, each Party included in Annex I shall provide, for consideration by the Subsidiary Body for Scientific and Technological Advice, data to establish its level of carbon stocks in 1990 and to enable an estimate to be made of its changes in carbon stocks in subsequent years. The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session or as soon as practicable thereafter, decide upon modalities, rules and guidelines as to how, and which, additional human-induced activities related to changes in greenhouse gas emissions by sources and removals by sinks in the agricultural soils and the land-use change and forestry categories shall be added to, or subtracted from, the assigned amounts for Parties included in Annex I, taking into account uncertainties, transparency in reporting, verifiability, the methodological work of the Intergovernmental Panel on Climate Change, the advice provided by the Subsidiary Body for Scientific and Technological Advice in accordance with Article 5 and the decisions of the Conference of the Parties. Such a decision shall apply in the second and subsequent commitment periods. A Party may choose to apply such a decision on these additional human-induced activities for its first commitment period, provided that these activities have taken place since 1990.
 - (5.) The Parties included in Annex I undergoing the process of transition to a market economy whose base year or period was established pursuant to decision 9/CP.2 of the Conference of the Parties at its second session shall use that base year or period for the implementation of their commitments under this Article. Any other Party included in Annex I undergoing the process of transition to a market economy which has not yet submitted its first national communication under Article 12 of the Convention may also notify the Conference of the Parties serving as the meeting of the Parties to this Protocol that it intends to use an historical base year or period other than 1990 for the implementation of its commitments under this Article. The Conference of the Parties serving as the meeting of the Parties to this Protocol shall decide on the acceptance of such notification.
 - (6.) Taking into account Article 4, paragraph 6, of the Convention, in the implementation of their commitments under this Protocol other than those under this Article, a certain degree of flexibility shall be allowed by the Conference of the Parties serving as the meeting of the Parties to this Protocol to the Parties included in Annex I undergoing the process of transition to a market economy.
 - (7.) In the first quantified emission limitation and reduction commitment period, from 2008 to 2012, the assigned amount for each Party included in Annex I shall be equal to the percentage inscribed for it in Annex B of its aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A in 1990, or the base year or period determined in accordance with paragraph 5 above, multiplied by five. Those Parties included in Annex I for whom land-use change and forestry constituted a net source of greenhouse gas emissions in 1990 shall include in their 1990 emissions base year or period the aggregate anthropogenic carbon dioxide equivalent emissions by sources minus removals by sinks in 1990 from land-use change for the purposes of calculating their assigned amount.
-- (8.) Any Party included in Annex I may use 1995 as its base year for hydrofluorocarbons, perfluorocarbons and sulphur hexafluoride, for the purposes of the calculation referred to in paragraph 7 above.
+- (7 bis.) In the second quantified emission limitation and reduction commitment period, from 2013 to 2020, the assigned amount for each Party included in Annex I shall be equal to the percentage inscribed for it in the third column of the table contained in Annex B of its aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A in 1990, or the base year or period determined in accordance with paragraph 5 above, multiplied by eight. Those Parties included in Annex I for whom land-use change and forestry constituted a net source of greenhouse gas emissions in 1990 shall include in their 1990 emissions base year or period the aggregate anthropogenic carbon dioxide equivalent emissions by sources minus removals by sinks in 1990 from land-use change for the purposes of calculating their assigned amount.
+- (7 ter.) Any positive difference between the assigned amount of the second commitment period for a Party included in the Annex I and average annual emissions for the first three years of the preceding commitment period multiplied by eight shall be transferred to the cancellation account of that Party.
+- (8.) Any Party included in Annex I may use 1995 as its base year for hydrofluorocarbons, perfluorocarbons and sulphur hexafluoride, for the purposes of the calculations referred to in paragraph 7 and 7 bis above.
+- (8 bis.) Any Party included in Annex I may use 1995 or 2000 as its base year for nitrogen trifluoride for the purposes of the calculation referred to in paragraph 7 bis above.
 - (9.) Commitments for subsequent periods for Parties included in Annex I shall be established in amendments to Annex B to this Protocol, which shall be adopted in accordance with the provisions of Article 21, paragraph 7. The Conference of the Parties serving as the meeting of the Parties to this Protocol shall initiate the consideration of such commitments at least seven years before the end of the first commitment period referred to in paragraph 1 above.
 - (10.) Any emission reduction units, or any part of an assigned amount, which a Party acquires from another Party in accordance with the provisions of Article 6 or of Article 17 shall be added to the assigned amount for the acquiring Party.
 - (11.) Any emission reduction units, or any part of an assigned amount, which a Party transfers to another Party in accordance with the provisions of Article 6 or of Article 17 shall be subtracted from the assigned amount for the transferring Party.
 - (12.) Any certified emission reductions which a Party acquires from another Party in accordance with the provisions of Article 12 shall be added to the assigned amount for the acquiring Party.
+- (12 bis.) Any units generated from market-based mechanisms to be established under the Convention or its instruments may be used by Parties included in Annex I to assist them in achieving compliance with their quantified emission limitation and reduction commitments under Article 3. Any such units which a Party acquires from another Party to the Convention shall be added to the assigned amount for the acquiring Party and subtracted from the quantity of units held by the transferring Party.
+- (12 ter.) The Conference of the Parties serving as the meeting of the Parties to this Protocol shall ensure that, where units from approved activities under market-based mechanisms referred to in paragraph 12 bis above are used by Parties included in Annex I to assist them in achieving compliance with their quantified emission limitation and reduction commitments under Article 3, a share of these units is used to cover administrative expenses, as well as to assist developing country Parties that are particularly vulnerable to the adverse effects of climate change to meet the costs of adaptation if these units are acquired under Article 17.
 - (13.) If the emissions of a Party included in Annex I in a commitment period are less than its assigned amount under this Article, this difference shall, on request of that Party, be added to the assigned amount for that Party for subsequent commitment periods.
 - (14.) Each Party included in Annex I shall strive to implement the commitments mentioned in paragraph 1 above in such a way as to minimize adverse social, environmental and economic impacts on developing country Parties, particularly those identified in Article 4, paragraphs 8 and 9, of the Convention. In line with relevant decisions of the Conference of the Parties on the implementation of those paragraphs, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session, consider what actions are necessary to minimize the adverse effects of climate change and/or the impacts of response measures on Parties referred to in those paragraphs. Among the issues to be considered shall be the establishment of funding, insurance and transfer of technology.
 
-<a id="DLM2481846"></a>
+<a id="LMS440252"></a>
 
 ### Article 4
 
 - (1.) Any Parties included in Annex I that have reached an agreement to fulfil their commitments under Article 3 jointly, shall be deemed to have met those commitments provided that their total combined aggregate anthropogenic carbon dioxide equivalent emissions of the greenhouse gases listed in Annex A do not exceed their assigned amounts calculated pursuant to their quantified emission limitation and reduction commitments inscribed in Annex B and in accordance with the provisions of Article 3. The respective emission level allocated to each of the Parties to the agreement shall be set out in that agreement.
-- (2.) The Parties to any such agreement shall notify the secretariat of the terms of the agreement on the date of deposit of their instruments of ratification, acceptance or approval of this Protocol, or accession thereto. The secretariat shall in turn inform the Parties and signatories to the Convention of the terms of the agreement.
-- (3.) Any such agreement shall remain in operation for the duration of the commitment period specified in Article 3, paragraph 7.
+- (2.) The Parties to any such agreement shall notify the secretariat of the terms of the agreement on the date of deposit of their instruments of ratification, acceptance or approval of this Protocol, or accession thereto, or on the date of deposit of their instruments of acceptance of any amendment to Annex B pursuant to Article 3, paragraph 9. The secretariat shall in turn inform the Parties and signatories to the Convention of the terms of the agreement.
+- (3.) Any such agreement shall remain in operation for the duration of the commitment period specified in Article 3 to which it relates.
 - (4.) If Parties acting jointly do so in the framework of, and together with, a regional economic integration organization, any alteration in the composition of the organization after adoption of this Protocol shall not affect existing commitments under this Protocol. Any alteration in the composition of the organization shall only apply for the purposes of those commitments under Article 3 that are adopted subsequent to that alteration.
 - (5.) In the event of failure by the Parties to such an agreement to achieve their total combined level of emission reductions, each Party to that agreement shall be responsible for its own level of emissions set out in the agreement.
 - (6.) If Parties acting jointly do so in the framework of, and together with, a regional economic integration organization which is itself a Party to this Protocol, each member State of that regional economic integration organization individually, and together with the regional economic integration organization acting in accordance with Article 24, shall, in the event of failure to achieve the total combined level of emission reductions, be responsible for its level of emissions as notified in accordance with this Article.
 
-<a id="DLM2481847"></a>
+<a id="LMS440253"></a>
 
 ### Article 5
 
@@ -14504,7 +14518,7 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
 - (2.) Methodologies for estimating anthropogenic emissions by sources and removals by sinks of all greenhouse gases not controlled by the Montreal Protocol shall be those accepted by the Intergovernmental Panel on Climate Change and agreed upon by the Conference of the Parties at its third session. Where such methodologies are not used, appropriate adjustments shall be applied according to methodologies agreed upon by the Conference of the Parties serving as the meeting of the Parties to this Protocol at its first session. Based on the work of, *inter alia*, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise such methodologies and adjustments, taking fully into account any relevant decisions by the Conference of the Parties. Any revision to methodologies or adjustments shall be used only for the purposes of ascertaining compliance with commitments under Article 3 in respect of any commitment period adopted subsequent to that revision.
 - (3.) The global warming potentials used to calculate the carbon dioxide equivalence of anthropogenic emissions by sources and removals by sinks of greenhouse gases listed in Annex A shall be those accepted by the Intergovernmental Panel on Climate Change and agreed upon by the Conference of the Parties at its third session. Based on the work of, *inter alia*, the Intergovernmental Panel on Climate Change and advice provided by the Subsidiary Body for Scientific and Technological Advice, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall regularly review and, as appropriate, revise the global warming potential of each such greenhouse gas, taking fully into account any relevant decisions by the Conference of the Parties. Any revision to a global warming potential shall apply only to commitments under Article 3 in respect of any commitment period adopted subsequent to that revision.
 
-<a id="DLM2481848"></a>
+<a id="LMS440254"></a>
 
 ### Article 6
 
@@ -14517,7 +14531,7 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
 - (3.) A Party included in Annex I may authorize legal entities to participate, under its responsibility, in actions leading to the generation, transfer or acquisition under this Article of emission reduction units.
 - (4.) If a question of implementation by a Party included in Annex I of the requirements referred to in this Article is identified in accordance with the relevant provisions of Article 8, transfers and acquisitions of emission reduction units may continue to be made after the question has been identified, provided that any such units may not be used by a Party to meet its commitments under Article 3 until any issue of compliance is resolved.
 
-<a id="DLM2481849"></a>
+<a id="LMS440255"></a>
 
 ### Article 7
 
@@ -14526,7 +14540,7 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
 - (3.) Each Party included in Annex I shall submit the information required under paragraph 1 above annually, beginning with the first inventory due under the Convention for the first year of the commitment period after this Protocol has entered into force for that Party. Each such Party shall submit the information required under paragraph 2 above as part of the first national communication due under the Convention after this Protocol has entered into force for it and after the adoption of guidelines as provided for in paragraph 4 below. The frequency of subsequent submission of information required under this Article shall be determined by the Conference of the Parties serving as the meeting of the Parties to this Protocol, taking into account any timetable for the submission of national communications decided upon by the Conference of the Parties.
 - (4.) The Conference of the Parties serving as the meeting of the Parties to this Protocol shall adopt at its first session, and review periodically thereafter, guidelines for the preparation of the information required under this Article, taking into account guidelines for the preparation of national communications by Parties included in Annex I adopted by the Conference of the Parties. The Conference of the Parties serving as the meeting of the Parties to this Protocol shall also, prior to the first commitment period, decide upon modalities for the accounting of assigned amounts.
 
-<a id="DLM2481850"></a>
+<a id="LMS440256"></a>
 
 ### Article 8
 
@@ -14539,14 +14553,14 @@ For the purposes of this Protocol, the definitions contained in Article 1 of the
   - (b) Those questions of implementation listed by the secretariat under paragraph 3 above, as well as any questions raised by Parties.
 - (6.) Pursuant to its consideration of the information referred to in paragraph 5 above, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall take decisions on any matter required for the implementation of this Protocol.
 
-<a id="DLM2481851"></a>
+<a id="LMS440257"></a>
 
 ### Article 9
 
 - (1.) The Conference of the Parties serving as the meeting of the Parties to this Protocol shall periodically review this Protocol in the light of the best available scientific information and assessments on climate change and its impacts, as well as relevant technical, social and economic information. Such reviews shall be coordinated with pertinent reviews under the Convention, in particular those required by Article 4, paragraph 2(d), and Article 7, paragraph 2(a), of the Convention. Based on these reviews, the Conference of the Parties serving as the meeting of the Parties to this Protocol shall take appropriate action.
 - (2.) The first review shall take place at the second session of the Conference of the Parties serving as the meeting of the Parties to this Protocol. Further reviews shall take place at regular intervals and in a timely manner.
 
-<a id="DLM2481852"></a>
+<a id="LMS440258"></a>
 
 ### Article 10
 
@@ -14562,7 +14576,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 - (f) Include in their national communications information on programmes and activities undertaken pursuant to this Article in accordance with relevant decisions of the Conference of the Parties; and
 - (g) Give full consideration, in implementing the commitments under this Article, to Article 4, paragraph 8, of the Convention.
 
-<a id="DLM2481853"></a>
+<a id="LMS440259"></a>
 
 ### Article 11
 
@@ -14575,7 +14589,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 
 - (3.) The developed country Parties and other developed Parties in Annex II to the Convention may also provide, and developing country Parties avail themselves of, financial resources for the implementation of Article 10, through bilateral, regional and other multilateral channels.
 
-<a id="DLM2481854"></a>
+<a id="LMS440260"></a>
 
 ### Article 12
 
@@ -14595,7 +14609,7 @@ All Parties, taking into account their common but differentiated responsibilitie
 - (9.) Participation under the clean development mechanism, including in activities mentioned in paragraph 3(a) above and in the acquisition of certified emission reductions, may involve private and/or public entities, and is to be subject to whatever guidance may be provided by the executive board of the clean development mechanism.
 - (10.) Certified emission reductions obtained during the period from the year 2000 up to the beginning of the first commitment period can be used to assist in achieving compliance in the first commitment period.
 
-<a id="DLM2481855"></a>
+<a id="LMS440261"></a>
 
 ### Article 13
 
@@ -14618,14 +14632,14 @@ All Parties, taking into account their common but differentiated responsibilitie
 - (7.) Extraordinary sessions of the Conference of the Parties serving as the meeting of the Parties to this Protocol shall be held at such other times as may be deemed necessary by the Conference of the Parties serving as the meeting of the Parties to this Protocol, or at the written request of any Party, provided that, within six months of the request being communicated to the Parties by the secretariat, it is supported by at least one third of the Parties.
 - (8.) The United Nations, its specialized agencies and the International Atomic Energy Agency, as well as any State member thereof or observers thereto not party to the Convention, may be represented at sessions of the Conference of the Parties serving as the meeting of the Parties to this Protocol as observers. Any body or agency, whether national or international, governmental or non-governmental, which is qualified in matters covered by this Protocol and which has informed the secretariat of its wish to be represented at a session of the Conference of the Parties serving as the meeting of the Parties to this Protocol as an observer, may be so admitted unless at least one third of the Parties present object. The admission and participation of observers shall be subject to the rules of procedure, as referred to in paragraph 5 above.
 
-<a id="DLM2481856"></a>
+<a id="LMS440262"></a>
 
 ### Article 14
 
 - (1.) The secretariat established by Article 8 of the Convention shall serve as the secretariat of this Protocol.
 - (2.) Article 8, paragraph 2, of the Convention on the functions of the secretariat, and Article 8, paragraph 3, of the Convention on arrangements made for the functioning of the secretariat, shall apply *mutatis mutandis* to this Protocol. The secretariat shall, in addition, exercise the functions assigned to it under this Protocol.
 
-<a id="DLM2481857"></a>
+<a id="LMS440263"></a>
 
 ### Article 15
 
@@ -14633,31 +14647,31 @@ All Parties, taking into account their common but differentiated responsibilitie
 - (2.) Parties to the Convention that are not Parties to this Protocol may participate as observers in the proceedings of any session of the subsidiary bodies. When the subsidiary bodies serve as the subsidiary bodies of this Protocol, decisions under this Protocol shall be taken only by those that are Parties to this Protocol.
 - (3.) When the subsidiary bodies established by Articles 9 and 10 of the Convention exercise their functions with regard to matters concerning this Protocol, any member of the Bureaux of those subsidiary bodies representing a Party to the Convention but, at that time, not a party to this Protocol, shall be replaced by an additional member to be elected by and from amongst the Parties to this Protocol.
 
-<a id="DLM2481858"></a>
+<a id="LMS440264"></a>
 
 ### Article 16
 
 The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, as soon as practicable, consider the application to this Protocol of, and modify as appropriate, the multilateral consultative process referred to in Article 13 of the Convention, in the light of any relevant decisions that may be taken by the Conference of the Parties. Any multilateral consultative process that may be applied to this Protocol shall operate without prejudice to the procedures and mechanisms established in accordance with Article 18.
 
-<a id="DLM2481859"></a>
+<a id="LMS440265"></a>
 
 ### Article 17
 
 The Conference of the Parties shall define the relevant principles, modalities, rules and guidelines, in particular for verification, reporting and accountability for emissions trading. The Parties included in Annex B may participate in emissions trading for the purposes of fulfilling their commitments under Article 3. Any such trading shall be supplemental to domestic actions for the purpose of meeting quantified emission limitation and reduction commitments under that Article.
 
-<a id="DLM2481860"></a>
+<a id="LMS440266"></a>
 
 ### Article 18
 
 The Conference of the Parties serving as the meeting of the Parties to this Protocol shall, at its first session, approve appropriate and effective procedures and mechanisms to determine and to address cases of non-compliance with the provisions of this Protocol, including through the development of an indicative list of consequences, taking into account the cause, type, degree and frequency of non-compliance. Any procedures and mechanisms under this Article entailing binding consequences shall be adopted by means of an amendment to this Protocol.
 
-<a id="DLM2481861"></a>
+<a id="LMS440267"></a>
 
 ### Article 19
 
 The provisions of Article 14 of the Convention on settlement of disputes shall apply *mutatis mutandis* to this Protocol.
 
-<a id="DLM2481862"></a>
+<a id="LMS440268"></a>
 
 ### Article 20
 
@@ -14667,7 +14681,7 @@ The provisions of Article 14 of the Convention on settlement of disputes shall a
 - (4.) Instruments of acceptance in respect of an amendment shall be deposited with the Depositary. An amendment adopted in accordance with paragraph 3 above shall enter into force for those Parties having accepted it on the ninetieth day after the date of receipt by the Depositary of an instrument of acceptance by at least three fourths of the Parties to this Protocol.
 - (5.) The amendment shall enter into force for any other Party on the ninetieth day after the date on which that Party deposits with the Depositary its instrument of acceptance of the said amendment.
 
-<a id="DLM2481863"></a>
+<a id="LMS440269"></a>
 
 ### Article 21
 
@@ -14679,20 +14693,20 @@ The provisions of Article 14 of the Convention on settlement of disputes shall a
 - (6.) If the adoption of an annex or an amendment to an annex involves an amendment to this Protocol, that annex or amendment to an annex shall not enter into force until such time as the amendment to this Protocol enters into force.
 - (7.) Amendments to Annexes A and B to this Protocol shall be adopted and enter into force in accordance with the procedure set out in Article 20, provided that any amendment to Annex B shall be adopted only with the written consent of the Party concerned.
 
-<a id="DLM2481864"></a>
+<a id="LMS440270"></a>
 
 ### Article 22
 
 - (1.) Each Party shall have one vote, except as provided for in paragraph 2 below.
 - (2.) Regional economic integration organizations, in matters within their competence, shall exercise their right to vote with a number of votes equal to the number of their member States that are Parties to this Protocol. Such an organization shall not exercise its right to vote if any of its member States exercises its right, and vice versa.
 
-<a id="DLM2481865"></a>
+<a id="LMS440271"></a>
 
 ### Article 23
 
 The Secretary-General of the United Nations shall be the Depositary of this Protocol.
 
-<a id="DLM2481866"></a>
+<a id="LMS440272"></a>
 
 ### Article 24
 
@@ -14700,7 +14714,7 @@ The Secretary-General of the United Nations shall be the Depositary of this Prot
 - (2.) Any regional economic integration organization which becomes a Party to this Protocol without any of its member States being a Party shall be bound by all the obligations under this Protocol. In the case of such organizations, one or more of whose member States is a Party to this Protocol, the organization and its member States shall decide on their respective responsibilities for the performance of their obligations under this Protocol. In such cases, the organization and the member States shall not be entitled to exercise rights under this Protocol concurrently.
 - (3.) In their instruments of ratification, acceptance, approval or accession, regional economic integration organizations shall declare the extent of their competence with respect to the matters governed by this Protocol. These organizations shall also inform the Depositary, who shall in turn inform the Parties, of any substantial modification in the extent of their competence.
 
-<a id="DLM2481867"></a>
+<a id="LMS440273"></a>
 
 ### Article 25
 
@@ -14709,13 +14723,13 @@ The Secretary-General of the United Nations shall be the Depositary of this Prot
 - (3.) For each State or regional economic integration organization that ratifies, accepts or approves this Protocol or accedes thereto after the conditions set out in paragraph 1 above for entry into force have been fulfilled, this Protocol shall enter into force on the ninetieth day following the date of deposit of its instrument of ratification, acceptance, approval or accession.
 - (4.) For the purposes of this Article, any instrument deposited by a regional economic integration organization shall not be counted as additional to those deposited by States members of the organization.
 
-<a id="DLM2481868"></a>
+<a id="LMS440274"></a>
 
 ### Article 26
 
 No reservations may be made to this Protocol.
 
-<a id="DLM2481869"></a>
+<a id="LMS440275"></a>
 
 ### Article 27
 
@@ -14723,7 +14737,7 @@ No reservations may be made to this Protocol.
 - (2.) Any such withdrawal shall take effect upon expiry of one year from the date of receipt by the Depositary of the notification of withdrawal, or on such later date as may be specified in the notification of withdrawal.
 - (3.) Any Party that withdraws from the Convention shall be considered as also having withdrawn from this Protocol.
 
-<a id="DLM2481870"></a>
+<a id="LMS440276"></a>
 
 ### Article 28
 
@@ -14733,11 +14747,11 @@ The original of this Protocol, of which the Arabic, Chinese, English, French, Ru
 
 **IN WITNESS WHEREOF** the undersigned, being duly authorized to that effect, have affixed their signatures to this Protocol on the dates indicated.
 
-<a id="DLM2522304"></a>
+<a id="LMS440283"></a>
 
 ## Annex A
 
-<a id="DLM160436"></a>
+<a id="LMS440280"></a>
 
 ###### Greenhouse gases
 
@@ -14753,7 +14767,9 @@ Perfluorocarbons (PFCs)
 
 Sulphur hexafluoride (SF<sub>6</sub>)
 
-<a id="DLM160437"></a>
+Nitrogen trifluoride (NF<sub>3</sub>) (footnote: Applies only from the beginning of the second commitment period.)
+
+<a id="LMS440282"></a>
 
 ###### Sectors/source categories
 
@@ -14799,52 +14815,92 @@ Waste
 - Waste incineration
 - Other
 
-<a id="DLM2522305"></a>
+<a id="LMS440285"></a>
 
 ## Annex B
 
-| Party | Quantified emission limitation or reduction commitment (percentage of base year or period) |
-| --- | --- |
-| Australia | 108 |
-| Austria | 92 |
-| Belgium | 92 |
-| Bulgaria\* | 92 |
-| Canada | 94 |
-| Croatia\* | 95 |
-| Czech Republic\* | 92 |
-| Denmark | 92 |
-| Estonia\* | 92 |
-| European Community | 92 |
-| Finland | 92 |
-| France | 92 |
-| Germany | 92 |
-| Greece | 92 |
-| Hungary\* | 94 |
-| Iceland | 110 |
-| Ireland | 92 |
-| Italy | 92 |
-| Japan | 94 |
-| Latvia\* | 92 |
-| Liechtenstein | 92 |
-| Lithuania\* | 92 |
-| Luxembourg | 92 |
-| Monaco | 92 |
-| Netherlands | 92 |
-| New Zealand | 100 |
-| Norway | 101 |
-| Poland\* | 94 |
-| Portugal | 92 |
-| Romania\* | 92 |
-| Russian Federation\* | 100 |
-| Slovakia\* | 92 |
-| Slovenia\* | 92 |
-| Spain | 92 |
-| Sweden | 92 |
-| Switzerland | 92 |
-| Ukraine\* | 100 |
-| United Kingdom of Great Britain and Northern Ireland | 92 |
-| United States of America | 93 |
-| \* Countries that are undergoing the process of transition to a market economy. |  |
+| *1*<br>**Party** | *2*<br>**Quantified emission limitation or reduction commitment (2008–2012) (percentage of base year or period)** | *3*<br>**Quantified emission limitation or reduction commitment (2013–2020) (percentage of base year or period)** | *4*<br>**Reference year<sup>1</sup>** | *5*<br>**Quantified emission limitation or reduction commitment (2013–2020) (expressed as percentage of reference year)<sup>1</sup>** | *6*<br>**Pledges for the reduction of greenhouse gas emissions by 2020 (percentage of reference year)<sup>2</sup>** |
+| --- | --- | --- | --- | --- | --- |
+| Australia | 108 | 99.5 | 2000 | 98 | –5 to –15% or –25%<sup>3</sup> |
+| Austria | 92 | 80<sup>4</sup> | NA | NA |  |
+| Belarus<sup>5</sup>\* |  | 88 | 1990 | NA | –8% |
+| Belgium | 92 | 80<sup>4</sup> | NA | NA |  |
+| Bulgaria\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Croatia\* | 95 | 80<sup>6</sup> | NA | NA | –20%/–30%<sup>7</sup> |
+| Cyprus |  | 80<sup>4</sup> | NA | NA |  |
+| Czech Republic\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Denmark | 92 | 80<sup>4</sup> | NA | NA |  |
+| Estonia\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| European Union | 92 | 80<sup>4</sup> | 1990 | NA | –20%/–30%<sup>7</sup> |
+| Finland | 92 | 80<sup>4</sup> | NA | NA |  |
+| France | 92 | 80<sup>4</sup> | NA | NA |  |
+| Germany | 92 | 80<sup>4</sup> | NA | NA |  |
+| Greece | 92 | 80<sup>4</sup> | NA | NA |  |
+| Hungary\* | 94 | 80<sup>4</sup> | NA | NA |  |
+| Iceland | 110 | 80<sup>8</sup> | NA | NA |  |
+| Ireland | 92 | 80<sup>4</sup> | NA | NA |  |
+| Italy | 92 | 80<sup>4</sup> | NA | NA |  |
+| Kazakhstan\* |  | 95 | 1990 | 95 | –7% |
+| Latvia\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Liechtenstein | 92 | 84 | 1990 | 84 | –20%/–30%<sup>9</sup> |
+| Lithuania\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Luxembourg | 92 | 80<sup>4</sup> | NA | NA |  |
+| Malta |  | 80<sup>4</sup> | NA | NA |  |
+| Monaco | 92 | 78 | 1990 | 78 | –30% |
+| Netherlands | 92 | 80<sup>4</sup> | NA | NA |  |
+| Norway | 101 | 84 | 1990 | 84 | –30% to –40%<sup>10</sup> |
+| Poland\* | 94 | 80<sup>4</sup> | NA | NA |  |
+| Portugal | 92 | 80<sup>4</sup> | NA | NA |  |
+| Romania\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Slovakia\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Slovenia\* | 92 | 80<sup>4</sup> | NA | NA |  |
+| Spain | 92 | 80<sup>4</sup> | NA | NA |  |
+| Sweden | 92 | 80<sup>4</sup> | NA | NA |  |
+| Switzerland | 92 | 84.2 | 1990 | NA | –20% to –30%<sup>11</sup> |
+| Ukraine\* | 100 | 76<sup>12</sup> | 1990 | NA | –20% |
+| United Kingdom of Great Britain and Northern Ireland | 92 | 80<sup>4</sup> | NA | NA |  |
+| Canada<sup>13</sup> | 94 |  |  |  |  |
+| Japan<sup>14</sup> | 94 |  |  |  |  |
+| New Zealand<sup>15</sup> | 100 |  |  |  |  |
+| Russian Federation<sup>16</sup>\* | 100 |  |  |  |  |
+
+*Abbreviation*: NA = not applicable.
+
+\* Countries that are undergoing the process of transition to a market economy.
+
+All footnotes below, except for footnotes 1, 2 and 5, have been provided through communications from the respective Parties.
+
+<sup>1</sup> A reference year may be used by a Party on an optional basis for its own purposes to express its quantified emission limitation or reduction commitment (QELRC) as a percentage of emissions of that year, that is not internationally binding under the Kyoto Protocol, in addition to the listing of its QELRC(s) in relation to the base year in the second and third columns of this table, which are internationally legally binding.
+
+<sup>2</sup> Further information on these pledges can be found in documents FCCC/SB/2011/INF.1/Rev.1 and FCCC/KP/AWG/2012/MISC.1, Add.1 and Add.2.
+
+<sup>3</sup> Australia’s QELRC under the second commitment period of the Kyoto Protocol is consistent with the achievement of Australia’s unconditional 2020 target of 5 per cent below 2000 levels. Australia retains the option later to move up within its 2020 target of 5 to 15, or 25 per cent below 2000 levels, subject to certain conditions being met. This reference retains the status of these pledges as made under the Cancun Agreements and does not amount to a new legally binding commitment under this Protocol or its associated rules and modalities.
+
+<sup>4</sup> The QELRCs for the European Union and its member States for a second commitment period under the Kyoto Protocol are based on the understanding that these will be fulfilled jointly with the European Union and its member States, in accordance with Article 4 of the Kyoto Protocol. The QELRCs are without prejudice to the subsequent notification by the European Union and its member States of an agreement to fulfil their commitments jointly in accordance with the provisions of the Kyoto Protocol.
+
+<sup>5</sup> Added to Annex B by an amendment adopted pursuant to decision 10/CMP.2. This amendment has not yet entered into force.
+
+<sup>6</sup> Croatia’s QELRC for a second commitment period under the Kyoto Protocol is based on the understanding that it will fulfil this QELRC jointly with the European Union and its member States, in accordance with Article 4 of the Kyoto Protocol. As a consequence, Croatia’s accession to the European Union shall not affect its participation in such joint fulfilment agreement pursuant to Article 4 or its QELRC.
+
+<sup>7</sup> As part of a global and comprehensive agreement for the period beyond 2012, the European Union reiterates its conditional offer to move to a 30 per cent reduction by 2020 compared to 1990 levels, provided that other developed countries commit themselves to comparable emission reductions and developing countries contribute adequately according to their responsibilities and respective capabilities.
+
+<sup>8</sup> The QELRC for Iceland for a second commitment period under the Kyoto Protocol is based on the understanding that it will be fulfilled jointly with the European Union and its member States, in accordance with Article 4 of the Kyoto Protocol.
+
+<sup>9</sup> The QELRC presented in column three refers to a reduction target of 20 per cent by 2020 compared to 1990 levels. Liechtenstein would consider a higher reduction target of up to 30 per cent by 2020 compared to 1990 levels under the condition that other developed countries commit themselves to comparable emission reductions and that economically more advanced developing countries contribute adequately according to their responsibilities and respective capabilities.
+
+<sup>10</sup> Norway’s QELRC of 84 is consistent with its target of 30 per cent reduction of emissions by 2020, compared to 1990. If it can contribute to a global and comprehensive agreement where major emitting Parties agree on emission reductions in line with the 2° C target, Norway will move to a level of 40 per cent reduction for 2020 based on 1990 levels. This reference retains the status of the pledge made under the Cancun Agreements and does not amount to a new legally binding commitment under this Protocol.
+
+<sup>11</sup> The QELRC presented in the third column of this table refers to a reduction target of 20 per cent by 2020 compared to 1990 levels. Switzerland would consider a higher reduction target up to 30 per cent by 2020 compared to 1990 levels subject to comparable emission reduction commitments from other developed countries and adequate contribution from developing countries according to their responsibilities and capabilities in line with the 2° C target. This reference retains the status of the pledge made under the Cancun Agreements and does not amount to a new legally binding commitment under this Protocol or its associated rules and modalities.
+
+<sup>12</sup> Should be full carry-over and there is no acceptance of any cancellation or any limitation on use of this legitimately acquired sovereign property.
+
+<sup>13</sup> On 15 December 2011, the Depositary received written notification of Canada’s withdrawal from the Kyoto Protocol. This action will become effective for Canada on 15 December 2012.
+
+<sup>14</sup> In a communication dated 10 December 2010, Japan indicated that it does not have any intention to be under obligation of the second commitment period of the Kyoto Protocol after 2012.
+
+<sup>15</sup> New Zealand remains a Party to the Kyoto Protocol. It will be taking a quantified economy-wide emission reduction target under the United Nations Framework Convention on Climate Change in the period 2013 to 2020.
+
+<sup>16</sup> In a communication dated 8 December 2010 that was received by the secretariat on 9 December 2010, the Russian Federation indicated that it does not intend to assume a quantitative emission limitation or reduction commitment for the second commitment period.
 
 <a id="LMS371433"></a>
 
@@ -15683,6 +15739,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Kyoto Protocol) Order 2020](../../../secondary-legislation/pco-drafted/2020/301-climate-change-kyoto-protocol-order-2020.md#LMS431048) (LI 2020/301)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
