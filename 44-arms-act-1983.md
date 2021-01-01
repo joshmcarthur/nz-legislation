@@ -9,9 +9,9 @@ assent: "1983-11-29"
 
 # Arms Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2020-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/44-arms-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/44-arms-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/44/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2020
+**Version as at:** 1 January 2021
 
 **Assent:** 29 November 1983
 
@@ -1663,9 +1663,9 @@ Unless sooner revoked under [section 18(4)](#DLM72906), a permit issued for the 
 A person is disqualified from holding a firearms licence if—
 
 - (a) the person has, within the previous 10 years, been convicted, or been released from custody after being convicted, of any of the following offences:
-  - (i) an offence under section [16(4)](#DLM72903), [16A](#LMS187154), [44A](#LMS187311), [50A](#LMS187383), [50D](#LMS187499), [51A](#LMS187389), [53A](#LMS187440), [54](#DLM73303), [54A](#LMS187445), [55](#DLM73305), [55A](#LMS187449), [55D](#LMS368839), [55E](#LMS368840), or [55F](#LMS368841):
+  - (i) an offence under [section 16(4)](#DLM72903), [16A](#LMS187154), [44A](#LMS187311), [50A](#LMS187383), [50D](#LMS187499), [51A](#LMS187389), [53A](#LMS187440), [54](#DLM73303), [54A](#LMS187445), [55](#DLM73305), [55A](#LMS187449), [55D](#LMS368839), [55E](#LMS368840), or [55F](#LMS368841):
   - (ii) a serious violent offence as defined in [section 86A](../2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002:
-  - (iii) an offence under section [92](../1961/43-crimes-act-1961.md#DLM328572), [98](../1961/43-crimes-act-1961.md#DLM328579), [98A](../1961/43-crimes-act-1961.md#DLM328596), [189A](../1961/43-crimes-act-1961.md#LMS138999), [199](../1961/43-crimes-act-1961.md#DLM329398), [202C](../1961/43-crimes-act-1961.md#DLM329725), [238](../1961/43-crimes-act-1961.md#DLM330268), [267(1)](../1961/43-crimes-act-1961.md#DLM330497), [269(1) and (3)](../1961/43-crimes-act-1961.md#DLM330702), or [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961:
+  - (iii) an offence under [section 92](../1961/43-crimes-act-1961.md#DLM328572), [98](../1961/43-crimes-act-1961.md#DLM328579), [98A](../1961/43-crimes-act-1961.md#DLM328596), [189A](../1961/43-crimes-act-1961.md#LMS138999), [199](../1961/43-crimes-act-1961.md#DLM329398), [202C](../1961/43-crimes-act-1961.md#DLM329725), [238](../1961/43-crimes-act-1961.md#DLM330268), [267(1)](../1961/43-crimes-act-1961.md#DLM330497), [269(1) and (3)](../1961/43-crimes-act-1961.md#DLM330702), or [306](../1961/43-crimes-act-1961.md#DLM330785) of the Crimes Act 1961:
   - (iv) an offence under [section 6](../1975/116-misuse-of-drugs-act-1975.md#DLM436222), [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264), [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266), [11](../1975/116-misuse-of-drugs-act-1975.md#DLM436271), [12](../1975/116-misuse-of-drugs-act-1975.md#DLM436276), [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279), [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281), or [12F](../1975/116-misuse-of-drugs-act-1975.md#LMS102532) of the Misuse of Drugs Act 1975; or
 - (b) the person has, or has had within the previous 10 years, a protection order, other than a temporary order, made against them under—
   - (i) [section 79](../2018/46-family-violence-act-2018.md#LMS113135) of the Family Violence Act 2018; or
@@ -1957,7 +1957,7 @@ A holder of a firearms licence who breaches a condition that their firearms lice
 
 (1) If the holder of a firearms licence becomes disqualified under [section 22H](#LMS440344) from holding a firearms licence, the holder’s licence is immediately revoked.
 
-(2) Nothing in [sections 27](#DLM72928), [27C](#LMS440450), and [62 to 62C](#LMS440491) applies to a revocation under this section.
+(2) Nothing in [sections 27](#DLM72928), [27C](#LMS440450), and [62 to 62C](#DLM73319) applies to a revocation under this section.
 
 <details><summary>Amendment history</summary>
 
@@ -3736,7 +3736,7 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 #### 62A How review to be conducted
 
-(1) The Commissioner must delegate under [section 72](#DLM73360) the responsibility for reviewing a decision to which [section 62](#LMS440491) applies to 1 or more persons other than the person who made the original decision.
+(1) The Commissioner must delegate under [section 72](#DLM73360) the responsibility for reviewing a decision to which [section 62](#DLM73319) applies to 1 or more persons other than the person who made the original decision.
 
 (2) The reviewer must review the decision on the papers within 28 days after the date on which the application for review was lodged.
 
@@ -3779,9 +3779,9 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
   - (ix) certification of a shooting range under section 38P:
 - (c) a person who has been served with a notice under [section 59](#DLM73309) or [66C](#LMS368846).
 
-(2) However, in the case of a decision to which [section 62](#LMS440491) applies, a person has no right of appeal under this section unless the person has—
+(2) However, in the case of a decision to which [section 62](#DLM73319) applies, a person has no right of appeal under this section unless the person has—
 
-- (a) first applied under [section 62](#LMS440491) for a review of the decision; and
+- (a) first applied under [section 62](#DLM73319) for a review of the decision; and
 - (b) been notified of the reviewer’s decision.
 
 (3) On hearing an appeal under subsection (1), the District Court Judge may, subject to subsection (5), confirm, vary, or reverse the decision appealed against.
@@ -3809,7 +3809,7 @@ may appeal under [section 62](#DLM73319) against the requirement, and that secti
 
 (3) No person is excused from complying with any of the provisions of this Act on the ground that—
 
-- (a) the person has applied for a review under [section 62](#LMS440491) and the review is pending; or
+- (a) the person has applied for a review under [section 62](#DLM73319) and the review is pending; or
 - (b) the person has appealed under [section 62B](#LMS440501) and the appeal or the decision on the appeal is pending.
 
 <details><summary>Amendment history</summary>
@@ -4477,25 +4477,6 @@ This order is revoked at the close of 30 June 2020 unless earlier confirmed by a
 
 #### 74C Regulations providing for transitional matters relating to Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019
 
-(1) The Governor-General may, by Order in Council made on the recommendation of the Minister of Police, make regulations—
-
-- (a) providing transitional and savings provisions concerning the coming into force of the amendment Act that may be in addition to the transitional and savings provisions in [Schedule 1](#DLM73377):
-- (b) providing that (subject to any conditions specified in the regulations) during a specified transitional period,—
-  - (i) specified provisions of this Act (including definitions or transitional and savings provisions) do not apply (or apply with modifications or additions):
-  - (ii) specified provisions repealed or amended by the amendment Act continue to apply (or continue to apply with modifications or additions):
-  - (iii) conditions for the possession and use of a prohibited item apply during the amnesty period (as defined in [clause 1](#LMS187620) of Schedule 1).
-
-(2) The Minister may recommend the making of regulations under this section only if the Minister is satisfied that the regulations are necessary or desirable for the orderly implementation of the amendment Act.
-
-(3) On the close of 31 December 2020,—
-
-- (a) this section is repealed; and
-- (b) any regulations made under it are revoked.
-
-(4) To avoid doubt, [regulations 28E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) and [28F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) (and the cross-heading above regulation 28E) of the Arms Regulations 1992, as inserted by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the amendment Act, may be amended or revoked by regulations made under this section as if they had been inserted by regulation.
-
-(5) In this section, **amendment Act** means the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md).
-
 2021-01-01
 
 [Arms Act 1983](#DLM72621)
@@ -4504,10 +4485,11 @@ Section 74C is repealed and any regulations made under it are revoked
 
 <details><summary>Amendment history</summary>
 
-- Section 74C: inserted, on 12 April 2019, by [section 70](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Section 74C heading: amended, on 25 June 2020, by [section 102](../2020/23-arms-legislation-act-2020.md#LMS305917) of the Arms Legislation Act 2020 (2020 No 23).
+- Section 74C: repealed, on the close of 31 December 2020, by section 74C(3)(a).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS368770"></a>
 
@@ -4558,7 +4540,7 @@ Section 74D is repealed and any regulations made under it are revoked
 
 #### 75 Consequential amendment to Summary Proceedings Act 1957
 
-*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM314307).*
+*Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#LMS135258).*
 
 <a id="DLM73373"></a>
 
@@ -5535,4 +5517,4 @@ Crimes Amendment Act (No 2) 1986 (1986 No 71): section 7
 
 Arms Amendment Act 1985 (1985 No 5)
 
-Arms Act 1983 (1983 No 44): [section 65H(1)(a)](#DLM73351)
+Arms Act 1983 (1983 No 44): [sections 65H(1)(a)](#DLM73351), [74C(3)(a)](#LMS187495)
