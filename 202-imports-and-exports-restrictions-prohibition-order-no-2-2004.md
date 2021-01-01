@@ -10,9 +10,9 @@ gazetted: "2004-07-01"
 
 # Imports and Exports (Restrictions) Prohibition Order (No 2) 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2020-12-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/202-imports-and-exports-restrictions-prohibition-order-no-2-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/202/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 December 2020
+**Version as at:** 1 January 2021
 
 Dame Sian Elias, Administrator of the Government
 
@@ -102,6 +102,11 @@ In this order, unless the context otherwise requires,—
 
 **OECD member country** means a Party to the Convention on the Organisation for Economic Co-operation and Development, done at Paris on 14 December 1960
 
+**plastic waste**—
+
+- (a) means any plastic waste, including mixtures of plastic waste; but
+- (b) does not include any plastic waste described in [Part 2A](#LMS440570) of Schedule 3
+
 **Rotterdam chemical** means a chemical to which the Rotterdam Convention applies and which is listed in [Schedule 2](#DLM271764)
 
 **Rotterdam Convention** means the Convention on the Prior Informed Consent Procedure for Certain Hazardous Chemicals and Pesticides in International Trade, done at Rotterdam on 10 September 1998; and includes the Annexes to the Convention, and any amendments to, or substitutions of, those documents that are or will become binding on New Zealand
@@ -136,6 +141,7 @@ In this order, unless the context otherwise requires,—
 - Clause 4 **non-Rotterdam Party**: inserted, on 18 December 2018, by [clause 4](../2018/257-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS133873) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2018 (LI 2018/257).
 - Clause 4 **OECD Decision**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
 - Clause 4 **OECD member country**: inserted, on 16 August 2013, by [clause 4(2)](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477608) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 4 **plastic waste**: inserted, on 1 January 2021, by [clause 4](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428314) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
 </details>
 
@@ -157,7 +163,7 @@ In this order, unless the context otherwise requires,—
 
 #### 6 Exportation of certain chemicals and waste prohibited
 
-(1) The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, severely restricted chemicals, hazardous waste, and household waste is prohibited, except as provided in [clauses 7 to 11](#DLM271754).
+(1) The exportation of Stockholm chemicals, Rotterdam chemicals, banned chemicals, severely restricted chemicals, hazardous waste, plastic waste, and household waste is prohibited, except as provided in [clauses 7 to 11](#DLM271754).
 
 (2) However, it is outright prohibited to export hazardous waste or other waste to—
 
@@ -167,6 +173,7 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 6: replaced, on 16 August 2013, by [clause 5](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477616) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 6(1): amended, on 1 January 2021, by [clause 5](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428315) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
 </details>
 
@@ -263,9 +270,9 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <a id="DLM271758"></a>
 
-#### 11 When hazardous waste or household waste may be exported
+#### 11 When hazardous waste, plastic waste, or household waste may be exported
 
-(1) A person may export hazardous waste or household waste (including waste that is or contains a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the exportation of the waste.
+(1) A person may export hazardous waste, plastic waste, or household waste (including waste that is or contains a Stockholm chemical) from New Zealand if the EPA grants the person a permit authorising the exportation of the waste.
 
 (2) The EPA must grant a permit—
 
@@ -302,7 +309,9 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 <details><summary>Amendment history</summary>
 
+- Clause 11 heading: amended, on 1 January 2021, by [clause 6(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428316) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 - Clause 11: replaced, on 16 August 2013, by [clause 6](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477618) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 11(1): amended, on 1 January 2021, by [clause 6(2)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428316) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
 </details>
 
@@ -312,19 +321,20 @@ The prohibition in [clause 6](#DLM271753) does not apply to the exportation of q
 
 #### 12 Importation of certain waste prohibited
 
-The importation of hazardous waste and household waste is prohibited, except as provided in [clause 13](#DLM271762).
+The importation of hazardous waste, plastic waste, and household waste is prohibited, except as provided in [clause 13](#DLM271762).
 
 <details><summary>Amendment history</summary>
 
 - Clause 12: replaced, on 16 August 2013, by [clause 7](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477624) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 12: amended, on 1 January 2021, by [clause 7](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428317) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
 </details>
 
 <a id="DLM271762"></a>
 
-#### 13 When hazardous waste or household waste may be imported
+#### 13 When hazardous waste, plastic waste, or household waste may be imported
 
-(1) A person may import hazardous waste or household waste if the EPA grants the person a permit authorising the importation of the waste.
+(1) A person may import hazardous waste, plastic waste, or household waste if the EPA grants the person a permit authorising the importation of the waste.
 
 (2) The EPA must grant a permit—
 
@@ -357,7 +367,9 @@ The importation of hazardous waste and household waste is prohibited, except as 
 
 <details><summary>Amendment history</summary>
 
+- Clause 13 heading: amended, on 1 January 2021, by [clause 8(1)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428318) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 - Clause 13: replaced, on 16 August 2013, by [clause 8](../2013/315-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#DLM5477626) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2013 (SR 2013/315).
+- Clause 13(1): amended, on 1 January 2021, by [clause 8(2)](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428318) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
 
 </details>
 
@@ -698,6 +710,70 @@ Thallium and thallium compounds
 
 Zinc compounds
 
+<a id="LMS440570"></a>
+
+## Part 2A Plastic waste not to be treated as plastic waste
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 2A: inserted, on 1 January 2021, by [clause 9](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428325) of the Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020 (LI 2020/295).
+
+</details>
+
+The following plastic waste is not to be treated as plastic waste, for the purposes of this order, as long as it is—
+
+- (a) to be recycled in an environmentally sound manner; and
+- (b) almost free from contamination and other types of waste.
+
+<a id="LMS440566"></a>
+
+#### 1
+
+Plastic waste consisting almost exclusively of 1 non-halogenated polymer, including the following polymers:
+
+- (a) polyethylene (PE):
+- (b) polypropylene (PP):
+- (c) polystyrene (PS):
+- (d) acrylonitrile butadiene styrene (ABS):
+- (e) polyethylene terephthalate (PET):
+- (f) polycarbonates (PC):
+- (g) polyethers.
+
+<a id="LMS440567"></a>
+
+#### 2
+
+Plastic waste consisting almost exclusively of 1 cured resin or condensation product, including the following resins:
+
+- (a) urea formaldehyde resins:
+- (b) phenol formaldehyde resins:
+- (c) melamine formaldehyde resins:
+- (d) epoxy resins:
+- (e) alkyd resins.
+
+<a id="LMS440568"></a>
+
+#### 3
+
+Plastic waste consisting almost exclusively of 1 of the following fluorinated polymers:
+
+- (a) perfluoroethylene/propylene (FEP):
+- (b) the following perfluoroalkoxy alkanes:
+  - (i) tetrafluoroethylene/perfluoroalkyl vinyl ether (PFA):
+  - (ii) tetrafluoroethylene/perfluoromethyl vinyl ether (MFA):
+- (c) polyvinylfluoride (PVF):
+- (d) polyvinylidenefluoride (PVDF).
+
+<a id="LMS440569"></a>
+
+#### 4
+
+Mixtures of plastic waste consisting of 2 or more of the following, as long as they are to be separately recycled, in an environmentally sound manner, and are almost free from contamination and other types of wastes:
+
+- (a) polyethylene (PE):
+- (b) polypropylene (PP):
+- (c) polyethylene terephthalate (PET).
+
 <a id="DLM1849006"></a>
 
 ## Part 3 Hazardous characteristic
@@ -931,6 +1007,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order (No 2) 2020](../2020/295-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order-no.md#LMS428305) (LI 2020/295)
 
 [Imports and Exports (Restrictions) Prohibition Order (No 2) 2004 Amendment Order 2020](../2020/289-imports-and-exports-restrictions-prohibition-order-no-2-2004-amendment-order.md#LMS426278) (LI 2020/289)
 
