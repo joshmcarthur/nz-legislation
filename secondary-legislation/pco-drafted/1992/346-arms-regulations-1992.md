@@ -10,9 +10,9 @@ gazetted: "1992-12-10"
 
 # Arms Regulations 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2020-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1992/346-arms-regulations-1992.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1992/346/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2020
+**Version as at:** 1 January 2021
 
 Catherine A Tizard, Governor-General
 
@@ -1077,8 +1077,7 @@ The Commissioner may prescribe conditions on—
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Heading: amended, on 21 June 2019, by [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Heading: revoked, on the close of 31 December 2020, pursuant to [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
 
@@ -1086,23 +1085,13 @@ The Commissioner may prescribe conditions on—
 
 #### 28E Definitions for regulation 28G
 
-In [regulation 28G](#LMS215938),—
-
-**amnesty period** has the meaning given to it in [clause 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act
-
-**commencement** means the date on which the [Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) comes into force.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28E: inserted, on 12 April 2019, by [section 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/12-arms-prohibited-firearms-magazines-and-parts-amendment-act-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Act 2019 (2019 No 12).
-- Regulation 28E heading: replaced, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 28E: amended, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 28E **amnesty period**: inserted, on 21 June 2019, by [regulation 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 28E **existing manufacturing business**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 28E **existing supply business**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
-- Regulation 28E **permitted supply**: revoked, on 25 June 2020, by [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877) of the Arms Legislation Act 2020 (2020 No 23).
+- Regulation 28E: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS188119"></a>
 
@@ -1120,35 +1109,13 @@ In [regulation 28G](#LMS215938),—
 
 #### 28G Conditions of temporary amnesty for persons possessing prohibited items before commencement
 
-(1) [Clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of Schedule 1 of the Act is subject to the following conditions:
-
-- (a) the person in possession of the prohibited item must not use the prohibited item during the amnesty period; and
-- (b) the person must at all times during the amnesty period keep the prohibited item in secure storage on their premises.
-
-(2) Subclause (1)(b) does not apply if the person is transporting the prohibited item for the purpose of—
-
-- (a) delivering the prohibited item from secure storage to—
-  - (i) a member of the Police; or
-  - (ii) an approved licensed dealer for—
-    - (A) surrender to a member of the Police; or
-    - (B) an assessment of the prohibited item’s capability of being modified to a non-prohibited item in accordance with [regulation 28U](#LMS216072); or
-  - (iii) an approved gunsmith for—
-    - (A) an assessment of the prohibited item’s capability of being modified to a non-prohibited item in accordance with [regulation 28U](#LMS216072); or
-    - (B) modification in accordance with [regulation 28U](#LMS216072); or
-  - (iv) a valuer for valuation; or
-- (b) retrieving the prohibited item from—
-  - (i) an approved licensed dealer after an assessment of the kind referred to in paragraph (a)(ii)(B); or
-  - (ii) an approved gunsmith after an assessment of the kind referred to in paragraph (a)(iii)(A); or
-  - (iii) a valuer after a valuation; or
-- (c) exporting the prohibited item with a permit from the Ministry of Foreign Affairs and Trade.
-
-(3) In this regulation, **approved licensed dealer** and **approved gunsmith** have the meanings given to them in [regulation 28H](#LMS215316).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28G: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28G: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 ### Compensation for prohibited items
 
@@ -1800,7 +1767,7 @@ A licensed dealer is not entitled to receive compensation in their capacity as a
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Heading: revoked, on the close of 31 December 2020, pursuant to [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
 
@@ -1808,151 +1775,49 @@ A licensed dealer is not entitled to receive compensation in their capacity as a
 
 #### 28U Converting prohibited item to non-prohibited item before end of amnesty period
 
-(1) This regulation applies to the following firearms:
-
-- (a) a semi-automatic shotgun (not being a pistol) or a pump-action shotgun that—
-  - (i) has a non-detachable tubular magazine or magazines that are capable of holding more than 5 cartridges commensurate with that shotgun’s chamber size; and
-  - (ii) is able to be permanently modified so that the magazine or magazines are no longer capable of holding more than 5 cartridges commensurate with the shotgun’s chamber size; and
-- (b) a semi-automatic firearm (not being a pistol) that—
-  - (i) is capable of firing only 0.22 calibre or lower rimfire cartridges; and
-  - (ii) has a non-detachable tubular magazine that is capable of holding more than 10 cartridges; and
-  - (iii) is able to be permanently modified so that the magazine is no longer capable of holding more than 10 cartridges; and
-- (c) a firearm (not being a prohibited firearm) that has a non-detachable tubular magazine that—
-  - (i) is a prohibited magazine; and
-  - (ii) is able to be permanently modified so that the magazine is no longer a prohibited magazine.
-
-(2) A person who, before 12 April 2019, lawfully possessed a firearm to which this regulation applies may, instead of applying for compensation in respect of the firearm under [regulation 28L](#LMS215944) or [28P](#LMS215946), arrange with an approved gunsmith before the end of the amnesty period to have the firearm and its non-detachable magazine or magazines safely and permanently modified to convert the firearm and magazine or magazines to non-prohibited items.
-
-(3) A person may seek payment from the Crown, not exceeding $300 (including goods and services tax) for the cost of the modification to the firearm and its non-detachable magazine or magazines if—
-
-- (a) the person submits to the Commissioner before the end of the amnesty period a completed application form; and
-- (b) the person presents to a member of the Police—
-  - (i) a certificate from an approved gunsmith in a form approved by the Commissioner certifying that the modification has been done in the manner, and to the standard, required by the Commissioner; and
-  - (ii) evidence of the cost of the modification; and
-  - (iii) the modified firearm for inspection, if requested by a member of the Police; and
-- (c) the member of the Police is satisfied that the modification has permanently converted the firearm and magazine or magazines to a firearm and magazine or magazines that are not prohibited items.
-
-(4) The amount payable to a person under this regulation is determined by the Commissioner.
-
-(5) A payment may be made by the Commissioner into the bank account nominated by—
-
-- (a) the person seeking the payment; or
-- (b) the approved gunsmith who undertook the modification on behalf of that person.
-
-(6) A person who receives payment under this regulation, or on whose behalf a payment under this regulation is made, is not entitled to receive any compensation or additional payment from the Crown in respect of the firearm or magazine or magazines.
-
-(7) The Commissioner must publish at http://www.police.govt.nz the required manner and standard of a safe and permanent modification for the purposes of a certificate required under subclause (3)(b)(i).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28U: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 28U heading: replaced, on 29 November 2019, by [regulation 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
-- Regulation 28U(2): replaced, on 29 November 2019, by [regulation 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
-- Regulation 28U(6): amended, on 29 November 2019, by [regulation 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 28U: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS289559"></a>
 
 #### 28UA Converting prohibited item to non-prohibited item after end of amnesty period
 
-(1) This regulation applies to a person (not being a licensed dealer) who,—
-
-- (a) before 12 April 2019, lawfully possessed a firearm to which [regulation 28U](#LMS216072) applies; and
-- (b) before the end of the amnesty period, applied for—
-  - (i) an endorsement to be made on their firearms licence under [section 30B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act permitting them to possess the firearm; or
-  - (ii) the issue of a permit, under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act, permitting them to possess the firearm; and
-- (c) after 20 November 2019, receives notification from a member of the Police that their application has been declined.
-
-(2) The person may, instead of applying for compensation in respect of the firearm under [regulation 28LB](#LMS289359), arrange with an approved gunsmith after the end of the amnesty period to have the firearm and its non-detachable magazine or magazines safely and permanently modified to convert the firearm and magazine or magazines to non-prohibited items.
-
-(3) A person may seek payment from the Crown, not exceeding $300 (including goods and services tax), for the cost of the modification to the firearm and its non-detachable magazine or magazines if,—
-
-- (a) the person submits to the Commissioner a completed application form; and
-- (b) the person presents to a member of the Police—
-  - (i) a certificate from an approved gunsmith in a form approved by the Commissioner certifying that the modification has been done in the manner, and to the standard, required by the Commissioner and published under [regulation 28U(7)](#LMS216072); and
-  - (ii) evidence of the cost of the modification; and
-  - (iii) the modified firearm for inspection, if requested by a member of the Police; and
-- (c) the member of the Police is satisfied that the modification has permanently converted the firearm and magazine or magazines to a firearm and magazine or magazines that are not prohibited items.
-
-(4) The amount payable to a person under this regulation is determined by the Commissioner.
-
-(5) A payment may be made by the Commissioner into the bank account nominated by—
-
-- (a) the person seeking the payment; or
-- (b) the approved gunsmith who undertook the modification on behalf of that person.
-
-(6) A person who receives payment under this regulation, or on whose behalf a payment under this regulation is made, is not entitled to receive any compensation or additional payment from the Crown in respect of the firearm or magazine or magazines.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28UA: inserted, on 29 November 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 28UA: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS216074"></a>
 
 #### 28V Return of prohibited items to supplier by licensed dealer
 
-(1) This regulation applies to a licensed dealer—
-
-- (a) who lawfully purchased or ordered a prohibited item before 21 March 2019; and
-- (b) who has returned that item to the supplier; and
-- (c) who has received a refund for the item of an amount less than the amount that the dealer paid for the item.
-
-(2) The dealer may apply to the Crown for a payment in respect of—
-
-- (a) the difference between the amount the dealer paid for the item and the amount of the refund received; and
-- (b) any external costs reasonably incurred that are directly attributable to, or that may be apportioned to, the purchase of the item, including domestic and international freight costs; and
-- (c) any international or domestic freight costs incurred that are directly attributable to, or that may be apportioned to, the return of the prohibited item.
-
-(3) An application for a payment under this regulation must be made before the end of the amnesty period by the licensed dealer submitting to the Commissioner a completed application form.
-
-(4) The amount payable to a licensed dealer under this regulation is determined by the Commissioner.
-
-(5) The Commissioner must make arrangements for a payment to a licensed dealer under this regulation to be paid to the bank account nominated by the dealer.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28V: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28V: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS216076"></a>
 
 #### 28W Certain provisions not to apply to approved licensed dealers, valuers, and approved gunsmiths
 
-(1) The following sections of the Act do not apply to an approved licensed dealer, or an employee of an approved licensed dealer, in respect of a prohibited item that is delivered to the dealer or employee for assessment of the item’s capability for modification under [regulation 28U](#LMS216072) or [28UA](#LMS289559)
-
-- (a) [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited firearm):
-- (b) [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited magazine):
-- (c) [section 50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited part).
-
-(2) The following sections of the Act do not apply to a valuer in respect of a prohibited item that is delivered to the valuer for valuation:
-
-- (a) [section 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (offence to sell or supply prohibited firearm or prohibited magazine), to the extent that, after valuing a prohibited firearm or prohibited magazine, the valuer returns the prohibited firearm or prohibited magazine to the person from whom it was received:
-- (b) [section 44B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (offence to supply or sell prohibited part), to the extent that the valuer returns the prohibited part to the person from whom it was received:
-- (c) [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited firearm):
-- (d) [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited magazine):
-- (e) [section 50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited part).
-
-(3) The following sections of the Act do not apply to an approved gunsmith in respect of a prohibited firearm or prohibited magazine that is delivered to the gunsmith under [regulation 28U](#LMS216072) or [28UA](#LMS289559) for modification, or for assessment of its capability for modification under that regulation:
-
-- (a) [section 44A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (offence to sell or supply prohibited firearm or prohibited magazine), to the extent that, after assessing the prohibited firearm or prohibited magazine, the approved gunsmith returns the prohibited firearm or prohibited magazine to the person from whom it was received:
-- (b) [section 50A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited firearm):
-- (c) [section 50B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited magazine):
-- (d) [section 50C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) (unlawful possession of prohibited part).
-
-(4) Subclauses (1) to (3) cease to have effect on 20 December 2020.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28W: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
-- Regulation 28W(1): amended, on 29 November 2019, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
-- Regulation 28W(3): amended, on 29 November 2019, by [regulation 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
-- Regulation 28W(4): amended, on 29 November 2019, by [regulation 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/288-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-no-2-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations (No 2) 2019 (LI 2019/288).
+- Regulation 28W: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="LMS289567"></a>
 
@@ -1976,18 +1841,13 @@ As per Michelle’s discussion with Cassie on 3/12/19, (3) is to be treated as r
 
 #### 28X Appeal in respect of payments made under regulation 28U or 28V
 
-(1) In this regulation, **payment** means a payment made under—
-
-- (a) [regulation 28U](#LMS216072); or
-- (b) [regulation 28V](#LMS216074).
-
-(2) [Section 63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Act (appeal to District Court Judge in respect of compensation) applies in respect of a payment, with the modification that the reference in that section of the Act to compensation must be read as including a payment.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28X: inserted, on 21 June 2019, by [regulation 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/136-arms-prohibited-firearms-magazines-and-parts-amendment-regulations-2019.md) of the Arms (Prohibited Firearms, Magazines, and Parts) Amendment Regulations 2019 (LI 2019/136).
+- Regulation 28X: revoked, on the close of 31 December 2020, by [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) of the Arms Act 1983 (1983 No 44).
 
 </details>
+
+*\[Revoked\]*
 
 ### Prohibited ammunition
 
@@ -2323,3 +2183,5 @@ Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-cor
 Arms Regulations 1992 (SR 1992/346): [regulation 28WA(3)](#LMS289567)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../../../act/public/1989/44-public-finance-act-1989.md#DLM162942)
+
+Arms Act 1983 (1983 No 44): [section 74C(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md)
