@@ -10,13 +10,19 @@ gazetted: "2020-06-11"
 
 # Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/114/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/114-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-determination.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/114/en/2021-01-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 6 January 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Determination 2020: expired, on 6 January 2021, by [clause 5](#LMS353915).
+
+</details>
 
 Pursuant to [sections 12](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15697) and [19A](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#LMS346632) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636) and to [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
 
@@ -180,3 +186,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Amendment Determination 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/328-parliamentary-salaries-and-allowances-temporary-reductioncovid-19-amendment.md) (LI 2020/328)
+
+Parliamentary Salaries and Allowances (Temporary Reduction—COVID-19) Determination 2020 (LI 2020/114): [clause 5](#LMS353915)
