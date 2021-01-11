@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2020-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-01-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2020
+**Version as at:** 11 January 2021
 
 **Assent:** 6 August 2020
 
@@ -2532,8 +2532,18 @@ The Treasury
 |  |  |  |
 | --- | --- | --- |
 | **Interdepartmental executive board** | **Departments in board’s remit (see [section 26(2)(b)](#LMS356887))** | **Servicing department** |
+| Border Executive Board | Ministry of Business, Innovation, and Employment | New Zealand Customs Service |
+|  | Ministry of Foreign Affairs and Trade |  |
+|  | Ministry of Health |  |
+|  | Ministry for Primary Industries |  |
+|  | Ministry of Transport |  |
+|  | New Zealand Customs Service |  |
 
-No interdepartmental executive boards have been established as at the date of enactment.
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 3: amended, on 11 January 2021, by [clause 3](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436111) of the Public Service (Border Executive Board) Order 2020 (LI 2020/307).
+
+</details>
 
 <a id="LMS207455"></a>
 
@@ -6526,5 +6536,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Service (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436105) (LI 2020/307)
 
 Equal Pay Amendment Act 2020 (2020 No 45): [sections 30–32](45-equal-pay-amendment-act-2020.md#LMS378244)
