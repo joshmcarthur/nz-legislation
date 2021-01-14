@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2021-01-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 14 January 2021
 
 **Assent:** 4 December 2002
 
@@ -4824,25 +4824,13 @@ An Order in Council made under section 72 of the Trade Marks Act 1953 has effect
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA Part 1: inserted, on 13 January 2020, by [section 135](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85768) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule 1AA Part 1: repealed, on the close of 13 January 2021, pursuant to [clause 1(2)](#LMS304901).
 
 </details>
 
 <a id="LMS304901"></a>
 
 #### 1 Restoration provisions continued for trade marks removed before commencement date
-
-(1) Despite their replacement or revocation by the Amendment Act, the restoration provisions continue to apply in relation to a trade mark that, before the commencement date, was removed from the register for non-payment of the renewal fee.
-
-(2) This clause is repealed at the close of the day that is 1 year after the commencement date.
-
-(3) In this clause,—
-
-**Amendment Act** means the [Regulatory Systems (Economic Development) Amendment Act 2019](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85548)
-
-**commencement date** means the date on which [section 128](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85760) of the Amendment Act comes into force
-
-**restoration provisions** means sections 59 and 60 of this Act and regulation 134 of the Trade Marks Regulations 2003 as in force immediately before the commencement date.
 
 2021-01-13
 
@@ -4852,9 +4840,11 @@ See clause 1(2) above for the repeal of this clause.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA clause 1: inserted, on 13 January 2020, by [section 135](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85768) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
+- Schedule 1AA clause 1: repealed, on the close of 13 January 2021, by clause 1(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM165269"></a>
 
@@ -5003,3 +4993,5 @@ Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60): 
 [Trade Marks Amendment Act 2003](../2003/100-trade-marks-amendment-act-2003.md#DLM218843) (2003 No 100)
 
 [Trade Marks Act 2002 Commencement Order 2003](../../../secondary-legislation/pco-drafted/2003/188-trade-marks-act-2002-commencement-order-2003.md#DLM202859) (SR 2003/188)
+
+Trade Marks Act 2002 (2002 No 49): Schedule 1AA [clause 1(2)](#LMS304901)
