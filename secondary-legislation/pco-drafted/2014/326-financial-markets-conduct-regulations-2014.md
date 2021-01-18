@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2019-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2021-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2019
+**Version as at:** 18 January 2021
 
 Jerry Mateparae, Governor-General
 
@@ -11539,7 +11539,7 @@ This example applies only to the \[*specify fund name*\]. If you are considering
 
 (1) If the scheme is a PIE, the PDS must include a statement in the following form:
 
-\[*Name of scheme*\] is a portfolio investment entity. The amount of tax you pay is based on your prescribed investor rate (PIR). To determine your PIR, go to \[*refer to an application form (if it contains information about how a person can work out his or her PIR) or specify a URL for the page on the Inland Revenue Department’s Internet site on which a person can work out his or her PIR*\]. If you are unsure of your PIR, we recommend you seek professional advice or contact the Inland Revenue Department. It is your responsibility to tell \[*name of manager*\] your PIR when you invest or if your PIR changes. If you do not tell \[*name of manager*\], a default rate may be applied. If the advised PIR is lower than the correct PIR, you will need to complete a personal tax return and pay any tax shortfall, interest, and penalties. If the default rate or the advised PIR is higher than the correct PIR, you will not get a refund of any overpaid tax.
+\[*Name of scheme*\] is a portfolio investment entity. The amount of tax you pay is based on your prescribed investor rate (PIR). To determine your PIR, go to \[*refer to an application form (if it contains information about how a person can work out his or her PIR) or specify a URL for the page on the Inland Revenue Department’s Internet site on which a person can work out his or her PIR*\]. If you are unsure of your PIR, we recommend you seek professional advice or contact the Inland Revenue Department. It is your responsibility to tell \[*name of manager*\] your PIR when you invest or if your PIR changes. If you do not tell \[*name of manager*\], a default rate may be applied. If the rate applied to your PIE income is lower than your correct PIR, you will be required to pay any tax shortfall as part of the income tax year-end process. If the rate applied to your PIE income is higher than your PIR, any tax over-withheld will be used to reduce any income tax liability you may have for the tax year and any remaining amount will be refunded to you.
 
 (2) If the scheme is not a PIE, the PDS must include a statement to the effect that—
 
@@ -11550,6 +11550,12 @@ This example applies only to the \[*specify fund name*\]. If you are considering
 
 - (a) include other information on the tax consequences of the investment:
 - (b) incorporate by reference a publicly available document that contains information about the tax consequences of the investment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 41(1): amended, on 18 January 2021, by [regulation 29(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422041) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+
+</details>
 
 ### Who is involved?
 
@@ -13618,7 +13624,7 @@ This table provides selected financial information about \[*name of scheme*\]. F
 
 (1) If the scheme is a PIE, the PDS must include a statement in the following form:
 
-\[*Name of scheme*\] is a portfolio investment entity. The amount of tax you pay is based on your prescribed investor rate (PIR). To determine your PIR, go to \[*refer to an application form (if it contains information about how a person can work out his or her PIR) or specify a URL for the page on the Inland Revenue Department’s Internet site on which a person can work out his or her PIR*\]. If you are unsure of your PIR, we recommend you seek professional advice or contact the Inland Revenue Department. It is your responsibility to tell \[*name of manager*\] your PIR when you invest or if your PIR changes. If you do not tell \[*name of manager*\], a default rate may be applied. If the advised PIR is lower than the correct PIR, you will need to complete a personal tax return and pay any tax shortfall, interest, and penalties. If the default rate or the advised PIR is higher than the correct PIR, you will not get a refund of any overpaid tax.
+\[*Name of scheme*\] is a portfolio investment entity. The amount of tax you pay is based on your prescribed investor rate (PIR). To determine your PIR, go to \[*refer to an application form (if it contains information about how a person can work out his or her PIR) or specify a URL for the page on the Inland Revenue Department’s Internet site on which a person can work out his or her PIR*\]. If you are unsure of your PIR, we recommend you seek professional advice or contact the Inland Revenue Department. It is your responsibility to tell \[*name of manager*\] your PIR when you invest or if your PIR changes. If you do not tell \[*name of manager*\], a default rate may be applied. If the rate applied to your PIE income is lower than your correct PIR, you will be required to pay any tax shortfall as part of the income tax year-end process. If the rate applied to your PIE income is higher than your PIR, any tax over-withheld will be used to reduce any income tax liability you may have for the tax year and any remaining amount will be refunded to you.
 
 (2) If the scheme is not a PIE, the PDS must include a statement to the effect that—
 
@@ -13629,6 +13635,12 @@ This table provides selected financial information about \[*name of scheme*\]. F
 
 - (a) include other information on the tax consequences of the investment:
 - (b) incorporate by reference a publicly available document that contains information about the tax consequences of the investment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 37(1): amended, on 18 January 2021, by [regulation 30](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422045) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+
+</details>
 
 ### About \[*name of manager*\] and others involved in \[*name of scheme*\]
 
@@ -20158,6 +20170,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315): [regulations 29(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422041), [30](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422045)
 
 [Financial Markets Conduct (New Zealand Business Numbers) Amendment Regulations 2019](../2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md#LMS230523) (LI 2019/171)
 
