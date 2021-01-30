@@ -9,9 +9,9 @@ assent: "1992-06-25"
 
 # Energy Companies Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/56-energy-companies-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/56-energy-companies-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/56-energy-companies-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/56/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 25 June 1992
 
@@ -52,7 +52,7 @@ An Act—
 
 - Section 1(4): section 95 brought into force, on 1 October 1993, by [clause 3](../../../secondary-legislation/pco-drafted/1993/322-energy-companies-act-commencement-order-1993.md#DLM182202) of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
 - Section 1(4): section 79 brought into force, on 26 October 1993, by [clause 2](../../../secondary-legislation/pco-drafted/1993/322-energy-companies-act-commencement-order-1993.md#DLM182201) of the Energy Companies Act Commencement Order 1993 (SR 1993/322).
-- Section 1(4): sections 89 and 96 brought into force, on 7 October 1994, by the [Energy Companies Act Commencement Order 1994](../../../secondary-legislation/pco-drafted/1994/196-energy-companies-act-commencement-order-1994.md#DLM195175) (SR 1994/196).
+- Section 1(4): sections 89 and 96 brought into force, on 7 October 1994, by [clause 2](../../../secondary-legislation/pco-drafted/1994/196-energy-companies-act-commencement-order-1994.md#DLM195180) of the Energy Companies Act Commencement Order 1994 (SR 1994/196).
 
 </details>
 
@@ -371,9 +371,15 @@ No person shall be deemed to be employed in the service of the Crown for the pur
 
 <a id="DLM267725"></a>
 
-#### 14 Trustee Act 1956, etc, not to apply to interim trustees
+#### 14 Trusts Act 2019, etc, not to apply to interim trustees
 
-The fact that a person holds or has held office as an interim trustee shall not, of itself, confer or impose on that person any of the rights, powers, duties, or liabilities of a trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or under any other enactment or rule of law.
+The fact that a person holds or has held office as an interim trustee does not, of itself, confer or impose on that person any of the rights, powers, duties, or liabilities of a trustee under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or under any other enactment of rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM267726"></a>
 
@@ -2086,6 +2092,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
