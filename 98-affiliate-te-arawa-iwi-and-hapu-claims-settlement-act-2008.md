@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/98/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 29 September 2008
 
@@ -103,7 +103,7 @@ This Act binds the Crown.
   - (i) a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in considering the Affiliate historical claims; and
   - (ii) provision for consequential amendments to the Treaty of Waitangi Act 1975; and
   - (iii) a statement of the effect of the settlement on certain memorials; and
-  - (iv) miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+  - (iv) miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 (4) [Parts 2](#DLM1375741) and [3](#DLM1375850) provide for cultural redress and include provisions relating to the following matters:
 
@@ -133,6 +133,12 @@ This Act binds the Crown.
 - (e) describe the specially classified reserves:
 - (f) describe the cultural redress properties:
 - (g) describe other land related to the cultural redress properties.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3)(c)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1375541"></a>
 
@@ -656,22 +662,36 @@ OIC SR 2009/115 2009-06-04
 
 ### Subpart 4 Miscellaneous matters
 
-### Perpetuities
+### No limit on duration of trusts
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1375736"></a>
 
-#### 18 Rule against perpetuities does not apply
+#### 18 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor any provisions of the Perpetuities Act 1964—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Te Pumautanga o Te Arawa trust may exist in law; or
   - (ii) the trustees, in their capacity as trustees, may hold or deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Te Pumautanga o Te Arawa trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the Perpetuities Act 1964 to that trust must be determined under the general law.
+(2) However, if the Te Pumautanga o Te Arawa trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
 
 (3) If the Pikiao entity is established as a trust, this section applies (with all necessary modifications) to that trust and to the trustees of that trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 18(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 18(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Date on which actions or matters must occur
 
@@ -3085,6 +3105,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
