@@ -9,9 +9,9 @@ assent: "1947-11-26"
 
 # Patriotic and Canteen Funds Act 1947
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1947/63-patriotic-and-canteen-funds-act-1947.md) · [Official version](https://www.legislation.govt.nz/act/public/1947/63/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 January 2021
 
 **Assent:** 27 November 1947
 
@@ -658,7 +658,7 @@ provided that no person shall be concerned to inquire whether the execution of a
 
 (2) Each Council may from time to time appoint such person or body of persons (whether incorporated or not) as it thinks fit, being in the opinion of the Council specially qualified for the purpose, to manage, carry on, or maintain any property or institution or to expend any moneys or apply any personal property on behalf of the Council on such terms and conditions as may be agreed upon by the Council and that person or body.
 
-(3) Subject to the terms of any trust or endowment affecting the same, all money belonging to the Funds or any Provincial Fund and not immediately required for expenditure by the Council concerned may be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) Subject to the terms of any trust or endowment affecting the same, all money belonging to the Funds or any Provincial Fund and not immediately required for expenditure by the Council concerned may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 <details><summary>Amendment history</summary>
 
@@ -668,6 +668,7 @@ provided that no person shall be concerned to inquire whether the execution of a
 - Section 38(2): amended, on 17 May 2005, by [section 10(2)(a)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 38(2): amended, on 17 May 2005, by [section 10(2)(b)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 - Section 38(3): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 38(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 38(3): amended, on 17 May 2005, by [section 10(3)](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348922) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
 
 </details>
@@ -1016,6 +1017,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
