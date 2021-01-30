@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 16 May 2002
 
@@ -356,9 +356,15 @@ No member or employee of the Board is personally liable for any—
 
 (2) The money may be applied only to the payment of any expenditure incurred by the Board in the performance of its functions and duties or the exercise of its powers.
 
-(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection (2) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection (2) in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 1986 No 123 s 76
+
+<details><summary>Amendment history</summary>
+
+- Section 16(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM142463"></a>
 
@@ -1602,6 +1608,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
