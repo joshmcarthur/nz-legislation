@@ -9,9 +9,9 @@ assent: "1982-12-01"
 
 # Friendly Societies and Credit Unions Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/118/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 1 December 1982
 
@@ -1050,7 +1050,7 @@ Friendly Societies Act 1974 s 61 (UK)
 
 (1) The trustees of a registered society or branch may, with the consent given either generally or specifically by the committee or by a resolution of a majority of the members of the society or branch entitled to vote and voting on the matter, from time to time invest the funds of the society or branch or any part of them in accordance with this Act.
 
-(2) Without limiting the matters to which a trustee may have regard pursuant to [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
+(2) Without limiting the matters to which a trustee may have regard under [section 59](../2019/38-trusts-act-2019.md#DLM7382951) of the Trusts Act 2019, in the exercise of his powers of investment a trustee of a registered society or branch shall have regard—
 
 - (a) to the need to ensure that sufficient funds are readily available to meet the operating expenses and other outgoings of the society or branch:
 - (b) to a consideration of whether or not any investment is consistent with the objectives of the society or branch and is within its rules:
@@ -1069,6 +1069,7 @@ but shall not be obliged to make any investment that he considers to be of an un
 <details><summary>Amendment history</summary>
 
 - Section 49(1): amended, on 30 May 2017, by [section 103](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971809) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 49(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 49(2): amended, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
@@ -1113,11 +1114,12 @@ but shall not be obliged to make any investment that he considers to be of an un
 
 #### 52 Investment powers
 
-Subject to this Act, a trustee may invest the funds of a registered society or branch in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+Subject to this Act, a trustee may invest the funds of a registered society or branch in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 <details><summary>Amendment history</summary>
 
 - Section 52: substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 52: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -5216,7 +5218,8 @@ This Act is the [Financial Reporting (Amendments to Other Enactments) Act 2013](
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by the [Financial Reporting Legislation Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927500) (LI 2014/52).
+- Section 2(1): sections 18–22 brought into force, on 1 April 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
+- Section 2(1): this Act (other than sections 18–22) brought into force, on 1 April 2014, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2014/52-financial-reporting-legislation-commencement-order-2014.md#DLM5927506) of the Financial Reporting Legislation Commencement Order 2014 (LI 2014/52).
 
 </details>
 
@@ -5269,6 +5272,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 [Friendly Societies and Credit Unions (Specified Date) Order 2018](../../../secondary-legislation/pco-drafted/2018/169-friendly-societies-and-credit-unions-specified-date-order-2018.md#LMS76615) (LI 2018/169)
 
