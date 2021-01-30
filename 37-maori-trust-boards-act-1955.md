@@ -9,9 +9,9 @@ assent: "1955-10-19"
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 20 October 1955
 
@@ -696,11 +696,12 @@ In any case where a Board grants a loan to any person, it shall take such securi
 
 #### 25A Powers of Maori Trust Boards
 
-Any Board may from time to time, in its discretion, invest any of its funds not required for other purposes in any securities in which trust funds may be invested by trustees in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+Any Board may from time to time, in its discretion, invest any of its funds not required for other purposes in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 1 December 1961, by [section 19(2)](../1961/129-maori-purposes-act-1961.md#DLM338482) of the Maori Purposes Act 1961 (1961 No 129).
+- Section 25A: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1503,6 +1504,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
