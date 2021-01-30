@@ -9,9 +9,9 @@ assent: "2005-05-23"
 
 # Ngāti Tuwharetoa (Bay of Plenty) Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/72-ngati-tuwharetoa-bay-of-plenty-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/72/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 23 May 2005
 
@@ -289,7 +289,7 @@ This Act binds the Crown.
 - (a) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngāti Tuwharetoa (Bay of Plenty) historical claims; and
 - (b) consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
 - (c) the effect of the settlement on certain resumptive memorials; and
-- (d) miscellaneous matters relating to the settlement, such as the exclusion of the law against perpetuities and the timing of actions or matters provided for in the Act.
+- (d) miscellaneous matters relating to the settlement, such as the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in the Act.
 
 (5) [Part 4](#DLM350075) includes provisions relating to the following matters:
 
@@ -309,6 +309,12 @@ This Act binds the Crown.
 - (b) describe the areas over which statutory acknowledgements are made, and set out the texts of the statements by Ngāti Tuwharetoa (Bay of Plenty) of their association with the areas; and
 - (c) describe the Nohoanga site for the purposes of [subpart 5](#DLM350271) of Part 4; and
 - (d) describe the Owhakatihi for the purposes of [subpart 6](#DLM350512) of Part 4 and set out the Ngāti Tuwharetoa (Bay of Plenty) values relating to the Owhakatihi.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(d): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM349746"></a>
 
@@ -752,18 +758,31 @@ In this Act, **Ngāti Tuwharetoa (Bay of Plenty) historical claims**—
 
 ### Subpart 2 Miscellaneous matters
 
-### Perpetuities
+### No limit on duration of trusts
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM350072"></a>
 
-#### 19 Rule against perpetuities does not apply
+#### 19 Limit on duration of trusts does not apply
 
-Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which the governance entity may—
   - (i) exist in law; or
   - (ii) deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the deed of settlement (including the deeds that grant rights of first refusal referred to in clauses 6.4.2 and 6.5.1 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 19: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Date when actions or matters must occur
 
@@ -2593,6 +2612,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
