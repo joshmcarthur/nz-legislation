@@ -9,9 +9,9 @@ assent: "1999-05-20"
 
 # Community Trusts Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2016-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/54-community-trusts-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/54-community-trusts-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/54-community-trusts-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/54/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2016
+**Version as at:** 30 January 2021
 
 **Assent:** 20 May 1999
 
@@ -501,16 +501,16 @@ The trustees of a community trust may sell or otherwise dispose of any shares he
 
 <a id="DLM25624"></a>
 
-#### 21 Application of Trustee Act 1956 not affected
+#### 21 Application of Trusts Act 2019
 
-(1) The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies to a community trust.
+(1) The [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) applies to a community trust.
 
-(2) Despite [section 2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, if the trustees of a community trust are not a body corporate, the powers conferred on a trustee by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)—
+(2) If the trustees of a community trust are not a body corporate, the powers conferred on a trustee by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802)—
 
 - (a) are in addition to the powers given by this Act and the instrument creating the trust:
 - (b) unless otherwise stated, apply and have effect subject to any contrary intention expressed in this Act or the instrument creating the trust.
 
-(3) Despite [section 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, if the trustees of a community trust are a body corporate, the powers conferred on that body corporate by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)—
+(3) If the trustees of a community trust are a body corporate, the powers conferred on that body corporate by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802)—
 
 - (a) are in addition to the powers given by this Act, the instrument creating the trust, and the powers given by any Act under which the trustees are incorporated:
 - (b) unless otherwise stated, apply and have effect subject to any contrary intention expressed in this Act or the instrument creating the trust:
@@ -519,6 +519,15 @@ The trustees of a community trust may sell or otherwise dispose of any shares he
 (4) Nothing in subsection (3)(c) affects any Act which applies to all trustees, whether corporations or not.
 
 1988 No 90 s 28
+
+<details><summary>Amendment history</summary>
+
+- Section 21 heading: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 21(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 21(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 21(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM25625"></a>
 
@@ -557,6 +566,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Statutes Amendment Act 2016 (2016 No 104): [Part 6](../2016/104-statutes-amendment-act-2016.md#DLM6623769)
 
