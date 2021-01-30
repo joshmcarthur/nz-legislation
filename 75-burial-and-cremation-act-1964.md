@@ -9,9 +9,9 @@ assent: "1964-11-18"
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 18 November 1964
 
@@ -103,6 +103,8 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 
 **private burial ground** means a parcel of land declared to be a private burial ground under the provisions of the Cemeteries Amendment Act 1912
 
+**registered bank** has the same meaning as in [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989
+
 **religious denomination** means the adherents of any religion and includes any church, sect, or other subdivision of such adherents
 
 **specified not-for-profit entity** has the same meaning as in [section 46](../2013/101-financial-reporting-act-2013.md#DLM4632962) of the Financial Reporting Act 2013
@@ -140,6 +142,7 @@ An Act to consolidate and amend the law relating to the burial and cremation of 
 - Section 2(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **non-GAAP standard**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **nurse practitioner**: inserted, on 31 January 2018, by [section 4(2)](../2016/74-burial-and-cremation-amendment-act-2016.md#DLM6983808) of the Burial and Cremation Amendment Act 2016 (2016 No 74).
+- Section 2(1) **registered bank**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) **specified not-for-profit entity**: inserted, on 1 April 2014, by [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 2(1) **stillborn child**: substituted, on 28 July 1997, by [section 2](../1997/36-burial-and-cremation-amendment-act-1997.md#DLM409971) of the Burial and Cremation Amendment Act 1997 (1997 No 36).
 - Section 2(1) **stillborn child**: amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
@@ -546,7 +549,7 @@ A local authority may expend such money as it thinks fit for the purposes of cle
 
 (2) Subject to the provisions of this Act, trustees may expend out of their funds such money as they think fit on the management and improvement of the cemetery and for the several purposes and objects authorised by this Act, including the appointment of such officers and servants as they think necessary.
 
-(3) All money received by trustees shall, as soon as practicable after it has come into the hands of the Treasurer or other proper officer of the trustees, be paid into such bank within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as the trustees from time to time determine to an account to be called “The \[*Name of Cemetery*\] Trustees' Account”, and no money shall be withdrawn from the bank except by authority of the trustees, and any cheque or other withdrawal notice shall be signed by at least 2 of the trustees.
+(3) All money received by trustees shall, as soon as practicable after it has come into the hands of the Treasurer or other proper officer of the trustees, be paid into a registered bank to an account to be called “The \[*Name of Cemetery*\] Trustees' Account”, and no money shall be withdrawn from the bank except by authority of the trustees, and any cheque or other withdrawal notice shall be signed by at least 2 of the trustees.
 
 (4) Trustees may, unless the Minister otherwise directs, invest any of their funds not for the time being required to be expended in any manner in which trustees are for the time being authorised to invest trust funds.
 
@@ -555,6 +558,12 @@ A local authority may expend such money as it thinks fit for the purposes of cle
 (6) When land comprised in a cemetery, which is under the control and management of trustees, is disposed of pursuant to subsections (4) or (5) of [section 21](#DLM355471), or where any such cemetery has been closed under [section 41](#DLM355804), the trustees shall apply the proceeds of such disposition or any money received by them in respect of such cemetery and unexpended at the time when the closing order takes effect, respectively, in accordance with such directions as may be given to them by the Minister in that behalf.
 
 1908 No 19 ss 13(3), 17, 19, 30A(2), (3), (4); 1926 No 23 s 4; 1950 No 42 s 4; 1953 No 49 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM355486"></a>
 
@@ -696,11 +705,17 @@ provided that such person or persons may appoint some other person or persons to
 
 (1) Trustees may, in addition to the private burial ground, hold any real or personal property that may be vested in them as an endowment for the purposes of the burial ground; and may sell, lease, or otherwise dispose of the same on such terms and conditions as they think fit.
 
-(2) The proceeds of the sale of any part of the endowment may be invested in the purchase of land for the purposes of the endowment or in any of the modes of investment authorised by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(2) The proceeds of the sale of any part of the endowment may be invested by the trustees.
 
 (3) All rents or other profits derived from the endowment shall be applied by the trustees for the maintenance, control, improvement, and upkeep of the private burial ground in such manner as the trustees in their discretion think fit.
 
 1912 No 25 s 8
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM355496"></a>
 
@@ -1579,6 +1594,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 4](../2019/56-statutes-amendment-act-2019.md#LMS58896)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
