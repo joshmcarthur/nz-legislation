@@ -9,9 +9,9 @@ assent: "2007-10-04"
 
 # Property Law Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/91-property-law-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/91-property-law-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/91-property-law-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/91/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 4 October 2007
 
@@ -1424,9 +1424,32 @@ A co-surety, co-contractor, or co-debtor is not entitled to recover from any oth
 
 (1) Estates and interests in property may be created that take effect at a future time.
 
-(2) Subsection (1) applies subject to the rule against perpetuities and the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md).
+(2) Subsection (1) applies subject to subsection (3).
+
+(3) The maximum amount of time that may elapse between the date on which an estate or interest in property is created and the date on which the estate or interest takes effect is 125 years.
 
 1952 No 51 [ss 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md), [19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 59(2): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 59(3): inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS449440"></a>
+
+#### 59A Transitional provision for maximum duration of future estates and interests
+
+(1) This section applies to an estate or interest in property that has been created, but that has not yet taken effect, before the date on which the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) enters into force.
+
+(2) The maximum amount of time that may elapse between the date on which the estate or interest was created and the date on which the estate or interest takes effect must be determined as if the rule against perpetuities and the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) had not been repealed by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM969211"></a>
 
@@ -2361,12 +2384,18 @@ A person in possession of the instruments of title for mortgaged property must d
 
 (3) In determining the specified amount under subsection (2), the court must—
 
-- (a) assume that the fund will be invested as a trustee is entitled and required to invest trust funds under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956; and
+- (a) assume that the fund will be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); and
 - (b) make reasonable provision, in addition to the amount sufficient for the purpose specified in subsection (2), for the contingency of further costs, expenses, and interest, and any other contingency except the depreciation of any investment.
 
 (4) The court may, after giving notice to every person who is entitled to receive a periodical payment secured by the mortgage, make further orders directing the application or distribution of the income or the capital of the fund.
 
 1952 No 51 [s 151](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 115(3)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM969286"></a>
 
@@ -7326,6 +7355,78 @@ The purpose of this subpart is to enable a court to order that property acquired
 
 </details>
 
+### Powers relating to vesting orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS449424"></a>
+
+#### 350A Vesting order consequential on order for sale or mortgage of land
+
+(1) This section applies if a court gives a judgment or makes an order directing the sale or mortgage of any land.
+
+(2) A person described in subsection (3) is deemed to be entitled to, or to have an interest in, as the case may be, the land as a trustee.
+
+(3) The person is a person who—
+
+- (a) either—
+  - (i) is entitled to, or who has any interest in, the land; or
+  - (ii) has any contingent right in the land; and
+- (b) is a party to the proceeding to which the judgment or order relates or is otherwise bound by the judgment or order.
+
+(4) The court may make an order vesting the land or any part of the land for any estate or interest that the court thinks fit in the purchaser or mortgagee or in any other person.
+
+1956 No 61 [s 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350A: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS449425"></a>
+
+#### 350B Vesting order consequential on judgment for specific performance
+
+(1) This section applies when a judgment is given for the specific performance of a contract concerning any interest in land, or for the sale or exchange of any interest in land, or generally when any judgment is given for the conveyance of any interest in land.
+
+(2) The court may declare—
+
+- (a) that any party to the action is a trustee of any interest in the land or any part of the land; or
+- (b) that the interest of an unborn person is the interest of a person who would become a trustee were the unborn person to come into existence and claim—
+  - (i) under a party to the proceeding; or
+  - (ii) under the will or voluntary settlement of a deceased person who was, during that person’s lifetime, a party to the contract or transaction to which the judgment relates.
+
+(3) If the court makes an order, the court may make a vesting order relating to the rights of those persons, born and unborn, as if they were trustees.
+
+1956 No 61 [s 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350B: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS449426"></a>
+
+#### 350C Court may appoint person to convey trust property
+
+(1) In any case where a vesting order can be made under [section 350A](#LMS449424) or [350B](#LMS449425), the court may instead make an order appointing a person to convey the property or any interest in the property or to release a contingent right.
+
+(2) A conveyance or release by a person appointed in accordance with the order has the same effect as a vesting order.
+
+1956 No 61 [s 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350C: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 <a id="DLM969619"></a>
 
 ## Part 7 Miscellaneous provisions
@@ -8906,12 +9007,18 @@ A conveyance of land without words of limitation passes the fee simple or other 
 
 (6) The surplus, if any, of the money raised or the income received under the trust must be paid to the person for the time being entitled to the land comprised in the trust, in reversion immediately expectant on the term of the trust.
 
-(7) The rule against perpetuities as modified by the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) does not apply to—
+(7) [Section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019 does not apply to—
 
 - (a) any powers or remedies conferred by this clause; or
 - (b) any equivalent powers or remedies conferred by any instrument for recovering the payment of any annual sum within the meaning of this clause.
 
 1952 No 51 [s 150](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/51-property-law-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 9(7): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1435102"></a>
 
@@ -9658,6 +9765,8 @@ COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): Part 1 [subpart 5](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS229608)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Friendly Societies and Credit Unions (Regulatory Improvements) Amendment Act 2018 (2018 No 17): [section 60](../2018/17-friendly-societies-and-credit-unions-regulatory-improvements-amendment-act-2018.md#LMS36785)
 
