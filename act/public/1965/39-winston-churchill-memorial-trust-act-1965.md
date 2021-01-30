@@ -2,16 +2,16 @@
 title: "Winston Churchill Memorial Trust Act 1965"
 work: "act/public/1965/39"
 number: "1965 No 39"
-assent: "1965-10-05"
+assent: "1965-10-06"
 ---
 
 <a id="DLM373160"></a>
 
 # Winston Churchill Memorial Trust Act 1965
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1965/39-winston-churchill-memorial-trust-act-1965.md) · [Official version](https://www.legislation.govt.nz/act/public/1965/39/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 6 October 1965
 
@@ -287,15 +287,15 @@ Any local authority within the meaning of the [Local Government Act 2002](../200
 
 #### 17 Powers of investment
 
-(1) Any money, being capital of the Fund within the meaning of [section 16](#DLM373192), held by or on behalf of the Board shall from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds:
+(1) The Board must invest money that is capital of the Fund (within the meaning of [section 16](#DLM373192)).
 
-provided that, notwithstanding any rule of law or equity to the contrary, the Board shall not be obliged to convert any property which is the subject of a gift to the Board and which is not property in which the Board may properly invest money pursuant to this subsection.
+(2) The Board may invest money that is income of the Fund (within the meaning of [section 16](#DLM373192)).
 
-(2) Any money, being income of the Fund within the meaning of [section 16](#DLM373192), may, at the discretion of the Board, from time to time be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) Any investment under this section must be made in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 <details><summary>Amendment history</summary>
 
-- Section 17: replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 17: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -554,6 +554,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 47](../2019/56-statutes-amendment-act-2019.md#LMS59164)
 
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -565,8 +567,6 @@ Human Rights Amendment Act 2001 (2001 No 96): [section 70(1)](../2001/96-human-r
 National Provident Fund Restructuring Act 1990 (1990 No 126): [section 80](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM226616)
 
 Winston Churchill Memorial Trust Amendment Act 1988 (1988 No 220)
-
-Trustee Amendment Act 1988 (1988 No 119): [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md)
 
 Winston Churchill Memorial Trust Amendment Act 1985 (1985 No 47)
 
