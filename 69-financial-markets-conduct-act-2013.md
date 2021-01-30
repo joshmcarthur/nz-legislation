@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 13 September 2013
 
@@ -2577,6 +2577,48 @@ A trust deed for a debt security has no effect to the extent that it contravenes
 
 (3) The offence in this section is an infringement offence (*see* [subpart 5](#DLM4091742) of Part 8).
 
+### Application of Trusts Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 January 2021, by [section 166](../2019/38-trusts-act-2019.md#DLM7383115) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS447679"></a>
+
+#### 110A Application of Trusts Act 2019
+
+(1) This section applies to a trust constituted (or to be constituted) under a trust deed for a debt security if the trust deed—
+
+- (a) has been lodged under [section 103](#DLM4091080); or
+- (b) has been or will be entered into with the intention that the deed will be lodged under [section 103](#DLM4091080).
+
+(2) The following provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to a trust referred to in subsection (1):
+
+- (a) [section 25](../2019/38-trusts-act-2019.md#DLM7382904) (duty to act honestly and in good faith):
+- (b) [section 29](../2019/38-trusts-act-2019.md#DLM7382908) (general duty of care):
+- (c) [section 39](../2019/38-trusts-act-2019.md#DLM7382900) (adviser must alert settlor to modification or exclusion of default duty):
+- (d) [sections 40 to 42](../2019/38-trusts-act-2019.md#DLM7382919) (exemption and indemnity clauses):
+- (e) [section 43](../2019/38-trusts-act-2019.md#DLM7382922) (adviser must alert settlor to liability exclusion or indemnity clause):
+- (f) [section 44](../2019/38-trusts-act-2019.md#LMS75683) (court consideration of gross negligence):
+- (g) [sections 45 to 48](../2019/38-trusts-act-2019.md#DLM7382927) (documents to be kept by trustees):
+- (h) [sections 49 to 55](../2019/38-trusts-act-2019.md#DLM7382932) (giving information to beneficiaries):
+- (i) [section 56](../2019/38-trusts-act-2019.md#DLM7382947) (general powers of trustee):
+- (j) [sections 67 to 73](../2019/38-trusts-act-2019.md#DLM7382963) (exercise or performance of trustee powers and functions by others):
+- (k) [sections 74 to 76](../2019/38-trusts-act-2019.md#DLM7382973) (special trust advisers):
+- (l) [sections 81(2) and (3)](../2019/38-trusts-act-2019.md#DLM7382988) and [82 to 85](../2019/38-trusts-act-2019.md#DLM7382989) (trustees’ indemnities):
+- (m) [sections 92 to 115](../2019/38-trusts-act-2019.md#DLM7383004) (appointment and discharge of trustees):
+- (n) [sections 121 to 123](../2019/38-trusts-act-2019.md#DLM7383042) (termination and variation of trusts):
+- (o) [sections 142 to 148](../2019/38-trusts-act-2019.md#DLM7383075) (alternative dispute resolution):
+- (p) [sections 153 to 158](../2019/38-trusts-act-2019.md#DLM7383097) (investigation of condition and accounts of certain trust property).
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 30 January 2021, by [section 166](../2019/38-trusts-act-2019.md#DLM7383115) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 ### Role of supervisor
 
 <a id="DLM4091090"></a>
@@ -2602,7 +2644,7 @@ A trust deed for a debt security has no effect to the extent that it contravenes
 
 (1) The supervisor of a debt security must—
 
-- (a) act honestly in acting as a supervisor; and
+- (a) act honestly and in good faith in acting as a supervisor; and
 - (b) in exercising its powers and performing its duties as a supervisor, act in the best interests of the holders of the debt security; and
 - (c) exercise reasonable diligence in carrying out its functions as a supervisor.
 
@@ -2618,6 +2660,12 @@ A trust deed for a debt security has no effect to the extent that it contravenes
 (4) The duty in subsection (2)(b) is subject to any order of the court made under [section 210](#DLM4702215).
 
 SR 2009/230 Schedule 15 [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 112(1)(a): amended, on 30 January 2021, by [section 167](../2019/38-trusts-act-2019.md#DLM7383118) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4091092"></a>
 
@@ -3167,7 +3215,7 @@ A governing document for a registered scheme has no effect to the extent that it
 
 (1) A manager of a registered scheme must—
 
-- (a) act honestly in acting as a manager; and
+- (a) act honestly and in good faith in acting as a manager; and
 - (b) in exercising any powers or performing any duties as a manager,—
   - (i) act in the best interests of the scheme participants; and
   - (ii) treat the scheme participants equitably; and
@@ -3180,6 +3228,12 @@ A governing document for a registered scheme has no effect to the extent that it
 (3) If the registered scheme is established under a trust deed, the manager has the same duties and liability in the performance of its functions as manager as it would if it performed those functions as a trustee (except to the extent that those duties are altered by or are inconsistent with this Act).
 
 1960 No 99 [ss 3(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), [12(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md), [24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); SR 2009/230 Schedule 17 [cl 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md); Corporations Act 2001 s 601FC (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 143(1)(a): amended, on 30 January 2021, by [section 168](../2019/38-trusts-act-2019.md#DLM7383119) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4091136"></a>
 
@@ -3321,7 +3375,7 @@ A report provided by a manager under [section 149](#DLM4091142) is not admissibl
 
 (1) The supervisor of a registered scheme must—
 
-- (a) act honestly in acting as a supervisor; and
+- (a) act honestly and in good faith in acting as a supervisor; and
 - (b) in exercising its powers and performing its duties as a supervisor, act in the best interests of the scheme participants; and
 - (c) exercise reasonable diligence in carrying out its functions as a supervisor.
 
@@ -3342,6 +3396,12 @@ A report provided by a manager under [section 149](#DLM4091142) is not admissibl
 (5) The duty in subsection (2)(b) is subject to any order of the court made under [section 210](#DLM4702215).
 
 1960 No 99 [s 18(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md); SR 2009/230 Schedule 17 [cl 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 153(1)(a): amended, on 30 January 2021, by [section 169](../2019/38-trusts-act-2019.md#DLM7383120) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4091148"></a>
 
@@ -3365,6 +3425,56 @@ The supervisor of a registered scheme must, in exercising its powers and perform
 - (c) the manager is entitled to be indemnified for those fees and expenses out of scheme property, subject to any limits referred to in [section 136](#DLM4091127).
 
 SR 2009/230 Schedule 15 [cl 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/230-securities-regulations-2009.md)
+
+### Application of Trusts Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 January 2021, by [section 170](../2019/38-trusts-act-2019.md#DLM7383121) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS447681"></a>
+
+#### 155A Application of Trusts Act 2019
+
+(1) This section applies to a managed investment scheme constituted (or to be constituted) as 1 or more trusts or as including 1 or more trusts (or both) if the scheme—
+
+- (a) has been registered under this subpart; or
+- (b) has been or will be constituted as 1 or more trusts or as including 1 or more trusts (or both) with the intention that the scheme will be registered under this subpart.
+
+(2) The following provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to any relevant trust:
+
+- (a) [section 25](../2019/38-trusts-act-2019.md#DLM7382904) (duty to act honestly and in good faith):
+- (b) [section 29](../2019/38-trusts-act-2019.md#DLM7382908) (general duty of care):
+- (c) [section 30](../2019/38-trusts-act-2019.md#DLM7382909) (duty to invest prudently):
+- (d) [section 35](../2019/38-trusts-act-2019.md#DLM7382914) (duty of impartiality):
+- (e) [section 38](../2019/38-trusts-act-2019.md#DLM7382917) (duty to act unanimously):
+- (f) [section 39](../2019/38-trusts-act-2019.md#DLM7382900) (adviser must alert settlor to modification or exclusion of default duty):
+- (g) [sections 40 to 42](../2019/38-trusts-act-2019.md#DLM7382919) (exemption and indemnity clauses):
+- (h) [section 43](../2019/38-trusts-act-2019.md#DLM7382922) (adviser must alert settlor to liability exclusion or indemnity clause):
+- (i) [section 44](../2019/38-trusts-act-2019.md#LMS75683) (court consideration of gross negligence):
+- (j) [sections 45 to 48](../2019/38-trusts-act-2019.md#DLM7382927) (documents to be kept by trustees):
+- (k) [sections 49 to 55](../2019/38-trusts-act-2019.md#DLM7382932) (giving information to beneficiaries):
+- (l) [section 56](../2019/38-trusts-act-2019.md#DLM7382947) (general powers of trustee):
+- (m) [sections 60](../2019/38-trusts-act-2019.md#DLM7382953) and [61](../2019/38-trusts-act-2019.md#DLM7382954) (power to determine treatment of returns and accounts):
+- (n) [sections 67 to 73](../2019/38-trusts-act-2019.md#DLM7382963) (exercise or performance of trustee powers and functions by others):
+- (o) [sections 74 to 76](../2019/38-trusts-act-2019.md#DLM7382973) (special trust advisers):
+- (p) [sections 81(2) and (3)](../2019/38-trusts-act-2019.md#DLM7382988) and [82 to 85](../2019/38-trusts-act-2019.md#DLM7382989) (trustees’ indemnities):
+- (q) [sections 92 to 115](../2019/38-trusts-act-2019.md#DLM7383004) (appointment and discharge of trustees):
+- (r) [sections 121 to 123](../2019/38-trusts-act-2019.md#DLM7383042) (termination and variation of trusts):
+- (s) [sections 142 to 148](../2019/38-trusts-act-2019.md#DLM7383075) (alternative dispute resolution):
+- (t) [sections 153 to 158](../2019/38-trusts-act-2019.md#DLM7383097) (investigation of condition and accounts of certain trust property).
+
+(3) In this section, **relevant trust** means a trust referred to in subsection (1) if a trust deed for the trust has been or will be lodged with the Registrar by the manager of the scheme.
+
+(4) Despite [section 16(1)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, the trusts of a managed investment scheme may continue indefinitely.
+
+<details><summary>Amendment history</summary>
+
+- Section 155A: inserted, on 30 January 2021, by [section 170](../2019/38-trusts-act-2019.md#DLM7383121) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Custodianship of scheme property
 
@@ -6997,7 +7107,7 @@ A licensed market operator that refuses or fails, without reasonable excuse, to 
 - (a) a person authorised to undertake trading activities on a licensed market:
 - (b) a lawyer in practice on his or her own account:
 - (c) a qualified statutory accountant:
-- (d) a trustee corporation (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956):
+- (d) a trustee corporation (as defined in [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533) of the Protection of Personal and Property Rights Act 1988):
 - (e) a registered bank:
 - (f) a person prescribed for the purposes of this definition.
 
@@ -7007,6 +7117,7 @@ A licensed market operator that refuses or fails, without reasonable excuse, to 
 
 - Section 372(2A): inserted, on 9 August 2017, by [section 72](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971742) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 372(3)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 372(3)(d): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -10694,6 +10805,12 @@ See s547(4).
 
 - (h) prescribing circumstances for the purposes of [section 534(2)](#DLM4702285):
 
+**Trusts Act 2019 disapplied**
+
+- (ha) providing that specified provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to a trust, or a class of trusts,—
+  - (i) that is or will be regulated by or under this Act:
+  - (ii) that would be regulated by or under this Act except for the fact that an exclusion under [Schedule 1](#DLM4092365) applies:
+
 **Schedule 3 schemes**
 
 - (i) prescribing the information that must be prepared and provided under [clause 6](#DLM4092528) of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
@@ -10741,7 +10858,7 @@ See s547(4).
 - (t) prescribing clauses of [Schedule 1](#DLM4092365) for the purposes of [clause 59(1)](#DLM5566412) of Schedule 4:
 - (u) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Subsection (1)(b), (d)(i), (ii), (iii), and (v), and (h) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+(2) Subsection (1)(b), (d)(i), (ii), (iii), and (v), (h), and (ha) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
 (3) Subsection (1)(d)(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
@@ -10759,7 +10876,10 @@ s 548(1)(d)(iii) repealed on 1 April 2017. See s 548(3).
 - Section 548(1)(d)(ia): inserted, on 9 April 2019, by [section 49(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(1)(d)(iii): repealed, on 1 April 2017, by section 548(3).
 - Section 548(1)(d)(iva): inserted, on 9 April 2019, by [section 49(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)(ha) heading: inserted, on 30 January 2021, by [section 171(1)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
+- Section 548(1)(ha): inserted, on 30 January 2021, by [section 171(1)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)(ja): inserted, on 9 April 2019, by [section 49(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(2): amended, on 30 January 2021, by [section 171(2)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -10778,7 +10898,8 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (a) subsection (2), have regard to the main and additional purposes of this Act set out in [sections 3](#DLM4090585) and [4](#DLM4090586); and
 - (b) subsection (2)(a), (b), or (e), be satisfied that the extent to which requirements are disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
 - (c) subsection (2)(c), (d), (da), (db), and (f), be satisfied that the extent of the exemption or exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
-- (d) subsection (2)(g), be satisfied that the extent to which the application of [section 534](#DLM4702285) is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+- (d) subsection (2)(g), be satisfied that the extent to which the application of [section 534](#DLM4702285) is reduced is not broader than is reasonably necessary to address the matters that gave rise to the regulations; and
+- (e) subsection (2)(h), have regard to the purpose and principles of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and be satisfied that the extent to which that Act is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 (2) The provisions are—
 
@@ -10790,17 +10911,21 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (db) [section 546(1)(mn)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
 - (e) [section 546(1)(o)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
 - (f) [section 548(1)(d)(i), (ii), and (v)](#DLM4091810) (regulations relating to definitions):
-- (g) [section 548(1)(h)](#DLM4091810) (regulations may prescribe circumstances in which [section 534](#DLM4702285) does not apply).
+- (g) [section 548(1)(h)](#DLM4091810) (regulations may prescribe circumstances in which [section 534](#DLM4702285) does not apply):
+- (h) [section 548(1)(ha)](#DLM4091810) (regulations may disapply provisions of [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802)).
 
 (3) The Minister must, before making a recommendation in relation to [section 548(1)(d)(iii)](#DLM4091810) (regulations relating to definition of retirement scheme) in relation to any enactment, have regard to the purposes of that enactment and be satisfied that the extent of the exclusion is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 <details><summary>Amendment history</summary>
 
 - Section 550(1)(c): amended, on 9 April 2019, by [section 50(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(1)(d): amended, on 30 January 2021, by [section 172(1)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
+- Section 550(1)(e): inserted, on 30 January 2021, by [section 172(2)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
 - Section 550(2)(b): amended, on 9 August 2017, by [section 93](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971771) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 550(2)(d): amended, on 9 April 2019, by [section 50(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(da): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(db): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)(h): inserted, on 30 January 2021, by [section 172(3)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -10889,11 +11014,19 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 
 (3) Nothing in [subpart 6](#DLM4091843) or [7](#DLM4091856) limits subsection (1).
 
+(3A) The FMA may, on the terms and conditions (if any) that it thinks fit, exempt any trust or class of trusts (or any person or class of persons in respect of a trust or class of trusts) from any provision or provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) if—
+
+- (a) the trust or that class of trusts is constituted (or is to be constituted) under a trust deed or trust deeds that would be required to be lodged under [section 103](#DLM4091080) except for the fact that the FMA has granted or will grant an exemption from that requirement under subsection (1); or
+- (b) both of the following apply:
+  - (i) a managed investment scheme is constituted (or is to be constituted) as 1 or more trusts or as including 1 or more trusts (or both):
+  - (ii) the scheme would be required to be registered under [subpart 2](#DLM4091105) of Part 4 except for the fact that the FMA has granted or will grant an exemption from that requirement under subsection (1).
+
 (4) [Subpart 5](#DLM4091835) (general provisions relating to certain FMA instruments) applies to an exemption granted under this section.
 
 <details><summary>Amendment history</summary>
 
 - Section 556(1)(a): amended, on 9 August 2017, by [section 94](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971772) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 556(3A): inserted, on 30 January 2021, by [section 173](../2019/38-trusts-act-2019.md#LMS60708) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -10901,10 +11034,18 @@ Different matters may be prescribed, prohibited, restricted, specified, or requi
 
 #### 557 Restriction on FMA's exemption power
 
-The FMA must not grant an exemption under this subpart unless it is satisfied that—
+(1) The FMA must not grant an exemption under this subpart unless it is satisfied that—
 
 - (a) granting the exemption is necessary or desirable in order to promote either or both of the main purposes of this Act as specified in [section 3](#DLM4090585) or any of the additional purposes specified in [section 4](#DLM4090586); and
 - (b) the extent of the exemption is not broader than is reasonably necessary to address the matters that gave rise to the exemption.
+
+(2) In the case of [section 556(3A)](#DLM4091821), the FMA must also have regard to the purpose and principles of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
+
+<details><summary>Amendment history</summary>
+
+- Section 557(2): inserted, on 30 January 2021, by [section 174](../2019/38-trusts-act-2019.md#LMS60709) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4091823"></a>
 
@@ -12855,7 +12996,7 @@ The purpose of this schedule is to provide for the statutory recognition of sing
 
 The FMA may, by written notice to the trustees of a scheme,—
 
-- (a) approve the scheme as a [Schedule 3](#DLM4092522) scheme if it is satisfied the scheme meets the approval criteria set out in [clause 3](#DLM4092525):
+- (a) approve the scheme as a Schedule 3 scheme if it is satisfied the scheme meets the approval criteria set out in [clause 3](#DLM4092525):
 - (b) withdraw an approval of the scheme if—
   - (i) it is no longer satisfied that the scheme meets those approval criteria; or
   - (ii) the trustees have contravened the obligations relating to the scheme under this schedule; or
@@ -12865,7 +13006,7 @@ The FMA may, by written notice to the trustees of a scheme,—
 
 #### 3 Criteria for approving Schedule 3 schemes
 
-(1) A scheme may be approved as a [Schedule 3](#DLM4092522) scheme if—
+(1) A scheme may be approved as a Schedule 3 scheme if—
 
 - (a) the scheme meets the following requirements:
   - (i) it is a trust established and governed by a trust deed that is interpreted and administered in accordance with New Zealand law; and
@@ -12915,15 +13056,30 @@ The FMA must not exercise a power under [clause 2(b)](#DLM4092524) unless—
 
 #### 6 Reporting obligations for approved Schedule 3 schemes
 
-The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the FMA reports that contain the information that is required to be provided by the regulations.
+The trustees of an approved Schedule 3 scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the FMA reports that contain the information that is required to be provided by the regulations.
 
 <a id="DLM5155389"></a>
 
 #### 7 Implied provisions of trust deed
 
-(1) The trust deed of an approved [Schedule 3](#DLM4092522) scheme is treated as containing any provision that is implied into it under this Act.
+(1) The trust deed of an approved Schedule 3 scheme is treated as containing any provision that is implied into it under this Act.
 
 (2) The trust deed has no effect to the extent that it contravenes, or is inconsistent with, any implied provision.
+
+<a id="LMS447676"></a>
+
+#### 8 Application of Trusts Act 2019
+
+[Section 14](../2019/38-trusts-act-2019.md#DLM7382880) of the Trusts Act 2019 (sole trustee cannot be sole beneficiary) does not apply to—
+
+- (a) an approved Schedule 3 scheme; or
+- (b) a scheme that has been or will be constituted with the intention that the scheme will be approved as a Schedule 3 scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8: inserted, on 30 January 2021, by [section 175](../2019/38-trusts-act-2019.md#LMS10117) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4702346"></a>
 
@@ -14314,6 +14470,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Trusts Act 2019 (2019 No 38): [sections 161](../2019/38-trusts-act-2019.md#DLM7383110), [166–175](../2019/38-trusts-act-2019.md#DLM7383115)
 
 Financial Services Legislation Amendment Act 2019 (2019 No 8): [Part 1](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386316)
 
