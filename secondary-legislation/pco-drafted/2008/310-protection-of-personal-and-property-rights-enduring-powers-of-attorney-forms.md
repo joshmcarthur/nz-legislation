@@ -10,9 +10,9 @@ gazetted: "2008-09-18"
 
 # Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/310/en/2017-03-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/310-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/310/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 March 2017
+**Version as at:** 30 January 2021
 
 **Former title:** Protection of Personal and Property Rights (Enduring Powers of Attorney Forms) Regulations 2008
 
@@ -24,7 +24,7 @@ At Wellington this 15th day of September 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -36,7 +36,7 @@ These regulations are administered by the Ministry of Justice.
 
 </details>
 
-Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128101) of the Protection of Personal and Property Rights Act 1988, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 112](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM128101) of the [Protection of Personal and Property Rights Act 1988](../../../act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -154,7 +154,7 @@ In these notes, attorney includes each attorney (if you have appointed more than
   - recover reasonable out-of-pocket expenses:
   - recover reasonable professional fees and expenses (if your attorney has accepted appointment or done work related to your property in a professional capacity):
   - deal with any property that you and your attorney jointly own if you and your attorney are married or in a civil union or de facto relationship, are living together, and are sharing your incomes:
-  - make a loan, advance, or other investment of your property that a trustee could make under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+  - make a loan, advance, or other investment of your property that a trustee could make under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802).
 
   If you have authorised your attorney to make celebratory gifts or donations, your attorney must consider whether you can afford to make them, having regard to your overall financial circumstances and commitments.
 
@@ -741,6 +741,7 @@ The requirement that the witness must be independent of the attorney is modified
 <details><summary>Amendment history</summary>
 
 - Schedule form 1: replaced, on 16 March 2017, by [regulation 6](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144412) of the Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017 (LI 2017/44).
+- Schedule form 1 item 14: amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1959,9 +1960,15 @@ Signature of donor:
 
 - (1) This notice may only be given if the donor is mentally capable of revoking the enduring power of attorney.
 - (2) A copy of this notice should be sent to each attorney and successor attorney (if any) appointed under the enduring power of attorney.
-- (3) The effect of this notice is to revoke the enduring power of attorney. The attorney's authority to act under the enduirng power of attorney ceases on receipt of this notice.
+- (3) The effect of this notice is to revoke the enduring power of attorney. The attorney's authority to act under the enduring power of attorney ceases on receipt of this notice.
 - (4) A copy of this notice should be sent to the people or organisations that the attorney may have dealings with under the enduring power of attorney (for example, for an enduring power of attorney in relation to property, the donor's bank and lawyer; for an enduring power of attorney in relation to personal care and welfare, the donor's health practitioner and any person providing care to the donor).
 - (5) A copy of this notice should also be sent to any persons named in the enduring power of attorney who the attorney is required to consult.
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 8 note 3: editorial change made by the PCO, on 29 October 2024, under [sections 86(1)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298378) and [87(a)](../../../act/public/2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -1984,5 +1991,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 [Protection of Personal and Property Rights (Enduring Powers of Attorney Forms and Prescribed Information) Amendment Regulations 2017](../2017/44-protection-of-personal-and-property-rights-enduring-powers-of-attorney-forms.md#DLM7144400) (LI 2017/44)
