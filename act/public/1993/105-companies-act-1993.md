@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2020-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 28 September 1993
 
@@ -12276,7 +12276,7 @@ the liquidator may recover from the person, relative, company, or related compan
 
 - Section 298(4)(a): replaced, on 26 April 1999, by [section 11(1)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 - Section 298(4)(b): amended, on 26 April 1999, by [section 11(2)(a)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
-- Section 298(4)(b): amended, on 3 June 1998, by [section 15](../1999/19-companies-amendment-act-1999.md#DLM22782) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 298(4)(b): amended, on 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 298(4)(c): inserted, on 3 June 1998, by [section 15](../1998/31-companies-amendment-act-1998.md#DLM426284) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 298(4)(c): amended, on 26 April 1999, by [section 11(2)(b)](../1999/19-companies-amendment-act-1999.md#DLM22778) of the Companies Amendment Act 1999 (1999 No 19).
 
@@ -13031,7 +13031,7 @@ the liquidator must refer the matter to the court which may make such decision a
 
 (2) At the expiration of a period of 12 months after the date on which the money is paid, Public Trust must, after deduction of any amount required to meet the claim of any person which is established within that period, pay the balance into an account entitled the “Liquidation Surplus Account” for distribution in accordance with this section.
 
-(3) Money held in the Liquidation Surplus Account may be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds. Interest on any investment must be distributed in accordance with this section.
+(3) Money held in the Liquidation Surplus Account may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), and interest on any investment must be distributed in accordance with this section.
 
 (4) Money held in the Liquidation Surplus Account may be—
 
@@ -13051,6 +13051,7 @@ the liquidator must refer the matter to the court which may make such decision a
 - Section 316(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 316(1): amended, on 3 June 1998, by [section 17](../1998/31-companies-amendment-act-1998.md#DLM426286) of the Companies Amendment Act 1998 (1998 No 31).
 - Section 316(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 316(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 316(5): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 316(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
@@ -19450,6 +19451,8 @@ Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part
 Statutes Amendment Act 2019 (2019 No 56): [Part 7](../2019/56-statutes-amendment-act-2019.md#LMS58913)
 
 Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 1 subpart 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158563)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Insolvency Practitioners Regulation (Amendments) Act 2019 (2019 No 28): [Part 1](../2019/28-insolvency-practitioners-regulation-amendments-act-2019.md#DLM2921214)
 
