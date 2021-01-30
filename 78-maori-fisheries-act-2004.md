@@ -9,9 +9,9 @@ assent: "2004-09-25"
 
 # Maori Fisheries Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/78-maori-fisheries-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/78-maori-fisheries-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/78/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 25 September 2004
 
@@ -1033,10 +1033,16 @@ This Part provides, in 6 subparts, for the establishment, audit, and review of t
 
 (1) The Treaty of Waitangi Fisheries Commission must, before the appointed day, establish by trust deed a trust called Te Ohu Kai Moana.
 
-(2) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(2) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which Te Ohu Kai Moana may exist in law; or
 - (b) apply to a document entered into to give effect to the Deed of Settlement (including the trust deed required to be entered into under subsection (1)) if the application of that rule or the provisions of that Act would otherwise make the document, or a right or obligation conferred by that document, invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM312083"></a>
 
@@ -1974,10 +1980,16 @@ In this subpart and in [subpart 5](#DLM312385),—
 
 (1) Te Ohu Kai Moana Trustee Limited must, not later than 60 working days after the appointed day, establish by trust deed a trust called Te Putea Whakatupu Trust.
 
-(2) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(2) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which Te Putea Whakatupu Trust may exist in law; or
 - (b) apply to a document entered into to give effect to the Deed of Settlement (including the trust deed required to be entered into under subsection (1)) if the application of that rule or the provisions of that Act would otherwise make a document, or a right or obligation conferred by that document, invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 79(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM312370"></a>
 
@@ -2215,10 +2227,16 @@ In this subpart,—
 
 (1) Te Ohu Kai Moana Trustee Limited must, not later than 60 working days after the appointed day, establish by trust deed a trust called Te Wai Maori Trust.
 
-(2) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(2) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which Te Wai Maori Trust may exist in law; or
 - (b) apply to a document entered into to give effect to the Deed of Settlement (including the trust deed required to be entered into under subsection (1)) if the application of that rule or the provisions of that Act would otherwise make a document, or a right or obligation conferred by that document, invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 92(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM312397"></a>
 
@@ -6190,6 +6208,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
