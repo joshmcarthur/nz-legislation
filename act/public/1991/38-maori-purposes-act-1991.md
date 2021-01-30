@@ -9,9 +9,9 @@ assent: "1991-06-20"
 
 # Māori Purposes (Wi Pere Trust) Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/38-maori-purposes-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/38-maori-purposes-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/38-maori-purposes-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/38/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Former title:** Maori Purposes Act 1991
 
@@ -220,9 +220,9 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM7261575"></a>
 
-#### 5 Trust subject to Trustee Act 1956 and jurisdiction of High Court
+#### 5 Trust subject to Trusts Act 2019 and jurisdiction of High Court
 
-(1) The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies to the trust but subject to the provisions of this Act and the constitution.
+(1) The [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) applies to the trust but subject to the provisions of this Act and the constitution.
 
 (2) The High Court has jurisdiction to determine any dispute relating to the administration and governance of the trust.
 
@@ -231,6 +231,8 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 5 heading: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 5(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -256,7 +258,7 @@ In this Act, unless the context otherwise requires,—
 - (b) the power to do any other thing it is authorised or required to do—
   - (i) by this Act; or
   - (ii) by the constitution; or
-  - (iii) by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment; or
+  - (iii) by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other enactment; or
   - (iv) by any rule of law.
 
 (4) The trust board may not exercise any of its rights, powers, or privileges except for the purpose of performing its function.
@@ -264,6 +266,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 6: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 6(3)(b)(iii): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -367,15 +370,13 @@ The trust board holds the trust property on trust for the purpose of the trust; 
 
 <a id="DLM7261587"></a>
 
-#### 12 Trust not subject to rule against perpetuities
+#### 12 Trust not subject to limit on maximum duration
 
-The trust is not subject to any enactment or rule of law that restricts the period for which a trust may run.
-
-1993 No 4 [s 235](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292124)
+No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, prescribe or restrict the period during which the trust may exist.
 
 <details><summary>Amendment history</summary>
 
-- Section 12: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 12: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -397,12 +398,13 @@ The trust is not subject to any enactment or rule of law that restricts the peri
 
 - (a) this Act; and
 - (b) the constitution; and
-- (c) the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment; and
+- (c) the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other enactment; and
 - (d) any rule of law.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: inserted, on 12 May 2017, by [section 9](../2017/18-maori-purposes-act-2017.md#DLM6532265) of the Māori Purposes Act 2017 (2017 No 18).
+- Section 13(2)(c): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1492,11 +1494,12 @@ Headings are for ease of reference only and must be ignored in interpreting this
 
 (10.5) If the members and parties to the dispute are unable to resolve the matter by discussion and negotiation and do not wish to proceed to a mediation, the dispute must be referred to an Annual General Meeting for further discussion and negotiation or, if the requirements of [clause 1.3 of Appendix 4](#DLM7262598) are met, the dispute must be referred to a Special General Meeting. If the dispute is not resolved at an Annual General Meeting or Special General Meeting, the board, members, or any party to the dispute may apply to any court with jurisdiction for such intervention or orders as may be necessary.
 
-(10.6) The provisions of this clause do not derogate from the rights or obligations of the trust or any beneficiary pursuant to the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other act or provision of law or equity.
+(10.6) The provisions of this clause do not derogate from the rights or obligations of the trust or any beneficiary pursuant to the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other act or provision of law or equity.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 10: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+- Schedule 1 clause 10.6: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1554,7 +1557,7 @@ Headings are for ease of reference only and must be ignored in interpreting this
 (13.2) Notwithstanding clause 13.1, any amendment, revocation, or addition to this constitution may be made without a special resolution, provided that the amendment, revocation, or addition is made to—
 
 - (a) correct a minor mistake in this constitution, provided the correction will not materially change the effect of the relevant provision or provisions of the constitution; or
-- (b) give effect to the Act or any other legislation affecting the operation of the trust (such as the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)), provided that the amendment, revocation, or addition to this constitution will not materially change the meaning or effect of the relevant clause or clauses of this constitution; and
+- (b) give effect to the Act or any other legislation affecting the operation of the trust (such as the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)), provided that the amendment, revocation, or addition to this constitution will not materially change the meaning or effect of the relevant clause or clauses of this constitution; and
 - (c) the beneficiaries are subsequently notified of that amendment, revocation, or addition.
 
 (13.3) The board must keep a record of any amendments made to this constitution in accordance with this clause, including records of any special resolution and notification to beneficiaries.
@@ -1562,6 +1565,7 @@ Headings are for ease of reference only and must be ignored in interpreting this
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 13: inserted, on 12 May 2017, by [section 10](../2017/18-maori-purposes-act-2017.md#DLM6532430) of the Māori Purposes Act 2017 (2017 No 18).
+- Schedule 1 clause 13.2(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2234,5 +2238,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Māori Purposes Act 2017 (2017 No 18): [Part 1](../2017/18-maori-purposes-act-2017.md#DLM6532220)
