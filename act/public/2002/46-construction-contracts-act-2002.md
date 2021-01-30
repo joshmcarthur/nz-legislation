@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2020-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 26 November 2002
 
@@ -664,7 +664,7 @@ Party A does not need to hold an amount of retention money on trust if and for s
 
 #### 18F Investment of retention money
 
-(1) Retention money held on trust may be invested by party A in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) in relation to investment of trust funds.
+(1) Retention money held on trust may be invested by party A in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (2) If, upon the realisation of any investment, the amount received is—
 
@@ -676,6 +676,7 @@ Party A does not need to hold an amount of retention money on trust if and for s
 <details><summary>Amendment history</summary>
 
 - Section 18F: inserted, on 31 March 2017, by [section 18](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467108) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 18F(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 18F(1): amended, on 31 March 2017, by [section 151](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM7138527) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -2394,6 +2395,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): [Part 4](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971890)
 
