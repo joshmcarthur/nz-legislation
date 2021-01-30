@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 17 December 1986
 
@@ -83,6 +83,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 - (a) methamphetamine:
 - (b) any substance prescribed, or within a class of substance prescribed, as being a contaminant for the purposes of this Act
+
+**contaminated**, in relation to premises, means that a contaminant is present in any part of the premises at a level above any relevant prescribed maximum acceptable level
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -243,6 +245,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **chief executive**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **contact address**: inserted, on 1 May 1996, by [section 2(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **contaminant**: inserted, on 27 August 2019, by [section 26(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247563) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 2(1) **contaminated**: inserted, on 30 January 2021, by [section 26(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247563) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 2(1) **corporation**: repealed, on 18 August 1992, by [section 2(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270371) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 2(1) **department**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Deputy Principal Tenancy Adjudicator**: amended, on 1 May 1996, by [section 2(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -1556,12 +1559,13 @@ Residential Tenancies Act 1978–1981 s 59 (SA)
 
 (4) Nothing in this section applies to—
 
-- (a) goods disposed of under any of [sections 62 to 62C](#DLM95531); or
+- (a) goods disposed of under any of [sections 62 to 62C](#DLM95531) or in accordance with regulations made for the purposes of [section 62(3A)](#DLM95531); or
 - (b) foodstuffs and other perishable goods if the landlord has reasonable cause to believe that the premises have been abandoned by the tenant.
 
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 1 May 1996, by [section 15](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373662) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 33(4)(a): amended, on 30 January 2021, by [section 27](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13062) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 33(4)(a): amended, on 1 October 2010, by [section 24](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381106) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1832,6 +1836,7 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
 - (bb) comply with the healthy homes standards; and
 - (bc) *\[Repealed\]*
+- (bd) comply with all requirements in respect of contaminants imposed on the landlord by regulations made under [section 138C(3)(c)](#LMS215508); and
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (ca) if the premises do not have a reticulated water supply, provide adequate means for the collection and storage of water; and
 - (d) compensate the tenant for any reasonable expenses incurred by the tenant in repairing the premises where—
@@ -1839,7 +1844,21 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
   - (ii) the tenant has given the landlord notice of the state of disrepair or made a reasonable attempt to do so; and
 - (e) take all reasonable steps to ensure that none of the landlord's other tenants causes or permits any interference with the reasonable peace, comfort, or privacy of the tenant in the use of the premises.
 
+(1AA) Subsection (1AAB) applies to a landlord of premises if—
+
+- (a) the landlord knows that tests carried out in accordance with prescribed methods have established that the premises are contaminated; and
+- (b) the premises have not been decontaminated in accordance with the relevant prescribed decontamination process.
+
+(1AAB) If this subsection applies—
+
+- (a) and the premises have not yet been provided to the tenant, the landlord must not provide the premises to the tenant until the premises have been decontaminated in accordance with a relevant prescribed decontamination process:
+- (b) and the tenant has already been provided with the premises, the landlord may continue to provide the premises to the tenant (under that tenancy or any extension or renewal of that tenancy) only if the premises are being decontaminated in accordance with a relevant prescribed decontamination process and any rules prescribed under [section 138C(3)(f)](#LMS215508).
+
+(1AAC) Subsections (1AA) and (1AAB) do not limit subsection (1), but *see also*, in relation to the landlord’s liability for contaminant presence, [section 45A](#LMS447056).
+
 (1A) Failure by the landlord to comply with any of paragraphs (a) to (ca) of subsection (1) is declared to be an unlawful act.
+
+(1AB) A contravention by the landlord of subsection (1AAB) is declared to be an unlawful act.
 
 (1B) *\[Repealed\]*
 
@@ -1858,9 +1877,9 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 (2D) A landlord’s failure to comply with subsection (2B) or (2C) is declared to be an unlawful act.
 
-(3) The provisions of subsection (1) shall apply notwithstanding that the tenant has notice of the state of the premises at the time at which the tenancy agreement is entered into.
+(3) The provisions of subsections (1) to (1AAB) shall apply notwithstanding that the tenant has notice of the state of the premises at the time at which the tenancy agreement is entered into.
 
-(4) Nothing in subsection (1) shall impose upon the landlord any obligation to repair any damage, or compensate the tenant for any want of repair, arising out of any breach by the tenant of any obligation imposed on tenants by [section 40](#DLM95088).
+(4) Nothing in subsections (1) to (1AAB) shall impose upon the landlord any obligation to repair any damage, or compensate the tenant for any want of repair, arising out of any breach by the tenant of any obligation imposed on tenants by [section 40](#DLM95088).
 
 (5) In this section **premises** includes facilities.
 
@@ -1871,15 +1890,43 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - Section 45(1)(ba): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 45(1)(bb): replaced, on 1 July 2019, by [section 5(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 45(1)(bc): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 45(1)(bd): inserted, on 30 January 2021, by [section 28(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 45(1)(ca): inserted, on 1 October 2010, by [section 29(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1)(d)(ii): replaced, on 1 October 2010, by [section 29(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 45(1AA): inserted, on 30 January 2021, by [section 28(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 45(1AAB): inserted, on 30 January 2021, by [section 28(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 45(1AAC): inserted, on 30 January 2021, by [section 28(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 45(1A): inserted, on 1 October 2010, by [section 29(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 45(1AB): inserted, on 30 January 2021, by [section 28(3)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 45(1B): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 45(1C): repealed, on 1 July 2019, by [section 5(2)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM6512914) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 45(2A): inserted, on 1 October 2010, by [section 29(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(2B): inserted, on 27 August 2019, by [section 7](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231181) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 45(2C): inserted, on 27 August 2019, by [section 7](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231181) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 45(2D): inserted, on 27 August 2019, by [section 7](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231181) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 45(3): amended, on 30 January 2021, by [section 28(4)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 45(4): amended, on 30 January 2021, by [section 28(4)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247568) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS447056"></a>
+
+#### 45A Protection from liability for landlord who complies with contaminant regulations
+
+(1) Subsection (2) applies to a landlord of premises during any period where—
+
+- (a) a contaminant is present at the premises, but either—
+  - (i) the premises are not contaminated with the contaminant; or
+  - (ii) unknown to the landlord, the premises are contaminated with the contaminant; and
+- (b) regulations made under [section 138C(3)(c)](#LMS215508) are in force in respect of the contaminant and apply in relation to the premises.
+
+(2) The landlord (having complied with those regulations during that period) is not liable, under this Act, for not having provided the tenant with clean or habitable premises during that period on the basis of the presence of the contaminant in the premises.
+
+(3) For the purpose of this section, a landlord knows that premises are contaminated only if the landlord knows that tests carried out in accordance with a relevant prescribed method have established that the premises are contaminated.
+
+<details><summary>Amendment history</summary>
+
+- Section 45A: inserted, on 30 January 2021, by [section 29](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231184) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -1931,6 +1978,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
 - (ca) for the purpose of complying, or preparing to comply, with any requirements in respect of smoke alarms imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (cb) for the purpose of complying, or preparing to comply, with the healthy homes standards (including any prospective requirements of those standards), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
+- (cc) without limiting paragraph (d), for the purpose of carrying out decontamination work to the premises, and attending to such other matters required if decontaminating in accordance with a prescribed process (including any testing or sample taking as part of that prescribed process), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (d) for the purpose of carrying out necessary repairs to or necessary maintenance of, the premises, at any time between 8 o'clock in the morning and 7 o'clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (da) for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
 - (e) pursuant to an order of the Tribunal.
@@ -1981,6 +2029,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 - Section 48(2)(c): replaced, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(ca): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
 - Section 48(2)(cb): inserted, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 48(2)(cc): inserted, on 30 January 2021, by [section 30(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247569) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 48(2)(d): amended, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(da): inserted, on 1 October 2010, by [section 30(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(2)(e): inserted, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -2132,7 +2181,7 @@ In [sections 49A to 49D](#LMS245568), unless the context otherwise requires, **p
 
 Subject in the case of a subtenancy to [section 57](#DLM95524), no tenancy to which this Act applies shall terminate or be terminated otherwise than as follows:
 
-- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 56A(1)](#LMS245603), [58(1)(d)](#DLM95526), (da), [59](#DLM95528), or [59A](#DLM3292150) apply, by giving notice in accordance with the applicable section:
+- (a) in the case of a fixed-term tenancy, on the expiry of the term of the tenancy or, if any of [sections 56A(1)](#LMS245603), [58(1)(d)](#DLM95526), (da), [59](#DLM95528), [59A](#DLM3292150), or [59B](#LMS447155) apply, by giving notice in accordance with the applicable section:
 - (ab) on the death of a sole tenant under a tenancy agreement or a sole tenant under a boarding house tenancy agreement, in accordance with [section 50A](#DLM3280824) or [66W](#DLM3283927), as the case requires:
 - (b) by the giving of notice of a period no shorter than that required by this Act, in the case of a periodic tenancy or where provision is made in the tenancy agreement for termination by notice:
 - (c) where the tenant acquires the landlord's interest in the premises:
@@ -2145,6 +2194,7 @@ Residential Tenancies Act 1978–1981 s 61(1) (SA)
 <details><summary>Amendment history</summary>
 
 - Section 50(a): replaced, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 50(a): amended, on 30 January 2021, by [section 31](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231185) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 50(a): amended, on 27 August 2019, by [section 9](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247540) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 50(ab): inserted, on 1 October 2010, by [section 31](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991318) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -2175,14 +2225,14 @@ Residential Tenancies Act 1997 s 228 (Vic)
 
 #### 51 Termination by notice
 
-(1) Subject to [sections 52](#DLM95515), [53](#DLM95516), [53A](#DLM3292155), [59](#DLM95528), and [59A](#DLM3292150), the minimum period of notice required to be given by a landlord to terminate a tenancy shall be as follows:
+(1) Subject to [sections 52](#DLM95515), [53](#DLM95516), [53A](#DLM3292155), [59](#DLM95528), [59A](#DLM3292150), and [59B](#LMS447155), the minimum period of notice required to be given by a landlord to terminate a tenancy shall be as follows:
 
 - (a) where the owner of the premises requires the premises as the principal place of residence for the owner or any member of that owner’s family, 42 days:
 - (b) where the landlord customarily uses the premises, or has acquired the premises, for occupation by employees of the landlord, that fact being clearly stated in the tenancy agreement, and the premises are required for occupation by such an employee, 42 days:
 - (c) where the owner is required, under an unconditional agreement for the sale of the premises, to give the purchaser vacant possession, 42 days:
 - (d) in any other case, 90 days.
 
-(2) Subject to [sections 52 to 53A](#DLM95515), [56A(1)](#LMS245603), [59](#DLM95528), and [59A](#DLM3292150), the minimum period of notice required to be given by a tenant to terminate a tenancy shall be 21 days, in any case.
+(2) Subject to [sections 52 to 53A](#DLM95515), [56A(1)](#LMS245603), [59](#DLM95528), [59A](#DLM3292150), and [59B](#LMS447155), the minimum period of notice required to be given by a tenant to terminate a tenancy shall be 21 days, in any case.
 
 (3) Every notice to terminate a tenancy shall—
 
@@ -2220,9 +2270,11 @@ Residential Tenancies Act 1978–1981 ss 62, 64(1)(ca), (2), 65, 69, 70 (SA)
 
 <details><summary>Amendment history</summary>
 
+- Section 51(1): amended, on 30 January 2021, by [section 32](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231186) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 51(1): amended, on 1 October 2010, by [section 33(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 51(1)(a): replaced, on 1 October 2010, by [section 33(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 51(1)(c): replaced, on 1 October 2010, by [section 33(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 51(2): amended, on 30 January 2021, by [section 32](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231186) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 51(2): amended, on 27 August 2019, by [section 10](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247541) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 51(2): amended, on 1 October 2010, by [section 33(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 51(3)(ca): inserted, on 1 October 2010, by [section 33(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991319) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -2463,11 +2515,14 @@ Residential Tenancies Act 1978–1981 s 61(1)(c)–(2)(c) (SA)
 - (a) the rent shall abate accordingly; and
 - (b) either party may apply to the Tribunal for an order terminating the tenancy, and the Tribunal may make such an order if it is satisfied that it would be unreasonable to require the landlord to reinstate the property or (as the case may require) to require the tenant to continue with the tenancy albeit at a reduced rent.
 
+(5) This section does not apply in relation to damage that is contamination by a contaminant if regulations prescribe a relevant method of testing for, and a relevant maximum inhabitable level of, that contaminant (but *see* [section 59B](#LMS447155)).
+
 Residential Tenancies Act 1978–1981 s 71 (SA)
 
 <details><summary>Amendment history</summary>
 
 - Section 59(1): amended, on 1 October 2010, by [section 40](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991328) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 59(5): inserted, on 30 January 2021, by [section 33](../2019/37-residential-tenancies-amendment-act-2019.md#LMS16619) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -2485,9 +2540,52 @@ Residential Tenancies Act 1978–1981 s 71 (SA)
 
 (5) When a tenant gives notice of termination under this section, the period of notice is not less than 2 days.
 
+(6) This section does not apply in relation to damage that is contamination by a contaminant if regulations prescribe a relevant method of testing for, and a relevant maximum inhabitable level of, that contaminant (but *see* [section 59B](#LMS447155)).
+
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted, on 1 October 2010, by [section 41](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991329) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 59A(6): inserted, on 30 January 2021, by [section 34](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231187) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS447155"></a>
+
+#### 59B Termination where regulations prescribe testing methods and maximum inhabitable level of contaminant
+
+(1) This section applies if testing in accordance with a relevant prescribed method establishes contamination by a contaminant, in any part of the premises, at a level that is above a relevant maximum inhabitable level prescribed for that contaminant.
+
+(2) If the contamination has occurred as a result of a breach of the tenancy agreement (whether for a fixed-term tenancy or a periodic tenancy),—
+
+- (a) the whole of the premises is treated as uninhabitable; and
+- (b) if the tenant is not in breach, the rent abates; and
+- (c) the party who is not in breach may give notice to the other party terminating the tenancy.
+
+(3) If the contamination has occurred otherwise than as a result of a breach of the tenancy agreement (whether for a fixed-term tenancy or a periodic tenancy), then, unless subsection (4) applies,—
+
+- (a) the whole of the premises is treated as uninhabitable; and
+- (b) the rent abates; and
+- (c) either party may give notice to the other terminating the tenancy.
+
+(4) However, for the purposes of subsection (3), if the only part of the premises that is established to be contaminated above the maximum inhabitable level is a remote and inconsequential part of the premises (*see* subsection (8)),—
+
+- (a) the rent abates accordingly; and
+- (b) either party may apply to the Tribunal for an order terminating the tenancy.
+
+(5) On an application under subsection (4)(b), the Tribunal may make an order terminating the tenancy if it is satisfied that it would be unreasonable to require the landlord to decontaminate the premises or (as the case may require) to require the tenant to continue with the tenancy albeit at a reduced rent.
+
+(6) Where a landlord gives notice of termination under this section, the period of notice is not less than 7 days.
+
+(7) Where a tenant gives notice of termination under this section, the period of notice is not less than 2 days.
+
+(8) In this section, a part of the premises is **remote and inconsequential** if—
+
+- (a) it is physically located away from, or physically closed off to, the rest of the premises in a way that is likely to prevent the spread of the contaminant to the rest of the premises (or is capable of being, and, after contamination is established, is, physically removed from or physically closed off to the rest of the premises in a way that is likely to prevent that spread); and
+- (b) the rest of the premises can reasonably be used, without that part, as residential premises under the tenancy agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 59B: inserted, on 30 January 2021, by [section 35](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231190) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -2617,11 +2715,14 @@ Residential Tenancies Act 1978–1981 s 61(2) (SA)
 - (a) in accordance with [section 62A](#DLM3280861); or
 - (b) by securing them in safe storage and by applying to the Tribunal in accordance with [section 62B](#DLM3280862).
 
+(3A) However, if tests carried out in accordance with a relevant prescribed method have established that the premises are contaminated, and regulations under this Act prescribe a process (and associated duties) for dealing with the goods, subsection (3) does not apply and those regulations must instead be complied with.
+
 (4) In this section, **premises** includes facilities.
 
 <details><summary>Amendment history</summary>
 
 - Section 62: replaced, on 1 October 2010, by [section 44](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381107) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 62(3A): inserted, on 30 January 2021, by [section 36](../2019/37-residential-tenancies-amendment-act-2019.md#LMS12071) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -2716,11 +2817,12 @@ At any time within 1 year after the date of a sale under [section 62A(5)(b)(ii)]
 
 #### 62E Responsibility of tenant unaffected
 
-[Sections 62A to 62D](#DLM3280861) do not absolve the tenant from any responsibility imposed on the tenant by the tenancy agreement or by [section 40(1)(e)](#DLM95088) or by any rule of law to remove from the premises on the termination of the tenancy all goods owned by the tenant that the tenant is entitled to possess.
+[Sections 62A to 62D](#DLM3280861) and any regulations made for the purposes of [section 62(3A)](#DLM95531) do not absolve the tenant from any responsibility imposed on the tenant by the tenancy agreement or by [section 40(1)(e)](#DLM95088) or by any rule of law to remove from the premises on the termination of the tenancy all goods owned by the tenant that the tenant is entitled to possess.
 
 <details><summary>Amendment history</summary>
 
 - Section 62E: inserted, on 1 October 2010, by [section 44](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381107) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 62E: amended, on 30 January 2021, by [section 37](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13059) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -2728,13 +2830,18 @@ At any time within 1 year after the date of a sale under [section 62A(5)(b)(ii)]
 
 #### 62F Protection from liability
 
-(1) The landlord is not liable in respect of goods sold or disposed of under [section 62](#DLM95531) or [62A](#DLM3280861), or under an order made under [section 62B](#DLM3280862), unless it is shown that, at the time of the sale or disposition, the landlord had reason to believe that the goods were not owned by the tenant.
+(1) The landlord is not liable in respect of goods sold or disposed of under [section 62](#DLM95531) or [62A](#DLM3280861) or in accordance with regulations, or under an order made under [section 62B](#DLM3280862) or in accordance with regulations, unless it is shown that, at the time of the sale or disposition, the landlord had reason to believe that the goods were not owned by the tenant.
 
-(2) Any goods sold under [section 62A(5)(b)(ii)](#DLM3280861) or under an order made under [section 62B(2)(b)](#DLM3280862) are not recoverable from the purchaser unless it is shown that the purchaser acted otherwise than in good faith.
+(2) Any goods sold under [section 62A(5)(b)(ii)](#DLM3280861) or in accordance with regulations, or under an order made under [section 62B(2)(b)](#DLM3280862) or in accordance with regulations, are not recoverable from the purchaser unless it is shown that the purchaser acted otherwise than in good faith.
+
+(3) In this section, **regulations** means regulations made for the purposes of [section 62(3A)](#DLM95531).
 
 <details><summary>Amendment history</summary>
 
 - Section 62F: inserted, on 1 October 2010, by [section 44](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2381107) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 62F(1): amended, on 30 January 2021, by [section 38(1)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13060) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 62F(2): amended, on 30 January 2021, by [section 38(2)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13060) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 62F(3): inserted, on 30 January 2021, by [section 38(3)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13060) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -2763,7 +2870,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 
 (2) No possession order may be made more than 90 days after the date of the termination of the tenancy.
 
-(3) Every order of the Tribunal made under [section 55](#DLM95518) or [section 56](#DLM95522) or [section 56A](#LMS245603) or [section 59](#DLM95528) or [section 61](#DLM95530) terminating a tenancy shall have effect as a possession order granting possession of the premises to the landlord.
+(3) Every order of the Tribunal made under [section 55](#DLM95518) or [section 56](#DLM95522) or [section 56A](#LMS245603) or [section 59](#DLM95528) or [section 59B](#LMS447155) or [section 61](#DLM95530) terminating a tenancy shall have effect as a possession order granting possession of the premises to the landlord.
 
 (4) No possession order (including an order of a kind referred to in subsection (3)) shall be capable of being filed under [section 106](#DLM95929) more than 90 days after—
 
@@ -2773,6 +2880,7 @@ Residential Tenancies Act 1978–1981 s 80 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 64(2): amended, on 1 October 2010, by [section 46](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991341) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 64(3): amended, on 30 January 2021, by [section 39](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231191) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 64(3): amended, on 27 August 2019, by [section 14](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247546) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 64(4): replaced, on 1 May 1996, by [section 25](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373675) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 64(4): amended, on 12 December 2012, by [section 5](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991311) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
@@ -3055,11 +3163,14 @@ Residential Tenancies Act 1997 ss 113, 122 (Vic)
 - (b) the room is in a reasonable state of cleanliness; and
 - (c) there is no legal impediment to the tenant’s occupation of the room.
 
+(3) *See also* [sections 66I(1B)(a)](#DLM3283910) and [66IA](#LMS447457).
+
 Residential Tenancies Act 1997 s 109 (Vic)
 
 <details><summary>Amendment history</summary>
 
 - Section 66H: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66H(3): inserted, on 30 January 2021, by [section 40](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247575) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -3073,6 +3184,7 @@ Residential Tenancies Act 1997 s 109 (Vic)
 - (b) ensure that the premises are in a reasonable state of repair, having regard to the age and character of the premises and the period during which the premises are likely to remain habitable and available for residential purposes; and
 - (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
 - (bb) comply with the healthy homes standards; and
+- (bc) comply with all requirements in respect of contaminants imposed on the landlord by regulations made under [section 138C(3)(c)](#LMS215508); and
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (d) ensure that there are sufficient locks or similar devices to ensure that the premises are reasonably secure; and
 - (e) ensure that the tenant has access at all times to his or her room and to toilet and bathroom facilities in the premises; and
@@ -3080,11 +3192,25 @@ Residential Tenancies Act 1997 s 109 (Vic)
 - (g) ensure that copies of the house rules and fire evacuation procedures are on display in the premises at all times; and
 - (h) take all reasonable steps to ensure that the house rules are observed, and to enforce them in a fair and consistent manner.
 
-(2) Subsection (1) applies even if the tenant has notice, at the time when the tenancy agreement is entered into, of the state of the premises.
+(1A) Subsection (1B) applies to a landlord of a boarding house tenancy if—
+
+- (a) the landlord knows that tests carried out in accordance with a relevant prescribed method have established that any part of the boarding room or facilities of the boarding house is contaminated; and
+- (b) the boarding room or facilities (as relevant) have not been decontaminated in accordance with a relevant prescribed decontamination process.
+
+(1B) If this subsection applies—
+
+- (a) and the boarding room has not yet been provided to the tenant, the landlord must not provide the boarding room to the tenant until the boarding room or facilities (as relevant) have been decontaminated in accordance with a relevant prescribed decontamination process:
+- (b) and the tenant has already been provided with the boarding room, the landlord may continue to provide the boarding room to the tenant (under that tenancy or any extension or renewal of that tenancy) only if the boarding room or facilities (as relevant) are being decontaminated in accordance with a relevant prescribed decontamination process and any rules prescribed under [section 138C(3)(f)](#LMS215508).
+
+(1C) Subsections (1A) and (1B) do not limit subsection (1) or [section 66H(2)](#DLM3283909), but *see also*, in relation to the landlord’s liability for contaminant presence, [section 66IA](#LMS447457).
+
+(2) Subsections (1) to (1B) apply even if the tenant has notice, at the time when the tenancy agreement is entered into, of the state of the premises.
 
 (3) The obligations in subsection (1) are in addition to the obligation in [section 66G(2)](#DLM3283908).
 
 (4) Failure by the landlord to comply with any of paragraphs (a) to (c) of subsection (1) is declared to be an unlawful act.
+
+(5) A contravention by the landlord of subsection (1B) is declared to be an unlawful act.
 
 Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 
@@ -3093,6 +3219,33 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 - Section 66I: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 66I(1)(ba): inserted, on 1 July 2016, by [section 18(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681436) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 66I(1)(bb): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 66I(1)(bc): inserted, on 30 January 2021, by [section 41(1)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66I(1A): inserted, on 30 January 2021, by [section 41(2)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66I(1B): inserted, on 30 January 2021, by [section 41(2)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66I(1C): inserted, on 30 January 2021, by [section 41(2)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66I(2): amended, on 30 January 2021, by [section 41(3)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 66I(5): inserted, on 30 January 2021, by [section 41(4)](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231192) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+
+</details>
+
+<a id="LMS447457"></a>
+
+#### 66IA Protection from liability for landlord who complies with contaminant regulations
+
+(1) Subsection (2) applies to a landlord of a boarding house during any period where—
+
+- (a) a contaminant is present at the premises, but either—
+  - (i) the premises are not contaminated with the contaminant; or
+  - (ii) unknown to the landlord, the premises are contaminated with the contaminant; and
+- (b) regulations made under [section 138C(3)(c)](#LMS215508) are in force in respect of the contaminant and apply in relation to the premises.
+
+(2) The landlord (having complied with those regulations during that period) is not liable, under this Act, for not having provided the tenant with clean or habitable premises during that period on the basis of the presence of the contaminant in the premises.
+
+(3) For the purpose of this section, a landlord knows that premises are contaminated only if the landlord knows that tests carried out in accordance with a relevant prescribed method have established that the premises are contaminated.
+
+<details><summary>Amendment history</summary>
+
+- Section 66IA: inserted, on 30 January 2021, by [section 42](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231194) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 
 </details>
 
@@ -3907,7 +4060,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (m) to order the landlord or the tenant under any tenancy agreement to which this Act applies to refrain from doing anything if the doing of that thing by that party would constitute a contravention or (as the case may require) a further contravention of any express or implied provision of the tenancy agreement or any provision of this Act:
 - (ma) to make an order declaring a house rule of a boarding house unlawful, or requiring a landlord to apply a house rule in a particular manner, or to vary a house rule, or to set a house rule aside:
 - (mb) to order the landlord to refrain from exercising the power under [section 66R(2)](#DLM3283921) to enter the boarding room of a tenant under a boarding house tenancy:
-- (mc) to make orders under [section 62B](#DLM3280862) concerning goods left on the premises on the termination of a tenancy:
+- (mc) to make orders under [section 62B](#DLM3280862) or in accordance with any regulations made for the purposes of [section 62(3A)](#DLM95531) concerning goods left on the premises on the termination of a tenancy:
 - (md) to make orders in accordance with [section 78A](#LMS246412) (which relates to unlawful residential premises) if that section applies:
 - (n) to order the landlord or the tenant under any tenancy agreement to which this Act applies to pay to the other party such sum by way of damages or compensation as the Tribunal shall assess in respect of the breach of any express or implied provision of the tenancy agreement or any provision of this Act:
 - (o) to consider and determine any complaint by any party to a tenancy agreement or by the chief executive that any person has committed an unlawful act, and, where it finds such a complaint to be proved, to order the payment of such sum in the nature of exemplary damages, not exceeding the maximum prescribed by this Act, as the Tribunal may think just:
@@ -3947,6 +4100,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - Section 77(2)(ma): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(mb): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(mc): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(2)(mc): amended, on 30 January 2021, by [section 45](../2019/37-residential-tenancies-amendment-act-2019.md#LMS13063) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 77(2)(md): inserted, on 27 August 2019, by [section 17(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247549) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 77(2)(o): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 77(2)(p): amended, on 1 October 2010, by [section 57(5)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3995,6 +4149,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 - (a) smoke alarms:
 - (b) a failure to comply with the healthy homes standards:
+- (ba) decontamination:
 - (c) a failure to comply with a standard of fitness or other requirement applying by virtue of [section 120C](../1956/65-health-act-1956.md#DLM308431) of the Health Act 1956:
 - (d) a failure to comply with any other requirement relating to health or safety under any enactment.
 
@@ -4058,6 +4213,7 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 - Section 78(2AA): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2AA): amended, on 27 August 2019, by [section 18(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247550) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 78(2AA)(b): replaced, on 1 July 2019, by [section 8(1)](../2017/46-healthy-homes-guarantee-act-2017.md#DLM7483911) of the Healthy Homes Guarantee Act 2017 (2017 No 46).
+- Section 78(2AA)(ba): inserted, on 30 January 2021, by [section 46](../2019/37-residential-tenancies-amendment-act-2019.md#LMS231195) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 78(2AAB): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2AABA): inserted, on 27 August 2019, by [section 18(3)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247550) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Section 78(2AAC): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
@@ -6212,7 +6368,7 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 (3) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing maximum acceptable levels, or a means of calculating maximum acceptable levels, of contaminants for premises for the purposes of the definition of contaminated:
-- (b) prescribing maximum inhabitable levels of contaminants for premises for the purpose of section 59B:
+- (b) prescribing maximum inhabitable levels of contaminants for premises for the purpose of [section 59B](#LMS447155):
 - (c) imposing on landlords requirements in respect of contaminants for the purposes of [section 45(1)(bd)](#DLM95099) or [66I(1)(bc)](#DLM3283910):
 - (d) prescribing methods for carrying out tests for the presence of contaminants in premises (including for testing premises, taking samples for testing, testing of samples, establishing levels of contaminants present in premises, and who is authorised to carry out the tests or parts of the tests):
 - (e) prescribing decontamination processes (which may extend to pre-decontamination and post-decontamination assessment, sampling, and testing, and may include who is authorised to carry out processes or parts of processes):
@@ -7067,7 +7223,8 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [40(3A)(d)](#DLM95088) | (Harassment of tenant or neighbour) | 2,000 |
 | [40(3A)(e)](#DLM95088) | (Tenant failing to ensure number of residents does not exceed maximum allowed) | 1,000 |
 | [44(2A)](#DLM95097) | (Assigning or subletting a tenancy when prohibited to do so or without the landlord’s written consent) | 1,000 |
-| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, or buildings, health, and safety requirements) | 4,000 |
+| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, contamination, or buildings, health, and safety requirements) | 4,000 |
+| [45(1AB)](#DLM95099) | (Landlord providing premises, or continuing to provide premises, despite landlord’s knowledge of contamination of premises) | 4,000 |
 | [45(2A)](#DLM95099) | (Landlord interfering with supply of services to premises) | 1,000 |
 | [45(2D)](#DLM95099) | (Landlord’s failure to meet obligations to provide insurance policy or to correct information provided) | 500 |
 | [46(3)](#DLM95501) | (Altering locks without consent of other party) | 1,000 |
@@ -7077,7 +7234,8 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [54(3)](#DLM95517) | (Retaliatory notice of termination) | 4,000 |
 | [61(5)](#DLM95530) | (Abandonment of premises without reasonable excuse) | 1,000 |
 | [66G(4)](#DLM3283908) | (Harassment of tenant in boarding house) | 2,000 |
-| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, or buildings, health, and safety requirements) | 4,000 |
+| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, smoke alarms, the healthy homes standards, contamination, or buildings, health, and safety requirements) | 4,000 |
+| [66I(5)](#DLM3283910) | (Landlord of boarding house providing, or continuing to provide, boarding room despite landlord’s knowledge of contamination of boarding room or facilities) | 4,000 |
 | [66J(4)](#DLM3283911) | (Landlord of boarding house interfering with services or failing to advise that premises on the market) | 1,000 |
 | [66J(7)](#DLM3283911) | (Landlord of boarding house failing to meet obligations to provide insurance policy or to correct information provided) | 500 |
 | [66K(2)(b)](#DLM3283912) | (Interference, etc, with means of escape from fire) | 3,000 |
@@ -7093,6 +7251,8 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1A: amended, on 30 January 2021, by [section 48(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247583) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Schedule 1A: amended, on 30 January 2021, by [section 48(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247583) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Schedule 1A: amended, on 27 August 2019, by [section 24(1)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247558) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Schedule 1A: amended, on 27 August 2019, by [section 24(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247558) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
 - Schedule 1A: amended, on 27 August 2019, by [section 24(3)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247558) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
