@@ -9,9 +9,9 @@ assent: "1957-10-04"
 
 # Charitable Trusts Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/18-charitable-trusts-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/18-charitable-trusts-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/18/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 4 October 1957
 
@@ -315,7 +315,7 @@ All acts or deeds done or made by any person acting in good faith as one of the 
 
 #### 21 Powers in respect of property
 
-(1) Without restricting the powers that are or may be conferred on any board by or under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or this Act or any other Act or otherwise howsoever, it is hereby declared that any board may,—
+(1) Without restricting the powers that are or may be conferred on any board by or under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or this Act or any other Act or otherwise howsoever, it is hereby declared that any board may,—
 
 - (a) notwithstanding any trusts that may affect its property, with the consent of the court, dedicate all or any part of its property for any public purpose:
 - (b) notwithstanding any trusts that may affect its property, sell or exchange any part of its property for any purpose upon such terms as it deems expedient:
@@ -324,9 +324,16 @@ All acts or deeds done or made by any person acting in good faith as one of the 
 
 - (c) subject to the rules or other documents providing for the constitution of the board, purchase any property, whether situated in New Zealand or elsewhere, and apply any money for the time being held by the board for or towards any such purpose; and any property so purchased shall be held upon the same trusts as affected the money applied in payment for the property.
 
-(2) Any money or other property received in consequence of any such dedication or sale or exchange shall be held upon the same trusts as affected the property so dealt with, and any such money may be invested in any investments for the time being authorised by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) for the investment of trust funds.
+(2) Any money or other property received in consequence of any such dedication or sale or exchange shall be held upon the same trusts as affected the property so dealt with, and any such money may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 1908 No 164 s 13; 1928 No 55 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 21(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 21(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM309940"></a>
 
@@ -580,7 +587,13 @@ In this Part, unless the context otherwise requires,—
 
 In any case where it is made to appear that any property or income is given or held upon trust, or is to be applied, for any charitable purpose, and the administration of the property or income or the carrying out of the trust could be facilitated by extending or varying the powers of the trustees or by prescribing or varying the mode of administering the trust, the powers of the trustees may be extended or varied, and the mode of administering the trust may be prescribed or varied, in the manner and subject to the provisions hereafter contained in this Part:
 
-provided that nothing in this section shall restrict the powers that are or may be conferred on the court or the trustees by or under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other Act or by law.
+provided that nothing in this section shall restrict the powers that are or may be conferred on the court or the trustees by or under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other Act or by law.
+
+<details><summary>Amendment history</summary>
+
+- Section 33: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM309962"></a>
 
@@ -682,10 +695,11 @@ then, whether or not there is any general charitable intention, the money and th
 
 (1) If in any case it is made to appear that the administration of any money, or income from money, to which this Part applies could be facilitated by extending or varying the powers of the trustees or by prescribing or varying the mode of administering the trust on which the money or income is held, the powers of the trustees may be extended or varied, and the mode of administering the trust may be prescribed or varied, in the manner and subject to the provisions hereafter contained in this Part.
 
-(2) Nothing in this Part shall restrict the powers that are or may be conferred on the court or the trustees by or under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other Act or by law or restrict the operation of [section 86](../2001/100-public-trust-act-2001.md#DLM124007) of the Public Trust Act 2001.
+(2) Nothing in this Part shall restrict the powers that are or may be conferred on the court or the trustees by or under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other Act or by law or restrict the operation of [section 86](../2001/100-public-trust-act-2001.md#DLM124007) of the Public Trust Act 2001.
 
 <details><summary>Amendment history</summary>
 
+- Section 41(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 41(2): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -828,7 +842,7 @@ provided that no such dispensation shall be given unless—
 - (a) the trustees of any existing trust for any charitable purpose within the meaning of the Part of this Act under which the scheme is approved; or
 - (b) any district health board or the board of trustees of any separate institution under the Hospitals Act 1957; or
 - (c) any corporation, or the governing body of any corporation, which is a trustee of any existing trust for any charitable purpose as defined in the Part of this Act under which the scheme is approved; or
-- (d) Public Trust or any trustees who could be appointed under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+- (d) Public Trust or any trustees who could be appointed under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 1908 No 164 ss 28, 45, 49
 
@@ -836,6 +850,7 @@ provided that no such dispensation shall be given unless—
 
 - Section 51(2)(b): amended, on 1 January 2001, by [section 111(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000 (2000 No 91).
 - Section 51(2)(b): amended, on 1 April 1958, pursuant to section 158(1) of the Hospitals Act 1957 (1957 No 40).
+- Section 51(2)(d): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 51(2)(d): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -1156,6 +1171,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
