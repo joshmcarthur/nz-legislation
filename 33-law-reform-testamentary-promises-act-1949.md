@@ -9,9 +9,9 @@ assent: "1949-10-19"
 
 # Law Reform (Testamentary Promises) Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 January 2021
 
 **Assent:** 20 October 1949
 
@@ -39,11 +39,14 @@ In this Act, unless the context otherwise requires,—
 
 **court** means a court having jurisdiction in the proceedings by virtue of [section 5](#DLM258727)
 
-**promise** includes any statement or representation of fact or intention.
+**promise** includes any statement or representation of fact or intention
+
+**testamentary expense** includes any fee or amount that is payable to a trustee in respect of the administration of the estate of a deceased person.
 
 <details><summary>Amendment history</summary>
 
 - Section 2: replaced, on 1 July 1992, by section 2 of the Law Reform (Testamentary Promises) Amendment Act 1991 (1991 No 64).
+- Section 2 **testamentary expense**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -216,9 +219,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
-Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970301)
+Succession (Homicide) Act 2007 (2007 No 95): [section 17](../2007/95-succession-homicide-act-2007.md#DLM970309)
 
 Property Law Act 2007 (2007 No 91): [section 364(1)](../2007/91-property-law-act-2007.md#DLM969644)
 
