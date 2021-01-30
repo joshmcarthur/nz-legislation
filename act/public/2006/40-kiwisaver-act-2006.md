@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 6 September 2006
 
@@ -2343,7 +2343,13 @@ If the Commissioner can not process an amount held in the holding account in acc
 
 #### 82 Trustee investment rules do not apply to contributions in holding account
 
-[Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 does not apply to the Commissioner in respect of money in the holding account.
+[Sections 30](../2019/38-trusts-act-2019.md#DLM7382909), [58](../2019/38-trusts-act-2019.md#DLM7382950), [59](../2019/38-trusts-act-2019.md#DLM7382951), [128](../2019/38-trusts-act-2019.md#DLM7383055), and [129](../2019/38-trusts-act-2019.md#DLM7383056) of the Trusts Act 2019 do not apply to the Commissioner in respect of money in the holding account.
+
+<details><summary>Amendment history</summary>
+
+- Section 82: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM379061"></a>
 
@@ -3957,9 +3963,9 @@ In considering whether a fee is unreasonable in relation to the provision of a K
 
 #### 125 Unclaimed money held in KiwiSaver scheme
 
-(1) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies subject to this section in relation to a member’s interest in a KiwiSaver scheme held by, or in the control of, the supervisor or manager of that scheme.
+(1) [Section 151](../2019/38-trusts-act-2019.md#DLM7383094) of the Trusts Act 2019 applies subject to this section in relation to a member’s interest in a KiwiSaver scheme held by, or in the control of, the supervisor or manager of that scheme.
 
-(2) [Section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies to the member’s interest only if, at the time that section is applied,—
+(2) [Section 151](../2019/38-trusts-act-2019.md#DLM7383094) of the Trusts Act 2019 applies to the member’s interest only if, at the time that section is applied,—
 
 - (a) the member of the scheme in respect of which the trust exists is able to be identified, according to the information held by or available to the manager, as being at least 5 years older than the date on which a withdrawal is permitted under clause 4 of the KiwiSaver scheme rules; and
 - (b) the manager has ensured that reasonable efforts have been made to locate the member but the member is unable to be found; and
@@ -3970,6 +3976,8 @@ In considering whether a fee is unreasonable in relation to the provision of a K
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 125(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 125(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -7292,6 +7300,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): [Part 1](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217766)
 
 [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316) (2019 No 45)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 308–321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654)
 
