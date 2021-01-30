@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2020-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 7 August 2014
 
@@ -4795,15 +4795,19 @@ VANZ must provide the resources and administrative support necessary to enable t
 
 <a id="DLM5538091"></a>
 
-#### 263 Capital to be invested in accordance with Trustee Act 1956
+#### 263 Investment of capital and income
 
-(1) Any money, being capital of the fund, held by the Crown may be invested, but only in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(1) Any money that is capital of the fund held by the Crown may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
-(2) However, VANZ is not obliged to convert any securities that are gifted to the fund and that are not securities in which VANZ may invest money under subsection (1).
+(2) VANZ may invest income of the fund in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
-(3) VANZ may invest any income of the fund in any manner authorised for the investment of capital under subsection (1).
+(3) If at any time the income of the fund is insufficient for the purposes of [section 261](#DLM5538090), VANZ may, to the extent of the insufficiency, use the capital of the fund for those purposes.
 
-(4) If at any time the income of the fund is insufficient for the purposes of [section 261](#DLM5538090), VANZ may, to the extent of the insufficiency, use the capital of the fund for those purposes.
+<details><summary>Amendment history</summary>
+
+- Section 263: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM5538105"></a>
 
@@ -7779,6 +7783,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36): [Part 2](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS242855)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 46](../2019/56-statutes-amendment-act-2019.md#LMS59155)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 [Veterans' Support Amendment Act 2019](../2019/31-veterans-support-amendment-act-2019.md#LMS203374) (2019 No 31)
 
