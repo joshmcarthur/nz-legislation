@@ -9,17 +9,17 @@ assent: "2009-11-06"
 
 # Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2010-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/50-whakarewarewa-and-roto-a-tamaheke-vesting-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/50/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 November 2010
+**Version as at:** 30 January 2021
 
 **Assent:** 6 November 2009
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
 
@@ -71,7 +71,7 @@ This Act comes into force on a date to be appointed by the Governor-General by O
 
 <details><summary>Amendment history</summary>
 
-- Section 2: Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 brought into force, on 19 November 2010, by the [Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md#DLM3291826) (SR 2010/372).
+- Section 2: Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 brought into force, on 19 November 2010, by [clause 2](../../../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md#DLM3291831) of the Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010 (SR 2010/372).
 
 </details>
 
@@ -97,9 +97,9 @@ In this Act, unless the context otherwise requires,—
 
 **existing Arikikapakapa lease** means the lease held in computer interest register SA2021/47, as varied by the registrable variation of lease mentioned in [section 108(9)(b)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375881) of the Affiliate Te Arawa Act and entered into between the Crown and MACI in accordance with that Act
 
-**existing Arikikapakapa section 101 lease** means the registrable lease of the Arikikapakapa section 101 land granted by the Crown to MACI in accordance with the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375881)
+**existing Arikikapakapa section 101 lease** means the registrable lease of the Arikikapakapa section 101 land granted by the Crown to MACI in accordance with the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500)
 
-**existing Whakarewarewa Thermal Springs lease** means the registrable lease of the Whakarewarewa Thermal Springs Reserve granted by the Te Pūmautanga trustees to MACI in accordance with the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375881)
+**existing Whakarewarewa Thermal Springs lease** means the registrable lease of the Whakarewarewa Thermal Springs Reserve granted by the Te Pūmautanga trustees to MACI in accordance with the [Affiliate Te Arawa Act](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375500)
 
 **joint trust** means the trust established by Ngāti Whakaue and Tūhourangi Ngāti Wahiao in accordance with the vesting deed
 
@@ -405,9 +405,9 @@ The joint trustees are the administering body of the Southern Arikikapakapa Rese
 
 <a id="DLM1370338"></a>
 
-#### 22 Rule against perpetuities does not apply to joint trust
+#### 22 Limit on duration of trusts does not apply to joint trust
 
-(1) Neither the rule against perpetuities nor any provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) prescribes or restricts the period during which—
+(1) No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, prescribes or restricts the period during which—
 
 - (a) the joint trust may exist in law; or
 - (b) the joint trustees may hold or deal with property (including income derived from the property).
@@ -415,9 +415,18 @@ The joint trustees are the administering body of the Southern Arikikapakapa Rese
 (2) However, if the joint trust becomes a charitable trust,—
 
 - (a) subsection (1) ceases to apply; and
-- (b) the application of the rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) must be determined under the general law.
+- (b) the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
 
-(3) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not apply to a document entered into to give effect to the vesting deed if and so far as application of that rule or those provisions would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+(3) No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, apply to a document entered into to give effect to the vesting deed if and to the extent that the application of that provision would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 22 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 22(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 22(2)(b): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 22(3): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1569969"></a>
 
@@ -611,9 +620,9 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
 
 <a id="DLM1502000"></a>
 
-#### 33 Rule against perpetuities does not apply to first transferees
+#### 33 Limit on duration of trusts does not apply to first transferees
 
-(1) Neither the rule against perpetuities nor any provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) prescribes or restricts the period during which—
+(1) No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, prescribes or restricts the period during which—
 
 - (a) a relevant trust may exist in law; or
 - (b) relevant trustees may hold or deal with property (including income derived from the property).
@@ -621,7 +630,7 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
 (2) However, if a relevant trust becomes a charitable trust,—
 
 - (a) subsection (1) ceases to apply; and
-- (b) the application of the rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) must be determined under the general law.
+- (b) the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
 
 (3) For the purposes of this section,—
 
@@ -630,6 +639,14 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
   - (ii) it is not a charitable trust; and
 - (b) **relevant trustees** are the trustees for the time being of a relevant trust.
 
+<details><summary>Amendment history</summary>
+
+- Section 33 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 33(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 33(2)(b): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 <a id="DLM1569998"></a>
 
 #### 34 Election of first transferees to become Māori authorities
@@ -637,7 +654,7 @@ The Minister of Conservation may direct that any intra-Crown payment for the Sou
 For the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300),—
 
 - (a) the first transferee of each resulting parcel of land is deemed to be a company falling within [section HF 2(2)](../2007/97-income-tax-act-2007.md#DLM1517475) or, as the case may be, trustees of a trust falling within section HF 2(3) of that Act; and
-- (b) accordingly, each first transferee is deemed to be eligible under that section to make an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517475) of that Act to become a Māori authority.
+- (b) accordingly, each first transferee is deemed to be eligible under that section to make an election under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Māori authority.
 
 <a id="DLM1370344"></a>
 
@@ -725,52 +742,25 @@ The encumbrances and other matters are—
 - (a) the existing Whakarewarewa Thermal Springs lease; and
 - (b) that the land must be administered as a recreation reserve subject to [section 17](../1977/66-reserves-act-1977.md#DLM444605) of the Reserves Act 1977; and
 - (c) that the land is subject to [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987, but [section 24](../1987/65-conservation-act-1987.md#DLM104699) of that Act does not apply; and
-- (d) that the land is subject to [sections 112(4)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375895) and [117](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375895) of the Affiliate Te Arawa Act; and
+- (d) that the land is subject to [sections 112(4)](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375888) and [117](../2008/98-affiliate-te-arawa-iwi-and-hapu-claims-settlement-act-2008.md#DLM1375895) of the Affiliate Te Arawa Act; and
 - (e) that the land is subject to [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009. The reprint incorporates all the amendments to the Act as at 19 November 2010, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Whakarewarewa and Roto-a-Tamaheke Vesting Act 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 [Whakarewarewa and Roto-a-Tamaheke Vesting Act Commencement Order 2010](../../../secondary-legislation/pco-drafted/2010/372-whakarewarewa-and-roto-a-tamaheke-vesting-act-commencement-order-2010.md#DLM3291826) (SR 2010/372)
