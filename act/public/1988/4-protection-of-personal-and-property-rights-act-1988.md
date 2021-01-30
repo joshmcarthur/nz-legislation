@@ -9,9 +9,9 @@ assent: "1988-03-11"
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 12 March 1988
 
@@ -2200,7 +2200,7 @@ If it appears to the manager of a person subject to a property order in New Zeal
 - (a) an individual who is not less than 20 years of age, is not bankrupt, and is not subject to a personal order or a property order; or
 - (b) a trustee corporation.
 
-(4) A power of attorney delegating trustee powers, authorities, and discretions under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 shall not have effect as an enduring power of attorney.
+(4) A power of attorney delegating trustee powers, authorities, and discretions under [section 70](../2019/38-trusts-act-2019.md#DLM7382968) of the Trusts Act 2019 shall not have effect as an enduring power of attorney.
 
 (5) A power of attorney that gives the attorney the right to appoint a substitute or a successor shall not have effect as an enduring power of attorney; but an enduring power of attorney may provide for successive attorneys, the appointment of one being conditional upon the cessation of the appointment of another.
 
@@ -2210,6 +2210,7 @@ If it appears to the manager of a person subject to a property order in New Zeal
 
 - Section 95(1): substituted, on 25 September 2008, by [section 8(1)](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968922) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
 - Section 95(2): substituted, on 25 September 2008, by [section 8(2)](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968922) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 95(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2746,7 +2747,7 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 - (c) the attorney's actions relate to 1 or more of the following matters and the enduring power of attorney does not expressly provide otherwise:
   - (i) if the attorney and donor are married to, or in a civil union or de facto relationship with, each other, and are living together and sharing their incomes, any action taken by the attorney in respect of real or personal property that the donor and the attorney own jointly and not as tenants in common:
   - (ii) any payments of a kind described in subsection (2):
-  - (iii) if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust funds under [section 13A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+  - (iii) if acting under an enduring power of attorney in relation to the donor's property, any loan or advance or other investment of the donor's property that a trustee could make of trust property under [section 58](../2019/38-trusts-act-2019.md#DLM7382950) of the Trusts Act 2019.
 
 (2) The payments referred to in subsection (1)(c)(ii) are payments (being payments for which receipts or other evidence are provided by the attorney) of—
 
@@ -2758,6 +2759,7 @@ A person dealing with an attorney acting under an enduring power of attorney in 
 <details><summary>Amendment history</summary>
 
 - Section 107: substituted, on 25 September 2008, by [section 22](../2007/90-protection-of-personal-and-property-rights-amendment-act-2007.md#DLM968950) of the Protection of Personal and Property Rights Amendment Act 2007 (2007 No 90).
+- Section 107(1)(c)(iii): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -3218,7 +3220,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 - (c) with the prior approval of the court, to invest any money belonging to the person subject to a property order:
 
-  provided that, where the money is to be invested in the manner authorised by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) for the investment of trust funds, it shall not be necessary to obtain the prior approval of the court:
+  provided that, where the money is to be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), it shall not be necessary to obtain the prior approval of the court:
 
 - (d) insure any of the property of the person subject to a property order against loss or damage to its full insurable value or for its full replacement value, or insure against any other risk or liability against which it would be prudent to insure:
 - (e) carry out and perform contracts entered into by the person subject to a property order before the manager was appointed:
@@ -3238,11 +3240,11 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 - (m) in the name and on behalf of the person subject to a property order enter into any scheme of family arrangement to which the person is a necessary or proper party:
 - (n) sell any of the property of the person subject to a property order, either subject to prior encumbrances or not, and either together or in lots, by public auction or public tender or private contract, and subject to any such conditions respecting title or evidence of title or other matters as the manager thinks fit; with power to modify or vary any contract or agreement for sale and purchase, or to agree to do so, and to buy in at any auction, and to cancel or rescind any contract or agreement for sale and purchase, or to agree to do so, and to buy in at any auction, and to cancel or rescind any contract or agreement for sale and purchase and to resell, without being answerable for any loss, and to compromise with or make allowances to any person with whom any such contract or agreement has been made, or who is the assignee thereof, in respect of any unpaid purchase money secured on mortgage or otherwise:
 
-  provided that the manager shall not, without the consent of the court, sell any freehold or leasehold land belonging to the person subject to a property order in any case where the value (as determined in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956) of the land or of the share or interest of the person therein exceeds the specified sum; except that the manager may, without the consent of the court, sell any such land or the share or interest of the person therein for more than the specified sum if (in accordance with section 28 of the Trustee Act 1956) the manager has in good faith fixed the value of that land or of that share or interest immediately before the sale at the specified sum or less:
+  provided that the manager shall not, without the consent of the court, sell any freehold or leasehold land belonging to the person subject to a property order in any case where the value of the land or of the share or interest of the person therein exceeds the specified sum; except that the manager may, without the consent of the court, sell any such land or the share or interest of the person therein for more than the specified sum if (in accordance with section 28 of the Trustee Act 1956) the manager has in good faith fixed the value of that land or of that share or interest immediately before the sale at the specified sum or less:
 
 - (o) dispose of any of the property of the person subject to a property order by way of exchange for other property in New Zealand of a like nature and a like or better tenure; or, where the person has an undivided share in any property, concur in the partition of the property; and give or take any property by way of equality of exchange or partition:
 
-  provided that the manager shall not, without the consent of the court, exchange any freehold or leasehold land in any case where the value (as determined in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956) of the land or of the share or interest of the person therein exceeds the specified sum:
+  provided that the manager shall not, without the consent of the court, exchange any freehold or leasehold land in any case where the value of the land or of the share or interest of the person therein exceeds the specified sum:
 
 - (p) subdivide any freehold or leasehold land belonging to the person subject to a property order or in which the person has any share or interest, and construct, dedicate, make, and maintain, or contribute money towards the construction, dedication, making and maintenance of roads, streets, access ways, service lanes, footpaths, and reserves, and sewerage, water, electricity, drainage, and other works (whether on land belonging to the person or elsewhere), and do all such other things and make all such other payments as are required by any law or bylaw relating to subdivisions or as the manager thinks are necessary or are likely to be beneficial to the person or to his or her estate or to any part of it:
 - (q) grant, reserve, or acquire easements and *profits à prendre*, and enter into party wall agreements and agreements that relate to fencing, or to which [section 4](../1978/50-fencing-act-1978.md#DLM21850) of the Fencing Act 1978 applies, and execute all necessary documents to give effect thereto:
@@ -3251,7 +3253,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
   - (ii) to grant a lease with an optional or compulsory purchasing clause:
   - (iii) to grant to a lessee or sublessee a right to claim compensation for improvements made or to be made by the lessee or sublessee in, upon, or about the property that is leased or subleased:
 
-  provided that the manager shall not, without the consent of the court, grant a lease or sublease for a term of more than 10 years or a lease or sublease with a right or rights of renewal if the aggregate duration of the original and of the renewed terms could exceed 10 years; and shall not, without the consent of the court, grant a lease with an optional or compulsory purchasing clause in any case where the value (as determined in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956) of the property to be leased or of the share or interest of the person therein exceeds the specified sum at the time of the granting of the lease:
+  provided that the manager shall not, without the consent of the court, grant a lease or sublease for a term of more than 10 years or a lease or sublease with a right or rights of renewal if the aggregate duration of the original and of the renewed terms could exceed 10 years; and shall not, without the consent of the court, grant a lease with an optional or compulsory purchasing clause in any case where the value of the property to be leased or of the share or interest of the person therein exceeds the specified sum at the time of the granting of the lease:
 
 - (s) accept the surrender of any lease, sublease, or tenancy:
 - (t) accept a lease, sublease, or tenancy of any property, or a renewal of a lease, sublease, or tenancy, at such rent, on such terms, and subject to such covenants and conditions as the manager thinks fit:
@@ -3261,6 +3263,9 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
   provided that the manager shall not, without the consent of the court, exercise the power conferred by this paragraph if the price payable for the property exceeds or may exceed the specified sum:
 
 - (w) in the name and on behalf of the person subject to a property order settle or join with his or her spouse in settling any property as a joint family home under the [Joint Family Homes Act 1964](../1964/45-joint-family-homes-act-1964.md#DLM352254), or apply for cancellation of the registration of any property as a joint family home; and, in consideration of any such cancellation, or on any other occasion when the manager considers it reasonable or proper to so, enter into such agreement or arrangement as the manager thinks just and equitable concerning the future ownership, occupation, or possession of that property, or concerning the proceeds of the sale, letting, or other disposition of it:
+- (wa) ascertain and fix the value of any of the property of the person subject to a property order—
+  - (i) in good faith; and
+  - (ii) in any manner the manager thinks appropriate, including in consultation with a qualified valuer:
 - (x) grant powers of attorney to any person in or out of New Zealand to do any act or thing with respect to the property of the person subject to a property order that the manager of the estate of the person can do, during any temporary period of absence or incapacity of the manager or in any other circumstances specified by the court:
 - (y) concur or join with any other person or persons in doing any 1 or more of the foregoing things.
 
@@ -3275,10 +3280,15 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 - Schedule 1 clause 1(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 clause 1(b)(iii): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 clause 1(b)(iv): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Schedule 1 clause 1(c): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Schedule 1 clause 1(k): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Schedule 1 clause 1(k): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
 - Schedule 1 clause 1(l): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Schedule 1 clause 1(n) proviso: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Schedule 1 clause 1(o) proviso: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Schedule 1 clause 1(r) proviso: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Schedule 1 clause 1(r) proviso: amended (with effect on 1 October 1988), on 12 December 1989, by section 3 of the Protection of Personal and Property Rights Amendment Act 1989 (1989 No 133).
+- Schedule 1 clause 1(wa): inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -3463,6 +3473,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 10](../2018/50-courts-matters-act-2018.md#DLM7371871)
 
