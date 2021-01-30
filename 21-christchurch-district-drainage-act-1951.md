@@ -9,9 +9,9 @@ assent: "1951-12-04"
 
 # Christchurch District Drainage Act 1951
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1951/21-christchurch-district-drainage-act-1951.md) · [Official version](https://www.legislation.govt.nz/act/local/1951/21/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 January 2021
 
 **Assent:** 5 December 1951
 
@@ -1162,7 +1162,7 @@ provided however that it shall be a sufficient compliance with the provisions of
 
 provided that the amount so payable into the separate bank account may be reduced by the amount of any expenditure actually incurred during the period of 15 months ending with that 30 June and properly chargeable against the fund which has not already been withdrawn from the separate bank account.
 
-(3) The Board may from time to time invest any money so allocated to any such fund in securities referred to in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 and pay the proceeds of the investment into the fund.
+(3) The Board may from time to time invest any money so allocated to any such fund in accordance with the [Trusts Act 2019](../../public/2019/38-trusts-act-2019.md#DLM7382802) and pay the proceeds of the investment into the fund.
 
 (4) The Board may from time to time apply the money in any such fund only to the purposes for which the fund was established.
 
@@ -1171,6 +1171,7 @@ provided that the amount so payable into the separate bank account may be reduce
 <details><summary>Amendment history</summary>
 
 - Section 55: replaced, on 3 May 1975, by section 5(1) of the Christchurch District Drainage Amendment Act 1975 (1975 No 2 (L)).
+- Section 55(3): amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 55(5): amended, on 1 July 2001, pursuant to [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956) of the Public Audit Act 2001 (2001 No 10).
 
 </details>
@@ -1867,9 +1868,13 @@ As all the said parcels of land are shown and delineated on the Provincial Engin
 
 18 July 1969
 
+<a id="LMS208864"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Christchurch District Drainage Amendment Act 1969, and shall be read together with and deemed part of the Christchurch District Drainage Act 1951 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS208865"></a>
 
 #### 4 Surface water may be led into watercourses
 
@@ -1889,9 +1894,13 @@ This Act may be cited as the Christchurch District Drainage Amendment Act 1969, 
 
 3 May 1975
 
+<a id="LMS208866"></a>
+
 #### 1 Short Title
 
 This Act may be cited as the Christchurch District Drainage Amendment Act 1975, and shall be read together with and deemed part of the Christchurch District Drainage Act 1951 (hereinafter referred to as “the principal Act”).
+
+<a id="LMS208867"></a>
 
 #### 5 Board may establish special funds
 
@@ -1915,6 +1924,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
+
 District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
@@ -1927,7 +1938,7 @@ Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-aud
 
 Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46): [section 137(1)](../../public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM264250)
 
-Resource Management Act 1991 (1991 No 69): [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM230264)
+Resource Management Act 1991 (1991 No 69): [section 361(1)](../../public/1991/69-resource-management-act-1991.md#DLM239392)
 
 Rating Powers Act 1988 (1988 No 97): sections 208(1), 209(1)
 
