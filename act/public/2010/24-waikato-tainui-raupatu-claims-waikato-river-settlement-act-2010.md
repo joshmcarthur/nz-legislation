@@ -9,9 +9,9 @@ assent: "2010-05-07"
 
 # Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/24/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 7 May 2010
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM1630004"></a>
 
@@ -2181,14 +2181,20 @@ On and from the settlement date,—
 
 <a id="DLM1630169"></a>
 
-#### 92 Rule against perpetuities
+#### 92 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor the Perpetuities Act 1964 prescribes or restricts the period during which—
+(1) No rule of law or provisions of an Act, including [section 11](../2019/38-trusts-act-2019.md#DLM7382875) of the Trusts Act 2019, prescribe or restrict the period during which—
 
 - (a) the Trust and the Waikato River Clean-up Trust may exist in law; or
 - (b) the trustees of the Trust and the Waikato River Clean-up Trust may hold or deal with property or income from property in their capacity as trustees.
 
-(2) Neither the rule against perpetuities nor the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) applies to a document entered into to give effect to the 2008 deed or the 2009 deed if the application of the rule or the Act would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+(2) No rule of law or provisions of an Act, including [section 11](../2019/38-trusts-act-2019.md#DLM7382875) of the Trusts Act 2019, apply to a document entered into to give effect to the 2008 deed or the 2009 deed if the application of that provision would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 92: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1630170"></a>
 
@@ -2661,8 +2667,14 @@ The trustee may pay or apply all or any of the capital of the trust to promote o
 
 (3) In exercising its investment powers, the trustee must—
 
-- (a) act in accordance with the applicable provisions of Part 2 of the Trustee Act 1956; and
+- (a) act in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); and
 - (b) have due regard to the object.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8(3)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM2833953"></a>
 
@@ -3372,6 +3384,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Resource Legislation Amendment Act 2017 (2017 No 15): [section 123](../2017/15-resource-legislation-amendment-act-2017.md#DLM6669356)
 
