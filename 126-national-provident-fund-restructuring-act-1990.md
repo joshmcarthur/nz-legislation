@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # National Provident Fund Restructuring Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/126-national-provident-fund-restructuring-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/126/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 7 September 1990
 
@@ -1156,13 +1156,14 @@ The Board may, in incorporating the existing terms and conditions of a scheme in
 
 (3) This section does not prevent the Board as trustee of an existing scheme depositing money of that scheme into a bank account (which may be a bank account for 1 or more existing schemes) to the extent necessary or desirable for the operation of the scheme.
 
-(4) Nothing in the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) relating to the investment of trust funds shall apply in respect of the trust deed for an existing scheme or the investment of the property of the scheme.
+(4) Nothing in the provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) relating to the investment of trust funds shall apply in respect of the trust deed for an existing scheme or the investment of the property of the scheme.
 
 <details><summary>Amendment history</summary>
 
 - Section 53: substituted (with effect on 1 April 1991), on 7 November 1991 (subsection (2) applying in relation to an old public scheme only until a trust deed is executed for that scheme), by [section 8(1)](../1991/114-national-provident-fund-restructuring-amendment-act-1991.md#DLM250137) of the National Provident Fund Restructuring Amendment Act 1991 (1991 No 114).
 - Section 53(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 53(2): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 53(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 53(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
@@ -3142,6 +3143,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
