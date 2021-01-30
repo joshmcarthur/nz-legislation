@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-01-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 January 2021
+**Version as at:** 30 January 2021
 
 **Assent:** 26 June 1975
 
@@ -279,7 +279,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 
   provided that the Ombudsman may conduct an investigation (not being an investigation relating to any decision, recommendation, act, or omission to which any other paragraph of this subsection applies) notwithstanding that the complainant has or had such right if by reason of special circumstances it would be unreasonable to expect him to resort or have resorted to it:
 
-- (b) any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
+- (b) any decision, recommendation, act, or omission of any person in his capacity as a trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802):
 - (c) any decision, recommendation, act, or omission of any person acting as legal adviser to the Crown pursuant to the rules for the time being approved by the Government for the conduct of Crown legal business, or acting as counsel for the Crown in relation to any proceedings:
 - (d) any decision, recommendation, act, or omission of any constable, other than any matter relating to the terms and conditions of service of any person as a constable.
 
@@ -297,6 +297,7 @@ For the purpose of providing superannuation or retiring allowances for any Ombud
 - Section 13(1): amended, on 7 August 2020, by [section 114(1)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
 - Section 13(1): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
 - Section 13(2): amended, on 7 August 2020, by [section 114(2)](../2020/40-public-service-act-2020.md#LMS359112) of the Public Service Act 2020 (2020 No 40).
+- Section 13(7)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 13(7)(d): replaced, on 1 April 1989, by [section 39(1)](../1988/2-police-complaints-authority-act-1988.md#DLM126524) of the Independent Police Conduct Authority Act 1988 (1988 No 2).
 - Section 13(7)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 13(9): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -515,7 +516,7 @@ for the purpose of determining whether the information, document, paper, or thin
 - Section 19(2)(a): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 19(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 19(4): replaced, on 1 April 1987, by [section 24(1)](../1987/8-official-information-amendment-act-1987.md#DLM101352) of the Official Information Amendment Act 1987 (1987 No 8).
-- Section 19(5A): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsman Amendment Act 1997 (1997 No 72).
+- Section 19(5A): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(5A): amended, on 15 December 2005, by [section 3](../2005/109-ombudsmen-amendment-act-2005.md#DLM362245) of the Ombudsmen Amendment Act 2005 (2005 No 109).
 - Section 19(5B): inserted, on 17 September 1997, by [section 2](../1997/72-ombudsmen-amendment-act-1997.md#DLM412325) of the Ombudsmen Amendment Act 1997 (1997 No 72).
 - Section 19(7): amended, on 1 July 1983, by section 3(2) of the Ombudsmen Amendment Act (No 2) 1982 (1982 No 164).
@@ -2184,6 +2185,8 @@ Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/
 New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51): [section 27](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155617)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Education Amendment Act 2018 (2018 No 40): [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/40-education-amendment-act-2018.md)
 
