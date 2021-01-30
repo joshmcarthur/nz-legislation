@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2021-01-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 January 2021
+**Version as at:** 30 January 2021
 
 Jerry Mateparae, Governor-General
 
@@ -3514,6 +3514,46 @@ ABC does not satisfy the requirement in this regulation and cannot make a furthe
 <details><summary>Amendment history</summary>
 
 - Regulation 106B: inserted, on 1 December 2017, by [regulation 7](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848053) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
+
+### Application of Trusts Act 2019 to PIE fund units
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 January 2021, by [regulation 17](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS426827) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+
+</details>
+
+<a id="LMS446933"></a>
+
+#### 106C Application of Trusts Act 2019 to PIE fund units
+
+(1) This regulation applies to a managed investment scheme constituted (or to be constituted) as 1 or more trusts or as including 1 or more trusts (or both) if the interests in the scheme—
+
+- (a) are—
+  - (i) PIE call fund units; or
+  - (ii) PIE term fund units; and
+- (b) are or will be offered in reliance upon [clause 21(a) or (c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
+
+(2) The following provisions of the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802) do not apply to any trust referred to in subclause (1):
+
+- (a) [section 39](../../../act/public/2019/38-trusts-act-2019.md#DLM7382900) (adviser must alert settlor to modification or exclusion of default duty):
+- (b) [sections 40 to 42](../../../act/public/2019/38-trusts-act-2019.md#DLM7382919) (exemption and indemnity clauses):
+- (c) [section 43](../../../act/public/2019/38-trusts-act-2019.md#DLM7382922) (adviser must alert settlor to liability exclusion or indemnity clause):
+- (d) [section 44](../../../act/public/2019/38-trusts-act-2019.md#LMS75683) (court consideration of gross negligence):
+- (e) [sections 60](../../../act/public/2019/38-trusts-act-2019.md#DLM7382953) and [61](../../../act/public/2019/38-trusts-act-2019.md#DLM7382954) (power to determine treatment of returns and accounts):
+- (f) [sections 67 to 73](../../../act/public/2019/38-trusts-act-2019.md#DLM7382963) (exercise or performance of trustee powers and functions by others):
+- (g) [sections 74 to 76](../../../act/public/2019/38-trusts-act-2019.md#DLM7382973) (special trust advisers):
+- (h) [sections 81(2) and (3)](../../../act/public/2019/38-trusts-act-2019.md#DLM7382988) and [82 to 85](../../../act/public/2019/38-trusts-act-2019.md#DLM7382989) (trustees’ indemnities):
+- (i) [section 96](../../../act/public/2019/38-trusts-act-2019.md#DLM7383009) (who may be appointed as trustee):
+- (j) [sections 121 to 123](../../../act/public/2019/38-trusts-act-2019.md#DLM7383042) (termination and variation of trusts).
+
+(3) *See* [clause 28](#DLM6294648) of Schedule 8, which imposes governance requirements for offers made in reliance upon [clause 21(a) or (c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 106C: inserted, on 30 January 2021, by [regulation 17](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS426827) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
 
 </details>
 
@@ -20171,7 +20211,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315): [regulations 29(2)](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422041), [30](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS422045)
+Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315): [Part 1](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314288)
 
 [Financial Markets Conduct (New Zealand Business Numbers) Amendment Regulations 2019](../2019/171-financial-markets-conduct-new-zealand-business-numbers-amendment-regulations.md#LMS230523) (LI 2019/171)
 
