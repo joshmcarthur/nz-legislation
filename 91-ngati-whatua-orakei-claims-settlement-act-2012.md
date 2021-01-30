@@ -9,9 +9,9 @@ assent: "2012-11-19"
 
 # Ngāti Whātua Ōrākei Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/91/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 19 November 2012
 
@@ -82,7 +82,7 @@ This Act binds the Crown.
 - (i) provides to the trustee of the Ngāti Whātua Ōrākei Trust a mandate for negotiating outstanding claims; and
 - (j) preserves the right of Ngāti Whātua Ōrākei to participate in certain proceedings before the Waitangi Tribunal; and
 - (k) preserves the right of the Crown to provide redress to other persons; and
-- (l) provides for the exclusion of the law against perpetuities; and
+- (l) provides for the exclusion of the limit on the duration of a trust; and
 - (m) provides for access to the deed of settlement.
 
 (3) [Part 2](#DLM4326123) provides for the following cultural redress:
@@ -115,6 +115,12 @@ This Act binds the Crown.
 - (c) [Schedule 3](#DLM4326289) describes the hapū land within the Ōrākei Block:
 - (d) [Schedule 4](#DLM4326295) sets out matters relating to the procedures of the Ngāti Whātua Ōrākei Reserves Board and its members:
 - (e) [Schedule 5](#DLM4326302) sets out consequential amendments to enactments.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(l): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4324830"></a>
 
@@ -581,16 +587,24 @@ In this Act, unless the context requires another meaning,—
 
 <a id="DLM4326121"></a>
 
-#### 20 Rule against perpetuities does not apply
+#### 20 Limit on duration of trusts does not apply
 
-(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Ngāti Whātua Ōrākei Trust may exist in law; or
   - (ii) the trustee may hold or deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Ngāti Whātua Ōrākei Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+(2) However, if the Ngāti Whātua Ōrākei Trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 20(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 20(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4326122"></a>
 
@@ -2017,6 +2031,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (2014 No 52): [section 167](../2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md#DLM5322756)
 
