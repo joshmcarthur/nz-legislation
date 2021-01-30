@@ -9,9 +9,9 @@ assent: "2003-05-05"
 
 # Masterton Trust Lands Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/1-masterton-trust-lands-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/1-masterton-trust-lands-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/1/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 30 January 2021
 
 **Assent:** 5 May 2003
 
@@ -261,9 +261,15 @@ The Trust may from time to time out of the income from the Trust property create
 - (a) any fund established under [section 14](#DLM86676), or any part or parts of any such fund; and
 - (b) all money representing income of the Trust, from time to time remaining unapplied, pending the application of that money.
 
-(2) The Trust, in exercising the power of investment conferred by this section, must, in accordance with [section 13B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, exercise the care, diligence, and skill that a prudent person of business would exercise in managing the affairs of others.
+(2) The Trust, in exercising the power of investment conferred by this section, must, in accordance with [section 30](../../public/2019/38-trusts-act-2019.md#DLM7382909) of the Trusts Act 2019, exercise the care and skill that a prudent person of business would exercise in managing the affairs of others.
 
 1966 No 27 (L) s 34
+
+<details><summary>Amendment history</summary>
+
+- Section 15(2): amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM86678"></a>
 
@@ -960,6 +966,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
 
