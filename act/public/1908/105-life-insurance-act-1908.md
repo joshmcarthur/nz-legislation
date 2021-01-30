@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Life Insurance Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2018-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/105-life-insurance-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/105-life-insurance-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/105-life-insurance-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/105/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 4 August 1908
 
@@ -1194,7 +1194,7 @@ A company may charge any fee not exceeding 5 shillings for effecting any registr
 
 <details><summary>Amendment history</summary>
 
-- Section 62: repealed, on 1 April 1921, by section [2(3)](../1920/84-life-insurance-amendment-act-1920.md#DLM193412) of the Life Insurance Amendment Act 1920 (1920 No 84).
+- Section 62: repealed, on 1 April 1921, by [section 2(3)](../1920/84-life-insurance-amendment-act-1920.md#DLM193412) of the Life Insurance Amendment Act 1920 (1920 No 84).
 
 </details>
 
@@ -1230,7 +1230,7 @@ No policy shall become void by non-payment of premium so long as the premiums an
 
 <details><summary>Amendment history</summary>
 
-- Section 65: repealed, on 1 April 1986 (but continuing to apply, as if it had not been repealed, in respect of policies held by a person who died or was adjudged bankrupt before this date), by section [4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
+- Section 65: repealed, on 1 April 1986 (but continuing to apply, as if it had not been repealed, in respect of policies held by a person who died or was adjudged bankrupt before this date), by [section 4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1242,7 +1242,7 @@ No policy shall become void by non-payment of premium so long as the premiums an
 
 <details><summary>Amendment history</summary>
 
-- Section 65: repealed, on 1 April 1986 (but continuing to apply, as if it had not been repealed, in respect of policies held by a person who died or was adjudged bankrupt before this date), by section [4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
+- Section 65: repealed, on 1 April 1986 (but continuing to apply, as if it had not been repealed, in respect of policies held by a person who died or was adjudged bankrupt before this date), by [section 4(1)(a)](../1985/117-insurance-law-reform-act-1985.md#DLM75987) of the Insurance Law Reform Act 1985 (1985 No 117).
 
 </details>
 
@@ -1589,17 +1589,17 @@ All or any part of the annual income arising from the investment of the insuranc
 
 *\[Repealed\]*
 
-### Insurances by married women
+### Insurances for benefit of others
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 February 1977, by [section 56](../1976/166-matrimonial-property-act-1976.md#DLM441948) of the Matrimonial Property Act 1976 (1976 No 166).
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
 <a id="DLM170394"></a>
 
-#### 75A Wife may insure her own or her husband's life for her own benefit
+#### 75A Person may insure own life for benefit of spouse, partner, or children
 
 (1) *\[Repealed\]*
 
@@ -1611,7 +1611,7 @@ provided that if it is proved that the policy was effected and the premiums paid
 
 (4) In any default of any such appointment of a trustee, the policy, immediately on its being effected, shall vest in the insured and his or her legal personal representatives in trust for the purposes aforesaid.
 
-(5) If at the time of the death of the insured, or at any time afterwards, there is no trustee, or it is expedient to appoint a new trustee or new trustees, a trustee or trustees or a new trustee or new trustees may be appointed by any court having jurisdiction under the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+(5) If at the time of the death of the insured, or at any time afterwards, there is no trustee, or it is expedient to appoint a new trustee or new trustees, a trustee or trustees or a new trustee or new trustees may be appointed by any court having jurisdiction under the provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (6) The receipt of a trustee or trustees duly appointed, or, in default of any such appointment or in default of notice to the insurance office, the receipt of the legal personal representative of the insured, shall be a discharge to the office for the sum secured by the policy, or for the value thereof, in whole or in part.
 
@@ -1620,8 +1620,10 @@ provided that if it is proved that the policy was effected and the premiums paid
 <details><summary>Amendment history</summary>
 
 - Section 75A: inserted, on 1 February 1977, by [section 56](../1976/166-matrimonial-property-act-1976.md#DLM441948) of the Matrimonial Property Act 1976 (1976 No 166).
+- Section 75A heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 75A(1): repealed, on 1 April 1986, by [section 11(a)](../1985/117-insurance-law-reform-act-1985.md#DLM76607) of the Insurance Law Reform Act 1985 (1985 No 117).
 - Section 75A(2): amended, on 1 January 2002, by [section 58](../2001/96-human-rights-amendment-act-2001.md#DLM122548) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 75A(5): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2276,6 +2278,8 @@ This is a reprint of the Life Insurance Act 1908 that incorporates all the amend
 This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
