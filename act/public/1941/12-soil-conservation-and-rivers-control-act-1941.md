@@ -9,9 +9,9 @@ assent: "1941-09-29"
 
 # Soil Conservation and Rivers Control Act 1941
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1941/12-soil-conservation-and-rivers-control-act-1941.md) · [Official version](https://www.legislation.govt.nz/act/public/1941/12/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 29 September 1941
 
@@ -2366,7 +2366,7 @@ provided that nothing in this section shall authorise the Board to pay out of it
 
 (2) The moneys so set aside and any other moneys payable into the fund or funds shall be paid into a separate bank account in the name of the Board.
 
-(3) The Board may from time to time apply the money forming the fund or funds only to the purposes aforesaid, or any of them, and the Board, until the money is required for any of those purposes, may invest any of the money in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) The Board may from time to time apply the money forming the fund or funds only to the purposes aforesaid, or any of them, and the Board, until the money is required for any of those purposes, may invest any of the money in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (4) For the purposes of this section the property of a Board shall include every work and the results of every operation that is wholly or partly paid for by a Board, whether or not the Board has any estate or interest in the land on which the works exist or on which the operation has been undertaken.
 
@@ -2374,6 +2374,7 @@ provided that nothing in this section shall authorise the Board to pay out of it
 
 - Section 120(1): amended, on 21 October 1959, by [section 22(1)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 - Section 120(3): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 120(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 120(4): inserted, on 21 October 1959, by [section 22(2)](../1959/48-soil-conservation-and-rivers-control-amendment-act-1959.md#DLM323064) of the Soil Conservation and Rivers Control Amendment Act 1959 (1959 No 48).
 
 </details>
@@ -3260,6 +3261,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
