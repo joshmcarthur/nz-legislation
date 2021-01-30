@@ -9,9 +9,9 @@ assent: "1995-11-03"
 
 # Waikato Raupatu Claims Settlement Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/58-waikato-raupatu-claims-settlement-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/58/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 3 November 1995
 
@@ -658,11 +658,18 @@ Nothing in [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-19
 
 <a id="DLM370578"></a>
 
-#### 23 Land holding trust not subject to rule against perpetuities
+#### 23 Land holding trust not subject to maximum duration rule
 
-(1) It is hereby declared that the land holding trust shall not be subject to any enactment or rule of law restricting the period for which a trust may run.
+No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
-(2) Neither the rule against perpetuities nor [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) of the Perpetuities Act 1964 shall apply in relation to the rights conferred by [section 11](#DLM370561) of this Act.
+- (a) prescribe or restrict the period during which the land holding trust may exist; or
+- (b) apply in relation to the rights conferred by [section 11](#DLM370561) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM370579"></a>
 
@@ -1205,6 +1212,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Treaty of Waitangi Amendment Act 2008 (2008 No 34): [section 7](../2008/34-treaty-of-waitangi-amendment-act-2008.md#DLM1297534)
 
