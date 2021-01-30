@@ -9,9 +9,21 @@ assent: "2005-03-24"
 
 # Trustee Amendment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/23-trustee-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/23-trustee-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/23-trustee-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/23/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/23-trustee-amendment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/23-trustee-amendment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/23-trustee-amendment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/23/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 January 2021
 
 **Assent:** 24 March 2005
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
+
+This Act is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Trustee Amendment Act 2005: repealed, on 30 January 2021, pursuant to [section 162(a)](../2019/38-trusts-act-2019.md#DLM7383111) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -55,8 +67,16 @@ This Act comes into force on 26 April 2005.
 
 (2) The principal Act is amended by inserting in section [42(1)(b)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), after the word “husband”, the words “or civil union partner or de facto partner”.
 
-**Legislative history**
+**Reprint notes**
 
-10 March 2005 Divided from Relationships (Statutory References) Bill (Bill 151-2) as Bill 151-3T
+### 1 General
 
-15 March 2005 Third reading
+This is a reprint of the Trustee Amendment Act 2005 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this reprint
+
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 162(a)](../2019/38-trusts-act-2019.md#DLM7383111)
