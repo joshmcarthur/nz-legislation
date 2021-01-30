@@ -9,9 +9,9 @@ assent: "1967-07-04"
 
 # Hutt Valley Drainage Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1967/3-hutt-valley-drainage-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/local/1967/3/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 4 July 1967
 
@@ -1062,18 +1062,13 @@ Every contributing authority shall, in respect of its assessment of contribution
 
 (1) The Board may from time to time set aside, out of its general revenue, any money to form a fund or funds for the repair, renewal, replacement, or improvement of any of its property, plant, fixtures, machinery, or appliances, or for the purpose of purchasing additional property, plant, fixtures, or appliances of the class for which the fund or funds is or are so established.
 
-(2) The Board shall pay all money so set aside into a separate bank account or accounts, and may invest any part of it in the following manner:
-
-- (a) in any investment in which trust funds may be invested under [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, except real securities within the meaning of that section; or
-- (b) in the National Provident Fund; or
-- (c) in the Common Fund of Public Trust; or
-- (d) in any other securities that may from time to time be authorised by the Governor-General in Council.
+(2) The Board must pay all money set aside into 1 or more separate bank accounts, and may invest any part of it in accordance with the [Trusts Act 2019](../../public/2019/38-trusts-act-2019.md#DLM7382802).
 
 (3) Separate accounts shall be kept by the Board of all money paid to or received by it in respect of each fund or funds.
 
 <details><summary>Amendment history</summary>
 
-- Section 67(2)(c): amended, on 1 March 2002, by [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 67(2): replaced, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1381,6 +1376,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
+
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
 
 District Court Act 2016 (2016 No 49): [section 261](../../public/2016/49-district-court-act-2016.md#DLM6942680)
@@ -1390,8 +1387,6 @@ Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-cri
 Land Transport Management Amendment Act 2008 (2008 No 47): [section 47(1)(c)](../../public/2008/47-land-transport-management-amendment-act-2008.md#DLM1313614)
 
 Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17): [section 76](../../public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126)
-
-Public Trust Act 2001 (2001 No 100): [section 170(2)](../../public/2001/100-public-trust-act-2001.md#DLM124529)
 
 Public Audit Act 2001 (2001 No 10): [section 52](../../public/2001/10-public-audit-act-2001.md#DLM88956)
 
