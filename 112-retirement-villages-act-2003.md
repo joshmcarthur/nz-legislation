@@ -9,9 +9,9 @@ assent: "2003-10-30"
 
 # Retirement Villages Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/112-retirement-villages-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/112-retirement-villages-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/112-retirement-villages-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/112/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 30 October 2003
 
@@ -2245,6 +2245,23 @@ If a deed of participation relating to the supervision of a retirement village t
 
 (2) The Minister must not recommend the making of an Order in Council under subsection (1) unless, in the opinion of the Minister, the regulations will enable the grant of an exemption from the requirement to comply with a provision or provisions of the code of practice only in circumstances where compliance with the provision or provisions that are the subject of the exemption is unnecessary for the protection of residents' interests or undesirable.
 
+<a id="LMS451174"></a>
+
+#### 105A Regulations exempting from provisions of Trusts Act 2019
+
+(1) The Governor-General may, by Order in Council, make regulations exempting any trust, trustee, statutory supervisor, operator, or other person, or any class of trust or person, from the application of any provision or provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and prescribing the terms and conditions (if any) of the exemption.
+
+(2) Regulations may only be made under this section on the recommendation of the Minister, and the Minister may make a recommendation only if satisfied that—
+
+- (a) the application of the provision or provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) would, in the circumstances, be unnecessary in respect of the trust or class of trust, or would require the trustee, statutory supervisor, operator, or other person or class of person to comply with requirements that were unduly onerous or burdensome; and
+- (b) having regard to the purpose and principles of the Trusts Act 2019 and the purpose of this Act, the extent to which the application of the provisions of the Trusts Act 2019 is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 30 January 2021, by [section 184](../2019/38-trusts-act-2019.md#LMS106690) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 <a id="DLM220977"></a>
 
 #### 106 Notices
@@ -2942,6 +2959,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Regulatory Systems (Housing) Amendment Act 2019 (2019 No 64): [Part 2](../2019/64-regulatory-systems-housing-amendment-act-2019.md#LMS86372)
+
+Trusts Act 2019 (2019 No 38): [section 184](../2019/38-trusts-act-2019.md#LMS106690)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
