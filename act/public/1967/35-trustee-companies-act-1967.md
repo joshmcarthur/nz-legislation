@@ -9,9 +9,9 @@ assent: "1967-10-25"
 
 # Trustee Companies Act 1967
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/35-trustee-companies-act-1967.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1967/35-trustee-companies-act-1967.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1967/35-trustee-companies-act-1967.md) · [Official version](https://www.legislation.govt.nz/act/public/1967/35/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 26 October 1967
 
@@ -75,7 +75,7 @@ In this Act, unless the context otherwise requires,—
 - (a) in relation to a trustee company that also carries on business other than trust business as empowered by this Act, means the secretary of the trust department of the company:
 - (b) in relation to any other trustee company, means the secretary of the company
 
-**trust** and **trustee** have the meanings specified in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
+**trustee** has the meaning given in [section 9](../2019/38-trusts-act-2019.md#DLM7382827) of the Trusts Act 2019
 
 **trustee company** means any of the following companies, namely, Trustees Executors Limited, AMP Perpetual Trustee Company N.Z. Limited, PGG Trust Limited, New Zealand Permanent Trustees Limited, and The New Zealand Guardian Trust Company Limited
 
@@ -87,6 +87,8 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **court**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2 **Minister**: inserted, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2 **portfolio investment entity**: inserted, on 1 October 2007, by [section 243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 2 **trust** and **trustee**: repealed, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 2 **trustee**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2 **trustee company**: amended, on 1 July 2006, by [section 10(2)](../../private/2006/2-trustees-executors-limited-amendment-act-2006.md#DLM123111) of the Trustees Executors Limited Amendment Act 2006 (2006 No 2 (P)).
 - Section 2 **trustee company**: amended, on 1 September 1991, by [section 16(1)](../../private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md#DLM115327) of the New Zealand Permanent Trustees Limited Act 1991 (1991 No 2 (P)).
 - Section 2 **trustee company**: amended, on 1 May 1989, by [section 19(1)](../../private/1989/1-pgg-trust-limited-act-1989.md#DLM113787) of the PGG Trust Limited Act 1989 (1989 No 1 (P)).
@@ -94,7 +96,7 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **trustee company**: amended, on 1 April 1983, by [section 20(1)(a)](../../private/1982/3-new-zealand-guardian-trust-company-act-1982.md#DLM111447) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
 - Section 2 **trustee company**: amended, on 1 April 1983, by [section 20(1)(b)](../../private/1982/3-new-zealand-guardian-trust-company-act-1982.md#DLM111447) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
 - Section 2 **trustee company**: amended, on 1 April 1983, by [section 20(1)(c)](../../private/1982/3-new-zealand-guardian-trust-company-act-1982.md#DLM111447) of the New Zealand Guardian Trust Company Act 1982 (1982 No 3 (P)).
-- Section 2 **trustee company Act**: inserted, on 13 October 1972, by [section 2(2)](../../private/1982/3-new-zealand-guardian-trust-company-act-1982.md#DLM111278) of the Trustee Companies Amendment Act 1972 (1972 No 28).
+- Section 2 **trustee company Act**: inserted, on 13 October 1972, by section 2(2) of the Trustee Companies Amendment Act 1972 (1972 No 28).
 - Section 2 **trustee company Act**: amended, on 1 July 2006, by [section 10(2)](../../private/2006/2-trustees-executors-limited-amendment-act-2006.md#DLM123111) of the Trustees Executors Limited Amendment Act 2006 (2006 No 2 (P)).
 - Section 2 **trustee company Act**: amended, on 1 September 1991, by [section 16(2)](../../private/1991/2-new-zealand-permanent-trustees-limited-act-1991.md#DLM115327) of the New Zealand Permanent Trustees Limited Act 1991 (1991 No 2 (P)).
 - Section 2 **trustee company Act**: amended, on 1 May 1989, by [section 19(2)](../../private/1989/1-pgg-trust-limited-act-1989.md#DLM113787) of the PGG Trust Limited Act 1989 (1989 No 1 (P)).
@@ -114,13 +116,14 @@ In this Act, unless the context otherwise requires,—
 Every trustee company shall be deemed to be—
 
 - (a) *\[Repealed\]*
-- (b) a trustee corporation for the purposes of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+- (b) a statutory trustee for the purposes of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 1962 No 5 (P) s 23
 
 <details><summary>Amendment history</summary>
 
 - Section 3(a): repealed, on 1 January 1971, by [section 84(1)](../1969/52-administration-act-1969.md#DLM393346) of the Administration Act 1969 (1969 No 52).
+- Section 3(b): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -198,7 +201,7 @@ In every case in which any trustee company is empowered to apply for administrat
 - (n) arbitrator or umpire for the purposes of the Arbitration Act 1908 or pursuant to any submission to arbitration by parties to any dispute:
 - (o) *\[Repealed\]*
 - (p) supervisor (as defined in [section 4(1)](../2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651125) of the Financial Markets Supervisors Act 2011) in respect of a financial product or scheme the supervision of which is covered by the trustee company's licence under that Act:
-- (q) custodian trustee under [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
+- (q) custodian under [section 67](../2019/38-trusts-act-2019.md#DLM7382963) of the Trusts Act 2019:
 - (r) share or debenture or note registrar for any company carrying on business in New Zealand:
 - (s) trustee or assignee for the benefit of creditors:
 - (t) trustee under [subpart 2 of Part 5](../2006/55-insolvency-act-2006.md#DLM387562) of the Insolvency Act 2006:
@@ -216,6 +219,7 @@ In every case in which any trustee company is empowered to apply for administrat
 - Section 7(2)(m): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(o): repealed, on 1 July 2003, by [section 266](../2002/84-local-government-act-2002.md#DLM174092) of the Local Government Act 2002 (2002 No 84).
 - Section 7(2)(p): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 7(2)(q): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 7(2)(t): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
 - Section 7(2)(u): replaced, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 
@@ -324,7 +328,7 @@ Where by any power of attorney any trustee company is appointed attorney by any 
 
 (1) In any case where a fund is raised by public or private subscriptions for the benefit or relief of any person or class of persons, the following provisions shall apply:
 
-- (a) the fund may be placed with any trustee company to be administered by the company and to be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds:
+- (a) the fund may be placed with any trustee company to be administered by the company and to be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802):
 - (b) the company may recognise as a committee any persons whom it believes to have organised the appeal for the subscriptions or to have been appointed or authorised or recognised as a committee by a substantial number of the subscribers:
 - (c) the company, after conferring with the committee, if any, may apply to the High Court for directions as to the administration of the fund, and for that purpose shall submit a scheme of administration:
 - (d) the court may approve the scheme, with or without modification, as the court thinks fit:
@@ -350,6 +354,7 @@ provided that the company may, if it thinks fit so to do, and with the consent o
 <details><summary>Amendment history</summary>
 
 - Section 15(1)(a): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 15(1)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 15(1)(c): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 15(3): amended, on 27 November 2002, by [section 3](../2002/48-trustee-companies-amendment-act-2002.md#DLM164224) of the Trustee Companies Amendment Act 2002 (2002 No 48).
 - Section 15(3)(a): amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
@@ -600,7 +605,7 @@ provided that nothing in this subsection shall enable the trustee company to imp
 (2) All funds forming part of any Group Investment Fund shall be invested, as the company which establishes the Group Investment Fund determines at the time when the Fund is established,—
 
 - (a) in any class or classes of investments authorised by the instrument (if any) creating the trust under which the funds are held; or
-- (b) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+- (b) in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (3) Subject to the provisions of this section, a trustee company may invest any trust funds in its possession, whether at the time in a state of investment or not, whether they came into its possession before or after the commencement of this Act, whether the trust estate to which they belong is under administration by the trustee company or by any other trustee or trustees, and whether they comprise the whole or part of that trust estate, either—
 
@@ -634,6 +639,7 @@ provided that the withdrawal of any amount to the credit of a trust estate of wh
 <details><summary>Amendment history</summary>
 
 - Section 29(2): replaced, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 29(2)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 29(3)(b): amended, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
 
 </details>
@@ -742,10 +748,16 @@ The trustee company which establishes a Group Investment Fund shall—
 
 Subject to the provisions of this Part, a trustee company may exercise in respect of the investments and funds comprising a Group Investment Fund—
 
-- (a) all the powers which it could exercise under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) if the investments and funds were trust property not forming part of a Group Investment Fund:
+- (a) all the powers which it could exercise under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) if the investments and funds were trust property not forming part of a Group Investment Fund:
 - (b) such further powers as may be conferred on the company by the court, being powers which could be conferred on the company by the court if the investments and funds were trust property not forming part of a Group Investment Fund.
 
 1960 No 98 s 7
+
+<details><summary>Amendment history</summary>
+
+- Section 33(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM1096111"></a>
 
@@ -779,11 +791,25 @@ Where any investments and funds comprising a Group Investment Fund are employed 
 
 #### 34 Examination of Group Investment Funds
 
-The provisions of [section 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (which section was enacted by section 10 of the Trustee Amendment Act 1957) shall apply to every Group Investment Fund as if it were a trust estate:
+(1) A solicitor or an accountant authorised in writing by an interested person is entitled to examine at any reasonable time the accounts, books, and vouchers of the Group Investment Fund that relate to—
 
-provided that any examination made under that section shall be restricted to an examination of the investments and funds comprising the Group Investment Fund, and the income of the Fund, and the expenses payable out of the Fund, and the proportion to which the person who required the examination, or the estate in which he is a beneficiary, is entitled; and access to the company's books and vouchers shall be restricted accordingly.
+- (a) the investments and funds comprising the Group Investment Fund; and
+- (b) the income of the fund; and
+- (c) the expenses and management fees payable out of the fund; and
+- (d) the proportion to which the person who required the examination, or the estate in which the person is a beneficiary, is entitled.
 
-1960 No 98 s 8
+(2) In this section, **interested person** means a person who has—
+
+- (a) an entitlement in the Group Investment Fund; or
+- (b) an interest in an estate that has an entitlement in the fund.
+
+1956 No 61 [s 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); 1967 No 35 [s 34](#DLM381708)
+
+<details><summary>Amendment history</summary>
+
+- Section 34: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM381709"></a>
 
@@ -1260,6 +1286,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
