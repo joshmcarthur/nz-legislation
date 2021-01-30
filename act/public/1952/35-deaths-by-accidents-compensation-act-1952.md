@@ -9,9 +9,9 @@ assent: "1952-10-15"
 
 # Deaths by Accidents Compensation Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/35/en/2017-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/35-deaths-by-accidents-compensation-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/35/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2017
+**Version as at:** 30 January 2021
 
 **Assent:** 16 October 1952
 
@@ -144,7 +144,7 @@ provided that, where no action is so brought within 6 months after the date of t
 
 In every such action the plaintiff on the record shall be required to deliver to the defendant or his solicitor, in or together with the statement of claim, full particulars of the person or persons for whose benefit the action is brought, and of the nature of the claim in respect of which damages are sought to be recovered.
 
-1908 No 39 [s 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/36-customs-law-act-1908.md)
+1908 No 39 [s 9](../../local/1908/39-wellington-city-empowering-act-1908.md#DLM34775)
 
 <a id="DLM265866"></a>
 
@@ -251,11 +251,11 @@ Where any amount is to be held on trust as a class fund for any dependants under
 
 (1) The court may from time to time, at its discretion, authorize moneys to be advanced to any dependant (whether by way of loan or otherwise) as it thinks fit, and upon or subject to such conditions as it thinks fit, out of the damages or out of any amounts allotted to other dependants or out of any amount held on trust as a class fund, for any purpose that the court thinks proper in the interests of the dependants or any of them. Without limiting the generality of this subsection, it is hereby declared that any such advance may be made for the purpose of purchasing or otherwise acquiring a residential property for the use of the dependant either alone or in conjunction with any other dependants, or for the purpose of repaying any moneys secured by way of mortgage or otherwise on any residential property owned by the dependant and so used, or for the purpose of furnishing any such residential property. Where moneys are advanced by way of loan, the court may give such directions as it thinks fit in respect of the security to be taken, and may either prescribe the conditions upon or subject to which the moneys are to be advanced or authorize the trustee to prescribe the conditions at his discretion. The conditions may include power to the trustee to remit interest and principal moneys or any part thereof to the extent of the amount or value of any maintenance, education, advancement, or benefit which the dependant to whom the moneys are advanced may provide for any other dependants.
 
-(2) The court may exercise any power under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (which relates to dealings with trust property) either on the creation of any trust under any of the provisions of this Part or from time to time during the continuance of any such trust.
+(2) The court may exercise any power under [section 130](../2019/38-trusts-act-2019.md#DLM7383057) of the Trusts Act 2019 (which relates to variation or extension of trustees’ powers in relation to property) either on the creation of any trust under any of the provisions of this Part or from time to time during the continuance of any such trust.
 
 <details><summary>Amendment history</summary>
 
-- Section 16(2): amended, on 1 January 1957, pursuant to [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (1956 No 61).
+- Section 16(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -336,7 +336,7 @@ Where the court has made any order before the commencement of this Act and the o
 
 #### 23 Repeals and savings
 
-(1) The enactments specified in the [Schedule](#DLM265899) are hereby repealed.
+(1) The enactments specified in the Schedule are hereby repealed.
 
 (2) Without limiting the provisions of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md), it is hereby declared that the repeal of any provision by this Act shall not affect any document made or any thing whatsoever done under the provision so repealed or under any corresponding former provision, and every such document or thing, so far as it is subsisting or in force at the time of the repeal and could have been made or done under this Act, shall continue and have effect as if it had been made or done under the corresponding provision of this Act and as if that provision had been in force when the document was made or the thing was done.
 
@@ -356,7 +356,7 @@ Where the court has made any order before the commencement of this Act and the o
 
 #### Crown Proceedings Act 1950 (1950 No 54)
 
-*Amendment(s) incorporated in the [Act(s)](../1950/54-crown-proceedings-act-1950.md#DLM262405).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM4039206"></a>
 
@@ -370,7 +370,7 @@ Where the court has made any order before the commencement of this Act and the o
 
 #### Law Reform Act 1936 (1936 No 31)
 
-*Amendment(s) incorporated in the [Act(s)](../1936/31-law-reform-act-1936.md#DLM219568).*
+*Amendment(s) incorporated in the Act(s).*
 
 <a id="DLM4039209"></a>
 
@@ -382,7 +382,7 @@ Where the court has made any order before the commencement of this Act and the o
 
 #### Statutes Amendment Act 1939 (1939 No 39)
 
-*Amendment(s) incorporated in the [Act(s)](../1939/39-statutes-amendment-act-1939.md#DLM228267).*
+*Amendment(s) incorporated in the Act(s).*
 
 **Reprints notes**
 
@@ -400,6 +400,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
 Contract and Commercial Law Act 2017 (2017 No 5): [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761)
 
 Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701)
@@ -415,7 +417,5 @@ Interpretation Act 1999 (1999 No 85): [section 38(1)](https://github.com/joshmca
 Status of Children Act 1969 (1969 No 18): [section 12(2)](../1969/18-status-of-children-act-1969.md#DLM391030)
 
 Deaths by Accidents Compensation Amendment Act 1964 (1964 No 40)
-
-Trustee Act 1956 (1956 No 61): [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
 
 Mental Health Amendment Act 1954 (1954 No 66): section 2(3)
