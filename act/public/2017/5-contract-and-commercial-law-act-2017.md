@@ -9,9 +9,9 @@ assent: "2017-03-01"
 
 # Contract and Commercial Law Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/5-contract-and-commercial-law-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 1 March 2017
 
@@ -1400,9 +1400,15 @@ In exercising its discretion under [sections 87 to 89](#DLM6844197), the court m
 - (a) a contract approved by the District Court under [section 98](#DLM6844216); or
 - (b) the compromise or settlement of any claim for money or damages made by or on behalf of a minor (whether alone or in conjunction with any other person).
 
-(2) Nothing in [sections 86 to 90](#DLM6844196) limits or affects [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(2) *\[Repealed\]*
 
 1969 No 41 [s 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), (5)
+
+<details><summary>Amendment history</summary>
+
+- Section 91(2): repealed, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Special rules for contracts of service and life insurance contracts
 
@@ -1556,9 +1562,15 @@ An application for approval under [section 98](#DLM6844216) may be made—
 The District Court must not approve a contract under [section 98](#DLM6844216) if—
 
 - (a) the contract relates to property held on trust; and
-- (b) the court considers that it would be more appropriate for an application to be made under [section 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or [64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (which relate to authorising dealings with trust property and variations of trust).
+- (b) the court considers that it would be more appropriate for an application to be made under section [124](../2019/38-trusts-act-2019.md#DLM7383050), [125](../2019/38-trusts-act-2019.md#DLM7383051), or [130](../2019/38-trusts-act-2019.md#DLM7383057) of the Trusts Act 2019 (which relate to termination, variation, or resettlement of a trust, and variation or extension of trustees’ powers in relation to property).
 
 1969 No 41 [s 9(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 101(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Guarantees and indemnities
 
@@ -7885,6 +7897,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 8](../2019/56-statutes-amendment-act-2019.md#LMS58917)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
