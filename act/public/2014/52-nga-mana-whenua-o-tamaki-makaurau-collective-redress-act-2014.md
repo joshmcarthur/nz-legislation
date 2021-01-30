@@ -9,9 +9,9 @@ assent: "2014-07-31"
 
 # Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/52-nga-mana-whenua-o-tamaki-makaurau-collective-redress-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/52/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 31 July 2014
 
@@ -124,7 +124,7 @@ This Act binds the Crown.
 - (f) provides—
   - (i) that certain enactments do not apply to certain land transferred by or under this Act or the collective deed; and
   - (ii) for the removal of certain memorials from certain land transferred by or under this Act or the collective deed; and
-  - (iii) for the exclusion of the law against perpetuities; and
+  - (iii) for the exclusion of the limit on the duration of a trust; and
   - (iv) for access to the collective deed.
 
 (3) [Part 2](#DLM5322492) provides for cultural redress and comprises a section and 12 subparts, as follows:
@@ -160,6 +160,12 @@ This Act binds the Crown.
 - (d) [Schedule 4](#DLM5322768) sets out matters relating to the Tūpuna Maunga o Tāmaki Makaurau Authority and its members:
 - (e) [Schedule 5](#DLM5322804) sets out provisions that apply to notices given in relation to RFR land:
 - (f) [Schedule 6](#DLM5322808) sets out the matters to apply in respect of Maungauika on the transfer of its administration from the Crown to the Tūpuna Maunga o Tāmaki Makaurau Authority, and includes specified modifications to certain provisions of this Act (which will come into force when the transfer of administration takes place).
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(f)(iii): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Interpretation
 
@@ -412,7 +418,7 @@ In this Act, unless the context requires another meaning, **maunga** means—
 
 - (a) 1 or more of the maunga; or
 - (b) 1 or more of the Rangitoto Island properties; or
-- (c) RFR land (other than land subject to an application under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981); or
+- (c) RFR land (other than land subject to an application under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981); or
 - (d) land transferred to any of the following persons as the result of a contract formed under [section 127](#DLM5322697) while the land remains in the ownership of the person:
   - (i) the Limited Partnership or a nominee of the Limited Partnership:
   - (ii) a rōpū entity or a nominee of the rōpū entity:
@@ -486,16 +492,24 @@ In this Act, unless the context requires another meaning, **maunga** means—
 
 <a id="DLM5322490"></a>
 
-#### 15 Rule against perpetuities does not apply
+#### 15 Limit on duration of trusts does not apply
 
-(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Tūpuna Taonga o Tāmaki Makaurau Trust may exist in law; or
   - (ii) the trustee may hold or deal with property or income derived from property; or
 - (b) apply to a document entered into to give effect to the collective deed if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Tūpuna Taonga o Tāmaki Makaurau Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+(2) However, if the Tūpuna Taonga o Tāmaki Makaurau Trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 15 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 15(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 15(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM5322491"></a>
 
@@ -2843,7 +2857,7 @@ An RFR landowner may dispose of RFR land in accordance with—
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
 - (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
 <a id="DLM5322709"></a>
 
@@ -4222,6 +4236,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Authorisation Under Section 38(1) of the Ngā Mana Whenua o Tāmaki Makaurau Collective Redress Act 2014 (*Gazette* 2018-ln6487)
 
