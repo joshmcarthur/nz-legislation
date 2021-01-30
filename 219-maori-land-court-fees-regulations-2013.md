@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Māori Land Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 30 January 2021
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by Te Puni Kōkiri.
 
-Pursuant to [section 96](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291200) of Te Ture Whenua Maori Act 1993, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 96](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291200) of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -243,7 +243,13 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (l) | variation of trust | [244](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292141) | 60 |
 |  | (m) | approval to apply trust income for charitable purposes | [245](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292144) | 20 |
 |  | (n) | review of trust constituted under section 438 of the Maori Affairs Act 1953 | [351](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM293009) | 20 |
-|  | (o) | any application under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) | – | 60 |
+|  | (o) | any application under the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802) | – | 60 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 6 item 12(o): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM5189206"></a>
 
@@ -431,6 +437,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Māori Purposes Act 2017 (2017 No 18): [section 11](../../../act/public/2017/18-maori-purposes-act-2017.md#DLM6532431)
 
