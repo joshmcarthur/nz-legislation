@@ -9,9 +9,9 @@ assent: "1999-04-07"
 
 # New Zealand Railways Staff Welfare Society Dissolution Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/17/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/17-new-zealand-railways-staff-welfare-society-dissolution-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/17/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 7 April 1999
 
@@ -147,9 +147,16 @@ For the purposes of the application to the charitable trust of the provisions of
 
 <a id="DLM22730"></a>
 
-#### 10 Charitable trust subject to Trustee Act 1956
+#### 10 Charitable trust subject to Trusts Act 2019
 
-The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies to the charitable trust, but does so subject to this Act.
+The [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) applies to the charitable trust, but does so subject to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10 heading: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 10: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Other matters
 
@@ -198,6 +205,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
