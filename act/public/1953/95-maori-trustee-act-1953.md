@@ -9,9 +9,9 @@ assent: "1953-11-25"
 
 # Māori Trustee Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/95-maori-trustee-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/95-maori-trustee-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/95-maori-trustee-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/95/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 26 November 1953
 
@@ -754,7 +754,7 @@ provided that payment made pursuant to this section from money held in respect o
 
 (5) Except as provided by subsection (4), nothing in this section shall be construed to authorise the Māori Trustee to act otherwise than in accordance with the terms and conditions governing his administration of any land or of the proceeds thereof.
 
-(6) A committee recognised by the Māori Trustee pursuant to this section shall not be or be deemed to be an advisory trustee in terms of [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(6) A committee recognised by the Māori Trustee pursuant to this section shall not be or be deemed to be a special trust adviser in terms of [section 74](../2019/38-trusts-act-2019.md#DLM7382973) of the Trusts Act 2019.
 
 <details><summary>Amendment history</summary>
 
@@ -765,6 +765,7 @@ provided that payment made pursuant to this section from money held in respect o
 - Section 14A(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14A(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 14A(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 14A(6): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 14A(6): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -1129,7 +1130,7 @@ The Māori Trustee may charge or retain a management fee, calculated in accordan
 
 #### 28 Investment of Common Fund
 
-(1) Any moneys in the Common Fund may be invested in any securities in which trust funds may be invested by trustees in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or in accordance with any other statutory authority:
+(1) Any moneys in the Common Fund may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or in accordance with any other statutory authority:
 
 provided that no moneys shall be invested under the authority of this section on the security of an undivided interest in Maori freehold land.
 
@@ -1141,8 +1142,8 @@ provided that no moneys shall be invested under the authority of this section on
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 28(1): amended, on 1 October 1989, by [section 13(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170441) of the Maori Affairs Restructuring Act 1989 (1989 No 68).
-- Section 28(1): amended, on 1 January 1957, pursuant to [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (1956 No 61).
 - Section 28(3): replaced, on 1 July 2009, by [section 12](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583846) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -1723,7 +1724,7 @@ Nothing in this or any other Act shall prevent the making or giving of or shall 
 
 (6) Nothing in this section shall be construed to require payment to the Māori Trustee of money which is retained by any person with the express authority of the person beneficially entitled to the money or which is held subject to any trust or obligation other than a trust or obligation to pay it to that person.
 
-(7) The provisions of this section shall apply notwithstanding any provision of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), or of any other enactment.
+(7) The provisions of this section shall apply notwithstanding any provision of the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), the [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900), or of any other enactment.
 
 <details><summary>Amendment history</summary>
 
@@ -1735,6 +1736,7 @@ Nothing in this or any other Act shall prevent the making or giving of or shall 
 - Section 45A(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(5): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 45A(6): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 45A(7): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 45A(7): amended, on 16 November 2009, by [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186) of the Real Estate Agents Act 2008 (2008 No 66).
 - Section 45A(7): amended, on 1 August 2008, pursuant to [section 349](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367851) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 45A(7): amended (with effect on 1 June 1971), on 16 October 1971, pursuant to[section 15(1)(a)](../1971/28-unclaimed-money-act-1971.md#DLM398474) of the Unclaimed Money Act 1971 (1971 No 28).
@@ -1890,7 +1892,7 @@ Notwithstanding any enactment or rule of law to the contrary, the Māori Trustee
 
 (3) This section shall apply to every such claim, whether arising or made before or after the commencement of this section, and whether the claim is or may be made by any person as creditor or next of kin or beneficiary or otherwise.
 
-(4) The powers given by this section shall be in addition to the powers conferred by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(4) The powers given by this section shall be in addition to the powers conferred by [section 135](../2019/38-trusts-act-2019.md#DLM7383062) of the Trusts Act 2019.
 
 <details><summary>Amendment history</summary>
 
@@ -1898,6 +1900,7 @@ Notwithstanding any enactment or rule of law to the contrary, the Māori Trustee
 - Section 48A heading: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 48A(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 48A(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 48A(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2279,6 +2282,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
 [Māori Trustee Amendment Act 2009](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583800) (2009 No 12)
 
 Real Estate Agents Act 2008 (2008 No 66): [section 173](../2008/66-real-estate-agents-act-2008.md#DLM1152186)
@@ -2338,7 +2343,5 @@ Public Works Amendment Act 1962 (1962 No 41): section 6(4)
 Maori Purposes Act 1961 (1961 No 129): [section 16(1)–(3)](../1961/129-maori-purposes-act-1961.md#DLM338478)
 
 Maori Purposes Act 1960 (1960 No 120): [section 21(1)](../1960/120-maori-purposes-act-1960.md#DLM325993)
-
-Trustee Act 1956 (1956 No 61): [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
 
 Maori Purposes Act 1955 (1955 No 106): [section 10](../1955/106-maori-purposes-act-1955.md#DLM293860)
