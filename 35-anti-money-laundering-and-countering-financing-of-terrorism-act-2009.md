@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 16 October 2009
 
@@ -515,7 +515,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 
 **trust and company service provider** means a person (other than a law firm, a conveyancing practitioner, an incorporated conveyancing firm, an accounting practice, or a real estate agent) who carries out any of the activities described in paragraphs (a)(i) to (vi) of the definition of designated non-financial business or profession
 
-**trustee** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956
+**trustee** has the same meaning as in [section 9](../2019/38-trusts-act-2019.md#DLM7382827) of the Trusts Act 2019
 
 **verification information** means information obtained under [sections 16](#DLM2140854), [20](#DLM2140859), [24](#DLM2140864), and [28](#DLM2140868)
 
@@ -602,6 +602,7 @@ This Act is the Anti-Money Laundering and Countering Financing of Terrorism Act 
 - Section 5(1) **transaction** paragraph (c)(i): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) **transaction** paragraph (c)(ii): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 5(1) **trust and company service provider**: inserted, on 11 August 2017, by [section 5(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 5(1) **trustee**: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 5(1) **wire transfer**: replaced, on 11 August 2017, by [section 5(11)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 5(1) **workplace savings scheme**: inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 5(2): inserted, on 11 August 2017, by [section 5(12)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161216) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -4411,6 +4412,8 @@ Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576)
 
 Statutes Amendment Act 2019 (2019 No 56): [Part 1](../2019/56-statutes-amendment-act-2019.md#LMS58874)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 2](../2018/27-statutes-amendment-act-2018.md#LMS11629)
 
