@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 18 September 2003
 
@@ -1763,7 +1763,7 @@ A class 3 operator’s licence is not transferable.
   - (ii) the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909) or the previous racing Acts (and any rules of racing made under any of those Acts); and
   - (iii) previous gaming Acts, and regulations made under previous gaming Acts; and
   - (iv) a licence or a site approval issued under a previous gaming Act; and
-  - (d) any other matter that the Secretary considers relevant.
+- (d) any other matter that the Secretary considers relevant.
 
 (5) The Secretary may take into account matters of a similar nature to those listed in subsection (4) that occurred outside New Zealand.
 
@@ -6393,7 +6393,7 @@ The Lotteries Commission may, from time to time, determine additional prizes to 
 
 (2) A selling agent may however deduct money from those proceeds as authorised by the Lotteries Commission.
 
-(3) The Lotteries Commission must keep those proceeds in the account, or invest them in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, until they are dealt with under [section 263](#DLM209771).
+(3) The Lotteries Commission must keep those proceeds in the account, or invest them in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), until they are dealt with under [section 263](#DLM209771).
 
 (4) Any interest accruing from an investment under subsection (3), or any proceeds from the realisation of such an investment, must be paid into the account referred to in subsection (1) and treated as part of the lottery proceeds on which the interest or realisation was accrued.
 
@@ -6402,6 +6402,7 @@ The Lotteries Commission may, from time to time, determine additional prizes to 
 <details><summary>Amendment history</summary>
 
 - Section 247(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 247(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -6476,10 +6477,7 @@ The Secretary and the Auditor-General must exercise the scrutiny that they deter
 
 (3) The money kept in the lottery prize fund account may be applied only towards the payment of prizes in New Zealand lotteries, except as provided in subsection (4).
 
-(4) The Lotteries Commission may invest any money kept in the lottery prize fund account that is not immediately required for the payment of prizes—
-
-- (a) in any securities in which trust funds may be invested by the trustees in accordance with the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or in accordance with any other statutory authority; or
-- (b) in any other manner that the Commission determines with the approval of the Minister.
+(4) The Lotteries Commission may invest, in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), any money kept in the lottery prize fund account that is not immediately required for the payment of prizes.
 
 (5) Any interest accruing from those investments, and any proceeds from the realisation of the investments,—
 
@@ -6487,6 +6485,12 @@ The Secretary and the Auditor-General must exercise the scrutiny that they deter
 - (b) forms, in accordance with any rules made under [section 243](#DLM209744) and any provisions specified by the Minister under [section 244(1)(a)](#DLM209745), a prize pool for any lottery conducted at a later date.
 
 1977 No 84 s 101
+
+<details><summary>Amendment history</summary>
+
+- Section 252(4): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM209758"></a>
 
@@ -6622,9 +6626,15 @@ The Lotteries Commission may, for the purpose of assisting in the promotion, org
 
 #### 262 Investment of funds
 
-The Lotteries Commission may invest any of its funds in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+The Lotteries Commission may invest any of its funds in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 1977 No 84 s 111
+
+<details><summary>Amendment history</summary>
+
+- Section 262: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM209771"></a>
 
@@ -7053,11 +7063,17 @@ On receipt of any determination of a distribution committee or the Minister unde
 
 #### 287 Investment of money
 
-(1) Subject to any directions of the Board, the Secretary may invest any profits of New Zealand lotteries in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, pending their distribution under [section 277](#DLM209796).
+(1) Subject to any directions of the Board, the Secretary may invest any profits of New Zealand lotteries in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), pending their distribution under [section 277](#DLM209796).
 
 (2) Any amounts of interest arising from the investments, and the proceeds of any realisation of the investments, are deemed to be profits arising from New Zealand lotteries and must be dealt with accordingly.
 
 1977 No 84 s 116V
+
+<details><summary>Amendment history</summary>
+
+- Section 287(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM210211"></a>
 
@@ -10467,6 +10483,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Gambling (Problem Gambling Levy) Regulations 2019 (LI 2019/134): [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/134-gambling-problem-gambling-levy-regulations-2019.md)
 
