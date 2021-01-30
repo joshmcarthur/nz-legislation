@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 17 December 1982
 
@@ -90,7 +90,7 @@ An Act to make official information more freely available, to provide for proper
   - (iii) any oral history provided to the National Library of New Zealand Te Puna Mātauranga o Aotearoa in accordance with [section 10](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192202) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003; and
 - (f) does not include any information which is held by a public service agency, Minister of the Crown, or organisation solely as an agent or for the sole purpose of safe custody and which is so held on behalf of a person other than a public service agency or a Minister of the Crown in his official capacity or an organisation; and
 - (g) does not include any information held by Public Trust or the Māori Trustee—
-  - (i) in their capacity as trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
+  - (i) in their capacity as trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); or
   - (ii) in any other fiduciary capacity; and
 - (h) does not include evidence given or submissions made to—
   - (i) a Royal Commission; or
@@ -197,6 +197,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **official information** paragraph (f): amended, on 7 August 2020, by [section 111(3)](../2020/40-public-service-act-2020.md#LMS358148) of the Public Service Act 2020 (2020 No 40).
 - Section 2(1) **official information** paragraph (g): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 2(1) **official information** paragraph (g): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 2(1) **official information** paragraph (g)(i): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) **official information** paragraph (h): amended, on 1 April 1987, by [section 2(3)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 2(1) **official information** paragraph (ha): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 2(1) **official information** paragraph (i): inserted, on 1 April 1987, by [section 2(4)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -825,7 +826,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 (6) Nothing in this section authorises or permits Public Trust or the Maori Trust Office to make available any information that is contained in a document to which subsection (1) relates but that relates to the making of decisions or recommendations by Public Trust or the Maori Trustee—
 
-- (a) in their capacity as trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
+- (a) in their capacity as trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); or
 - (b) in any other fiduciary capacity.
 
 <details><summary>Amendment history</summary>
@@ -839,6 +840,7 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 22(5): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 22(5)(b): replaced, on 1 April 1987, by [section 4(2)](../1987/8-official-information-amendment-act-1987.md#DLM101328) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 22(6): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 22(6)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -887,7 +889,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 (5) Nothing in this section applies in respect of any decision or recommendation by Public Trust or the Maori Trustee—
 
-- (a) in their capacity as trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
+- (a) in their capacity as trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); or
 - (b) in any other fiduciary capacity.
 
 (6) In subsection (2A)(b), **medical practitioner** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine.
@@ -902,6 +904,7 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 23(2B): inserted, on 1 July 1993, by [section 4(2)](../1993/36-official-information-amendment-act-1993.md#DLM299189) of the Official Information Amendment Act 1993 (1993 No 36).
 - Section 23(3): amended, on 1 April 1987, by [section 9(2)](../1987/8-official-information-amendment-act-1987.md#DLM101334) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 23(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 23(5)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 23(6): inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -932,7 +935,7 @@ has a right to and shall, on request made under this subsection, be given access
 
 (5) Nothing in this section gives any person the right to be given access to any personal information about the person that is held by Public Trust or the Maori Trustee—
 
-- (a) in their capacity as trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); or
+- (a) in their capacity as trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); or
 - (b) in any other fiduciary capacity.
 
 <details><summary>Amendment history</summary>
@@ -942,6 +945,7 @@ has a right to and shall, on request made under this subsection, be given access
 - Section 24(3A): inserted, on 1 April 1987, by [section 13](../1987/8-official-information-amendment-act-1987.md#DLM101339) of the Official Information Amendment Act 1987 (1987 No 8).
 - Section 24(4): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Section 24(5): replaced, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 24(5)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2029,6 +2033,8 @@ Criminal Cases Review Commission Act 2019 (2019 No 66): [section 54](../2019/66-
 Statutes Amendment Act 2019 (2019 No 56): [Part 28](../2019/56-statutes-amendment-act-2019.md#LMS59033)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Racing Reform Act 2019 (2019 No 32): [section 25(2)](../2019/32-racing-reform-act-2019.md#LMS201275)
 
