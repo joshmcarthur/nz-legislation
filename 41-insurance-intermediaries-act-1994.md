@@ -9,9 +9,9 @@ assent: "1994-07-01"
 
 # Insurance Intermediaries Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/41-insurance-intermediaries-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/41-insurance-intermediaries-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/41/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 January 2021
 
 **Assent:** 1 July 1994
 
@@ -273,7 +273,7 @@ Insurance (Agents and Brokers) Act 1984 s 26(1) (Aust)
 
 #### 15 Investment of broking money
 
-(1) Subject to subsection (2), money in an insurance broking client account may be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, except that no money may be invested in equity securities within the meaning of that term in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013.
+(1) Subject to subsection (2), money in an insurance broking client account may be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), except that no money may be invested in equity securities within the meaning of that term in [section 8](../2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013.
 
 (2) No money paid by or on behalf of an insured by way of premium in connection with a contract of insurance that is to be arranged or effected shall be invested until the risk to which the contract relates is accepted by or on behalf of the insurer.
 
@@ -294,6 +294,7 @@ Insurance (Agents and Brokers) Act 1984 s 26(4)–(8) (Aust)
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 15(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 15(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -392,6 +393,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
