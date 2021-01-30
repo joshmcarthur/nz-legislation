@@ -9,9 +9,9 @@ assent: "2014-04-22"
 
 # Ngati Toa Rangatira Claims Settlement Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/17-ngati-toa-rangatira-claims-settlement-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/17/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 22 April 2014
 
@@ -86,7 +86,7 @@ This Act binds the Crown.
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
   - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
-  - (iv) the exclusion of the law against perpetuities; and
+  - (iv) the exclusion of the limit on the duration of a trust; and
   - (v) access to the deed of settlement.
 
 (3) [Part 2](#DLM5953798) provides for cultural redress, including—
@@ -116,6 +116,12 @@ This Act binds the Crown.
 - (c) [Schedule 3](#DLM5954226) describes the cultural redress properties:
 - (d) [Schedule 4](#DLM5954235) describes the properties to which the Kapiti Island redress relates:
 - (e) [Schedule 5](#DLM5954244) sets out provisions that apply to notices given in relation to RFR land.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(g)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM5953612"></a>
 
@@ -685,16 +691,24 @@ In this Act, unless the context requires another meaning,—
 
 <a id="DLM5953793"></a>
 
-#### 20 Rule against perpetuities does not apply
+#### 20 Limit on duration of trusts does not apply
 
-(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883)of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Toa Rangatira Trust may exist in law; or
   - (ii) the trustee of the Toa Rangatira Trust may hold or deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Toa Rangatira Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or of any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+(2) However, if the Toa Rangatira Trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 20 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 20(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 20(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM5953794"></a>
 
@@ -3838,7 +3852,7 @@ An RFR landowner may dispose of RFR land in accordance with—
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
 - (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
 <a id="DLM5954164"></a>
 
@@ -4311,5 +4325,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
