@@ -9,9 +9,9 @@ assent: "1981-07-09"
 
 # Music Teachers Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/3-music-teachers-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/3-music-teachers-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/3-music-teachers-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/3/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 9 July 1981
 
@@ -112,12 +112,13 @@ The institute may—
 
 - (a) acquire, lease, sell, exchange, or mortgage, for the purposes of the institute, any real or personal property:
 - (b) borrow money for such of the purposes of the institute as the council considers desirable:
-- (c) invest any money in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds:
+- (c) invest any money in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802):
 - (d) do all things that are reasonably necessary to carry out the purposes of the institute.
 
 <details><summary>Amendment history</summary>
 
 - Section 7(c): substituted, on 1 October 1988, by [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) of the Trustee Amendment Act 1988 (1988 No 119).
+- Section 7(c): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -515,6 +516,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
