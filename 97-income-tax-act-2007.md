@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 1 November 2007
 
@@ -52919,7 +52919,7 @@ acquire, adjusted tax value, amount, date of transfer, deduction, depreciable pr
 - (e) the transfer of property on the making of a gift:
 - (f) the transfer of property on a settlement by the trustee of a trust on the trustee of another trust, if authorised under—
   - (i) a trust instrument as a power of advancement or resettlement:
-  - (ii) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 as the payment of money or the application of property.
+  - (ii) [section 64](../2019/38-trusts-act-2019.md#DLM7382959) of the Trusts Act 2019 as the payment or application of capital money or other capital assets.
 
 **Some definitions**
 
@@ -52949,6 +52949,7 @@ amount, attributing interest, cash basis person, company, deduction, de facto pa
 - Section FC 1(1): amended, on 30 March 2017, by [section 98](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832439) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section FC 1(1)(c): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 166(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391752) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section FC 1(1)(d): amended, on 23 March 2020, by [section 116(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217819) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section FC 1(1)(f)(ii): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section FC 1(2) **property**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 63(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through company**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section FC 1 list of defined terms **look-through interest**: inserted, on 1 April 2011, by [section 63(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425555) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -72159,8 +72160,21 @@ amount, category A income, category B income, designated group investment fund, 
 
 (6) **Designated group investment fund** means a group investment fund whose investments and funds are invested wholly—
 
-- (a) in investments authorised under section 4(1)(a) to (j) of the Trustee Act 1956, which is interpreted as if the [Trustee Amendment Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/119-trustee-amendment-act-1988.md) had not been enacted, and are not investments authorised solely by the instrument creating the trust under which the fund is established; or
+- (a) in authorised investments; or
 - (b) in, and for the purposes of, the carrying on of a forestry business on land in New Zealand, to the extent to which the investments and funds are invested in the land that the fund owned or otherwise held on 22 June 1983 for the purposes of the forestry business.
+
+(6A) In subsection (6)(a), **authorised investment** means any of the following:
+
+- (a) any investment authorised by the instrument (if any) creating the trust:
+- (b) an investment in New Zealand Government securities or securities of any Australian government or of the Government of Fiji:
+- (c) an investment in a mortgage on land in New Zealand:
+- (d) an investment in securities issued under any general or special statutory authority by a local authority, public utility, harbour board, drainage board, or transport board:
+- (e) an investment in a deposit with, or securities issued by, a trustee bank’s successor company:
+- (f) an investment in securities issued by the Housing New Zealand Corporation:
+- (g) an investment in debentures issued by any dairy finance company:
+- (h) an investment in a deposit with any building society or in the National Provident Fund:
+- (i) an investment in securities guaranteed by the Government of New Zealand:
+- (j) an investment in a deposit with any dealer in the short-term money market approved by the Reserve Bank of New Zealand as a short-term money market dealer, only if there are mortgaged to the trustee (or held by any bank on behalf of the trustee) by that dealer investments described in paragraphs (a) to (i) that have at the time of the deposit a redemption value not less than the amount deposited.
 
 **Designated source investments**
 
@@ -72180,6 +72194,8 @@ amount, business, category A income, category B income, Commissioner, current va
 <details><summary>Amendment history</summary>
 
 - Section HR 3(5)(b): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 193(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391783) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HR 3(6)(a): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section HR 3(6A): inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -105616,6 +105632,8 @@ In this Act, unless the context requires otherwise,—
 
 **author** is defined in [section EI 3(6)](#DLM1515062) (Assigning or granting copyright) for the purposes of that section
 
+**authorised investment** is defined in [section HR 3](#DLM1517644) (definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of that section
+
 **authorised savings institution**
 
 **available capital distribution amount** means the amount calculated for a share in a company under [section CD 44](#DLM1512703) (Available capital distribution amount)
@@ -110788,7 +110806,20 @@ In this Act, unless the context requires otherwise,—
 
 **trans-Tasman imputation group** means the group described in [section FN 8(1)](#DLM1516761) (Trans-Tasman imputation groups and resident imputation subgroups)
 
-**trust**, in the definitions of **superannuation scheme** and **unit trust**, has the meaning given by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)
+**trust**, in the definitions of **superannuation scheme** and **unit trust**, does not include the duties incidental to an estate conveyed by mortgage, but with that exception it extends—
+
+- (a) to implied and constructive trusts; and
+- (b) to cases where the trustee has a beneficial interest in the trust property; and
+- (c) to the duties incidental to the office of—
+  - (i) an administrator within the meaning of the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629); or
+  - (ii) a manager or person authorised to administer the estate of any person under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527); or
+  - (iii) a manager of a protected estate appointed under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527),—
+
+and **trustee** has a corresponding meaning and includes—
+
+- (a) a trustee corporation; and
+- (b) every other corporation in which property subject to a trust is vested; and
+- (c) every person who immediately before the commencement of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) was a trustee of the settlement or in any way a trustee under the Settled Land Act 1908
 
 **trust rules** means—
 
@@ -111063,6 +111094,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 117(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **Australian ICA company**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **Australian non-attributing shares**: inserted, on 17 July 2013, by [section 98(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **authorised investment**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section YA 1 **authorised savings institution**: repealed, on 2 June 2016, by [section 71(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **available tax loss** paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **available tax loss** paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -112279,6 +112311,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **transfer of value** paragraph (cb): inserted, on 23 March 2020, by [section 185(28)(b)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **transfer pricing arrangement**: amended, on 1 July 2018, by [section 49(29)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) (and see [section 49(31)](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7505963) for application) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **trust**: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section YA 1 **trust rules** paragraph (aa): inserted (with effect on 1 April 2008), on 23 March 2020, by [section 185(29)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trust rules** paragraph (ab): inserted, on 23 March 2020, by [section 185(30)(a)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217878) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -135021,6 +135054,8 @@ Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-a
 [Income Tax (Provincial Growth Fund Limited) Order 2019](../../../secondary-legislation/pco-drafted/2019/240-income-tax-provincial-growth-fund-limited-order-2019.md#LMS259359) (LI 2019/240)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33): [sections 43 to 80](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS136929)
 
