@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Nga Wai o Maniapoto (Waipa River) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/29/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 5 April 2012
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM3335206"></a>
 
@@ -922,14 +922,20 @@ The provisions of this Act relating to joint management agreements do not preclu
 
 <a id="DLM3319301"></a>
 
-#### 34 Rule against perpetuities
+#### 34 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) prescribes or restricts the period during which—
+(1) No rule of law or provisions of an Act, including [section 11](../2019/38-trusts-act-2019.md#DLM7382875) of the Trusts Act 2019, prescribe or restrict the period during which—
 
 - (a) the Trust and the Waikato River Clean-up Trust may exist in law; or
 - (b) the trustees of the Trust and the Waikato River Clean-up Trust may hold or deal with property or income from property in their capacity as trustees.
 
-(2) Neither the rule against perpetuities nor the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) applies to a document entered into to give effect to the deed if the application of the rule or the Act would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+(2) No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, apply to a document entered into to give effect to the deed if the application of that provision would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 34: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM3264732"></a>
 
@@ -1098,7 +1104,7 @@ This is a reprint of the Nga Wai o Maniapoto (Waipa River) Act 2012 that incorpo
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1107,5 +1113,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
