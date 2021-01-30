@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Te Roroa Claims Settlement Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/100/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/100-te-roroa-claims-settlement-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/100/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 29 September 2008
 
@@ -239,7 +239,7 @@ This Act binds the Crown.
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Te Roroa historical claims; and
   - (ii) provision for consequential amendments to the Treaty of Waitangi Act 1975; and
   - (iii) the effect of the settlement on certain resumptive memorials; and
-  - (iv) miscellaneous matters relating to the settlement, including the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
+  - (iv) miscellaneous matters relating to the settlement, including the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
 (3) Part 2 provides for cultural redress and includes provisions relating to the following matters:
 
@@ -259,6 +259,12 @@ This Act binds the Crown.
 - (a) describe the cultural redress properties:
 - (b) describe the areas over which statutory acknowledgements are made:
 - (c) specify the place names to be altered and assigned.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(c)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Acknowledgements and apology
 
@@ -633,16 +639,24 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM1132456"></a>
 
-#### 17 Rule against perpetuities does not apply
+#### 17 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor any provisions of the Perpetuities Act 1964—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Manawhenua Trust may exist in law; or
   - (ii) the trustees of the Manawhenua Trust, in their capacity as trustees, may hold or deal with property (including income derived from property); or
 - (b) apply to a document entered into to give effect to the Deed of Settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Manawhenua Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the Perpetuities Act 1964 to that trust is to be determined under the general law.
+(2) However, if the Manawhenua Trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 17 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 17(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 17(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Date on which actions or matters must occur
 
@@ -2027,6 +2041,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
