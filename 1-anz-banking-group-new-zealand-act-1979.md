@@ -2,24 +2,24 @@
 title: "ANZ Banking Group (New Zealand) Act 1979"
 work: "act/private/1979/1"
 number: "1979 No 1"
-assent: "1979-10-19"
+assent: "1979-10-18"
 ---
 
 <a id="DLM109413"></a>
 
 # ANZ Banking Group (New Zealand) Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/private/1979/1/en/2008-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1979/1-anz-banking-group-new-zealand-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/private/1979/1/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2008
+**Version as at:** 30 January 2021
 
 **Assent:** 19 October 1979
 
 **Commencement:** see section 1
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 An Act to enable ANZ Banking Group (New Zealand) Limited to be incorporated under the Companies Act 1955 as a public company limited by shares; to provide for the transfer to ANZ Banking Group (New Zealand) Limited of the whole of the undertaking in New Zealand (including all assets and liabilities) of Australia and New Zealand Banking Group Limited; to provide for the transfer to ANZ Banking Group (New Zealand) Limited of certain other assets situate in New Zealand; to provide for the transfer to, and vesting in, ANZ Properties (New Zealand) Limited of certain assets of ANZ Holdings Limited; and for other purposes incidental thereto and consequent thereon
 
@@ -43,7 +43,7 @@ Whereas Australia and New Zealand Banking Group Limited (hereinafter referred to
 
 <details><summary>Amendment history</summary>
 
-- Section 1(3): Part 2 brought into force, on 9 November 1979, by the [ANZ Banking Group (New Zealand) Act Commencement Order 1979](../../../secondary-legislation/pco-drafted/1979/234-anz-banking-group-new-zealand-act-commencement-order-1979.md#DLM67080) (SR 1979/234).
+- Section 1(3): Part 2 brought into force, on 9 November 1979, by [clause 2](../../../secondary-legislation/pco-drafted/1979/234-anz-banking-group-new-zealand-act-commencement-order-1979.md#DLM67085) of the ANZ Banking Group (New Zealand) Act Commencement Order 1979 (SR 1979/234).
 
 </details>
 
@@ -302,7 +302,7 @@ This Act is hereby declared to be a private Act.
 - (B) To carry on the business of banking in all its branches and departments in New Zealand or elsewhere throughout the world, and also including the business of borrowing, raising or taking up money on any conditions whatsoever, lending, advancing or depositing money, securities and property to or with any persons or corporations, the acceptance and endorsement of drafts and bills of exchange, discounting, buying, selling and dealing in or with bills of exchange, promissory notes, coupons, drafts, bills of lading, warrants, debentures, certificates, script and other instruments and securities, whether transferable, negotiable or not, granting and issuing letters of credit and circular notes, acceptance credits, travellers' cheques and authorities for the payment of money in any form whatsoever, buying, selling and dealing in or with bullion, specie, foreign currency and foreign exchange, acquiring, holding, issuing, whether on commission or not, underwriting and dealing in or with stocks, funds, shares, debentures, debenture stock, bonds, obligations, securities and investments of all kinds, negotiating loans and advances with security (whether real or personal) or not, receiving investments, securities, title deeds and any other property on deposit or for safe custody or otherwise, collecting and transmitting money and securities, managing property and transacting all kinds of business which from time to time can be lawfully transacted by bankers.
 - (C) To issue circular notes, bills, drafts, travellers' cheques and other instruments and securities, whether to bearer or otherwise, and whether providing for the payment of money or the delivery of bullion or otherwise, and to make the same or any of them assignable free from equities.
 - (D) To effect and obtain or to give with or without security all such guarantees and indemnities or counter guarantees and counter indemnities as may seem expedient and to transact all kinds of agency business.
-- (E) To act as, and to undertake the duties of trustee of deeds or documents securing debentures, debenture stock or other issues of joint stock or other companies, to act as trustee for charitable and other institutions and generally to undertake and execute trusts of all kinds (including the office of custodian trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md)), with or without remuneration.
+- (E) To act as, and to undertake the duties of trustee of deeds or documents securing debentures, debenture stock or other issues of joint stock or other companies, to act as trustee for charitable and other institutions and generally to undertake and execute trusts of all kinds (including the role of custodian under [section 67(1)(c)](../../public/2019/38-trusts-act-2019.md#DLM7382963) of the Trusts Act 2019), with or without remuneration.
 - (F) To undertake the office of receiver, or treasurer, and to keep for any company, government, authority or body any register relating to any stocks, funds, shares or securities and to undertake any duties in relation to the registration of transfers, the issue of certificates or otherwise.
 - (G) To finance or assist in financing the sale of goods, articles or commodities of all and every kind or description by way of hire purchase or deferred payment, or similar transactions, and to institute, enter into, carry on, subsidise, finance or assist in subsidising or financing the sale leasing or maintenance of any goods, articles or commodities of all and every kind and description upon any terms whatsoever, to acquire and discount hire purchase or other agreements or any rights thereunder (whether proprietary or contractual) and generally to carry on business and to act as a banker, financier, trader, commission agent, or in any other capacity in any part of the world, and to import, export, buy, sell, barter, exchange, pledge, make advances upon or otherwise deal in goods, produce, articles and merchandise.
 - (H) To promote, effect, insure, underwrite, participate in, manage, and carry out any issue, public or private, of State, municipal or other loans, or of shares, stock, debentures or debenture stock of any company, corporation or association, and to lend money for the purposes of any such issue.
@@ -328,6 +328,12 @@ This Act is hereby declared to be a private Act.
 - (BB) To do all such other things as may be considered to be incidental or conducive to the above objects or any of them.
 - And it is hereby declared that the objects of the Bank as specified in each of the foregoing paragraphs (except only if and so far as otherwise expressly provided in any paragraph) shall be separate and distinct objects of the Bank and shall not be in anywise limited by reference to any other paragraph or the order in which the same occur or the name of the Bank and that the word **company** in the foregoing paragraphs shall be deemed to include any partnership or other body of persons, whether incorporated or not incorporated, and whether domiciled in New Zealand or elsewhere.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 item E: amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 <a id="DLM109475"></a>
 
 ## Schedule 2 ANZ investment assets
@@ -346,50 +352,23 @@ This Act is hereby declared to be a private Act.
 
 All that parcel of land containing 1 780 square metres, more or less, situate in the City of Wellington, being Lot 1 on Deposited Plan 47553 and Section 183, Provincial Government Reclamation, being all the land comprised in certificate of title dated 10 May 1979 and registered in the Land Registry, Wellington, under No 19D/388.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the ANZ Banking Group (New Zealand) Act 1979. The reprint incorporates all the amendments to the Act as at 1 April 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the ANZ Banking Group (New Zealand) Act 1979 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../public/2007/97-income-tax-act-2007.md#DLM1523176)
 
