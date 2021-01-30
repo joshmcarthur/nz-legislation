@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 4 December 2006
 
@@ -2708,7 +2708,7 @@ The Board may, by notice in the *Gazette*,—
 - (b) the payment of contributions to the global asset trust under the [National Provident Fund Restructuring Act 1990](../1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563), or to any other superannuation fund or scheme established, with the approval of the Minister of Finance, for the purpose of providing superannuation or retiring allowances for the Board’s employees:
 - (c) contributing towards the cost of educating or training any person wishing to enter the sanitary plumbing, gasfitting, or drainlaying trades, and providing scholarships or bursaries and making donations for that purpose.
 
-(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection (2) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(3) The Board may invest any money for the time being not required for any of the purposes referred to in subsection (2) in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (4) The Board must keep full and true accounts of all money received and expended by it.
 
@@ -2717,6 +2717,12 @@ The Board may, by notice in the *Gazette*,—
 (6) This section is subject to [section 131](#DLM397735).
 
 1976 No 69 [s 15(3)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 146(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM397753"></a>
 
@@ -3754,6 +3760,8 @@ Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No
 Statutes Amendment Act 2019 (2019 No 56): [Part 31](../2019/56-statutes-amendment-act-2019.md#LMS59044)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [section 43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 23](../2018/27-statutes-amendment-act-2018.md#DLM7227158)
 
