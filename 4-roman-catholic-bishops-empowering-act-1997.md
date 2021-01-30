@@ -9,9 +9,9 @@ assent: "1997-10-28"
 
 # Roman Catholic Bishops Empowering Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/4/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1997/4-roman-catholic-bishops-empowering-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/private/1997/4/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 28 October 1997
 
@@ -391,13 +391,19 @@ If the office of Bishop of a diocese becomes vacant or the Bishop is unable to p
 
 (4) Where trust property is transferred under subsection (1), the trustee who transfers the property ceases to be liable as trustee of the trust property.
 
-(5) [Section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, with such modifications as may be necessary, to the appointment of a Bishop as custodian trustee.
+(5) [Sections 67](../../public/2019/38-trusts-act-2019.md#DLM7382963), [68](../../public/2019/38-trusts-act-2019.md#DLM7382966), and [69](../../public/2019/38-trusts-act-2019.md#DLM7382967) of the Trusts Act 2019 apply, with such modifications as may be necessary, to the appointment of a Bishop as custodian trustee.
 
 (6) The appointment of a Bishop as custodian trustee may be revoked by the trustee who made the appointment or by any substitute trustee by notice in writing.
 
 (7) If the appointment of a Bishop as custodian trustee is revoked, the Bishop must do all things necessary to transfer or vest the trust property in the trustee who made the appointment or in any substitute trustee.
 
 (8) This section has effect despite any other enactment, or rule of law, or the terms of the instrument creating the trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(5): amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM118541"></a>
 
@@ -516,5 +522,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../public/2017/30-land-transfer-act-2017.md#DLM6731493)
