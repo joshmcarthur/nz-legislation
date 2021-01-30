@@ -9,9 +9,9 @@ assent: "2000-12-12"
 
 # Pouakani Claims Settlement Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/90-pouakani-claims-settlement-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/90/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 12 December 2000
 
@@ -415,11 +415,18 @@ In this Act, **Pouakani boundary claims** means all claims (whether or not resea
 
 <a id="DLM79847"></a>
 
-#### 18 Rule against perpetuities not to apply
+#### 18 Limit on duration of trusts does not apply
 
-The rule against perpetuities or any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not apply to any document entered into to give effect to the deed of settlement, if the application of that rule or the provisions of that Act would otherwise make the document invalid or ineffective.
+No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, apply to any document entered into to give effect to the deed of settlement, if the application of that rule or the provisions of that Act would otherwise make the document invalid or ineffective.
 
 1998 No 97 [s 466](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430678); 1999 No 118 [s 14](../1999/118-ngati-turangitukua-claims-settlement-act-1999.md#DLM44480)
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 18: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM79848"></a>
 
@@ -1163,6 +1170,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
