@@ -9,9 +9,9 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 30 January 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -10548,9 +10548,15 @@ A person claiming as a creditor, next of kin, or otherwise must file a statement
 
 (1) A person who does not prove a claim within the advertised time is excluded from the benefit of the judgment or order directing accounts or inquiries.
 
-(2) [Sections 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), and [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 override subclause (1).
+(2) [Sections 135](../../../act/public/2019/38-trusts-act-2019.md#DLM7383062) and [136](../../../act/public/2019/38-trusts-act-2019.md#DLM7383063) of the Trusts Act 2019 override subclause (1).
 
 1908 No 89 Schedule 2 r 410
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.28(2): replaced, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM6952224"></a>
 
@@ -12129,7 +12135,7 @@ This Part applies to the following types of proceedings:
   - (x) [sections 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [143](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [144](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), and [148](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 (which relate to caveats):
   - (xi) the [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703):
   - (xii) the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175):
-  - (xiii) the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md):
+  - (xiii) the [Trusts Act 2019](../../../act/public/2019/38-trusts-act-2019.md#DLM7382802):
   - (xiv) any repealed enactment to which [Part 4](#DLM6951294) of the High Court Rules applied immediately before the commencement of these rules if the enactment continues to apply to the plaintiff:
 
 **Contracts for sale of land**
@@ -12150,6 +12156,12 @@ This Part applies to the following types of proceedings:
 - (e) any other proceeding to which the court directs that this Part is to apply.
 
 1908 No 89 Schedule 2 rr 447, 448, 448B, 448C, 449
+
+<details><summary>Amendment history</summary>
+
+- Rule 18.1(b)(xiii): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM6952373"></a>
 
@@ -12446,7 +12458,7 @@ Applications to the court under the following enactments must be made by origina
 - (u) the [Reciprocal Enforcement of Judgments Act 1934](../../../act/public/1934/11-reciprocal-enforcement-of-judgments-act-1934.md#DLM216422):
 - (v) [section 44C(2) and (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978:
 - (w) [section 47E](../../../act/public/2002/34-terrorism-suppression-act-2002.md#DLM153309) of the Terrorism Suppression Act 2002:
-- (x) [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
+- (x) [section 136](../../../act/public/2019/38-trusts-act-2019.md#DLM7383063) of the Trusts Act 2019:
 - (xaa) [section 8](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967:
 - (xa) [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543) of the Wills Act 2007:
 - (y) [rule 7.81](#DLM6951710), [9.60](#DLM6951924), [24.11](#DLM6952650), [24.35](#DLM6952680), [24.44](#DLM6952695),  [24.56](#DLM6952712), [28.4](#DLM6952927), or [32.2](#DLM6953042) of these rules:
@@ -12470,6 +12482,7 @@ Applications to the court under the following enactments must be made by origina
 - Rule 19.2(r): replaced, on 1 December 2009, by [rule 4](../2009/313-high-court-criminal-proceeds-recovery-act-2009-amendment-rules-2009.md#DLM2439513) of the High Court (Criminal Proceeds (Recovery) Act 2009) Amendment Rules 2009 (SR 2009/313).
 - Rule 19.2(s): amended, on 1 August 2019, by [rule 8(2)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Rule 19.2(ta): inserted, on 1 August 2019, by [rule 8(3)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
+- Rule 19.2(x): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Rule 19.2(xaa): inserted, on 1 August 2019, by [rule 8(4)](../2019/150-high-court-amendment-rules-2019.md#LMS214588) of the High Court Amendment Rules 2019 (LI 2019/150).
 - Rule 19.2(xa): inserted, on 1 January 2015, by [rule 8](../2014/348-high-court-amendment-rules-no-2-2014.md#DLM6312320) of the High Court Amendment Rules (No 2) 2014 (LI 2014/348).
 - Rule 19.2(y): amended, on 1 July 2015, by [rule 12](../2015/102-high-court-amendment-rules-2015.md#DLM6467617) of the High Court Amendment Rules 2015 (LI 2015/102).
@@ -16920,7 +16933,7 @@ An application for a grant is made by—
 - (b) [section 380(4)(c)(iii)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387747) of the Insolvency Act 2006; and
 - (c) [section 154(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) of the Insolvency Act 1967; and
 - (d) [section 76](../../../act/public/2001/100-public-trust-act-2001.md#DLM123797) of the Public Trust Act 2001; and
-- (e) [section 35(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956; and
+- (e) [section 79(3)](../../../act/public/2019/38-trusts-act-2019.md#DLM7382982) of the Trusts Act 2019; and
 - (f) [section 8(1)](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381456) of the Trustee Companies Act 1967; and
 - (g) [rules 27.10(6)(b) and 27.10(7)](#DLM6952865); and
 - (h) [rule 27.12(6)](#DLM6952869), if an unopposed application has been made under rule 27.12(3); and
@@ -16937,6 +16950,7 @@ An application for a grant is made by—
 <details><summary>Amendment history</summary>
 
 - Rule 27.14(1)(b): amended, on 1 September 2017, by [rule 26](../2017/191-high-court-rules-2016-amendment-rules-no-2-2017.md#DLM7374044) of the High Court Rules 2016 Amendment Rules (No 2) 2017 (LI 2017/191).
+- Rule 27.14(2)(e): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Rule 27.14(2)(g): amended, on 1 January 2011, by [rule 13(1)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Rule 27.14(2)(l): amended, on 1 January 2011, by [rule 13(2)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
 - Rule 27.14(2)(m): inserted, on 1 January 2011, by [rule 13(2)](../2010/394-high-court-amendment-rules-no-2-2010.md#DLM3329034) of the High Court Amendment Rules (No 2) 2010 (SR 2010/394).
@@ -17419,7 +17433,7 @@ If there is doubt as to the date on which a will was executed, the court may req
 
 #### 27.37 Form of application for commission
 
-(1) This rule applies to an application to the court under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 for the allowance to any person who is or has been a trustee of the property subject to any trust, or to that person’s personal representative, of a commission or percentage out of that property.
+(1) This rule applies to an application to the court under [section 139](../../../act/public/2019/38-trusts-act-2019.md#DLM7383066) of the Trusts Act 2019 for the allowance to any person who is or has been a trustee of the property subject to any trust, or to that person’s personal representative, of a commission or percentage out of that property.
 
 (2) An application under this rule must be made by statement of claim in accordance with [Part 5](#DLM6951392).
 
@@ -17429,6 +17443,12 @@ If there is doubt as to the date on which a will was executed, the court may req
 - (b) there has been a previous application for commission (whether or not by the same applicant).
 
 1908 No 89 Schedule 2 r 667
+
+<details><summary>Amendment history</summary>
+
+- Rule 27.37(1): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM6952907"></a>
 
@@ -17442,7 +17462,7 @@ An application under [rule 27.37](#DLM6952906) must be supported by an affidavit
 - (d) whether any profit, benefit, or advantage has been derived directly or indirectly by any trustee of the trust property or by any partner, relative, servant, or personal representative of any trustee, from or in connection with the administration of it:
 - (e) particulars of every such profit, benefit, and advantage:
 - (f) the amount of the allowance sought by each applicant, and the basis or principle by which the same is arrived at:
-- (g) if an order is sought under [section 72(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 apportioning the total amount allowed, the basis of the proposed apportionment:
+- (g) if an order is sought under [section 139(3)](../../../act/public/2019/38-trusts-act-2019.md#DLM7383066) of the Trusts Act 2019 apportioning the total amount allowed, the basis of the proposed apportionment:
 - (h) if the trustees who, or whose personal representatives, are making the application have not been the only trustees since the inception of the trust, information as to the extent to which, up to the date to which a commission or percentage is applied for,—
   - (i) the trust property has been realised and income got in:
   - (ii) the administration of the trust has been carried on and its responsibilities discharged by each person who is or has been a trustee:
@@ -17453,6 +17473,12 @@ An application under [rule 27.37](#DLM6952906) must be supported by an affidavit
   - (iv) other relevant facts.
 
 1908 No 89 Schedule 2 r 668
+
+<details><summary>Amendment history</summary>
+
+- Rule 27.38(g): amended, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM6952908"></a>
 
@@ -26887,6 +26913,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [High Court (COVID-19 Preparedness) Amendment Rules 2020](../2020/59-high-court-covid-19-preparedness-amendment-rules-2020.md#LMS332612) (LI 2020/59)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [section 97](../../../act/public/2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85704)
+
+Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 [High Court Amendment Rules 2019](../2019/150-high-court-amendment-rules-2019.md#LMS214576) (LI 2019/150)
 
