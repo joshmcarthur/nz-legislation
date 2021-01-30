@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2020-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 August 2020
+**Version as at:** 30 January 2021
 
 **Other title:** Maori Land Act 1993
 
@@ -6232,9 +6232,15 @@ Unless the trust order or any other order of the court requires the trustees of 
 
 <a id="DLM292124"></a>
 
-#### 235 Trusts not subject to rule against perpetuities
+#### 235 Trusts not subject to limit on duration
 
 No trust constituted under this Part shall be subject to any enactment or rule of law restricting the period for which a trust may run.
+
+<details><summary>Amendment history</summary>
+
+- Section 235 heading: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Provisions relating to trusts generally
 
@@ -8698,10 +8704,10 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
   - (i) terms for which those trustees or any of them are to be appointed:
   - (ii) circumstances in which those trustees or any of them cease to hold office:
   - (iii) circumstances in which those trustees or any of them may be removed from office by the court:
-  - (iv) powers, authorities, and discretions that may be exercised by those trustees (in addition to those conferred on them by this Act) and the manner in which those trustees or any of them may exercise their powers, authorities, and discretions (including those conferred on them by this Act or the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or both):
-  - (v) powers, authorities, and discretions conferred by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) that may not be exercised by those trustees:
+  - (iv) powers, authorities, and discretions that may be exercised by those trustees (in addition to those conferred on them by this Act) and the manner in which those trustees or any of them may exercise their powers, authorities, and discretions (including those conferred on them by this Act or the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or both):
+  - (v) powers, authorities, and discretions conferred by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) that may not be exercised by those trustees:
   - (vi) conditions that must be complied with by those trustees:
-- (b) authorise the court to exercise in relation to those trustees (but not to the exclusion of the High Court) any of the powers and authorities conferred on the High Court by the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+- (b) authorise the court to exercise in relation to those trustees (but not to the exclusion of the High Court) any of the powers and authorities conferred on the High Court by the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (2) Nothing in subsection (1) limits—
 
@@ -8711,6 +8717,9 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 <details><summary>Amendment history</summary>
 
 - Section 338A: inserted, on 11 April 2001, by [section 18](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90102) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 338A(1)(a)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 338A(1)(a)(v): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 338A(1)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -9533,6 +9542,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
 
 Contempt of Court Act 2019 (2019 No 44): [section 29](../2019/44-contempt-of-court-act-2019.md#LMS24838)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
