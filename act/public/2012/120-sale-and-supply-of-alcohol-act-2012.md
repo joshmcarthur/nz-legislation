@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 18 December 2012
 
@@ -541,8 +541,8 @@ On any premises an on-licence (other than an on-licence endorsed under [section 
 On any premises an on-licence endorsed under [section 37](#DLM3339507) is held for (the **restaurant**), the licensee—
 
 - (a) can—
-  - (i) let any person who is in the restaurant to dine to consume any alcohol brought there by that person or by any other person who is there to dine with him or her; and
-  - (ii) let the person who brought the alcohol there to remove any of it from the restaurant if the container it is in is sealed or resealed; and
+  - (i) let any person who is in the restaurant to dine consume any alcohol brought there by that person or by any other person who is there to dine with him or her; and
+  - (ii) let the person who brought the alcohol there remove any of it from the restaurant if the container it is in is sealed or resealed; and
 - (b) can sell and supply, for consumption in the restaurant by any person who is there to dine, any food or hot drink containing not more than 14.33% alcohol by volume; and
 - (c) can let people consume alcohol.
 
@@ -695,7 +695,7 @@ A licence of a particular kind cannot be issued to a person who is not empowered
 - (f) a partnership each member of which is a person, body corporate, company, board, organisation, body, trust, or partnership, of a kind referred to in any of paragraphs (a) to (e); or
 - (g) a department of State or other instrument of the Crown; or
 - (h) a territorial authority (whether or not expressly authorised by an enactment other than this Act to hold a licence); or
-- (i) a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md).
+- (i) a trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (2) A manager acting for a person pursuant to a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) can hold an on-licence, an off-licence, a special licence, or licences of 2 or all of those kinds, if the order authorises the manager to do so.
 
@@ -716,6 +716,7 @@ A licence of a particular kind cannot be issued to a person who is not empowered
 
 - Section 28(1)(ba): inserted, on 13 December 2016, by [section 5(1)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683412) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
 - Section 28(1)(f): amended, on 13 December 2016, by [section 5(2)](../2016/101-sale-and-supply-of-alcohol-display-of-low-alcohol-beverages-and-other-remedial.md#DLM6683412) of the Sale and Supply of Alcohol (Display of Low-alcohol Beverages and Other Remedial Matters) Amendment Act 2016 (2016 No 101).
+- Section 28(1)(i): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -6822,11 +6823,15 @@ Two or more community trusts may be amalgamated into 1 new trust in accordance w
 
 <a id="DLM3339952"></a>
 
-#### 394 Application of Trustee Act 1956
+#### 394 Application of Trusts Act 2019
 
-The [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) applies to a community trust.
+The [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) applies to a community trust.
 
-1989 No 63 [s 219ZD](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+<details><summary>Amendment history</summary>
+
+- Section 394: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM3339953"></a>
 
@@ -7798,6 +7803,8 @@ Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-ac
 Statutes Amendment Act 2019 (2019 No 56): [Part 37](../2019/56-statutes-amendment-act-2019.md#LMS59091)
 
 [Sale and Supply of Alcohol (Rugby World Cup 2019 Extended Trading Hours) Amendment Act 2019](../2019/47-sale-and-supply-of-alcohol-rugby-world-cup-2019-extended-trading-hours.md#LMS245647) (2019 No 47)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 18](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374587)
 
