@@ -9,9 +9,9 @@ assent: "2010-09-07"
 
 # Limitation Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/110-limitation-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/110-limitation-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/110-limitation-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/110/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 7 September 2010
 
@@ -149,7 +149,15 @@ In this Act, unless the context otherwise requires,—
 
 **start date**, in relation to a period prescribed by this Act for a claim, means the date—adjusted in accordance with all relevant exceptions and modifications (if any) set out in this Act—on or after which the period starts
 
-**trust** and **trustee** have the same meanings respectively as in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as for the time being extended by any other enactment.
+**trust** includes—
+
+- (a) an express trust under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802); and
+- (b) a trust that is not an express trust but that is created by or under an enactment; and
+- (c) a trust that is not an express trust but that is recognised at common law or in equity as being a trust; and
+- (d) a resulting trust; and
+- (e) a constructive trust
+
+**trustee** means a person who is a trustee of a trust.
 
 1950 No 65 [ss 2(1), (5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), [30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md)
 
@@ -159,6 +167,9 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **Disputes Tribunal** paragraph (b): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
 - Section 4 **Disputes Tribunal** paragraph (b)(ii): replaced, on 1 September 2017, by [section 347](../2017/5-contract-and-commercial-law-act-2017.md#DLM6844761) of the Contract and Commercial Law Act 2017 (2017 No 5).
 - Section 4 **specified court or tribunal** paragraph (a): replaced, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 4 **trust**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 4 **trust** and **trustee**: repealed, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 4 **trustee**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -1471,6 +1482,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
