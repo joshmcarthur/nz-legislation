@@ -9,9 +9,9 @@ assent: "1987-06-18"
 
 # New Zealand Horticulture Export Authority Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2016-12-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/93-new-zealand-horticulture-export-authority-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/93/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 December 2016
+**Version as at:** 30 January 2021
 
 **Assent:** 18 June 1987
 
@@ -1760,7 +1760,13 @@ The funds of the Authority shall consist of—
 
 #### 53 Investment of money
 
-The Authority may invest any of its money not immediately required in the exercise of its functions and powers in any investment authorised as a trustee investment under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), or in any other investment that may from time to time be authorised by the Minister of Finance for the purpose.
+The Authority may invest any of its money not immediately required in the exercise of its functions and powers in any investment.
+
+<details><summary>Amendment history</summary>
+
+- Section 53: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM118160"></a>
 
@@ -2108,6 +2114,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 [New Zealand Horticulture Export Authority Amendment Act 2016](../2016/99-new-zealand-horticulture-export-authority-amendment-act-2016.md#DLM6675602) (2016 No 99)
 
