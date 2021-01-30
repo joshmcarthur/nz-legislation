@@ -9,9 +9,9 @@ assent: "2012-07-31"
 
 # Rongowhakaata Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/54/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/54-rongowhakaata-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/54/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 31 July 2012
 
@@ -84,9 +84,9 @@ This Act binds the Crown.
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the historical claims; and
   - (ii) consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
-  - (iv) the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+  - (iv) the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
-(3) Part 2 provides for cultural redress, including—
+(3) [Part 2](#DLM4321810) provides for cultural redress, including—
 
 - (a) the vesting of Te Hau ki Tūranga; and
 - (b) redress that does not involve the vesting of land, namely,—
@@ -94,7 +94,7 @@ This Act binds the Crown.
   - (ii) an acknowledgement by the Crown of the statements made by Rongowhakaata of their cultural, spiritual, historical, and traditional association with 8 statutory areas and the effect of that acknowledgement; and
 - (c) redress that requires the vesting in a named governance entity of a fee simple estate in 9 cultural redress properties.
 
-(4) Part 3 provides for commercial redress, including,—
+(4) [Part 3](#DLM4321885) provides for commercial redress, including,—
 
 - (a) in [subpart 1](#DLM4321886), the provisions applying to the transfer of commercial redress and deferred selection properties; and
 - (b) in [subpart 2](#DLM4321892), provisions governing the RFR redress.
@@ -104,6 +104,12 @@ This Act binds the Crown.
 - (a) list the 8 statutory areas to which the statutory acknowledgement relates:
 - (b) list the 9 cultural redress properties:
 - (c) set out provisions that apply to notices given in relation to RFR land.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(e)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4321626"></a>
 
@@ -661,20 +667,34 @@ In this Act, unless the context requires another meaning,—
 
 ### Subpart 4 Miscellaneous matters
 
-### Perpetuities
+### No limit on duration of trusts
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4321805"></a>
 
-#### 19 Rule against perpetuities does not apply
+#### 19 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor any provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Rongowhakaata Settlement Trust or the Ngā Uri o Te Kooti Settlement Trust may exist in law; or
   - (ii) the trustees of either or both of those trusts may hold or deal with property (including income derived from property); or
-- (b) apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) would otherwise make the document, or a right conferred by the document, invalid or ineffective.
+- (b) apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if a trust referred to in subsection (1)(a)(i) is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+(2) However, if a trust referred to in subsection (1)(a)(i) is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 19(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 19(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Timing of actions or matters
 
@@ -920,12 +940,12 @@ The taonga tūturu protocol does not have the effect of granting, creating, or p
 
 (1) On and from the effective date, each relevant consent authority must attach information recording a statutory acknowledgement to all statutory plans that wholly or partly cover a statutory area.
 
-(2) The information attached to a statutory plan must include the relevant provisions of [sections 32 to 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) in full, the descriptions of the statutory areas, and the statements of association.
+(2) The information attached to a statutory plan must include the relevant provisions of [sections 32 to 35](#DLM4321833) in full, the descriptions of the statutory areas, and the statements of association.
 
 (3) The attachment of information to a statutory plan under this section is for the purpose of public information only, and the information is not—
 
 - (a) part of the statutory plan, unless adopted by the relevant consent authority; or
-- (b) subject to [Schedule 1](../1991/69-resource-management-act-1991.md#DLM232582) of the Resource Management Act 1991, unless adopted as part of the statutory plan.
+- (b) subject to [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991, unless adopted as part of the statutory plan.
 
 <a id="DLM4321839"></a>
 
@@ -1288,7 +1308,7 @@ Each cultural redress property vests under this subpart subject to, or together 
 (3) The Minister of Conservation must give written consent to the transfer of the fee simple estate in the reserve land to another person or persons (the **new owners**) if, on written application, the registered proprietors of the reserve land satisfy the Minister that the new owners are able to—
 
 - (a) comply with the requirements of the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304); and
-- (b) perform the duties of an administering body under that [Act](../1977/66-reserves-act-1977.md#DLM444304).
+- (b) perform the duties of an administering body under that Act.
 
 (4) The Registrar-General must, upon receiving the documents specified in subsection (5), register the new owners as the proprietors of the fee simple estate in the reserve land.
 
@@ -1660,7 +1680,7 @@ The Crown may dispose of RFR land in accordance with—
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
 - (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993 after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
 <a id="DLM4321939"></a>
 
@@ -1951,6 +1971,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
