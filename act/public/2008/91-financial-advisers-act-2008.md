@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 27 September 2008
 
@@ -3268,6 +3268,38 @@ Disclosure under a disclosure obligation must not be misleading, deceptive, or c
 
 </details>
 
+### Application of Trusts Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 January 2021, by [section 177](../2019/38-trusts-act-2019.md#DLM7383128) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS450934"></a>
+
+#### 77TA Application of Trusts Act 2019
+
+(1) This section applies to a trust constituted (or to be constituted) for the purposes of [section 77P](#DLM3083758).
+
+(2) The following provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to a trust referred to in subsection (1):
+
+- (a) [section 29](../2019/38-trusts-act-2019.md#DLM7382908) (general duty of care):
+- (b) [section 39](../2019/38-trusts-act-2019.md#DLM7382900) (adviser must alert settlor to modification or exclusion of default duty):
+- (c) [sections 45 to 48](../2019/38-trusts-act-2019.md#DLM7382927) (documents to be kept by trustees):
+- (d) [sections 49 to 55](../2019/38-trusts-act-2019.md#DLM7382932) (giving information to beneficiaries):
+- (e) [section 56](../2019/38-trusts-act-2019.md#DLM7382947) (general powers of trustee):
+- (f) [section 72](../2019/38-trusts-act-2019.md#DLM7382970) (trustee’s liability for acts of delegate limited):
+- (g) [sections 81 to 85](../2019/38-trusts-act-2019.md#DLM7382988) (trustees’ indemnities):
+- (h) [sections 142 to 148](../2019/38-trusts-act-2019.md#DLM7383075) (alternative dispute resolution):
+- (i) [sections 153 to 158](../2019/38-trusts-act-2019.md#DLM7383097) (investigation of condition and accounts of certain trust property).
+
+<details><summary>Amendment history</summary>
+
+- Section 77TA: inserted, on 30 January 2021, by [section 177](../2019/38-trusts-act-2019.md#DLM7383128) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
 ### Persons acting in course of business of employers or principals
 
 <details><summary>Amendment history</summary>
@@ -5561,6 +5593,7 @@ A provision that is implied into an agreement by the regulations—
   - (ii) provisions regulating the keeping, retention, reconciliation, inspection, and audit or review of trust account records and other records and procedures of brokers:
   - (iii) any other requirements necessary or desirable to ensure that trust accounts are duly kept and that persons on whose behalf client money and client property are held by brokers are informed of the client money and client property held and of the transactions made in connection with it (including prescribing what confirmation information must be made available and to whom, when, where, and how it must be provided, and any other matters for the purposes of [section 77RA](#DLM6038129)):
   - (iv) provisions regulating the delivery of client money or client property to the person on whose behalf they are held, and other steps to be taken or provisions to apply, in connection with the termination of any broking service:
+- (la) providing that specified provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to a trust, or class of trusts, that are or will be regulated by or under this Act:
 - (m) prescribing the form of an application for authorisation:
 - (n) prescribing the form of an application for the grant of QFE status:
 - (o) prescribing information that must be contained in a QFE's annual report:
@@ -5581,6 +5614,11 @@ A provision that is implied into an agreement by the regulations—
 - (a) the regulations are consistent with the purposes of the Act; and
 - (b) the costs of compliance with the provision or provisions to which the regulations relate would be unreasonable or not justified by the benefit of compliance; and
 - (c) the extent of the exemption, or the extent to which requirements are disapplied, under the regulations is not broader than what is reasonably necessary to address the matters that gave rise to the regulations.
+
+(5A) The Minister must not recommend the making of regulations under subsection (1)(la) unless the Minister has had regard to the purpose of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and is satisfied that—
+
+- (a) the regulations are consistent with the purposes of this Act; and
+- (b) the extent to which the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) is disapplied is not broader than is reasonably necessary to address the matters that gave rise to the regulations.
 
 (6) The Minister must not recommend the making of regulations under paragraph (r) or (s) of subsection (1) unless the Minister is satisfied that the regulations—
 
@@ -5609,6 +5647,7 @@ A provision that is implied into an agreement by the regulations—
 - Section 154(1)(l)(ii): replaced, on 1 April 2014, by [section 61(4)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(l)(iii): amended, on 1 April 2014, by [section 61(5)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(1)(l)(iv): inserted, on 1 April 2014, by [section 61(6)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(1)(la): inserted, on 30 January 2021, by [section 178(1)](../2019/38-trusts-act-2019.md#DLM7383131) of the Trusts Act 2019 (2019 No 38).
 - Section 154(1)(r): repealed, on 1 July 2013, by section 154(7).
 - Section 154(1)(s): repealed, on 1 July 2013, by section 154(7).
 - Section 154(4): amended, on 1 May 2011, by [section 84(3)](../2011/5-financial-markets-authority-act-2011.md#DLM3231794) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -5616,6 +5655,7 @@ A provision that is implied into an agreement by the regulations—
 - Section 154(5)(a): amended, on 1 April 2014, by [section 61(8)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(5)(b): amended, on 1 April 2014, by [section 61(9)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 154(5)(c): replaced, on 1 April 2014, by [section 61(10)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561282) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 154(5A): inserted, on 30 January 2021, by [section 178(2)](../2019/38-trusts-act-2019.md#DLM7383131) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -5925,6 +5965,8 @@ Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
+
+Trusts Act 2019 (2019 No 38): Part 9 [subpart 3](../2019/38-trusts-act-2019.md#DLM7383126)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 367](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55708)
 
