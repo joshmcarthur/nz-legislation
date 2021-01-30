@@ -9,9 +9,9 @@ assent: "1962-12-04"
 
 # Mining Tenures Registration Act 1962
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1962/48-mining-tenures-registration-act-1962.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1962/48-mining-tenures-registration-act-1962.md) · [Official version](https://www.legislation.govt.nz/act/public/1962/48/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 5 December 1962
 
@@ -133,7 +133,7 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 (6) Without limiting the powers of the Warden to make any order under subsection (2), the Warden may under that subsection grant a new licence to any person occupying the whole or part of the land comprised in an existing licence, if he is satisfied that—
 
-- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be entitled if application were made under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) to an order vesting in him the whole or part of the land; or
+- (a) the occupier would, if the land were freehold land subject to the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), be entitled if application were made under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) to an order vesting in him the whole or part of the land; or
 - (b) the occupier had been in possession of the land comprised in the licence, or part of that land, as the case may be, for a period of not less than 12 years and that his possession had been adverse to the title of the registered licensee; or
 - (c) it is just and equitable on any ground whatsoever that a licence be granted to the occupier of the whole or part of the land.
 
@@ -153,6 +153,7 @@ provided that the term of every renewal to which the licensee is entitled under 
 
 <details><summary>Amendment history</summary>
 
+- Section 4(6)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 4(6)(a): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4(11): amended, on 1 April 1978, by section 23 of the Ministry of Energy Act 1977 (1977 No 33).
 
@@ -798,6 +799,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
