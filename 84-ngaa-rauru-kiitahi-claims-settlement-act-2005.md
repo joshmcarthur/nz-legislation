@@ -9,9 +9,9 @@ assent: "2005-06-27"
 
 # Ngaa Rauru Kiitahi Claims Settlement Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/84/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/84/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 27 June 2005
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Office of Treaty Settlements.
+This Act is administered by the Office for Māori Crown Relations—Te Arawhiti.
 
 <a id="DLM359213"></a>
 
@@ -223,7 +223,7 @@ This Act binds the Crown.
 - (a) a statement of the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body to consider the Ngaa Rauru Kiitahi historical claims; and
 - (b) provision for consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
 - (c) a statement of the effect of the settlement on certain resumptive memorials; and
-- (d) miscellaneous matters relating to the settlement, namely, the exclusion of the law against perpetuities and the timing of actions or matters provided for in this Act.
+- (d) miscellaneous matters relating to the settlement, namely, the exclusion of the limit on the duration of a trust and the timing of actions or matters provided for in this Act.
 
 (5) [Part 4](#DLM359579) provides for cultural redress and includes provisions relating to the following matters:
 
@@ -244,6 +244,12 @@ This Act binds the Crown.
 - (d) set out the texts of the statements by Ngaa Rauru Kiitahi of their association with the statutory areas; and
 - (e) set out the text of the Ngaa Rauru Kiitahi values in relation to the Toopuni site; and
 - (f) list the place name to be altered.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(4)(d): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM359244"></a>
 
@@ -746,20 +752,32 @@ In this Act, unless the context otherwise requires,—
 
 ### Subpart 2 Settlement of historical claims
 
-### Perpetuities
+### Limit on duration of trusts does not apply
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM359576"></a>
 
-#### 19 Rule against perpetuities does not apply
+#### 19 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(1) No rule of law or provisions of an Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribes or restricts the period during which the governance entity may—
   - (i) exist in law; or
   - (ii) hold or deal with property (including income derived from property); or
 - (b) applies to a document entered into to give effect to the deed of settlement (including the deeds that grant a right of first refusal referred to in clauses 6.3.3(m) and 6.3.5 of the deed of settlement) if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) Subsection (1)(a) does not apply if the governance entity is, or becomes, a charitable trust.
+(2) However, if the governance entity is or becomes a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Date on which actions or matters must occur
 
@@ -2341,6 +2359,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
