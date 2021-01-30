@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 7 November 2006
 
@@ -6171,9 +6171,15 @@ A discharge under [section 377](#DLM387731) does not release any person who, at 
 (3) The administrator of the property of a deceased person (**D**) that does not form part of D's estate as defined in subsection (1) is, and (whether or not there is an administrator) the appointee is not,—
 
 - (a) D's executor or administrator for the purposes of [section 6](../1952/35-deaths-by-accidents-compensation-act-1952.md#DLM265863) of the Deaths by Accidents Compensation Act 1952:
-- (b) D's personal representative for the purposes of [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+- (b) D’s executor or administrator for the purposes of [section 92(2)(c)(iii)](../2019/38-trusts-act-2019.md#DLM7383004) of the Trusts Act 2019.
 
 1967 No 54 [s 153](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 378(3)(b): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Application and order that estate be administered under this Part
 
@@ -8001,7 +8007,7 @@ The Assignee has the power to—
 - (o) if any of the bankrupt's property cannot be readily or advantageously sold because of its peculiar nature or other special circumstances, divide it in its existing form among the creditors according to its estimated value:
 - (p) give receipts and sign discharges and releases for any money that the Assignee receives, so that the person who pays the money is effectively discharged from any responsibility for how the money is used:
 - (q) execute a power of attorney, deed, or any other document for the purpose of carrying into effect the provisions of this Act:
-- (r) exercise, in relation to the bankrupt's property, any power conferred on a trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or by the court under that Act; and for the purposes of those powers the Assignee is a trustee of the bankrupt's property:
+- (r) exercise, in relation to the bankrupt's property, any power conferred on a trustee under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or by the court under that Act; and for the purposes of those powers the Assignee is a trustee of the bankrupt's property:
 - (s) exercise any authority or power or do any act in relation to the bankrupt's property that the bankrupt could have exercised or done if he or she was not bankrupt:
 - (t) in respect of any particular estate or estates,—
   - (i) appoint an agent to act for the Assignee:
@@ -8027,6 +8033,7 @@ The Assignee has the power to—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 paragraph (r): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Schedule 1 paragraph (w)(v): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 1 paragraph (x): inserted, on 30 May 2017, by [section 121](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971834) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
@@ -8646,6 +8653,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [sections 50–96](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85626), [98](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85705)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Insolvency (Maximum Priority Amount) Order 2018 (LI 2018/147): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/147-insolvency-maximum-priority-amount-order-2018.md)
 
