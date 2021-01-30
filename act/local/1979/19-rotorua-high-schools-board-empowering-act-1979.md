@@ -9,9 +9,9 @@ assent: "1979-12-14"
 
 # Rotorua High Schools Board Empowering Act 1979
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/local/1979/19/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1979/19-rotorua-high-schools-board-empowering-act-1979.md) · [Official version](https://www.legislation.govt.nz/act/local/1979/19/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 14 December 1979
 
@@ -49,9 +49,15 @@ This Act may be cited as the Rotorua High Schools Board Empowering Act 1979.
 
 (2) Unless any gift or bequest of personal property to the Board provides to the contrary, such gift or bequest, if not in the form of money, may at any time be sold or converted to money and shall be held by the Board on the same endowment trust and subject to the same powers as the endowment land already or then held by the Board.
 
-(3) Gifts or bequests of personal property or the funds resulting therefrom may from time to time be invested in trustee securities within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and, except where a gift or bequest otherwise provides, may from time to time be applied in or towards the acquisition of land in accordance with subsection (1) or the improvement of any land or building held by the Board on endowment trusts.
+(3) Gifts or bequests of personal property or the funds resulting therefrom may from time to time be invested in accordance with the [Trusts Act 2019](../../public/2019/38-trusts-act-2019.md#DLM7382802) and, except where a gift or bequest otherwise provides, may from time to time be applied in or towards the acquisition of land in accordance with subsection (1) or the improvement of any land or building held by the Board on endowment trusts.
 
 (4) The Board may at any time use or apply any of its income from endowment lands or endowment funds in any manner authorised for the use or application of gifts or bequests.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM74741"></a>
 
@@ -100,5 +106,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Reserves and Other Lands Disposal Act 1995 (1995 No 54): [section 12(b)](../../public/1995/54-reserves-and-other-lands-disposal-act-1995.md#DLM368699)
