@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Pre-1990 Forest Land Allocation Plan) Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/190/en/2020-06-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/190-climate-change-pre-1990-forest-land-allocation-plan-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/190/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 June 2020
+**Version as at:** 30 January 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -181,7 +181,7 @@ As provided in [section 70(3)](../../../act/public/2002/40-climate-change-respon
   - (v) on the making of a gift:
   - (vi) on a settlement by the trustee of a trust on the trustee of another trust, if authorised under—
     - (A) a trust instrument as a power of advancement or resettlement:
-    - (B) [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 as the payment of money or the application of property:
+    - (B) [section 64](../../../act/public/2019/38-trusts-act-2019.md#DLM7382959) of the Trusts Act 2019 as the payment of capital money or the application of capital assets:
   - (vii) from a trustee of a trust to a trustee of the same trust after a new trustee has been appointed or any transferor has ceased to be a trustee of the trust:
   - (viii) between spouses, civil union partners, or de facto partners, whether under an agreement for the purpose of [Part 6](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441361) of the Property (Relationships) Act 1976, an order under [section 25](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441455) of the Property (Relationships) Act 1976, or for any other purpose (where **spouse**, **civil union partner**, and **de facto partner** have the same meanings as in the [Property (Relationships) Act 1976](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM440944)):
   - (ix) by a settlor to the trustee of a family trust established by the settlor:
@@ -214,6 +214,7 @@ As provided in [section 70(3)](../../../act/public/2002/40-climate-change-respon
 
 - Schedule clause 5(1)(a)(i): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Schedule clause 5(2)(b): amended, on 12 November 2018, by [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Schedule clause 5(3)(a)(vi)(B): replaced, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -342,5 +343,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22): [section 279](../../../act/public/2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262)
+
+Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../../../act/public/2017/30-land-transfer-act-2017.md#DLM6731493)
