@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 21 November 2004
 
@@ -375,11 +375,17 @@ This Act binds the Crown.
 
 (2) No person may be appointed as, or have any powers as, guardian of the property of a child, except under an order of the kind referred to in [section 33(1)](#DLM317458) appointing as the agent of the court a named person or a person whom the court thinks fit.
 
-(3) However, nothing in this Act limits any powers of the High Court in relation to, or in relation to the administration of, any property held on trust (for example, the powers of the High Court under [sections 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and [64A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956).
+(3) However, nothing in this Act limits any powers of the High Court in relation to, or in relation to the administration of, any property held on trust.
 
 (4) Nothing in this section limits [section 6](#DLM317242) (child’s views).
 
 1968 No 63 ss 23(1), (3), 33(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 14(3): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM317408"></a>
 
@@ -5049,6 +5055,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Family Court (Supporting Families in Court) Legislation Act 2020 (2020 No 17): [Part 1](../2020/17-family-court-supporting-families-in-court-legislation-act-2020.md#LMS344718)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Courts Matters Act 2018 (2018 No 50): Part 4 [subpart 2](../2018/50-courts-matters-act-2018.md#DLM7371808)
 
