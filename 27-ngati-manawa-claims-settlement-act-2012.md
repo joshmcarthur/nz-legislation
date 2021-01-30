@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Manawa Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/27-ngati-manawa-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/27/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 5 April 2012
 
@@ -72,7 +72,7 @@ This Act binds the Crown.
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
   - (ii) consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
-  - (iv) the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+  - (iv) the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 (4) [Sections 20 to 129](#DLM3276973) provide for cultural redress, including—
 
@@ -93,6 +93,12 @@ This Act binds the Crown.
 - (a) describe the 10 statutory areas to which the statutory acknowledgements relate; and
 - (b) describe the 27 pou rāhui sites; and
 - (c) describe the 20 cultural redress properties and 2 non-cultural redress properties (including 4 jointly vested sites).
+
+<details><summary>Amendment history</summary>
+
+- Section 5(3)(c)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Historical account
 
@@ -918,16 +924,22 @@ In this Act, unless the context requires otherwise,—
 
 <a id="DLM3276968"></a>
 
-#### 17 Rule against perpetuities does not apply
+#### 17 Limit on duration of trusts does not apply
 
-(1) Neither the rule against perpetuities nor the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) prescribes or restricts the period during which—
+(1) No rule of law or provisions of an Act, including [section 11](../2019/38-trusts-act-2019.md#DLM7382875) of the Trusts Act 2019, prescribe or restrict the period during which—
 
 - (a) the trust established by the Te Rūnanga o Ngāti Manawa trust deed may exist in law; or
 - (b) the trustees of Te Rūnanga o Ngāti Manawa, in their capacity as trustees, may hold or deal with property or income from property.
 
-(2) Neither the rule against perpetuities nor the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) applies to a document entered into to give effect to the deed of settlement if the application of the rule or the Act would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
+(2) No rule of law or provisions of an Act, including [section 11](../2019/38-trusts-act-2019.md#DLM7382875) of the Trusts Act 2019, apply to a document entered into to give effect to the deed of settlement if the application of that provision would make the document invalid or ineffective or a right conferred by the document invalid or ineffective.
 
-(3) However, if the trust established by the Te Rūnanga o Ngāti Manawa trust deed is or becomes a charitable trust, whether and how the rule against perpetuities or the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) applies must be determined under the general law.
+(3) However, if the trust established by the Te Rūnanga o Ngāti Manawa trust deed is or becomes a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM3276969"></a>
 
@@ -2794,6 +2806,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Te Urewera Act 2014 (2014 No 51): [section 129(2)](../2014/51-te-urewera-act-2014.md#DLM6183919)
 
