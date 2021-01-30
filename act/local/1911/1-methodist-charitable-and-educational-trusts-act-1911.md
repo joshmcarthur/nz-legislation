@@ -9,15 +9,15 @@ assent: "1911-09-21"
 
 # Methodist Charitable and Educational Trusts Act 1911
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1911/1-methodist-charitable-and-educational-trusts-act-1911.md) · [Official version](https://www.legislation.govt.nz/act/local/1911/1/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 21 September 1911
 
 **Commencement:** 21 September 1911
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 An Act to incorporate and confer certain powers on the Trustees of the Three Kings Institution, and to make other provisions in regard thereto
 
@@ -288,48 +288,30 @@ The Board shall be competent to take and receive in its corporate name, either b
 
 #### 30 Investment of money
 
-(1) All money held by the Board for and on behalf of the said institution and which it may think proper to invest shall be invested in the name of the Board in all or any of the following modes of investment:
+(1) The Board may invest any money held by the Board for and on behalf of the institution in accordance with the [Trusts Act 2019](../../public/2019/38-trusts-act-2019.md#DLM7382802).
 
-- (a) in investments authorised for the investment of trust funds by the provisions of [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
-- (b) on deposit with any Trust, Association, Board, Provident Society, or Savings Society established by or with the consent of the Conference, or in such interest or interests in real or personal property, securities, or other investments as the Conference may from time to time authorise:
-- (c) on first mortgage of the interest of the lessee under any lease in perpetuity or lease with the right of perpetual renewal, or any other lease for an unexpired term (including any right of renewal thereof) in excess of 21 years of any land where all conditions of improvement required under the lease have been complied with, and the lease is not liable to forfeiture in respect of default in complying with the aforesaid conditions and the lessee is entitled under such lease to compensation or adequate protection in respect of all improvements on the land which are made by the lessee or in which the lessee has any interest:
-- (d) in contributory first mortgage of land or any interest therein either directly in its own name or through a nominee provided that the total amount secured by any such mortgage shall not exceed two-thirds of the value of the property against which such mortgage is secured as certified by a registered valuer:
-- (e) in Commercial Bills drawn on or accepted or endorsed by any bank registered under the Reserve Bank of New Zealand Act 1964, or by any listed issuer:
-- (f) in quoted financial products of any listed issuer that is a company whether incorporated in New Zealand or elsewhere, and which comprise—
-  - (i) ordinary or preference shares, stock, or debentures (including debenture stock and bonds and whether constituting a charge on assets or not); or
-  - (ii) secured or unsecured notes, whether registered or unregistered, and whether conveying the right of conversion to shares or not;—
+(2) *\[Repealed\]*
 
-  but excluding—
+(3) *\[Repealed\]*
 
-  - (iii) any shares, stock, debentures, or notes, not fully paid up, except such as are, by the terms of issue, required to be fully paid up within 12 months of the date of issue; and
-  - (iv) any notes, or any debentures, under or in respect of which any liability to make further advances or payments will remain after the expiration of 12 months from the date of acquisition.
-
-(2) An investment under paragraph (f) of subsection (1) shall not be made in the financial products of any company—
-
-- (a) unless the company has a paid-up share capital of $1,000,000 or more; and
-- (b) if the company has not paid a dividend of at least 5%, in each complete financial year of the company the last day of which occurred within 5 years before the date of the investment, on all ordinary stock and shares issued by the company, excluding (in respect of the financial year of issue) any stock or shares issued in that financial year after the dividend was declared and any stock or shares on which (in terms of their issue) no dividend or dividends of less than 5% are payable in the financial year.
-
-(3) For the purposes of paragraph (b) of subsection (2), a company formed to take over the whole of the business of another company or other companies shall be deemed to have paid the requisite dividend in any financial year, if such a dividend was paid by each such other company in each financial year of that company any part of which fell within the relevant financial year of the company taking over the business.
-
-(4) Before making any investment pursuant to paragraph (f) of subsection (1), the Board shall first obtain and consider proper advice in writing as to the suitability of the proposed investment from a person—
-
-- (a) who is reasonably believed by the Board to be qualified by his or her ability in and practical experience of financial matters; and
-- (b) who is not a member of the Board, or an officer or employee of the Board or of the company in which it is proposed to make such investment.
+(4) *\[Repealed\]*
 
 (5) The Board shall have power to exercise all of the options and other rights to which the Board may become entitled as the holder of any ordinary or preference shares, stock, debentures, or notes, and to sell, exchange, vary, or transpose any investments, from time to time held by the Board.
 
 (6) Nothing contained or implied in this section shall authorise the investment of any part of the said money in the shares or other financial products of any company whose business and objects, in the judgment of the Board, conflict with the general rules and usage of the Methodist Church of New Zealand and which are likely to bring reproach upon the Church.
 
-(7) In this section, **listed issuer**, **quoted**, and **financial products** have the same meanings as in [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+(7) In this section, **financial products** has the same meaning as in [section 6(1)](../../public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
 
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 14 May 1988, by section 2 of the Methodist Charitable and Educational Trusts Amendment Act 1988 (1988 No 3 (P)).
-- Section 30(1)(e): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 30(1)(f): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Section 30(2): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(1): replaced, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 30(2): repealed, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 30(3): repealed, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 30(4): repealed, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 30(6): amended, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 30(7): inserted, on 1 December 2014, by [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 30(7): amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -552,19 +534,21 @@ In this Act, unless the context otherwise requires,—
 
 provided that it shall not be necessary to record the change of name against any outstanding duplicate of title.
 
-**Eprint notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Methodist Charitable and Educational Trusts Act 1911 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Methodist Charitable and Educational Trusts Act 1911 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-### 2 About this eprint
+### 2 About this reprint
 
-This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 Amendments incorporated in this eprint
+### 3 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../../public/2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
