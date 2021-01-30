@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Ngāti Pāhauwera Treaty Claims Settlement Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/30-ngati-pahauwera-treaty-claims-settlement-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/30/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 5 April 2012
 
@@ -139,7 +139,7 @@ This Act binds the Crown.
   - (i) the effect of the settlement on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
   - (ii) consequential amendments to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
-  - (iv) the exclusion of the law against perpetuities, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
+  - (iv) the exclusion of the limit on the duration of a trust, the timing of actions or matters provided for in this Act, and access to the deed of settlement.
 
 (3) [Part 2](#DLM3562658) provides for cultural redress, including—
 
@@ -164,6 +164,12 @@ This Act binds the Crown.
 - (b) describe Te Heru o Tūreia that is vested in the trustees of the Ngāti Pāhauwera Tiaki Trust:
 - (c) describe the other cultural redress properties that are vested in the trustees of the Ngāti Pāhauwera Tiaki Trust:
 - (d) set out the requirements for giving notice in relation to the RFR properties.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2)(e)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Acknowledgements and apology
 
@@ -585,20 +591,34 @@ It is the intention of Parliament that the provisions of this Act are interprete
 
 ### Subpart 4 Other matters
 
-### Perpetuities
+### No limit on duration of trusts
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM3562653"></a>
 
-#### 18 Rule against perpetuities does not apply
+#### 18 Limit on duration of trusts does not apply
 
-(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not—
+(1) No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) prescribe or restrict the period during which—
   - (i) the Ngāti Pāhauwera Development Trust and the Ngāti Pāhauwera Tiaki Trust may exist in law; or
   - (ii) the trustees of the Ngāti Pāhauwera Development Trust and the trustees of the Ngāti Pāhauwera Tiaki Trust, in their capacity as trustees, may hold or deal with property (including income derived from property); or
 - (b) apply to a settlement document if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Ngāti Pāhauwera Development Trust or the Ngāti Pāhauwera Tiaki Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to either trust must be determined under the general law.
+(2) However, if the Ngāti Pāhauwera Development Trust or the Ngāti Pāhauwera Tiaki Trust is, or becomes, a charitable trust, that trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 18(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 18(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Timing of actions or matters
 
@@ -2013,7 +2033,7 @@ The Crown may dispose of RFR land in accordance with—
 - (d) [section 117(3)(b)](../1981/35-public-works-act-1981.md#DLM47324) of the Public Works Act 1981 if the land is disposed of to the owner of adjoining land; or
 - (e) [section 23(1) or (4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223118), [24(4)](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223119), or [26](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM223131) of the New Zealand Railways Corporation Restructuring Act 1990.
 
-(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
+(2) To avoid doubt, RFR land may be disposed of by an order of the Maori Land Court under [section 134](../1993/4-te-ture-whenua-maori-act-1993.md#DLM291297) of Te Ture Whenua Maori Act 1993, after an application by an RFR landowner under [section 41(1)(e)](../1981/35-public-works-act-1981.md#DLM46068) of the Public Works Act 1981.
 
 <a id="DLM3562856"></a>
 
@@ -2457,6 +2477,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
