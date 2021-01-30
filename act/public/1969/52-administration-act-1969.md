@@ -9,9 +9,9 @@ assent: "1969-10-02"
 
 # Administration Act 1969
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2019-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/52-administration-act-1969.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1969/52-administration-act-1969.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1969/52-administration-act-1969.md) · [Official version](https://www.legislation.govt.nz/act/public/1969/52/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2019
+**Version as at:** 30 January 2021
 
 **Assent:** 2 October 1969
 
@@ -53,6 +53,8 @@ An Act to consolidate and amend certain enactments relating to the administratio
 
 **estate** means real and personal property of every kind, including things in action
 
+**full age** means 18 years or older
+
 **goods** has the same meaning as in the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
 
 **hire purchase agreement** means an agreement under which goods are let or hired with an option to purchase and an agreement for the purchase of goods by instalment payments (whether the agreement describes the payments as rent or hire or otherwise) under which the person who agrees to purchase the goods is given possession of them before the total amount payable has been paid; and—
@@ -66,6 +68,8 @@ An Act to consolidate and amend certain enactments relating to the administratio
 
 **Maori** means a Maori within the meaning of [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881)
 
+**minor** means a person who is under 18 years, and **minority** has a corresponding meaning
+
 **personal chattels**, in relation to any person who has died, means all vehicles, boats, and aircraft and their accessories, garden effects, horses, stable furniture and effects, domestic animals, plate, plated articles, linen, china, glass, books, pictures, prints, furniture, jewellery, articles of household or personal use or ornament, musical and scientific instruments and apparatus, wines, liquors, and consumable stores, which immediately before his or her death were owned by him or her or in which immediately before his or her death he or she had an interest as debtor under a security interest as defined in the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599), or as purchaser under a hire purchase agreement; but does not include any chattels used exclusively or principally at the death of the deceased for business purposes or money or securities for money
 
 **real estate** means lands, tenements, and hereditaments, corporeal or incorporeal, and whether in possession, reversion, remainder, or expectancy; and any estate or interest in them or any of them, whether freehold or chattel interests; and any possibility, right, or title of entry or action in or concerning them or any of them
@@ -77,6 +81,8 @@ An Act to consolidate and amend certain enactments relating to the administratio
 **securities** includes stocks, funds, shares, and convertible notes
 
 **surviving de facto partner**, in relation to a deceased person, means a person who was living in a de facto relationship with the deceased person at the date of his or her death
+
+**testamentary expense** includes any fee or amount that is payable to a trustee in respect of the administration of the estate of a deceased person
 
 **trustee company** means a trustee company within the meaning of the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179)
 
@@ -94,14 +100,17 @@ References to a child or issue living at the death of any person include a child
 
 - Section 2(1) **court**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) **de facto relationship**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) **full age**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) **goods**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **hire purchase agreement**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **Maori**: amended, on 1 July 1993, pursuant to [section 362(2)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM293026) of Te Ture Whenua Maori Act 1993 (1993 No 4).
+- Section 2(1) **minor**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) **personal chattels**: amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **personal chattels**: amended, on 1 May 2002, by [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639) of the Personal Property Securities Act 1999 (1999 No 126).
 - Section 2(1) **personal chattels**: amended, on 1 January 1971, by section 2 of the Administration Amendment Act 1970 (1970 No 45).
 - Section 2(1) **Registrar**: amended, on 1 April 1980, pursuant to [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md) of the Judicature Amendment Act 1979 (1979 No 124).
 - Section 2(1) **surviving de facto partner**: inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2001/6-administration-amendment-act-2001.md#DLM88121) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 2(1) **testamentary expense**: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 2(1) **trustee corporation**: amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 
 </details>
@@ -119,6 +128,39 @@ This Act shall bind the Crown.
 #### 4 Application of Parts 1, 2, and 4
 
 Except as otherwise provided in this Act, [Parts 1](#DLM392688), [2](#DLM393088), and [4](#DLM393338) shall apply in every case, whether the death occurred before or after the commencement of this Act.
+
+<a id="LMS447150"></a>
+
+#### 4A Age of majority
+
+(1) For the purposes of this Act and of a will, the age of majority is 18.
+
+(2) In a will, adult, child, full age, infant, infancy, minor, minority, full capacity, majority, and similar expressions must be read in accordance with subsection (1).
+
+(3) This section—
+
+- (a) overrides [section 4(1)](../1970/137-age-of-majority-act-1970.md#DLM396495) of the Age of Majority Act 1970; and
+- (b) is subject to any contrary intention in the will.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+<a id="LMS447151"></a>
+
+#### 4B Application of Trusts Act 2019
+
+(1) The duties incidental to the office of an administrator under this Act are taken to be express trusts for the purposes of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
+
+(2) The [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) applies, with any necessary modifications, to those trusts.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM392688"></a>
 
@@ -233,10 +275,7 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 164 (UK)
 
 (2) Where a testator by his or her will appoints a person who at his or her death is a minor who is not entitled to a grant of probate under subsection (3) to be an executor, the appointment shall not operate to transfer any interest in the estate of the deceased to the minor or to constitute him or her an administrator for any purpose, unless and until probate is granted to him or her under this section.
 
-(3) Where a testator by his or her will appoints a person who is a minor to be an executor, probate of the will may be granted to the person if, at the date of the grant,—
-
-- (a) the person has attained full age; or
-- (b) the person has attained the age of 18 years and is or has been married or in a civil union.
+(3) Where a testator by his or her will appoints a person who is a minor to be an executor, probate of the will may be granted to the person if, at the date of the grant, the person has attained full age.
 
 (4) A minor to whom probate is granted under paragraph (b) of subsection (3) shall have the same rights, powers, duties, and obligations as executor as he or she would have if he or she were of full age, and shall be liable accordingly for his or her acts and omissions as executor.
 
@@ -244,7 +283,7 @@ Supreme Court of Judicature (Consolidation) Act 1925 s 165 (UK)
 
 <details><summary>Amendment history</summary>
 
-- Section 9(3)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 4](../2005/4-administration-amendment-act-2005.md#DLM334749) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 9(3): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -614,13 +653,18 @@ The whole of the estate of every deceased person shall be assets in the hands of
 
 #### 28 Method of sale or lease
 
-The provisions of [sections 14 to 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 shall, so far as they are applicable and with any necessary modifications, apply to any sale or lease under [sections 26](#DLM392837) and [27](#DLM392838) as if the sale or lease were under the said [sections 14 to 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956:
+(1) An administrator exercising a power to sell or lease an estate or part of an estate under [section 26](#DLM392837) or [27](#DLM392838) has all of the powers necessary to give effect to the sale or lease.
 
-provided that nothing in this section shall restrict the term of any lease which may be granted under [section 26](#DLM392837):
+(2) However,—
 
-provided also that land of any value may be sold or leased under [section 26](#DLM392837), or may be sold under [section 27](#DLM392838) without the consent of the court.
+- (a) nothing in this section restricts the term of a lease granted under [section 26](#DLM392837); and
+- (b) land of any value may be sold or leased under [section 26](#DLM392837) or sold under [section 27](#DLM392838) without the consent of the court.
 
-1952 No 56 ss 14, 15
+<details><summary>Amendment history</summary>
+
+- Section 28: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM392840"></a>
 
@@ -922,9 +966,9 @@ provided that nothing in this subsection shall restrict the provisions in subsec
 
 (1) In any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust and there is nothing in any Act to prevent the distribution from being disturbed, the court may—
 
-- (a) make, subject to such terms and conditions as it thinks fit, in respect of any interest in any such assets that is for the time being retained by the person to whom those assets were distributed or his or her administrator or any person who has received any interest in those assets from either of them otherwise than in good faith and for full valuable consideration, any order to which [section 47](#DLM392877) applies, or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or an order requiring the transfer or payment of any such interest in any such assets to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets:
-- (b) order that any person to whom any assets were so distributed or his or her administrator shall pay to any applicant for an order to which [section 47](#DLM392877) applies or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets a sum not exceeding the net value of the assets at the date of distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
-- (c) order that any person who has received any interest in any such assets from the person to whom they were distributed or his or her administrator, otherwise than in good faith and for full valuable consideration, shall pay to any applicant for an order to which [section 47](#DLM392877) applies, or for an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, or to the administrator of the deceased or the trustee, or to any person who in accordance with any enactment or rule of law has a right to follow the assets, a sum not exceeding the net value of that interest at the date of the distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
+- (a) make, subject to such terms and conditions as it thinks fit, in respect of any interest in any such assets that is for the time being retained by the person to whom those assets were distributed or his or her administrator or any person who has received any interest in those assets from either of them otherwise than in good faith and for full valuable consideration, any order to which [section 47](#DLM392877) applies, or an order on any claim to which [section 79](../2019/38-trusts-act-2019.md#DLM7382982) of the Trusts Act 2019 applies, or an order requiring the transfer or payment of any such interest in any such assets to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets:
+- (b) order that any person to whom any assets were so distributed or his or her administrator shall pay to any applicant for an order to which [section 47](#DLM392877) applies or for an order on any claim to which [section 79](../2019/38-trusts-act-2019.md#DLM7382982) of the Trusts Act 2019 applies, or to the administrator of the deceased or the trustee or to any person who in accordance with any enactment or rule of law has a right to follow the assets a sum not exceeding the net value of the assets at the date of distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
+- (c) order that any person who has received any interest in any such assets from the person to whom they were distributed or his or her administrator, otherwise than in good faith and for full valuable consideration, shall pay to any applicant for an order to which [section 47](#DLM392877) applies, or for an order on any claim to which [section 79](../2019/38-trusts-act-2019.md#DLM7382982) of the Trusts Act 2019 applies, or to the administrator of the deceased or the trustee, or to any person who in accordance with any enactment or rule of law has a right to follow the assets, a sum not exceeding the net value of that interest at the date of the distribution, or in a case where full valuable consideration has not been given a sum not exceeding the amount by which that net value exceeds the value of the consideration at that date, together (if the court thinks equitable) with interest thereon from that date until the date of the order at such rate as the court may specify:
 - (d) in making any such order fix such terms and conditions as the court thinks fit, and for the purpose of giving effect to any such order, make such further order as it thinks fit.
 
 (2) The remedies given to any person by subsection (1) are in addition to all other rights and remedies (if any) available to that person, and nothing in that subsection shall restrict any such other rights and remedies.
@@ -940,9 +984,18 @@ provided that nothing in this subsection shall restrict the provisions in subsec
 
 provided that, with the special leave of the court, the application may be heard by the court on an application made within the time within which the applicant could have enforced his or her claim in respect of the estate with special leave of the court if the assets had not been distributed.
 
-(4) Notwithstanding anything to the contrary in subsection (3), in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust, and any person who is entitled to apply for an order under subsection (1) has, within the time specified in the said subsection (3), made an application to the court for any order to which [section 47](#DLM392877) applies or an order on any claim to which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies, and that person was not aware of the distribution at the time when he or she made that application, that person, or any other person on whose behalf that application is deemed to be made, may apply to the court under the said subsection (1), and the application may be heard by the court after the expiration of the period prescribed by the said subsection (3) if it is made within 6 months after the date on which that person first became aware of the distribution.
+(4) Notwithstanding anything to the contrary in subsection (3), in any case where an administrator or trustee has made a distribution of any assets forming part of the estate of any deceased person or subject to any trust, and any person who is entitled to apply for an order under subsection (1) has, within the time specified in the said subsection (3), made an application to the court for any order to which [section 47](#DLM392877) applies or an order on any claim to which [section 79](../2019/38-trusts-act-2019.md#DLM7382982) of the Trusts Act 2019 applies, and that person was not aware of the distribution at the time when he or she made that application, that person, or any other person on whose behalf that application is deemed to be made, may apply to the court under the said subsection (1), and the application may be heard by the court after the expiration of the period prescribed by the said subsection (3) if it is made within 6 months after the date on which that person first became aware of the distribution.
 
 1952 No 56 s 30B(1)–(4); 1960 No 100 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 49(1)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 49(1)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 49(1)(c): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 49(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM392885"></a>
 
@@ -1323,9 +1376,15 @@ Nothing in [section 65](#DLM393030) shall prevent any person to whom the money t
 
 #### 68 Bondsmen and sureties deemed to be trustees
 
-Every person who, in the capacity of bondsman or surety for another, receives money or other property belonging to the estate of any deceased person shall be deemed to be a trustee within the meaning of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) in respect of that money or property, and may under that Act apply for relief and to be discharged from the custody of the money or property.
+Every person who, in the capacity of bondsman or surety for another, receives money or other property belonging to the estate of any deceased person shall be deemed to be a trustee within the meaning of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) in respect of that money or property, and may under that Act apply for relief and to be discharged from the custody of the money or property.
 
 1952 No 56 s 44
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM393074"></a>
 
@@ -1629,11 +1688,11 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 (1) Where under this Act the estate of an intestate, or any part thereof, is directed to be held on the statutory trusts for the issue of the intestate, the same shall be held upon the following trusts, namely:
 
-- (a) in trust, in equal shares if more than 1, for all or any children or child of the intestate, living at the death of the intestate, who attain full age or marry or enter into a civil union under that age, and for all or any of the issue living at the death of the intestate who attain full age or marry or enter into a civil union under that age of any child of the intestate who predeceases the intestate, the said issue to take through all degrees, according to their stocks, in equal shares if more than 1, the share which their parent would have taken if living at the death of the intestate, and so that no issue shall take whose parent takes an absolutely vested interest:
+- (a) in trust, in equal shares if more than 1, for all or any children or child of the intestate, living at the death of the intestate, who attain full age, and for all or any of the issue living at the death of the intestate who attain full age of any child of the intestate who predeceases the intestate, the said issue to take through all degrees, according to their stocks, in equal shares if more than 1, the share which their parent would have taken if living at the death of the intestate, and so that no issue shall take whose parent takes an absolutely vested interest:
 
-  provided that if any person capable of taking under this paragraph (including this proviso) dies before taking an absolutely vested interest leaving any child or children who shall be living at the expiration of 21 years from the death of the intestate or who shall sooner attain full age or marry or enter into a civil union under that age, that child or those children shall take, in equal shares if more than 1, the share which his, her, or their parent would have taken if he or she had not so died:
+  provided that if any person capable of taking under this paragraph (including this proviso) dies before taking an absolutely vested interest leaving any child or children who shall be living at the expiration of 21 years from the death of the intestate or who shall sooner attain full age, that child or those children shall take, in equal shares if more than 1, the share which his, her, or their parent would have taken if he or she had not so died:
 
-- (b) the statutory power of advancement, and the statutory provisions which relate to maintenance, education, and benefit, and the accumulation of surplus income, shall apply, and when a person becomes entitled to a vested share or interest under the statutory trusts, that person shall be entitled on attaining the age of 18 years or sooner marrying or entering into a civil union to give a valid receipt for his or her share or interest:
+- (b) the statutory power of advancement, and the statutory provisions which relate to maintenance, education, and benefit, and the accumulation of surplus income, shall apply, and when a person becomes entitled to a vested share or interest under the statutory trusts, that person shall be entitled on attaining the age of 18 years to give a valid receipt for his or her share or interest:
 - (c) the administrator may permit any minor who has a vested or contingent interest in any personal chattels to have the use and enjoyment of the chattels in such manner and subject to such conditions (if any) as the administrator may consider reasonable, and without being liable to account for any consequential loss.
 
 (2) If the trusts in favour of the issue of the intestate fail by reason of no child or other issue attaining an absolutely vested interest—
@@ -1650,9 +1709,9 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 
 <details><summary>Amendment history</summary>
 
-- Section 78(1)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 78(1)(a) proviso: amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(1)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
-- Section 78(1)(b): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 9(2)](../2005/4-administration-amendment-act-2005.md#DLM334755) of the Administration Amendment Act 2005 (2005 No 4).
+- Section 78(1)(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 78(1)(a) proviso: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 78(1)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 78(2)(d): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 78(2)(e): inserted, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 9](../2001/6-administration-amendment-act-2001.md#DLM88136) of the Administration Amendment Act 2001 (2001 No 6).
 
@@ -1674,7 +1733,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 - (a) as including a reference to a beneficial interest acquired by virtue of the exercise by the will of a general power of appointment, but not a special power of appointment:
 - (b) as not including a reference to a beneficial interest in any personal chattels.
 
-(4) For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
+(4) For the purposes of the foregoing provisions of this section the administrator may ascertain and fix the value of the said beneficial interest, and no action shall lie against the administrator if he or she distributes the estate in accordance with the value that he or she has honestly and reasonably so fixed.
 
 1952 No 56 s 59; 1965 No 43 s 5
 
@@ -1685,6 +1744,7 @@ Nothing in [section 77](#DLM393303) affects [section 26](../1980/94-family-proce
 - Section 79(2): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
 - Section 79(2)(a): amended, on 26 April 2005 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2005/4-administration-amendment-act-2005.md#DLM334756) of the Administration Amendment Act 2005 (2005 No 4).
 - Section 79(2)(a): amended, on 1 February 2002 (applying only in respect of the estates of persons who die on or after that date), by [section 10](../2001/6-administration-amendment-act-2001.md#DLM88137) of the Administration Amendment Act 2001 (2001 No 6).
+- Section 79(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2042,6 +2102,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Social Security Act 2018 (2018 No 32): [section 459](../2018/32-social-security-act-2018.md#DLM6784038)
 
