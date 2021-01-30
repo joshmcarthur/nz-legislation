@@ -9,15 +9,13 @@ assent: "1905-09-07"
 
 # Timaru Borough Drainage, Sewerage, and Loans Act 1905
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/5/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/1905/5-timaru-borough-drainage-sewerage-and-loans-act-1905.md) · [Official version](https://www.legislation.govt.nz/act/local/1905/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 30 January 2021
 
 **Assent:** 7 September 1905
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint. See the notes at the end of this reprint for further details.
 
 An Act to make Provision for the Drainage and Sewerage of the Borough of Timaru, and for other Purposes.
 
@@ -687,11 +685,11 @@ Provided that such appeal shall be commenced within 1 month from the date of the
 
 #### 60 Investment of sinking funds
 
-Notwithstanding anything contained in any other Act, the Council may invest its sinking funds in such securities as defined in the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any amendment thereof.
+Notwithstanding anything contained in any other Act, the Council may invest its sinking funds in accordance with the [Trusts Act 2019](../../public/2019/38-trusts-act-2019.md#DLM7382802).
 
 <details><summary>Amendment history</summary>
 
-- A reference to the Trustee Act 1908 was substituted, as from 4 August 1908, for a reference to the Trustee Act 1883 pursuant to section 1(2) Trustee Act 1908 (1908 No 200). That reference was in turn substituted, as from 1 January 1957, by a reference to the Trustee Act 1956 pursuant to [section 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) Trustee Act 1956. (1956 No 61)
+- Section 60: amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -790,18 +788,18 @@ Provided, however, that the Council shall not be liable to make any refunds for 
 
 At the meeting of ratepayers held under the provisions of section nine of the Local Bodies Loans Act 1901, a plan of the proposed works, including the position of the outfalls and form of construction thereof, shall be exhibited.
 
-**Notes**
+**Reprint notes**
 
 ### 1 General
 
-This is an eprint of the Timaru Borough Drainage, Sewerage, and Loans Act 1905. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
+This is a reprint of the Timaru Borough Drainage, Sewerage, and Loans Act 1905 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+### 2 About this reprint
 
-### 2 About this eprint
+This reprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+### 3 Amendments incorporated in this reprint
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
