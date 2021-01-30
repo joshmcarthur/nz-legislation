@@ -9,9 +9,9 @@ assent: "2018-06-26"
 
 # Heretaunga Tamatea Claims Settlement Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/14/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/14-heretaunga-tamatea-claims-settlement-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/14/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 26 June 2018
 
@@ -88,7 +88,7 @@ This Act binds the Crown.
   - (i) the effect of the settlement of the historical claims on the jurisdiction of a court, tribunal, or other judicial body in respect of the historical claims; and
   - (ii) a consequential amendment to the [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367); and
   - (iii) the effect of the settlement on certain memorials; and
-  - (iv) the exclusion of the law against perpetuities; and
+  - (iv) the exclusion of the limit on the duration of a trust; and
   - (v) access to the deed of settlement.
 
 (3) [Part 2](#DLM7317738) provides for cultural redress, including—
@@ -115,6 +115,12 @@ This Act binds the Crown.
 - (d) [Schedule 4](#DLM7318007) describes the overlay areas to which the overlay classification applies:
 - (e) [Schedule 5](#DLM7318009) describes the cultural redress properties:
 - (f) [Schedule 6](#DLM7318014) sets out provisions that apply to notices given in relation to RFR land.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(2)(g)(iv): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 ### Summary of historical account, acknowledgements, and apology of the Crown
 
@@ -683,16 +689,24 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM7317736"></a>
 
-#### 19 Rule against perpetuities does not apply
+#### 19 Limit on duration of trusts does not apply
 
-(1) The rule against perpetuities and the provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md)—
+(1) A limit on the duration of a trust in any rule of law, and a limit in the provisions of any Act, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019,—
 
 - (a) do not prescribe or restrict the period during which—
   - (i) the Heretaunga Tamatea Settlement Trust may exist in law; or
   - (ii) the trustees may hold or deal with property or income derived from property; and
 - (b) do not apply to a document entered into to give effect to the deed of settlement if the application of that rule or the provisions of that Act would otherwise make the document, or a right conferred by the document, invalid or ineffective.
 
-(2) However, if the Heretaunga Tamatea Settlement Trust is, or becomes, a charitable trust, the application (if any) of the rule against perpetuities or of any provision of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) to that trust must be determined under the general law.
+(2) However, if the Heretaunga Tamatea Settlement Trust is, or becomes, a charitable trust, the trust may continue indefinitely under [section 16(6)(a)](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 19(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 19(2): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM7317737"></a>
 
@@ -2927,3 +2941,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
