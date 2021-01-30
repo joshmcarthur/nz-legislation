@@ -9,9 +9,9 @@ assent: "2003-12-10"
 
 # Masterton District Council (Montfort Trimble Foundation) Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/5/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/local/2003/5-masterton-district-council-montfort-trimble-foundation-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/local/2003/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 January 2021
 
 **Assent:** 10 December 2003
 
@@ -244,7 +244,13 @@ The powers of the Board are not affected by a vacancy in the membership of the B
 
 #### 18 Right of member to apply to High Court for directions
 
-A member may apply to the High Court for directions under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 as if the member were a trustee.
+A member may apply to the High Court for directions under [section 133](../../public/2019/38-trusts-act-2019.md#DLM7383060) of the Trusts Act 2019 as if the member were a trustee.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 30 January 2021, by [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM88356"></a>
 
@@ -469,7 +475,7 @@ Subject to the provisions of this Act, the Board may regulate its own procedure.
 
 [s 3](#DLM88314)
 
-![Image](5-masterton-district-council-montfort-trimble-foundation-act-2003/mastertonsch2.jpg)
+![Black and white diagram showing the Foundation district](5-masterton-district-council-montfort-trimble-foundation-act-2003/mastertonsch2.jpg)
 
 **Reprints notes**
 
@@ -486,5 +492,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../../public/2019/38-trusts-act-2019.md#DLM7383110)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../../public/2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
