@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Ngāti Tūrangitukua Claims Settlement Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/118/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/118-ngati-turangitukua-claims-settlement-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/118/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 14 October 1999
 
@@ -386,9 +386,16 @@ In this Act, unless the context otherwise requires,—
 
 <a id="DLM44480"></a>
 
-#### 14 Rule against perpetuities not to apply
+#### 14 Limit on duration of trusts does not apply
 
-The rule against perpetuities or any relevant provisions of the [Perpetuities Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/47-perpetuities-act-1964.md) do not apply to any document entered into to give effect to the settlement, if the application of that rule or the provisions of that Act would otherwise make the document invalid or ineffective.
+No rule of law or provisions of an Act limiting the duration of a trust, including [section 16](../2019/38-trusts-act-2019.md#DLM7382883) of the Trusts Act 2019, apply to any document entered into to give effect to the settlement, if the application of that rule or the provisions of that Act would otherwise make the document invalid or ineffective.
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 14: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM44481"></a>
 
@@ -936,6 +943,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
