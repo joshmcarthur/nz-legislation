@@ -9,9 +9,9 @@ assent: "1988-12-13"
 
 # Bank of New Zealand Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/172/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/172-bank-of-new-zealand-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/172/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 January 2021
 
 **Assent:** 13 December 1988
 
@@ -184,7 +184,13 @@ The person or persons holding office as the auditors of the Bank immediately bef
 
 #### 11 Trustee investment
 
-On and after the appointed day shares in the capital of the Bank shall, for the purposes of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), be investments in which a trustee may invest trust funds.
+<details><summary>Amendment history</summary>
+
+- Section 11: repealed, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM139220"></a>
 
@@ -226,6 +232,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Bank of New Zealand Amendment Act 1989 (1989 No 53)
 
