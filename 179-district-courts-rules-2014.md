@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Court Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2020-12-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 December 2020
+**Version as at:** 30 January 2021
 
 **Former title:** District Courts Rules 2014
 
@@ -36,7 +36,7 @@ These rules are administered by the Ministry of Justice.
 
 </details>
 
-Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the Admiralty Act 1973, [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the Arbitration Act 1996, [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the Harassment Act 1997, [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the Construction Contracts Act 2002, and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the Local Government Act 2002, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to the jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)), with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (of whom at least 1 was a District Court Judge), makes the following rules.
+Pursuant to [section 122](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), [section 11](../../../act/public/1973/119-admiralty-act-1973.md#DLM411666) of the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), [section 16](../../../act/public/1996/99-arbitration-act-1996.md#DLM405706) of the [Arbitration Act 1996](../../../act/public/1996/99-arbitration-act-1996.md#DLM403276), [section 42](../../../act/public/1997/92-harassment-act-1997.md#DLM417794) of the [Harassment Act 1997](../../../act/public/1997/92-harassment-act-1997.md#DLM417077), [section 81](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163488) of the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058), and [section 213](../../../act/public/2002/84-local-government-act-2002.md#DLM173888) of the [Local Government Act 2002](../../../act/public/2002/84-local-government-act-2002.md#DLM170872), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and (in relation to the jurisdiction conferred by the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the [Admiralty Act 1973](../../../act/public/1973/119-admiralty-act-1973.md#DLM411612), or the [Construction Contracts Act 2002](../../../act/public/2002/46-construction-contracts-act-2002.md#DLM163058)), with the concurrence of the Chief District Court Judge and at least 2 members of the Rules Committee established under [section 51B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (of whom at least 1 was a District Court Judge), makes the following rules.
 
 **Rules**
 
@@ -8475,9 +8475,15 @@ A person claiming as a creditor, next of kin, or otherwise must file a statement
 
 (1) A person who does not prove a claim within the advertised time is excluded from the benefit of the judgment or order directing accounts or inquiries.
 
-(2) Subclause (1) is subject to [sections 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), [76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md), and [76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(2) [Sections 135](../../../act/public/2019/38-trusts-act-2019.md#DLM7383062) and [136](../../../act/public/2019/38-trusts-act-2019.md#DLM7383063) of the Trusts Act 2019 override subclause (1).
 
 [HCR 16.28](../2016/225-high-court-rules-2016.md#DLM6952223)
+
+<details><summary>Amendment history</summary>
+
+- Rule 16.27(2): replaced, on 30 January 2021, by [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM4890419"></a>
 
@@ -19071,6 +19077,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Arms Legislation Act 2020 (2020 No 23): [section 109](../../../act/public/2020/23-arms-legislation-act-2020.md#LMS256877)
 
 [District Court (Contempt of Court) Amendment Rules 2020](../2020/123-district-court-contempt-of-court-amendment-rules-2020.md#LMS355385) (LI 2020/123)
+
+Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
 [District Court Amendment Rules 2019](../2019/151-district-court-amendment-rules-2019.md#LMS214535) (LI 2019/151)
 
