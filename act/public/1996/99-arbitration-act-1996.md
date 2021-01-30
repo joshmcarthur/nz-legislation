@@ -9,9 +9,9 @@ assent: "1996-09-02"
 
 # Arbitration Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2019-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/99-arbitration-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/99-arbitration-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/99-arbitration-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/99/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2019
+**Version as at:** 30 January 2021
 
 **Assent:** 2 September 1996
 
@@ -169,6 +169,20 @@ If it still has to be agreed or determined whether the place of arbitration will
 <details><summary>Amendment history</summary>
 
 - Section 10(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS447105"></a>
+
+#### 10A Arbitration of trust matters
+
+(1) If an arbitration relates to a trust matter, [sections 142 to 148](../2019/38-trusts-act-2019.md#DLM7383075) of the Trusts Act 2019 apply to the arbitration.
+
+(2) In this section, **trust matter** has the same meaning as matter in [section 142](../2019/38-trusts-act-2019.md#DLM7383075) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 10A: inserted, on 30 January 2021, by [section 164](../2019/38-trusts-act-2019.md#LMS102074) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2007,6 +2021,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 164](../2019/38-trusts-act-2019.md#LMS102074)
 
 [Arbitration Amendment Act 2019](../2019/14-arbitration-amendment-act-2019.md#DLM7153600) (2019 No 14)
 
