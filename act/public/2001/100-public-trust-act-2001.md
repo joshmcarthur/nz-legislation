@@ -9,9 +9,9 @@ assent: "2001-12-14"
 
 # Public Trust Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/100-public-trust-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/100-public-trust-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/100-public-trust-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/100/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 30 January 2021
 
 **Assent:** 14 December 2001
 
@@ -177,7 +177,7 @@ and **trustee** has a corresponding meaning.
 
 #### 6 Relationship between this Act and other Acts and instruments
 
-(1) The provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) and the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) are to be read and applied—
+(1) The provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) and the [Administration Act 1969](../1969/52-administration-act-1969.md#DLM392629) are to be read and applied—
 
 - (a) so as not to affect any of the express provisions of this Act; and
 - (b) as subordinate to the provisions of this Act.
@@ -204,6 +204,7 @@ and **trustee** has a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 6(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 6(5): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -881,9 +882,15 @@ Public Trust is to invest all capital money and estate money held by it in 1 or 
 
 #### 49 Investment of common fund
 
-Money in the common fund must be invested in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, except as otherwise provided by this Act.
+Money in the common fund must be invested in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), except as otherwise provided by this Act.
 
 1957 No 36 s 32(1), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 49: amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM123764"></a>
 
@@ -1035,7 +1042,7 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
 
 #### 59 Separate investments of estate money
 
-(1) Public Trust may, at its discretion, separately invest any estate money on account of the estate in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds, rather than including it in the common fund.
+(1) Public Trust may, at its discretion, separately invest any estate money on account of the estate in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802), rather than including it in the common fund.
 
 (2) Subsection (1) does not authorise an investment if the making of that investment, or an investment of that class, is expressly forbidden by—
 
@@ -1053,6 +1060,7 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
 
 <details><summary>Amendment history</summary>
 
+- Section 59(1): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 - Section 59(3)(b): substituted, on 10 September 2008, by [section 14(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404054) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
 </details>
@@ -1066,13 +1074,19 @@ Nothing in this Act confers on any person acting jointly with Public Trust any r
 (2) Public Trust must invest such money—
 
 - (a) in accordance with any powers or directions as to its investment contained in the instrument (if any) governing the trust; or
-- (b) to the extent that they are applicable, in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+- (b) to the extent that it is applicable, in accordance with the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (3) Immediately upon receipt of such money, Public Trust must make all reasonable efforts to invest it in accordance with subsection (2).
 
 (4) If the whole of the money cannot be so invested within 1 calendar month of its receipt, then, despite subsection (2) and the express prohibition, Public Trust may temporarily place the money in the common fund pending its investment elsewhere.
 
 1957 No 36 s 31(1), (3), (4)
+
+<details><summary>Amendment history</summary>
+
+- Section 60(2)(b): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM123776"></a>
 
@@ -1136,16 +1150,19 @@ On any investment being so transferred, it ceases to belong to the estate that f
 
 #### 64 Investment of group investment funds
 
-(1) The funds of a group investment fund must be invested, as determined by Public Trust at the time the fund is established,—
-
-- (a) in any class or classes of investments authorised by the instrument (if any) creating the trust under which the money is held (whether or not those investments meet the requirements of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds); or
-- (b) in accordance with the provisions of the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) as to the investment of trust funds.
+(1) Public Trust must invest the funds of a group investment fund in accordance with the terms of the instrument (if any) creating the trust under which the money is held and the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802).
 
 (2) Any profit or loss upon the realisation of any investment in a group investment fund is to be credited or debited to the group investment fund.
 
 (3) Investments from a group investment fund are not to be made on account of or belong to any particular estate, but Public Trust must keep an account showing at all times the entitlement of each estate in the fund.
 
 1957 No 36 s 42A(2), (7), (10)
+
+<details><summary>Amendment history</summary>
+
+- Section 64(1): replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM123781"></a>
 
@@ -1298,16 +1315,25 @@ Where any investments and funds comprising a group investment fund are employed 
 
 #### 73 Examination of group investment funds
 
-[Section 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 applies in respect of the examination of a group investment fund as if it were an estate, except that—
+(1) A solicitor or an accountant authorised in writing by an interested person is entitled to examine at any reasonable time the accounts, books, and vouchers of the group investment fund that relate to—
 
-- (a) an examination made under that section is to be restricted to an examination of—
-  - (i) the investments and funds comprising the group investment fund; and
-  - (ii) the income of the fund; and
-  - (iii) the expenses and management fees payable out of the fund; and
-  - (iv) the proportion to which the person who required the examination, or the estate in which the person is a beneficiary, is entitled; and
-- (b) access to Public Trust's accounts, books, and vouchers is restricted accordingly.
+- (a) the investments and funds comprising the group investment fund; and
+- (b) the income of the fund; and
+- (c) the expenses and management fees payable out of the fund; and
+- (d) the proportion to which the person who required the examination, or the estate in which the person is a beneficiary, is entitled.
 
-1957 No 36 s 42F
+(2) In this section, **interested person** means a person who has—
+
+- (a) an entitlement in the group investment fund; or
+- (b) an interest in an estate that has an entitlement in the fund.
+
+1956 No 61 [s 83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); 2001 No 100 [s 73](#DLM123792)
+
+<details><summary>Amendment history</summary>
+
+- Section 73: replaced, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM123793"></a>
 
@@ -1690,10 +1716,16 @@ Where Public Trust is acting jointly with another person in any office or positi
 
 Nothing in this Part restricts the operation of—
 
-- (a) [section 46(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956 (which imposes a duty on Public Trust to act as trustee in certain cases); or
+- (a) [section 114(4)](../2019/38-trusts-act-2019.md#DLM7383031) of the Trusts Act 2019 (which imposes a duty on Public Trust to act as trustee in certain cases); or
 - (b) [section 63](../1969/52-administration-act-1969.md#DLM393013) of the Administration Act 1969 (which prevents the granting of administration to companies other than trustee companies).
 
 1957 No 36 s 43(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 92(a): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM124015"></a>
 
@@ -1922,8 +1954,8 @@ On application by Public Trust, the court may make an order vesting in Public Tr
 - (g) in the case of land, cut and gather crops growing or situated on the land, or erect or contribute to the erection of any dividing or boundary fences:
 - (h) exercise any power of sale or other powers or rights conferred upon the owner by any mortgage, lease, enactment, or instrument:
 - (i) in the name of the owner, or in Public Trust's own name, bring any action or other proceeding relating to the property, and defend, confess, compromise, or submit to judgment in any action, claim, demand, or proceeding touching the property:
-- (j) exercise as if it were the trustee of the property all powers that, as trustee, it could exercise without court consent under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment or law:
-- (k) exercise in respect of the property all other powers that may be conferred on it by the court (whether or not powers that could be conferred on a trustee under the [Trustee Act 1956](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) or any other enactment or law):
+- (j) exercise as if it were the trustee of the property all powers that, as trustee, it could exercise without court consent under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other enactment or law:
+- (k) exercise in respect of the property all other powers that may be conferred on it by the court (whether or not powers that could be conferred on a trustee under the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) or any other enactment or law):
 - (l) pay or retain expenditure incurred by it as manager of the property and fees, remuneration, and charges in accordance with [sections 122 to 125](#DLM124053).
 
 (2) Any money that Public Trust wishes to raise for the purpose of exercising its powers under this section may be advanced from the common fund or borrowed from any other source.
@@ -1933,6 +1965,8 @@ On application by Public Trust, the court may make an order vesting in Public Tr
 <details><summary>Amendment history</summary>
 
 - Section 103(1)(b)(i): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 103(1)(j): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+- Section 103(1)(k): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
 
 </details>
 
@@ -2342,9 +2376,15 @@ If, under this Act or any other enactment, Public Trust is directed to make a pa
 - (a) the claim is barred on the expiry of that period, and the money, chattels, or things become irrecoverable; and
 - (b) Public Trust may proceed to administer and distribute the estate disregarding the claim.
 
-(4) The powers given by this section are in addition to the powers conferred by [section 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956.
+(4) The powers given by this section are in addition to the powers conferred by [section 135](../2019/38-trusts-act-2019.md#DLM7383062) of the Trusts Act 2019.
 
 1957 No 36 s 105
+
+<details><summary>Amendment history</summary>
+
+- Section 127(4): amended, on 30 January 2021, by [section 161](../2019/38-trusts-act-2019.md#DLM7383110) of the Trusts Act 2019 (2019 No 38).
+
+</details>
 
 <a id="DLM124059"></a>
 
@@ -2887,7 +2927,7 @@ A transferred employee is not entitled to receive any payment or any other benef
 
 #### 164 Contributors to Government Superannuation Fund
 
-(1) A transferred employee who, immediately before the appointed day, was a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Act 1956 is, for the purposes of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of Public Trust.
+(1) A transferred employee who, immediately before the appointed day, was a contributor to the Government Superannuation Fund under Part 2 or Part 2A of the Government Superannuation Act 1956 is, for the purposes of that Act, to be treated as if he or she were employed in the Government service so long as that person continues to be an employee of Public Trust.
 
 (2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the transferred employee in all respects as if that employee's service as an employee with Public Trust were Government service.
 
@@ -3557,6 +3597,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
 Land Transfer Act 2017 (2017 No 30): [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493)
 
