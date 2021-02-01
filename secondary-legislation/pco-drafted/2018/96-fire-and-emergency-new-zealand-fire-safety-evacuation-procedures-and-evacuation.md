@@ -10,9 +10,9 @@ gazetted: "2018-05-31"
 
 # Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2020-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/96-fire-and-emergency-new-zealand-fire-safety-evacuation-procedures-and-evacuation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/96/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 September 2020
+**Version as at:** 1 February 2021
 
 Patsy Reddy, Governor-General
 
@@ -506,23 +506,39 @@ An evacuation scheme for a building must—
 
 (4) FENZ may act under subclause (3) only if FENZ is satisfied that there are reasonable grounds to believe that the evacuation scheme for the building no longer complies with these regulations.
 
-(5) Despite subclause (1)(a), the owner of a building is not required to undertake trial evacuations of the building’s occupants while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
+(5) Despite subclause (1)(a), if a building is designated a managed isolation or quarantine facility, the owner of the building is not required to undertake trial evacuations of the building’s occupants while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
 
-(6) For the purposes of calculating the interval of not more than 6 months referred to in subclause (1)(a), any days when the COVID-19 Notice is in force must be excluded.
+(6) Despite subclause (1)(a), for buildings other than the type of building referred to in subclause (5), the owner of a building is not required to undertake trial evacuations of the building’s occupants while—
 
-(7) This subclause and subclauses (5) and (6) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+- (a) the COVID-19 Notice is in force; and
+- (b) physical distancing requirements are in place for the area in which the building is located.
 
-2021-09-22
+(7) For the purposes of calculating the intervals of not more than 6 months referred to in subclause (1)(a),—
+
+- (a) if a building is designated a managed isolation or quarantine facility, any days when the COVID-19 Notice is in force must be excluded:
+- (b) for buildings other than the type of building referred to in subclause (5), any days when both the COVID-19 Notice is in force and the physical distancing requirements referred to in subclause (6)(b) are in place must be excluded.
+
+(8) This subclause and subclauses (5) to (7) and (9) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+
+(9) In this regulation,—
+
+**managed isolation or quarantine facility** has the meaning given in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+**physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
+
+2022-03-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (5) to (7) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
+Subclauses (5) to (9) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
 
 <details><summary>Amendment history</summary>
 
-- Clause 29(5): inserted, on 22 May 2020, by [clause 4](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343188) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 29(6): inserted, on 22 May 2020, by [clause 4](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343188) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 29(7): inserted, on 22 May 2020, by [clause 4](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343188) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
+- Regulation 29(5): replaced, on 1 February 2021, by [regulation 4](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432697) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 29(6): replaced, on 1 February 2021, by [regulation 4](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432697) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 29(7): replaced, on 1 February 2021, by [regulation 4](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432697) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 29(8): inserted, on 1 February 2021, by [regulation 4](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432697) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 29(9): inserted, on 1 February 2021, by [regulation 4](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432697) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
 
 </details>
 
@@ -581,23 +597,39 @@ In a trial evacuation, persons who require particular assistance and persons und
 - (b) the use of any firefighting equipment in the building; and
 - (c) the use of any emergency equipment in the building for assisting persons who require particular assistance to evacuate the building.
 
-(3) Despite subclauses (1) and (2), the owner of a building is not required to implement an evacuation training programme while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
+(3) Despite subclauses (1) and (2), if a building is designated a managed isolation or quarantine facility, the owner of the building is not required to implement an evacuation training programme while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
 
-(4) For the purposes of calculating the interval of not more than 6 months referred to in subclause (2), any days when the COVID-19 Notice is in force must be excluded.
+(4) Despite subclauses (1) and (2), for buildings other than the type of building referred to in subclause (3), the owner of a building is not required to implement an evacuation training programme while—
 
-(5) This subclause and subclauses (3) and (4) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+- (a) the COVID-19 Notice is in force; and
+- (b) physical distancing requirements are in place for the area in which the building is located.
 
-2021-09-22
+(5) For the purposes of calculating the intervals of not more than 6 months referred to in subclause (2),—
+
+- (a) if a building is designated a managed isolation or quarantine facility, any days when the COVID-19 Notice is in force must be excluded:
+- (b) for buildings other than the type of building referred to in subclause (3), any days when both the COVID-19 Notice is in force and the physical distancing requirements referred to in subclause (4)(b) are in place must be excluded.
+
+(6) This subclause and subclauses (3) to (5) and (7) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+
+(7) In this regulation,—
+
+**managed isolation or quarantine facility** has the meaning given in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+**physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
+
+2022-03-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (3) to (5) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
+Subclauses (3) to (7) are revoked 6 months after the expiry or revocation of the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
 
 <details><summary>Amendment history</summary>
 
-- Clause 33(3): inserted, on 22 May 2020, by [clause 5](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343190) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 33(4): inserted, on 22 May 2020, by [clause 5](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343190) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 33(5): inserted, on 22 May 2020, by [clause 5](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343190) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
+- Regulation 33(3): replaced, on 1 February 2021, by [regulation 5](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432703) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 33(4): replaced, on 1 February 2021, by [regulation 5](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432703) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 33(5): replaced, on 1 February 2021, by [regulation 5](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432703) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 33(6): inserted, on 1 February 2021, by [regulation 5](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432703) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 33(7): inserted, on 1 February 2021, by [regulation 5](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432703) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
 
 </details>
 
@@ -621,23 +653,39 @@ Subclauses (3) to (5) are revoked 6 months after the expiry or revocation of The
 - (e) the full name and contact telephone number of the person responsible for the training of the permanent occupants; and
 - (f) the number of permanent occupants who have completed the programme in the 6-month period concerned, whether it was intial or refresher training in each case, and the results of their assessments.
 
-(4) Despite subclauses (1) and (2), the owner of a building is not required to notify FENZ of the evacuation training programme for the building while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
+(4) Despite subclauses (1) and (2), if a building is designated a managed isolation or quarantine facility, the owner of the building is not required to notify FENZ of the evacuation training programme for the building while the Epidemic Preparedness (COVID-19) Notice 2020 (the **COVID-19 Notice**) is in force.
 
-(5) For the purposes of calculating the 6-monthly interval referred to in subclause (2)(b), any days when the COVID-19 Notice is in force must be excluded.
+(5) Despite subclauses (1) and (2), for buildings other than the type of building referred to in subclause (4), the owner of a building is not required to notify FENZ of the evacuation training programme for the building while—
 
-(6) This subclause and subclauses (4) and (5) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+- (a) the COVID-19 Notice is in force; and
+- (b) physical distancing requirements are in place for the area in which the building is located.
 
-2021-09-22
+(6) For the purposes of calculating the 6-monthly intervals referred to in subclause (2)(b),—
+
+- (a) if a building is designated a managed isolation or quarantine facility, any days when the COVID-19 Notice is in force must be excluded:
+- (b) for buildings other than the type of building referred to in subclause (4), any days when both the COVID-19 Notice is in force and the physical distancing requirements referred to in subclause (5)(b) are in place must be excluded.
+
+(7) This subclause and subclauses (4) to (6) and (8) are revoked immediately after the expiry of the 6-month period that starts on the date on which the COVID-19 Notice expires or is revoked.
+
+(8) In this regulation,—
+
+**managed isolation or quarantine facility** has the meaning given in [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020
+
+**physical distancing requirements** means any requirements imposed under an enactment for people to stay physically distant from other people to prevent the outbreak or spread of COVID-19.
+
+2022-03-20
 
 [Fire and Emergency New Zealand (Fire Safety, Evacuation Procedures, and Evacuation Schemes) Regulations 2018](#LMS46331)
 
-Subclauses (4) to (6) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020 to 22 March 2021.
+Subclauses (4) to (8) are revoked 6 months after the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 2) 2021 (https://gazette.govt.nz/notice/id/2021-go2283) on 20 June 2021 to 20 September 2021.
 
 <details><summary>Amendment history</summary>
 
-- Clause 34(4): inserted, on 22 May 2020, by [clause 6](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343192) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 34(5): inserted, on 22 May 2020, by [clause 6](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343192) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
-- Clause 34(6): inserted, on 22 May 2020, by [clause 6](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343192) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020 (LI 2020/96).
+- Regulation 34(4): replaced, on 1 February 2021, by [regulation 6](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432709) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 34(5): replaced, on 1 February 2021, by [regulation 6](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432709) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 34(6): replaced, on 1 February 2021, by [regulation 6](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432709) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 34(7): inserted, on 1 February 2021, by [regulation 6](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432709) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
+- Regulation 34(8): inserted, on 1 February 2021, by [regulation 6](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432709) of the Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020 (LI 2020/312).
 
 </details>
 
@@ -854,9 +902,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
+[Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations (No 2) 2020](../2020/312-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS432685) (LI 2020/312)
 
-[Fire and Emergency New Zealand (COVID-19—Fire Safety, Evacuation Procedures, and Evacuation Schemes) Amendment Regulations 2020](../2020/96-fire-and-emergency-new-zealand-covid-19fire-safety-evacuation-procedures-and.md#LMS343180) (LI 2020/96)
+Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
 
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
