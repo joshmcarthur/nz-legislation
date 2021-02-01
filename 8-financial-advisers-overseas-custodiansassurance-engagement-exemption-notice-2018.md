@@ -10,9 +10,9 @@ gazetted: "2018-02-12"
 
 # Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/8/en/2020-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/8-financial-advisers-overseas-custodiansassurance-engagement-exemption-notice-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/8/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 April 2020
+**Version as at:** 1 February 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -67,8 +67,14 @@ This notice is revoked on the close of 23 February 2022.
 A custodian is exempted from [regulations 9(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) and [10(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) of the Regulations in relation to a relevant date for the custodian, and therefore the relevant period ending on that date (an **exempt period**), if—
 
 - (a) the custodian has its principal place of business outside New Zealand; and
-- (b) the relevant date is on or after 24 February 2018 but before 24 February 2021; and
+- (b) the relevant date is on or after 24 February 2018 but before 15 March 2021; and
 - (c) the custodian complies with [clauses 6](#LMS9899) and [7](#LMS9904) in relation to that exempt period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(b): amended, on 1 February 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/332-financial-advisers-overseas-custodiansassurance-engagement-exemption-amendment.md) of the Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Amendment Notice 2020 (LI 2020/332).
+
+</details>
 
 <a id="LMS9899"></a>
 
@@ -157,6 +163,7 @@ Nick Kynoch,<br>General Counsel.
 
 **Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Amendment Notice 2020**
 - **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
 
 This notice comes into force on 24 February 2018 and is revoked on 23 February 2022.
@@ -178,6 +185,7 @@ The Financial Markets Authority (the **FMA**), after satisfying itself of the ma
 
 **Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to:**
 
+- **Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Amendment Notice 2020**
 - **Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -199,5 +207,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Overseas Custodians—Assurance Engagement) Exemption Amendment Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/332-financial-advisers-overseas-custodiansassurance-engagement-exemption-amendment.md) (LI 2020/332)
 
 Financial Advisers (Custodian Assurance Engagement Relief—COVID-19) Exemption Notice 2020 (LI 2020/70): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/70-financial-advisers-custodian-assurance-engagement-reliefcovid-19-exemption.md)
