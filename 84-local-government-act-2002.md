@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2021-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 1 February 2021
 
 **Assent:** 24 December 2002
 
@@ -2710,10 +2710,6 @@ A local authority must not lend money, or provide any other financial accommodat
 
 #### 67A Extension of time limit for 2019/20 financial year annual reports: COVID-19
 
-(1) Despite the time limit in [section 67(1)](#DLM171897), in relation to the financial year ending with 30 June 2020 the board of a council-controlled organisation must comply with section 67(1)(a), (b), and (c) before the close of 30 November 2020.
-
-(2) This section is repealed on 1 February 2021.
-
 2021-02-01
 
 [Local Government Act 2002](#DLM170872)
@@ -2722,9 +2718,11 @@ section 67A is repealed on 1 February 2021
 
 <details><summary>Amendment history</summary>
 
-- Section 67A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 67A: repealed, on 1 February 2021, by section 67A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM171899"></a>
 
@@ -3816,10 +3814,6 @@ If a local authority carries out consultation in relation to an amendment to a l
 
 #### 98A Extension of time limit for 2019/20 financial year annual reports: COVID-19
 
-(1) Despite the time limit in [section 98(3)](#DLM172354), in relation to the financial year ending with 30 June 2020 a local authority must complete and adopt its annual report before the close of 31 December 2020.
-
-(2) This section is repealed on 1 February 2021.
-
 2021-02-01
 
 [Local Government Act 2002](#DLM170872)
@@ -3828,9 +3822,11 @@ Section 98A is repealed on 1 February 2021.
 
 <details><summary>Amendment history</summary>
 
-- Section 98A: inserted, on 7 August 2020, by [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426) of the COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58).
+- Section 98A: repealed, on 1 February 2021, by section 98A(2).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM172355"></a>
 
@@ -14273,11 +14269,11 @@ In [clauses 6](#DLM175653), [7](#DLM175654), [8](#DLM175655), and [9](#DLM175656
 
 (7) This clause is repealed when the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-03-22
+2021-06-21
 
 [Local Government Act 2002](#DLM170872)
 
-Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2020-go5735) now expires on 22 March 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
+Subclause (7): this date is subject to change: Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368 renewed by 2021-go935) now expires on 21 June 2021, UNLESS an earlier expiry date is notified; or the notice is further renewed (under section 7 of the Epidemic Preparedness Act 2006).
 
 <details><summary>Amendment history</summary>
 
@@ -21078,8 +21074,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-COVID-19 Response (Further Management Measures) Legislation Act (No 2) 2020 (2020 No 58): [section 3](../2020/58-covid-19-response-further-management-measures-legislation-act-no-2-2020.md#LMS361426)
-
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
@@ -21196,6 +21190,6 @@ Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 48(1)(b)](
 
 Local Government (Tauranga City Council) Order 2003 (SR 2003/275): [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811)
 
-Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253) and Schedule 1AA [clause 24](#LMS350281)
+Local Government Act 2002 (2002 No 84): [sections 5A(4)](#LMS350203), [67A(2)](#LMS400392), [83D](#LMS350228), [93DA(3)](#LMS350249), [94A(5)](#LMS350253), [98A(2)](#LMS402327), and Schedule 1AA [clause 24](#LMS350281)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
