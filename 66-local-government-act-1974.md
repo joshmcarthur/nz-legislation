@@ -9,9 +9,9 @@ assent: "1974-11-08"
 
 # Local Government Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2019-10-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/66-local-government-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/66-local-government-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/66-local-government-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/66/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 22 October 2019
+**Version as at:** 6 February 2021
 
 **Assent:** 8 November 1974
 
@@ -304,7 +304,7 @@ and **published** and **publicly notified** have corresponding meanings. A publi
 - Section 2(1) **medical practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **member**: replaced, on 1 November 1989, by [section 2(9)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
 - Section 2(1) **navigation bylaws**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
-- Section 2(1) **navigational aid**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment (No 2) 1999 (1999 No 24).
+- Section 2(1) **navigational aid**: inserted, on 29 April 1999, by [section 2(1)](../1999/24-local-government-amendment-act-no-2-1999.md#DLM23534) of the Local Government Amendment Act (No 2) 1999 (1999 No 24).
 - Section 2(1) **net capital value**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **occupier**: inserted, on 1 April 1978, by [section 7(2)](../1977/122-local-government-amendment-act-no-3-1977.md#DLM18559) of the Local Government Amendment Act (No 3) 1977 (1977 No 122).
 - Section 2(1) **out-district**: repealed, on 1 November 1989, by [section 2(16)](../1989/29-local-government-amendment-act-no-2-1989.md#DLM159208) of the Local Government Amendment Act (No 2) 1989 (1989 No 29).
@@ -13337,7 +13337,12 @@ provided that this subsection shall not apply in any case in which the nuisance 
 
 (6) The council must not vote on a motion to undertake the proposed work until at least 20 working days after the summary of proposal is first publicised under subsection (5)(d).
 
-(7) An owner or occupier of land who may be affected by the work may apply to the District Court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)(d) and 10 days after a resolution of the council is made under subsection (6).
+(7) An owner or occupier of land who may be affected by the work may apply to the court for an order under subsection (8) at any time between the publicising of the summary of proposal under subsection (5)(d) and 10 days after a resolution of the council is made under subsection (6).
+
+(7A) The application must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (8) The court may make an order or orders—
 
@@ -13345,7 +13350,13 @@ provided that this subsection shall not apply in any case in which the nuisance 
 - (b) allowing the council to undertake the work with or without modification:
 - (c) prohibiting the council from undertaking the work.
 
-(9) Despite subsections (5) to (8), a council may, at any time, undertake temporary works for abating a nuisance in a water-course if the medical officer of health, or 2 medical practitioners, has certified in writing that immediate action in relation to the watercourse is necessary in the interests of public health.
+(8A) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (7A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(8B) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(8C) Any appeal from an order made under subsection (8) must be made to the High Court (even for an order of the Maori Land Court).
+
+(9) Despite subsections (5) to (8C), a council may, at any time, undertake temporary works for abating a nuisance in a water-course if the medical officer of health, or 2 medical practitioners, has certified in writing that immediate action in relation to the watercourse is necessary in the interests of public health.
 
 1954 No 76 s 219; 1956 No 64 s 246
 
@@ -13355,9 +13366,15 @@ provided that this subsection shall not apply in any case in which the nuisance 
 - Section 446(5): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(6): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
 - Section 446(7): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(7): amended, on 6 February 2021, by [section 97(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(7): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 446(7A): inserted, on 6 February 2021, by [section 97(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(8): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(8A): inserted, on 6 February 2021, by [section 97(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 446(8B): inserted, on 6 February 2021, by [section 97(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 446(8C): inserted, on 6 February 2021, by [section 97(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(9): replaced, on 7 July 2004, by [section 15](../2004/64-local-government-act-1974-amendment-act-2004.md#DLM304001) of the Local Government Act 1974 Amendment Act 2004 (2004 No 64).
+- Section 446(9): amended, on 6 February 2021, by [section 97(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 446(9): amended, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 
 </details>
@@ -23625,6 +23642,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 97](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155297)
 
 Local Government Act 2002 Amendment Act 2019 (2019 No 54): [sections 42](../2019/54-local-government-act-2002-amendment-act-2019.md#LMS246173), [43](../2019/54-local-government-act-2002-amendment-act-2019.md#DLM6868357)
 
