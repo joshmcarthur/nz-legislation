@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2021-02-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 6 February 2021
 
 **Other title:** Maori Land Act 1993
 
@@ -124,8 +124,6 @@ In this Act, unless the context otherwise requires,—
 
 **Chief Justice** has the meaning given by [section 4(1)](../2016/48-senior-courts-act-2016.md#DLM5759270) of the Senior Courts Act 2016
 
-**Chief Surveyor** has the meaning given to that term by section 2 of the Survey Act 1986
-
 **common marine and coastal area** has the meaning given in [section 9(1)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **court** means, as the case may require, the Maori Land Court or the Maori Appellate Court or both
@@ -178,6 +176,8 @@ In this Act, unless the context otherwise requires,—
 **Maori incorporation** or **incorporation** means a body corporate that is established under [Part 13](#DLM292146) of this Act, or that was established under or continued in existence by the provisions of Part 4 of the Maori Affairs Amendment Act 1967 and is still in existence
 
 **Maori land** means Maori customary land and Maori freehold land
+
+**Maori reservation** means a Maori reservation set apart under [section 338](#DLM292881) or the corresponding provisions of any former enactment
 
 **Maori reserve** means any lands that are for the time being vested in the Māori Trustee as or for the purposes of a Maori reserve; and, in particular, includes all lands that are for the time being subject to the provisions of the [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716)
 
@@ -235,7 +235,7 @@ In this Act, unless the context otherwise requires,—
 
 **subdivision consent** has the same meaning as in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991 and includes a certificate of compliance as defined in that Act
 
-**Surveyor-General** has the meaning given to that term by section 2 of the Survey Act 1986
+**Surveyor-General** has the meaning given by [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
@@ -262,7 +262,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **alienation** paragraph (c)(iv): amended, on 11 April 2001, by [section 3(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89682) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 4 **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 4 **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 119](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740642) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
-- Section 4 **Chief Justice**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 4 **Chief Surveyor**: repealed, on 6 February 2021, by [section 4(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155513) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 4 **Chief Justice**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **common marine and coastal area**: inserted, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **District Land Registrar**: repealed, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 4 **financial statements**: replaced, on 12 May 2017, by [section 19(1)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
@@ -274,8 +275,9 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **land**: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 4 **land** paragraph (b): amended, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 4 **large**: inserted, on 12 May 2017, by [section 19(4)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
-- Section 4 **lawyer**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 4 **lawyer**: inserted, on 1 March 2017, by [section 4](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944808) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 4 **long-term lease**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 4 **Maori reservation**: inserted, on 6 February 2021, by [section 4(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155513) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 **Maori reserve**: amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **Māori Trustee**: substituted, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 4 **non-GAAP standard**: repealed, on 12 May 2017, by [section 19(2)](../2017/18-maori-purposes-act-2017.md#DLM6982921) of the Māori Purposes Act 2017 (2017 No 18).
@@ -289,6 +291,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **State Loan Department** paragraph (a): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 4 **State Loan Department** paragraph (b): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 4 **State Loan Department** paragraph (c): amended, on 1 July 2009, pursuant to [section 30(2)(b)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 4 **Surveyor-General**: replaced, on 6 February 2021, by [section 4(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155513) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 4 **territorial authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 4 **tikanga Maori**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 4 **tipuna**: inserted, on 1 July 2002, by [section 5(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143834) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
@@ -379,11 +382,11 @@ This Act shall bind the Crown.
 - Section 7(2): amended, on 13 December 2006, by [section 4](../2006/76-te-ture-whenua-maori-amendment-act-2006.md#DLM398281) of Te Ture Whenua Maori Amendment Act 2006 (2006 No 76).
 - Section 7(2AA): inserted, on 20 May 2004, by [section 3(1)](../2004/48-te-ture-whenua-maori-amendment-act-2004.md#DLM294383) of Te Ture Whenua Maori Amendment Act 2004 (2004 No 48).
 - Section 7(2A): inserted, on 1 July 2002, by [section 6](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143854) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 7(3): replaced, on 1 March 2017, by [section 5(1)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(3): replaced, on 1 March 2017, by [section 5(1)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 - Section 7(4): amended, on 6 March 2007, by [section 4](../2007/4-te-ture-whenua-maori-amendment-act-2007.md#DLM405102) of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
-- Section 7(6): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 7(7): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 7(8): inserted, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(6): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(7): replaced, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7(8): inserted, on 1 March 2017, by [section 5(2)](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944813) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -399,7 +402,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7AA: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7AA: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -416,7 +419,7 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 7AB: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 7AB: inserted, on 1 March 2017, by [section 6](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944814) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -515,8 +518,8 @@ This Act shall bind the Crown.
 
 - Section 9: substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 9(5): amended, on 6 March 2007, by [section 5](../2007/4-te-ture-whenua-maori-amendment-act-2007.md#DLM405103) of Te Ture Whenua Maori Amendment Act 2007 (2007 No 4).
-- Section 9(9): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 9(10): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 9(9): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 9(10): inserted, on 1 March 2017, by [section 7](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944817) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -540,8 +543,8 @@ This Act shall bind the Crown.
 
 <details><summary>Amendment history</summary>
 
-- Section 10(3A): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
-- Section 10(3B): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 10(3A): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 10(3B): inserted, on 1 March 2017, by [section 8](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944818) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -648,11 +651,19 @@ The Ministry of Justice shall be responsible for all matters relating to the adm
 
 (1) The court shall have, in the custody of each Judge and each Registrar, a seal, which shall be the seal of the court and shall be used for sealing documents that require to be sealed.
 
+(1A) The seal may be applied to a document physically or electronically.
+
 (2) The form of the seal shall be such as the Governor-General from time to time determines.
 
 (3) The seal in use at the commencement of this Act shall continue to be the seal of the court unless and until a new seal is duly prescribed by the Governor-General.
 
 1953 No 94 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 16(1A): inserted, on 6 February 2021, by [section 5](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315473) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 ### Objectives, jurisdiction, and powers
 
@@ -682,6 +693,7 @@ The Ministry of Justice shall be responsible for all matters relating to the adm
 
 - (a) to hear and determine any claim, whether at law or in equity, to the ownership or possession of Maori freehold land, or to any right, title, estate, or interest in any such land or in the proceeds of the alienation of any such right, title, estate, or interest:
 - (b) to determine the relative interests of the owners in common, whether at law or in equity, of any Maori freehold land:
+- (ba) to determine whether a person is a member of a class of persons who are or will be beneficial owners of, or beneficiaries of a trust whose trustees are owners of, land that is or will become Maori freehold land:
 - (c) to hear and determine any claim to recover damages for trespass or any other injury to Maori freehold land:
 - (d) to hear and determine any proceeding founded on contract or on tort where the debt, demand, or damage relates to Maori freehold land:
 - (e) to determine for the purposes of any proceedings in the court or for any other purpose whether any specified person is a Maori or the descendant of a Maori:
@@ -694,16 +706,27 @@ The Ministry of Justice shall be responsible for all matters relating to the adm
 
 1953 No 94 s 30(1), (3); 1956 No 61 [s 89(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md); 1960 No 120 [s 5](../1960/120-maori-purposes-act-1960.md#DLM325974); 1962 No 45 s 2; 1974 No 73 s 47; 1976 No 148 [s 5](../1976/148-maori-purposes-act-1976.md#DLM440363)
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(ba): inserted, on 6 February 2021, by [section 6](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202062) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM290549"></a>
 
 #### 19 Jurisdiction in respect of injunctions
 
 (1) The court, on application made by any person interested or by the Registrar of the court, or of its own motion, may at any time issue an order by way of injunction—
 
-- (a) against any person in respect of any actual or threatened trespass or other injury to any Maori freehold land, Maori reservation, or wahi tapu; or
+- (a) against any person in respect of any actual or threatened trespass or other injury to any Maori land or Maori reservation; or
 - (b) prohibiting any person, where proceedings are pending before the court or the Chief Judge, from dealing with or doing any injury to any property that is the subject matter of the proceedings or that may be affected by any order that may be made in the proceedings; or
-- (c) prohibiting any owner or any other person or persons without lawful authority from cutting or removing, or authorising the cutting or removal, or otherwise making any disposition, of any timber trees, timber, or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances whether usually quarried or mined or not, on or from any Maori freehold land; or
-- (d) prohibiting the distribution, by any trustee or agent, of rent, purchase money, royalties, or other proceeds of the alienation of land, or of any compensation payable in respect of other revenue derived from the land, affected by any order to which an application under [section 45](#DLM290914) or an appeal under [Part 2](#DLM290927) relates.
+- (ba) requiring any person to—
+  - (i) remove any structure or object from any Maori land or Maori reservation; or
+  - (ii) reinstate any structure or object that has been removed from any Maori land or Maori reservation; or
+  - (iii) restore any Maori land or Maori reservation to the condition it was in before it was modified by any infrastructure work, earthwork, or other means; or
+  - (iv) remedy any damage done to any Maori land or Maori reservation; or
+- (c) prohibiting any owner or any other person or persons without lawful authority from cutting or removing, or authorising the cutting or removal, or otherwise making any disposition, of any timber trees, timber, or other wood, or any flax, tree ferns, sand, topsoil, metal, minerals, or other substances whether usually quarried or mined or not, on or from any Maori land; or
+- (d) prohibiting the distribution, by any trustee or agent, of rent, purchase money, royalties, or other proceeds of the alienation of Maori land or a Maori reservation, or of any compensation payable in respect of other revenue derived from the land, affected by any order to which an application under [section 45](#DLM290914) or an appeal under [Part 2](#DLM290927) relates.
 
 (2) Notwithstanding anything in the [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466), any injunction made by the court under this section may be expressed to be binding on the Māori Trustee.
 
@@ -715,7 +738,10 @@ The Ministry of Justice shall be responsible for all matters relating to the adm
 
 <details><summary>Amendment history</summary>
 
-- Section 19(1)(a): amended, on 1 July 2002, by [section 7](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143855) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 19(1)(a): amended, on 6 February 2021, by [section 7(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155510) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 19(1)(ba): inserted, on 6 February 2021, by [section 7(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155510) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 19(1)(c): amended, on 6 February 2021, by [section 7(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155510) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 19(1)(d): amended, on 6 February 2021, by [section 7(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155510) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 19(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 
 </details>
@@ -736,6 +762,34 @@ Notwithstanding anything to the contrary in the [District Court Act 2016](../201
 <details><summary>Amendment history</summary>
 
 - Section 20: amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+
+</details>
+
+<a id="LMS450189"></a>
+
+#### 20A Jurisdiction in relation to mortgages
+
+(1) An application for a court order under [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007 (mortgages) must be made to—
+
+- (a) the Maori Land Court, if the application relates only to Maori freehold land; or
+- (b) whichever of the High Court or District Court has jurisdiction, if the application relates to Maori freehold land and other land.
+
+(2) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to another court described in subsection (1) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(3) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(4) The Maori Land Court has jurisdiction under, and must apply, [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007 in relation to any application made to it, or any proceedings or question referred to it, in accordance with this section.
+
+(5) For those purposes, [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007 applies as if—
+
+- (a) the Maori Land Court were the High Court under that Part; and
+- (b) a Registrar of the Maori Land Court were the Registrar under that Part.
+
+(6) Any appeal from an order of the Maori Land Court made under [Part 3](../2007/91-property-law-act-2007.md#DLM969231) of the Property Law Act 2007 must be made to the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 6 February 2021, by [section 8](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS184665) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -772,6 +826,28 @@ The court has the same jurisdiction as that of the High Court to grant and enfor
 <details><summary>Amendment history</summary>
 
 - Section 22A: inserted, on 1 July 2002, by [section 8](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143856) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+
+</details>
+
+<a id="LMS450225"></a>
+
+#### 22B Power of court in relation to easements and covenants over Maori freehold land
+
+(1) This section applies to any application for a court order to be made, or a direction to be given, under [section 313](../2007/91-property-law-act-2007.md#DLM969549), [317](../2007/91-property-law-act-2007.md#DLM969554), or [318(3)](../2007/91-property-law-act-2007.md#DLM969556) of the Property Law Act 2007 that relates to Maori freehold land, even if it also relates to other land.
+
+(2) The application may be made to the Maori Land Court or the District Court.
+
+(3) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (2) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(4) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(5) The Maori Land Court has jurisdiction under [sections 313](../2007/91-property-law-act-2007.md#DLM969549), [314](../2007/91-property-law-act-2007.md#DLM969551), [317](../2007/91-property-law-act-2007.md#DLM969554), and [318(3)](../2007/91-property-law-act-2007.md#DLM969556) of the Property Law Act 2007 in relation to any application made to it, or any proceedings or question referred to it, in accordance with this section.
+
+(6) Any appeal from an order of the Maori Land Court made under [section 313](../2007/91-property-law-act-2007.md#DLM969549) or [317](../2007/91-property-law-act-2007.md#DLM969554) of the Property Law Act 2007 must be made to the High Court.
+
+<details><summary>Amendment history</summary>
+
+- Section 22B: inserted, on 6 February 2021, by [section 9](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155138) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -826,6 +902,28 @@ The court, in its proceedings, has the same powers to award interest on any debt
 
 - Section 24B: inserted, on 16 September 2011, by [section 4](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009807) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 24B: amended, on 1 January 2018, by [section 29](../2016/51-interest-on-money-claims-act-2016.md#DLM6943370) of the Interest on Money Claims Act 2016 (2016 No 51).
+
+</details>
+
+<a id="LMS450227"></a>
+
+#### 24C Equitable relief
+
+(1) The court may make an order for equitable relief under this section—
+
+- (a) for the purposes of or as a result of exercising jurisdiction conferred on it by or under this Act or any other Act; and
+- (b) to the extent that the order is not inconsistent with that Act.
+
+(2) The court may make the order if it is satisfied that, in the particular circumstances of the case,—
+
+- (a) the order is necessary to achieve a just outcome; and
+- (b) any other available relief is insufficient to achieve a just outcome.
+
+(3) The court may make the order on the application of a party to a proceeding or of the court’s own motion.
+
+<details><summary>Amendment history</summary>
+
+- Section 24C: inserted, on 6 February 2021, by [section 10](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155505) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -1854,11 +1952,38 @@ In [sections 30A to 30G](#DLM290762), **persons affected** by, or in relation to
 
 <a id="DLM290786"></a>
 
-#### 32 Additional members in relation to matter of tikanga Maori
+#### 32 Additional members for purposes of inquiry in relation to matter of tikanga Maori
 
 (1) Where a matter of tikanga Maori is referred to the Maori Land Court under [section 29](#DLM290756), the Chief Judge shall, under [section 31(1)](#DLM290785), appoint 2 or more additional members to the Maori Land Court.
 
 (2) Where subsection (1) applies in relation to any matter of tikanga Maori, every person appointed under [section 31](#DLM290785) in relation to that matter shall possess knowledge and experience of tikanga Maori.
+
+<details><summary>Amendment history</summary>
+
+- Section 32 heading: replaced, on 6 February 2021, by [section 11](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155499) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450228"></a>
+
+#### 32A Additional members who know relevant tikanga Maori or whakapapa for proceedings about Maori land
+
+(1) In any proceedings before the Maori Land Court that relate to Maori land and are specified by the rules of court, 1 or 2 additional members who have knowledge and experience of tikanga Maori or whakapapa that is relevant to the proceedings may be appointed to the court by—
+
+- (a) the Judge hearing the proceedings; or
+- (b) the Chief Judge, if a Judge has not yet been assigned to the proceedings.
+
+(2) The additional members must not be Judges of the court.
+
+(3) The Judge or Chief Judge may make the appointment of their own motion or at the request of any party to the proceedings.
+
+(4) The proceedings and processes of the court cannot be challenged on appeal, or in any other proceedings, on the grounds that an additional member appointed under this section had a tribal affiliation or other relationship with any of the parties unless it is shown that the additional member acted in bad faith.
+
+<details><summary>Amendment history</summary>
+
+- Section 32A: inserted, on 6 February 2021, by [section 12](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155500) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM290787"></a>
 
@@ -1880,12 +2005,11 @@ In [sections 30A to 30G](#DLM290762), **persons affected** by, or in relation to
 
 #### 34 Oath to be taken by additional member
 
-Before entering upon the exercise of the duties of his or her office, any additional member of the Maori Land Court or Maori Appellate Court appointed under [section 26E(4)](#DLM290593) or [section 26F(4)](#DLM290595) or [section 26G(5)](#DLM290598) or [section 26S(4)](#DLM290730) or [section 26T(4)](#DLM290732) or [section 26U(5)](#DLM290735) or [section 28(1)](#DLM290755) or [section 31(1)](#DLM290785) or [section 33(1)](#DLM290787) or by an Order in Council made under [section 27(1)](#DLM290754) shall take an oath before a Judge of the Maori Land Court that he or she will faithfully and impartially perform the duties of his or her office.
+Before entering upon the exercise of the duties of his or her office, any additional member of the Maori Land Court or Maori Appellate Court appointed under [section 26E(4)](#DLM290593), [26F(4)](#DLM290595), [26G(5)](#DLM290598), [26S(4)](#DLM290730), [26T(4)](#DLM290732), [26U(5)](#DLM290735), [28(1)](#DLM290755), [31(1)](#DLM290785), [32A(1)](#LMS450228), or [33(1)](#DLM290787) or by an Order in Council made under [section 27(1)](#DLM290754) shall take an oath before a Judge of the Maori Land Court that he or she will faithfully and impartially perform the duties of his or her office.
 
 <details><summary>Amendment history</summary>
 
-- Section 34: amended, on 1 January 2005, by [section 5(2)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 34: amended, on 26 September 2004, by [section 5(5)](../2004/79-te-ture-whenua-maori-amendment-act-no-2-2004.md#DLM314832) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
+- Section 34: amended, on 6 February 2021, by [section 13](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155502) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -1893,12 +2017,11 @@ Before entering upon the exercise of the duties of his or her office, any additi
 
 #### 35 Fees and allowances
 
-There shall be paid to any additional member of the Maori Land Court or Maori Appellate Court appointed under [section 26E(4)](#DLM290593) or [section 26F(4)](#DLM290595) or [section 26G(5)](#DLM290598) or [section 26S(4)](#DLM290730) or [section 26T(4)](#DLM290732) or [section 26U(5)](#DLM290735) or [section 28(1)](#DLM290755) or [section 31(1)](#DLM290785) or [section 33(1)](#DLM290787) or by an Order in Council made under [section 27(1)](#DLM290754), out of public money, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the Maori Land Court or the Maori Appellate Court, as the case may require, were a statutory board within the meaning of that Act.
+There shall be paid to any additional member of the Maori Land Court or Maori Appellate Court appointed under [section 26E(4)](#DLM290593), [26F(4)](#DLM290595), [26G(5)](#DLM290598), [26S(4)](#DLM290730), [26T(4)](#DLM290732), [26U(5)](#DLM290735), [28(1)](#DLM290755), [31(1)](#DLM290785), [32A(1)](#LMS450228), or [33(1)](#DLM290787) or by an Order in Council made under [section 27(1)](#DLM290754), out of public money, remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952), and the provisions of that Act shall apply accordingly as if the Maori Land Court or the Maori Appellate Court, as the case may require, were a statutory board within the meaning of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 35: amended, on 1 January 2005, by [section 5(3)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 35: amended, on 26 September 2004, by [section 5(6)](../2004/79-te-ture-whenua-maori-amendment-act-no-2-2004.md#DLM314832) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
+- Section 35: amended, on 6 February 2021, by [section 14](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155503) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -1906,9 +2029,9 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 #### 36 Quorum and decisions
 
-(1) Where, for the purposes of any proceedings or matter, an additional member or additional members are appointed to the Maori Land Court under [section 26E(4)](#DLM290593) or [section 26F(4)](#DLM290595) or [section 26G(5)](#DLM290598) or [section 26S(4)](#DLM290730) or [section 26T(4)](#DLM290732) or [section 26U(5)](#DLM290735) or [section 28(1)](#DLM290755) or [section 31(1)](#DLM290785) or [section 33(1)](#DLM290787) or pursuant to an Order in Council made under [section 27(1)](#DLM290754), the presence of a Judge and of at least 1 additional member shall be necessary to constitute a sitting of the Maori Land Court.
+(1) Where, for the purposes of any proceedings or matter, an additional member or additional members are appointed to the Maori Land Court under [section 26E(4)](#DLM290593), [26F(4)](#DLM290595), [26G(5)](#DLM290598), [26S(4)](#DLM290730), [26T(4)](#DLM290732), [26U(5)](#DLM290735), [28(1)](#DLM290755), [31(1)](#DLM290785), [32A(1)](#LMS450228), or [33(1)](#DLM290787) or pursuant to an Order in Council made under [section 27(1)](#DLM290754), the presence of a Judge and of at least 1 additional member shall be necessary to constitute a sitting of the Maori Land Court.
 
-(2) Where the matter before the court is a matter of tikanga Maori, or a matter arising on a request made under [section 30(1)](#DLM290757), or where the court is constituted under [section 33](#DLM290787) the decision of a majority of the members present at a sitting of the Maori Land Court shall be the decision of the Maori Land Court.
+(2) Where the matter before the court is a matter of tikanga Maori or whakapapa, or a matter arising on a request made under [section 30(1)](#DLM290757), or where the court is constituted under [section 33](#DLM290787) the decision of a majority of the members present at a sitting of the Maori Land Court shall be the decision of the Maori Land Court.
 
 (3) Where the matter before the court is not a matter to which subsection (2) applies, the decision of a majority (including the Judge) of the members present at a sitting of the Maori Land Court shall be the decision of the Maori Land Court. If the members present are equally divided in opinion, the decision of the Judge shall be the decision of the Maori Land Court.
 
@@ -1918,8 +2041,8 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 <details><summary>Amendment history</summary>
 
-- Section 36(1): amended, on 1 January 2005, by [section 5(4)](../2004/108-te-ture-whenua-maori-amendment-act-no-3-2004.md#DLM324734) of Te Ture Whenua Maori Amendment Act (No 3) 2004 (2004 No 108).
-- Section 36(1): amended, on 26 September 2004, by [section 5(7)](../2004/79-te-ture-whenua-maori-amendment-act-no-2-2004.md#DLM314832) of Te Ture Whenua Maori Amendment Act (No 2) 2004 (2004 No 79).
+- Section 36(1): amended, on 6 February 2021, by [section 15(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155504) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 36(2): amended, on 6 February 2021, by [section 15(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155504) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 36(2): amended, on 1 July 2002, by [section 12(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143873) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 
 </details>
@@ -1978,6 +2101,25 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 1947 No 16 [s 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
+<a id="LMS450316"></a>
+
+#### 40A Judge may convene judicial settlement conference
+
+(1) A Judge may convene a judicial settlement conference.
+
+(2) The purpose of a judicial settlement conference is to give the parties to a proceeding before the court an opportunity to negotiate the settlement of a claim or an issue.
+
+(3) A Judge who convenes a judicial settlement conference may assist the parties in their negotiations, but the Judge must not preside at the hearing of the proceeding (if any) unless—
+
+- (a) all parties taking part in the conference consent; or
+- (b) the only matter for resolution at the hearing is a question of law.
+
+<details><summary>Amendment history</summary>
+
+- Section 40A: inserted, on 6 February 2021, by [section 16](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155418) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 ### Orders and rehearings
 
 <a id="DLM290905"></a>
@@ -2008,7 +2150,7 @@ There shall be paid to any additional member of the Maori Land Court or Maori Ap
 
 (1) Subject to subsection (2), on an application made in accordance with the rules of court by any person interested in any matter in respect of which the court has made an order, the Judge by whom the order was made or any other Judge may order a rehearing upon such terms as the Judge thinks reasonable, and in the meantime may stay the proceedings.
 
-(2) A rehearing under this section shall not be granted on an application made more than 28 days after the order, unless the Judge is satisfied that the application could not reasonably have been made sooner.
+(2) A rehearing under this section shall not be granted on an application made more than 20 working days after the order, unless the Judge is satisfied that the application could not reasonably have been made sooner.
 
 (3) An application under this section shall not operate as a stay of proceedings unless the Judge so orders.
 
@@ -2025,6 +2167,7 @@ SR 1948/197 r 230(1), (3), (8); 1953 No 94 s 28; 1961 No 129 [s 4](../1961/129-m
 <details><summary>Amendment history</summary>
 
 - Section 43(1): amended, on 17 January 2005, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
+- Section 43(2): amended, on 6 February 2021, by [section 17](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315280) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 43(7): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
@@ -2202,11 +2345,19 @@ The Registrars, Deputy Registrars, and other officers of the Maori Land Court sh
 
 (1) The Maori Appellate Court shall have, in the custody of each Registrar, a seal, which shall be the seal of the court and shall be used for sealing documents that require to be sealed.
 
+(1A) The seal may be applied to a document physically or electronically.
+
 (2) The form of the seal shall be such as the Governor-General from time to time determines.
 
 (3) The seal in use at the commencement of this Act shall continue to be the seal of the Maori Appellate Court unless and until a new seal is duly prescribed by the Governor-General.
 
 1953 No 94 s 52
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1A): inserted, on 6 February 2021, by [section 18](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315474) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 ### Procedural provisions
 
@@ -2667,6 +2818,29 @@ Every order of the court affecting the title to Maori land or any interest in an
 
 </details>
 
+<a id="LMS450319"></a>
+
+#### 81A Enforcement of orders for recovery of land
+
+(1) If the court makes an order for the recovery of land, it may, on the application of any party or of its own motion, transmit a sealed copy of the order to whichever of the High Court or District Court may enforce the order (the **enforcing court**).
+
+(2) The Registrar of the enforcing court must file the copy as a record of the enforcing court, and the order then—
+
+- (a) is treated as having been made by the enforcing court; and
+- (b) may be enforced by the enforcing court.
+
+(3) The court may also transmit a certificate to the enforcing court that sets out any matter relating to the order and the related proceedings, including any person’s breach of or compliance with the order.
+
+(4) The certificate is sufficient evidence of the matters it contains, unless the contrary is proved.
+
+(5) The filing of the copy of the order does not limit or affect any right or power of rehearing, appeal, amendment, or cancellation in respect of the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 81A: inserted, on 6 February 2021, by [section 19](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS210438) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM290975"></a>
 
 #### 82 Charging orders
@@ -2933,11 +3107,14 @@ The principal function of the Rules Committee shall be to review and keep under 
 - (d) prescribing the form of the records of the court and providing for the custody of such records:
 - (e) providing for the receipt of and accounts for all money paid into or out of court:
 - (f) providing for the appointment and public notification of sitting days of the court, empowering any Judge to appoint special sittings of the court at such places and times as the Judge thinks fit, and authorising any Judge to hold a sitting of the court at any place where the court does not usually sit:
+- (fa) prescribing the class or classes of proceedings that relate to Maori land for which 1 or 2 additional members with relevant knowledge and experience of tikanga Maori or whakapapa may be appointed to the court under [section 32A](#LMS450228):
 - (g) providing for the public notification of applications to the court, and prescribing the circumstances in which any application or class of applications may be disposed of without public notification and without a hearing:
 - (h) prescribing the manner in which and the procedure by which witnesses are to be summoned to appear before the court:
 - (i) prescribing the circumstances and manner in which and the procedure by which any Registrar may take evidence for use in any proceedings before the court:
+- (ia) prescribing any matters relating to the resolution of disputes under [Part 3A](#LMS450342), such as criteria for the court, Judge, or Registrar to consider in deciding whether to refer a matter to a mediator under that Part:
 - (j) authorising a Registrar to hear and determine any uncontested proceedings, or to conduct and report upon any inquiry:
 - (k) prescribing the class or classes of proceedings in which the jurisdiction and powers of the court may be exercised by a Registrar in accordance with [section 39](#DLM290902):
+- (ka) providing for any matter of practice or procedure for the purposes of [section 113A(5)](#LMS450359) or [235A(6)](#LMS450383):
 - (l) prescribing, according to the nature of the proceedings and the amount involved, the costs and charges to be paid by any party in any proceedings before the court to any other party, in addition to the money paid out of pocket:
 - (m) providing for the drawing up in writing, sealing, and signing of orders of the court, or the minuting and other evidencing of any such orders or class of order, and the issuing of duplicate orders for evidentiary and registration purposes; and prohibiting the formal issuing of any order until the time for appeal has expired and any conditions attached to the order have been fulfilled or security for the performance of any such conditions has been given to the satisfaction of the court, or until any necessary plan sufficient for the purposes of registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) has been prepared:
 - (n) prescribing the terms and conditions on which appeals to the Maori Appellate Court may be brought, prosecuted, or withdrawn:
@@ -2952,6 +3129,9 @@ The principal function of the Rules Committee shall be to review and keep under 
 
 - Section 95(3)(b): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
 - Section 95(3)(b): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 95(3)(fa): inserted, on 6 February 2021, by [section 20(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154459) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 95(3)(ia): inserted, on 6 February 2021, by [section 20(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154459) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 95(3)(ka): inserted, on 6 February 2021, by [section 20(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154459) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 95(3)(m): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 95(3)(m): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
@@ -2998,7 +3178,7 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 
 (3A) *\[Repealed\]*
 
-(4) A duplicate of any order made by the court under subsection (3) shall be forwarded by post to the Legal Services Commissioner as soon as practicable after the making of the order.
+(4) A duplicate of any order made by the court under subsection (3) shall be forwarded  to the Legal Services Commissioner as soon as practicable after the making of the order.
 
 (5) No person in whose favour an order has been made under subsection (3) may apply for or be granted assistance under the [Legal Services Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) in respect of the same matter.
 
@@ -3024,6 +3204,7 @@ The Chief Judge, with the concurrence of at least 2 other Judges, may from time 
 
 - Section 98(3)(c): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Section 98(3A): repealed, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Section 98(4): amended, on 6 February 2021, by [section 21](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156583) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 98(4): amended, on 1 July 2011, by [section 144](../2011/4-legal-services-act-2011.md#DLM3143015) of the Legal Services Act 2011 (2011 No 4).
 - Section 98(5): amended, on 1 February 2001, by [section 128](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/42-legal-services-act-2000.md) of the Legal Services Act 2000 (2000 No 42).
 - Section 98(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -3044,7 +3225,7 @@ The Chief Judge must, in consultation with the Chief Justice,—
 
 <details><summary>Amendment history</summary>
 
-- Section 98A: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98A: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3056,7 +3237,7 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 <details><summary>Amendment history</summary>
 
-- Section 98B: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98B: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3079,7 +3260,7 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 <details><summary>Amendment history</summary>
 
-- Section 98C: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98C: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3099,7 +3280,7 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 <details><summary>Amendment history</summary>
 
-- Section 98D: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98D: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3113,7 +3294,7 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 <details><summary>Amendment history</summary>
 
-- Section 98E: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98E: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3139,7 +3320,7 @@ The Chief Judge must, in consultation with the Chief Justice, develop and publis
 
 <details><summary>Amendment history</summary>
 
-- Section 98F: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98F: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
 
 </details>
 
@@ -3151,7 +3332,264 @@ The functions and powers of a Judge under [sections 98C to 98F](#DLM7144328) are
 
 <details><summary>Amendment history</summary>
 
-- Section 98G: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of the Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+- Section 98G: inserted, on 1 March 2017, by [section 10](../2016/69-te-ture-whenua-maori-amendment-act-2016.md#DLM6944821) of Te Ture Whenua Maori Amendment Act 2016 (2016 No 69).
+
+</details>
+
+<a id="LMS450342"></a>
+
+## Part 3A Dispute resolution
+
+<details><summary>Amendment history</summary>
+
+- Part 3A: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450329"></a>
+
+#### 98H Matters to which this Part applies
+
+(1) This Part applies to any matter over which the Maori Land Court has jurisdiction other than—
+
+- (a) a matter to which [section 26B](#DLM290587) or [26C](#DLM290589) applies (which relates to the [Maori Fisheries Act 2004](../2004/78-maori-fisheries-act-2004.md#DLM311463)); or
+- (b) a matter to which [section 26P](#DLM290724) or [26Q](#DLM290726) applies (which relates to the [Maori Commercial Aquaculture Claims Settlement Act 2004](../2004/107-maori-commercial-aquaculture-claims-settlement-act-2004.md#DLM324348)); or
+- (c) a matter to which [section 30(1)](#DLM290757) applies (which relates to the most appropriate representatives of a class or group of Maori).
+
+(2) In this Part, **parties** or **parties to a dispute** means the parties between which there is a disputed issue.
+
+<details><summary>Amendment history</summary>
+
+- Section 98H: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450330"></a>
+
+#### 98I Purpose of this Part
+
+The purpose of this Part is to assist the parties to a dispute (including owners of Maori land) to quickly and effectively resolve any disputed issues—
+
+- (a) between themselves; and
+- (b) in accordance with the law; and
+- (c) as far as possible, in accordance with the relevant tikanga of the whanau or hapu with whom they are affiliated, for both the process and the substance of the resolution.
+
+<details><summary>Amendment history</summary>
+
+- Section 98I: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450331"></a>
+
+#### 98J Mediation is always voluntary
+
+(1) An issue may be referred to mediation only if all the parties agree to mediation.
+
+(2) An issue may be mediated only while all the parties still agree to mediation.
+
+(3) This section overrides the rest of this Part (for example, [sections 98L](#LMS450333), [98Q(3)(a)](#LMS450339), and [98R(3)](#LMS450340)).
+
+<details><summary>Amendment history</summary>
+
+- Section 98J: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450332"></a>
+
+#### 98K Powers of Judge or Registrar subject to rules of court
+
+If there are any relevant rules of court, a Judge or Registrar may exercise a power under this Part only in accordance with those rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 98K: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450333"></a>
+
+#### 98L Dispute may be referred to mediation
+
+(1) If there are court proceedings about a matter, the Judge hearing the proceedings may refer any issue arising from the matter to a mediator—
+
+- (a) at the Judge’s initiative; or
+- (b) on the request of any party to the disputed issue who is a party to the proceedings.
+
+(2) If there are not court proceedings about a matter, any party to a disputed issue arising from the matter may apply to a Registrar to have the issue referred to a mediator.
+
+(3) The Registrar may refer the issues—
+
+- (a) to a mediator, if the Registrar is satisfied that mediation is likely to be effective; or
+- (b) to a Judge to decide whether to refer it to a mediator, in any other case.
+
+(4) In deciding whether to refer an issue to a mediator, the Judge or Registrar may hold a conference of the parties to the dispute.
+
+<details><summary>Amendment history</summary>
+
+- Section 98L: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450335"></a>
+
+#### 98M Appointment of mediator
+
+(1) Either 1 or 2 persons must be appointed as the mediator, each with the skills and experience to mediate the issues referred to them.
+
+(2) *\[not in force\]*
+
+(3) *\[not in force\]*
+
+(4) *\[not in force\]*
+
+(5) *\[not in force\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 98M: inserted (except for subsections (2)-(5)), on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450336"></a>
+
+#### 98N Judge appointed as mediator
+
+(1) A Judge may act as a mediator but—
+
+- (a) must not act as a mediator for any issue arising from a matter for which they have sat on court proceedings; and
+- (b) must not sit on court proceedings about a matter relating to any issue for which they have acted as mediator.
+
+(2) However, a Judge acting as a mediator is to be treated as acting judicially and retains the same immunities as when acting as a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 98N: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450337"></a>
+
+#### 98O Conduct of mediation
+
+(1) The Judge or Registrar who referred issues to a mediator may advise the mediator of the issues that need to be addressed at mediation.
+
+(2) The following persons are entitled to attend and participate in a mediation:
+
+- (a) the parties and their representatives; and
+- (b) any other person who is approved by—
+  - (i) the Judge or Registrar who referred the issues to a mediator; or
+  - (ii) the mediator.
+
+(3) A mediator may—
+
+- (a) follow the procedures (structured or unstructured), and do the things, that the mediator considers appropriate to promptly and effectively resolve the issues referred to the mediator; and
+- (b) receive any information, statement, admission, document, or other material in any way or form that the mediator thinks fit, whether or not it would be admissible in judicial proceedings.
+
+(4) However, a mediator must try to give effect to the purpose of this Part in mediating the issues.
+
+(5) Written and oral material presented at or for the mediation must be kept confidential by the mediator and participants in the mediation, unless the person who produces the material consents to its disclosure.
+
+(6) No person may be sued for defamation for statements made in mediation.
+
+(7) Statements made and material presented at a mediation are admissible in a subsequent mediation of the same issues but are not admissible in other proceedings before a person acting judicially, unless the persons participating in the mediation consent to the admission of the statement or material.
+
+(8) The mediator must provide written reports to keep the Registrar informed of progress in the mediation, unless the mediator is a Judge.
+
+<details><summary>Amendment history</summary>
+
+- Section 98O: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450338"></a>
+
+#### 98P Successful mediation
+
+(1) If some or all of the issues referred to mediation are resolved at mediation, the mediator must—
+
+- (a) record the terms of the resolution; and
+- (b) report them to the Judge or Registrar who referred the issues to a mediator.
+
+(2) If a Judge referred the issues to a mediator, the Judge may make an order that includes the terms of the resolution.
+
+(3) If a Registrar referred the issues to a mediator,—
+
+- (a) the Registrar must include the terms of the resolution in a proposed order and provide the proposed order to a Judge; and
+- (b) the Judge may make that order, or a different order, that includes the terms of the resolution.
+
+(4) However, the Registrar or Judge must not propose or make an order under this section unless they are satisfied that the issues were resolved in compliance with [section 98I(b) and (c)](#LMS450330).
+
+(5) If the Judge is not satisfied of that compliance, the Judge may refer the terms of the resolution back to the mediator with directions about what is required for an order to be made under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 98P: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450339"></a>
+
+#### 98Q Unsuccessful mediation of issues from court proceedings
+
+(1) This section applies to issues referred to mediation that arose from a matter for which there were court proceedings (*see* [section 98L(1)](#LMS450333)).
+
+(2) If some or all of the issues are not resolved by mediation and the mediator believes that those issues are unlikely to be resolved, the mediator must—
+
+- (a) report that lack of resolution to the Judge; and
+- (b) state the issues that are unresolved.
+
+(3) On receiving the report, the Judge may refer some or all of the unresolved issues to—
+
+- (a) a mediator (whether or not the earlier mediator), but only if satisfied that mediation is the most appropriate way to resolve the issues; or
+- (b) the court to hear and determine or to advise on.
+
+(4) The Judge who refers unresolved issues to the court may be the Judge who hears the matter or gives the advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 98Q: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450340"></a>
+
+#### 98R Unsuccessful mediation of other issues
+
+(1) This section applies to issues referred to mediation that arose from a matter for which there were not court proceedings (*see* [section 98L(2)](#LMS450333)).
+
+(2) If some or all of the issues are not resolved by mediation, any party may apply to the court—
+
+- (a) to refer some or all of the unresolved issues to a mediator; or
+- (b) to hear and determine some or all of the unresolved issues.
+
+(3) The court, on application under subsection (2)(a), may decide to refer an issue to a mediator (whether or not the earlier mediator) only if satisfied that mediation is the most appropriate way to resolve the issue.
+
+(4) In deciding whether to refer an issue to a mediator, the court may hold a conference of the parties.
+
+<details><summary>Amendment history</summary>
+
+- Section 98R: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450341"></a>
+
+#### 98S Orders
+
+In making an order under this Part, the Judge or the court may do 1 or more of the following:
+
+- (a) incorporate or restate the terms of an agreement reached by the parties to a dispute:
+- (b) incorporate the terms that express the outcome of mediation:
+- (c) specify that the order applies for general or specific purposes:
+- (d) specify the purpose or purposes for which the order is made:
+- (e) specify a date after which the order ceases to have effect:
+- (f) make other orders not inconsistent with this Part, as the Judge or court considers appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 98S: inserted, on 6 February 2021, by [section 22](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155055) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3345,11 +3783,25 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 ### Distribution of estates
 
+<a id="LMS450344"></a>
+
+#### 107A Succession when class of persons are beneficial owners or beneficiaries
+
+(1) This section applies to Maori freehold land that is vested in trustees by an order made under [section 132(6)](#DLM291293) (for which a class of persons, including all descendants, are the beneficial owners or beneficiaries).
+
+(2) If a member of the class of persons dies, the member’s descendants remain beneficial owners or beneficiaries and there is no succession to the interest under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted, on 6 February 2021, by [section 23](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155040) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM291238"></a>
 
 #### 108 Disposition by will
 
-(1) Except as provided by subsections (2) and (3), no owner of any beneficial interest in any Maori freehold land has the capacity to dispose of that interest by will.
+(1) Except as provided by this section, no owner of any beneficial interest in any Maori freehold land has the capacity to dispose of that interest by will.
 
 (2) An owner of a beneficial interest in Maori freehold land may leave that interest by will to any person who belongs to any 1 or more of the following classes:
 
@@ -3357,8 +3809,10 @@ The High Court may, in respect of any estate of which a grant of administration 
 - (b) any other persons who would be entitled under [section 109(1)](#DLM291241) to succeed to the interest if the testator died intestate:
 - (c) any other persons who are related by blood to the testator and are members of the hapu associated with the land:
 - (d) other owners of the land who are members of the hapu associated with the land:
-- (e) whangai of the testator:
-- (f) trustees of persons referred to in any of paragraphs (a) to (e).
+- (e) *\[Repealed\]*
+- (f) trustees of persons referred to in any of paragraphs (a) to (d).
+
+(2AA) *See* [section 114A](#LMS450360) for whether a child who is a whangai or another person has a relationship of descent for the purposes of subsection (2).
 
 (2A) A person in whom an occupation order has been vested may leave the occupation order by will to any 1 or more persons who come within subsection (2).
 
@@ -3369,20 +3823,65 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 (2C) An occupation order that passes by will is cancelled automatically on the date of expiry or termination of the occupation order.
 
-(3) Subsection (2)(e) shall have effect notwithstanding anything in [section 19](../1955/93-adoption-act-1955.md#DLM293306) of the Adoption Act 1955.
+(3) *\[Repealed\]*
 
-(4) Any owner of a beneficial interest in Maori freehold land may by will leave that interest to the owner’s spouse, civil union partner, or de facto partner for life or for any shorter period.
+(4) A beneficial interest may be left by will under subsection (2) subject to a gift to the owner’s spouse, civil union partner, or de facto partner that is granted in accordance with [section 108A](#LMS450355).
 
-(5) Any provision in a will purporting to leave a beneficial interest in Maori freehold land to any person otherwise than in accordance with subsection (2) or subsection (4) shall be void and of no effect; and that interest shall, unless disposed of in accordance with either of those subsections by some other provision of the will, pass to the persons entitled on intestacy.
+(5) Any provision in a will purporting to leave a beneficial interest in Maori freehold land to any person otherwise than in accordance with this section shall be void and of no effect; and that interest shall, unless disposed of in accordance with this section by some other provision of the will, pass to the persons entitled on intestacy.
 
 (6) Where any beneficial interest in Maori freehold land is left by will to any trustee, the trustee shall not have power under the will or under any Act to sell the interest; and any provision in the will purporting to confer such power shall be void and of no effect.
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1): amended, on 6 February 2021, by [section 24(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(2)(e): repealed, on 6 February 2021, by [section 24(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(2)(f): amended, on 6 February 2021, by [section 24(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(2AA): inserted, on 6 February 2021, by [section 24(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 108(2A): inserted, on 1 July 2002, by [section 15](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143878) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 108(2B): inserted, on 1 July 2002, by [section 15](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143878) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 108(2C): inserted, on 1 July 2002, by [section 15](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143878) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 108(4): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 108(3): repealed, on 6 February 2021, by [section 24(5)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(4): replaced, on 6 February 2021, by [section 24(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(5): amended, on 6 February 2021, by [section 24(7)(a)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 108(5): amended, on 6 February 2021, by [section 24(7)(b)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154874) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450355"></a>
+
+#### 108A Disposition by will of spouse’s or partner’s rights to occupy and receive income
+
+(1) An owner of a beneficial interest in Maori freehold land may leave that interest by will under section 108 subject to the gift to the owner’s spouse, civil union partner, or de facto partner of 1 or both of the rights specified in subsection (2).
+
+(2) The rights are—
+
+- (a) the right to occupy the principal family home if it is on the land:
+- (b) the right to receive any income or discretionary grants from the interest.
+
+(3) A right may be gifted for—
+
+- (a) a specified period; or
+- (b) the life of the spouse or partner.
+
+(4) A right ends if—
+
+- (a) the specified period (if any) ends; or
+- (b) the spouse or partner dies; or
+- (c) the spouse or partner gives it up in writing.
+
+(5) A right—
+
+- (a) cannot be transferred or disposed of by the spouse or partner; and
+- (b) does not give the spouse or partner an ownership interest in the land.
+
+(6) The person or persons who receive the beneficial interest in Maori freehold land—
+
+- (a) are the owners of the interest (who may be assembled owners under [Part 9](#DLM291587)); and
+- (b) if the right to receive any income or discretionary grants was gifted, are entitled to receive the income or discretionary grants when the right ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 108A: inserted, on 6 February 2021, by [section 25](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154975) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3396,19 +3895,56 @@ The High Court may, in respect of any estate of which a grant of administration 
 - (b) where the deceased leaves no issue, but leaves brothers and sisters, the persons entitled shall be the deceased’s brothers and sisters living at the death of the deceased (including brothers and sisters of the half blood descended from the parent or other ascendant through whom the deceased received his or her entitlement to that interest), in equal portions if more than 1, together with the issue living at the death of the deceased of any such brother or sister of the deceased who died before the deceased, that issue to take through all degrees, according to their stocks, in equal portions if more than 1, the portion to which their parent would have been entitled if living at the death of the deceased:
 - (c) where the deceased leaves no issue and no brothers and sisters, the persons entitled to succeed shall be ascertained always by reference to the derivation of entitlement by the deceased and shall be the issue, living at the deceased’s death, of the person nearest in the chain of title to the deceased who has issue living at the deceased’s death, that issue to take through all degrees, according to their stocks, in equal shares if more than 1.
 
-(2) Where the owner of a beneficial interest in any Maori freehold land dies intestate leaving a person who is the owner’s surviving spouse or civil union partner, that person is, subject to subsection (4), entitled as of right to an interest in that interest for life, or until he or she remarries or enters into a civil union or a de facto relationship.
+(2) A beneficial interest to which subsection (1) applies is subject to any rights of the owner’s spouse, civil union partner, or de facto partner under [section 109AA](#LMS450356).
 
-(3) Such a surviving spouse or civil union partner may, on the death of the deceased or at any time thereafter, surrender in writing his or her entitlement under subsection (2), whereupon the court shall vest the interest absolutely in the persons entitled to succeed to the interest.
+(3) *\[Repealed\]*
 
-(4) A surviving spouse or civil union partner shall not be entitled under subsection (2) if, at the date of the death of the owner, a separation order, or a separation agreement made by deed or other writing, is in force in respect of the marriage or civil union between the surviving spouse or civil union partner and the owner.
+(4) *\[Repealed\]*
 
 1967 No 124 s 76A(2); 1974 No 73 s 25; 1976 No 148 [s 18](../1976/148-maori-purposes-act-1976.md#DLM440391); 1978 No 70 [s 9](../1978/70-maori-purposes-act-1978.md#DLM24087)
 
 <details><summary>Amendment history</summary>
 
-- Section 109(2): substituted, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 109(3): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 109(4): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 109(2): replaced, on 6 February 2021, by [section 26](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155034) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 109(3): repealed, on 6 February 2021, by [section 26](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155034) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 109(4): repealed, on 6 February 2021, by [section 26](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155034) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450356"></a>
+
+#### 109AA Succession on intestacy subject to spouse’s or partner’s rights to occupy and receive income
+
+(1) This section applies if—
+
+- (a) the owner of a beneficial interest in Maori freehold land dies intestate; and
+- (b) the owner is survived by a spouse, civil union partner, or de facto partner; and
+- (c) at the date on which the owner dies, the marriage, civil union, or de facto relationship has not ended (within the meaning of [section 2A(2)](../1976/166-matrimonial-property-act-1976.md#DLM441096), [2AB(2)](../1976/166-matrimonial-property-act-1976.md#DLM441102), or [2D(4)](../1976/166-matrimonial-property-act-1976.md#DLM441113) of the Property (Relationships) Act 1976, as applicable).
+
+(2) The spouse or partner has—
+
+- (a) the right to occupy the principal family home if it is on the land; and
+- (b) the right to receive any income or discretionary grants from the interest.
+
+(3) The rights end if the spouse or partner—
+
+- (a) marries or enters a new civil union or de facto relationship; or
+- (b) dies; or
+- (c) gives them up in writing.
+
+(4) The rights—
+
+- (a) cannot be transferred or disposed of by the spouse or partner; and
+- (b) do not give the spouse or partner an ownership interest in the land.
+
+(5) The person or persons who receive the beneficial interest in Maori freehold land—
+
+- (a) are the owners of the interest (who may be assembled owners under [Part 9](#DLM291587)); and
+- (b) are entitled to receive the income or discretionary grants when the spouse’s or partner’s rights end.
+
+<details><summary>Amendment history</summary>
+
+- Section 109AA: inserted, on 6 February 2021, by [section 27](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155027) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3473,7 +4009,7 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 <a id="DLM291251"></a>
 
-#### 113 Maori Land Court to determine beneficial entitlements to Maori land
+#### 113 Maori Land Court to determine succession to beneficial entitlements to Maori freehold land
 
 (1) On an application by the administrator or by any person interested or by the Registrar, the court shall determine the persons (in this section referred to as the **beneficiaries**) who are legally entitled to succeed to any beneficial freehold interest in Maori freehold land belonging to any estate to which this Part applies, and shall define the proportions of the several beneficiaries.
 
@@ -3488,6 +4024,61 @@ The High Court may, in respect of any estate of which a grant of administration 
 (6) The making of a determination under this section shall not absolve the executor or administrator from any liability incurred by the executor or administrator in respect of his or her duties.
 
 1953 No 94 ss 135, 145(2); 1974 No 73 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 113 heading: replaced, on 6 February 2021, by [section 28](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154460) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450359"></a>
+
+#### 113A Registrar may determine succession to interests in Maori freehold land and make related orders
+
+(1) A Registrar may determine the following unless the applicant requests otherwise:
+
+- (a) an application for simple and uncontested succession under [section 113](#DLM291251) (to beneficial freehold interests in Maori freehold land); and
+- (b) any related application for an order vesting a freehold interest in General land under [section 111](#DLM291249), or a beneficial interest in Maori freehold land under [section 112](#DLM291250), [117](#DLM291256), or [118](#DLM291257), including any order that may be made under [section 242](#DLM292137) (because of section 117(8) or 118(5)).
+
+(2) For that purpose,—
+
+- (a) those provisions apply as if the Registrar were the court, except as modified by this section; and
+- (b) [section 119](#DLM291264) applies with any necessary modifications; but
+- (c) the Registrar does not have the powers described in [section 117(3)(a)](#DLM291256) (including as applied by [section 118(5)](#DLM291257)).
+
+(3) The Registrar must determine the applications without a hearing.
+
+(4) The Registrar may at any time refer the applications to the court for determination if the Registrar decides that an application is not for a simple and uncontested succession.
+
+(5) Any determination or order made by the Registrar in accordance with this section must be treated as an order of the court for the purposes of this Act, including [section 42](#DLM290906) (commencement of orders), but excluding—
+
+- (a) [sections 41](#DLM290905) (orders pronounced in open court) and [43](#DLM290907) (rehearings); and
+- (b) any matter of practice or procedure that is instead provided for by the rules of court.
+
+(6) The determination or order may be reviewed as follows:
+
+- (a) any person affected by the determination or order may apply to the court for a review—
+  - (i) within 20 working days after the determination or order is made; or
+  - (ii) within any longer period allowed by a Judge if the Judge is satisfied that the person could not reasonably have applied sooner:
+- (b) a Judge must conduct the review on the papers unless the Judge considers that a hearing is necessary:
+- (c) the Judge may affirm, vary, or annul the determination or order, and may exercise any jurisdiction the court has in relation to an application for succession under this Part (the **Judge’s review decision**).
+
+(7) A person must obtain the leave of the court to apply under [section 43](#DLM290907) for a rehearing of the Judge’s review decision, which is treated as if it were an order of the court.
+
+(8) In this section, **simple and uncontested succession** means succession that the Registrar is satisfied is—
+
+- (a) simple, such as the following examples:
+  - (i) succession by will or on intestacy, whether or not probate or administration has been granted, where all successors belong to the same preferred class of alienee and succeed to equal shares:
+  - (ii) further succession based on evidence heard in court for a previous succession; and
+- (b) uncontested because—
+  - (i) the application has been notified or consulted on as required by the rules of court, if the rules require that; and
+  - (ii) no one has objected to the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 6 February 2021, by [section 29](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS185792) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291252"></a>
 
@@ -3509,35 +4100,97 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 1967 No 124 s 76A(1); 1974 No 73 s 25
 
-<a id="DLM291253"></a>
+<a id="LMS450360"></a>
 
-#### 115 Court may make provision for whangai
+#### 114A Descent relationships for whangai determined by tikanga Maori
 
-(1) In the exercise of its powers under this Part in respect of any estate, the court may determine whether a person is or is not to be recognised for the purposes of this Part as having been a whangai of the deceased owner.
+(1) This section applies to a provision of this Act or the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) that depends on there being a relationship of descent between people for the purposes of—
 
-(2) Where, in any such case, the court determines that a person is to be recognised for the purposes of this Part as having been a whangai of the deceased owner, it may make either or both of the following orders:
+- (a) succession under this Part; or
+- (b) a claim under the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) that relates to Maori freehold land (as defined by [section 3A(6)](../1955/88-family-protection-act-1955.md#DLM291787) of that Act).
 
-- (a) an order that the whangai shall be entitled to succeed to any beneficial interest in any Maori freehold land belonging to the estate to the same extent, or to any specified lesser extent, as that person would have been so entitled if that person had been the child of the deceased owner:
-- (b) an order that the whangai shall not be entitled to succeed, or shall be entitled to succeed only to a specified lesser extent, to any beneficial interest in Maori freehold land to, or than that, which that person would otherwise be entitled to succeed on the death of that person’s parents or either of them.
+(2) This section applies, for example, to a provision of that type that refers to—
 
-(3) Every order under subsection (2) shall have effect notwithstanding anything in [section 19](../1955/93-adoption-act-1955.md#DLM293306) of the Adoption Act 1955.
+- (a) a child, whangai, grandchild, issue, brother, sister, or parent; or
+- (b) being descended or related by blood; or
+- (c) members of the hapu associated with land.
+
+(3) For any child who is a whangai, the tikanga of the relevant iwi or hapu determines whether there is a relationship of descent between the child and one or both of the following types of parent for the purposes of that provision:
+
+- (a) the child’s birth parents (as defined by [section 2](../1985/127-adult-adoption-information-act-1985.md#DLM80518) of the Adult Adoption Information Act 1985):
+- (b) the child’s new parents after the child became a whangai.
+
+(4) This section prevails over [section 19](../1955/93-adoption-act-1955.md#DLM293306) of the Adoption Act 1955.
 
 <details><summary>Amendment history</summary>
 
-- Section 115(1): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 115(2): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 114A: inserted, on 6 February 2021, by [section 30](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154462) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="DLM291253"></a>
+
+#### 115 Court may determine whangai and descent relationships of whangai
+
+(1) The court may determine whether, for the purposes of succession under this Part or a claim under the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745) that relates to Maori freehold land (as defined by [section 3A(6)](../1955/88-family-protection-act-1955.md#DLM291787) of that Act),—
+
+- (a) a child is a whangai of certain parents:
+- (b) a child who is a whangai has a relationship of descent with certain parents (*see* [section 114A(3)](#LMS450360)).
+
+(2) The court’s jurisdiction under this section may be exercised on the application of any person with an interest in the matter.
+
+(3) An order made by the court on a matter under this section is proof of the matter for the purposes of [section 114A](#LMS450360).
+
+(4) This section prevails over [section 19](../1955/93-adoption-act-1955.md#DLM293306) of the Adoption Act 1955.
+
+<details><summary>Amendment history</summary>
+
+- Section 115: replaced, on 6 February 2021, by [section 31](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154458) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
 <a id="DLM291255"></a>
 
-#### 116 Court may make special provision relating to income
+#### 116 Court may provide for person to have rights to occupy and receive income despite no descent relationship of whangai
 
-(1) Subject to subsection (2), in the exercise of its powers under this Part in respect of any estate, the court may make an order conferring on any person the right to the whole or any part of the income derived from any beneficial interest in Maori freehold land, or to the whole or any part of the proceeds of sale of any such interest, belonging to the estate, for life or for any shorter period.
+(1) The court may make an order giving a person 1 or both of the following rights in relation to a beneficial interest in Maori freehold land:
 
-(2) The court shall not make an order under this section in favour of any person whose claim, in the opinion of the court, fell or falls within the jurisdiction of the High Court under the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) or the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745).
+- (a) the right to occupy the principal family home if it is on the land:
+- (b) the right to receive the whole or any part of any income or discretionary grants from the interest.
 
-(3) In enacting this provision, Parliament has in mind particularly the possibility of injustice arising in individual cases from the prohibitions enacted by this Act against the alienation of beneficial interests in Maori freehold land to persons outside defined classes, and is therefore desirous of conferring on the court some flexible, if limited, powers to ameliorate any such injustice.
+(2) The court may make the order only in respect of a person who is not entitled to succeed to the beneficial interest under this Part solely because, under [section 114A](#LMS450360), the tikanga of the relevant iwi or hapu determines that there is no relationship of descent between a child who is a whangai and certain parents.
+
+(3) The court may make the order only if it considers that—
+
+- (a) the order is required to prevent an injustice to the person; and
+- (b) the person’s claim is not within the jurisdiction of the High Court or the Family Court under the [Law Reform (Testamentary Promises) Act 1949](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) or the [Family Protection Act 1955](../1955/88-family-protection-act-1955.md#DLM291745).
+
+(4) A right may be given for—
+
+- (a) a specified period; or
+- (b) the life of the recipient.
+
+(5) A right ends if—
+
+- (a) the specified period (if any) ends; or
+- (b) the recipient dies; or
+- (c) the recipient gives it up in writing.
+
+(6) A right—
+
+- (a) cannot be transferred or disposed of by the recipient; and
+- (b) does not give the recipient an ownership interest in the land.
+
+(7) The person or persons who receive the beneficial interest in Maori freehold land—
+
+- (a) are the owners of the interest (who may be assembled owners under [Part 9](#DLM291587)); and
+- (b) if the right to receive the whole or any part of any income or discretionary grants was given, are entitled to receive the whole, or that part, of the income or discretionary grants when the right ends.
+
+<details><summary>Amendment history</summary>
+
+- Section 116: replaced, on 6 February 2021, by [section 31](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154458) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291256"></a>
 
@@ -3783,14 +4436,14 @@ If any order that is annulled or revoked or varied, or if any other order or any
 (1) The court may, on application under subsection (2), make an order amending the name given to the whole or part of a block of Maori freehold land in—
 
 - (a) the title to that land; and
-- (b) if necessary, the cadastral record map, produced under section 11(1)(c) of the Survey Act 1986, of the relevant land district.
+- (b) if necessary, the composite record of cadastral parcels maintained under [section 9(e)](../2002/12-cadastral-survey-act-2002.md#DLM142453) of the Cadastral Survey Act 2002.
 
 (2) A legal or beneficial owner of Maori freehold land may apply to the court for an order under subsection (1) for Maori freehold land in which the legal or beneficial owner has an interest and must pay, with the application, the amount necessary (if any) to enable the Registrar to make the payment (if any) required by subsection (7)(c).
 
 (3) On receiving an application under subsection (1), the Registrar must, as soon as practicable,—
 
 - (a) notify every person with a beneficial interest in the Maori freehold land, whose identity and address is known to the court, of the application; and
-- (b) notify the Registrar-General of Land and Chief Surveyor of the application; and
+- (b) notify the Registrar-General of Land and Surveyor-General of the application; and
 - (c) invite submissions on the application from the persons notified.
 
 (4) The Registrar must specify a date by which submissions on the application must be received.
@@ -3799,7 +4452,7 @@ If any order that is annulled or revoked or varied, or if any other order or any
 
 - (a) that the owners of the land have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
 - (b) that there is a sufficient degree of support for the application among the owners; and
-- (c) that the format of the appellation, as amended, conforms with the requirements specified by the Surveyor-General under section 11(1)(g) of the Survey Act 1986.
+- (c) that the format of the appellation, as amended, conforms with the requirements specified by the Surveyor-General under [section 7(1)](../2002/12-cadastral-survey-act-2002.md#DLM142449) of the Cadastral Survey Act 2002.
 
 (6) The court must not make an order under this section affecting the whole or part of a block of Maori freehold land vested in a Maori incorporation unless it is satisfied—
 
@@ -3809,12 +4462,16 @@ If any order that is annulled or revoked or varied, or if any other order or any
 (7) If the court makes an order under subsection (1), the Registrar must forward—
 
 - (a) a copy of the order to the land registry office for the land registration district in which the land is situated, and the Registrar-General of Land must register the order; and
-- (b) any documentation required by the Surveyor-General, to the Surveyor-General, for updating the cadastral record map of the relevant land district; and
+- (b) a copy of the order to the Surveyor-General, for updating any relevant records in the cadastre; and
 - (c) payment of a fee (if any) prescribed, for registration or updating under paragraphs (a) and (b).
 
 <details><summary>Amendment history</summary>
 
 - Section 125A: inserted, on 1 July 2002, by [section 18](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143884) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 125A(1)(b): replaced, on 6 February 2021, by [section 32(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324770) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 125A(3)(b): amended, on 6 February 2021, by [section 32(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324770) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 125A(5)(c): amended, on 6 February 2021, by [section 32(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324770) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 125A(7)(b): replaced, on 6 February 2021, by [section 32(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324770) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3835,19 +4492,34 @@ The Registrar-General of Land shall not register any instrument affecting Maori 
 
 #### 127 Registrar of court to record ownership
 
-(1) The Registrar of the court shall establish and maintain a record (in subsections (2) and (4) referred to as an ownership list) of the legal and beneficial ownership of all Maori freehold land in the district and of any trusts affecting the land or any individual interest in the land.
+(1) The Registrar of a Maori Land Court district must establish and maintain a record (an **ownership list**) of the following for all Maori freehold land in the district:
 
-(2) Without limiting subsection (1), it is hereby declared that where the Registrar of the court is satisfied that any interest for life or until remarriage in respect of any beneficial interest in Maori freehold land (including any such interest created by [section 109(2)](#DLM291241)) has been extinguished or surrendered, the Registrar of the court shall note the extinction or surrender of that interest in the ownership list.
+- (a) the legal and beneficial ownership of the land:
+- (b) any trusts affecting the land or any individual interest in the land:
+- (c) any right to occupy a principal family home on the land:
+- (d) any right to receive income or discretionary grants from an interest in the land.
+
+(2) If the Registrar is satisfied that any of the following interests or rights has ended in respect of a beneficial interest in Maori freehold land, the Registrar must note the ending of the interest or right in the ownership list:
+
+- (a) any interest for life or another limited period:
+- (b) any right to occupy a principal family home on the land:
+- (c) any right to receive income or discretionary grants from an interest in the land.
 
 (3) On the making of an aggregation order under [section 308](#DLM292596), the Registrar shall establish a common list of owners of all the land affected by the order.
 
-(4) In all proceedings, an ownership list under the signature of the Registrar and the seal of the court shall be prima facie evidence of the legal and beneficial ownership of the land to which the list relates, and of all trusts affecting the land or any interest in the land recorded in the list, without production of any relevant order of the court or of any relevant instrument of alienation.
+(4) In all proceedings, an ownership list under the signature of the Registrar and the seal of the court is prima facie evidence of the matters to which it relates, without production of any relevant order of the court or instrument of alienation.
 
-(5) Nothing in subsection (1) requires the Registrar to record the ownership of beneficial interests in land that, by virtue of this Act, remain vested in the several owners of that land despite the vesting of the legal estate in fee simple in that land in a Maori incorporation.
+(5) Nothing in subsection (1) requires the Registrar—
+
+- (a) to record the ownership of beneficial interests in land that, by virtue of this Act, remain vested in the several owners of the land despite the vesting of the legal estate in fee simple in a Maori incorporation; or
+- (b) to record the individual members of a class of persons who are the beneficial owners of land.
 
 <details><summary>Amendment history</summary>
 
-- Section 127(5): added, on 28 September 1993, by section 4 of Te Ture Whenua Maori Amendment Act (No 2) 1993 (1993 No 104).
+- Section 127(1): replaced, on 6 February 2021, by [section 33(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202063) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 127(2): replaced, on 6 February 2021, by [section 33(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202063) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 127(4): replaced, on 6 February 2021, by [section 33(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202063) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 127(5): replaced, on 6 February 2021, by [section 33(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202063) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3856,6 +4528,8 @@ The Registrar-General of Land shall not register any instrument affecting Maori 
 #### 128 Court may issue declaratory consolidated order
 
 (1) This section applies to any case where any instrument of title (whether or not registered under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002)) issued with respect to any Maori freehold land does not fully disclose the names of the several persons for the time being entitled to any estate or interest in that land and the several shares and interests to which they are so entitled as a result of changes of ownership effected or evidenced by subsequent orders of the court or of a Registrar, or certificates or other documents recorded in the records of the court or in the Land Transfer Office.
+
+(1A) However, this section does not apply to Maori freehold land that is vested in trustees by an order made under [section 132(6)](#DLM291293) (for which a class of persons are the beneficial owners or beneficiaries).
 
 (2) In any case to which this section applies, the court may, in accordance with the provisions of this section, make a consolidated order declaring, as at the date of the order, the names of the persons who, by virtue of the instrument of title or the subsequent orders, certificates, or other documents referred to in subsection (1), are then entitled to any estate or interest in the land and the several shares and interests to which they are so entitled.
 
@@ -3868,6 +4542,7 @@ The Registrar-General of Land shall not register any instrument affecting Maori 
 <details><summary>Amendment history</summary>
 
 - Section 128(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 128(1A): inserted, on 6 February 2021, by [section 34](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224906) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3940,25 +4615,86 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 </details>
 
+<a id="LMS450364"></a>
+
+#### 131A Change from Crown land to Maori customary land by order
+
+(1) This section applies to Crown land that was Maori customary land immediately before it became Crown land.
+
+(2) The following Minister of the Crown may apply to the Maori Land Court for an order for any of the land to become Maori customary land:
+
+- (a) for Crown land reserved for Maori, the Minister for Maori Development:
+- (b) for other Crown land, any Minister of the Crown.
+
+(3) The court must, on application,—
+
+- (a) determine the owners who, in accordance with tikanga Maori, held the land immediately before it became Crown land (the **previous owners**); and
+- (b) define the proposed owners of the land as the class of persons comprising the previous owners and all of their descendants (the **new owners**).
+
+(4) The court may then make an order—
+
+- (a) declaring the land to be Maori customary land; and
+- (b) defining the new owners as the class of persons who own the land.
+
+(5) The court must not make an order under this section unless it is satisfied that—
+
+- (a) the new owners have had sufficient notice of the proposal, including the change of status to Maori customary land, and sufficient opportunity to discuss and consider it; and
+- (b) there is a sufficient degree of support for the proposal among the new owners.
+
+(6) The effect of the order is that—
+
+- (a) the land is freed from any trusts, restrictions, or conditions to which it was subject; and
+- (b) the land becomes Maori customary land; and
+- (c) the new owners are treated as the owners who hold the land in accordance with tikanga Maori.
+
+<details><summary>Amendment history</summary>
+
+- Section 131A: inserted, on 6 February 2021, by [section 35](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS239941) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM291293"></a>
 
 #### 132 Change from Maori customary land to Maori freehold land by vesting order
 
-(1) The Maori Land Court shall continue to have exclusive jurisdiction to investigate the title to Maori customary land, and to determine the relative interests of the owners of the land.
+(1) The Maori Land Court shall continue to have exclusive jurisdiction to investigate the title to Maori customary land, and to determine  the owners of the land.
 
 (2) Every title to and interest in Maori customary land shall be determined according to tikanga Maori.
 
 (3) In any application for the exercise of the court’s jurisdiction under this section, the applicant may specify—
 
-- (a) the person or persons in whom it is proposed the land shall be vested; and
+- (a) the class of persons who it is claimed are the owners of the land when the application is made; and
 - (b) any trusts, restrictions, or conditions to which it is proposed the land shall be subject.
 
-(4) On any investigation of title and determination of relative interests under this section, the court may make an order defining the area dealt with and vesting the land in—
+(4) On investigating the title and determining the current owners under this section, the court must define the owners as a class of persons.
 
-- (a) such person or persons as the court may find to be entitled to the land in such relative shares as the court thinks fit, or otherwise in accordance with the terms of the application; or
-- (b) a Maori incorporation or a Maori Trust Board or trustees for or on behalf of such persons, and on such terms of trust, and in such relative shares, as the court thinks fit.
+(5) The class of persons must include all descendants of the members of the class, and may or may not be an iwi or a hapu.
+
+(6) The court may then make an order defining the area dealt with and vesting the land in—
+
+- (a) the trustees of an ahu whenua trust constituted under [section 215](#DLM291887) to hold in trust for the class of persons (who are the beneficial owners of the land); or
+- (b) if the class of persons is an iwi or a hapu, the trustees of a whenua topu trust constituted under [section 216](#DLM291889), to be used or applied for the general benefit of the class of persons (who are the beneficiaries of the trust).
+
+(7) The vesting order may include any terms of trust that the court thinks fit.
+
+(8) The court must not make a vesting order under this section unless it is satisfied that—
+
+- (a) the members of the proposed class of persons have had sufficient notice of the proposal, including the change of status to Maori freehold land, and sufficient opportunity to discuss and consider it; and
+- (b) there is a sufficient degree of support for the proposal among the members.
 
 1953 No 94 s 161
+
+<details><summary>Amendment history</summary>
+
+- Section 132(1): amended, on 6 February 2021, by [section 36(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(3)(a): replaced, on 6 February 2021, by [section 36(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(4): replaced, on 6 February 2021, by [section 36(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(5): inserted, on 6 February 2021, by [section 36(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(6): inserted, on 6 February 2021, by [section 36(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(7): inserted, on 6 February 2021, by [section 36(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 132(8): inserted, on 6 February 2021, by [section 36(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156171) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291294"></a>
 
@@ -4007,7 +4743,7 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 - (b) in any case to which subsection (1)(b) applies, by or on behalf of the person who has acquired the land; or
 - (c) in any case to which subsection (1)(c) applies, by or on behalf of—
   - (i) the Minister of the Crown under whose control the land is held or administered; or
-  - (ii) the chief executive of the department within the meaning of section 2 of the Survey Act 1986; or
+  - (ii) the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002; or
   - (iii) the local authority or public body by which the land was acquired; or
 - (d) in any case to which subsection (1)(d) applies, the Minister of Maori Affairs; or
 - (e) in any case to which subsection (1)(e) applies, any Minister of the Crown.
@@ -4031,7 +4767,7 @@ No land shall acquire or lose the status of Maori customary land or of Maori fre
 
 <details><summary>Amendment history</summary>
 
-- Section 134(3)(c)(ii): substituted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
+- Section 134(3)(c)(ii): replaced, on 6 February 2021, by [section 37](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324776) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -4143,12 +4879,21 @@ Every status order made under this Part, and every vesting order made under [sec
 (1) Every vesting order made under this Part shall, upon registration, have the effect of—
 
 - (a) freeing the land, and every part of the land, from any trusts, restrictions, or conditions to which the land was subject immediately before the making of the order; and
-- (b) vesting the land in the persons named in the order, and (where more than 1 are so named) as tenants in common in the shares specified in the order, for a legal estate in fee simple in the same manner as if the land had been granted to those persons by the Crown; and
+- (b) vesting the land in the persons named in the order for a legal estate in fee simple, in the same manner as if the land had been granted to those persons by the Crown, and (where more than 1 person is named)—
+  - (i) as tenants in common in the shares specified in the order; or
+  - (ii) for land vested in the trustees of an ahu whenua trust, as joint tenants (who hold the land in trust for the beneficial owners of the land); or
+  - (iii) for land vested in the trustees of a whenua topu trust, as joint tenants (who hold the land to be used or applied for the general benefit of the beneficiaries of the trust); and
 - (c) giving to the land the status of Maori freehold land.
 
 (2) Neither the making nor the registration of a vesting order under this Part shall affect any lease, licence, mortgage, charge, or other encumbrance over the land unless the court expressly orders otherwise.
 
 1953 No 94 ss 162, 163, 436(3), (5), 437(2), (3)
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1)(b): replaced, on 6 February 2021, by [section 38](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS210955) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291507"></a>
 
@@ -4174,29 +4919,18 @@ the land shall be deemed for the purposes of succession to that owner’s intere
 
 <a id="DLM291509"></a>
 
-#### 144 Maori customary land deemed Crown land for certain purposes
+#### 144 Recovery of, or trespass or injury to, Maori customary land
 
-(1) Notwithstanding any of the foregoing provisions of this Part, but subject to subsection (4), Maori customary land shall be deemed to be Crown land within the meaning of the [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) for the purposes of—
+(1) This section applies to proceedings in the Maori Land Court or any other court—
 
-- (a) recovering possession of the land from any person in wrongful occupation of the land; or
-- (b) preventing any trespass or other injury to the land or recovering damages for any such trespass or injury.
+- (a) to recover possession of Maori customary land from any person; or
+- (b) to prevent, or recover damages for, trespass or injury to the land by any person.
 
-(2) Subject to subsection (4), no proceedings, other than proceedings by or on behalf of the Crown, shall be brought in any court by any person for recovery of the possession of Maori customary land, or for damages or an injunction in respect of any trespass or injury to any such land.
-
-(3) Where proceedings are brought by or on behalf of the Crown pursuant to subsection (2), the Crown shall be deemed to be acting in the place of the beneficial owners of the Maori customary land to which the proceedings relate and for the benefit of those owners.
-
-(4) Notwithstanding any of the foregoing provisions of this Part, proceedings—
-
-- (a) for the recovery from the Crown of the possession of Maori customary land; or
-- (b) for damages from the Crown in respect of any trespass or injury to Maori customary land,—
-
-may be brought in any court by the Māori Trustee on behalf of the beneficial owners of that land and, for the purposes of any such proceedings, the Māori Trustee shall be presumed, in the absence of evidence to the contrary, to be authorised to represent the beneficial owners of that land.
-
-1953 No 94 s 159
+(2) The proceedings may be brought only by the Māori Trustee on behalf of the owners of the land.
 
 <details><summary>Amendment history</summary>
 
-- Section 144(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 144: replaced, on 6 February 2021, by [section 39](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156721) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -4206,11 +4940,26 @@ may be brought in any court by the Māori Trustee on behalf of the beneficial ow
 
 <a id="DLM291511"></a>
 
-#### 145 Maori customary land inalienable
+#### 145 Maori customary land cannot be alienated
 
-No person has the capacity to alienate any interest in Maori customary land or to dispose by will of any such interest.
+(1) Maori customary land or an interest in that land cannot be—
 
-1953 No 94 s 160
+- (a) alienated; or
+- (b) disposed of by will; or
+- (c) vested or acquired under an Act.
+
+(2) However, this section does not prevent—
+
+- (a) any change in the owners who, in accordance with tikanga Maori, hold a parcel of Maori customary land, as long as the change is made in accordance with tikanga Maori:
+- (b) the reservation of Maori customary land as a Maori reservation, the exclusion of land from the reservation, the cancellation of the reservation, any vesting related to the reservation, exclusion, or cancellation, or the grant or assignment of any lease or occupation licence over the reservation:
+- (c) the change in status of Maori customary land to Maori freehold land:
+- (d) the creation, cancellation, or variation of an easement, or laying out of a roadway, over Maori customary land.
+
+<details><summary>Amendment history</summary>
+
+- Section 145: replaced, on 6 February 2021, by [section 40](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156402) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291512"></a>
 
@@ -4250,11 +4999,46 @@ No person has the capacity to alienate any interest in Maori freehold land other
 
 #### 147A Right of first refusal for sale or gift
 
-A person referred to in [section 147](#DLM291513) who seeks to alienate any Maori freehold land by sale or gift must give the right of first refusal to prospective purchasers or donees who belong to 1 or more of the preferred classes of alienees, ahead of those who do not belong to any of those classes.
+(1) A person referred to in [section 147](#DLM291513) who seeks to alienate any Maori freehold land by sale or gift must give the right of first refusal to prospective purchasers or donees who belong to 1 or more of the preferred classes of alienees, ahead of those who do not belong to any of those classes.
+
+(2) A right of first refusal must be given in accordance with the rest of this section, unless the proposed sale or gift is to a member of a preferred class of alienees.
+
+(3) The seller or donor must give a written notice that—
+
+- (a) describes the land to be alienated, including—
+  - (i) the name and area of the block; and
+  - (ii) the street address, if applicable; and
+  - (iii) the Maori Land Court district that the land is within; and
+- (b) requests tenders to buy the land (for a sale), or expressions of interest in being gifted the land (for a gift), only from members of the preferred classes of alienees.
+
+(4) The notice must be—
+
+- (a) sent to every member of the preferred classes of alienees whose physical or electronic address for notices is known to the seller or donor after the seller or donor has made reasonable efforts to determine the addresses; and
+- (b) published as follows and so as to ensure that members of the preferred classes of alienees are reasonably likely to learn of the proposed alienation:
+  - (i) in a newspaper that circulates in the Maori Land Court district that the land is within, and in any other newspaper or newspapers; and
+  - (ii) on an Internet site to which the members have access free of charge.
+
+(5) The notice must specify a deadline for receiving tenders or expressions of interest that is—
+
+- (a) reasonable; and
+- (b) no less than 15 working days after the day on which the notice is first published.
+
+(6) For a sale,—
+
+- (a) the notice must specify the terms of sale but need not disclose the minimum sale price set for the land; but
+- (b) any of the terms of sale may instead be specified in a document located at a place or on an Internet site described in the notice.
+
+(7) The seller or donor may apply to the court for a direction about what is required to satisfy their obligations under this section, and the court may give a direction on those matters.
 
 <details><summary>Amendment history</summary>
 
 - Section 147A: inserted, on 1 July 2002, by [section 22](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143891) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 147A(2): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(3): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(4): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(5): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(6): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 147A(7): inserted, on 6 February 2021, by [section 41](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156452) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -4322,7 +5106,9 @@ In the case of any Maori freehold land that is vested in a trustee, every person
   - (i) at least half of the owners, if no owner has a defined share in the land; or
   - (ii) the persons who together own at least 50% of the beneficial freehold interest in the land.
 
-(2) Subsection (1) and [section 147A](#DLM291520) do not apply if the court is satisfied that it is necessary for the trustees to sell part of the Maori freehold land to make minor boundary adjustments.
+(1A) However, for land vested in trustees by an order made under [section 132(6)](#DLM291293) (for which a class of persons are the beneficial owners or beneficiaries), the trustees cannot alienate that Maori freehold land by sale or gift.
+
+(2) Subsections (1) and (1A) and [section 147A](#DLM291520) do not apply if the court is satisfied that it is necessary for the trustees to sell part of the Maori freehold land to make minor boundary adjustments.
 
 (3) The trustees of a trust constituted under [Part 12](#DLM291869) who execute an instrument of alienation of Maori freehold land must,—
 
@@ -4336,6 +5122,8 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 150A(1A): inserted, on 6 February 2021, by [section 42(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202064) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 150A(2): amended, on 6 February 2021, by [section 42(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202064) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 150A(3)(b): amended, on 16 September 2011, by [section 8(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 150A(3)(b)(i): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 150A(3)(b)(ii): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
@@ -4424,6 +5212,20 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 </details>
 
+<a id="LMS450369"></a>
+
+#### 150E Exclusion of interests in Maori land founded on adverse possession
+
+(1) Despite any other enactment or rule of law, no person may claim an interest in Maori land on the ground of adverse possession.
+
+(2) No relief may be claimed by any person for any loss or damage arising from this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 150E: inserted, on 6 February 2021, by [section 43](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156555) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM291539"></a>
 
 ## Part 8 Duties and powers of court in relation to alienations of Maori freehold land
@@ -4442,7 +5244,7 @@ A person with a life interest or a determinable life interest in Maori freehold 
 (2) The court may decline to consider an application for confirmation if it is made,—
 
 - (a) in the case of an instrument of alienation, later than 3 months after the date on which the instrument was executed by the alienor or, where the land is situated in the Chatham Islands, later than 4 months after that date; or
-- (b) in the case of a resolution of assembled owners, earlier than 14 days or later than 12 months after the date on which the resolution was passed.
+- (b) in the case of a resolution of assembled owners, earlier than 10 working days or later than 12 months after the date on which the resolution was passed.
 
 (3) Notwithstanding subsection (2)(a), where an instrument of alienation is executed at different times by different parties alienating, successive applications for confirmation may be made in respect of the successive executions of the instrument, and the alienation may be confirmed from time to time accordingly.
 
@@ -4450,6 +5252,7 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 <details><summary>Amendment history</summary>
 
+- Section 151(2)(b): amended, on 6 February 2021, by [section 44](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315264) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 151(3): amended, on 1 July 1994, by [section 6](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332844) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 
 </details>
@@ -4467,7 +5270,7 @@ A person with a life interest or a determinable life interest in Maori freehold 
 - (c) that the value of all buildings, all fixtures attached to the land, all things growing on the land, all minerals in the land, and all other assets or funds relating to the land, has been properly taken into account in assessing the consideration payable; and
 - (d) that, having regard to the relationship (if any) of the parties and to any other special circumstances of the case, the consideration (if any) is adequate; and
 - (e) that the purchase money (if any) has been paid to, or secured to the satisfaction of, the Māori Trustee or court appointed agent or trustees in accordance with [section 159](#DLM291563); and
-- (f) that, if [section 147A](#DLM291520) applies to the alienation, the alienating owners have discharged the obligation in that section.
+- (f) that, if [section 147A](#DLM291520) applies to the alienation, the alienating owners have discharged the obligations in that section.
 
 (2) Before granting confirmation, the court may, with the consent of the parties, vary the terms of the instrument of alienation or resolution.
 
@@ -4477,6 +5280,7 @@ A person with a life interest or a determinable life interest in Maori freehold 
 
 - Section 152: substituted, on 1 July 2002, by [section 25](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144300) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 - Section 152(1)(e): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 152(1)(f): amended, on 6 February 2021, by [section 45](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS239765) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 152(3): substituted, on 25 August 2005, by [section 74](../2005/82-overseas-investment-act-2005.md#DLM358538) of the Overseas Investment Act 2005 (2005 No 82).
 
 </details>
@@ -5001,9 +5805,15 @@ The principal purpose of this Part is to provide for more effective and direct r
 (4) Notwithstanding the provisions of the enactment under which notice is so given in any such case, any period fixed by or under the enactment for anything to be done by the owners by way of lodging an objection, a claim, or an appeal shall—
 
 - (a) not begin to run until the court has appointed an agent to represent the owners under [section 183](#DLM291807) or, where no agent is appointed, until the date of the court’s decision under that section; and
-- (b) be extended by 14 days.
+- (b) be extended by 10 working days.
 
 1974 No 73 ss 71, 76
+
+<details><summary>Amendment history</summary>
+
+- Section 181(4)(b): amended, on 6 February 2021, by [section 46](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315265) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291806"></a>
 
@@ -5409,9 +6219,9 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 - (a) nominate a registered valuer to conduct a valuation for the purposes of this section; and
 - (b) notify the lessee in writing of the name of the valuer.
 
-(2A) If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation.
+(2A) If the lessee does not object to the registered valuer within 10 working days after being notified of the nomination, that valuer may conduct the valuation.
 
-(2B) If the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
+(2B) If the lessee does object within 10 working days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
 
 (3) A person who requests a valuation for the purposes of this section must supply to the registered valuer either an original or counterpart copy of the lease, or a copy verified by statutory declaration as being a true copy of the clauses of the lease relating to the revision of the rent, or the renewal of the lease, as the case may require, the area of the land, the term of the lease, the original rent, and any record contained in the lease identifying improvements existing on the land at the commencement of the lease and in respect of which no capital payment has been made by the lessee at the commencement of the lease.
 
@@ -5428,7 +6238,9 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 - Section 201(2): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(2): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 201(2A): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201(2A): amended, on 6 February 2021, by [section 47](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315266) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 201(2B): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 201(2B): amended, on 6 February 2021, by [section 47](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315266) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 201(3): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201 compare note: substituted, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
@@ -5467,15 +6279,28 @@ Where any Maori freehold land or General land owned by Maori is held under 2 or 
 
 #### 204 Service of notices
 
-(1) Any notice that may be required to be given to any person for the purposes of this Part may be given by delivering the same to that person personally, or may be given by sending the same to that person by registered letter addressed to that person at his or her last known place of residence or business in New Zealand.
+(1) A notice given to a person under this Part must be given—
 
-(2) Notice given by registered letter shall be deemed to have been received when, in the ordinary course of post, it would be delivered.
+- (a) by delivering it personally, or through someone else (such as a courier), to the person; or
+- (b) by sending it by email to the person at an email address that is used by the person.
+
+(2) In the absence of proof to the contrary,—
+
+- (a) a notice sent in accordance with subsection (1)(b) is treated as having been given to the person on the next working day after the date on which it was emailed; and
+- (b) to prove that the notice was emailed, it is sufficient to prove that it was sent to the email address.
 
 (3) Where any such notice has been given by the agent of a person required to give that notice, service of any subsequent notice required to be given by the person on whom the original notice was served may be effected by serving the same in accordance with subsection (1) on the agent.
 
 (4) Service of any notice may be effected in accordance with subsection (1) on the personal representative of any deceased person.
 
 1953 No 94 s 250
+
+<details><summary>Amendment history</summary>
+
+- Section 204(1): replaced, on 6 February 2021, by [section 48](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324679) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 204(2): replaced, on 6 February 2021, by [section 48](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324679) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM291847"></a>
 
@@ -5515,9 +6340,9 @@ except so far as they are expressly incorporated in or applied by the lease.
 - (a) nominate a registered valuer to make a valuation of the land comprised in the lease as at the date of the termination of the lease, or as at such other date as the lease provides; and
 - (b) notify the lessee in writing of the name of the registered valuer.
 
-(1A) If the lessee does not object to the registered valuer within 14 days after being notified of the nomination, that valuer may conduct the valuation.
+(1A) If the lessee does not object to the registered valuer within 10 working days after being notified of the nomination, that valuer may conduct the valuation.
 
-(1B) If the lessee does object within 14 days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
+(1B) If the lessee does object within 10 working days after the notification, and no agreement as to who should conduct the valuation can be reached, the valuation is to be conducted by a registered valuer nominated by the President of the New Zealand Institute of Valuers.
 
 (2) On the completion of a special valuation under this section, the registered valuer shall cause to be prepared a certificate setting forth the following particulars:
 
@@ -5550,7 +6375,9 @@ provided also that work done or material used on or for the benefit of any land 
 - Section 207(1): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 207(1A): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 207(1A): amended, on 6 February 2021, by [section 49](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315267) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 207(1B): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
+- Section 207(1B): amended, on 6 February 2021, by [section 49](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315267) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 207(2): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(3): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 207(5): amended, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
@@ -5769,7 +6596,7 @@ In this Part, unless the context otherwise requires,—
 - (a) that the owners of the land to which the application relates have had sufficient notice of the application and sufficient opportunity to discuss and consider it; and
 - (b) that there is no meritorious objection to the application among the owners, having regard to the nature and importance of the matter.
 
-(5) The land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land in proportion to their several interests in the land.
+(5) The land, money, and other assets of an ahu whenua trust shall be held in trust for the persons beneficially entitled to the land and, except for land vested in trustees by an order made under [section 132(6)](#DLM291293), in proportion to their several interests in the land.
 
 (6) Notwithstanding anything in subsection (5), the court may, either on the constitution of an ahu whenua trust or on application at any time thereafter, empower the trustees to apply the whole or any part of any specified portion of the trust income for Maori community purposes or for such Maori community purposes as the court may specify, and, in such a case, the trustees may apply any part of such specified portion of the trust income in accordance with [section 218](#DLM291892).
 
@@ -5779,6 +6606,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 215(5): amended, on 6 February 2021, by [section 50](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS210976) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 215(5): amended, on 1 July 1994, by [section 12](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332850) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
 
 </details>
@@ -6244,6 +7072,54 @@ No trust constituted under this Part shall be subject to any enactment or rule o
 
 ### Provisions relating to trusts generally
 
+<a id="LMS450383"></a>
+
+#### 235A Registrar may determine simple and uncontested trust matters
+
+(1) A Registrar may, unless the applicant requests otherwise,—
+
+- (a) determine an application for a simple and uncontested trust matter under a provision of this Part; and
+- (b) exercise powers under [section 241](#DLM292135) in relation to that application.
+
+(2) A Registrar may at any time exercise powers under [section 239(2) and (3)](#DLM292130) (but only as it relates to section 239(2)).
+
+(3) For the purposes of subsections (1) and (2), the provisions that they refer to apply as if the Registrar were the court, except as modified by this section.
+
+(4) The Registrar must determine the application without a hearing.
+
+(5) The Registrar may at any time refer an application to the court for determination if the Registrar decides that the application is not for a simple and uncontested matter.
+
+(6) Any determination or order made by the Registrar in accordance with this section must be treated as an order of the court for the purposes of this Act, including [section 42](#DLM290906) (commencement of orders), but excluding—
+
+- (a) [sections 41](#DLM290905) (orders pronounced in open court) and [43](#DLM290907) (rehearings); and
+- (b) any matter of practice or procedure that is instead provided for by the rules of court.
+
+(7) The determination or order may be reviewed as follows:
+
+- (a) any person affected by the determination or order may apply to the court for a review—
+  - (i) within 20 working days after the determination or order is made; or
+  - (ii) within any longer period allowed by a Judge if the Judge is satisfied that the person could not reasonably have applied sooner:
+- (b) a Judge must conduct the review on the papers unless the Judge considers that a hearing is necessary:
+- (c) the Judge may affirm, vary, or annul the determination or order, and may exercise any jurisdiction the court has in relation to an application for a trust matter under a provision of this Part (the **Judge’s review decision**).
+
+(8) A person must obtain the leave of the court to apply under [section 43](#DLM290907) for a rehearing of the Judge’s review decision, which is treated as if it were an order of the court.
+
+(9) In this section, **simple and uncontested trust matter** means a trust matter that the Registrar is satisfied is—
+
+- (a) simple, such as the following examples:
+  - (i) having a whanau trust constituted under [section 214](#DLM291886) to hold only the applicant’s beneficial interests or shares:
+  - (ii) for a kai tiaki trust that was constituted for a minor, a determination or an order that the powers of the trustees ended under [section 217(7)(b)](#DLM291891) when the minor became 20 years old:
+  - (iii) the appointment of a trustee to a whanau trust under [section 239(1)](#DLM292130); and
+- (b) uncontested because—
+  - (i) the application has been notified or consulted on as required by the rules of court, if the rules require that; and
+  - (ii) no one has objected to the application.
+
+<details><summary>Amendment history</summary>
+
+- Section 235A: inserted, on 6 February 2021, by [section 51](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155414) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM292126"></a>
 
 #### 236 Application of sections 237 to 245
@@ -6298,14 +7174,36 @@ No trust constituted under this Part shall be subject to any enactment or rule o
 
 #### 240 Removal of trustee
 
-The court may at any time, in respect of any trustee of a trust to which this Part applies, make an order for the removal of the trustee, if it is satisfied—
+(1) The court may at any time, in respect of any trustee of a trust to which this Part applies, make an order for the removal of the trustee, if it is satisfied that—
 
-- (a) that the trustee has failed to carry out the duties of a trustee satisfactorily; or
-- (b) because of lack of competence or prolonged absence, the trustee is or will be incapable of carrying out those duties satisfactorily.
+- (a) the trustee has lost the capacity to perform the functions of a trustee; or
+- (b) the removal is desirable for the proper execution of the trust, and 1 or more of the following grounds for removal are met:
+  - (i) the trustee repeatedly refuses or fails to act as trustee:
+  - (ii) the trustee becomes an undischarged bankrupt:
+  - (iii) the trustee is a corporate trustee that is subject to an insolvency event:
+  - (iv) the trustee is no longer suitable to hold office as trustee because of the trustee’s conduct or circumstances.
+
+(2) A trustee has lost the capacity to perform the functions of a trustee, for example, if the trustee—
+
+- (a) is subject to an order appointing a manager under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
+- (b) has a trustee corporation managing the trustee’s property under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act.
+
+(3) A person may no longer be suitable to hold office as trustee, for example, because of the following conduct or circumstances:
+
+- (a) the trustee is convicted of an offence involving dishonesty:
+- (b) it is not known where the trustee is and the trustee cannot be contacted:
+- (c) the trustee is prohibited from being a director or promoter of, or being concerned or taking part in the management of,—
+  - (i) a company under the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
+  - (ii) an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508).
 
 <details><summary>Amendment history</summary>
 
-- Section 240: amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 240(1): amended, on 6 February 2021, by [section 52(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156126) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 240(1): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 240(1)(a): replaced, on 6 February 2021, by [section 52(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156126) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 240(1)(b): replaced, on 6 February 2021, by [section 52(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156126) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 240(2): inserted, on 6 February 2021, by [section 52(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156126) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 240(3): inserted, on 6 February 2021, by [section 52(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156126) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -6320,6 +7218,8 @@ The court may at any time, in respect of any trustee of a trust to which this Pa
 
 by making an order vesting that land or that part of that interest in land in the persons entitled to it in their respective shares, whether at law or in equity, or in such other persons as the beneficial owners may direct.
 
+(1A) However, for land vested in trustees by an order made under [section 132(6)](#DLM291293) (for which a class of persons are the beneficial owners or beneficiaries), the order must vest that Maori freehold land in the trustees of another trust under section 132(6), and section 132 applies for that purpose, excluding section 132(8) and with any other necessary modifications.
+
 (2) Where a trust terminated under subsection (1) is a whanau trust, the court shall, notwithstanding anything in subsection (1), make an order vesting the land or the part of the land or the interest in the land in the persons entitled to it in their respective shares, whether at law or in equity, which persons are—
 
 - (a) the persons who were, at the creation of the trust and are at the date of the order, the beneficial owners of the land or the part of the land or the interest in the land; and
@@ -6328,6 +7228,7 @@ by making an order vesting that land or that part of that interest in land in th
 <details><summary>Amendment history</summary>
 
 - Section 241(1): amended, on 1 July 1994, by [section 22](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332861) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
+- Section 241(1A): inserted, on 6 February 2021, by [section 53](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202133) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -6431,9 +7332,15 @@ In this Part, unless the context otherwise requires,—
 
 **shareholder**, in relation to a Maori incorporation, means every person who is registered as the holder of any shares in the incorporation, whether as beneficial owner, trustee, administrator, or otherwise
 
-**special resolution**, in relation to a Maori incorporation, means a resolution that has been passed at a general meeting of shareholders of the Maori incorporation, being a general meeting of which not less than 21 clear days’ notice, specifying the intention to propose the resolution as a special resolution, has been duly given.
+**special resolution**, in relation to a Maori incorporation, means a resolution that has been passed at a general meeting of shareholders of the Maori incorporation, being a general meeting of which not less than 15 working days’ notice, specifying the intention to propose the resolution as a special resolution, has been duly given.
 
 1967 No 124 s 25
+
+<details><summary>Amendment history</summary>
+
+- Section 246 **special resolution**: amended, on 6 February 2021, by [section 54](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315277) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 ### Constitution and powers
 
@@ -6446,17 +7353,26 @@ In this Part, unless the context otherwise requires,—
 (2) The court shall not make an order incorporating the owners under this section unless—
 
 - (a) the assembled owners of the land have, in accordance with [Part 9](#DLM291587), passed a resolution for their incorporation under this Part; or
-- (b) in any case to which paragraph (a) does not apply, the court is satisfied that the owners of not less than 15% of the aggregate shares in each area of land (or their trustees in the case of disability) consent to the making of the order.
+- (b) the court is satisfied that—
+  - (i) the owners of the land (or their trustees in the case of disability) have had sufficient notice of the proposal to incorporate and sufficient opportunity to discuss and consider it; and
+  - (ii) there is a sufficient degree of support for the proposal.
 
 (3) An order incorporating any owners under this Part may be made in respect of the whole area of the land owned in common by the owners or in respect of any defined part of it.
 
-(4) The court may include in any Maori incorporation to be constituted under this section the owners of any other Maori freehold land (to which the application does not relate) if the court is satisfied that the owners of that other land have consented to their inclusion in the manner prescribed by paragraph (a) or paragraph (b) of subsection (2).
+(4) The court may include in any Maori incorporation to be constituted under this section the owners of any other Maori freehold land (to which the application does not relate) if subsection (2)(a) or (b) is satisfied for those other owners.
 
 (5) Where an application is made for the incorporation of the owners of 2 or more areas of land that are not held in common ownership, the court may, in order to facilitate the incorporation of the owners, exercise any jurisdiction conferred on it under [section 306](#DLM292592) or [section 307](#DLM292594) or [section 308](#DLM292596).
 
 (6) Notwithstanding anything to the contrary in [section 42](#DLM290906), an order of incorporation may be made to take effect on a date specified by the court, which may be a date later than the date of the minute of the order entered in the records of the court.
 
 1953 No 94 s 269; 1967 No 124 s 29; 1976 No 148 [s 15](../1976/148-maori-purposes-act-1976.md#DLM440385)
+
+<details><summary>Amendment history</summary>
+
+- Section 247(2)(b): replaced, on 6 February 2021, by [section 55(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156134) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 247(4): amended, on 6 February 2021, by [section 55(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156134) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292156"></a>
 
@@ -6696,7 +7612,19 @@ Notwithstanding its status as a trustee, a Maori incorporation may, by special r
 
 (4) Upon the passing by a general meeting of shareholders of any lawful resolution authorising the payment of any amount under paragraph (c) or paragraph (d) of subsection (1), the amount specified in the resolution shall be deemed to be appropriated to the purpose or purposes specified, and shall be deemed to be held by the incorporation in trust to make payments accordingly to the shareholders in their respective shares or to such other persons as may be entitled to receive payment, and the necessary entries shall be made in the incorporation’s books of account.
 
+(5) If a Maori incorporation pays any dividend to the shareholders (under subsection (1)(c)), the incorporation must keep a record of—
+
+- (a) the name of each shareholder to whom a dividend is paid; and
+- (b) the amount paid to each shareholder; and
+- (c) the date of each payment.
+
 1967 No 124 s 46(1)–(3)
+
+<details><summary>Amendment history</summary>
+
+- Section 259(5): inserted, on 6 February 2021, by [section 56](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156132) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 ### Shares and dividends
 
@@ -6879,6 +7807,9 @@ No shareholder in a Maori incorporation shall have any personal liability, wheth
 
 - (a) the member has failed to carry out his or her duties satisfactorily; or
 - (b) the member has contravened any of the provisions of this Part or of the constitution of the incorporation, or has otherwise acted in a manner that is incompatible with membership of the committee; or
+- (ba) the member is prohibited from being a director or promoter of, or being concerned or taking part in the management of,—
+  - (i) a company under the [Companies Act 1993](105-companies-act-1993.md#DLM319569); or
+  - (ii) an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508); or
 - (c) it is otherwise in the best interests of the incorporation that the member be removed from office,—
 
 and the court, on being satisfied that sufficient cause has been shown, may remove that member from office accordingly.
@@ -6893,6 +7824,12 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 (7) Except as may be provided by the incorporation’s constitution, and subject to any conditions that may be imposed on the committee by resolution passed at a general meeting of shareholders, the committee may regulate its procedures as it thinks fit.
 
 1967 No 124 ss 52(1), (6)(b), (c), 53(4), 57(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 269(4)(ba): inserted, on 6 February 2021, by [section 57](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS202161) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292501"></a>
 
@@ -6948,8 +7885,10 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 
 (2) Without limiting the powers of the court under [section 269(4)](#DLM292500), no person shall be appointed or elected or shall continue to hold office as a member of a committee of management who is or becomes—
 
-- (a) a person who is subject to a personal order or a property order made under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) or for whom a trustee corporation is acting as manager under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act; or
-- (b) a bankrupt who has not obtained an order of discharge, or whose order of discharge is suspended for a term not yet expired or is subject to conditions not yet fulfilled; or
+- (a) a person who—
+  - (i) is subject to an order appointing a manager under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988; or
+  - (ii) has a trustee corporation managing the person’s property under [section 32](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127016) or [33](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127020) of that Act; or
+- (b) an undischarged bankrupt; or
 - (c) a person convicted of any offence punishable by imprisonment for a term of 6 months or more, unless that person has served the sentence or otherwise suffered the penalty imposed upon that person.
 
 (3) However, if a property order is made in respect of a member of a committee of management under [section 30](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127009) of the Protection of Personal and Property Rights Act 1988,—
@@ -6966,8 +7905,8 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 
 <details><summary>Amendment history</summary>
 
-- Section 272(2)(a): substituted, on 10 September 2008, by [section 21(3)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
-- Section 272(2)(b): amended, on 1 July 2002, by [section 37](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144321) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 272(2)(a): replaced, on 6 February 2021, by [section 58](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS187443) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 272(2)(b): replaced, on 6 February 2021, by [section 58](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS187443) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 272(3): added, on 10 September 2008, by [section 21(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 - Section 272(4): added, on 10 September 2008, by [section 21(4)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404069) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
 
@@ -6981,15 +7920,22 @@ and the court, on being satisfied that sufficient cause has been shown, may remo
 
 (2) The committee shall, at the same meeting, appoint some person to be secretary of the incorporation, and shall appoint some place to be the registered office of the incorporation.
 
-(3) The members of the committee shall be jointly and severally responsible to report to the Registrar, not later than 2 weeks after the meeting, for inclusion in the register of Maori incorporations, the following information:
+(3) The members of the committee shall be jointly and severally responsible to report to the Registrar, not later than 10 working days after the meeting, for inclusion in the register of Maori incorporations, the following information:
 
 - (a) the name, occupation, and address of the elected chairman and the period for which that person is to hold office:
 - (b) the name, occupation, and address of the appointed secretary:
 - (c) the place appointed as the registered office of the incorporation.
 
-(4) The members of the committee shall be jointly and severally responsible to advise the Registrar from time to time of any change in the particulars mentioned in subsection (3), within 2 weeks after the date of election or appointment of a new chairman, secretary, or registered office, as the case may be.
+(4) The members of the committee shall be jointly and severally responsible to advise the Registrar from time to time of any change in the particulars mentioned in subsection (3), within 10 working days after the date of election or appointment of a new chairman, secretary, or registered office, as the case may be.
 
 1967 No 124 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 273(3): amended, on 6 February 2021, by [section 59](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315275) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 273(4): amended, on 6 February 2021, by [section 59](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315275) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292506"></a>
 
@@ -7010,6 +7956,45 @@ Members of the committee of management of a Maori incorporation shall be entitle
 <details><summary>Amendment history</summary>
 
 - Section 274A: inserted, on 1 July 2002, by [section 38](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144322) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+
+</details>
+
+<a id="LMS450394"></a>
+
+#### 274B Maori incorporation must maintain interests register
+
+(1) A Maori incorporation must establish and maintain an interests register for the holdings of, and dealings by, the members of its committee of management in beneficial interests in the Maori freehold land held by the incorporation.
+
+(2) The register must contain—
+
+- (a) details of the beneficial interests held by each member; and
+- (b) details of dealings in the beneficial interests by each member; and
+- (c) declarations made under [section 274C](#LMS450470).
+
+(3) The Maori incorporation must keep the interests register—
+
+- (a) in a physical form at its registered office or principal place of business; or
+- (b) in an electronic form.
+
+(4) The Maori incorporation must make the (physical or electronic) interests register available for inspection at its registered office or principal place of business, during normal business hours and free of charge, by any shareholder of the Maori incorporation or any person authorised in writing by a shareholder.
+
+(5) If the Maori incorporation keeps the interests register in an electronic form, it may also make the register available for inspection on an Internet site, at all reasonable times and free of charge.
+
+<details><summary>Amendment history</summary>
+
+- Section 274B: inserted, on 6 February 2021, by [section 60](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156128) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450470"></a>
+
+#### 274C Members must make annual declaration for purpose of interests register
+
+Promptly after the end of each financial year of a Maori incorporation, each member of its committee of management must make a declaration of their holdings as at the end of the financial year, and of their dealings during the financial year, in any beneficial interests in the Maori freehold land held by the incorporation.
+
+<details><summary>Amendment history</summary>
+
+- Section 274C: inserted, on 6 February 2021, by [section 60](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156128) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -7095,13 +8080,14 @@ Members of the committee of management of a Maori incorporation shall be entitle
 
 #### 276B Financial statements must be filed
 
-(1) The committee of management of a Maori incorporation must ensure that copies of the financial statements and other documents referred to in [section 276A](#DLM6044133) are filed with the Registrar in whose court district the land is situated, for the purpose of public inspection, within 14 days after their submission to a general meeting of shareholders.
+(1) The committee of management of a Maori incorporation must ensure that copies of the financial statements and other documents referred to in [section 276A](#DLM6044133) are filed with the Registrar in whose court district the land is situated, for the purpose of public inspection, within 10 working days after their submission to a general meeting of shareholders.
 
 (2) Copies filed under this section must be available for inspection by the public during the office hours of the court on payment of the fee (if any) prescribed for that purpose.
 
 <details><summary>Amendment history</summary>
 
 - Section 276B: inserted, on 1 April 2014, by [section 120](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740655) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 276B(1): amended, on 6 February 2021, by [section 61](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315274) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -7225,11 +8211,17 @@ Members of the committee of management of a Maori incorporation shall be entitle
 - (g) every list of unclaimed dividends compiled by the incorporation under [section 267](#DLM292191) and transmitted to the Registrar for inclusion in the register:
 - (h) every special resolution.
 
-(3) Where a special resolution is made at a meeting of the shareholders of a Maori incorporation, the Secretary of the incorporation shall, within 21 days after the date of the meeting, transmit to the Registrar of the Maori Land Court district, for inclusion in the register of Maori incorporations, a copy of the special resolution, together with particulars of the date and place of the meeting.
+(3) Where a special resolution is made at a meeting of the shareholders of a Maori incorporation, the Secretary of the incorporation shall, within 15 working days after the date of the meeting, transmit to the Registrar of the Maori Land Court district, for inclusion in the register of Maori incorporations, a copy of the special resolution, together with particulars of the date and place of the meeting.
 
 (4) Every register kept pursuant to this section shall, during office hours, be open to public inspection on payment of the fee (if any) prescribed in respect of such inspection.
 
 1967 No 124 s 64
+
+<details><summary>Amendment history</summary>
+
+- Section 279(3): amended, on 6 February 2021, by [section 62](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS315279) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292528"></a>
 
@@ -7515,11 +8507,18 @@ In this Part the term **land to which this Part applies** means—
 - (a) into parcels held by single owners in severalty:
 - (b) into parcels held by 2 or more owners as joint tenants:
 - (c) into parcels held by any number of owners as tenants in common together with owners holding as joint tenants:
-- (d) into parcels held by 2 or more owners as tenants in common.
+- (d) into parcels held by 2 or more owners as tenants in common:
+- (e) into parcels for which a class of persons are the beneficial owners or beneficiaries (for land vested in trustees by an order made under [section 132(6)](#DLM291293)).
 
 (2) Nothing in this Part shall prevent any such owner from retaining any interest in the residue of the land.
 
 1953 No 94 s 180; 1961 No 129 [s 8](../1961/129-maori-purposes-act-1961.md#DLM338463)
+
+<details><summary>Amendment history</summary>
+
+- Section 290(1)(e): inserted, on 6 February 2021, by [section 63](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224918) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292553"></a>
 
@@ -7634,6 +8633,8 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 (1) Any Maori freehold land may be partitioned by the court, whether it is owned at law by the beneficial owners of it, or is vested in trust for them or any of them in the Māori Trustee or in any other person; but, where the land is so held in trust, a partition shall affect only the equitable estate of the beneficiaries.
 
+(1A) However, for land vested in trustees by an order made under [section 132(6)](#DLM291293), the beneficial owners or beneficiaries of the new parcels must be the same class of persons as for the land that was partitioned, despite any other provision relating to partition.
+
 (2) For the purposes of subsection (1), no land shall be deemed to be held in trust for the owners or any of them merely because any person named in the partition order holds an interest as trustee under the terms of a will.
 
 1953 No 94 s 177(1), (1A); 1962 No 45 s 13(1)
@@ -7641,6 +8642,7 @@ If, on the partition of any land, the share or interest of any person in the lan
 <details><summary>Amendment history</summary>
 
 - Section 297(1): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 297(1A): inserted, on 6 February 2021, by [section 64](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224913) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -7720,11 +8722,14 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 - (a) a partition of land shall be deemed to be a subdivision of land within the meaning of [section 218](../1991/69-resource-management-act-1991.md#DLM236787) of the Resource Management Act 1991; and
 - (b) [sections 120](../1991/69-resource-management-act-1991.md#DLM234891) and [121](../1991/69-resource-management-act-1991.md#DLM234897) of the Resource Management Act 1991 (relating to appeals to the Environment Court) shall apply to any decision of a territorial authority in relation to any application for a subdivision consent that is required by this section.
 
+(4) However, [section 230(3) to (5)](../1991/69-resource-management-act-1991.md#DLM237255) of the Resource Management Act 1991 does not apply to the subdivision (so that an esplanade reserve is not set aside and an esplanade strip is not created).
+
 1953 No 94 s 432(1)–(3); 1991 No 69 [s 362](../1991/69-resource-management-act-1991.md#DLM239393)
 
 <details><summary>Amendment history</summary>
 
 - Section 301(3)(b): amended, on 1 July 2002, by [section 45](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144331) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 301(4): inserted, on 6 February 2021, by [section 65](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156534) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -7886,6 +8891,11 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 
 (7) Where the land is vested in trust for the owners in the Māori Trustee or any other person, the order shall affect only the equitable estate of the beneficial owners.
 
+(7A) However, if the land is vested in trustees by an order made under [section 132(6)](#DLM291293), then, despite the rest of this section and [section 309](#DLM292599),—
+
+- (a) an amalgamation order may be made only if the same type of trust holds all the land (either an ahu whenua trust or a whenua topu trust); and
+- (b) the court must vest the new parcel in the trustees of a trust of that type for beneficial owners or beneficiaries that combine the classes of persons from the land being amalgamated, as if vesting it under [section 132(6)](#DLM291293).
+
 (8) An amalgamation order shall state upon its face the status of the land comprised in it as from the making of the order, in accordance with the following provisions:
 
 - (a) if any part of the land was formerly Maori freehold land, the whole of the land comprised in the order shall be Maori freehold land:
@@ -7902,6 +8912,7 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 - Section 307(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 307(6): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 307(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 307(7A): inserted, on 6 February 2021, by [section 66](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224922) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -7912,6 +8923,11 @@ No partition of Maori land shall be effected (whether by the court under this Pa
 (1) Where the court is satisfied that any 2 or more areas of land to which this Part applies could be more conveniently worked or dealt with if they were held in common ownership, but that there is no reason to cancel the existing titles, it may make an aggregation order vesting the areas of land in the aggregate of the owners of those areas.
 
 (2) Upon registration under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), an aggregation order made under this section shall take effect according to its tenor to vest the land described in the order in the persons and in the shares named in the order.
+
+(2A) However, if the land is vested in trustees by an order made under [section 132(6)](#DLM291293), then, despite the rest of this section and [section 309](#DLM292599),—
+
+- (a) an aggregation order may be made only if the same type of trust holds all the land (either an ahu whenua trust or a whenua topu trust); and
+- (b) the court must vest the areas of land in the trustees of a trust of that type for beneficial owners or beneficiaries that combine the classes of persons from the land whose ownership is being aggregated, as if vesting it under [section 132(6)](#DLM291293).
 
 (3) Any Crown land that, pursuant to this section, is vested in any Maori shall thereupon become Maori freehold land and the aggregation order shall so state.
 
@@ -7936,6 +8952,7 @@ the court may not exercise the power conferred on the court by subsection (5) un
 <details><summary>Amendment history</summary>
 
 - Section 308(2): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 308(2A): inserted, on 6 February 2021, by [section 67](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS224928) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 308(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 308(4): amended, on 11 April 2001, by [section 15(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89699) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 - Section 308(5): added, on 11 April 2001, by [section 15(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM89699) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
@@ -8187,11 +9204,17 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 (1) Where any roadway that has been laid off by an order of the court, whether before or after the commencement of this Act, has not been declared to be a road, the court may, on application, vary or cancel that order in so far as it relates to the roadway.
 
-(2) Where application for the variation or cancellation of an order under this section is made by any person other than the Chief Surveyor of the district in which is situated the land over which the roadway has been laid off, notice of the variation or cancellation of the order shall be given to the Chief Surveyor by the Registrar.
+(2) The Registrar must give notice of the variation or cancellation of the order to the chief executive within the meaning of [section 4](../2002/12-cadastral-survey-act-2002.md#DLM142402) of the Cadastral Survey Act 2002.
 
 (3) The court may vary or cancel any order under this section notwithstanding that, after the order was made, the land over which the roadway was laid out ceased to be land to which this Part applies.
 
 1953 No 94 s 423; 1978 No 43 [s 3(4)](../1978/43-local-government-amendment-act-1978.md#DLM21254)
+
+<details><summary>Amendment history</summary>
+
+- Section 322(2): replaced, on 6 February 2021, by [section 68](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324781) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292820"></a>
 
@@ -8311,7 +9334,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 **railway line** has the same meaning as in [section 4(1)](../2005/37-railways-act-2005.md#DLM341575) of the Railways Act 2005
 
-**reasonable access** means physical access of the nature and quality that may be reasonably necessary to enable the occupier for the time being of the landlocked land to use and enjoy that land.
+**reasonable access** means physical access to land for persons or services that is of a nature and quality that are reasonably necessary to enable the owner or occupier to use and enjoy the land.
 
 <details><summary>Amendment history</summary>
 
@@ -8319,6 +9342,7 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 - Section 326A **rail operator**: inserted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 326A **rail service operator**: repealed, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 326A **railway line**: substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
+- Section 326A **reasonable access**: replaced, on 6 February 2021, by [section 69](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156723) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -8337,12 +9361,14 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 (3) For the purposes of subsection (2), the court may, if in its opinion notice of the application or proposal should be given to any person mentioned in that subsection, direct that such notice as it thinks fit must be given to that person by the applicant or by any other person.
 
-(4) In considering an application under this section, the court must have regard to—
+(4) In considering an application under this section, the court must have regard to,—
 
-- (a) the nature and quality of the access (if any) to the landlocked land that existed when the applicant purchased or otherwise acquired the land; and
+- (a) if the applicant purchased the land, the nature and quality of the access (if any) to the landlocked land that existed when the applicant purchased the land; and
 - (b) the circumstances in which the landlocked land became landlocked; and
 - (c) the conduct of the applicant and the other parties, including any attempts that they may have made to negotiate reasonable access to the landlocked land; and
 - (d) the hardship that would be caused to the applicant by the refusal to make an order in relation to the hardship that would be caused to any other person by the making of the order; and
+- (da) the relationship that the applicant has with the landlocked land and with any water, site, place of cultural or traditional significance, or other taonga associated with the land; and
+- (db) the culture and traditions of the applicant with respect to the landlocked land; and
 - (e) the requirements of [Part 3B](../1987/65-conservation-act-1987.md#DLM104633) of the Conservation Act 1987, if the application affects a conservation area; and
 - (f) issues of public safety raised by a rail operator, if the application affects a railway line; and
 - (g) such other matters as the court considers relevant.
@@ -8355,6 +9381,10 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 <details><summary>Amendment history</summary>
 
 - Section 326B: inserted, on 1 July 2002, by [section 51](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144338) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326B(4): amended, on 6 February 2021, by [section 70(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156727) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)(a): replaced, on 6 February 2021, by [section 70(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156727) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)(da): inserted, on 6 February 2021, by [section 70(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156727) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326B(4)(db): inserted, on 6 February 2021, by [section 70(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156727) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 326B(4)(f): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 326B(5)(b): amended, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 
@@ -8398,17 +9428,17 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 
 <a id="DLM292858"></a>
 
-#### 326D Additional provisions relating to orders under sections 326B or 326C
+#### 326D Additional provisions relating to orders under section 326B or 326C
 
 (1) Any order made under [section 326B(5)](#DLM292851) must be registered as an instrument under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002), the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134), or the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535), as the case may require.
 
 (2) This section and [sections 326A to 326C](#DLM292826) bind the Crown.
 
-(3) The High Court, and not the Maori Appellate Court, has jurisdiction to hear and determine appeals from any order made under [sections 326B](#DLM292851) or [326C](#DLM292855) that affects General land.
+(3) *\[Repealed\]*
 
-(4) Every appeal to the High Court under subsection (3) is by way of rehearing.
+(4) *\[Repealed\]*
 
-(5) Nothing in [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to any transfer, exchange, or other disposition of any land required by an order of the court made under [sections 326B](#DLM292851) or [326C](#DLM292855).
+(5) Nothing in [Part 10](../1991/69-resource-management-act-1991.md#DLM236786) of the Resource Management Act 1991 applies to any transfer, exchange, or other disposition of any land required by an order of the court made under [section 326B](#DLM292851) or [326C](#DLM292855).
 
 (6) The court’s powers under this section and [sections 326A to 326C](#DLM292826) are additional to, and not limited by or subject to, [sections 315 to 317](#DLM292808).
 
@@ -8417,8 +9447,12 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 <details><summary>Amendment history</summary>
 
 - Section 326D: inserted, on 1 July 2002, by [section 51](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144338) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 326D heading: amended, on 6 February 2021, by [section 71(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 326D(1): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
 - Section 326D(1): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 326D(3): repealed, on 6 February 2021, by [section 71(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326D(4): repealed, on 6 February 2021, by [section 71(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 326D(5): amended, on 6 February 2021, by [section 71(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156758) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -8445,7 +9479,8 @@ In this section and [sections 326B](#DLM292851), [326C](#DLM292855), and [326D](
 (1) The Maori Land Court may, in its discretion, make, in relation to any Maori freehold land or any General land owned by Maori, an order vesting in—
 
 - (a) the owner of any beneficial interest in that land; or
-- (b) any person who is entitled to succeed to the beneficial interests of any deceased person, in that land,—
+- (b) any person who is entitled to succeed to the beneficial interests of any deceased person in that land; or
+- (c) any beneficiary of a whanau trust that holds a beneficial interest in that land,—
 
 exclusive use and occupation of the whole or any part of that land as a site for a house (including a house that has already been built and is located on that land when the order is made).
 
@@ -8466,6 +9501,8 @@ the court shall not make the order without the consent of the trustees or of the
 <details><summary>Amendment history</summary>
 
 - Section 328(1): amended, on 1 July 2002, by [section 52(1)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144367) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 328(1)(b): replaced, on 6 February 2021, by [section 72](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155565) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 328(1)(c): inserted, on 6 February 2021, by [section 72](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155565) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 328(4): added, on 1 July 2002, by [section 52(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144367) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 
 </details>
@@ -8530,59 +9567,59 @@ The Governor-General may from time to time, by Order in Council, make such regul
 
 #### 332 Power to require surveys
 
-(1) Where—
+(1) The court may make an order requiring the survey of any Maori land if, in the court’s opinion, the survey is necessary or expedient for—
 
-- (a) the court is of the opinion that a survey of any Maori land is necessary or expedient for the completion of any order of the court or for the exercise of any powers or jurisdiction of the court in relation to that land; or
-- (b) the court, on the application of any owner of any Maori land, makes an order requiring a survey of any Maori land to be made for any purpose,—
+- (a) the completion of any order of the court; or
+- (b) the exercise of any powers or jurisdiction of the court in relation to the land.
 
-the court or the Registrar may transmit to the Chief Surveyor of the district in which the land is situated a requisition for such a survey, together with such particulars as to the nature or purpose of the survey as may be necessary.
+(2) Alternatively, the court may make an order requiring the survey of any Maori land for any purpose—
 
-(2) The court shall not make an order under subsection (1)(b) unless it is satisfied that—
+- (a) on the application of an owner of any Maori land; but
+- (b) only if the court is satisfied that—
+  - (i) the owners of the land to be surveyed have had sufficient notice of the proposal for the survey and sufficient opportunity to discuss and consider it; and
+  - (ii) there is a sufficient degree of support for the survey among the owners.
 
-- (a) the owners of the land have had sufficient opportunity to discuss and consider the proposal that the survey be made; and
-- (b) there is a sufficient degree of support among the owners for the making of the survey.
+(3) However, an order must not be made under this section unless the court is satisfied that the cost of the proposed survey has been paid or has been sufficiently secured.
 
-(3) In any requisition transmitted under subsection (1) the court or the Registrar may nominate a duly authorised surveyor to make the required survey.
+(4) An order may—
 
-(4) On the receipt of any such requisition, it shall be the duty of the Chief Surveyor to take all proper steps to procure a survey of the land in accordance with the requisition.
+- (a) include any details about the nature or purpose of the survey; and
+- (b) nominate a surveyor to carry out the survey.
 
-(5) If a surveyor is not nominated by the court or the Registrar, the Chief Surveyor shall appoint or authorise any surveyor that he or she thinks fit to make the required survey.
+<details><summary>Amendment history</summary>
 
-(6) Notwithstanding anything in subsections (1) to (4), the Chief Surveyor shall not appoint or authorise any surveyor to make a survey under this section unless the Chief Surveyor is satisfied that the cost of the proposed survey has been paid or has been sufficiently secured.
+- Section 332: replaced, on 6 February 2021, by [section 73](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324609) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
-1953 No 94 s 406; 1967 No 124 s 139
+</details>
 
 <a id="DLM292875"></a>
 
 #### 333 Power of court to make charging orders on land in respect of costs of survey
 
-(1) The court, on application by any person acting on behalf of the Crown, may at any time make an order charging the land in respect of which any survey has been made under this Part with the costs incurred in respect of that survey.
-
-(2) Any charge under subsection (1) may be imposed on the land as a whole or may be apportioned between different parts of the land, as the court thinks fit, having regard to the relative values of those parts and to the relative benefits derived from the survey.
-
-(3) On or after any partition, exchange, alienation, or other disposition of the land so charged, the court may in like manner make a further order varying any former order and apportioning the charge in such manner as it thinks just, and any such subsequent order shall supersede all earlier charging orders so far as it is inconsistent with those earlier orders.
-
-(4) Every charging order under this section shall constitute a charge upon the land or upon the several parcels of the land, according to its tenor, and may be registered against the title to the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002).
-
-(5) When any charge has been apportioned under this section, each part of that charge shall be deemed to constitute a separate charge.
-
-1953 No 94 s 408
-
 <details><summary>Amendment history</summary>
 
-- Section 333(4): amended, on 12 November 2018, by [section 250](../2017/30-land-transfer-act-2017.md#DLM6731493) of the Land Transfer Act 2017 (2017 No 30).
+- Section 333: repealed, on 6 February 2021, by [section 74](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313271) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM292876"></a>
 
 #### 334 Interest on survey charges
 
-(1) Except as provided in [section 336](#DLM292878), the amount of any charge under this Part shall bear simple interest at the rate of 5% per annum, computed from the date of the completion of the survey.
+(1) The amount of any charge under this Part shall bear simple interest at the rate of 5% per annum, computed from the date of the completion of the survey.
 
-(2) A certificate signed by the Chief Surveyor shall be conclusive evidence of the date of the completion of the survey.
+(2) A certificate signed by the Surveyor-General shall be conclusive evidence of the date of the completion of the survey.
 
 1953 No 94 s 409
+
+<details><summary>Amendment history</summary>
+
+- Section 334(1): amended, on 6 February 2021, by [section 75(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS187731) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 334(2): amended, on 6 February 2021, by [section 75(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS187731) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292877"></a>
 
@@ -8590,7 +9627,7 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (1) The Minister of Lands may at any time, if he or she thinks fit, direct the remission and discharge, in whole or in part, of any charge imposed in favour of the Crown, whether before or after the commencement of this Act, in respect of the survey of any Maori land.
 
-(2) A certificate signed by the Chief Surveyor of the district in which the land affected is situated and to the effect that the Minister of Lands has directed the remission or discharge of any money under this section shall for all purposes be accepted as sufficient evidence that the amount specified in the certificate has been duly remitted or discharged.
+(2) A certificate signed by the Surveyor-General to the effect that the Minister of Lands has directed the remission or discharge of any money under this section shall for all purposes be accepted as sufficient evidence that the amount specified in the certificate has been duly remitted or discharged.
 
 (3) Any certificate given under subsection (2) shall have the effect of a discharge to the extent mentioned in the certificate and may be registered accordingly.
 
@@ -8598,15 +9635,23 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 1953 No 94 s 410; 1987 No 65 [s 65(1)](../1987/65-conservation-act-1987.md#DLM106995)
 
+<details><summary>Amendment history</summary>
+
+- Section 335(2): amended, on 6 February 2021, by [section 76](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS324782) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM292878"></a>
 
 #### 336 Contribution from owners in respect of surveys
 
-(1) Where, after the commencement of this Act, a survey required for the particular purposes of any area of land has involved the survey of any Maori freehold land, the court, on application by or on behalf of the owner for the time being of the land, may make a charging order against that Maori freehold land, or any part thereof, if in its opinion it is just and equitable in the circumstances of the case that the applicant should be reimbursed to the extent specified in the charging order for the costs incurred in respect of the survey.
+<details><summary>Amendment history</summary>
 
-(2) No interest shall be payable on any charging order made under this section.
+- Section 336: repealed, on 6 February 2021, by [section 77](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS330531) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
-1953 No 94 s 411
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM292879"></a>
 
@@ -8636,25 +9681,25 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 #### 338 Maori reservations for communal purposes
 
-(1) The chief executive may, by notice in the *Gazette* issued on the recommendation of the court, set apart as Maori reservation any Maori freehold land or any General land—
+(1) The court may make an order to set apart as Maori reservation any Maori freehold land or any General land—
 
 - (a) for the purposes of a village site, marae, meeting place, recreation ground, sports ground, bathing place, church site, building site, burial ground, landing place, fishing ground, spring, well, timber reserve, catchment area or other source of water supply, or place of cultural, historical, or scenic interest, or for any other specified purpose; or
 - (b) that is a wahi tapu, being a place of special significance according to tikanga Maori.
 
-(2) The chief executive may, by notice in the *Gazette* issued on the recommendation of the court, declare any other Maori freehold land or General land to be included in any Maori reservation, and thereupon the land shall form part of that reservation accordingly.
+(2) The court may make an order to declare any other Maori freehold land or General land to be included in any Maori reservation, and thereupon the land shall form part of that reservation accordingly.
 
-(3) Except as provided in [section 340](#DLM292890), every Maori reservation under this section shall be held for the common use or benefit of the owners or of Maori of the class or classes specified in the notice.
+(3) Except as provided in [section 340](#DLM292890), every Maori reservation under this section shall be held for the common use or benefit of the owners or of Maori of the class or classes specified in the order.
 
 (4) Land may be so set apart as or included in a Maori reservation although it is vested in an incorporated body of owners or in the Māori Trustee or in any other trustees, and notwithstanding any provisions of this Act or any other Act as to the disposition or administration of that land.
 
-(5) On the recommendation of the court, the chief executive, by notice in the *Gazette*, may, in respect of any Maori reservation made under this section, do any 1 or more of the following things:
+(5) The court may make an order in respect of any Maori reservation to do any 1 or more of the following things:
 
 - (a) exclude from the reservation any part of the land comprised in it:
 - (b) cancel the reservation:
 - (c) redefine the purposes for which the reservation is made:
 - (d) redefine the persons or class of persons for whose use or benefit the reservation is made.
 
-(6) No notice under this section shall affect any lease or licence, but no land shall be set apart as a Maori reservation while it is subject to any mortgage or charge.
+(6) Land must not be set apart as a Maori reservation while it is subject to any mortgage or charge, and an order made under subsection (1), (2), or (5) does not affect any lease or licence.
 
 (7) The court may, by order, vest any Maori reservation in any body corporate or in any 2 or more persons in trust to hold and administer it for the benefit of the persons or class of persons for whose benefit the reservation is made, and may from time to time, as and when it thinks fit, appoint a new trustee or new trustees or additional trustees.
 
@@ -8664,13 +9709,20 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (10) In any case to which subsection (9) applies, the court may make an order vesting the land or any interest in the land in the person or persons found by the court to be entitled to the land or interest.
 
-(11) Except as provided in subsection (12), the land comprised within a Maori reservation shall, while the reservation subsists, be inalienable, whether to the Crown or to any other person.
+(11) While land is set apart as a Maori reservation,—
 
-(12) The trustees in whom any Maori reservation is vested may, with the consent of the court, grant a lease or occupation licence of the reservation or of any part of it for any term not exceeding 14 years (including any term or terms of renewal), upon and subject to such terms and conditions as the court thinks fit.
+- (a) the land or an interest in the land cannot be alienated, or vested or acquired under an Act; but
+- (b) the beneficial ownership of the land may continue to change by succession or otherwise (but this does not change the persons for whose common use or benefit the reservation is held, unless it is held for the beneficial owners).
+
+(12) However, the trustees in whom any Maori reservation is vested may, with the consent of the court, grant a lease or occupation licence of the reservation or of any part of it for any term not exceeding 14 years (including any term or terms of renewal), upon and subject to such terms and conditions as the court thinks fit.
 
 (13) The revenue derived from any such lease or occupation licence shall be expended by the trustees as the court directs.
 
-(14) Any lease granted pursuant to subsection (12) for the purposes of education or health may, notwithstanding anything in that subsection, be for a term exceeding 7 years (including any term or terms of renewal) and may confer on the lessee or licensee a right of renewal for 1 or more terms.
+(14) A lease or occupation licence may be granted under subsection (12) for a term exceeding 14 years (including any term or terms of renewal) if granted for the purposes of—
+
+- (a) education; or
+- (b) health; or
+- (c) papakāinga housing.
 
 (15) The Governor-General may from time to time, by Order in Council, make all such regulations as, in the Governor-General’s opinion, may be necessary or expedient for giving full effect to the provisions of this section.
 
@@ -8686,10 +9738,17 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 <details><summary>Amendment history</summary>
 
 - Section 338(1): substituted, on 1 July 2002, by [section 55](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144372) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 338(1): amended, on 6 February 2021, by [section 78(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 338(2): amended, on 6 February 2021, by [section 78(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 338(3): amended, on 6 February 2021, by [section 78(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 338(4): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 338(5): amended, on 6 February 2021, by [section 78(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 338(6): replaced, on 6 February 2021, by [section 78(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 338(8): amended, on 11 April 2001, by [section 17(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90101) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 338(11): replaced, on 6 February 2021, by [section 78(5)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 338(12): amended, on 6 February 2021, by [section 78(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 338(12): amended, on 11 April 2001, by [section 16(1)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90100) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
-- Section 338(14): amended, on 11 April 2001, by [section 16(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90100) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
+- Section 338(14): replaced, on 6 February 2021, by [section 78(7)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156121) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 338(17): substituted, on 11 April 2001, by [section 17(2)](../2001/11-te-ture-whenua-maori-amendment-act-2001.md#DLM90101) of Te Ture Whenua Maori Amendment Act 2001 (2001 No 11).
 
 </details>
@@ -8727,24 +9786,41 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 #### 339 Court may consider proposal for Maori reservation on application of Minister
 
-(1) On the application of the Minister, the court may consider a proposal that any piece of land (whether Crown land, land or an interest in land to which [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) or [section 8HB](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 applies or Maori land) should, by reason of its historical significance or spiritual or emotional association with the Maori people or any group or section thereof, be set aside as a Maori reservation under [section 338](#DLM292881) of this Act, and make a recommendation to the chief executive or, in the case of land or an interest in land to which section 8A or section 8HB of the Treaty of Waitangi Act 1975 applies, the Minister.
+(1) On the application of the Minister, the court may consider a proposal that any piece of land (whether Crown land, land or an interest in land to which [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) or [section 8HB](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 applies or Maori land) should, by reason of its historical significance or spiritual or emotional association with the Maori people or any group or section thereof, be set aside as a Maori reservation under [section 338](#DLM292881) of this Act.
 
-(2) A recommendation of the court under this section may be to the effect—
+(2) The court may then—
 
-- (a) that the land should not be set aside as a reservation; or
-- (b) that the land should be set aside as a reservation; or
-- (c) if the land is not Crown land or Maori land, that it be acquired by the Crown for the purpose of constituting it a reservation; or
-- (d) that some other course be followed.
+- (a) make an order under [section 338](#DLM292881) to set aside the land as a Maori reservation; or
+- (b) recommend to the Minister that something else is done.
+
+(3) However, for land or an interest in land to which [section 8A](../1975/114-treaty-of-waitangi-act-1975.md#DLM435544) or [section 8HB](../1975/114-treaty-of-waitangi-act-1975.md#DLM435597) of the Treaty of Waitangi Act 1975 applies, the court may—
+
+- (a) recommend to the Minister that the Crown acquire the land so that it can be set aside as a Maori reservation and, if the Crown acquires the land, make an order under [section 338](#DLM292881) with that effect; or
+- (b) recommend to the Minister that something else is done.
+
+(4) For the purposes of this section, [section 338](#DLM292881) applies to land other than Maori freehold land or General land with any necessary modifications.
 
 1953 No 94 s 439A; 1974 No 73 s 60; 1975 No 135 [s 16](../1975/135-maori-purposes-act-1975.md#DLM437772)
+
+<details><summary>Amendment history</summary>
+
+- Section 339(1): amended, on 6 February 2021, by [section 79(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156123) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 339(2): replaced, on 6 February 2021, by [section 79(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156123) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 339(3): inserted, on 6 February 2021, by [section 79(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156123) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 339(4): inserted, on 6 February 2021, by [section 79(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156123) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292890"></a>
 
 #### 340 Maori reservation may be held for common use and benefit of people of New Zealand
 
-(1) The notice constituting a Maori reservation (that is not a wahi tapu) under [section 338](#DLM292881) may, upon the express recommendation of the court, specify that the reservation (that is not a wahi tapu) shall be held for the common use and benefit of the people of New Zealand, and the reservation (that is not a wahi tapu) shall accordingly be held in that fashion.
+(1) An order constituting a Maori reservation under [section 338](#DLM292881) may, at the court’s discretion, reserve the land for the common use and benefit of the people of New Zealand, as long as the land is not a wahi tapu (being a place of special significance according to tikanga Maori).
 
-(2) Before issuing a recommendation that a Maori reservation (that is not a wahi tapu) be held for the common use and benefit of the people of New Zealand, the court shall be satisfied that this course is in accordance with the views of the owners, and that the local authority consents to it.
+(2) However, the court must be satisfied that reserving the land in that way—
+
+- (a) is in accordance with the views of the owners; and
+- (b) is consented to by the local authority.
 
 (3) In appointing trustees for any Maori reservation (that is not a wahi tapu) that is held for the common use and benefit of the people of New Zealand, the court may, on the nomination of the local authority, appoint a person or persons to represent the local authority.
 
@@ -8752,9 +9828,8 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 <details><summary>Amendment history</summary>
 
-- Section 340(1): amended, on 1 July 2002, by [section 56(1)(a)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144373) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 340(1): amended, on 1 July 2002, by [section 56(1)(b)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144373) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 340(2): amended, on 1 July 2002, by [section 56(2)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144373) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 340(1): replaced, on 6 February 2021, by [section 80](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156124) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 340(2): replaced, on 6 February 2021, by [section 80](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156124) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 340(3): amended, on 1 July 2002, by [section 56(3)](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144373) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
 
 </details>
@@ -8767,13 +9842,33 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 (2) On the vesting by the court, in accordance with [section 338(7)](#DLM292881), in trustees of a Maori reservation created over land leased in the manner referred to in subsection (1) of this section, the lease shall be deemed to have been assigned to the trustees, and thereafter they shall (subject to their fiduciary responsibilities and to the restrictions imposed by section 338) have all the rights and privileges and be subject to all the duties and liabilities of the lessees under the lease.
 
-(3) Upon proof of the determination for any reason of the lease in respect of any reservation constituted over land leased in the manner referred to in subsection (1), the chief executive shall, in the manner provided by [section 338](#DLM292881), cancel the reservation or, as the case may be, exclude from the reservation the land comprised in the lease.
+(3) Upon proof of the determination for any reason of the lease in respect of any reservation constituted over land leased in the manner referred to in subsection (1), the court may make an order under [section 338(5)](#DLM292881) to cancel the reservation or, as the case may be, exclude from the reservation the land comprised in the lease.
 
 1953 No 94 s 439(15)–(17); 1973 No 106 [s 15(2)](../1973/106-maori-purposes-act-no-2-1973.md#DLM411112)
 
 <details><summary>Amendment history</summary>
 
 - Section 341(1): amended, on 1 July 2002, by [section 57](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM144374) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
+- Section 341(3): amended, on 6 February 2021, by [section 81](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156125) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450397"></a>
+
+#### 341A Orders about Maori reservations to be registered
+
+(1) An order made under [section 338(1), (2), or (5)](#DLM292881) must be registered—
+
+- (a) on the record of title for the land under the [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002); or
+- (b) if applicable, in accordance with the [Deeds Registration Act 1908](../1908/40-deeds-registration-act-1908.md#DLM141134).
+
+(2) The Registrar must lodge an order for registration as soon as practicable after it is made.
+
+(3) No fee is payable for registration.
+
+<details><summary>Amendment history</summary>
+
+- Section 341A: inserted, on 6 February 2021, by [section 82](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS239859) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -8785,7 +9880,11 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 
 #### 342 Protection of Maori land against execution for debt
 
-(1) Except as provided in [section 343](#DLM292899), no interest of any person in Maori customary land, and no beneficial freehold interest in Maori freehold land, shall be capable of being taken in execution or otherwise rendered available by any form of judicial process for payment of the owner’s debts or liabilities, whether in favour of Her Majesty or of any other person.
+(1) The following cannot be enforced against a person’s interest in Maori customary land or, subject to [section 343](#DLM292899), a person’s beneficial freehold interest in Maori freehold land:
+
+- (a) a judgment for payment of the person’s debts or liabilities:
+- (b) a fine, penalty, or sentence of reparation that is imposed on the person:
+- (c) a requirement to pay money that is imposed on the person by an order or any other judicial process.
 
 (2) Nothing in subsection (1) shall limit or affect the operation of any mortgage or charge to which any Maori land is subject, or shall apply to the recovery of rates or taxes payable in respect of Maori land.
 
@@ -8794,6 +9893,12 @@ the court or the Registrar may transmit to the Chief Surveyor of the district in
 (4) For the purposes of this section, the interest of any person in Maori land shall be deemed to include that person’s interest in all timber, flax and other things (other than industrial crops) so attached to the land as to form part of it as between the heir and the executor of a deceased freeholder at common law, and shall also be deemed to include, while the land remains Maori land, that person’s interest in all money being the proceeds of any alienation of that land, except such money as has been actually received by that person or by any trustee for that person.
 
 1953 No 94 s 455; 1967 No 124 s 146; 1974 No 73 s 65(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 342(1): replaced, on 6 February 2021, by [section 83](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS156530) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM292899"></a>
 
@@ -9110,6 +10215,54 @@ Except as provided in subsection (4) of [section 10](../1955/38-maori-reserved-l
 (2) The financial statements of a Maori incorporation (other than a large Maori incorporation) for a financial year to which this clause applies must be treated as complying with [section 276A(2)](#DLM6044133) (as in force before the commencement of this clause) unless the financial statements are false or misleading in a material particular.
 
 (3) In this clause, **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013.
+
+<a id="LMS450402"></a>
+
+## Part 2 Provisions relating to Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 2: inserted, on 6 February 2021, by [section 84](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154440) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450399"></a>
+
+#### 3 Meaning of commencement date
+
+In a provision of this Part, **commencement date** means the date on which the provision comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 6 February 2021, by [section 84](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154440) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450400"></a>
+
+#### 4 Judges are mediators until other mediators provided for
+
+(1) This clause applies until the commencement of [section 98M(2) to (5)](#LMS450335).
+
+(2) For the purposes of [section 98M](#LMS450335), the Judge or Registrar who referred the issues to a mediator must appoint either 1 or 2 Judges as the mediator.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 4: inserted, on 6 February 2021, by [section 84](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154440) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
+<a id="LMS450401"></a>
+
+#### 5 Existing Maori reservations
+
+A Maori reservation that, at the start of the commencement date, is set apart under [section 338](#DLM292881) must be treated as if it were set apart by an order of the court.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 5: inserted, on 6 February 2021, by [section 84](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS154440) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
 
 <a id="DLM293027"></a>
 
@@ -9535,6 +10688,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [Part 1](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155279)
+
 Urban Development Act 2020 (2020 No 42): [section 300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
@@ -9642,8 +10797,6 @@ Stamp Duty Abolition Act 1999 (1999 No 61): [section 7](../1999/61-stamp-duty-ab
 Rating Valuations Act 1998 (1998 No 69): [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717)
 
 Te Ture Whenua Maori Amendment Act (No 2) 1996 (1996 No 153)
-
-Survey Amendment Act 1996 (1996 No 55): section 5
 
 Te Ture Whenua Maori Amendment Act 1996 (1996 No 35)
 
