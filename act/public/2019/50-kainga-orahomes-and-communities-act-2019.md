@@ -9,9 +9,9 @@ assent: "2019-09-23"
 
 # Kāinga Ora–Homes and Communities Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/50-kainga-orahomes-and-communities-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/50/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 6 February 2021
 
 **Assent:** 23 September 2019
 
@@ -162,7 +162,7 @@ Kāinga Ora–Homes and Communities is established.
 
 #### 10 Membership of board of Kāinga Ora–Homes and Communities
 
-(1) The board of Kāinga Ora–Homes and Communities consists of not fewer than 6, and not more than 8, members.
+(1) The board of Kāinga Ora–Homes and Communities consists of not fewer than 8, and not more than 10, members.
 
 (2) The Ministers must appoint members to the board who, collectively, have knowledge and experience of, and capability in,—
 
@@ -177,6 +177,7 @@ Kāinga Ora–Homes and Communities is established.
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1): amended, on 6 February 2021, by [section 299(2)](../2020/42-urban-development-act-2020.md#LMS291479) of the Urban Development Act 2020 (2020 No 42).
 - Section 10(2)(a): amended, on 7 August 2020, by [section 300](../2020/42-urban-development-act-2020.md#LMS291480) of the Urban Development Act 2020 (2020 No 42).
 
 </details>
@@ -1827,6 +1828,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Urban Development Act 2020 (2020 No 42): [sections 299(3)](../2020/42-urban-development-act-2020.md#LMS291479), [300](../2020/42-urban-development-act-2020.md#LMS291480)
+Urban Development Act 2020 (2020 No 42): [section 299](../2020/42-urban-development-act-2020.md#LMS291479), [300](../2020/42-urban-development-act-2020.md#LMS291480)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
