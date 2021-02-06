@@ -9,9 +9,9 @@ assent: "1949-10-19"
 
 # Law Reform (Testamentary Promises) Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/33-law-reform-testamentary-promises-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/33/en/2021-02-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 6 February 2021
 
 **Assent:** 20 October 1949
 
@@ -121,20 +121,42 @@ provided that nothing in this section shall prevent alternative claims in respec
 
 #### 5 Courts to have concurrent jurisdiction
 
-(1) Subject to the succeeding provisions of this section, the High Court and the Family Court shall each have jurisdiction in respect of proceedings under this Act.
+(1) Subject to the succeeding provisions of this section, the High Court, the Maori Land Court, and the Family Court shall each have jurisdiction in respect of proceedings under this Act.
 
 (2) The Family Court shall not have jurisdiction in respect of any application under this Act if, at the date of the filing of the application, proceedings relating to the same matter have already been commenced in the High Court.
 
-(3) If a Family Court Judge is of the opinion that any proceedings under this Act, or any question in any such proceedings, would be more appropriately dealt with in the High Court, the Judge may, upon application by any party to the proceedings or without any such application, refer the proceedings or the question to the High Court.
+(2A) An application under this Act must be made to—
 
-(4) The High Court, upon application by any party to any proceedings pending under this Act in the Family Court, shall order that the proceedings be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in the Family Court. Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that court.
+- (a) the Family Court or the High Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori freehold land.
+
+(3) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to any other court referred to in subsection (2A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(3A) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(4) The High Court, upon application by any party to any proceedings pending under this Act in the Family Court or the Maori Land Court, shall order that the proceedings be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in the Family Court or the Maori Land Court (as the case may be). Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that court.
+
+(5) Any appeal from a decision of the Family Court or the Maori Land Court under this Act must be made to the High Court.
+
+(6) In this section, **Maori freehold land**—
+
+- (a) has the meaning given by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993; and
+- (b) includes shares in a Maori incorporation under that Act; and
+- (c) includes the proceeds of alienation of anything referred to in paragraph (a) or (b).
 
 <details><summary>Amendment history</summary>
 
 - Section 5: replaced, on 1 July 1992, by section 3 of the Law Reform (Testamentary Promises) Amendment Act 1991 (1991 No 64).
-- Section 5(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5(1): amended, on 6 February 2021, by [section 95(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 5(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5(2A): inserted, on 6 February 2021, by [section 95(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 5(3): replaced, on 6 February 2021, by [section 95(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 5(3A): inserted, on 6 February 2021, by [section 95(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 5(4): amended, on 6 February 2021, by [section 95(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 5(4): amended, on 6 February 2021, by [section 95(5)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 5(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 5(5): inserted, on 6 February 2021, by [section 95(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 5(6): inserted, on 6 February 2021, by [section 95(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -186,11 +208,12 @@ provided that nothing in this section shall prevent alternative claims in respec
 
 No action to enforce a claim under this Act shall be maintainable unless the action is commenced within 12 months after the personal representative of the deceased took out representation:
 
-provided that the time for commencing an action may be extended for a further period by the court or a Judge, after hearing such of the parties affected as the court or Judge thinks necessary, and this power shall extend to cases where the time for commencing an action has already expired, including cases where it expired before the commencement of this proviso; but in all such cases the application for extension shall be made before the final distribution of the estate of the deceased, and no distribution of any part of the estate made before the administrator receives notice that the application for extension has been made to the court, and after every notice (if any) of an intention to make an application under this Act has lapsed in accordance with subsection (6) of section 30A of the Administration Act 1952, as inserted by section 2 of the Administration Amendment Act 1960, shall be disturbed by reason of the application for extension, or of an order made on that application, or of any action or order that is consequential thereon.
+provided that the time for commencing an action may be extended for a further period by the court or a Judge, after hearing such of the parties affected as the court or Judge thinks necessary, and this power shall extend to cases where the time for commencing an action has already expired, including cases where it expired before the commencement of this proviso; but in all such cases the application for extension shall be made before the final distribution of the estate of the deceased, and no distribution of any part of the estate made before the administrator receives notice that the application for extension has been made to the court, and after every notice (if any) of an intention to make an application under this Act has lapsed in accordance with [section 48(1)](../1969/52-administration-act-1969.md#DLM392883) of the Administration Act 1969, shall be disturbed by reason of the application for extension, or of an order made on that application, or of any action or order that is consequential thereon.
 
 <details><summary>Amendment history</summary>
 
 - Section 6 proviso: replaced, on 26 November 1953, by section 2 of the Law Reform (Testamentary Promises) Amendment Act 1953 (1953 No 84).
+- Section 6 proviso: editorial change made by the PCO, on 28 April 2026, under [sections 86(1)](../2019/58-legislation-act-2019.md#DLM7298378) and [87(o)](../2019/58-legislation-act-2019.md#DLM7298379) of the Legislation Act 2019 (2019 No 58).
 - Section 6 proviso: amended, on 1 January 1962, by [section 4](../1961/19-law-reform-testamentary-promises-amendment-act-1961.md#DLM327378) of the Law Reform (Testamentary Promises) Amendment Act 1961 (1961 No 19).
 
 </details>
@@ -218,6 +241,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 95](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155375)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
 
