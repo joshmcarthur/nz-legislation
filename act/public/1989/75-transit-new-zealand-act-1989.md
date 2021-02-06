@@ -9,9 +9,9 @@ assent: "1989-09-28"
 
 # Government Roading Powers Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2018-11-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/75-transit-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/75-transit-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/75/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 November 2018
+**Version as at:** 6 February 2021
 
 **Former title:** Transit New Zealand Act 1989
 
@@ -1337,7 +1337,12 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 - (g) a statement of the owner's or occupier's rights under subsection (6); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+(6) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Minister or officer of the owner's intention to do so, apply to the court, and the court may thereupon summon the Minister or officer to appear before the court at a time and place to be named in the summons.
+
+(6A) The application must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (7) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -1345,6 +1350,12 @@ All Government roads declared as such under this Act, the [Public Works Act 1981
 - (b) direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit—
 
 and all persons concerned shall be bound by any such order.
+
+(7A) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (6A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(7B) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(7C) Any appeal from an order or a direction made under subsection (7) must be made to the High Court (even for an order or a direction of the Maori Land Court).
 
 (8) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
@@ -1355,7 +1366,11 @@ and all persons concerned shall be bound by any such order.
 - Section 48(2): amended, on 17 December 2016, by [section 52](../2016/104-statutes-amendment-act-2016.md#DLM6623815) of the Statutes Amendment Act 2016 (2016 No 104).
 - Section 48(3A): inserted, on 6 August 2010, by [section 22](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924936) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 48(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 48(6): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 48(6): amended, on 6 February 2021, by [section 88(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(6A): inserted, on 6 February 2021, by [section 88(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7A): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7B): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 48(7C): inserted, on 6 February 2021, by [section 88(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 48(8): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -1376,11 +1391,22 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 (2) Nothing in subsection (1) shall apply in respect of any mining operations carried out pursuant to a mining permit within the meaning of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
-(3) Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to the District Court.
+(3) Any person dissatisfied with the requirements of any such notice may, within 10 working days after receiving it, appeal against the requirements to the court.
+
+(3A) The appeal must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the appeal relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (4) Every person so appealing, and the Agency or Minister, either personally or by their counsel, shall be entitled to be present and to be heard at the hearing of the appeal.
 
 (5) On hearing the appeal the court may confirm, cancel, or vary the notice as it thinks fit.
+
+(5A) The court to which an appeal is made may refer any proceedings resulting from the appeal, or any question in those proceedings, to the other court referred to in subsection (3A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(5B) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(5C) Any further appeal from the court’s decision must be made to the High Court (even for a decision of the Maori Land Court).
 
 (6) Any person who fails to comply with the requirements of a notice given under this section commits an offence and is liable on conviction to a fine not exceeding $500.
 
@@ -1390,8 +1416,13 @@ For the purpose of erecting or removing any swing gate or cattle stop across any
 
 - Section 50(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 50(2): replaced, on 1 October 1991, by [section 121](../1991/70-crown-minerals-act-1991.md#DLM247364) of the Crown Minerals Act 1991 (1991 No 70).
+- Section 50(3): amended, on 6 February 2021, by [section 89(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155310) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 50(3A): inserted, on 6 February 2021, by [section 89(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155310) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 50(5A): inserted, on 6 February 2021, by [section 89(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155310) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 50(5B): inserted, on 6 February 2021, by [section 89(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155310) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 50(5C): inserted, on 6 February 2021, by [section 89(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155310) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 50(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1589,13 +1620,22 @@ and, in relation to a road, means the authority having control of the road
 - (e) to cut down, lower, or trim any tree, hedge, or shrub or to lower or remove any wall, fence, or other structure, that in the opinion of the responsible authority wholly or partially obscures visibility at any bend of a road, or at any road or railway crossing, or at any road intersection, or that causes any danger to the traffic on any road:
 - (f) to remove any structure that encroaches either wholly or partially on to a road or on to any land used for a public work, unless the encroachment has been authorised under [section 51](#DLM175285) and notice of termination has not been issued.
 
-(3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the office of the District Court nearest to the land for an order setting aside the notice.
+(3) Within 10 working days after service of a notice under subsection (2), the owner or occupier may apply to the court for an order setting aside the notice.
+
+(3A) The application must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (4) A copy of any such application shall be served on the responsible authority either before or immediately after it is lodged with the court.
 
 (5) The Registrar of the court shall give notice of the time and place fixed for the hearing of the application to the applicant and the responsible authority, and they shall be entitled to be present and to be heard, either personally or by their counsel or by an officer of the responsible authority.
 
 (6) On hearing the application, the court, whose decision shall be final, shall determine whether the notice should or should not be set aside, and in the former case the notice shall be deemed to be void.
+
+(6A) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (3A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(6B) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
 
 (7) Every person on whom a notice has been served under this section commits an offence against this Act if the person fails to comply with the requirement contained in the notice within 1 month after—
 
@@ -1613,7 +1653,10 @@ whichever is the later, and shall be liable on conviction to a fine not exceedin
 
 <details><summary>Amendment history</summary>
 
-- Section 55(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 55(3): amended, on 6 February 2021, by [section 90(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155311) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 55(3A): inserted, on 6 February 2021, by [section 90(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155311) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 55(6A): inserted, on 6 February 2021, by [section 90(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155311) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 55(6B): inserted, on 6 February 2021, by [section 90(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155311) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 55(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 55(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -1738,12 +1781,23 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - (g) a statement of the owner's or occupier's rights under subsection (8); and
 - (h) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the office of the District Court nearest to the land concerned, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
+(8) The owner or occupier may, within 10 working days after receiving such a notice and after giving notice to the Agency or officer of the owner's intention to do so, apply to the court, and the court may thereupon summon the Agency, through any officer, or the officer, to appear before the court at a time and place to be named in the summons.
+
+(8A) The application must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (9) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
 - (a) order that the land in question shall not be occupied or used, or shall not be occupied or used in the manner proposed; or
 - (b) direct that the land be occupied and used or material taken from it in such manner and subject to such limitations and restrictions as it thinks fit.
+
+(9A) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (8A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(9B) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(9C) Any appeal from an order or a direction made under subsection (9) must be made to the High Court (even for an order or a direction of the Maori Land Court).
 
 (10) Nothing in this section (other than any provision of this section that is relied on in an emergency) shall derogate from the provisions of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
 
@@ -1772,8 +1826,12 @@ The Minister may, by notice in the *Gazette*, declare that any access way or ser
 - Section 61(5): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 61(5A): inserted, on 6 August 2010, by [section 24](../2010/99-infrastructure-amendments-relating-to-utilities-access-act-2010.md#DLM2924938) of the Infrastructure (Amendments Relating to Utilities Access) Act 2010 (2010 No 99).
 - Section 61(7): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 61(8): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 61(8): amended, on 6 February 2021, by [section 91(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(8): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 61(8A): inserted, on 6 February 2021, by [section 91(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 61(9A): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 61(9B): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 61(9C): inserted, on 6 February 2021, by [section 91(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155312) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 61(10): amended, on 1 October 1991, by [section 362](../1991/69-resource-management-act-1991.md#DLM239393) of the Resource Management Act 1991 (1991 No 69).
 
 </details>
@@ -2077,7 +2135,12 @@ Subject to the restrictions specified in this Part and subject to [section 17](#
 - (d) a statement of the owner or occupier's rights under subsection (3); and
 - (e) the estimated amount of compensation to which the owner or occupier would be entitled under this or any other Act.
 
-(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the office of the District Court nearest to the land concerned for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
+(3) The owner or occupier may, within 10 working days after receiving such a notice, and after giving notice to the engineer or other person of his or her intention to do so, apply to the court for the issue of a summons requiring the engineer or other person to appear before the court at a time and place to be named in the summons; and upon any such application the court may issue a summons accordingly.
+
+(3A) The application must be made to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
 
 (4) If it appears to the court that the use proposed to be made of the land is unreasonable or unnecessary, the court may—
 
@@ -2086,12 +2149,22 @@ Subject to the restrictions specified in this Part and subject to [section 17](#
 
 and all persons concerned shall be bound by any such order.
 
+(5) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to the other court referred to in subsection (3A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(6) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(7) Any appeal from an order or a direction made under subsection (4) must be made to the High Court (even for an order or a direction of the Maori Land Court).
+
 1981 No 35 [s 141](../1981/35-public-works-act-1981.md#DLM47395)
 
 <details><summary>Amendment history</summary>
 
 - Section 74(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 74(3): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 74(3): amended, on 6 February 2021, by [section 92(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155313) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 74(3A): inserted, on 6 February 2021, by [section 92(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155313) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 74(5): inserted, on 6 February 2021, by [section 92(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155313) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 74(6): inserted, on 6 February 2021, by [section 92(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155313) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 74(7): inserted, on 6 February 2021, by [section 92(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155313) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -2138,7 +2211,16 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 (3) Where the Agency is satisfied that alternative access has become available to any land that has been granted an access under this section, the Agency may close any access provided under this section on giving not less than 3 months' notice in writing to the owner and occupier of the land affected.
 
-(4) If the owner or occupier of the land to which subsection (1) applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the nearest office of the District Court, and the decision of the court thereon shall be final.
+(4) If the owner or occupier of the land to which subsection (1) applies objects to any decision of the Agency under this section, the Agency shall appoint a competent person to confer with the owner and, if possible, to agree with the owner as to the matter in dispute; and if no agreement can be reached between the parties the matter shall be referred to the court, and the decision of the court thereon shall be final.
+
+(5) The matter must be referred to—
+
+- (a) the District Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the matter relates only to Maori land (as defined by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993).
+
+(6) The court to which a matter is referred may refer any proceedings resulting from the matter, or any question in those proceedings, to the other court referred to in subsection (5) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(7) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
 
 1981 No 35 [s 143](../1981/35-public-works-act-1981.md#DLM47399)
 
@@ -2146,9 +2228,12 @@ and the Agency has not provided access to the land so cut off or between the pie
 
 - Section 76(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(3): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 76(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 76(4): amended, on 6 February 2021, by [section 93(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155314) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 76(4): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 76(4): amended, on 1 January 2004, by [section 76](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
+- Section 76(5): inserted, on 6 February 2021, by [section 93(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155314) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 76(6): inserted, on 6 February 2021, by [section 93(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155314) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 76(7): inserted, on 6 February 2021, by [section 93(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155314) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -3325,6 +3410,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [sections 88–93](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155309)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957)
 
