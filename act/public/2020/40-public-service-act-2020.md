@@ -9,9 +9,9 @@ assent: "2020-08-06"
 
 # Public Service Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-01-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/40-public-service-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/40-public-service-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/40-public-service-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/40/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 January 2021
+**Version as at:** 6 February 2021
 
 **Assent:** 6 August 2020
 
@@ -79,9 +79,15 @@ The purposes of this Act are—
 
 (6) [Part 5](#LMS179449) contains a miscellaneous group of provisions. These include a provision making it an offence to solicit or attempt to improperly influence public service leaders and a provision that provides immunity for good-faith actions or omissions by public service chief executives and employees.
 
-(7) [Parts 6](#LMS176956) and 7 contain provisions that repeal, revoke, and amend enactments to give effect to changes made by this Act across the statute book.
+(7) *\[Repealed\]*
 
 (8) This guide is for explanation only and does not affect the provisions referred to in it.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(7): repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS356868"></a>
 
@@ -1826,337 +1832,387 @@ Nothing in a request for information by the Commissioner made under a Government
 
 ## Part 6 Amendments to enactments, repeals, and revocations
 
+<details><summary>Amendment history</summary>
+
+- Part 6: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
 ### Amendments to Clerk of the House of Representatives Act 1988
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS360119"></a>
 
 #### 106 Amendments to Clerk of the House of Representatives Act 1988
 
-[Sections 107 to 109](#LMS359105) amend the [Clerk of the House of Representatives Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md).
-
 2020-08-07
 
 [Clerk of the House of Representatives Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 106: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359105"></a>
 
 #### 107 Section 17 amended (Functions of State Services Commissioner in relation to Office)
 
-Repeal [section 17(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md).
+<details><summary>Amendment history</summary>
+
+- Section 107: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359106"></a>
 
 #### 108 Section 22 amended (Review of appointments)
 
-(1) In [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), delete “, after consultation with the State Services Commission,”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), delete “after consultation with the State Services Commission and”.
+- Section 108: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359107"></a>
 
 #### 109 Section 26 amended (Negotiation of conditions of employment)
 
-Replace [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) with:
+<details><summary>Amendment history</summary>
 
-> (2) The Clerk of the House of Representatives must conduct the negotiations with a union of which employees are members.
+- Section 109: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Crown Organisations (Criminal Liability) Act 2002
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS356952"></a>
 
 #### 110 Amendments to Crown Organisations (Criminal Liability) Act 2002
 
-(1) This section amends the [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440).
-
-(2) In [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449), definition of **Crown organisation**, after “government department,”, insert “interdepartmental venture, departmental agency,”.
-
-(3) In [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449), insert in their appropriate alphabetical order:
-
-> **departmental agency** has the meaning given in section 5 of the Public Service Act 2020
->
-> **interdepartmental venture** has the meaning given in section 5 of the Public Service Act 2020
-
 2020-08-07
 
 [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440)
 
+<details><summary>Amendment history</summary>
+
+- Section 110: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 ### Amendments to Official Information Act 1982
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS358148"></a>
 
 #### 111 Amendments to Official Information Act 1982
 
-(1) This section amends the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
-
-(2) In [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790), insert in its appropriate alphabetical order:
-
-> **public service agencies** and **public service agency** have the same meanings as in section 2(1) of the Ombudsmen Act 1975 (but for the purposes of this Act do not include the Parliamentary Counsel Office)
-
-(3) In [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790), definition of **official information**, paragraphs (a)(i), (b)(i), (f), (i), and (j), replace “department” with “public service agency” in each place.
-
-(4) In [section 2(1)](../1982/156-official-information-act-1982.md#DLM64790), definition of **official information**, paragraph (e)(ii), replace “departments” with “public service agencies”.
-
 2020-08-07
 
 [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784)
 
+<details><summary>Amendment history</summary>
+
+- Section 111: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 ### Amendments to Ombudsmen Act 1975
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS360121"></a>
 
 #### 112 Amendments to Ombudsmen Act 1975
 
-[Sections 113 to 116](#LMS359111) amend the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983).
-
 2020-08-07
 
 [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983)
+
+<details><summary>Amendment history</summary>
+
+- Section 112: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359111"></a>
 
 #### 113 Section 2 amended (Interpretation)
 
-In [section 2(1)](../1975/9-ombudsmen-act-1975.md#DLM430989), insert in its appropriate alphabetical order:
+<details><summary>Amendment history</summary>
 
-> **public service agencies** means the departments, departmental agencies, interdepartmental executive boards, and interdepartmental ventures named in Parts 1 to 1C of Schedule 1, and **public service agency** means any one of those agencies, but for the purposes of this Act—
->
-> - (a) a departmental agency listed in the first column of the table in Part 1A of Schedule 1 is part of its host department listed in the second column of that table:
-> - (b) an interdepartmental executive board listed in the first column of the table in Part 1B of Schedule 1 is to be treated as part of its servicing department listed in the second column of that table
+- Section 113: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359112"></a>
 
 #### 114 Section 13 amended (Functions of Ombudsmen)
 
-(1) In [section 13(1)](../1975/9-ombudsmen-act-1975.md#DLM431123), replace “departments or organisations named or specified in Parts 1 and 2 of Schedule 1” with “public service agencies or organisations named in Parts 1 to 1C and 2 of Schedule 1”.
+<details><summary>Amendment history</summary>
 
-(2) In [section 13(1) and (2)](../1975/9-ombudsmen-act-1975.md#DLM431123), replace “department” with “public service agency”.
+- Section 114: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359113"></a>
 
 #### 115 Section 32 amended (Power to amend Schedule 1 by Order in Council)
 
-Replace [section 32(1)](../1975/9-ombudsmen-act-1975.md#DLM431199) with:
+<details><summary>Amendment history</summary>
 
-> (1) If a public service agency or an organisation named in Schedule 1 is abolished, or its name is altered, or if a new public service agency is created, or if a host or servicing department is changed, or if the name of a host or servicing department is changed, the Governor-General may, by Order in Council, amend the relevant Part of that schedule as may be necessary to—
->
-> - (a) reflect the abolition or alteration, or include the name of the new public service agency in that Part:
-> - (b) in the case of a departmental agency, make a corresponding amendment to include, remove, or alter a reference to its host department in the table in Part 1A of Schedule 1:
-> - (c) in the case of an interdepartmental executive board, make a corresponding amendment to include, remove, or alter a reference to its servicing department in the table in Part 1B of Schedule 1.
->
-> (1A) An order relating to the establishment of an interdepartmental executive board or an interdepartmental venture for the first time may also delete the words immediately below the table in Part 1B of Schedule 1 or in Part 1C of Schedule 1.
+- Section 115: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS359120"></a>
 
 #### 116 Schedule 1 amended
 
-(1) Replace the [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204) heading with:
+<details><summary>Amendment history</summary>
 
-> ## Schedule 1 Public service agencies and organisations to which this Act applies
->
-> s 13
+- Section 116: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
-(2) In Schedule 1, after [Part 1](../1975/9-ombudsmen-act-1975.md#DLM431205), insert:
+</details>
 
-> ## Part 1A Departmental agencies and host departments
->
-> | **Departmental agency** | **Host department** |
-> | --- | --- |
-> | Cancer Control Agency | Ministry of Health |
-> | National Emergency Management Agency | Department of the Prime Minister and Cabinet |
-> | Office for Māori Crown Relations—Te Arawhiti | Ministry of Justice |
-> | Social Wellbeing Agency | Public Service Commission |
->
-> ## Part 1B Interdepartmental executive boards and servicing departments
->
-> |  |  |
-> | --- | --- |
-> | **Interdepartmental executive board** | **Servicing department** |
->
-> No interdepartmental executive boards have been established as at the date on which this schedule was inserted into this Act by section 116 of the Public Service Act 2020.
->
-> ## Part 1C Interdepartmental ventures
->
-> No interdepartmental ventures have been established as at the date on which this schedule was inserted into this Act by section 116 of the Public Service Act 2020.
+*\[Repealed\]*
 
 ### Amendments to Parliamentary Service Act 2000
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS359122"></a>
 
 #### 117 Amendments to Parliamentary Service Act 2000
 
-(1) This section amends the [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md).
-
-(2) In Schedule 1, repeal [clause 1(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md).
-
-(3) In Schedule 1, [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “the State Services Commissioner with the agreement of the Speaker” with “the Speaker”.
-
-(4) In Schedule 1, [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “The State Services Commissioner may, with the agreement of the Speaker” with “The Speaker may”.
-
 2020-08-07
 
 [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 117: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 ### Amendments to Privacy Act 1993 and Privacy Act 2020
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS375392"></a>
 
 #### 118 Amendments to Privacy Act 1993
 
-[Sections 119 to 123](#LMS376771) amend the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
-
 2020-08-07
 
 [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 118: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS376771"></a>
 
 #### 119 Section 2 amended (Interpretation)
 
-(1) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), replace the definition of **department** with:
+<details><summary>Amendment history</summary>
 
-> **department** means—
->
-> - (a) a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
-> - (b) an interdepartmental venture:
-> - (c) a departmental agency hosted by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
-> - (d) an interdepartmental executive board serviced by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975 (*see also* section 120A)
+- Section 119: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
-(2) In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), insert in their appropriate alphabetical order:
+</details>
 
-> **departmental agency** has the meaning given in section 5 of the Public Service Act 2020
->
-> **interdepartmental executive board** has the meaning given in section 5 of the Public Service Act 2020
->
-> **interdepartmental venture** has the meaning given in section 5 of the Public Service Act 2020
+*\[Repealed\]*
 
 <a id="LMS376772"></a>
 
 #### 120 Section 3 amended (Information held by agency)
 
-After [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), insert:
+<details><summary>Amendment history</summary>
 
-> (5) Despite subsection (1), information that is held by an employee of a department carrying out the functions of a departmental agency must be treated for the purposes of this Act as held by the departmental agency.
+- Section 120: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375496"></a>
 
 #### 121 Section 23 amended (Privacy officers)
 
-In [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), insert as subsection (2):
+<details><summary>Amendment history</summary>
 
-> (2) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+- Section 121: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS376776"></a>
 
 #### 122 Section 96C amended (Interpretation)
 
-Replace the definition of **department** with:
+<details><summary>Amendment history</summary>
 
-> **department**—
->
-> - (a) means—
->   - (i) a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
->   - (ii) an interdepartmental venture:
->   - (iii) a departmental agency hosted by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; and
-> - (b) includes—
->   - (i) the New Zealand Police:
->   - (ii) the New Zealand Transport Agency
+- Section 122: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375529"></a>
 
 #### 123 New section 120A inserted (Responsibility under this Part for interdepartmental executive board)
 
-After [section 120](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), insert:
+<details><summary>Amendment history</summary>
 
-> #### 120A Responsibility under Parts 5 and 8 for interdepartmental executive board
->
-> (1) The department that is the servicing department for an interdepartmental executive board is responsible for dealing with all matters arising under Parts 5 and 8 in relation to personal information held by that board.
->
-> (2) This section applies despite the definition of department in section 2(1).
+- Section 123: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375450"></a>
 
 #### 124 Amendments to Privacy Act 2020
 
-[Sections 125 to 129](#LMS369825) amend the [Privacy Act 2020](31-privacy-act-2020.md#LMS23193).
-
 2020-08-07
 
 [Privacy Act 2020](31-privacy-act-2020.md#LMS23193)
+
+<details><summary>Amendment history</summary>
+
+- Section 124: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS369825"></a>
 
 #### 125 Section 7 amended (Interpretation)
 
-(1) In [section 7(1)](31-privacy-act-2020.md#LMS23312), replace the definition of **department** with:
+<details><summary>Amendment history</summary>
 
-> **department** means—
->
-> - (a) a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
-> - (b) an interdepartmental venture:
-> - (c) a departmental agency hosted by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
-> - (d) an interdepartmental executive board serviced by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975 (*see also* section 201A)
+- Section 125: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
-(2) In [section 7(1)](31-privacy-act-2020.md#LMS23312), insert in their appropriate alphabetical order:
+</details>
 
-> **departmental agency** has the meaning given in section 5 of the Public Service Act 2020
->
-> **interdepartmental executive board** has the meaning given in section 5 of the Public Service Act 2020
->
-> **interdepartmental venture** has the meaning given in section 5 of the Public Service Act 2020
+*\[Repealed\]*
 
 <a id="LMS375493"></a>
 
 #### 126 Section 10 amended (Personal information held by agency if held by officer, employee, or member of agency)
 
-After [section 10(2)](31-privacy-act-2020.md#LMS23315), insert:
+<details><summary>Amendment history</summary>
 
-> (3) Despite subsection (1), information that is held by an employee of a department carrying out the functions of a departmental agency must be treated for the purposes of this Act as held by the departmental agency.
+- Section 126: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375535"></a>
 
 #### 127 Section 138 amended (Interpretation)
 
-Replace the definition of **department** with:
+<details><summary>Amendment history</summary>
 
-> **department**—
->
-> - (a) means—
->   - (i) a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975:
->   - (ii) an interdepartmental venture:
->   - (iii) a departmental agency hosted by a government department named in Part 1 of Schedule 1 of the Ombudsmen Act 1975; and
-> - (b) includes—
->   - (i) the New Zealand Police:
->   - (ii) the New Zealand Transport Agency
+- Section 127: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375497"></a>
 
 #### 128 Section 201 amended (Privacy officers)
 
-After [section 201(2)](31-privacy-act-2020.md#LMS23683), insert:
+<details><summary>Amendment history</summary>
 
-> (3) In relation to the functions of a departmental agency, the responsibility under this section lies with the departmental agency.
+- Section 128: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS375531"></a>
 
 #### 129 New section 201A inserted (Responsibility under this Part for interdepartmental executive board)
 
-After [section 201](31-privacy-act-2020.md#LMS23683), insert:
+<details><summary>Amendment history</summary>
 
-> #### 201A Responsibility under Parts 4 to 6 for interdepartmental executive board
->
-> (1) The department that is the servicing department for an interdepartmental executive board is responsible for dealing with all matters arising under Parts 4 to 6 in relation to personal information held by that board.
->
-> (2) This section applies despite the definition of department in section 7(1).
+- Section 129: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Orders in Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS378763"></a>
 
 #### 130 Amendment to State Sector (Ministry for Primary Industries) Order 2012
-
-(1) This section amends the [State Sector (Ministry for Primary Industries) Order 2012](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362109) (SR 2012/54).
-
-(2) In [clause 4](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362116), replace “30 June 2020” with “30 June 2025”.
 
 2020-08-07
 
@@ -2164,13 +2220,17 @@ After [section 201](31-privacy-act-2020.md#LMS23683), insert:
 
 see Schedule 1 clause 17 for application
 
+<details><summary>Amendment history</summary>
+
+- Section 130: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="LMS378764"></a>
 
 #### 131 Amendment to State Sector (New Zealand Food Safety Authority) Order 2010
-
-(1) This section amends the [State Sector (New Zealand Food Safety Authority) Order 2010](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894849) (SR 2010/93).
-
-(2) In [clause 5](../../../secondary-legislation/pco-drafted/2010/93-state-sector-new-zealand-food-safety-authority-order-2010.md#DLM2894856), replace “30 June 2020” with “30 June 2025”.
 
 2020-08-07
 
@@ -2178,29 +2238,47 @@ see Schedule 1 clause 17 for application
 
 see Schedule 1 clause 17 for application
 
+<details><summary>Amendment history</summary>
+
+- Section 131: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 ### Repeals and revocations
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS176958"></a>
 
 #### 132 Repeals
 
-(1) The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) (1988 No 20) is repealed.
-
-(2) The [Civil Service Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/23-civil-service-act-1908.md) (1908 No 23) is repealed.
-
 2020-08-07
 
 [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) [Civil Service Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/23-civil-service-act-1908.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 132: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS356962"></a>
 
 #### 133 Repeal of certain provisions of this Act
 
-(1) Repeal [section 4(7)](#LMS356773), this Part (except subsection (2)), and [Schedules 10](#LMS266961) and [11](#LMS263737).
+(1) *\[Repealed\]*
 
 (2) [Sections 86(4)](#LMS356921) and [88(2)](#LMS356922) and this subsection are repealed on the date on which [section 90](#LMS356926) comes into force.
 
-(3) *See* [section 2(2)](#LMS378762), which provides for the commencement of subsection (1) later than the rest of this Act.
+(3) *\[Repealed\]*
 
 2021-02-06
 
@@ -2214,27 +2292,52 @@ OIC
 
 see section 133(2): sections 86(4) and 88(2) and 133(2) are repealed when section 90 comes into force
 
+<details><summary>Amendment history</summary>
+
+- Section 133(1): repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+- Section 133(3): repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
 <a id="LMS356963"></a>
 
 #### 134 Legislative instruments revoked
-
-The legislative instruments specified in [Schedule 10](#LMS266961) are revoked. (*See* [clause 16](#LMS357715) of Schedule 1 for legislative instruments that are saved on enactment.)
 
 2020-08-07
 
 [State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Canterbury Earthquake Recovery Authority to Ministry of Business, Innovation, and Employment and Land Information New Zealand) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/238-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Department of Internal Affairs to Department of the Prime Minister and Cabinet) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/15-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Economic Development to Department of Building and Housing) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/178-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/55-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/254-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Social Development to Ministry of Business, Innovation, and Employment) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/4-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) [State Sector (Cancer Control Agency) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/287-state-sector-cancer-control-agency-order-2019.md) [State Sector (Department of Building and Housing) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/324-state-sector-department-of-building-and-housing-order-2004.md) [State Sector (Department of Child, Youth and Family Services) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/128-state-sector-department-of-child-youth-and-family-services-order-2006.md) [State Sector (Employee Provisions Applied to Transfer of Functions from Department of Internal Affairs to Department of Building and Housing) Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) [State Sector (Employee Provisions Applied to Transfer of Functions from Early Childhood Development Board to Ministry of Education) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/208-state-sector-employee-provisions-applied-to-transfer-of-functions-from-early.md) [State Sector (Employee Provisions Applied to Transfer of Functions from Land Transport Safety Authority and Transfund to Ministry of Transport) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/307-state-sector-employee-provisions-applied-to-transfer-of-functions-from-land.md) [State Sector (Employee Provisions Applied to Transfer of Functions from Ministry of Education to Ministry of Social Development) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/135-state-sector-employee-provisions-applied-to-transfer-of-functions-from-ministry.md) [State Sector (Employee Provisions Applied to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/360-state-sector-employee-provisions-applied-to-transfer-of-functions-from-ministry.md) [State Sector (Employee Provisions Applied to Transfer of Government Technology Services Functions from State Services Commission to Department of Internal Affairs) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/72-state-sector-employee-provisions-applied-to-transfer-of-government-technology.md) [State Sector (Employees of Boards of Waihopai School and Ruru Special School) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/307-state-sector-employees-of-boards-of-waihopai-school-and-ruru-special-school.md) [State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) [State Sector (Ministry of Housing and Urban Development) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/105-state-sector-ministry-of-housing-and-urban-development-order-2018.md) [State Sector (Ministry for Pacific Peoples) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) [State Sector (Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) [State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) [State Sector (Ministry of Youth Affairs) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/240-state-sector-ministry-of-youth-affairs-order-2003.md) [State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/246-state-sector-office-for-maori-crown-relationste-arawhiti-order-2018.md) [State Sector (Oranga Tamariki—Ministry for Children) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) [State Sector Order 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md) [State Sector Order 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/288-state-sector-order-1994.md) [State Sector Order 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/28-state-sector-order-1995.md) [State Sector Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/164-state-sector-order-1997.md) [State Sector Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) [State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/292-state-sector-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 134: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
+
 ### Consequential amendments
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
 
 <a id="LMS176959"></a>
 
 #### 135 Consequential amendments to enactments
 
-Amend the enactments specified in [Schedule 11](#LMS263737) as set out in that schedule.
-
 2020-08-07
 
 [Adoption Act 1955](../1955/93-adoption-act-1955.md#DLM292660) [Adult Adoption Information Act 1985](../1985/127-adult-adoption-information-act-1985.md#DLM80512) [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663) [Antarctica (Environmental Protection) Act 1994](../1994/119-antarctica-environmental-protection-act-1994.md#DLM342782) [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) [Auckland Regional Amenities Funding Act 2008](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140000) [Auctioneers Act 2013](../2013/148-auctioneers-act-2013.md#DLM5788503) [Bank of New Zealand Act 1988](../1988/172-bank-of-new-zealand-act-1988.md#DLM138786) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Building Societies Act 1965](../1965/22-building-societies-act-1965.md#DLM367767) [Burial and Cremation Act 1964](../1964/75-burial-and-cremation-act-1964.md#DLM355078) [Cadastral Survey Act 2002](../2002/12-cadastral-survey-act-2002.md#DLM141994) [Canterbury Earthquakes Insurance Tribunal Act 2019](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35662) [Care and Support Workers (Pay Equity) Settlement Act 2017](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269103) [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) [Chartered Professional Engineers of New Zealand Act 2002](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM144380) [Child Poverty Reduction Act 2018](../2018/57-child-poverty-reduction-act-2018.md#LMS8271) [Children’s Act 2014](../2014/40-vulnerable-children-act-2014.md#DLM5501600) [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) [Clerk of the House of Representatives Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md) [Climate Change Response Act 2002](../2002/40-climate-change-response-act-2002.md#DLM158583) [Commerce Act 1986](../1986/5-commerce-act-1986.md#DLM87622) [Commodity Levies Act 1990](../1990/127-commodity-levies-act-1990.md#DLM226673) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569) [Conservation Act 1987](../1987/65-conservation-act-1987.md#DLM103609) [Copyright Act 1994](../1994/143-copyright-act-1994.md#DLM345633) [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848) [Court Martial Appeals Act 1953](../1953/100-courts-martial-appeals-act-1953.md#DLM282966) [Courts Security Act 1999](../1999/115-courts-security-act-1999.md#DLM43063) [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242) [Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#DLM7293249) [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) [Crown Organisations (Criminal Liability) Act 2002](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156440) [Crown Pastoral Land Act 1998](../1998/65-crown-pastoral-land-act-1998.md#DLM426893) [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) [Crown Research Institutes Act 1992](../1992/47-crown-research-institutes-act-1992.md#DLM264291) [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920) [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) [Designs Act 1953](../1953/65-designs-act-1953.md#DLM281070) [District Court Act 2016](../2016/49-district-court-act-2016.md#DLM6942200) [Education and Training Act 2020](38-education-and-training-act-2020.md#LMS170674) [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) [Electronic Identity Verification Act 2012](../2012/123-electronic-identity-verification-act-2012.md#DLM1777800) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121) [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753) [Environment Act 1986](../1986/127-environment-act-1986.md#DLM98974) [Environmental Protection Authority Act 2011](../2011/14-environmental-protection-authority-act-2011.md#DLM3366800) [Environmental Reporting Act 2015](../2015/87-environmental-reporting-act-2015.md#DLM5941101) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769) [Estate and Gift Duties Act 1968](../1968/35-estate-and-gift-duties-act-1968.md#DLM385591) [Family Court Act 1980](../1980/161-family-courts-act-1980.md#DLM42253) [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300) [Films, Videos, and Publications Classification Act 1993](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM312894) [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) [Fire and Emergency New Zealand Act 2017](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712700) [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) [Foreign Affairs Act 1988](../1988/159-external-relations-act-1988.md#DLM138397) [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) [Friendly Societies and Credit Unions Act 1982](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59731) [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) [Game Animal Council Act 2013](../2013/98-game-animal-council-act-2013.md#DLM4105012) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) [Geographical Indications (Wine and Spirits) Registration Act 2006](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390755) [Government Service Equal Pay Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md) [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200) [Harmful Digital Communications Act 2015](../2015/63-harmful-digital-communications-act-2015.md#DLM5711800) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) [Health and Disability Commissioner Act 1994](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333583) [Health and Disability Services (Safety) Act 2001](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119974) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) [Housing Accords and Special Housing Areas Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) [Human Tissue Act 2008](../2008/28-human-tissue-act-2008.md#DLM1152935) [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944) [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) [Industrial and Provident Societies Act 1908](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144405) [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298) [Intelligence and Security Act 2017](../2017/10-intelligence-and-security-act-2017.md#DLM6920802) [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) [Juries Act 1981](../1981/23-juries-act-1981.md#DLM44098) [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371) [Land Act 1948](../1948/64-land-act-1948.md#DLM250585) [Land Transfer Act 2017](../2017/30-land-transfer-act-2017.md#DLM6731002) [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) [Land Valuation Proceedings Act 1948](../1948/50-land-valuation-court-act-1948.md#DLM249212) [Law Commission Act 1985](../1985/151-law-commission-act-1985.md#DLM85581) [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938) [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702) [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) [Legislation Act 2019](../2019/58-legislation-act-2019.md#DLM7298104) [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) [Maori Affairs Restructuring Act 1989](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169979) [Maori Community Development Act 1962](../1962/133-maori-welfare-act-1962.md#DLM341044) [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191) [Maori Purposes Act 1931](../1931/32-native-purposes-act-1931.md#DLM210308) [Maori Reserved Land Act 1955](../1955/38-maori-reserved-land-act-1955.md#DLM289716) [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695) [Maori Trust Boards Act 1955](../1955/37-maori-trust-boards-act-1955.md#DLM289314) [Māori Trustee Act 1953](../1953/95-maori-trustee-act-1953.md#DLM282037) [Marine and Coastal Area (Takutai Moana) Act 2011](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213102) [Marine Mammals Protection Act 1978](../1978/80-marine-mammals-protection-act-1978.md#DLM25110) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) [Meat Board Act 2004](../2004/58-meat-board-act-2004.md#DLM301706) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Mental Health and Wellbeing Commission Act 2020](32-mental-health-and-wellbeing-commission-act-2020.md#LMS281158) [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175) [Ministry of Maori Development Act 1991](../1991/145-ministry-of-maori-development-act-1991.md#DLM257769) [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100) [Motor Vehicle Sales Act 2003](../2003/12-motor-vehicle-sales-act-2003.md#DLM188103) [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202) [National Parks Act 1980](../1980/66-national-parks-act-1980.md#DLM36962) [New Zealand Antarctic Institute Act 1996](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM390267) [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) [New Zealand Council for Educational Research Act 1972](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407019) [New Zealand Infrastructure Commission/Te Waihanga Act 2019](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS155569) [New Zealand Maori Arts and Crafts Institute Act 1963](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md) [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005) [Nga Wai o Maniapoto (Waipa River) Act 2012](../2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md#DLM3335202) [Ngāruahine Claims Settlement Act 2016](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536701) [Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921817) [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) [Ohai Railway Board Act 1932](../../local/1932/2-ohai-railway-board-act-1932.md#DLM48422) [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) [Oranga Tamariki Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087) [Outer Space and High-altitude Activities Act 2017](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966258) [Pacific Education Foundation Act 1972](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409224) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) [Parliamentary Service Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) [Parole Act 2002](../2002/10-parole-act-2002.md#DLM137631) [Patents Act 2013](../2013/68-patents-act-2013.md#DLM1419000) [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599) [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) [Policing Act 2008](../2008/72-policing-act-2008.md#DLM1102100) [Pork Industry Board Act 1997](../1997/106-pork-industry-board-act-1997.md#DLM421797) [Primary Products Marketing Act 1953](../1953/10-primary-products-marketing-act-1953.md#DLM276319) [Private Security Personnel and Private Investigators Act 2010](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594400) [Prohibition of Gang Insignia in Government Premises Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md) [Protected Disclosures Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md) [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527) [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) [Public Audit Act 2001](../2001/10-public-audit-act-2001.md#DLM88540) [Public and Community Housing Management Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427) [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) [Public Records Act 2005](../2005/40-public-records-act-2005.md#DLM345528) [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001) [Queen Elizabeth the Second National Trust Act 1977](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8800) [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) [Rating Valuations Act 1998](../1998/69-rating-valuations-act-1998.md#DLM427296) [Real Estate Agents Act 2008](../2008/66-real-estate-agents-act-2008.md#DLM1151900) [Registered Architects Act 2005](../2005/38-registered-architects-act-2005.md#DLM343165) [Remuneration Authority Act 1977](../1977/110-higher-salaries-commission-act-1977.md#DLM15636) [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910) [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363) [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) [Reserves and Other Lands Disposal Act 1949](../1949/34-reserves-and-other-lands-disposal-act-1949.md#DLM258741) [Reserves and other Lands Disposal and Public Bodies Empowering Act 1920](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192413) [Residential Care and Disability Support Services Act 2018](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41457) [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277) [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) [Retirement Villages Act 2003](../2003/112-retirement-villages-act-2003.md#DLM220364) [Road User Charges Act 2012](../2012/1-road-user-charges-act-2012.md#DLM3394800) [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) [Secondhand Dealers and Pawnbrokers Act 2004](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305111) [Senior Courts Act 2016](../2016/48-senior-courts-act-2016.md#DLM5759202) [Serious Fraud Office Act 1990](../1990/51-serious-fraud-office-act-1990.md#DLM210989) [Ship Registration Act 1992](../1992/89-ship-registration-act-1992.md#DLM275026) [Social Security Act 2018](../2018/32-social-security-act-2018.md#DLM6783102) [Soil Conservation and Rivers Control Amendment Act 1948](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248870) [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376) [State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007](../2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409062) [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) [Substance Addiction (Compulsory Assessment and Treatment) Act 2017](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609041) [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767) [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) [Taxation Review Authorities Act 1994](../1994/165-taxation-review-authorities-act-1994.md#DLM347443) [Te Awa Tupua (Whanganui River Claims Settlement) Act 2017](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830821) [Te Ture mō Te Reo Māori 2016/Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) [Te Ture Whenua Maori Act 1993](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289881) [Te Urewera Act 2014](../2014/51-te-urewera-act-2014.md#DLM6183600) [Trade in Endangered Species Act 1989](../1989/18-trade-in-endangered-species-act-1989.md#DLM145965) [Trade Marks Act 2002](../2002/49-trade-marks-act-2002.md#DLM164239) [Treaty of Waitangi Act 1975](../1975/114-treaty-of-waitangi-act-1975.md#DLM435367) [Valuers Act 1948](../1948/63-valuers-act-1948.md#DLM249941) [Veterans' Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765) [Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630000) [Walking Access Act 2008](../2008/101-walking-access-act-2008.md#DLM1244000) [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529) [Weights and Measures Act 1987](../1987/15-weights-and-measures-act-1987.md#DLM102241) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622) [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813) [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) [Winston Churchill Memorial Trust Act 1965](../1965/39-winston-churchill-memorial-trust-act-1965.md#DLM373160) [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001) [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895) [Armed Forces Canteens (Fees and Travelling Expenses) Regulations 1974](../../../secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md#DLM42649) [Biosecurity (Costs) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md#DLM3000500) [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) [Child Support Rules 1992](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md#DLM152692) [Cremation Regulations 1973](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39375) [Education (School Risk Management Scheme) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md#DLM184546) [Electricity (Hazards from Trees) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233404) [Electricity Industry (Enforcement) Regulations 2010](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285300) [Family Court Rules 2002](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md#DLM142994) [Family Proceedings Rules 1981](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md#DLM75493) [Government Superannuation Fund Contributions Order 1978](../../../secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md#DLM63181) [Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732828) [Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387918) [Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md#DLM1385746) [Maori Purposes Fund Regulations 1937](../../../secondary-legislation/pco-drafted/1937/241-maori-purposes-fund-regulations-1937.md#DLM2064) [Measurement Standards Regulations 2019](../../../secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md#LMS169037) [Medicines (Database of Medical Devices) Regulations 2003](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md#DLM224222) [New Zealand Public Service Medal Regulations 2018](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43043) [New Zealand Railways Corporation (Staff) Regulations 1982](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md) [Oranga Tamariki (Residential Care) Regulations 1996](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM225696) [Oranga Tamariki Rules 1989](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md#DLM131864) [Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS84446) [Public Lending Right for New Zealand Authors Regulations 2008](../../../secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md#DLM1702400) [Residential Care and Disability Support Services Regulations 2018](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md#LMS95868) [Social Security Regulations 2018](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96209) [Student Allowances Regulations 1998](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259350) [The New Zealand Public Service Medal](../../../secondary-legislation/pco-drafted/2018/134-the-new-zealand-public-service-medal.md#LMS39140) [Travelling Allowance Regulations 1949](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md) [Travelling-allowance Regulations 1941](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1941/149-travelling-allowance-regulations-1941.md) [Valuers Regulations 1949](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3902)
+
+<details><summary>Amendment history</summary>
+
+- Section 135: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="LMS106223"></a>
 
@@ -3775,69 +3878,11 @@ A transfer of functions from one public service agency (**Agency A**) to another
 
 [s 134](#LMS356963)
 
-**[State Sector Amendment Act 2013 Commencement Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/371-state-sector-amendment-act-2013-commencement-order-2014.md) (LI 2014/371)**
+<details><summary>Amendment history</summary>
 
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Canterbury Earthquake Recovery Authority to Ministry of Business, Innovation, and Employment and Land Information New Zealand) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/238-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (LI 2015/238)**
+- Schedule 10: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Department of Internal Affairs to Department of the Prime Minister and Cabinet) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/15-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (LI 2014/15)**
-
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Economic Development to Department of Building and Housing) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/178-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2006/178)**
-
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/55-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2012/55)**
-
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/254-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2013/254)**
-
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/136-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (SR 2011/136)**
-
-**[State Sector (Application of Certain Provisions to Transfer of Functions from Ministry of Social Development to Ministry of Business, Innovation, and Employment) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/4-state-sector-application-of-certain-provisions-to-transfer-of-functions-from.md) (LI 2016/4)**
-
-**[State Sector (Cancer Control Agency) Order 2019](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/287-state-sector-cancer-control-agency-order-2019.md) (LI 2019/287)**
-
-**[State Sector (Department of Building and Housing) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/324-state-sector-department-of-building-and-housing-order-2004.md) (SR 2004/324)**
-
-**[State Sector (Department of Child, Youth and Family Services) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/128-state-sector-department-of-child-youth-and-family-services-order-2006.md) (SR 2006/128)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Functions from Department of Internal Affairs to Department of Building and Housing) Order 2005](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/151-state-sector-employee-provisions-applied-to-transfer-of-functions-from.md) (SR 2005/151)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Functions from Early Childhood Development Board to Ministry of Education) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/208-state-sector-employee-provisions-applied-to-transfer-of-functions-from-early.md) (SR 2003/208)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Functions from Land Transport Safety Authority and Transfund to Ministry of Transport) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/307-state-sector-employee-provisions-applied-to-transfer-of-functions-from-land.md) (SR 2004/307)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Functions from Ministry of Education to Ministry of Social Development) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/135-state-sector-employee-provisions-applied-to-transfer-of-functions-from-ministry.md) (SR 2008/135)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Functions from Ministry of Fisheries to Ministry of Agriculture and Forestry) Order 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/360-state-sector-employee-provisions-applied-to-transfer-of-functions-from-ministry.md) (SR 2004/360)**
-
-**[State Sector (Employee Provisions Applied to Transfer of Government Technology Services Functions from State Services Commission to Department of Internal Affairs) Order 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/72-state-sector-employee-provisions-applied-to-transfer-of-government-technology.md) (SR 2009/72)**
-
-**[State Sector (Employees of Boards of Waihopai School and Ruru Special School) Order 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/307-state-sector-employees-of-boards-of-waihopai-school-and-ruru-special-school.md) (SR 2006/307)**
-
-**[State Sector (Ministry of Business, Innovation, and Employment) Order 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) (SR 2012/91)**
-
-**[State Sector (Ministry of Housing and Urban Development) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/105-state-sector-ministry-of-housing-and-urban-development-order-2018.md) (LI 2018/105)**
-
-**[State Sector (Ministry for Pacific Peoples) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) (LI 2015/244)**
-
-**[State Sector (Ministry of Science and Innovation) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/247-state-sector-ministry-of-science-and-innovation-order-2010.md) (SR 2010/247)**
-
-**[State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) (LI 2015/245)**
-
-**[State Sector (Ministry of Youth Affairs) Order 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/240-state-sector-ministry-of-youth-affairs-order-2003.md) (SR 2003/240)**
-
-**[State Sector (Office for Māori Crown Relations—Te Arawhiti) Order 2018](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/246-state-sector-office-for-maori-crown-relationste-arawhiti-order-2018.md) (LI 2018/246)**
-
-**[State Sector (Oranga Tamariki—Ministry for Children) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/300-state-sector-oranga-tamarikiministry-for-children-order-2017.md) (LI 2017/300)**
-
-**[State Sector Order 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md) (SR 1991/95)**
-
-**[State Sector Order 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/288-state-sector-order-1994.md) (SR 1994/288)**
-
-**[State Sector Order 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/28-state-sector-order-1995.md) (SR 1995/28)**
-
-**[State Sector Order 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/164-state-sector-order-1997.md) (SR 1997/164)**
-
-**[State Sector Order 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/157-state-sector-order-2000.md) (SR 2000/157)**
-
-**[State Sector (Te Kāhui Whakamana Rua Tekau mā Iwa—Pike River Recovery Agency) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/292-state-sector-te-kahui-whakamana-rua-tekau-ma-iwapike-river-recovery-agency.md) (LI 2017/292)**
+</details>
 
 <a id="LMS263737"></a>
 
@@ -3845,2681 +3890,11 @@ A transfer of functions from one public service agency (**Agency A**) to another
 
 [s 135](#LMS176959)
 
-<a id="LMS263683"></a>
+<details><summary>Amendment history</summary>
 
-### Part 1 Amendments to Acts
+- Schedule 11: repealed, on 6 February 2021, by [section 133(1)](#LMS356962).
 
-<a id="LMS357004"></a>
-
-#### Adoption Act 1955 (1955 No 93)
-
-In [section 2](../1955/93-adoption-act-1955.md#DLM292666), definition of **social worker**, paragraphs (a)(i) and (b)(i), delete “under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359139"></a>
-
-#### Adult Adoption Information Act 1985 (1985 No 127)
-
-In [section 2](../1985/127-adult-adoption-information-act-1985.md#DLM80518), definition of **social worker**, delete “as such under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359140"></a>
-
-#### Agricultural Compounds and Veterinary Medicines Act 1997 (1997 No 87)
-
-In [section 13(1)(c)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415077), replace “listed in Schedule 1 of the State Sector Act 1988” with “defined in section 5 of the Public Service Act 2020”.
-
-In [section 44D(1)(b)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724155), replace “of the public service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 44F(1)(b)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724157), replace “of the public service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 44ZC(1)(g)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM4724187), replace “of the public service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 60(3)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM415136), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359141"></a>
-
-#### Animal Products Act 1999 (1999 No 93)
-
-In [section 41(9)](../1999/93-animal-products-act-1999.md#DLM34395), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 46(9)](../1999/93-animal-products-act-1999.md#DLM34801), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 78(2)](../1999/93-animal-products-act-1999.md#DLM35202), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 79(1) and (4)](../1999/93-animal-products-act-1999.md#DLM35203), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 86](../1999/93-animal-products-act-1999.md#DLM35222), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 98](../1999/93-animal-products-act-1999.md#DLM35244), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 104(1)(b)](../1999/93-animal-products-act-1999.md#DLM4715470), replace “of the public service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 112N(1)(g)](../1999/93-animal-products-act-1999.md#DLM4715499), replace “of the public service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 140(1)(b)](../1999/93-animal-products-act-1999.md#DLM35763), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359142"></a>
-
-#### Animal Welfare Act 1999 (1999 No 142)
-
-In [section 123A(3)](../1999/142-animal-welfare-act-1999.md#DLM6476115), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 124(8)](../1999/142-animal-welfare-act-1999.md#DLM51254), replace “Public Service for the purposes of the State Sector Act 1988” with “public service for the purposes of the Public Service Act 2020”.
-
-In [section 125(2)](../1999/142-animal-welfare-act-1999.md#DLM51256), replace “Public Service for the purposes of the State Sector Act 1988” with “public service for the purposes of the Public Service Act 2020”.
-
-<a id="LMS359143"></a>
-
-#### Antarctica (Environmental Protection) Act 1994 (1994 No 119)
-
-In [section 40(6)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343296), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359146"></a>
-
-#### Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35)
-
-In [section 5(1)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), definition of **designated business group**, paragraph (d)(iii), replace “a government department named in Schedule 1 of the State Sector Act 1988” with “a public service agency as defined in section 5 of the Public Service Act 2020”.
-
-In [section 5(1)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), definition of **government agency**, replace paragraph (a) with:
-
-> - (a) a public service agency as defined in section 5 of the Public Service Act 2020; or
-
-Replace [section 18(2)(b)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) with:
-
-> - (b) a public service agency as defined in section 5 of the Public Service Act 2020:
-
-In [section 18(2)(m)(i)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612), replace “a government department named in Schedule 1 of the State Sector Act 1988” with “a public service agency as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359147"></a>
-
-#### Auckland Regional Amenities Funding Act 2008 (2008 No 3 (P))
-
-In [section 21(1)(d)(ii)](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140075), replace “Schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-In [section 42(2)(b)](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140113), replace “Schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-<a id="LMS359148"></a>
-
-#### Auctioneers Act 2013 (2013 No 148)
-
-In [section 19(1)](../2013/148-auctioneers-act-2013.md#DLM5788544), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359149"></a>
-
-#### Bank of New Zealand Act 1988 (1988 No 172)
-
-In [section 12](../1988/172-bank-of-new-zealand-act-1988.md#DLM139220), replace “Public Service for the purposes of the State Sector Act 1988” with “public service for the purposes of the Public Service Act 2020”.
-
-<a id="LMS359152"></a>
-
-#### Biosecurity Act 1993 (1993 No 95)
-
-In [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629), definition of **chief executive**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 2(1)](../1993/95-biosecurity-act-1993.md#DLM314629), definition of **department**, replace “the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 101(2A)](../1993/95-biosecurity-act-1993.md#DLM316050), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 102(1A)](../1993/95-biosecurity-act-1993.md#DLM316055), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 103(5)](../1993/95-biosecurity-act-1993.md#DLM316059), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 105B(3)](../1993/95-biosecurity-act-1993.md#DLM4759069), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 161(2)(g)](../1993/95-biosecurity-act-1993.md#DLM316738), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359153"></a>
-
-#### Births, Deaths, Marriages, and Relationships Registration Act 1995 (1995 No 16)
-
-In [section 79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 80(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 81(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md), replace “Public Service, be in accordance with the State Sector Act 1988” with “public service, be in accordance with the Public Service Act 2020”.
-
-<a id="LMS359154"></a>
-
-#### Building Act 2004 (2004 No 72)
-
-In [section 275B(3)](../2004/72-building-act-2004.md#DLM7333570), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 310](../2004/72-building-act-2004.md#DLM308631), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359155"></a>
-
-#### Building Societies Act 1965 (1965 No 22)
-
-In [section 3](../1965/22-building-societies-act-1965.md#DLM371351), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 4(1)](../1965/22-building-societies-act-1965.md#DLM371352), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359156"></a>
-
-#### Burial and Cremation Act 1964 (1964 No 75)
-
-In [section 52(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355862), replace “Public Service” with “public service”.
-
-<a id="LMS359157"></a>
-
-#### Cadastral Survey Act 2002 (2002 No 12)
-
-In [section 5(1)](../2002/12-cadastral-survey-act-2002.md#DLM142447), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 5(2)](../2002/12-cadastral-survey-act-2002.md#DLM142447), replace “section 62(1) of the State Sector Act 1988” with “clause 2(1) of Schedule 8 of the Public Service Act 2020”.
-
-In [section 5(4)](../2002/12-cadastral-survey-act-2002.md#DLM142447), replace “section 35(11)(a) of the State Sector Act 1988” with “clause 3(15)(a) of Schedule 7 of the Public Service Act 2020”.
-
-In [section 6(1)](../2002/12-cadastral-survey-act-2002.md#DLM142448), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359158"></a>
-
-#### Canterbury Earthquakes Insurance Tribunal Act 2019 (2019 No 21)
-
-In Schedule 2, [clause 27(2)](../2019/21-canterbury-earthquakes-insurance-tribunal-act-2019.md#LMS35820), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359162"></a>
-
-#### Care and Support Workers (Pay Equity) Settlement Act 2017 (2017 No 24)
-
-In [section 5](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269117), definition of **Ministry of Health**, replace “Public Service” with “public service”.
-
-In [section 9(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269150), definition of **Ministry for Vulnerable Children, Oranga Tamariki**, replace “Public Service” with “public service”.
-
-In [section 9(3)](../2017/24-care-and-support-workers-pay-equity-settlement-act-2017.md#DLM7269150), definition of **Ministry of Social Development**, replace “Public Service” with “public service”.
-
-<a id="LMS359164"></a>
-
-#### Care of Children Act 2004 (2004 No 90)
-
-In [section 8](../2004/90-care-of-children-act-2004.md#DLM317244), definition of **social worker**, delete “under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359165"></a>
-
-#### Charities Act 2005 (2005 No 39)
-
-In [section 9(2)(b)](../2005/39-charities-act-2005.md#DLM345013), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359166"></a>
-
-#### Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17)
-
-In Schedule 1, [clause 39](../2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145182), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359167"></a>
-
-#### Child Poverty Reduction Act 2018 (2018 No 57)
-
-In [section 33(3)(a)](../2018/57-child-poverty-reduction-act-2018.md#LMS8394), replace “section 32 of the State Sector Act 1988” with “section 52 of the Public Service Act 2020”.
-
-<a id="LMS359169"></a>
-
-#### Children’s Act 2014 (2014 No 40)
-
-In [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359172"></a>
-
-#### Citizenship Act 1977 (1977 No 61)
-
-In [section 2(1)](../1977/61-citizenship-act-1977.md#DLM443689), definition of **Crown service under the New Zealand Government**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 2(1)](../1977/61-citizenship-act-1977.md#DLM443689), definition of **employee**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359173"></a>
-
-#### Civil Aviation Act 1990 (1990 No 98)
-
-In [section 28(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS376258"></a>
-
-#### Civil Defence Emergency Management Act 2002 (2002 No 33)
-
-In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace the definition of **department** with:
-
-> **department** means a public service agency as defined in section 5 of the Public Service Act 2020
-
-In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In the heading to [section 58](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), after “**Departments**”, insert “**and interdepartmental ventures**”.
-
-In [section 106(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “State Sector Act 1988, nothing in section 62” with “Public Service Act 2020, nothing in clause 2 of Schedule 8”.
-
-In [section 106(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359177"></a>
-
-#### Clerk of the House of Representatives Act 1988 (1988 No 126)
-
-In the heading to [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), replace “**State Services Commissioner**” with “**Public Service Commissioner**”.
-
-In [section 17(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), replace “section 6 of the State Sector Act 1988” with “section 44 of the Public Service Act 2020”.
-
-In [section 17(1) and (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 28(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/126-clerk-of-the-house-of-representatives-act-1988.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359178"></a>
-
-#### Climate Change Response Act 2002 (2002 No 40)
-
-In [section 5ZW(8)(a)](../2002/40-climate-change-response-act-2002.md#LMS282068), replace “Public Service, as defined in section 27 of the State Sector Act 1988” with “public service, as defined in section 10 of the Public Service Act 2020”.
-
-In [section 9B(2)](../2002/40-climate-change-response-act-2002.md#DLM4193019), replace “Section 41 of the State Sector Act 1988” with “Clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 17A(7)](../2002/40-climate-change-response-act-2002.md#DLM2637379), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-Replace [section 50(1)(b)(i)](../2002/40-climate-change-response-act-2002.md#DLM160003) with:
-
-> - (i) a department as defined in section 5 of the Public Service Act 2020; or
-
-In [section 87A(2)](../2002/40-climate-change-response-act-2002.md#DLM4193020), replace “Public Service” with “public service”.
-
-In [section 93(2)](../2002/40-climate-change-response-act-2002.md#DLM1662659), replace “Public Service” with “public service”.
-
-In [section 93(2)](../2002/40-climate-change-response-act-2002.md#DLM1662659), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 161(1)(b)](../2002/40-climate-change-response-act-2002.md#DLM1662738), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 270(1)(b)](../2002/40-climate-change-response-act-2002.md#DLM4974138), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359180"></a>
-
-#### Commerce Act 1986 (1986 No 5)
-
-In [section 48](../1986/5-commerce-act-1986.md#LMS114481), definition of **department**, replace “of the public service specified in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359181"></a>
-
-#### Commodity Levies Act 1990 (1990 No 127)
-
-In [section 19(3)](../1990/127-commodity-levies-act-1990.md#DLM227348), replace “Public Service” with “public service”.
-
-<a id="LMS359182"></a>
-
-#### Companies Act 1993 (1993 No 105)
-
-In [section 357(1)](../1993/105-companies-act-1993.md#DLM323200), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 358(1)](../1993/105-companies-act-1993.md#DLM323201), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359183"></a>
-
-#### Conservation Act 1987 (1987 No 65)
-
-In [section 6P(9)](../1987/65-conservation-act-1987.md#DLM104221), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 26G](../1987/65-conservation-act-1987.md#DLM104998), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 26T(2)](../1987/65-conservation-act-1987.md#DLM105744), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 52](../1987/65-conservation-act-1987.md#DLM106916), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 54(1)](../1987/65-conservation-act-1987.md#DLM106929), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 54(3)(b)](../1987/65-conservation-act-1987.md#DLM106929), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 55](../1987/65-conservation-act-1987.md#DLM106931), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 57(3)(c) and (4)](../1987/65-conservation-act-1987.md#DLM106934), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-Replace [section 58(3)(c)](../1987/65-conservation-act-1987.md#DLM106938) with:
-
-> - (c) without the written consent of the Public Service Commission, delegate any power delegated to the Director-General under the Public Service Act 2020.
-
-In [section 58(6)(b)](../1987/65-conservation-act-1987.md#DLM106938), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 59(1) and (7)](../1987/65-conservation-act-1987.md#DLM106939), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359184"></a>
-
-#### Copyright Act 1994 (1994 No 143)
-
-In [section 206(4)](../1994/143-copyright-act-1994.md#DLM346874), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS376261"></a>
-
-#### Corrections Act 2004 (2004 No 50)
-
-In [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857), definition of **enforcement officer**, paragraph (a)(i), replace “Public Service (as defined in section 2 of the State Sector Act 1988)” with “public service (as defined in section 10 of the Public Service Act 2020)”.
-
-In [section 10](../2004/50-corrections-act-2004.md#DLM295406), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 11(1)](../2004/50-corrections-act-2004.md#DLM295408), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 17(1)](../2004/50-corrections-act-2004.md#DLM295415), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 19A(1)](../2004/50-corrections-act-2004.md#DLM5265609), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 24(1)](../2004/50-corrections-act-2004.md#DLM295423), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 27(1)](../2004/50-corrections-act-2004.md#DLM295428), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 120(3)](../2004/50-corrections-act-2004.md#DLM296092), replace “the chief executive of a department of State specified in Schedule 1 of the State Sector Act 1988 (except an intelligence and security agency)” with “the chief executive or board of a public service agency (except an intelligence or security agency)”.
-
-After [section 120(7)](../2004/50-corrections-act-2004.md#DLM296092), insert:
-
-> (8) For the purpose of subsection (3),—
->
-> - (a) **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
-> - (b) if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
-
-In [section 167(3)(c)](../2004/50-corrections-act-2004.md#DLM296557), replace “sections 56(1) and (2) and 58(1) and (3) of the State Sector Act 1988 (which relate to personnel and equal employment policies)” with “sections 73 and 74 of the Public Service Act 2020 (which relate to good employer and equal employment policies)”.
-
-In [section 172(1)](../2004/50-corrections-act-2004.md#DLM296562), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 179](../2004/50-corrections-act-2004.md#DLM296570), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 179E(6)(b)](../2004/50-corrections-act-2004.md#DLM1955941), replace “section 86 of the State Sector Act 1988” with “section 104 of the Public Service Act 2020”.
-
-In [section 199(2)(e)](../2004/50-corrections-act-2004.md#DLM297119), replace “sections 56(1) and (2) and 58(3) of the State Sector Act 1988 (which relate to personnel and equal employment policies)” with “sections 73 and 74(2) of the Public Service Act 2020 (which relate to good employer and equal employment policies)”.
-
-In [section 199AA(1)](../2004/50-corrections-act-2004.md#DLM5066222), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 199AB(1)](../2004/50-corrections-act-2004.md#DLM5066225), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 199A](../2004/50-corrections-act-2004.md#DLM2633812), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 199E(1)(a) and (b) and (2)](../2004/50-corrections-act-2004.md#DLM2633816), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359187"></a>
-
-#### Court Martial Appeals Act 1953 (1953 No 100)
-
-In [section 5(1)](../1953/100-courts-martial-appeals-act-1953.md#DLM283234), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 5(1)](../1953/100-courts-martial-appeals-act-1953.md#DLM283234), replace “Public Service” with “public service”.
-
-<a id="LMS359188"></a>
-
-#### Courts Security Act 1999 (1999 No 115)
-
-In [section 4(1)(a)](../1999/115-courts-security-act-1999.md#DLM43412), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 5(1)](../1999/115-courts-security-act-1999.md#DLM43413), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 6(3)](../1999/115-courts-security-act-1999.md#DLM43414), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 7(1)(e)](../1999/115-courts-security-act-1999.md#DLM43415), replace “sections 56(1), 56(2), 58(1), and 58(3) of the State Sector Act 1988” with “sections 73 and 74(2) of the Public Service Act 2020”.
-
-<a id="LMS359190"></a>
-
-#### Crimes Act 1961 (1961 No 43)
-
-In [section 8A(1)(c)(iii)](../1961/43-crimes-act-1961.md#DLM328042), replace “section 2(1) of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 99](../1961/43-crimes-act-1961.md#DLM328730), definition of **official**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359192"></a>
-
-#### Criminal Proceeds (Recovery) Act 2009 (2009 No 8)
-
-In [section 5(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451012), definition of **department**, replace “section 2(1) of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 88(1)(a)(ii)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451240), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359194"></a>
-
-#### Criminal Records (Expungement of Convictions for Historical Homosexual Offences) Act 2018 (2018 No 7)
-
-In [section 4](../2018/7-criminal-records-expungement-of-convictions-for-historical-homosexual-offences.md#DLM7293260), definition of **government department**, replace “a department named in Schedule 1 of the State Sector Act 1988” with “a public service agency as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359195"></a>
-
-#### Crown Entities Act 2004 (2004 No 115)
-
-In [section 4(1)(d)](../2004/115-crown-entities-act-2004.md#DLM329638), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 27(3)](../2004/115-crown-entities-act-2004.md#DLM329952), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 88(4)](../2004/115-crown-entities-act-2004.md#DLM330328), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 116(1)(a)](../2004/115-crown-entities-act-2004.md#DLM330366), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 117(2A), (2B), (2C), and (2D)](../2004/115-crown-entities-act-2004.md#DLM330367), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In the heading to [section 119](../2004/115-crown-entities-act-2004.md#DLM330369), replace “**sections 84 to 84B of the State Sector Act 1988**” with “**clauses 12 to 14 of Schedule 8 of the Public Service Act 2020**”.
-
-In [section 119(1)](../2004/115-crown-entities-act-2004.md#DLM330369), replace “sections 84 to 84B of the State Sector Act 1988” with “clauses 12 to 14 of Schedule 8 of the Public Service Act 2020”.
-
-In [section 119(2)](../2004/115-crown-entities-act-2004.md#DLM330369), replace “Sections 84 to 84B of the State Sector Act 1988” with “Clauses 12 to 14 of Schedule 8 of the Public Service Act 2020”.
-
-In [section 132(2)](../2004/115-crown-entities-act-2004.md#DLM330500), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 181(1)](../2004/115-crown-entities-act-2004.md#DLM330590), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 186(2)](../2004/115-crown-entities-act-2004.md#DLM330596), replace “Public Service” with “public service”.
-
-In [Schedule 3](../2004/115-crown-entities-act-2004.md#DLM331127), item relating to section 119, replace “State Sector Act 1988, ss 84–84B” with “Public Service Act 2020, clauses 12 to 14 of Schedule 8”.
-
-In [Schedule 4](../2004/115-crown-entities-act-2004.md#DLM331129), item relating to section 119, replace “State Sector Act 1988, ss 84–84B” with “Public Service Act 2020, clauses 12 to 14 of Schedule 8”.
-
-<a id="LMS359196"></a>
-
-#### Crown Minerals Act 1991 (1991 No 70)
-
-In [section 6(1)](../1991/70-crown-minerals-act-1991.md#DLM246300), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 6(2)](../1991/70-crown-minerals-act-1991.md#DLM246300), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 6(3)](../1991/70-crown-minerals-act-1991.md#DLM246300), replace “section 29 or section 42 of the State Sector Act 1988” with “clause 4 or 6 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359198"></a>
-
-#### Crown Organisations (Criminal Liability) Act 2002 (2002 No 37)
-
-In [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449), definition of **government department**, replace “government department named in Schedule 1 of the State Sector Act 1988” with “department as defined in section 5 of the Public Service Act 2020”.
-
-In [section 10(1)(b)(vi)](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156468), replace “section 9 or section 10 of the State Sector Act 1988” with “clauses 3 and 4 of Schedule 3 of the Public Service Act 2020”.
-
-<a id="LMS359199"></a>
-
-#### Crown Pastoral Land Act 1998 (1998 No 65)
-
-In [section 23M](../1998/65-crown-pastoral-land-act-1998.md#DLM4594264), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359200"></a>
-
-#### Crown Proceedings Act 1950 (1950 No 54)
-
-In [section 6(4A)](../1950/54-crown-proceedings-act-1950.md#DLM261924), replace “section 86 of the State Sector Act 1988” with “section 104 of the Public Service Act 2020”.
-
-In [section 6(4A)(b)](../1950/54-crown-proceedings-act-1950.md#DLM261924), replace “section 86” with “section 104 of the Public Service Act 2020”.
-
-<a id="LMS359201"></a>
-
-#### Crown Research Institutes Act 1992 (1992 No 47)
-
-In [section 39(1)](../1992/47-crown-research-institutes-act-1992.md#DLM265650), replace “section 61A of the State Sector Act 1988” with “section 88 of the Public Service Act 2020”.
-
-<a id="LMS376265"></a>
-
-#### Customs and Excise Act 2018 (2018 No 4)
-
-In [section 5(1)](../2018/4-customs-and-excise-act-2018.md#DLM7038971), replace the definition of **Public Service** with:
-
-> **public service** has the meaning in section 10 of the Public Service Act 2020
-
-In [section 304](../2018/4-customs-and-excise-act-2018.md#DLM7039666), definition of **government agency**, replace paragraph (a) with:
-
-> - (a) a public service agency (as defined in section 5 of the Public Service Act 2020), other than—
->   - (i) the New Zealand Customs Service; and
->   - (ii) the Government Communications Security Bureau; and
->   - (iii) the New Zealand Security Intelligence Service; and
->   - (iv) Statistics New Zealand:
-
-In [section 350(2)](../2018/4-customs-and-excise-act-2018.md#DLM7039803), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 8, [clause 8(1)](../2018/4-customs-and-excise-act-2018.md#DLM7040187), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 8, [clause 8(2)](../2018/4-customs-and-excise-act-2018.md#DLM7040187), replace “Public Service” with “public service”.
-
-<a id="LMS359206"></a>
-
-#### Defence Act 1990 (1990 No 28)
-
-In [section 24(2)](../1990/28-defence-act-1990.md#DLM206017), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 45(3)](../1990/28-defence-act-1990.md#DLM206071), replace “State Services Commission” with “Public Service Commission” in each place.
-
-In [section 67(2)](../1990/28-defence-act-1990.md#DLM206436), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 70(2) and (3)](../1990/28-defence-act-1990.md#DLM206446), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [section 71(b)](../1990/28-defence-act-1990.md#DLM206449), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [section 78(4)](../1990/28-defence-act-1990.md#DLM206485), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359207"></a>
-
-#### Designs Act 1953 (1953 No 65)
-
-In [section 3(1)](../1953/65-designs-act-1953.md#DLM281709), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359209"></a>
-
-#### District Court Act 2016 (2016 No 49)
-
-In [section 4](../2016/49-district-court-act-2016.md#DLM6942208), definition of **officer of the court**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 62(1)](../2016/49-district-court-act-2016.md#DLM6942354), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 66(1)](../2016/49-district-court-act-2016.md#DLM6942358), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS371706"></a>
-
-#### Education and Training Act 2020 (2020 No 38)
-
-In [section 128](38-education-and-training-act-2020.md#LMS177728), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 280(a) and (d)](38-education-and-training-act-2020.md#LMS202319), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 284(1)](38-education-and-training-act-2020.md#LMS202326), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 463(a)(ii)](38-education-and-training-act-2020.md#LMS172329), replace “section 32 of the State Sector Act 1988” with “section 52 of the Public Service Act 2020”.
-
-In [section 485(2)(a)(ii)](38-education-and-training-act-2020.md#LMS172220), replace “State Services” with “Public Service”.
-
-In [section 485(2)(b)](38-education-and-training-act-2020.md#LMS172220), replace “State Services Commissioner sets or issues under section 57 of the State Sector Act 1988” with “Public Service Commissioner sets or issues under section 17 of the Public Service Act 2020”.
-
-In [section 586(1), (2)(a), (3), (4), (5)(a), and (6)](38-education-and-training-act-2020.md#LMS267832), replace “State Services” with “Public Service”.
-
-In the heading to [section 587](38-education-and-training-act-2020.md#LMS267834), replace “**State Services**” with “**Public Service**”.
-
-In [section 587(1), (3), (4), and (6)](38-education-and-training-act-2020.md#LMS267834), replace “State Services” with “Public Service”.
-
-In the heading to [section 588](38-education-and-training-act-2020.md#LMS267835), replace “**State Services**” with “**Public Service**”.
-
-In [section 588(1) and (2)](38-education-and-training-act-2020.md#LMS267835), replace “State Services” with “Public Service”.
-
-In [section 589(1), (4)(c), and (5)](38-education-and-training-act-2020.md#LMS267836), replace “State Services” with “Public Service”.
-
-In the heading to [section 590](38-education-and-training-act-2020.md#LMS267837), replace “**State Services**” with “**Public Service**”.
-
-In [section 590(1)(a), (2), (4), and (5)](38-education-and-training-act-2020.md#LMS267837), replace “State Services” with “Public Service”.
-
-In [section 591(b)](38-education-and-training-act-2020.md#LMS267838), replace “State Services” with “Public Service”.
-
-In the heading to [section 592](38-education-and-training-act-2020.md#LMS267839), replace “**State Services**” with “**Public Service**”.
-
-In [section 592(1) and (2)](38-education-and-training-act-2020.md#LMS267839), replace “State Services” with “Public Service”.
-
-In [section 592(3)](38-education-and-training-act-2020.md#LMS267839), replace “section 23 of the State Sector Act 1988” with “clause 6 of Schedule 3 of the Public Service Act 2020”.
-
-In [section 593(2)](38-education-and-training-act-2020.md#LMS267840), replace “State Services” with “Public Service”.
-
-In [section 594(1)](38-education-and-training-act-2020.md#LMS267842), replace “State Services” with “Public Service”.
-
-In [section 595(1), (2), (3), (4), and (5)](38-education-and-training-act-2020.md#LMS267844), replace “State Services” with “Public Service”.
-
-In [section 598(3)(c)](38-education-and-training-act-2020.md#LMS267846),—
-
-- (a) replace “State Services” with “Public Service”:
-- (b) replace “section 57 of the State Sector Act 1988” with “section 17 of the Public Service Act 2020”.
-
-In [section 611(3)](38-education-and-training-act-2020.md#LMS267860), replace “State Services” with “Public Service”.
-
-In Schedule 1, [clause 17(3)](38-education-and-training-act-2020.md#LMS202340), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 6, [clause 7(4)](38-education-and-training-act-2020.md#LMS177859), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In Schedule 6, [clause 46(1)](38-education-and-training-act-2020.md#LMS177897), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 6, [clause 54(1)(c) and (3)](38-education-and-training-act-2020.md#LMS177905), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 6, [clause 58(1) and (2)](38-education-and-training-act-2020.md#LMS177910), replace “State Sector Act 1988” with “Public Service Act 2020” in each place.
-
-<a id="LMS359213"></a>
-
-#### Electoral Act 1993 (1993 No 87)
-
-In [section 20D(4)](../1993/87-electoral-act-1993.md#DLM308170), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 33(5)](../1993/87-electoral-act-1993.md#DLM308191), replace “section 40(1) of the State Sector Act 1988” with “clause 9(1) to (3) of Schedule 7 of the Public Service Act 2020”.
-
-In [section 33(8)](../1993/87-electoral-act-1993.md#DLM308191), replace “section 41(1) of the State Sector Act 1988” with “clause 2(1) and (2) of Schedule 6 of the Public Service Act 2020”.
-
-In [section 52(1)(a)(ii)](../1993/87-electoral-act-1993.md#DLM308524), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 158(5)](../1993/87-electoral-act-1993.md#DLM309695), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359214"></a>
-
-#### Electricity Act 1992 (1992 No 122)
-
-In [section 40(8)](../1992/122-electricity-act-1992.md#DLM282497), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 151(1)](../1992/122-electricity-act-1992.md#DLM283301), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 2, [clause 14](../1992/122-electricity-act-1992.md#DLM284174), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359216"></a>
-
-#### Electronic Identity Verification Act 2012 (2012 No 123)
-
-In [section 7](../2012/123-electronic-identity-verification-act-2012.md#DLM1777812), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 50(7)](../2012/123-electronic-identity-verification-act-2012.md#DLM1777892), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS360596"></a>
-
-#### Employment Relations Act 2000 (2000 No 24)
-
-Replace [section 137(1)(a)(v) and (vi)](../2000/24-employment-relations-act-2000.md#DLM60387) (as amended by the [Education and Training Act 2020](38-education-and-training-act-2020.md#LMS170674)) with:
-
-> - (v) sections 73 and 74 of the Public Service Act 2020 and sections 597 and 600 of the Education and Training Act 2020; or
-> - (vi) sections 76 to 80 of the Public Service Act 2020 and sections 585 to 596 and 660 of the Education and Training Act 2020; or
-
-In [section 194(1)](../2000/24-employment-relations-act-2000.md#DLM60990) (as amended by the [Education and Training Act 2020](38-education-and-training-act-2020.md#LMS170674)), replace “Parts 5 and 6 of the State Sector Act 1988” with “sections 17 to 21, subpart 4 of Part 3, Part 4, and clauses 1 to 5 and 7 to 11 of Schedule 8 of the Public Service Act 2020”.
-
-In [section 194(3)](../2000/24-employment-relations-act-2000.md#DLM60990), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-Replace [section 236(4)(i)](../2000/24-employment-relations-act-2000.md#DLM61477) with:
-
-> - (i) the Public Service Act 2020:
-
-In [Schedule 1A](../2000/24-employment-relations-act-2000.md#DLM61724), paragraph (d), replace “Schedule 1 of the State Sector Act 1988” with “section 10 of the Public Service Act 2020”.
-
-<a id="LMS359218"></a>
-
-#### Energy Companies Act 1992 (1992 No 56)
-
-In [section 13](../1992/56-energy-companies-act-1992.md#DLM267724), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359219"></a>
-
-#### Energy (Fuels, Levies, and References) Act 1989 (1989 No 140)
-
-In [section 9](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194772), replace “section 28 or section 41 of the State Sector Act 1988” with “clauses 2 and 3 or 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359220"></a>
-
-#### Environment Act 1986 (1986 No 127)
-
-In [section 9(5)](../1986/127-environment-act-1986.md#DLM99732), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(4)](../1986/127-environment-act-1986.md#DLM99738), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 19(3)](../1986/127-environment-act-1986.md#DLM99751), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 29](../1986/127-environment-act-1986.md#DLM99769), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 30](../1986/127-environment-act-1986.md#DLM99771), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 33(6)](../1986/127-environment-act-1986.md#DLM99776), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359223"></a>
-
-#### Environmental Protection Authority Act 2011 (2011 No 14)
-
-In [section 22](../2011/14-environmental-protection-authority-act-2011.md#DLM3366870), definition of **collective agreement**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 22](../2011/14-environmental-protection-authority-act-2011.md#DLM3366870), definition of **employment agreement**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359225"></a>
-
-#### Environmental Reporting Act 2015 (2015 No 87)
-
-In [section 4](../2015/87-environmental-reporting-act-2015.md#DLM5941112), definition of **Government Statistician**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359227"></a>
-
-#### Equal Pay Act 1972 (1972 No 118)
-
-In [section 2(1)](../1972/118-equal-pay-act-1972.md#DLM407775), definition of **employee**, paragraph (a), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359228"></a>
-
-#### Estate and Gift Duties Act 1968 (1968 No 35)
-
-In [section 73(2)(jd)(i)](../1968/35-estate-and-gift-duties-act-1968.md#DLM387126), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359229"></a>
-
-#### Family Court Act 1980 (1980 No 161)
-
-In [section 8(1) and (2)](../1980/161-family-courts-act-1980.md#DLM42273), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11B(4)(a)(i)](../1980/161-family-courts-act-1980.md#DLM2061203), replace “Public Service” with “public service”.
-
-<a id="LMS359231"></a>
-
-#### Family Proceedings Act 1980 (1980 No 94)
-
-In [section 2](../1980/94-family-proceedings-act-1980.md#DLM39728), definition of **social worker**, paragraph (a), delete “under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359233"></a>
-
-#### Family Violence Act 2018 (2018 No 46)
-
-In [section 8](../2018/46-family-violence-act-2018.md#LMS112963), definition of **government organisation**, replace paragraph (a) with:
-
-> - (a) a public service agency as defined in section 5 of the Public Service Act 2020; or
-
-In [section 65(3)(b)](../2018/46-family-violence-act-2018.md#LMS113110), delete “under Part 5 of the State Sector Act 1988”.
-
-In [section 66(4)](../2018/46-family-violence-act-2018.md#LMS113111), delete “under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359234"></a>
-
-#### Films, Videos, and Publications Classification Act 1993 (1993 No 94)
-
-In [section 98](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313882), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 103(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313889), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 104(2)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313890), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359236"></a>
-
-#### Financial Advisers Act 2008 (2008 No 91)
-
-In [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359237"></a>
-
-#### Financial Markets Conduct Act 2013 (2013 No 69)
-
-In [section 128(2)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091113), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 1, replace [clause 40(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092477) with:
-
-> - (a) a public service agency as defined in section 5 of the Public Service Act 2020:
-
-In Schedule 3, [clause 3(2)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4092525), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359238"></a>
-
-#### Financial Service Providers (Registration and Dispute Resolution) Act 2008 (2008 No 97)
-
-Replace [section 7(2)(b)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109501) with:
-
-> - (b) a public service agency as defined in section 5 of the Public Service Act 2020:
-
-In [section 35(1)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109541), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359239"></a>
-
-#### Fire and Emergency New Zealand Act 2017 (2017 No 17)
-
-In [section 24(7)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6678619), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 29(2)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6712740), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 166(1)(b)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888432), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-Replace [section 166(1)(c)](../2017/17-fire-and-emergency-new-zealand-act-2017.md#DLM6888432) with:
-
-> - (c) a public service employee as defined in section 65 of the Public Service Act 2020:
-
-<a id="LMS359240"></a>
-
-#### Fisheries Act 1996 (1996 No 88)
-
-In [section 196(1)](../1996/88-fisheries-act-1996.md#DLM398601), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 222(2)](../1996/88-fisheries-act-1996.md#DLM398665), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 331(1)](../1996/88-fisheries-act-1996.md#DLM399994), replace “State Sector Act 1988” with “Public Service Act 2020” in each place.
-
-<a id="LMS378630"></a>
-
-#### Food Act 2014 (2014 No 32)
-
-In [section 136(1)(b)](../2014/32-food-act-2014.md#DLM6087027), replace “of the Public Service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 140(1)(b)](../2014/32-food-act-2014.md#DLM6087031), replace “of the Public Service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 162(1)(g)](../2014/32-food-act-2014.md#DLM6087060), replace “of the Public Service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 172(2)(c)](../2014/32-food-act-2014.md#DLM6087074), replace “of the Public Service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 276(6)](../2014/32-food-act-2014.md#DLM2996402), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 353(1)](../2014/32-food-act-2014.md#DLM2996495), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 401](../2014/32-food-act-2014.md#DLM2996546), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359243"></a>
-
-#### Foreign Affairs Act 1988 (1988 No 159)
-
-In [section 2](../1988/159-external-relations-act-1988.md#DLM138705), definition of **State services**, replace “section 2(1) of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 4(2)](../1988/159-external-relations-act-1988.md#DLM138725), replace “section 65 of the State Sector Act 1988” with “clause 5 of Schedule 8 of the Public Service Act 2020”.
-
-In [section 6(3)](../1988/159-external-relations-act-1988.md#DLM138727), replace “section 65 of the State Sector Act 1988” with “clause 5 of Schedule 8 of the Public Service Act 2020”.
-
-<a id="LMS359244"></a>
-
-#### Forests Act 1949 (1949 No 19)
-
-In [section 10(1)](../1949/19-forests-act-1949.md#DLM256229), replace “Public Service” with “public service”
-
-In [section 11(1) and (3)](../1949/19-forests-act-1949.md#DLM256231), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359245"></a>
-
-#### Friendly Societies and Credit Unions Act 1982 (1982 No 118)
-
-In [section 3(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59813), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 4(1)](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59815), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 6](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59818), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS357005"></a>
-
-#### Gambling Act 2003 (2003 No 51)
-
-In [section 221(8)](../2003/51-gambling-act-2003.md#DLM209712), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 292(1)](../2003/51-gambling-act-2003.md#DLM210217), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 347(3)(b)](../2003/51-gambling-act-2003.md#DLM210299), replace “code of conduct (if any) issued under section 57 of the State Sector Act 1988” with “relevant minimum standards (if any) under section 17 of the Public Service Act 2020”.
-
-<a id="LMS359247"></a>
-
-#### Game Animal Council Act 2013 (2013 No 98)
-
-In [section 4(1)](../2013/98-game-animal-council-act-2013.md#DLM4105032), replace the definition of **government department** with:
-
-> **government department** means a public service agency as defined in section 5 of the Public Service Act 2020
-
-In Schedule 1, [clause 2(4)](../2013/98-game-animal-council-act-2013.md#DLM4105506), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359248"></a>
-
-#### Gas Act 1992 (1992 No 124)
-
-In [section 41(8)](../1992/124-gas-act-1992.md#DLM285799), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359249"></a>
-
-#### Geographical Indications (Wine and Spirits) Registration Act 2006 (2006 No 60)
-
-In [section 34(1)](../2006/60-geographical-indications-wine-and-spirits-registration-act-2006.md#DLM390859), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359251"></a>
-
-#### Government Service Equal Pay Act 1960 (1960 No 117)
-
-In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/117-government-service-equal-pay-act-1960.md), definition of **wage-fixing authority**, paragraph (c), replace “State Services Commission” with “Public Service Commission”.
-
-<a id="LMS359254"></a>
-
-#### Government Superannuation Fund Act 1956 (1956 No 47)
-
-In [section 2(1)](../1956/47-superannuation-act-1956.md#DLM446007), definition of **controlling authority**, paragraph (a), replace “Public Service” with “public service”.
-
-In [section 2(1)](../1956/47-superannuation-act-1956.md#DLM446007), definition of **controlling authority**, paragraph (b), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 23A(1)](../1956/47-superannuation-act-1956.md#DLM446438), replace “in the Public Service within the meaning of the State Sector Act 1988” with “of the public service within the meaning of the Public Service Act 2020”.
-
-In [section 23A(4)](../1956/47-superannuation-act-1956.md#DLM446438), replace “Public Service” with “public service” in each place.
-
-In [section 88NA(1)(a)](../1956/47-superannuation-act-1956.md#DLM447795), replace “section 68 of the State Sector Act 1988 (as amended by section 16 of the State Sector Amendment Act (No 2) 1989)” with “sections 78 and 79 of the Public Service Act 2020”.
-
-In [section 88S(4)(d)](../1956/47-superannuation-act-1956.md#DLM447812), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 88X(3)](../1956/47-superannuation-act-1956.md#DLM447837), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359255"></a>
-
-#### Greater Christchurch Regeneration Act 2016 (2016 No 14)
-
-In Schedule 5, [clause 36(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6604651), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359256"></a>
-
-#### Harmful Digital Communications Act 2015 (2015 No 63)
-
-In [section 7(4)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711841), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS378636"></a>
-
-#### Hazardous Substances and New Organisms Act 1996 (1996 No 30)
-
-In [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228), definition of **department**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 26(5)(b)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM383179), replace “listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 49A](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384003), definition of **government agency**, paragraph (a), replace “specified in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 53(4)(b)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384054), replace “listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 99(3)(b)(i)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384675), replace “specified in Schedule 1 of the State Sector Act 1988” with “defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359262"></a>
-
-#### Health Act 1956 (1956 No 65)
-
-In [section 2(1)](../1956/65-health-act-1956.md#DLM305845), definition of **Director-General**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 2(1)](../1956/65-health-act-1956.md#DLM305845), definition of **Ministry of Health**, replace “Public Service” with “public service”.
-
-In [section 3B(1)](../1956/65-health-act-1956.md#DLM306478), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 69O(4)](../1956/65-health-act-1956.md#DLM1410272), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 69ZK(4)](../1956/65-health-act-1956.md#DLM1410296), replace “Public Service for the purposes of the State Sector Act 1988” with “public service for the purposes of the Public Service Act 2020”.
-
-In [section 69ZZA(5)](../1956/65-health-act-1956.md#DLM1410318), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 112C(1), (2), (3), and (4)](../1956/65-health-act-1956.md#DLM307791), replace “section 59 of the State Sector Act 1988” with “section 66 of the Public Service Act 2020”.
-
-In [section 112K(8)](../1956/65-health-act-1956.md#DLM307907), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359264"></a>
-
-#### Health and Disability Commissioner Act 1994 (1994 No 88)
-
-In [section 2(1)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333589), definition of **Ministry**, replace “Public Service” with “public service”.
-
-In [section 63(2)](../1994/88-health-and-disability-commissioner-act-1994.md#DLM334138), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359265"></a>
-
-#### Health and Disability Services (Safety) Act 2001 (2001 No 93)
-
-In [section 15(2)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120547), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359267"></a>
-
-#### Health and Safety at Work Act 2015 (2015 No 70)
-
-Replace [section 163(1)(a)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) with:
-
-> - (a) a public service employee as defined in section 65 of the Public Service Act 2020:
-
-In [section 163(1)(b)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 191(3)(a)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977182), replace “section 27A of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In Schedule 4, [clause 2](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544257), definition of **specified agency**, replace paragraph (d) with:
-
-> - (d) a public service agency as defined in section 5 of the Public Service Act 2020.
-
-<a id="LMS378648"></a>
-
-#### Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26)
-
-Replace [section 97(2)(b)](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005630) with:
-
-> - (b) a public service agency as defined in section 5 of the Public Service Act 2020:
-
-<a id="LMS359270"></a>
-
-#### Home Ownership Savings Act 1974 (1974 No 51)
-
-In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md), definition of **Commissioner**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359271"></a>
-
-#### Housing Accords and Special Housing Areas Act 2013 (2013 No 72)
-
-In [section 86(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359273"></a>
-
-#### Human Rights Act 1993 (1993 No 82)
-
-In [section 15(d)](../1993/82-human-rights-act-1993.md#DLM304413), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359275"></a>
-
-#### Human Tissue Act 2008 (2008 No 28)
-
-In [section 6](../2008/28-human-tissue-act-2008.md#DLM1152949), definition of **Director-General**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS376272"></a>
-
-#### Immigration Act 2009 (2009 No 51)
-
-In [section 4](../2009/51-immigration-act-2009.md#DLM1440311), definition of **government agency**, replace paragraph (a)(i) with:
-
-> - (i) a public service agency as defined in section 5 of the Public Service Act 2020; or
-
-In [section 7(6)](../2009/51-immigration-act-2009.md#DLM1440582), replace “section 40 of the State Sector Act 1988” with “clause 9 of Schedule 7 of the Public Service Act 2020”.
-
-<a id="LMS359278"></a>
-
-#### Immigration Advisers Licensing Act 2007 (2007 No 15)
-
-In [section 34(2)(a)](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407339), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 87](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407601), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In the Schedule, [clause 5](../2007/15-immigration-advisers-licensing-act-2007.md#DLM407624), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359280"></a>
-
-#### Income Tax Act 2007 (2007 No 97)
-
-In [section MK 2(1)(d)(i)](../2007/97-income-tax-act-2007.md#DLM1518602), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **chief executive of the administering department**, paragraph (a), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359281"></a>
-
-#### Industrial and Provident Societies Act 1908 (1908 No 81)
-
-In [section 3A](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144435), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 3B(1)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144438), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 3C(1)](../1908/81-industrial-and-provident-societies-act-1908.md#DLM144441), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359282"></a>
-
-#### Insolvency Act 2006 (2006 No 55)
-
-In [section 399(1)](../2006/55-insolvency-act-2006.md#DLM387773), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 404(2)](../2006/55-insolvency-act-2006.md#DLM387779), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 404(3)](../2006/55-insolvency-act-2006.md#DLM387779), replace “Public Service” with “public service”.
-
-<a id="LMS376293"></a>
-
-#### Intelligence and Security Act 2017 (2017 No 10)
-
-In [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830), replace the definition of **department** with:
-
-> **department**—
->
-> - (a) means a department as defined in section 5 of the Public Service Act 2020; and
-> - (b) includes a departmental agency (as defined in that section) hosted by the department; and
-> - (c) includes an interdepartmental executive board (as defined in that section) serviced by the department
-
-In [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830), insert in its appropriate alphabetical order:
-
-> **interdepartmental venture** means an interdepartmental venture as defined in section 5 of the Public Service Act 2020
-
-In [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830), insert in its appropriate alphabetical order:
-
-> **Public Service Commissioner** means the Public Service Commissioner appointed under the Public Service Act 2020
-
-In [section 4](../2017/10-intelligence-and-security-act-2017.md#DLM6920830), repeal the definition of **State Services Commissioner**.
-
-In [section 22(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6920944), definition of **government agency**, replace paragraphs (a) and (b) with:
-
-> - (a) a Crown entity within the meaning of section 7 of the Crown Entities Act 2004:
-> - (b) a department:
-> - (c) an interdepartmental venture
-
-In [section 34(1)](../2017/10-intelligence-and-security-act-2017.md#DLM6920982), definition of **agency**, after paragraph (b), insert:
-
-> - (ba) the board of an interdepartmental venture:
-> - (bb) an interdepartmental venture:
-
-In [section 42(2)(a)(ii)](../2017/10-intelligence-and-security-act-2017.md#DLM6920998), after “the department”, insert “or interdepartmental venture”.
-
-In [section 51(4)](../2017/10-intelligence-and-security-act-2017.md#DLM7118928), replace “section 86 of the State Sector Act 1988” with “section 104 of the Public Service Act 2020”.
-
-In [section 51(5)](../2017/10-intelligence-and-security-act-2017.md#DLM7118928), after “a department,” insert “an interdepartmental venture,”.
-
-In [section 118](../2017/10-intelligence-and-security-act-2017.md#DLM6921123), definition of **agency**, paragraph (b), after “includes a department”, insert “and an interdepartmental venture”.
-
-In [section 161(3)(f)](../2017/10-intelligence-and-security-act-2017.md#DLM6921176), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 161(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921176), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 176(4)](../2017/10-intelligence-and-security-act-2017.md#DLM6921197), after “or any other department”, insert “, interdepartmental venture,”.
-
-In [section 221(7)](../2017/10-intelligence-and-security-act-2017.md#DLM6921254), definition of **equal employment opportunities programme**, replace “section 58(3) of the State Sector Act 1988” with “section 74(2) of the Public Service Act 2020”.
-
-After [section 228(3)(h)](../2017/10-intelligence-and-security-act-2017.md#DLM6921270), insert:
-
-> - (ha) the board of an interdepartmental venture:
-
-After [section 233(1)(a)(ii)](../2017/10-intelligence-and-security-act-2017.md#DLM6921277), insert:
-
-> - (iia) interdepartmental ventures; and
-
-<a id="LMS359290"></a>
-
-#### Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004 (2004 No 38)
-
-In [section 7(4)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293587), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 8A(4)](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM2840427), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359291"></a>
-
-#### Juries Act 1981 (1981 No 23)
-
-In [section 8(h)](../1981/23-juries-act-1981.md#DLM44673), replace “Public Service” with “public service”.
-
-<a id="LMS359294"></a>
-
-#### KiwiSaver Act 2006 (2006 No 40)
-
-In [section 6(1)(a)](../2006/40-kiwisaver-act-2006.md#DLM378821), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359295"></a>
-
-#### Land Act 1948 (1948 No 64)
-
-In [section 24AA(1)](../1948/64-land-act-1948.md#DLM251181), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 24AB](../1948/64-land-act-1948.md#DLM251183), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359296"></a>
-
-#### Land Transfer Act 2017 (2017 No 30)
-
-In [section 231(1)](../2017/30-land-transfer-act-2017.md#DLM6731451), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 231(2)(b)](../2017/30-land-transfer-act-2017.md#DLM6731451), replace “section 62(1) of the State Sector Act 1988” with “clause 2(1) of Schedule 8 of the Public Service Act 2020”.
-
-In [section 233(4)](../2017/30-land-transfer-act-2017.md#DLM6731453), replace “Public Service” with “public service”.
-
-<a id="LMS359297"></a>
-
-#### Land Transport Act 1998 (1998 No 110)
-
-In [section 160(8)](../1998/110-land-transport-act-1998.md#DLM435194), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-Replace [section 269(4)(c)](../1998/110-land-transport-act-1998.md#DLM2214275) with:
-
-> - (c) a public service agency as defined in section 5 of the Public Service Act 2020.
-
-In [section 272(2)](../1998/110-land-transport-act-1998.md#DLM2214291), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359298"></a>
-
-#### Land Valuation Proceedings Act 1948 (1948 No 50)
-
-In [section 39](../1948/50-land-valuation-court-act-1948.md#DLM249654), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359299"></a>
-
-#### Law Commission Act 1985 (1985 No 151)
-
-In Schedule 1, [clause 5(1)](../1985/151-law-commission-act-1985.md#DLM87354), replace “section 84B of the State Sector Act 1988” with “clause 14 of Schedule 8 of the Public Service Act 2020”.
-
-In Schedule 1, [clause 5(2)](../1985/151-law-commission-act-1985.md#DLM87354), replace “sections 84 to 84B of the State Sector Act 1988” with “clauses 12 to 14 of Schedule 8 of the Public Service Act 2020”.
-
-<a id="LMS359301"></a>
-
-#### Lawyers and Conveyancers Act 2006 (2006 No 1)
-
-In [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948), definition of **chief executive**, paragraph (b)(i), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 190(3)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366737), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 222(1) and (2)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM366774), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 4, [clause 5](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM368168), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 5, [clause 6(4)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM368181), replace “State Services Commission” with “Public Service Commission”.
-
-In Schedule 5, [clause 10](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM368187), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359302"></a>
-
-#### Legal Services Act 2011 (2011 No 4)
-
-In [section 41C](../2011/4-legal-services-act-2011.md#DLM5588339), replace “within the meaning of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 70(1)](../2011/4-legal-services-act-2011.md#DLM3142903), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 3, [clause 14](../2011/4-legal-services-act-2011.md#DLM3143055), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359304"></a>
-
-#### Legislation Act 2012 (2012 No 119)
-
-In section 36C(2), definition of **central government entity**, replace paragraph (a) with:
-
-> - (a) a government department named in Part 1 of Schedule 2 of the Public Service Act 2020, including any departmental agency that is part of that department (*see* Part 2 of Schedule 2 of that Act):
-
-In [section 72(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 75A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), replace “section 49 of the State Sector Act 1988” with “section 64 of the Public Service Act 2020”.
-
-<a id="LMS360508"></a>
-
-#### Legislation Act 2019 (2019 No 58)
-
-In [section 13](../2019/58-legislation-act-2019.md#DLM7298197), replace the definition of **department** with:
-
-> **department**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in Part 1, 2, or 4 of Schedule 2 of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
-
-In [section 77](../2019/58-legislation-act-2019.md#LMS260423), definition of **relevant central government entity**, replace paragraph (a) with:
-
-> - (a) a department named in Part 1 of Schedule 2 of the Public Service Act 2020, including any departmental agency named in Part 2 of that schedule that is part of that department:
-> - (aa) an interdepartmental venture named in Part 4 of that schedule:
-
-In [section 106(2)](../2019/58-legislation-act-2019.md#DLM7298418), replace “section 32 of the State Sector Act 1988” with “section 52 of the Public Service Act 2020”.
-
-In [section 141(1)(b)](../2019/58-legislation-act-2019.md#DLM7298472), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 142](../2019/58-legislation-act-2019.md#DLM7298474), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 145](../2019/58-legislation-act-2019.md#DLM7298477), replace “section 49 of the State Sector Act 1988” with “section 64 of the Public Service Act 2020”.
-
-<a id="LMS359306"></a>
-
-#### Local Government Act 2002 (2002 No 84)
-
-In [section 33(4)](../2002/84-local-government-act-2002.md#DLM171844), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 34(2)](../2002/84-local-government-act-2002.md#DLM171846), replace “Public Service” with “public service”.
-
-In Schedule 4, [clause 16(1)](../2002/84-local-government-act-2002.md#DLM175601), replace “Public Service” with “public service”.
-
-In Schedule 4, [clause 29(1)](../2002/84-local-government-act-2002.md#DLM175619), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 4, [clause 29(2)](../2002/84-local-government-act-2002.md#DLM175619), replace “Public Service” with “public service”.
-
-<a id="LMS359308"></a>
-
-#### Maori Affairs Restructuring Act 1989 (1989 No 68)
-
-In [section 2(1)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM169985), definition of **Ministry**, replace “Public Service” with “public service”.
-
-In [section 67(2)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170675), replace “Public Service” with “public service”.
-
-In [section 73(2)](../1989/68-maori-affairs-restructuring-act-1989.md#DLM170688), replace “Public Service” with “public service”.
-
-<a id="LMS359310"></a>
-
-#### Maori Community Development Act 1962 (1962 No 133)
-
-In [section 4](../1962/133-maori-welfare-act-1962.md#DLM341079),—
-
-- (a) replace “State Sector Act 1988” with “Public Service Act 2020”:
-- (b) replace “Public Service” with “public service”.
-
-<a id="LMS359311"></a>
-
-#### Maori Housing Amendment Act 1938 (1938 No 17)
-
-In [section 4A(3)](../1938/17-native-housing-amendment-act-1938.md#DLM224632), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359312"></a>
-
-#### Maori Purposes Act 1931 (1931 No 32)
-
-In [section 27(3)](../1931/32-native-purposes-act-1931.md#DLM210361), replace “Public Service” with “public service”.
-
-<a id="LMS359313"></a>
-
-#### Maori Reserved Land Act 1955 (1955 No 38)
-
-In [section 71(3)(a)](../1955/38-maori-reserved-land-act-1955.md#DLM290433), replace “Public Service” with “public service”.
-
-<a id="LMS359314"></a>
-
-#### Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003 (2003 No 21)
-
-In Schedule 2, [clause 35(4)(a), (b), and (c)](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM194953), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359315"></a>
-
-#### Maori Trust Boards Act 1955 (1955 No 37)
-
-In [section 33(8)](../1955/37-maori-trust-boards-act-1955.md#DLM289563), replace “Public Service” with “public service”.
-
-In [section 52](../1955/37-maori-trust-boards-act-1955.md#DLM289701), replace “Public Service” with “public service”.
-
-<a id="LMS359316"></a>
-
-#### Māori Trustee Act 1953 (1953 No 95)
-
-In [section 6D(2)(a) and (b)](../1953/95-maori-trustee-act-1953.md#DLM2202036), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359317"></a>
-
-#### Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3)
-
-In [section 122(6)](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3597419), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359318"></a>
-
-#### Marine Mammals Protection Act 1978 (1978 No 80)
-
-In [section 11(6)](../1978/80-marine-mammals-protection-act-1978.md#DLM25336), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359319"></a>
-
-#### Maritime Transport Act 1994 (1994 No 104)
-
-In [section 193(1)](../1994/104-maritime-transport-act-1994.md#DLM336774), replace “Public Service” with “public service”.
-
-In [section 451(8)](../1994/104-maritime-transport-act-1994.md#DLM338870), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359320"></a>
-
-#### Meat Board Act 2004 (2004 No 58)
-
-In [section 44(3)](../2004/58-meat-board-act-2004.md#DLM302034), replace “section 27 of the State Sector Act 1988” with “section 10 of the Public Service Act 2020”.
-
-In [section 65(5)](../2004/58-meat-board-act-2004.md#DLM302060), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359322"></a>
-
-#### Medicines Act 1981 (1981 No 118)
-
-In [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795), definition of **licensing authority**, paragraph (b), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 15(1) and (5)](../1981/118-medicines-act-1981.md#DLM55024), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 15(2)](../1981/118-medicines-act-1981.md#DLM55024), replace “Public Service” with “public service”.
-
-<a id="LMS372362"></a>
-
-#### Mental Health and Wellbeing Commission Act 2020 (2020 No 32)
-
-In [section 14(6)(a)](32-mental-health-and-wellbeing-commission-act-2020.md#LMS281189), replace “Schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-In [section 14(6)(b)](32-mental-health-and-wellbeing-commission-act-2020.md#LMS281189), replace “Schedule 1A of the State Sector Act 1988” with “Part 2 of Schedule 2 of the Public Service Act 2020”.
-
-<a id="LMS359323"></a>
-
-#### Mental Health (Compulsory Assessment and Treatment) Act 1992 (1992 No 46)
-
-In [section 91(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263825), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359325"></a>
-
-#### Ministry of Maori Development Act 1991 (1991 No 145)
-
-In [section 2](../1991/145-ministry-of-maori-development-act-1991.md#DLM257775), definition of **Ministry of Maori Development**, replace “Public Service” with “public service”.
-
-<a id="LMS359326"></a>
-
-#### Misuse of Drugs Act 1975 (1975 No 116)
-
-In [section 5AA(3)(b)](../1975/116-misuse-of-drugs-act-1975.md#DLM436213), replace “Public Service (as defined in section 27 of the State Sector Act 1988)” with “public service (as defined in section 10 of the Public Service Act 2020)”.
-
-<a id="LMS359327"></a>
-
-#### Motor Vehicle Sales Act 2003 (2003 No 12)
-
-In [section 60(1)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188824), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 83(2)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188858), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 1, [clause 3(1)(b)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188980), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 1, [clause 3(3)](../2003/12-motor-vehicle-sales-act-2003.md#DLM188980), replace “Public Service” with “public service”.
-
-<a id="LMS357006"></a>
-
-#### National Animal Identification and Tracing Act 2012 (2012 No 2)
-
-In [section 52(3)](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3752704), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 52(6)](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3752704), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359328"></a>
-
-#### National Parks Act 1980 (1980 No 66)
-
-In [section 40(1) and (7)](../1980/66-national-parks-act-1980.md#DLM37984), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359329"></a>
-
-#### New Zealand Antarctic Institute Act 1996 (1996 No 38)
-
-In [section 14(1)](../1996/38-new-zealand-antarctic-institute-act-1996.md#DLM391303), replace “section 61A of the State Sector Act 1988” with “section 88 of the Public Service Act 2020”.
-
-<a id="LMS359331"></a>
-
-#### New Zealand Business Number Act 2016 (2016 No 16)
-
-In [section 5](../2016/16-new-zealand-business-number-act-2016.md#DLM6431515), definition of **government agency**, paragraph (b), replace “section 27A(1) and (2) of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 30](../2016/16-new-zealand-business-number-act-2016.md#DLM6431587), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359332"></a>
-
-#### New Zealand Council for Educational Research Act 1972 (1972 No 35)
-
-In [section 15(1) and (1A)](../1972/35-new-zealand-council-for-educational-research-act-1972.md#DLM407049), replace “State Services Commission” with “Public Service Commission”.
-
-<a id="LMS378690"></a>
-
-#### New Zealand Infrastructure Commission/Te Waihanga Act 2019 (2019 No 51)
-
-In [section 23(6)(a)](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS169795), replace “named in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 23(6)(b)](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS169795), replace “named in Schedule 1A of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In Schedule 1, [clause 1(3)](../2019/51-new-zealand-infrastructure-commission-te-waihanga-act-2019.md#LMS163117), replace “section 61A(1)(b)(i) to (v) of the State Sector Act 1988” with “section 88(1)(b) of the Public Service Act 2020”.
-
-<a id="LMS359333"></a>
-
-#### New Zealand Maori Arts and Crafts Institute Act 1963 (1963 No 51)
-
-In [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1963/51-rotorua-maori-arts-and-crafts-institute-act-1963.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359336"></a>
-
-#### New Zealand Public Health and Disability Act 2000 (2000 No 91)
-
-In [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), definition of **Director-General**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), definition of **Ministry of Health**, replace “Public Service” with “public service”.
-
-In Schedule 3, [clause 44(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In Schedule 6, [clause 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359337"></a>
-
-#### New Zealand Railways Corporation Act 1981 (1981 No 119)
-
-In [section 4(9)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57605), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359339"></a>
-
-#### Nga Wai o Maniapoto (Waipa River) Act 2012 (2012 No 29)
-
-In [section 5(2)](../2012/29-nga-wai-o-maniapoto-waipa-river-act-2012.md#DLM3335213), definition of **department**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359341"></a>
-
-#### Ngāruahine Claims Settlement Act 2016 (2016 No 93)
-
-In [section 76](../2016/93-ngaruahine-claims-settlement-act-2016.md#DLM6536972), definition of **relevant department**, replace “section 27A of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359343"></a>
-
-#### Ngati Tuwharetoa, Raukawa, and Te Arawa River Iwi Waikato River Act 2010 (2010 No 119)
-
-In [section 7(2)](../2010/119-ngati-tuwharetoa-raukawa-and-te-arawa-river-iwi-waikato-river-act-2010.md#DLM2921831), definition of **department**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS371748"></a>
-
-#### Official Information Act 1982 (1982 No 156)
-
-In [section 2(2)(a), (b), and (c), (3), (4), (4A), (5), and (6)](../1982/156-official-information-act-1982.md#DLM64790), replace “department” with “public service agency” in each place.
-
-In [section 9(2)(g)(i), (i), and (j)](../1982/156-official-information-act-1982.md#DLM65371), replace “department” with “public service agency”.
-
-In [section 10](../1982/156-official-information-act-1982.md#DLM65377), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 12(1)](../1982/156-official-information-act-1982.md#DLM65382), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 12(4) and (5)](../1982/156-official-information-act-1982.md#DLM65382), after “department”, insert “or venture”.
-
-In [section 13](../1982/156-official-information-act-1982.md#DLM65385), after “every department”, insert “or interdepartmental venture”.
-
-In [section 13 and 13(c)](../1982/156-official-information-act-1982.md#DLM65385), after “appropriate department”, insert “or venture”.
-
-In [section 14(a)](../1982/156-official-information-act-1982.md#DLM65387), after “a department”, insert “or interdepartmental venture”.
-
-In [sections 14 and 14(b)(i)](../1982/156-official-information-act-1982.md#DLM65387), after “the department”, insert “or venture”.
-
-In [section 14(b)(i) and (ii)](../1982/156-official-information-act-1982.md#DLM65387), after “another department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 14](../1982/156-official-information-act-1982.md#DLM65387), after “other department”, insert “or interdepartmental venture”.
-
-In [section 15(1)](../1982/156-official-information-act-1982.md#DLM65390), after “the department”, insert “or interdepartmental venture”.
-
-In [section 15(1), (1AA), (1AB)(a) and (b), (1A), and (3)](../1982/156-official-information-act-1982.md#DLM65390), after “department”, insert “or venture”.
-
-Replace [section 15(4) and (5)](../1982/156-official-information-act-1982.md#DLM65390) with:
-
-> (4) Where a request in accordance with section 12 is made or transferred to a department or an interdepartmental venture, the decision on that request must be made by the chief executive of the department or the board of the venture or an officer or employee of the department or venture authorised by that chief executive or board unless that request is transferred in accordance with section 14 to another department or venture, a Minister of the Crown, an organisation, or a local authority.
->
-> (5) Nothing in subsection (4) prevents the chief executive or board or officer or employee from consulting a Minister of the Crown or any other person in relation to the decision that the chief executive or board or officer or employee proposes to make on any request made to the department or venture in accordance with section 12 of this Act or transferred to the department or venture in accordance with section 14 of this Act or section 12 of the Local Government Official Information and Meetings Act 1987.
-
-Replace [section 15A(1)](../1982/156-official-information-act-1982.md#DLM65394) with:
-
-> (1) Where a request in accordance with section 12 is made or transferred to a department or an interdepartmental venture or a Minister of the Crown or an organisation, the chief executive of that department or board of that venture or an officer or employee of that department or venture authorised by that chief executive or board or that Minister of the Crown or that organisation may extend the time limit set out in section 14 or 15(1) in respect of the request if—
->
-> - (a) the request is for a large quantity of official information or necessitates a search through a large quantity of information and meeting the original time limit would unreasonably interfere with the operations of the department or the venture or the Minister of the Crown or the organisation; or
-> - (b) consultations necessary to make a decision on the request are such that a proper response to the request cannot reasonably be made within the original time limit.
-
-In [section 16(2)](../1982/156-official-information-act-1982.md#DLM65396), after “the department”, insert “or interdepartmental venture”.
-
-In [section 16(2)(b) and (3)](../1982/156-official-information-act-1982.md#DLM65396), after “department”, insert “or venture”.
-
-In [section 17(2)](../1982/156-official-information-act-1982.md#DLM65398), after “department”, insert “or interdepartmental venture”.
-
-In [section 18(b)](../1982/156-official-information-act-1982.md#DLM65600), after “department”, insert “or interdepartmental venture”.
-
-In [section 18(g)](../1982/156-official-information-act-1982.md#DLM65600), after “the department”, insert “or venture”.
-
-In [section 18(g)(i) and (ii)](../1982/156-official-information-act-1982.md#DLM65600), after “another department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 18A(1)](../1982/156-official-information-act-1982.md#DLM65604), after “department”, insert “or interdepartmental venture”.
-
-In [section 18A(2)](../1982/156-official-information-act-1982.md#DLM65604), after “department”, insert “or venture”.
-
-In [section 18B](../1982/156-official-information-act-1982.md#DLM65606), after “department”, insert “or interdepartmental venture”.
-
-In [section 19](../1982/156-official-information-act-1982.md#DLM65608), after “department”, insert “or interdepartmental venture”.
-
-In the heading to [section 20](../1982/156-official-information-act-1982.md#DLM65612), replace “**departments**” with “**public service agencies**”.
-
-In [section 20(1), (1)(d), and (3)](../1982/156-official-information-act-1982.md#DLM65612), replace “department” with “public service agency”.
-
-In [section 22(1)(a)](../1982/156-official-information-act-1982.md#DLM65622), replace “department” with “public service agency”.
-
-In [section 22(4)](../1982/156-official-information-act-1982.md#DLM65622), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the interdepartmental venture”.
-
-In [section 22(5)](../1982/156-official-information-act-1982.md#DLM65622), after “department”, insert “or venture”.
-
-In [section 23(1)](../1982/156-official-information-act-1982.md#DLM65628), replace “department” with “public service agency”.
-
-In [section 23(2A)(b)](../1982/156-official-information-act-1982.md#DLM65628), replace “on behalf of the department or Minister of the Crown or organisation with a natural person’s medical practitioner, the department” with “on behalf of the public service agency or Minister of the Crown or organisation with a natural person’s medical practitioner, the department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 24(4)](../1982/156-official-information-act-1982.md#DLM65637), replace “department” with “public service agency”.
-
-In [section 25](../1982/156-official-information-act-1982.md#DLM65644), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 26(1)](../1982/156-official-information-act-1982.md#DLM65645), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 26(2)](../1982/156-official-information-act-1982.md#DLM65645), after “department”, insert “venture” in each place.
-
-In [section 27(1)](../1982/156-official-information-act-1982.md#DLM65646), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-Replace [section 28(1) and (2)](../1982/156-official-information-act-1982.md#DLM65654) with:
-
-> (1) It is a function of the Ombudsmen to investigate and review any decision by which a department (for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture or Minister of the Crown or organisation—
->
-> - (a) refuses to make official information available to any person in response to a request made by that person in accordance with section 12; or
-> - (b) decides, in accordance with section 16 or 17, in what manner or, in accordance with section 15, for what charge a request made in accordance with section 12 is to be granted; or
-> - (c) imposes conditions on the use, communication, or publication of information made available pursuant to a request made in accordance with section 12; or
-> - (d) gives a notice under section 10.
->
-> (2) It is a function of the Ombudsmen to investigate and review any decision by which the chief executive of a department (for the department and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of an interdepartmental venture or an officer or an employee of a department or venture authorised by its chief executive or board or a Minister of the Crown or an organisation extends any time limit under section 15A.
-
-In [section 28(4) and (6)](../1982/156-official-information-act-1982.md#DLM65654), after “department”, insert “or venture”.
-
-Replace [section 29A(1) and (2)](../1982/156-official-information-act-1982.md#DLM65659) with:
-
-> (1) Subject to this section, where, during the course of an investigation, under section 28, of any decision of any department or interdepartmental venture or Minister of the Crown or organisation, an Ombudsman, pursuant to any power conferred on that Ombudsman by section 19 of the Ombudsmen Act 1975, requires that department or venture or Minister of the Crown or organisation to furnish or produce to that Ombudsman any information or document or paper or thing that relates to that investigation, that department, venture, Minister of the Crown, or organisation must, as soon as is reasonably practicable, and in no case later than 20 working days after the day on which that requirement is received by that department or venture or Minister of the Crown or organisation, comply with that requirement.
->
-> (2) Where any requirement to which subsection (1) applies is made to any department or interdepartmental venture or Minister of the Crown or organisation, the chief executive of that department or the board of that venture or an officer or employee of that department or venture authorised by that chief executive or that board or that Minister of the Crown or that organisation may extend the time limit set out in subsection (1) in respect of that requirement if—
->
-> - (a) the requirement relates to, or necessitates a search through, a large quantity of information or a large number of documents or papers or things, and meeting the original time limit would unreasonably interfere with the operations of the department or the venture or the Minister of the Crown or the organisation; or
-> - (b) consultations necessary before the requirement can be complied with are such that the requirement cannot reasonably be complied with within the original time limit; or
-> - (c) the complexity of the issues raised by the requirement are such that the requirement cannot reasonably be complied with within the original time limit.
-
-In [section 29A(6)](../1982/156-official-information-act-1982.md#DLM65659), after “department”, insert “or venture”.
-
-In [section 30(1)(c)](../1982/156-official-information-act-1982.md#DLM65663), after “department”, insert “or interdepartmental venture”.
-
-In [section 30(2)(a)](../1982/156-official-information-act-1982.md#DLM65663), replace “department or organisation named in Part 1 or Part 2 of Schedule 1” with “public service agency or an organisation named in Schedule 1”.
-
-In [section 31](../1982/156-official-information-act-1982.md#DLM65665), after “department”, insert “or interdepartmental venture”.
-
-In the heading to [section 32](../1982/156-official-information-act-1982.md#DLM65666), replace “**department**” with “**public service agency**”.
-
-In [section 32(1)](../1982/156-official-information-act-1982.md#DLM65666), replace “to a department or to an organisation named in Part 1 or Part 2 of Schedule 1” with “relating to a public service agency or an organisation named in Schedule 1”.
-
-In [section 32(1)(a), (b), and (b)(ii) and (iii)](../1982/156-official-information-act-1982.md#DLM65666), replace “department” with “public service agency” in each place.
-
-In [section 35(1A)](../1982/156-official-information-act-1982.md#DLM65679), replace “department” with “public service agency”.
-
-In [section 35(2)](../1982/156-official-information-act-1982.md#DLM65679), after “department”, insert “(including in relation to a departmental agency hosted by the department or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 35(4) and (5)](../1982/156-official-information-act-1982.md#DLM65679), replace “department” with “public service agency”.
-
-In [section 35(7)](../1982/156-official-information-act-1982.md#DLM65679), after “department”, insert “or interdepartmental venture”.
-
-In [section 46](../1982/156-official-information-act-1982.md#DLM65907), replace “department” with “public service agency” in each place.
-
-In [section 48(1)(b)](../1982/156-official-information-act-1982.md#DLM65912), replace “department” with “public service agency”.
-
-In the [Schedule 1](../1982/156-official-information-act-1982.md#DLM65921) heading, delete “**Part 1 or Part 2 of**”.
-
-<a id="LMS376777"></a>
-
-#### Ohai Railway Board Act 1932 (1932 No 2 (L))
-
-In [section 4A(2)](../../local/1932/2-ohai-railway-board-act-1932.md#DLM48452), replace “Public Service” with “public service”.
-
-<a id="LMS376778"></a>
-
-#### Ombudsmen Act 1975 (1975 No 9)
-
-In [section 3(3)](../1975/9-ombudsmen-act-1975.md#DLM431103), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(4)](../1975/9-ombudsmen-act-1975.md#DLM431117), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 15(2)](../1975/9-ombudsmen-act-1975.md#DLM431127), replace “department” with “public service agency”.
-
-In [section 18(1)](../1975/9-ombudsmen-act-1975.md#DLM431144), after “chief executive of the department”, insert “(for the department and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of the interdepartmental venture”.
-
-In [section 18(3) and (6)](../1975/9-ombudsmen-act-1975.md#DLM431144), replace “department” with “public service agency” in each place.
-
-In [section 18(4)](../1975/9-ombudsmen-act-1975.md#DLM431144), replace “department or organisation named or specified in Parts 1 and 2 of Schedule 1” with “public service agency or organisation named in Schedule 1”.
-
-In [section 19(1) and (2)](../1975/9-ombudsmen-act-1975.md#DLM431148), replace “department” with “public service agency” in each place.
-
-In [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166), after “appropriate department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or interdepartmental venture”.
-
-In [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166), after “the department”, insert “or venture”.
-
-In [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166), after “a department”, insert “or venture”.
-
-In [section 22(3)](../1975/9-ombudsmen-act-1975.md#DLM431166), delete “Parts 1 and 2 of”.
-
-In [section 22(4) and (5)](../1975/9-ombudsmen-act-1975.md#DLM431166), replace “department” with “public service agency”.
-
-In [section 27(1)](../1975/9-ombudsmen-act-1975.md#DLM431183), replace “departments” with “public service agencies”.
-
-In [section 27(2)](../1975/9-ombudsmen-act-1975.md#DLM431183), after “department”, insert “(for itself and for a departmental agency hosted by it or an interdepartmental executive board serviced by it) or the board of an interdepartmental venture”.
-
-Replace [section 28A(2)(a)](../1975/9-ombudsmen-act-1975.md#DLM431187) with:
-
-> - (a) a department named in Part 1 of Schedule 1 or an interdepartmental venture named in Part 1C of Schedule 1:
-
-In Schedule 1, [Part 1](../1975/9-ombudsmen-act-1975.md#LMS323922), repeal the item relating to the State Services Commission.
-
-In Schedule 1, [Part 1](../1975/9-ombudsmen-act-1975.md#LMS323922), insert in its appropriate alphabetical order:
-
-> Public Service Commission
-
-<a id="LMS376306"></a>
-
-#### Oranga Tamariki Act 1989 (1989 No 24)
-
-In [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), definition of **enforcement agency**, replace paragraph (b) with:
-
-> - (b) any department as defined in section 5 of the Public Service Act 2020, including any departmental agency hosted by the department:
-> - (ba) any interdepartmental venture as defined in section 5 of the Public Service Act 2020:
-
-In [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), definition of **enforcement agency office**, replace paragraph (b)(i) with:
-
-> - (i) any department as defined in section 5 of the Public Service Act 2020, including any departmental agency hosted by the department:
-> - (ia) any interdepartmental venture as defined in section 5 of the Public Service Act 2020:
-
-In [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), definition of **enforcement officer**, replace paragraph (c)(i) with:
-
-> - (i) the public service as defined in section 5 of the Public Service Act 2020 (other than an officer or employee of the public service performing the functions of an agency referred to in section 10(a)(iii) of that Act; or
-
-In [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094), definition of **social worker**, delete “under Part 5 of the State Sector Act 1988”.
-
-In [section 7(2)(bad)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM149444), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In the heading to [section 7A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “**section 41 of State Sector Act 1988**” with “**clauses 2 and 3 of Schedule 6 of Public Service Act 2020**”.
-
-In [section 7A(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 7A(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220900), replace “section 41(2) of that Act” with “clause 2(3) of that schedule”.
-
-In the heading to [section 7B](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220901), replace “**section 41 of State Sector Act 1988**” with “**clauses 2 and 3 of Schedule 6 of Public Service Act 2020**”.
-
-In [section 7B](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220901), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 7C(2)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220902), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 7D(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220903), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 7E(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220904), replace “section 41(2) of the State Sector Act 1988” with “clause 2(3) of Schedule 6 of the Public Service Act 2020”.
-
-Replace [section 7G](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM7220906) with:
-
-> #### 7G Immunity for delegations outside public service
->
-> Section 104 of the Public Service Act 2020 applies to a person outside the public service acting under a delegation referred to in section 7B or 7C as if the person were a public service employee.
-
-In [section 214(3)(c)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152901), replace “Public Service” with “public service”.
-
-In [section 296K(6)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM3275496), replace “Section 41(3), (5), and (7) of the State Sector Act 1988 apply” with “Clause 2(10), (13), and (15) of Schedule 6 of the Public Service Act 2020 applies”.
-
-In [section 296K(6)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM3275496), replace “section 41” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 423(1A)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155027), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 425(1A)(a)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155030), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 438(2)(a)(ii)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM155054), replace “Public Service” with “public service”.
-
-<a id="LMS359355"></a>
-
-#### Outer Space and High-altitude Activities Act 2017 (2017 No 29)
-
-In [section 57(5)](../2017/29-outer-space-and-high-altitude-activities-act-2017.md#DLM6966509), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359359"></a>
-
-#### Pacific Education Foundation Act 1972 (1972 No 138)
-
-In [section 2](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409230), replace the definition of **Public Service** with:
-
-> **public service** has the same meaning as in section 10 of the Public Service Act 2020.
-
-In [section 8(3)](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409252), replace “Public Service” with “public service”.
-
-In [section 15(1) and (2)](../1972/138-pacific-islands-polynesian-education-foundation-act-1972.md#DLM409262), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359360"></a>
-
-#### Parental Leave and Employment Protection Act 1987 (1987 No 129)
-
-In [section 71ZA(3)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762), replace “Section 41 of the State Sector Act 1988” with “Clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359365"></a>
-
-#### Parliamentary Service Act 2000 (2000 No 17)
-
-In [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), definition of **department**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace the definition of **Public Service** with:
-
-> **public service** has the same meaning as in section 10 of the Public Service Act 2020
-
-In Schedule 1, in the heading to [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “**State Sector Act 1988**” with “**Public Service Act 2020**”.
-
-In Schedule 1, [clause 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “Parts 5, 6, and 8 of the State Sector Act 1988” with “sections 65 to 80, 85, 88, 89, 103, and 104 of the Public Service Act 2020”.
-
-In Schedule 1, [clause 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “Nothing in any other Part of the State Sector Act 1988” with “No other provision of the Public Service Act 2020”.
-
-In Schedule 1, [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “section 68 of the State Sector Act 1988” with “sections 78 and 79 of the Public Service Act 2020”.
-
-In Schedule 1, [clause 7(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In Schedule 1, in the heading to [clause 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “**State Services Commissioner**” with “**Public Service Commissioner**”.
-
-In Schedule 1, [clause 15(1) and (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In Schedule 1, [clause 15(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md), replace “section 6 of the State Sector Act 1988” with “section 44 of the Public Service Act 2020”.
-
-<a id="LMS359366"></a>
-
-#### Parole Act 2002 (2002 No 10)
-
-In [section 122(3)](../2002/10-parole-act-2002.md#DLM140114), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359367"></a>
-
-#### Patents Act 2013 (2013 No 68)
-
-In [section 217(1)](../2013/68-patents-act-2013.md#DLM1419584), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359368"></a>
-
-#### Personal Property Securities Act 1999 (1999 No 126)
-
-In [section 136(1)](../1999/126-personal-property-securities-act-1999.md#DLM47152), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359369"></a>
-
-#### Plant Variety Rights Act 1987 (1987 No 5)
-
-In [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359372"></a>
-
-#### Policing Act 2008 (2008 No 72)
-
-In [section 4](../2008/72-policing-act-2008.md#DLM1102132), definition of **State services superannuation scheme**, paragraph (a), replace “section 84A(a) of the State Sector Act 1988” with “clause 13(a) of Schedule 8 of the Public Service Act 2020”.
-
-In [section 4](../2008/72-policing-act-2008.md#DLM1102132), definition of **State services superannuation scheme**, paragraph (b), replace “section 84A(b) or (c) of the State Sector Act 1988” with “clause 13(b) or (c) of Schedule 8 of the Public Service Act 2020”.
-
-In [section 14](../2008/72-policing-act-2008.md#DLM1102193), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [section 58](../2008/72-policing-act-2008.md#DLM1102271), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 62](../2008/72-policing-act-2008.md#DLM1102275), replace “Section 65 of the State Sector Act 1988” with “Clause 5 of Schedule 8 of the Public Service Act 2020”.
-
-In the heading to [section 66](../2008/72-policing-act-2008.md#DLM1102280), replace “**State Services Commissioner**” with “**Public Service Commissioner**”.
-
-In [section 66(1), (2), and (3)](../2008/72-policing-act-2008.md#DLM1102280), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [section 68(1)](../2008/72-policing-act-2008.md#DLM1102283), replace “section 84A of the State Sector Act 1988” with “clause 13 of Schedule 8 of the Public Service Act 2020”.
-
-In [section 68(2)](../2008/72-policing-act-2008.md#DLM1102283), replace “Sections 84A and 84B of the State Sector Act 1988” with “Clauses 13 and 14 of Schedule 8 of the Public Service Act 2020”.
-
-In the heading to [section 100](../2008/72-policing-act-2008.md#DLM1102338), replace “**State Services Commissioner**” with “**Public Service Commissioner**”.
-
-In [section 100](../2008/72-policing-act-2008.md#DLM1102338), replace “State Services Commissioner is directed or requested under section 11 of the State Sector Act 1988 to carry out, under section 6(c)” with “Public Service Commissioner is directed or requested under clause 5 of Schedule 3 of the Public Service Act 2020 to carry out, under section 44(d)(ii)”.
-
-<a id="LMS359373"></a>
-
-#### Pork Industry Board Act 1997 (1997 No 106)
-
-In [section 48(5)](../1997/106-pork-industry-board-act-1997.md#DLM422436), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359374"></a>
-
-#### Primary Products Marketing Act 1953 (1953 No 10)
-
-In [section 7(2)(a)](../1953/10-primary-products-marketing-act-1953.md#DLM276358), replace “State Sector Act 1988, with the consent of the State Services Commissioner” with “Public Service Act 2020, with the consent of the Public Service Commissioner”.
-
-<a id="LMS359375"></a>
-
-#### Private Security Personnel and Private Investigators Act 2010 (2010 No 115)
-
-In [section 92(2)](../2010/115-private-security-personnel-and-private-investigators-act-2010.md#DLM1594623), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359377"></a>
-
-#### Prohibition of Gang Insignia in Government Premises Act 2013 (2013 No 56)
-
-In [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md), replace “Public Service” with “public service”.
-
-In [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/56-prohibition-of-gang-insignia-in-government-premises-act-2013.md), definition of **department**, replace “department specified in Schedule 1 of the State Sector Act 1988” with “public service agency as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359379"></a>
-
-#### Protected Disclosures Act 2000 (2000 No 7)
-
-In [section 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/7-protected-disclosures-act-2000.md), definition of **appropriate authority**, paragraph (a)(ix), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359381"></a>
-
-#### Protection of Personal and Property Rights Act 1988 (1988 No 4)
-
-In [section 2](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126533), definition of **social worker**, delete “under Part 5 of the State Sector Act 1988”.
-
-<a id="LMS359382"></a>
-
-#### Psychoactive Substances Act 2013 (2013 No 53)
-
-In [section 76(3)(a)](../2013/53-psychoactive-substances-act-2013.md#DLM5043109), replace “Public Service” with “public service”.
-
-In [section 76(3)(b)](../2013/53-psychoactive-substances-act-2013.md#DLM5043109), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS376312"></a>
-
-#### Public Audit Act 2001 (2001 No 10)
-
-In [section 4](../2001/10-public-audit-act-2001.md#DLM88548), insert in its appropriate alphabetical order:
-
-> **department** has the same meaning as in section 2(1) of the Public Finance Act 1989
-
-In [Schedule 1](../2001/10-public-audit-act-2001.md#DLM88974), replace the item relating to departments of the public service with:
-
-> Departments as defined in section 2(1) of the Public Finance Act 1989
-
-In Schedule 3, in the heading to [clause 6](../2001/10-public-audit-act-2001.md#DLM89111), replace “**State Sector Act 1988**” with “**Public Service Act 2020**”.
-
-In Schedule 3, [clause 6](../2001/10-public-audit-act-2001.md#DLM89111), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 3, [clause 9(2)(d)(iii)](../2001/10-public-audit-act-2001.md#DLM89116), replace “Public Service” with “public service”.
-
-In Schedule 3, in the heading to [clause 11](../2001/10-public-audit-act-2001.md#DLM89119), replace “**State Sector Act 1988**” with “**Public Service Act 2020**”.
-
-In Schedule 3, [clause 11(2)](../2001/10-public-audit-act-2001.md#DLM89119), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359384"></a>
-
-#### Public and Community Housing Management Act 1992 (1992 No 76)
-
-In [section 137(2)](../1992/76-housing-restructuring-act-1992.md#DLM6091125), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 148](../1992/76-housing-restructuring-act-1992.md#DLM6091151), replace “within the meaning of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 189(2)](../1992/76-housing-restructuring-act-1992.md#DLM6091718), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359385"></a>
-
-#### Public Finance Act 1989 (1989 No 44)
-
-In [section 48](../1989/44-public-finance-act-1989.md#DLM162735), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 64(2)(b)](../1989/44-public-finance-act-1989.md#DLM162789), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 65C(1)(b)](../1989/44-public-finance-act-1989.md#DLM162901), replace “section 28 or section 41 of the State Sector Act 1988” with “clause 2 or 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 71AA(1)](../1989/44-public-finance-act-1989.md#DLM163133), replace “Schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-In [section 71AA(4)](../1989/44-public-finance-act-1989.md#DLM163133), replace “section 41(1) of the State Sector Act 1988” with “clause 2(1) of Schedule 6 of the Public Service Act 2020”.
-
-Replace [section 71AA(5)](../1989/44-public-finance-act-1989.md#DLM163133) with:
-
-> (5) Clauses 2(3) to (15) and 3 of Schedule 6 of the Public Service Act 2020 apply to a delegation under this section as if it were a delegation made under clause 2(1) of Schedule 6 of that Act.
-
-In [section 81(1)(g)](../1989/44-public-finance-act-1989.md#DLM163155), replace “Public Service” with “public service”.
-
-<a id="LMS359387"></a>
-
-#### Public Records Act 2005 (2005 No 40)
-
-In [section 4](../2005/40-public-records-act-2005.md#DLM345537), definition of **public office**, replace paragraph (c)(i) with:
-
-> - (i) departments as defined in section 5 of the Public Service Act 2020 including a departmental agency (as defined in that section) hosted by a department and an interdepartmental executive board (as defined in that section) serviced by a department; and
-> - (ia) interdepartmental ventures as defined in section 5 of the Public Service Act 2020; and
-
-In [section 10(2)](../2005/40-public-records-act-2005.md#DLM345719), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-Repeal [section 32(2)](../2005/40-public-records-act-2005.md#DLM345753).
-
-<a id="LMS376314"></a>
-
-#### Public Safety (Public Protection Orders) Act 2014 (2014 No 68)
-
-In [section 59(3)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751182), replace “the chief executive of a department of State specified in Schedule 1 of the State Sector Act 1988” with “the chief executive or board of a public service agency”.
-
-After [section 59(7)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751182), insert:
-
-> (8) For the purpose of subsection (3),—
->
-> - (a) **public service agency** has the meaning given to it in section 5 of the Public Service Act 2020:
-> - (b) if the recording referred to in subsection (3) is held by a departmental agency or an interdepartmental executive board (within the meaning of those terms in section 5 of the Public Service Act 2020), compliance with that subsection is the responsibility of its host department or, as the case may be, servicing department.
-
-In [section 115(1)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751247), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 125(3)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751258), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 131(2)(e)](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751267), replace “sections 56(1) and (2) and 58(3) of the State Sector Act 1988” with “sections 73 and 74(2) of the Public Service Act 2020”.
-
-In [section 132](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751268), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359389"></a>
-
-#### Queen Elizabeth the Second National Trust Act 1977 (1977 No 102)
-
-In [section 18(3)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8895), replace “Public Service” with “public service”.
-
-In [section 18(4)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8895), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 18(5)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8895), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 18(8)](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8895), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 18A](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8897), replace “sections 56 and 58 of the State Sector Act 1988” with “sections 73 and 74 of the Public Service Act 2020”.
-
-In [section 19](../1977/102-queen-elizabeth-the-second-national-trust-act-1977.md#DLM8899), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359390"></a>
-
-#### Racing Act 2003 (2003 No 3)
-
-In [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), clause 8(1), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359391"></a>
-
-#### Radiocommunications Act 1989 (1989 No 148)
-
-In [section 4(2)](../1989/148-radiocommunications-act-1989.md#DLM196299), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359392"></a>
-
-#### Railways Act 2005 (2005 No 37)
-
-In [section 54(7)](../2005/37-railways-act-2005.md#DLM342633), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359393"></a>
-
-#### Rating Valuations Act 1998 (1998 No 69)
-
-In [section 3(1)](../1998/69-rating-valuations-act-1998.md#DLM427489), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 47](../1998/69-rating-valuations-act-1998.md#DLM427706), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359394"></a>
-
-#### Real Estate Agents Act 2008 (2008 No 66)
-
-In Schedule 1, [clause 5](../2008/66-real-estate-agents-act-2008.md#DLM1152192), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359395"></a>
-
-#### Registered Architects Act 2005 (2005 No 38)
-
-In the Schedule, [clause 39](../2005/38-registered-architects-act-2005.md#DLM344356), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359396"></a>
-
-#### Remuneration Authority Act 1977 (1977 No 110)
-
-In [section 5(4)](../1977/110-higher-salaries-commission-act-1977.md#DLM15678), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), insert in its appropriate alphabetical order:
-
-> The Public Service Commissioner and Deputy Public Service Commissioners appointed under the Public Service Act 2020
-
-In [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452), repeal the item relating to the State Services Commissioner and other Commissioners of the State Services Commission.
-
-In [Schedule 4A](../1977/110-higher-salaries-commission-act-1977.md#LMS346636), insert in its appropriate alphabetical order:
-
-> The Public Service Commissioner and the Deputy Public Service Commissioners
-
-In [Schedule 4A](../1977/110-higher-salaries-commission-act-1977.md#LMS346636), repeal the item relating to the State Services Commissioner and the Deputy State Services Commissioner.
-
-<a id="LMS359399"></a>
-
-#### Research, Science, and Technology Act 2010 (2010 No 131)
-
-In [section 4](../2010/131-research-science-and-technology-act-2010.md#DLM3431001), definition of **employee**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 4](../2010/131-research-science-and-technology-act-2010.md#DLM3431001), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 11(2)(b)](../2010/131-research-science-and-technology-act-2010.md#DLM3431037), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS359400"></a>
-
-#### Reserve Bank of New Zealand Act 1989 (1989 No 157)
-
-In [section 46(1)(d)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200037), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 2, [clause 11(2)(c)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#LMS182216), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359401"></a>
-
-#### Reserves Act 1977 (1977 No 66)
-
-In [section 7](../1977/66-reserves-act-1977.md#DLM444462), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 8(1)](../1977/66-reserves-act-1977.md#DLM444464), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 8(8)](../1977/66-reserves-act-1977.md#DLM444464), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(2)](../1977/66-reserves-act-1977.md#DLM444473), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359402"></a>
-
-#### Reserves and Other Lands Disposal Act 1949 (1949 No 34)
-
-In [section 24(6)](../1949/34-reserves-and-other-lands-disposal-act-1949.md#DLM258773), replace “Public Service” with “public service”.
-
-<a id="LMS359403"></a>
-
-#### Reserves and other Lands Disposal and Public Bodies Empowering Act 1920 (1920 No 75)
-
-In [section 124](../1920/75-reserves-and-other-lands-disposal-and-public-bodies-empowering-act-1920.md#DLM192990), replace “Public Service” with “public service”.
-
-<a id="LMS359406"></a>
-
-#### Residential Care and Disability Support Services Act 2018 (2018 No 33)
-
-In [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529), definition of **MSD**, paragraph (b)(ii), replace “Public Service” with “public service”.
-
-In [section 5](../2018/33-residential-care-and-disability-support-services-act-2018.md#LMS41529), definition of **responsible department**, paragraph (b), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359407"></a>
-
-#### Residential Tenancies Act 1986 (1986 No 120)
-
-In [section 67(7)](../1986/120-residential-tenancies-act-1986.md#DLM95547), replace “Public Service” with “public service”.
-
-In [section 76(1A)(a)](../1986/120-residential-tenancies-act-1986.md#DLM95571), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359408"></a>
-
-#### Resource Management Act 1991 (1991 No 69)
-
-In [section 29(1)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 29(2)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 29(2)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 28 of that Act” with “clause 5 of that schedule”.
-
-In [section 29(3)](../1991/69-resource-management-act-1991.md#DLM232556), replace “section 29 or section 42 of the State Sector Act 1988” with “clause 4 or 6 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 260(2)(a)](../1991/69-resource-management-act-1991.md#DLM237697), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 260(3)](../1991/69-resource-management-act-1991.md#DLM237697), replace “Public Service” with “public service”.
-
-In [section 352(2)](../1991/69-resource-management-act-1991.md#DLM239099), replace “Public Service” with “public service”.
-
-<a id="LMS359409"></a>
-
-#### Retirement Villages Act 2003 (2003 No 112)
-
-In [section 87(1)](../2003/112-retirement-villages-act-2003.md#DLM220953), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359411"></a>
-
-#### Road User Charges Act 2012 (2012 No 1)
-
-In [section 5(1)](../2012/1-road-user-charges-act-2012.md#DLM3394838), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359412"></a>
-
-#### Sale and Supply of Alcohol Act 2012 (2012 No 120)
-
-In [section 179(2)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339668), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 184](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339674), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359413"></a>
-
-#### Secondhand Dealers and Pawnbrokers Act 2004 (2004 No 70)
-
-In [section 72(2)](../2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305655), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359414"></a>
-
-#### Senior Courts Act 2016 (2016 No 48)
-
-In [section 33](../2016/48-senior-courts-act-2016.md#DLM5759342), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 35(2)](../2016/48-senior-courts-act-2016.md#DLM5759344), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 63](../2016/48-senior-courts-act-2016.md#DLM5759379), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 87(1)](../2016/48-senior-courts-act-2016.md#DLM5759428), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359415"></a>
-
-#### Serious Fraud Office Act 1990 (1990 No 51)
-
-In the cross-heading above [section 29](../1990/51-serious-fraud-office-act-1990.md#DLM211464), replace “*State Sector Act 1988*” with “*Public Service Act 2020*”.
-
-In [section 29](../1990/51-serious-fraud-office-act-1990.md#DLM211464), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 33(1)](../1990/51-serious-fraud-office-act-1990.md#DLM211468), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 33(2)](../1990/51-serious-fraud-office-act-1990.md#DLM211468), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359416"></a>
-
-#### Ship Registration Act 1992 (1992 No 89)
-
-In [section 61(1)](../1992/89-ship-registration-act-1992.md#DLM276630), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 62(1)](../1992/89-ship-registration-act-1992.md#DLM276631), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS376319"></a>
-
-#### Social Security Act 2018 (2018 No 32)
-
-In [section 437(6)(a)](../2018/32-social-security-act-2018.md#DLM6784009), replace “State Services Commission” with “Public Service Commission”.
-
-In [section 438(2)(f)](../2018/32-social-security-act-2018.md#DLM6784010), replace “State Services (as defined in section 2 of the State Sector Act 1988)” with “State services (as defined in section 5 of the Public Service Act 2020)”.
-
-In [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375), definition of **debtor’s payer**, replace paragraph (c) with:
-
-> - (c) a department (as defined in section 5 of the Public Service Act 2020) or an interdepartmental venture (as defined in section 5 of that Act) in respect of salary or wages payable to a debtor as an employee of the department or interdepartmental venture
-
-In [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375), definition of **MSD**, paragraph (b)(ii), replace “Public Service” with “public service”.
-
-In [Schedule 2](../2018/32-social-security-act-2018.md#DLM6784375), definition of **responsible department**, paragraph (b), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [Schedule 7](../2018/32-social-security-act-2018.md#DLM6784942), clause 3(4)(a), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [Schedule 9](../2018/32-social-security-act-2018.md#DLM6784962), clause 2(3)(a), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359421"></a>
-
-#### Soil Conservation and Rivers Control Amendment Act 1948 (1948 No 40)
-
-In [section 7](../1948/40-soil-conservation-and-rivers-control-amendment-act-1948.md#DLM248882), replace “Public Service” with “public service”.
-
-<a id="LMS359422"></a>
-
-#### Sports Anti-Doping Act 2006 (2006 No 58)
-
-In [section 30(4)](../2006/58-sports-anti-doping-act-2006.md#DLM390164), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359423"></a>
-
-#### State-Owned Enterprises Act 1986 (1986 No 124)
-
-In [section 8(2)](../1986/124-state-owned-enterprises-act-1986.md#DLM98022), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359424"></a>
-
-#### State-Owned Enterprises (AgriQuality Limited and Asure New Zealand Limited) Act 2007 (2007 No 21)
-
-In [section 15(2)(b)](../2007/21-state-owned-enterprises-agriquality-limited-and-asure-new-zealand-limited-act.md#DLM409306), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359425"></a>
-
-#### Statistics Act 1975 (1975 No 1)
-
-In [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 19(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS378744"></a>
-
-#### Student Loan Scheme Act 2011 (2011 No 62)
-
-In Schedule 1, [clause 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180451), definition of **government department**, replace “department named in Schedule 1 of the State Sector Act 1988” with “public service agency as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS359429"></a>
-
-#### Substance Addiction (Compulsory Assessment and Treatment) Act 2017 (2017 No 4)
-
-In [section 4](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609066), definition of **Director-General of Health**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 86(1)](../2017/4-substance-addiction-compulsory-assessment-and-treatment-act-2017.md#DLM6609240), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359431"></a>
-
-#### Tariff Act 1988 (1988 No 155)
-
-In [section 2(1)](../1988/155-tariff-act-1988.md#DLM136773), definition of **Working Tariff Document**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359432"></a>
-
-#### Tax Administration Act 1994 (1994 No 166)
-
-In [section 5B](../1994/166-tax-administration-act-1994.md#LMS222033), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 6B(1)](../1994/166-tax-administration-act-1994.md#DLM350139), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 7(1)](../1994/166-tax-administration-act-1994.md#DLM350141), replace “sections 41 and 42 of the State Sector Act 1988” with “clauses 2 to 4 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 7(1)(b)](../1994/166-tax-administration-act-1994.md#DLM350141), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [section 7(2)](../1994/166-tax-administration-act-1994.md#DLM350141), replace “Public Service (as described in section 41(2A) of the State Sector Act 1988)” with “public service (as described in clause 2(5) of Schedule 6 of the Public Service Act 2020)”.
-
-Replace [section 7(3)](../1994/166-tax-administration-act-1994.md#DLM350141) with:
-
-> (3) Clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 apply to delegations under this section as if those delegations were made under clause 2 of that schedule.
-
-In the heading to [section 160](../1994/166-tax-administration-act-1994.md#DLM357425), replace “**Public Service**” with “**public service**”.
-
-In [section 160](../1994/166-tax-administration-act-1994.md#DLM357425), replace “Public Service” with “public service”.
-
-In Schedule 7, [clause 23B(6)(a)](../1994/166-tax-administration-act-1994.md#LMS335093), replace “schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-<a id="LMS359433"></a>
-
-#### Taxation Review Authorities Act 1994 (1994 No 165)
-
-In [section 5(5)](../1994/165-taxation-review-authorities-act-1994.md#DLM347466), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 10](../1994/165-taxation-review-authorities-act-1994.md#DLM347474), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(1)](../1994/165-taxation-review-authorities-act-1994.md#DLM347475), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 11(2)](../1994/165-taxation-review-authorities-act-1994.md#DLM347475), replace “Public Service” with “public service”.
-
-<a id="LMS359434"></a>
-
-#### Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 (2017 No 7)
-
-In Schedule 3, [clause 7(3)](../2017/7-te-awa-tupua-whanganui-river-claims-settlement-act-2017.md#DLM6830862), replace “section 27A of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359437"></a>
-
-#### Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17)
-
-In [wehenga 13](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747123), definition of **tari Kāwanatanga** (*department of State*), replace “Āpitihanga 1 o te State Sector Act 1988” with “Te Wāhanga 1 o Āpitihanga 2 o te Public Service Act 2020”.
-
-In [section 13](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174522), definition of **department of State** (*tari Kāwanatanga*), replace “Schedule 1 of the State Sector Act 1988” with “Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-In [section 22(3)(a)](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174576), replace “State Services Commission” with “Public Service Commission”.
-
-In [Schedule 5](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174637), clause 33(2), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS359438"></a>
-
-#### Te Ture Whenua Maori Act 1993 (1993 No 4)
-
-In [section 242(1)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292137), replace “Public Service” with “public service”.
-
-<a id="LMS359439"></a>
-
-#### Te Urewera Act 2014 (2014 No 51)
-
-In [section 54(2)(b)(i)](../2014/51-te-urewera-act-2014.md#DLM6183784), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359440"></a>
-
-#### Trade in Endangered Species Act 1989 (1989 No 18)
-
-In [section 35(2)](../1989/18-trade-in-endangered-species-act-1989.md#DLM146581), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359441"></a>
-
-#### Trade Marks Act 2002 (2002 No 49)
-
-In [section 175(1)](../2002/49-trade-marks-act-2002.md#DLM165212), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359442"></a>
-
-#### Treaty of Waitangi Act 1975 (1975 No 114)
-
-In [section 4(4)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435392), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 2, [clause 9(1)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435888), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 2, [clause 9(2)](../1975/114-treaty-of-waitangi-act-1975.md#DLM435888), replace “Public Service” with “public service”.
-
-<a id="LMS359444"></a>
-
-#### Valuers Act 1948 (1948 No 63)
-
-In [section 2](../1948/63-valuers-act-1948.md#DLM249947), definition of **Valuer-General**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 8](../1948/63-valuers-act-1948.md#DLM249985), replace “Public Service” with “public service” in each place.
-
-<a id="LMS359445"></a>
-
-#### Veterans' Support Act 2014 (2014 No 56)
-
-Replace [section 160(3)](../2014/56-veterans-support-act-2014.md#DLM5538022) with:
-
-> (3) Clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 apply to a delegation under subsection (1) as if the delegation were made under clause 2 of that schedule.
-
-In [section 203(1)(a)](../2014/56-veterans-support-act-2014.md#DLM5650842), replace “section 41(1A) of the State Sector Act 1988” with “clause 2(4) of Schedule 6 of the Public Service Act 2020”.
-
-In [section 203(1)(b)](../2014/56-veterans-support-act-2014.md#DLM5650842), replace “section 41(2A) of the State Sector Act 1988” with “clause 2(5) of Schedule 6 of the Public Service Act 2020”.
-
-Replace [section 203(2)](../2014/56-veterans-support-act-2014.md#DLM5650842) with:
-
-> (2) Clauses 2 to 4 of Schedule 6 of the Public Service Act 2020 apply, with any necessary modifications, to a delegation under subsection (1) as if the general manager were a public service chief executive.
-
-<a id="LMS359448"></a>
-
-#### Volunteers Employment Protection Act 1973 (1973 No 25)
-
-In [section 2(1)](../1973/25-volunteers-employment-protection-act-1973.md#DLM409771), definition of **State employee**, paragraph (a), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 2(1)](../1973/25-volunteers-employment-protection-act-1973.md#DLM409771), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In [section 12(2)](../1973/25-volunteers-employment-protection-act-1973.md#DLM410146), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359450"></a>
-
-#### Waikato-Tainui Raupatu Claims (Waikato River) Settlement Act 2010 (2010 No 24)
-
-In [section 6(3)](../2010/24-waikato-tainui-raupatu-claims-waikato-river-settlement-act-2010.md#DLM1630013), definition of **department**, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359452"></a>
-
-#### Walking Access Act 2008 (2008 No 101)
-
-In [section 4](../2008/101-walking-access-act-2008.md#DLM1244023), definition of **department**, replace “department of State specified in Schedule 1 of the State Sector Act 1988” with “public service agency defined in section 5 of the Public Service Act 2020”.
-
-In [section 43(3)](../2008/101-walking-access-act-2008.md#DLM1244159), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 45(4)](../2008/101-walking-access-act-2008.md#DLM1244161), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359453"></a>
-
-#### Weathertight Homes Resolution Services Act 2006 (2006 No 84)
-
-In [section 108(1)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404159), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In Schedule 3, [clause 1(2)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404433), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS359454"></a>
-
-#### Weights and Measures Act 1987 (1987 No 15)
-
-In [section 26(1)](../1987/15-weights-and-measures-act-1987.md#DLM102594), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 26(3)](../1987/15-weights-and-measures-act-1987.md#DLM102594), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 30J](../1987/15-weights-and-measures-act-1987.md#DLM102935), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359455"></a>
-
-#### Wild Animal Control Act 1977 (1977 No 111)
-
-In [section 19](../1977/111-wild-animal-control-act-1977.md#DLM17272), replace “State Services Commission” with “Public Service Commission”.
-
-<a id="LMS359456"></a>
-
-#### Wildlife Act 1953 (1953 No 31)
-
-In [section 38(1)](../1953/31-wildlife-act-1953.md#DLM277803), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 38(2)(a)](../1953/31-wildlife-act-1953.md#DLM277803), replace “Public Service” with “public service”.
-
-In [section 38(8)](../1953/31-wildlife-act-1953.md#DLM277803), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 43](../1953/31-wildlife-act-1953.md#DLM277827), replace “State Services Commission” with “Public Service Commission”.
-
-<a id="LMS359457"></a>
-
-#### Wine Act 2003 (2003 No 114)
-
-In [section 55(2)](../2003/114-wine-act-2003.md#DLM223200), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [section 61](../2003/114-wine-act-2003.md#DLM223207), replace “section 41 of the State Sector Act 1988” with “clauses 2 and 3 of Schedule 6 of the Public Service Act 2020”.
-
-In [section 74(1)(b)](../2003/114-wine-act-2003.md#DLM223224), replace “of the Public Service listed in Schedule 1 of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-In [section 82N(1)(g)](../2003/114-wine-act-2003.md#DLM4725944), replace “department of the public service listed in Schedule 1 of the State Sector Act 1988” with “public service agency as defined in section 5 of the Public Service Act 2020”.
-
-In [section 105(1)(b)](../2003/114-wine-act-2003.md#DLM223259), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359458"></a>
-
-#### Winston Churchill Memorial Trust Act 1965 (1965 No 39)
-
-In [section 4(2)](../1965/39-winston-churchill-memorial-trust-act-1965.md#DLM373175), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS359460"></a>
-
-#### WorkSafe New Zealand Act 2013 (2013 No 94)
-
-In [section 3](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302026), definition of **collective agreement**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS263736"></a>
-
-### Part 2 Amendments to legislative instruments
-
-<a id="LMS378747"></a>
-
-#### Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011 (SR 2011/222)
-
-Replace [regulation 23](../../../secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845882) with:
-
-> #### 23 Exclusion: public service agencies
->
-> Every public service agency as defined in section 5 of the Public Service Act 2020 is declared not to be a reporting entity for the purposes of the Act.
-
-<a id="LMS263685"></a>
-
-#### Armed Forces Canteens (Fees and Travelling Expenses) Regulations 1974 (SR 1974/165)
-
-In [regulation 2(2)](../../../secondary-legislation/pco-drafted/1974/165-armed-forces-canteens-fees-and-travelling-expenses-regulations-1974.md#DLM42654), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263686"></a>
-
-#### Biosecurity (Costs) Regulations 2010 (SR 2010/135)
-
-In the [Schedule](../../../secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md#DLM3000565), item 22, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263688"></a>
-
-#### Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011 (SR 2011/254)
-
-In [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md), definition of **applicant**, paragraph (e), replace “within the meaning of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS263689"></a>
-
-#### Child Support Rules 1992 (SR 1992/58)
-
-In [rule 32(1)(a)](../../../secondary-legislation/pco-drafted/1992/58-child-support-rules-1992.md#DLM153259), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263690"></a>
-
-#### Cremation Regulations 1973 (SR 1973/154)
-
-In [regulation 4(4)](../../../secondary-legislation/pco-drafted/1973/154-cremation-regulations-1973.md#DLM39802), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS263691"></a>
-
-#### Education (School Risk Management Scheme) Regulations 2003 (SR 2003/39)
-
-In [regulation 4(6)](../../../secondary-legislation/pco-drafted/2003/39-education-school-risk-management-scheme-regulations-2003.md#DLM184573), replace “section 28 of the State Sector Act 1988” with “clause 5 of Schedule 6 of the Public Service Act 2020”.
-
-<a id="LMS263692"></a>
-
-#### Electricity (Hazards from Trees) Regulations 2003 (SR 2003/375)
-
-In [regulation 29(5)](../../../secondary-legislation/pco-drafted/2003/375-electricity-hazards-from-trees-regulations-2003.md#DLM233479), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263693"></a>
-
-#### Electricity Industry (Enforcement) Regulations 2010 (SR 2010/362)
-
-In [regulation 109(1)(a)](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285478), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-In [regulation 110](../../../secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md#DLM3285479), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263694"></a>
-
-#### Family Court Rules 2002 (SR 2002/261)
-
-In [rule 106(1)(a)](../../../secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md#DLM145610), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263695"></a>
-
-#### Family Proceedings Rules 1981 (SR 1981/261)
-
-In [rule 41(1)(a)](../../../secondary-legislation/pco-drafted/1981/261-family-proceedings-rules-1981.md#DLM76352), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263696"></a>
-
-#### Government Superannuation Fund Contributions Order 1978 (SR 1978/159)
-
-In [Schedule 1](../../../secondary-legislation/pco-drafted/1978/159-government-superannuation-fund-contributions-order-1978.md#DLM63187), in the cross-heading “Occupational classes of the Public Service”, replace “Public Service” with “public service”.
-
-<a id="LMS378752"></a>
-
-#### Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 (LI 2016/17)
-
-In [regulation 128(1)(b)](../../../secondary-legislation/pco-drafted/2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6733097), replace “within the meaning of the State Sector Act 1988” with “as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS263699"></a>
-
-#### Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018 (LI 2018/173)
-
-In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS84469), definition of **Crown**, paragraph (b), replace “Public Service specified in Schedule 1 of the State Sector Act 1988” with “public service specified in Part 1 of Schedule 2 of the Public Service Act 2020”.
-
-<a id="LMS263701"></a>
-
-#### Lawyers and Conveyancers Act (Conveyancers: Registration and Practice) Regulations 2008 (SR 2008/189)
-
-In [regulation 21](../../../secondary-legislation/pco-drafted/2008/189-lawyers-and-conveyancers-act-conveyancers-registration-and-practice-regulations.md#DLM1387967), definition of **conveyancing experience**, replace paragraph (c) with:
-
-> - (c) conveyancing work in the public service (as defined in section 10 of the Public Service Act 2020):
-
-<a id="LMS263703"></a>
-
-#### Lawyers and Conveyancers Act (Lawyers: Practice Rules) Regulations 2008 (SR 2008/188)
-
-In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2008/188-lawyers-and-conveyancers-act-lawyers-practice-rules-regulations-2008.md#DLM1385752), definition of **legal experience**, paragraph (c), replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS263704"></a>
-
-#### Maori Purposes Fund Regulations 1937 (SR 1937/241)
-
-In [regulation 2(1) and (3)](../../../secondary-legislation/pco-drafted/1937/241-maori-purposes-fund-regulations-1937.md#DLM2078), replace “officer of the Public Service” with “officer of the public service”.
-
-In [regulation 2(1) and (3)](../../../secondary-legislation/pco-drafted/1937/241-maori-purposes-fund-regulations-1937.md#DLM2078), replace “Commissioners” with “Commissioner”.
-
-<a id="LMS263706"></a>
-
-#### Measurement Standards Regulations 2019 (LI 2019/91)
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2019/91-measurement-standards-regulations-2019.md#LMS169048), definition of **government agency**, paragraph (a), replace “section 27A of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-<a id="LMS263708"></a>
-
-#### Medicines (Database of Medical Devices) Regulations 2003 (SR 2003/325)
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2003/325-medicines-database-of-medical-devices-regulations-2003.md#DLM224228), definition of **Ministry of Health**, replace “Public Service” with “public service”.
-
-<a id="LMS376332"></a>
-
-#### New Zealand Public Service Medal Regulations 2018 (LI 2018/151)
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), revoke the definition of **department**.
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), revoke the definition of **departmental agency**.
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), replace the definition of **Public Service** with:
-
-> **public service** means the public service agencies listed in Schedule 2 of the Public Service Act 2020
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), replace the definition of **Public Service employee** with:
-
-> **public service employee** means a public service employee as defined in section 65 of the Public Service Act 2020
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), insert in its appropriate alphabetical order:
-
-> **Public Service Commissioner** means the Public Service Commissioner appointed under section 42 of the Public Service Act 2020
-
-In [regulation 3](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43062), revoke the definition of **State Services Commissioner**.
-
-In [regulation 4(1) and (2)](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43064), replace “Public Service” with “public service” in each place.
-
-In [regulation 4(2)](../../../secondary-legislation/pco-drafted/2018/151-new-zealand-public-service-medal-regulations-2018.md#LMS43064), replace “State Services Commissioner” with “Public Service Commissioner”.
-
-<a id="LMS263721"></a>
-
-#### New Zealand Railways Corporation (Staff) Regulations 1982 (SR 1982/46)
-
-In [regulation 45(1)(d)(iv)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [regulation 139(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [regulation 143(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [regulation 144(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-In [regulation 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/46-new-zealand-railways-corporation-staff-regulations-1982.md), table, item 1, in column 1, replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS357008"></a>
-
-#### Oranga Tamariki (Residential Care) Regulations 1996 (SR 1996/354)
-
-In [regulation 2](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226101), definition of **social worker**, delete “under Part 5 of the State Sector Act 1988”.
-
-In [regulation 30(2)](../../../secondary-legislation/pco-drafted/1996/354-children-young-persons-and-their-families-residential-care-regulations-1996.md#DLM226435), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS263724"></a>
-
-#### Oranga Tamariki Rules 1989 (SR 1989/295)
-
-In [rule 36(1)(a)](../../../secondary-legislation/pco-drafted/1989/295-children-young-persons-and-their-families-rules-1989.md#DLM132449), replace “State Sector Act 1988” with “Public Service Act 2020”.
-
-<a id="LMS378754"></a>
-
-#### Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018 (LI 2018/173)
-
-In [regulation 3(1)](../../../secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS84469), definition of **Crown**, paragraph (b), replace “departments of the Public Service specified in Schedule 1 of the State Sector Act 1988” with “public service agencies as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS378755"></a>
-
-#### Public Lending Right for New Zealand Authors Regulations 2008 (SR 2008/423)
-
-In [regulation 5(b)](../../../secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md#DLM1702422), replace “government department named in Schedule 1 of the State Sector Act 1988” with “public service agency as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS378757"></a>
-
-#### Residential Care and Disability Support Services Regulations 2018 (LI 2018/203)
-
-In Schedule 3, [clause 2](../../../secondary-legislation/pco-drafted/2018/203-residential-care-and-disability-support-services-regulations-2018.md#LMS95927), definition of **Crown**, paragraph (b), replace “departments of the Public Service specified in Schedule 1 of the State Sector Act 1988” with “public service agencies as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS263730"></a>
-
-#### Social Security Regulations 2018 (LI 2018/202)
-
-In [regulation 171(3)](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS96686), definition of **State services**, replace “section 2 of the State Sector Act 1988” with “section 5 of the Public Service Act 2020”.
-
-In Schedule 8, [clause 5](../../../secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md#LMS97015), definition of **Crown**, paragraph (b), replace “departments of the Public Service specified in Schedule 1 of the State Sector Act 1988” with “public service agencies as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS378760"></a>
-
-#### Student Allowances Regulations 1998 (SR 1998/277)
-
-In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md#DLM259355), definition of **Crown**, paragraph (b), replace “departments of the Public Service specified in Schedule 1 of the State Sector Act 1988” with “public service agencies as defined in section 5 of the Public Service Act 2020”.
-
-<a id="LMS263733"></a>
-
-#### The New Zealand Public Service Medal (LI 2018/134)
-
-In [clause 8](../../../secondary-legislation/pco-drafted/2018/134-the-new-zealand-public-service-medal.md#LMS39150), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-In [clause 12](../../../secondary-legislation/pco-drafted/2018/134-the-new-zealand-public-service-medal.md#LMS39155), replace “State Services Commissioner” with “Public Service Commissioner” in each place.
-
-<a id="LMS263734"></a>
-
-#### Travelling Allowance Regulations 1949 (SR 1949/94)
-
-In [regulation 18(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1949/94-travelling-allowance-regulations-1949.md), replace “Public Service” with “public service” in each place.
-
-<a id="LMS378761"></a>
-
-#### Travelling-allowance Regulations 1941 (SR 1941/149)
-
-In [regulation 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1941/149-travelling-allowance-regulations-1941.md), replace “Public Service” with “public service”.
-
-<a id="LMS263735"></a>
-
-#### Valuers Regulations 1949 (SR 1949/25)
-
-In [regulation 9](../../../secondary-legislation/pco-drafted/1949/25-valuers-regulations-1949.md#DLM3925), replace “Public Service” with “public service”.
+</details>
 
 **Reprints notes**
 
@@ -6540,3 +3915,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Public Service (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/307-public-service-border-executive-board-order-2020.md#LMS436105) (LI 2020/307)
 
 Equal Pay Amendment Act 2020 (2020 No 45): [sections 30–32](45-equal-pay-amendment-act-2020.md#LMS378244)
+
+Public Service Act 2020 (2020 No 40): [section 133(1)](#LMS356962)
