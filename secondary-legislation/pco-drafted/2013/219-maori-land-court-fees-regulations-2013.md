@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Māori Land Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/219-maori-land-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/219/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 6 February 2021
 
 Jerry Mateparae, Governor-General
 
@@ -380,6 +380,10 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (g) | [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402) | – |  |
 |  | (h) | [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) | – |  |
 |  | (i) | [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035) | – |  |
+| *Applications under Family Protection Act 1955 or Law Reform (Testamentary Promises) Act 1949* |  |  |  |  |
+| 23A | Filing an application to the Maori Land Court under the— |  |  |  |
+|  | (a) | [Family Protection Act 1955](../../../act/public/1955/88-family-protection-act-1955.md#DLM291745) | – | 0 |
+|  | (b) | [Law Reform (Testamentary Promises) Act 1949](../../../act/public/1949/33-law-reform-testamentary-promises-act-1949.md#DLM258703) | – | 0 |
 | *Payment of money* |  |  |  |  |
 | 24 | Filing an application in respect of the following: |  |  |  |
 |  | (a) | transmission of order for payment of money to a District Court | [81](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290974) | 60 |
@@ -387,6 +391,7 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 |  | (c) | appointment of receiver to enforce charges | [83](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290978) | 60 |
 | *Other* |  |  |  |  |
 | 25 | Filing an application in respect of the following: |  |  |  |
+|  | (aa) | referral of a disputed issue to a mediator | [98L](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450333) or [98R](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450340) | 0 |
 |  | (a) | determination of status of land | [131](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291292) | 20 |
 |  | (b) | order declaring General land to be Māori freehold land | [133](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM291294) | 20 |
 |  | (c) | amendment of order, warrant, record, or other document to give effect to true intention of court | [86](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM290983) | 20 |
@@ -412,6 +417,8 @@ The [Maori Land Court Fees Regulations 1993](https://github.com/joshmcarthur/nz-
 <details><summary>Amendment history</summary>
 
 - Schedule Part 12 item 23(g): replaced, on 20 May 2014, by [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Schedule Part 12 item 23A: inserted, on 6 February 2021, by [section 105(1)](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Schedule Part 12 item 25 paragraph (aa): inserted, on 6 February 2021, by [section 105(2)](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355) of the Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Schedule Part 12 item 26: amended, on 12 May 2017, by [section 11(2)](../../../act/public/2017/18-maori-purposes-act-2017.md#DLM6532431) of the Māori Purposes Act 2017 (2017 No 18).
 
 </details>
@@ -437,6 +444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 105](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313355)
 
 Trusts Act 2019 (2019 No 38): [section 161](../../../act/public/2019/38-trusts-act-2019.md#DLM7383110)
 
