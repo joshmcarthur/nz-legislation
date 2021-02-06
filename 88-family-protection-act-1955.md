@@ -9,9 +9,9 @@ assent: "1955-10-25"
 
 # Family Protection Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/88-family-protection-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/88-family-protection-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/88-family-protection-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/88/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/88-family-protection-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/88-family-protection-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/88-family-protection-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/88/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 6 February 2021
 
 **Assent:** 26 October 1955
 
@@ -135,20 +135,42 @@ provided that—
 
 #### 3A Courts to have concurrent jurisdiction
 
-(1) Subject to the succeeding provisions of this section, the High Court and the Family Court shall each have jurisdiction in respect of proceedings under this Act.
+(1) Subject to the succeeding provisions of this section, the High Court, the Maori Land Court, and the Family Court shall each have jurisdiction in respect of proceedings under this Act.
 
 (2) The Family Court shall not have jurisdiction in respect of any application under this Act if, at the date of the filing of the application, proceedings relating to the same matter have already been commenced in the High Court.
 
-(3) Notwithstanding anything in subsection (1), if a Family Court Judge is of the opinion that any proceedings under this Act, or any question in any such proceedings, would be more appropriately dealt with in the High Court, the Judge may, upon application by any party to the proceedings or without any such application, refer the proceedings or the question to the High Court.
+(2A) An application under this Act must be made to—
 
-(4) The High Court, upon application by any party to any proceedings pending under this Act in the Family Court, shall order that the proceedings be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in the Family Court. Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that court.
+- (a) the Family Court or the High Court, unless paragraph (b) applies:
+- (b) the Maori Land Court, if the application relates only to Maori freehold land.
+
+(3) The court to which an application is made may refer any proceedings resulting from the application, or any question in those proceedings, to any other court referred to in subsection (2A) if it considers that the proceedings or question would be more appropriately dealt with by the other court.
+
+(3A) The court may refer the proceedings or question on its own initiative or on application by a party to the proceedings.
+
+(4) The High Court, upon application by any party to any proceedings pending under this Act in the Family Court or the Maori Land Court, shall order that the proceedings be removed into the High Court unless it is satisfied that the proceedings would be more appropriately dealt with in the Family Court or the Maori Land Court (as the case may be). Where the proceedings are so removed, they shall be continued in the High Court as if they had been properly and duly commenced in that court.
+
+(5) Any appeal from a decision of the Family Court or the Maori Land Court under this Act must be made to the High Court.
+
+(6) In this section, **Maori freehold land**—
+
+- (a) has the meaning given by [section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897) of Te Ture Whenua Maori Act 1993; and
+- (b) includes shares in a Maori incorporation under that Act; and
+- (c) includes the proceeds of alienation of anything referred to in paragraph (a) or (b).
 
 <details><summary>Amendment history</summary>
 
 - Section 3A: inserted, on 1 July 1992, by section 3 of the Family Protection Amendment Act 1991 (1991 No 65).
-- Section 3A(1): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3A(1): amended, on 6 February 2021, by [section 86(1)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 3A(2): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3A(2A): inserted, on 6 February 2021, by [section 86(2)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 3A(3): replaced, on 6 February 2021, by [section 86(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 3A(3A): inserted, on 6 February 2021, by [section 86(3)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 3A(4): amended, on 6 February 2021, by [section 86(4)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 3A(4): amended, on 6 February 2021, by [section 86(5)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 - Section 3A(4): amended, on 1 March 2017, by [section 261](../2016/49-district-court-act-2016.md#DLM6942680) of the District Court Act 2016 (2016 No 49).
+- Section 3A(5): inserted, on 6 February 2021, by [section 86(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+- Section 3A(6): inserted, on 6 February 2021, by [section 86(6)](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
 
 </details>
 
@@ -207,7 +229,7 @@ provided that—
   - (ii) that the de facto partner has made a substantial contribution to the de facto relationship; and
 - (b) the court is satisfied that failure to make the order would result in serious injustice to the de facto partner.
 
-(3) In subsection (2), **child of the de facto relationship** and **contribution** have the same meanings as they have in section 2 of the Property (Relationships) Act 1976.
+(3) In subsection (2), **child of the de facto relationship** and **contribution** have the same meanings as they have in [section 2](../1976/166-matrimonial-property-act-1976.md#DLM441012) of the Property (Relationships) Act 1976.
 
 <details><summary>Amendment history</summary>
 
@@ -474,6 +496,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 86](../2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS155372)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
