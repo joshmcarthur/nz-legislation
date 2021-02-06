@@ -10,9 +10,9 @@ gazetted: "1994-04-21"
 
 # Maori Incorporations Constitution Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/60/en/2017-05-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/60-maori-incorporations-constitution-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/60/en/2021-02-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 May 2017
+**Version as at:** 6 February 2021
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by Te Puni Kōkiri.
 
-Pursuant to [section 284](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292540) of Te Ture Whenua Maori Act 1993, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
+Pursuant to [section 284](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM292540) of [Te Ture Whenua Maori Act 1993](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#DLM289881), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
 **Regulations**
 
@@ -570,6 +570,18 @@ The books and records of the incorporation and of the committee and the common s
 
 The common seal of an incorporation shall consist of a stamp or die approved by the committee whereon is engraved or impressed in legible characters the name of the incorporation.
 
+<a id="LMS453528"></a>
+
+#### 39 Interests register
+
+The incorporation’s interests register must be kept in a physical or an electronic form, and made available, in accordance with [section 274B](../../../act/public/1993/4-te-ture-whenua-maori-act-1993.md#LMS450394) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 39: inserted, on 6 February 2021, by [section 103](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313352) of Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51).
+
+</details>
+
 <a id="DLM189082"></a>
 
 ## Schedule 2 Forms
@@ -802,6 +814,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture Whenua Maori (Succession, Dispute Resolution, and Related Matters) Amendment Act 2020 (2020 No 51): [section 103](../../../act/public/2020/51-te-ture-whenua-maori-succession-dispute-resolution-and-related-matters.md#LMS313352)
 
 Māori Purposes Act 2017 (2017 No 18): [section 26](../../../act/public/2017/18-maori-purposes-act-2017.md#DLM6982937)
 
