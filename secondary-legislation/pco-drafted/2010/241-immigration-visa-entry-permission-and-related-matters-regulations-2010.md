@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2020-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2021-02-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2020
+**Version as at:** 8 February 2021
 
 Anand Satyanand, Governor-General
 
@@ -488,11 +488,11 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 (2) In this regulation, **dependent child**, in relation to a person, means a child who is totally or substantially reliant on the person or the person’s spouse or partner for financial support, regardless of whether the child lives with the person or the person’s spouse or partner (or both).
 
-(3) The period of the suspension under this regulation starts on 10 August 2020 and ends at the close of 8 February 2021.
+(3) The period of the suspension under this regulation starts on 10 August 2020 and ends at the close of 7 May 2021.
 
-(4) This regulation is revoked at the close of 8 February 2021.
+(4) This regulation is revoked at the close of 7 May 2021.
 
-2021-02-09
+2021-05-08
 
 [Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010](#DLM3148100)
 
@@ -503,8 +503,8 @@ Revocation of regulation 9A. See regulation 9A(4).
 - Regulation 9A: inserted, on 10 August 2020, by [regulation 5](../2020/173-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS376152) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations 2020 (LI 2020/173).
 - Regulation 9A(1)(aa): replaced, on 18 December 2020, by [regulation 4(1)](../2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS432796) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020 (LI 2020/323).
 - Regulation 9A(1A): inserted, on 9 November 2020, by [regulation 6(2)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
-- Regulation 9A(3): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
-- Regulation 9A(4): amended, on 9 November 2020, by [regulation 6(3)](../2020/277-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS409407) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 2) 2020 (LI 2020/277).
+- Regulation 9A(3): amended, on 8 February 2021, by [regulation 4(2)](../2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS432796) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020 (LI 2020/323).
+- Regulation 9A(4): amended, on 8 February 2021, by [regulation 4(2)](../2020/323-immigration-visa-entry-permission-and-related-matters-amendment-covid.md#LMS432796) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment (COVID-19—Applications and Fees) Regulations (No 3) 2020 (LI 2020/323).
 
 </details>
 
