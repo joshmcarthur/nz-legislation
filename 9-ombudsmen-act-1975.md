@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 9 February 2021
 
 **Assent:** 26 June 1975
 
@@ -1390,6 +1390,8 @@ Medicines Classification Committee
 
 Medicines Review Committee
 
+Mental Health and Wellbeing Commission
+
 Meteorological Service of New Zealand Limited
 
 Mortality review committees
@@ -1688,6 +1690,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Maritime Safety Authority of New Zealand: repealed, on 1 July 2005, by [section 11(3)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322600) of the Maritime Transport Amendment Act 2004 (2004 No 98).
 - Schedule 1 Part 2 Medicines Classification Committee: inserted, on 1 August 1984, by [section 113(a)](../1981/118-medicines-act-1981.md#DLM56594) of the Medicines Act 1981 (1981 No 118).
 - Schedule 1 Part 2 Medicines Review Committee: inserted, on 1 August 1984, by [section 113(a)](../1981/118-medicines-act-1981.md#DLM56594) of the Medicines Act 1981 (1981 No 118).
+- Schedule 1 Part 2 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 1 Part 2 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Part 2 Meridian Energy Limited: repealed, on 30 August 2013, by [section 6(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326323) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 1 Part 2 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 3](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165477) of the State-Owned Enterprises Order 1992 (SR 1992/181).
@@ -2169,6 +2172,8 @@ Public Service Act 2020 (2020 No 40): [sections 113–116](../2020/40-public-ser
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
 New Zealand Māori Arts and Crafts Institute Vesting Act 2020 (2020 No 37): [section 17(b)](../2020/37-new-zealand-maori-arts-and-crafts-institute-vesting-act-2020.md#LMS119052)
+
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
