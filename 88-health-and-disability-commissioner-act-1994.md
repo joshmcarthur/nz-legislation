@@ -9,9 +9,9 @@ assent: "1994-10-20"
 
 # Health and Disability Commissioner Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/88-health-and-disability-commissioner-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/88/en/2021-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 9 February 2021
 
 **Assent:** 20 October 1994
 
@@ -291,15 +291,15 @@ In exercising or performing any power or function under this Act, every person m
 
 <a id="DLM333901"></a>
 
-#### 9 Deputy Commissioners and Mental Health Commissioner
+#### 9 Deputy Commissioners
 
 (1) One or more Deputy Health and Disability Commissioners may be appointed in the same way as the Commissioner is appointed, except that the Minister must consult the Commissioner before recommending a person for appointment as a Deputy Commissioner.
 
 (1A) [Part 2](../2004/115-crown-entities-act-2004.md#DLM329924) of the Crown Entities Act 2004 (except [section 46](../2004/115-crown-entities-act-2004.md#DLM329973)) applies to the appointment and removal of a Deputy Health and Disability Commissioner in the same manner as it applies to the appointment and removal of the Commissioner.
 
-(2) A person may be appointed as the Mental Health Commissioner in the same way as the Commissioner is appointed, except that the Minister must consult the Commissioner before recommending a person for appointment as the Mental Health Commissioner.
+(2) *\[Repealed\]*
 
-(3) A person who is a Deputy Commissioner or the Mental Health Commissioner has any powers, duties, and functions that—
+(3) A person who is a Deputy Commissioner has any powers, duties, and functions that—
 
 - (a) the Commissioner delegates to him or her under [section 68(3A)](#DLM334150); and
 - (b) he or she may exercise and perform under subsection (4).
@@ -312,7 +312,10 @@ In exercising or performing any power or function under this Act, every person m
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 July 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+- Section 9 heading: amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 9(1A): inserted, on 5 December 2013, by [section 4](../2013/120-health-and-disability-commissioner-amendment-act-2013.md#DLM5622508) of the Health and Disability Commissioner Amendment Act 2013 (2013 No 120).
+- Section 9(2): repealed, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
+- Section 9(3): amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
 </details>
 
@@ -402,7 +405,7 @@ In exercising or performing any power or function under this Act, every person m
 - (k) to report to the Minister from time to time on the need for, or desirability of, legislative, administrative, or other action to give protection or better protection to the rights of health consumers or disability services consumers or both:
 - (l) to receive and invite representations from members of the public and from any other body, organisation, or agency on matters relating to the rights of health consumers or disability services consumers or both:
 - (m) to gather such information as in the Commissioner’s opinion will assist the Commissioner in carrying out the Commissioner’s functions under this Act:
-- (ma) to monitor mental health and addiction services and to advocate improvements to those services:
+- (ma) *\[Repealed\]*
 - (n) *\[Repealed\]*
 - (o) to perform such functions as the Commissioner is for the time being directed to perform by the Minister in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004:
 - (p) to exercise and perform such other functions, powers, and duties as are conferred or imposed on the Commissioner by or under this Act or any other enactment.
@@ -427,7 +430,7 @@ In exercising or performing any power or function under this Act, every person m
 - Section 14(1)(da): inserted, on 18 September 2004, by [section 7(2)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206886) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 14(1)(e): amended, on 18 September 2004, by [section 7(3)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206886) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
 - Section 14(1)(g): amended, on 18 September 2004, by [section 7(4)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM206886) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Section 14(1)(ma): inserted, on 1 July 2012, by [section 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+- Section 14(1)(ma): repealed, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 14(1)(n): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(1)(o): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 14(2)(b): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003 (2003 No 121).
@@ -568,12 +571,13 @@ review the Code, or any part of the Code, and make recommendations to the Minist
 Without limiting [section 14(2)](#DLM333915), the Commissioner shall, in carrying out the requirements of [sections 19](#DLM333933) and [21](#DLM333935), consult with, and invite submissions from, such persons, bodies, organisations, and agencies, including—
 
 - (a) representatives of health consumers, disability services consumers, health care providers, and disability services providers; and
-- (b) the Ombudsmen, the Human Rights Commission, the Privacy Commissioner, the Children’s Commissioner, and the Director of Mental Health,—
+- (b) the Ombudsmen, the Human Rights Commission, the Privacy Commissioner, the Children’s Commissioner, the Mental Health and Wellbeing Commission, and the Director of Mental Health,—
 
 as the Commissioner considers necessary to ensure that a wide range of views is available to the Commissioner to assist in the preparation and review of the Code of Health and Disability Services Consumers’ Rights.
 
 <details><summary>Amendment history</summary>
 
+- Section 23(b): amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Section 23(b): amended, on 26 November 2003, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children’s Commissioner Act 2003 (2003 No 121).
 - Section 23(b): amended, on 1 January 2002, by [section 71(1)](../2001/96-human-rights-amendment-act-2001.md#DLM122581) of the Human Rights Amendment Act 2001 (2001 No 96).
 
@@ -1598,7 +1602,7 @@ The Commissioner shall not, in any report or recommendation made or published un
 
 (1) *\[Repealed\]*
 
-(2) The Commissioner may not delegate to any person other than a Deputy Commissioner or the Mental Health Commissioner—
+(2) The Commissioner may not delegate to any person other than a Deputy Commissioner—
 
 - (a) *\[Repealed\]*
 - (b) the functions of the Commissioner under [Part 2](#DLM333932); or
@@ -1626,8 +1630,8 @@ The Commissioner shall not, in any report or recommendation made or published un
 <details><summary>Amendment history</summary>
 
 - Section 68(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 68(2): amended, on 1 July 2012, by [section 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
-- Section 68(2): amended (with effect on 25 January 2005), on 20 September 2007, by[section 5](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968331)of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
+- Section 68(2): amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
+- Section 68(2): amended (with effect on 25 January 2005), on 20 September 2007, by [section 5](../2007/62-health-and-disability-commissioner-amendment-act-2007.md#DLM968331)of the Health and Disability Commissioner Amendment Act 2007 (2007 No 62).
 - Section 68(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(2)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 68(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -1931,14 +1935,14 @@ Psychologists Act 1981
 
 (4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), in accordance with subclause (2), to a person who holds office as the Commissioner or, as the case may be, is in the service of the Commissioner as an employee and (in either case) is a contributor to the Government Superannuation Fund, the term **controlling authority**, in relation to any such person, means the Commissioner.
 
-(5) For the purposes of this clause, **Commissioner** includes any Deputy Commissioner or the Mental Health Commissioner.
+(5) For the purposes of this clause, **Commissioner** includes any Deputy Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 2 clause 4(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 clause 4(1): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 2 clause 4(5): added, on 18 September 2004, by [section 21(2)](../2003/49-health-and-disability-commissioner-amendment-act-2003.md#DLM207421) of the Health and Disability Commissioner Amendment Act 2003 (2003 No 49).
-- Schedule 2 clause 4(5): amended, on 1 July 2012, by [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
+- Schedule 2 clause 4(5): amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 
 </details>
 
@@ -2061,6 +2065,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
+
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
