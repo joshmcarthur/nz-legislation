@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2021-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 9 February 2021
 
 **Assent:** 17 December 1982
 
@@ -1682,6 +1682,8 @@ Law Commission
 
 Māori Television Service and every subsidiary of the Māori Television Service (if any)
 
+Mental Health and Wellbeing Commission
+
 Meteorological Service of New Zealand Limited
 
 New Zealand Council for Educational Research
@@ -1828,6 +1830,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Maternal Deaths Assessment Committee: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
 - Schedule 1 Meat Export Prices Committee: repealed, on 12 December 1989, by section 12(1)(d) of the Meat Export Control Amendment Act 1989 (1989 No 132).
 - Schedule 1 Medical Research Council of New Zealand: repealed, on 1 October 1990, by [section 58(2)](../1990/68-health-research-council-act-1990.md#DLM213348) of the Health Research Council Act 1990 (1990 No 68).
+- Schedule 1 Mental Health and Wellbeing Commission: inserted, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of the Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 1 Mental Health Commission: repealed, on 1 July 2012, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 1 Meteorological Service of New Zealand Limited: inserted, on 30 June 1992, by [clause 4](../../../secondary-legislation/pco-drafted/1992/181-state-owned-enterprises-order-1992.md#DLM165478) of the State-Owned Enterprises Order 1992 (SR 1992/181).
 - Schedule 1 National Council of Adult Education: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/384-official-information-first-schedule-order-2002.md#DLM171038) of the Official Information (First Schedule) Order 2002 (SR 2002/384).
@@ -2021,6 +2024,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Public Service Act 2020 (2020 No 40): [sections 111](../2020/40-public-service-act-2020.md#LMS358148), [135](../2020/40-public-service-act-2020.md#LMS176959)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
+
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
