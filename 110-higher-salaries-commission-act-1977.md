@@ -9,9 +9,9 @@ assent: "1977-12-23"
 
 # Remuneration Authority Act 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2021-01-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/110-higher-salaries-commission-act-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1977/110-higher-salaries-commission-act-1977.md) · [Official version](https://www.legislation.govt.nz/act/public/1977/110/en/2021-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 January 2021
+**Version as at:** 9 February 2021
 
 **Former title:** Higher Salaries Commission Act 1977
 
@@ -1269,6 +1269,8 @@ The Commissioners of Intelligence Warrants
 
 The Controller and Auditor-General and the Deputy Controller and Auditor-General
 
+The Deputy Health and Disability Commissioners
+
 The Health and Disability Commissioner
 
 The Inspector-General of Intelligence and Security and the Deputy Inspector-General of Intelligence and Security
@@ -1293,6 +1295,8 @@ The members of the Independent Police Conduct Authority
 
 The members of the Law Commission
 
+The members of the Mental Health and Wellbeing Commission
+
 The members of the Sports Tribunal of New Zealand
 
 The members of the Takeovers Panel
@@ -1300,8 +1304,6 @@ The members of the Takeovers Panel
 The members of the Transport Accident Investigation Commission
 
 The members of the Waitangi Tribunal
-
-The Mental Health Commissioner and the Deputy Health and Disability Commissioners
 
 The Ombudsmen (including the Chief Ombudsman)
 
@@ -1326,13 +1328,13 @@ The Solicitor-General
 <details><summary>Amendment history</summary>
 
 - Schedule 4 heading: amended, on 1 April 2003, by [section 3(2)](../2002/54-remuneration-authority-members-of-parliament-amendment-act-2002.md#DLM167442) of the Remuneration Authority (Members of Parliament) Amendment Act 2002 (2002 No 54).
+- Schedule 4: amended, on 9 February 2021, by [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195) of Mental Health and Wellbeing Commission Act 2020 (2020 No 32).
 - Schedule 4: amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 4: amended, on 13 January 2020, by [section 10(2)](../2019/63-regulatory-systems-workforce-amendment-act-2019.md#LMS83688) of the Regulatory Systems (Workforce) Amendment Act 2019 (2019 No 63).
 - Schedule 4: amended, on 14 November 2019, by [section 12](../2019/61-climate-change-response-zero-carbon-amendment-act-2019.md#LMS183854) of the Climate Change Response (Zero Carbon) Amendment Act 2019 (2019 No 61).
 - Schedule 4: amended, on 24 October 2019, by [section 106](../2019/56-statutes-amendment-act-2019.md#LMS168547) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 4: amended, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Schedule 4: amended, on 28 September 2017, by [section 326](../2017/10-intelligence-and-security-act-2017.md#DLM7119093) of the Intelligence and Security Act 2017 (2017 No 10).
-- Schedule 4: amended, on 1 July 2012, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md) of the Mental Health Commission Amendment Act 2012 (2012 No 42).
 - Schedule 4: amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Schedule 4: amended, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Schedule 4: amended, on 8 December 2009, by [section 12(a)](../2009/65-remuneration-authority-amendment-act-2009.md#DLM2337721) of the Remuneration Authority Amendment Act 2009 (2009 No 65).
@@ -1510,6 +1512,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
+Mental Health and Wellbeing Commission Act 2020 (2020 No 32): [section 18](../2020/32-mental-health-and-wellbeing-commission-act-2020.md#LMS281195)
+
 Resource Management Amendment Act 2020 (2020 No 30): [section 109](../2020/30-resource-management-amendment-act-2020.md#LMS259278)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2019 (2019 No 83): [Part 1](../2019/83-remuneration-authority-members-of-parliament-remuneration-amendment-act-2019.md#LMS224005)
@@ -1537,8 +1541,6 @@ Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [sectio
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
-
-Mental Health Commission Amendment Act 2012 (2012 No 42): [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/42-mental-health-commission-amendment-act-2012.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
