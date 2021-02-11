@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Public and Community Housing Management Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 February 2021
 
 **Former title:** Housing Restructuring and Tenancy Matters Act 1992
 
@@ -1709,7 +1709,7 @@ In this Part, unless the context otherwise requires,—
 
 (4) Kāinga Ora–Homes and Communities must change the rent charged following receipt of a notification from the agency unless, in the opinion of Kāinga Ora–Homes and Communities, it would not result in a material difference to the rent charged for the housing concerned.
 
-(5) [Section 24(1)(c) to (h) and 24(1A) and (2)](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+(5) [Section 24(1)(c) to (h) and 24(1A)](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 (6) Amounts recoverable under subsection (3) are not rent in arrear for the purpose of the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
 
@@ -1736,6 +1736,7 @@ The agency is entitled to recover from Mary, as a debt due to the Crown, the dif
 - Section 74(1)(c): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 74(2): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 - Section 74(4): amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
+- Section 74(5): amended, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 74 example: amended, on 1 October 2019, by [section 32](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191135) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -2321,7 +2322,7 @@ In this Part, unless the context otherwise requires,—
 
 (4) A registered community housing provider must change the rent charged following receipt of a notification from the agency unless, in the provider’s opinion, it would not result in a material difference to the rent charged for the housing concerned.
 
-(5) [Section 24(1)(c) to (h) and 24(1A) and (2)](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
+(5) [Section 24(1)(c) to (h) and 24(1A)](../1986/120-residential-tenancies-act-1986.md#DLM95057) of the Residential Tenancies Act 1986 do not apply to the increase in rent.
 
 (6) Amounts recoverable under subsection (2) are not rent in arrear for the purposes of the [Residential Tenancies Act 1986](../1986/120-residential-tenancies-act-1986.md#DLM94277).
 
@@ -2343,6 +2344,7 @@ The agency is entitled to recover from Mary, as a debt due to the Crown, the dif
 <details><summary>Amendment history</summary>
 
 - Section 94: inserted, on 14 April 2014, by [section 21](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200723) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 94(5): amended, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -5717,6 +5719,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
