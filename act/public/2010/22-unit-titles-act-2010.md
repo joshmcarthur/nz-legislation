@@ -9,9 +9,9 @@ assent: "2010-04-19"
 
 # Unit Titles Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/22-unit-titles-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/22-unit-titles-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/22-unit-titles-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/22/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 11 February 2021
 
 **Assent:** 19 April 2010
 
@@ -2072,11 +2072,11 @@ An owner of a principal unit—
 
 1972 No 15 [Schedule 2 cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/15-unit-titles-act-1972.md)
 
-2021-06-14
+2022-03-13
 
 [Unit Titles Act 2010](#DLM1160400)
 
-Subclauses (3), (4), and (5) are repealed immediately after the expiry of the 12-week period that starts on the date of the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020, until 22 March 2021.
+Subclauses (3), (4), and (5) are repealed immediately after the expiry of the 12-week period that starts on the date of the expiry or revocation of The Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368), UNLESS an earlier expiry or revocation date is notified; OR the notice is renewed (under section 7 of the Epidemic Preparedness Act 2006). Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) on 19 September 2021, until 19 December 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -3610,8 +3610,11 @@ The owner of a future development unit in a unit title development to which this
 
 - (a) [section 77](../1986/120-residential-tenancies-act-1986.md#DLM95578) (which relates to the Tribunal’s jurisdiction):
 - (aa) [section 78A](../1986/120-residential-tenancies-act-1986.md#LMS246412) (which relates to orders of the Tribunal relating to unlawful residential premises):
+- (ab) [section 95A(1), (2), (3), and (6)](../1986/120-residential-tenancies-act-1986.md#LMS453079) (which relates to orders of the Tribunal for suppression of a party’s name or identifying particulars):
 - (b) [section 106](../1986/120-residential-tenancies-act-1986.md#DLM95929) (which relates to the enforcement of possession orders):
-- (c) [section 109](../1986/120-residential-tenancies-act-1986.md#DLM95936) (which relates to unlawful acts and claims for exemplary damages).
+- (ba) [section 108(2B)](../1986/120-residential-tenancies-act-1986.md#DLM95933) (which relates to certain failures to comply with work orders):
+- (c) [section 109](../1986/120-residential-tenancies-act-1986.md#DLM95936) (which relates to unlawful acts and claims for exemplary damages):
+- (d) [sections 109B to 109E](../1986/120-residential-tenancies-act-1986.md#LMS453113) (which relate to pecuniary penalties).
 
 (2) Without limiting subsection (1), every reference in [Part 3](../1986/120-residential-tenancies-act-1986.md#DLM95545) of the Residential Tenancies Act 1986 to “this Act” is to be read as a reference to “the Unit Titles Act 2010”.
 
@@ -3624,6 +3627,9 @@ OIC (SR 2011/121) 2011-06-20
 <details><summary>Amendment history</summary>
 
 - Section 176(1)(aa): inserted, on 27 August 2019, by [section 25(2)](../2019/37-residential-tenancies-amendment-act-2019.md#DLM7247561) of the Residential Tenancies Amendment Act 2019 (2019 No 37).
+- Section 176(1)(ab): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 176(1)(ba): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Section 176(1)(d): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 
 </details>
 
@@ -5058,6 +5064,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
