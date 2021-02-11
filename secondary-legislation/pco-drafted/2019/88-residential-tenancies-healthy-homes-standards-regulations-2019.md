@@ -10,9 +10,9 @@ gazetted: "2019-05-14"
 
 # Residential Tenancies (Healthy Homes Standards) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2020-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/88-residential-tenancies-healthy-homes-standards-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/88/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2020
+**Version as at:** 11 February 2021
 
 Patsy Reddy, Governor-General
 
@@ -780,12 +780,12 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 
 #### 40 Documents to be retained by landlord
 
-(1) For the purposes of [section 123A(1)(ca](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6895256)) of the Act, a landlord must retain sufficient relevant records or documents as reasonably provide evidence of the landlord’s compliance with the healthy homes standards in relation to the tenancy.
+(1) For the purposes of [section 123A(1)(e)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6895256) of the Act, a landlord must retain sufficient relevant records or documents as reasonably provide evidence of the landlord’s compliance with the healthy homes standards in relation to the tenancy.
 
 (2) However, subclause (1)—
 
 - (a) only requires the landlord to retain records or documents that the landlord has possession of at the commencement of the tenancy or acquires possession of during the tenancy; and
-- (b) does not require the landlord to create or obtain a record or document merely for the purpose of retaining it for the purposes of [section 123A(1)(ca)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6895256).
+- (b) does not require the landlord to create or obtain a record or document merely for the purpose of retaining it for the purposes of [section 123A(1)(e)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6895256).
 
 (3) In this regulation,—
 
@@ -800,6 +800,13 @@ In relation to [regulations 25](#LMS154159) and [26](#LMS154197), the section 13
 - (e) certificates or other documents issued under or for the purposes of an enactment or a bylaw (for example, a code compliance certificate or building warrant of fitness under the [Building Act 2004](../../../act/public/2004/72-building-act-2004.md#DLM306035)):
 - (f) reports or other documents issued by a local authority (as defined in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002) in relation to the premises or tenancy building (for example, a land information memorandum (LIM) report):
 - (g) documents or records relating to the construction of, or work carried out at, the premises or tenancy building.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): amended, on 11 February 2021, by [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+- Regulation 40(2)(b): amended, on 11 February 2021, by [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
+
+</details>
 
 <a id="LMS168787"></a>
 
@@ -1366,5 +1373,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../../../act/public/2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
 [Residential Tenancies (Healthy Homes Standards) Amendment Regulations 2020](../2020/101-residential-tenancies-healthy-homes-standards-amendment-regulations-2020.md#LMS350748) (LI 2020/101)
