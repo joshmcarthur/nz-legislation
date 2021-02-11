@@ -9,9 +9,9 @@ assent: "1957-10-24"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 February 2021
 
 **Assent:** 24 October 1957
 
@@ -127,6 +127,7 @@ Title
 - (jca) [section 219](../2014/32-food-act-2014.md#DLM2996333) of the Food Act 2014; or
 - (jd) [section 125B](../1999/93-animal-products-act-1999.md#LMS19233) of the Animal Products Act 1999; or
 - (je) [section 96B](../2003/114-wine-act-2003.md#LMS20118) of the Wine Act 2003; or
+- (jea) [section 126C](../1986/120-residential-tenancies-act-1986.md#LMS453494) of the Residential Tenancies Act 1986; or
 - (jf) [section 30Q](../2002/40-climate-change-response-act-2002.md#LMS365106) of the Climate Change Response Act 2002; or
 - (jg) [section 89](../1990/108-smoke-free-environments-act-1990.md#LMS428806) of the Smokefree Environments and Regulated Products Act 1990; or
 - (k) any provision of any other Act providing for the use of the infringement notice procedure under [section 21](#DLM311346)
@@ -185,6 +186,7 @@ Title
 - Section 2(1) **infringement notice** paragraph (jca): inserted, on 2 March 2018, by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) **infringement notice** paragraph (jd): inserted, on 2 March 2018, by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
 - Section 2(1) **infringement notice** paragraph (je): inserted, on 2 March 2018, by [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 2(1) **infringement notice** paragraph (jea): inserted, on 11 February 2021, by [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976) of the Residential Tenancies Amendment Act 2020 (2020 No 59).
 - Section 2(1) **infringement notice** paragraph (jf): inserted, on 23 June 2020, by [section 279](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS146262) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
 - Section 2(1) **infringement notice** paragraph (jg): inserted, on 11 November 2020, by [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081) of the Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62).
 - Section 2(1) **infringement notice** paragraph (k): inserted, on 9 October 2006, by [section 4](../2006/13-summary-proceedings-amendment-act-2006.md#DLM372259) of the Summary Proceedings Amendment Act 2006 (2006 No 13).
@@ -7903,6 +7905,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Smokefree Environments and Regulated Products (Vaping) Amendment Act 2020 (2020 No 62): [section 30](../2020/62-smokefree-environments-and-regulated-products-vaping-amendment-act-2020.md#LMS314081)
+
+Residential Tenancies Amendment Act 2020 (2020 No 59): [section 82](../2020/59-residential-tenancies-amendment-act-2020.md#LMS298976)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
