@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 11 February 2021
 
 **Assent:** 28 September 2018
 
@@ -8336,6 +8336,18 @@ Regulations for the purposes of [section 444(2)(g)](#DLM6784017) may (without li
 
 1964 No 136 [ss 61H(3)–(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61HA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61IA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+2022-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/15-social-security-rates-of-benefits-and-allowances-order-2021.md)
+
+This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
+
+2022-07-01
+
+[Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2021](../../../secondary-legislation/pco-drafted/2021/16-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md#LMS453380)
+
+This order is deemed revoked on the close of 30 June 2022 unless confirmed prior to that date.
+
 ### Repeals and revocations
 
 <a id="DLM6784033"></a>
@@ -9674,15 +9686,6 @@ In this Act, unless the context otherwise requires,—
 
 **corresponding assistance** is defined in [clause 4](#DLM6784302) of Schedule 1 for the purposes of that clause
 
-**COVID-19 income relief payment** means all or a portion of a payment under the COVID-19 Income Relief Payment Programme
-
-**COVID-19 Income Relief Payment Programme** means—
-
-- (a) that programme as approved and established under [section 101](#DLM6783311); or
-- (b) if that programme is revoked, a programme—
-  - (i) also approved and established under [section 101](#DLM6783311); and
-  - (ii) that, with or without modification, replaces, or that corresponds to, that programme
-
 **CPI** is defined in [section 453(6)](#DLM6784028) for the purposes of section 453
 
 **custody in prison** is defined in [section 217(2)](#DLM6783577) for the purposes of sections 217 and [218](#DLM6783583)
@@ -10364,8 +10367,8 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 <details><summary>Amendment history</summary>
 
 - Schedule 2 **average ordinary time weekly earnings**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
-- Schedule 2 **COVID-19 income relief payment**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
-- Schedule 2 **COVID-19 Income Relief Payment Programme**: inserted, on 8 June 2020, by [section 4](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350339) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+- Schedule 2 **COVID-19 income relief payment**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
+- Schedule 2 **COVID-19 Income Relief Payment Programme**: repealed, on 11 February 2021, by [clause 80(2)](#LMS353711) of Schedule 1.
 - Schedule 2 **debtor’s payer** paragraph (c): replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **earner levies**: inserted, on 6 June 2019, by [section 11(1)](../2019/23-social-assistance-legislation-budget-2019-welfare-package-amendment-act-2019.md#LMS206313) of the Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (2019 No 23).
 - Schedule 2 **financially independent** paragraph (b)(ii): amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
@@ -10518,7 +10521,7 @@ A person’s income includes the following payments made to the person:
 
 A person’s income excludes the following payments:
 
-- (a) any benefit, grant, allowance, or concession received by the person under this Act (but *see* [clause 8A](#LMS353678)), [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
+- (a) any benefit, grant, allowance, or concession received by the person under this Act, [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014, or [Part 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM113985) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (b) any pension or allowance (other than weekly income compensation or weekly compensation) under the [Veterans’ Support Act 2014](../2014/56-veterans-support-act-2014.md#DLM5537772) received by any person because of the person’s own disablement:
 - (c) any surviving spouse or partner pension received by the person under [section 66](../2014/56-veterans-support-act-2014.md#DLM5537976) of the Veterans’ Support Act 2014:
 - (d) any, or any part of any, pension or other periodical allowance received by any person from the Government of any Commonwealth country (other than New Zealand) that MSD determines is analogous to a pension or allowance specified in paragraph (b) or (c):
@@ -10543,7 +10546,7 @@ A person’s income excludes the following payments:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 8(a): amended, on 8 June 2020, by [section 5(1)](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350341) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+- Schedule 3 clause 8(a): amended, on 11 February 2021, by [clause 80(3)](#LMS353711) of Schedule 1.
 - Schedule 3 clause 8(k): amended, on 1 October 2019, by [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136) of the Kāinga Ora–Homes and Communities Act 2019 (2019 No 50).
 
 </details>
@@ -10552,15 +10555,13 @@ A person’s income excludes the following payments:
 
 #### 8A Exception to exclusion in clause 8(a): income includes COVID-19 income relief payment
 
-(1) Despite [clause 8(a)](#DLM6784823), a person’s income includes a COVID-19 income relief payment received by the person.
-
-(2) However, a payment of that kind is not income of the person for the purposes of the COVID-19 Income Relief Payment Programme.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 8A: inserted, on 8 June 2020, by [section 5(2)](../2020/20-social-security-covid-19-income-relief-payment-to-be-income-amendment-act-2020.md#LMS350341) of the Social Security (COVID-19 Income Relief Payment to be Income) Amendment Act 2020 (2020 No 20).
+- Schedule 3 clause 8A: repealed, on 11 February 2021, by [clause 80(4)](#LMS353711) of Schedule 1.
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM6784824"></a>
 
@@ -14861,3 +14862,5 @@ Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (
 [Social Security (Winter Energy Payment) Amendment Act 2019](../2019/13-social-security-winter-energy-payment-amendment-act-2019.md#LMS165786) (2019 No 13)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): Part 1 [subpart 20](51-tribunals-powers-and-procedures-legislation-act-2018.md#LMS104718)
+
+Social Security Act 2018 (2018 No 32): Schedule 1 [clause 80](#LMS353711)
