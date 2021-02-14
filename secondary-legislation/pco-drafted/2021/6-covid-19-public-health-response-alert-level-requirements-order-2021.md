@@ -10,7 +10,7 @@ gazetted: "2021-02-14"
 
 # COVID-19 Public Health Response (Alert Level Requirements) Order 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/6/en/2021-02-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/6-covid-19-public-health-response-alert-level-requirements-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/6/en/2021-02-14B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 This order is made by the Minister for COVID-19 Response under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
 
@@ -494,7 +494,7 @@ LI 2020/231 [cl 9C](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - (m) to go to the person's principal home or place of residence (or intended principal home or place of residence) in New Zealand following—
   - (i) the completion of their period of isolation or quarantine under the Isolation and Quarantine Order or the Maritime Border Order; or
   - (ii) their arrival in New Zealand, if the Isolation and Quarantine Order and Maritime Border Order do not apply to the person on their arrival:
-- (n) to collect a person referred to in paragraph (n) for the purpose of accompanying them to their principal home or place of residence (or intended principal home or place of residence) in New Zealand:
+- (n) to collect a person referred to in paragraph (m) for the purpose of accompanying them to their principal home or place of residence (or intended principal home or place of residence) in New Zealand:
 
 **Accompanying tūpāpaku or deceased persons**
 
