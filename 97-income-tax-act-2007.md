@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2021-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 18 February 2021
 
 **Assent:** 1 November 2007
 
@@ -81376,6 +81376,7 @@ amount, beneficiary income, Commissioner, family scheme income, income year, pay
 - (i) a payment under an insurance contract, other than a payment for a loss of income:
 - (j) compensation for a loss other than a loss of income:
 - (jb) a loan made under the small business cashflow scheme:
+- (jc) a payment made under the COVID-19 resurgence support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994:
 - (k) lump sum compensation under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493):
 - (kb) a payment of a foster care allowance under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Oranga Tamariki Act 1989:
 - (kc) a payment under [section 386AAG](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223421) or [386B](../1989/24-children-young-persons-and-their-families-act-1989.md#LMS223757) of the Oranga Tamariki Act 1989:
@@ -81406,6 +81407,7 @@ assessable income, dispose, exempt income, family scheme income, income, income 
 - Section MB 13(2)(f): replaced (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 24 February 2016, by [section 210(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391800) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section MB 13(2)(g): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section MB 13(2)(jb): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section MB 13(2)(jc): inserted, on 18 February 2021, by [section 9](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452952) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section MB 13(2)(kb): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 123](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985894) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MB 13(2)(kb): amended, on 14 July 2017, by [section 149](../2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 - Section MB 13(2)(kc): inserted, on 1 July 2019, by [section 70](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175805) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
@@ -106847,6 +106849,7 @@ In this Act, unless the context requires otherwise,—
 - (c) exempt income under [section CW 8](#DLM1513142) (Money lent to government of New Zealand); or
 - (d) payable under a specified lease or a finance lease; or
 - (db) payable in relation to a loan made under the small business cashflow scheme; or
+- (dc) payable in relation to the repayment of a grant under the COVID-19 resurgence support payments scheme, as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994; or
 - (e) payable for bonus bonds or Post Office bonus bonds (as each of those terms is defined in [section 2](../1987/114-post-office-bank-act-1987.md#DLM118764) of the Post Office Bank Act 1987); or
 - (f) payable on an overpaid levy under [section 173](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102413) of the Accident Compensation Act 2001; or
 - (g) payable by the Commissioner under [section 84](../2006/40-kiwisaver-act-2006.md#DLM379063) of the KiwiSaver Act 2006
@@ -111384,6 +111387,7 @@ and **trustee** has a corresponding meaning and includes—
 - Section YA 1 **exempt ESS**: inserted, on 29 March 2018, by [section 243(28)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (c): amended, on 1 April 2020, by [section 243(29)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **exempt interest** paragraph (db): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section YA 1 **exempt interest** paragraph (dc): inserted, on 18 February 2021, by [section 11](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452955) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section YA 1 **exempt interest** paragraph (f): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **exemption certificate**: repealed, on 1 April 2019, by [section 243(30)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175498) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section YA 1 **existing business**: inserted, on 1 July 2010, by [section 557(65)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -135018,6 +135022,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 2](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452956)
 
 [Income Tax (Ngāpuhi Investment Fund Limited) Order 2020](../../../secondary-legislation/pco-drafted/2020/308-income-tax-ngapuhi-investment-fund-limited-order-2020.md#LMS433598) (LI 2020/308)
 
