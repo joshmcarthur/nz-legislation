@@ -9,9 +9,9 @@ assent: "2010-11-22"
 
 # Governor-General Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2017-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2021-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2017
+**Version as at:** 18 February 2021
 
 **Assent:** 22 November 2010
 
@@ -120,7 +120,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 6: $31,210 per annum is the allowance payable under this section (with effect on 1 October 2016), on 16 February 2017, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/10-governor-general-allowance-order-2017.md) of the Governor-General (Allowance) Order 2017 (LI 2017/10).
+- Section 6: $33,358 per annum is the allowance payable under this section (with effect on 1 October 2020), on 18 February 2021, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/10-governor-general-allowance-order-2021.md) of the Governor-General (Allowance) Order 2021 (LI 2021/10).
 - Section 6(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -421,7 +421,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Governor-General (Allowance) Order 2017 (LI 2017/10): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/10-governor-general-allowance-order-2017.md)
+Governor-General (Allowance) Order 2021 (LI 2021/10): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/10-governor-general-allowance-order-2021.md)
 
 District Court Act 2016 (2016 No 49): [section 261](../2016/49-district-court-act-2016.md#DLM6942680)
 
