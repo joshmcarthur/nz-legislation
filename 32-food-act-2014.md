@@ -9,9 +9,9 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2021-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 23 February 2021
 
 **Assent:** 6 June 2014
 
@@ -8693,7 +8693,7 @@ The chief executive must consult under [section 380](#DLM2996519) before issuing
 (3) However, despite the repeal of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md),—
 
 - (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act.
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act.
 
 (4) Each food sector will have an authorised period to make the transition from the requirements of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) to the new requirements of this Act. That period will start on the relevant appointed date and end on a date that the Governor-General, by Order in Council, may specify by regulations made under this Act. The effect of allowing an authorised transition period for each food sector is intended to provide food businesses across the entire food industry with a staggered and orderly transition to the new requirements of this Act.
 
@@ -8716,15 +8716,16 @@ LI 2015/310 2019-03-02
 
 1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
 
-2021-03-01
+2026-03-01
 
 [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
 
-continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act
+continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act
 
 <details><summary>Amendment history</summary>
 
 - Section 413(3): replaced, on 2 March 2018, by [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 413(3)(b): amended, on 23 February 2021, by [section 4](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344405) of the Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021 (2021 No 2).
 
 </details>
 
@@ -8827,7 +8828,7 @@ In this subpart, **Act's introductory period** means the period that—
 (3) Despite subsection (2),—
 
 - (a) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) and the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md) continue in force until the end of this Act’s introductory period unless revoked earlier by regulations made under this Act; and
-- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act; and
+- (b) the [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108) continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act; and
 - (c) the regulations continued by paragraph (a) or (b) may be amended as if the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) had not been repealed.
 
 2014-06-07
@@ -8848,16 +8849,17 @@ LI 2015/310 2019-03-02
 
 1 March 2016 appointed as start of “introductory period” (see s 415) by LI 2015/310, Schedule 1, cl 1(a). Regulations continue in force until close of 3 years after that date (see s 415(b)(i)).
 
-2021-03-01
+2026-03-01
 
 [Dietary Supplements Regulations 1985](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM102108)
 
-continue in force until 1 March 2021 unless revoked earlier by regulations made under this Act
+continue in force until 1 March 2026 unless revoked earlier by regulations made under this Act
 
 <details><summary>Amendment history</summary>
 
 - Section 420(2): 1 March 2016 appointed as the date for the purpose of commencing the repeals effected by that section, on 1 March 2016, by [clause 7](../../../secondary-legislation/pco-drafted/2015/310-food-regulations-2015.md#DLM6684163) of Schedule 1 of the Food Regulations 2015 (LI 2015/310).
 - Section 420(3): replaced, on 2 March 2018, by [section 51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/3-food-safety-law-reform-act-2018.md) of the Food Safety Law Reform Act 2018 (2018 No 3).
+- Section 420(3)(b): amended, on 23 February 2021, by [section 5](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344406) of the Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021 (2021 No 2).
 
 </details>
 
@@ -10873,11 +10875,11 @@ In this schedule, unless the context otherwise requires,—
 
 (7) This clause is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked.
 
-2021-05-22
+2022-02-19
 
 [Food Act 2014](#DLM2995802)
 
-Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires or is revoked. Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) on 22 December 2020.
+Clause 3A is repealed immediately after the expiry of the 2-month period that starts on the date on which the Epidemic Preparedness (COVID-19) Notice 2020 (gazette notice 2020-go1368) expires or is revoked. Renewed by Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) until 19 December 2021.
 
 <details><summary>Amendment history</summary>
 
@@ -12077,6 +12079,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Food (Continuation of Dietary Supplements Regulations) Amendment Act 2021](../2021/2-food-continuation-of-dietary-supplements-regulations-amendment-act-2021.md#LMS344396) (2021 No 2)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
