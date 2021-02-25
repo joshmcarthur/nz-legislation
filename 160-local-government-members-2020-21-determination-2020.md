@@ -10,9 +10,9 @@ gazetted: "2020-07-16"
 
 # Local Government Members (2020/21) Determination 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2020-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/160-local-government-members-2020-21-determination-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/160/en/2021-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2020
+**Version as at:** 25 February 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -160,7 +160,7 @@ In this determination, **hearing time** means the time spent on any of the follo
 
 (4) If a motor vehicle is provided to a mayor or regional council chairperson for partial private use or full private use,—
 
-- (a) the annual remuneration payable to the mayor or regional council chairperson under the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md)  must be adjusted by the local authority in accordance with subclause (5) or (6) (as applicable); and
+- (a) the annual remuneration payable to the mayor or regional council chairperson under the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/135-local-government-members-2019-20-determination-2019.md) must be adjusted by the local authority in accordance with subclause (5) or (6) (as applicable); and
 - (b) the adjustment must take effect on and from—
   - (i) the date of commencement of this determination (in the case of a motor vehicle provided to the person before that date); or
   - (ii) the date of provision of the motor vehicle to the person (in the case of a motor vehicle provided during the determination term).
@@ -556,8 +556,7 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 | --- | --- |
 | Mayor | 121,500 |
 | Deputy Mayor | 57,502 |
-| Standing Committee (5) | 43,000 |
-| Councillor (with no additional responsibilities) (3) | 35,118 |
+| Councillor (with no additional responsibilities) (8) | 40,044 |
 | Councillor (Minimum Allowable Remuneration) | 25,047 |
 
 <a id="LMS372885"></a>
@@ -1676,12 +1675,13 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 | Mayor | 152,500 |
 | Deputy Mayor, Chair—Planning and Strategy Committee, and Chair—Hearings Committee | 80,524 |
 | Chair—Finance and Audit Committee and Chair—Chief Executive’s Performance Review Panel | 57,458 |
-| Chair—Economic Development Committee and Chair—Play, Recreation and Sport Committee | 54,134 |
 | Chair—Infrastructure Committee | 54,134 |
 | Chair—Arts, Culture and Heritage Committee | 50,810 |
 | Chair—Community Development | 50,810 |
+| Chair—Economic Development Committee | 50,810 |
 | Chair—Environmental Sustainability Committee | 50,810 |
-| Councillor (with no additional responsibilities) (8) | 47,486 |
+| Chair—Play, Recreation and Sport Committee | 50,810 |
+| Councillor (with no additional responsibilities) (7) | 47,486 |
 | Councillor (Minimum Allowable Remuneration) | 43,067 |
 
 <a id="LMS373091"></a>
@@ -2670,6 +2670,8 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 
 <details><summary>Amendment history</summary>
 
+- Schedule Part 2 Ashburton District Council: amended (with effect on 1 January 2021), on 25 February 2021, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
+- Schedule Part 2 Ashburton District Council: amended (with effect on 1 January 2021), on 25 February 2021, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
 - Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
 - Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
 - Schedule Part 2 Hurunui District Council: amended (with effect on 1 July 2020), on 3 September 2020, by [clause 7(1)(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
@@ -2682,12 +2684,14 @@ The [Local Government Members (2019/20) Determination 2019](https://github.com/j
 - Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(c)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
 - Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
 - Schedule Part 2 Otorohanga District Council: amended (with effect on 22 July 2020), on 3 September 2020, by [clause 7(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/237-local-government-members-2020-21-amendment-determination-2020.md) of the Local Government Members (2020/21) Amendment Determination 2020 (LI 2020/237).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 22 December 2020), on 25 February 2021, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 22 December 2020), on 25 February 2021, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 22 December 2020), on 25 February 2021, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
+- Schedule Part 2 Palmerston North City Council: amended (with effect on 22 December 2020), on 25 February 2021, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) of the Local Government Members (2020/21) Amendment Determination 2021 (LI 2021/14).
 - Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(4)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
 - Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
 - Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
-- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
 - Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
-- Schedule Part 2 Palmerston North City Council: amended (with effect on 1 November 2020), on 26 November 2020, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) of the Local Government Members (2020/21) Amendment Determination (No 2) 2020 (LI 2020/292).
 
 </details>
 
@@ -2707,6 +2711,7 @@ Len Cook,<br>Member.
 
 - **Local Government Members (2020/21) Amendment Determination 2020**
 - **Local Government Members (2020/21) Amendment Determination (No 2) 2020**
+- **Local Government Members (2020/21) Amendment Determination 2021**
 
 **This memorandum is not part of the determination, but is intended to indicate its general effect.**
 
@@ -2824,6 +2829,7 @@ However, if a council has delegated significant powers and functions to its comm
 
 - **Local Government Members (2020/21) Amendment Determination 2020**
 - **Local Government Members (2020/21) Amendment Determination (No 2) 2020**
+- **Local Government Members (2020/21) Amendment Determination 2021**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -2844,6 +2850,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Members (2020/21) Amendment Determination 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/14-local-government-members-2020-21-amendment-determination-2021.md) (LI 2021/14)
 
 [Local Government Members (2020/21) Amendment Determination (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/292-local-government-members-2020-21-amendment-determination-no-2-2020.md) (LI 2020/292)
 
