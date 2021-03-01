@@ -10,9 +10,9 @@ gazetted: "2016-03-24"
 
 # Parental Leave and Employment Protection Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2020-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/68-parental-leave-and-employment-protection-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/68/en/2021-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2020
+**Version as at:** 1 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -74,9 +74,13 @@ These regulations apply to a person who applies for parental leave or for a pare
 
 **parental leave payment threshold test** has the meaning given to it in [section 2BA(4)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810651) of the Act
 
-**tax advisor** has the meaning given to it in [section 20B(4)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994.
-
 (2) Any other term or expression defined in the Act and used, but not defined, in these regulations has the same meaning as it has in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **tax advisor**: revoked, on 1 March 2021, by [regulation 4](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448774) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781019"></a>
 
@@ -121,26 +125,22 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 #### 8 Manner in which application for parental leave payment must be made
 
-(1) An application for a parental leave payment must be made by—
+(1) An application for a parental leave payment must be made by the applicant providing the information and documentation required by these regulations to the Commissioner of Inland Revenue—
 
-- (a) providing the information and documentation required by these regulations, in writing, on the form provided by the Commissioner of Inland Revenue for the purpose; and
-- (b) sending the form to the address specified on the form.
+- (a) through an online application process provided by the Commissioner for that purpose; or
+- (b) by telephone to the Commissioner.
 
-(2) The application must be signed by—
+(2) An applicant who makes an application by telephone to the Commissioner, and who is required to provide documentation to the Commissioner, may provide the documentation by—
 
-**Applications by employees**
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose.
 
-- (a) the applicant and his or her employer, if the application—
-  - (i) is made by a person who qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for a single employer; and
-  - (ii) relies on income from that employer only for the purpose of establishing the amount of parental leave payment; or
-- (b) the applicant and a person authorised to take statutory declarations under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), if the application—
-  - (i) is made by a person who qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for more than 1 employer; or
-  - (ii) relies on income from more than 1 employer for the purpose of establishing the amount of parental leave payment; or
+<details><summary>Amendment history</summary>
 
-**Applications by self-employed persons**
+- Regulation 8: replaced, on 1 March 2021, by [regulation 5](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448776) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 
-- (c) the applicant and his or her chartered accountant or tax advisor, if the application is made by a self-employed person who has a chartered accountant or tax advisor; or
-- (d) the applicant and a person authorised to take statutory declarations under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), if the application is made by a self-employed person who does not have a chartered accountant or a tax advisor.
+</details>
 
 <a id="DLM6781024"></a>
 
@@ -153,15 +153,13 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 (2) A biological mother who applies for a parental leave payment must—
 
 - (a) specify the following personal details on her application:
-  - (i) her name, IRD number, and postal address; and
+  - (i) her name and IRD number; and
   - (ii) her tax code; and
   - (iii) the birth date of the child or the expected date of delivery of the child; and
   - (iv) the start date of her parental leave payment period; and
   - (v) the end date of her parental leave payment period, if she intends to take less than 26 weeks of the parental leave payment; and
   - (vi) the particulars of a bank account into which the payment may be made; and
-- (b) provide—
-  - (i) a statement that the information given under paragraph (a) is correct; and
-  - (ii) an acknowledgement that she elects to receive a parental leave payment instead of the parental tax credit and that she understands that she and her spouse or partner lose their entitlement to the parental tax credit by receiving a parental leave payment.
+- (b) confirm that the information included in the application is correct.
 
 **Document that must be provided**
 
@@ -179,7 +177,9 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(2)(a)(i): replaced, on 1 March 2021, by [regulation 6(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448777) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 - Regulation 9(2)(a)(v): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 9(2)(b): replaced, on 1 March 2021, by [regulation 6(2)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448777) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 
 </details>
 
@@ -194,14 +194,12 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 (2) A primary carer, other than the biological mother, must—
 
 - (a) specify the following personal details on his or her application:
-  - (i) his or her name, IRD number, and postal address; and
+  - (i) his or her name and IRD number; and
   - (ii) his or her tax code; and
   - (iii) the start date of the person’s parental leave payment period (being the date on which the person first became the primary carer in respect of the child); and
   - (iv) the end date of the person’s parental leave payment period, if the person intends to take less than 26 weeks of the parental leave payment; and
   - (v) the particulars of a bank account into which the payment may be made; and
-- (b) provide—
-  - (i) a statement that the information given under paragraph (a) is correct; and
-  - (ii) an acknowledgement that the person elects to receive a parental leave payment instead of the parental tax credit and understands that he or she and his or her spouse or partner lose their entitlement to the parental tax credit by receiving a parental leave payment.
+- (b) confirm that the information included in the application is correct.
 
 **Document that must be provided**
 
@@ -220,7 +218,9 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(2)(a)(i): replaced, on 1 March 2021, by [regulation 7(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448778) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 - Regulation 10(2)(a)(iv): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 10(2)(b): replaced, on 1 March 2021, by [regulation 7(2)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448778) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 - Regulation 10(3)(b): amended, on 14 July 2017, by [section 149](../../../act/public/2017/31-children-young-persons-and-their-families-oranga-tamariki-legislation-act-2017.md#DLM7287401) of the Children, Young Persons, and Their Families (Oranga Tamariki) Legislation Act 2017 (2017 No 31).
 
 </details>
@@ -237,17 +237,20 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 (2) The employee must provide a statement that he or she will notify the Commissioner of Inland Revenue if he or she works for more than the number of keeping-in-touch hours permitted under [section 71CE](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6809288) of the Act during the period for which the employee receives a parental leave payment.
 
-(3) The employee must also provide the following, which must be verified in accordance with subclause (4):
+(3) The employee must also provide—
 
 - (a) a statement that the employee meets the parental leave payment threshold test; and
-- (b) details of the employee’s ordinary weekly pay or average weekly income from work (whichever is the greater).
+- (b) details of the employee’s ordinary weekly pay (calculated in accordance with [section 71C](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121514) of the Act) or average weekly income from work (calculated in accordance with [section 71CAA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810670) of the Act), whichever is the greater; and
+- (c) the name of their employer or, if the employee has more than 1 employer, each of their employers.
 
-(4) If the employee—
+(4) *\[Revoked\]*
 
-- (a) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for a single employer, and relies on income from that employer only for the purpose of establishing the amount of the parental leave payment, the following information must be provided by that employer:
-  - (i) the employer’s name, IRD number, and postal address; and
-  - (ii) a statement by the employer as to whether the statement and details provided in accordance with subclause (3) are correct:
-- (b) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for more than 1 employer, or relies on income from more than 1 employer for the purpose of establishing the amount of the parental leave payment, the employee must provide a declaration in accordance with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) in [form 3](#DLM6781047) of Schedule 2.
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): replaced, on 1 March 2021, by [regulation 8(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448779) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 11(4): revoked, on 1 March 2021, by [regulation 8(2)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448779) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781027"></a>
 
@@ -264,10 +267,14 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (a) a statement that he or she—
   - (i) meets the parental leave payment threshold test; and
   - (ii) will notify the Commissioner of Inland Revenue if he or she returns to work (otherwise than as permitted under [section 71CD](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121547) of the Act); and
-- (b) details of the self-employed person’s average weekly income from work over a 6-month or 12-month period (calculated in accordance with [section 71CBA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810672) of the Act); and
-- (c) either—
-  - (i) a statement and declaration by a chartered accountant or a tax advisor in respect of the self-employed person in [form 4](#DLM6781048) of Schedule 2; or
-  - (ii) if the self-employed person does not have a chartered accountant or a tax advisor, a declaration made by the self-employed person in accordance with the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), in [form 3](#DLM6781047) of Schedule 2.
+- (b) details of the self-employed person’s average weekly income from work over a 6-month or 12-month period (calculated in accordance with [section 71CBA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810672) of the Act).
+- (c) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2)(c): revoked, on 1 March 2021, by [regulation 9](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448780) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 ### Applications for transfer of or succession to paid parental leave entitlements
 
@@ -275,56 +282,96 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 #### 13 Manner in which application for transfer of parental leave payment must be made
 
-(1) This regulation applies if a person (the **transferee**) applies to receive a transfer of all or part of his or her spouse or partner’s entitlement to a parental leave payment under [section 71E](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121559) of the Act.
+**Application for transfer**
 
-(2) The application must be made by—
+(1) This regulation applies if an eligible employee or an eligible self-employed person (the **transferor**) applies to transfer all or part of the transferor’s entitlement to a parental leave payment to the transferor’s spouse or partner (the **transferee**) under [section 71E](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121559) of the Act.
 
-- (a) providing the information and documentation required by these regulations, in writing, on the form provided by the Commissioner of Inland Revenue for the purpose; and
-- (b) sending the form to the address specified on the form.
+(2) The transferor must make the application by providing the information and documentation required by these regulations to the Commissioner of Inland Revenue—
 
-(3) The application must be signed by the transferee and his or her spouse or partner.
+- (a) through an online application process provided by the Commissioner for that purpose; or
+- (b) by telephone to the Commissioner.
 
-(4) The application must also be signed—
+(3) When making an application, the transferor must confirm that the information included in the application is correct.
 
-- (a) by the employer of the transferee, if the transferee—
-  - (i) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for a single employer; and
-  - (ii) relies on income from that employer only for the purpose of establishing the amount of parental leave payment; or
-- (b) by the transferee’s chartered accountant or tax advisor, if the transferee is self-employed and has a chartered accountant or tax advisor; or
-- (c) by a person authorised to take statutory declarations under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), if the transferee—
-  - (i) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for more than 1 employer; or
-  - (ii) relies on income from more than 1 employer for the purpose of establishing the amount of parental leave payment; or
-  - (iii) is self-employed and does not have a chartered accountant or a tax advisor.
+(4) A transferor who makes an application by telephone to the Commissioner, and who is required to provide documentation to the Commissioner, may provide the documentation by—
+
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose.
+
+**Application to accept transfer**
+
+(5) A transferee must apply to accept the transfer from the transferor by providing the information and documentation required by these regulations to the Commissioner—
+
+- (a) through an online application process provided by the Commissioner for that purpose; or
+- (b) by telephone to the Commissioner.
+
+(6) A transferee who makes an application by telephone to the Commissioner, and who is required to provide documentation to the Commissioner, may provide the documentation by—
+
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose.
+
+(7) When making an application to accept the transfer, a transferee must confirm that the information included in the application is correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 1 March 2021, by [regulation 10](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448784) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781031"></a>
 
 #### 14 Manner in which application to succeed to parental leave payment must be made
 
-(1) This regulation applies if a spouse or partner applies to succeed to a person’s entitlement to a parental leave payment under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act.
+(1) This regulation applies if a spouse or partner (the **spouse or partner**) applies to succeed to a person’s entitlement to a parental leave payment under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act.
 
-(2) The application must be made by—
+(2) The spouse or partner must make the application—
 
-- (a) providing the information and documentation required by these regulations, in writing, on the form provided by the Commissioner of Inland Revenue for the purpose; and
-- (b) sending the form to the address specified on the form.
+- (a) through an online application process provided by the Commissioner of Inland Revenue for that purpose; or
+- (b) by telephone to the Commissioner.
 
-(3) The application must be signed by the spouse or partner who wishes to succeed to the payment.
+(3) When making an application, the spouse or partner must confirm that the information included in the application is correct.
 
-(4) The application must also be signed—
+(4) A spouse or partner who makes an application by telephone to the Commissioner, and who is required to provide documentation to the Commissioner, may provide the documentation by—
 
-- (a) by the employer of the spouse or partner who wishes to succeed to the payment if that spouse or partner—
-  - (i) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for a single employer; and
-  - (ii) relies on income from that employer only for the purpose of establishing the amount of parental leave payment; or
-- (b) if the spouse or partner who wishes to succeed to the payment is self-employed, by the self-employed person’s chartered accountant or tax advisor; or
-- (c) by a person authorised to take statutory declarations under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552), if the spouse or partner who wishes to succeed to the payment—
-  - (i) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for more than 1 employer; or
-  - (ii) relies on income from more than 1 employer for the purpose of establishing the amount of parental leave payment; or
-  - (iii) is self-employed and does not have a chartered accountant or a tax advisor.
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose.
 
-(5) A spouse or partner who wishes to succeed to a person’s entitlement to a parental leave payment under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act must—
+(5) A spouse or partner must—
 
 - (a) specify all information that is required by these regulations in relation to the person from whom the payments are to be transferred; and
-- (b) if required to do so by the department, attach to the application—
+- (b) if required to do so by the department, provide to the Commissioner—
   - (i) a copy of the death certificate in respect of the person from whom the payments are to be transferred; or
   - (ii) evidence of the authority under which the spouse or partner has become the person who has permanent primary responsibility for the care, development, and upbringing of the child, to the exclusion of the person from whom the payments will be transferred.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 1 March 2021, by [regulation 11](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448787) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
+
+<a id="LMS457329"></a>
+
+#### 14A Information that must be provided to initiate transfer
+
+(1) This regulation specifies the information and documentation that must be provided by an eligible employee or an eligible self-employed person (the **transferor**) who applies to transfer all or part of the transferor’s entitlement to a parental leave payment to the transferor’s spouse or partner (the **transferee**).
+
+(2) The transferor must apply to transfer his or her entitlement by providing to the Commissioner of Inland Revenue—
+
+- (a) the transferee’s name; and
+- (b) the transferee’s date of birth; and
+- (c) the transferee’s IRD number; and
+- (d) the date on which the transferor’s entitlement is to transfer to the transferee.
+
+(3) The transferor must confirm that the information included in the application is correct.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14A: inserted, on 1 March 2021, by [regulation 12](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448791) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781032"></a>
 
@@ -341,14 +388,14 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 (3) The transferee must specify, on the application,—
 
-- (a) the name and IRD number of the person from whom the entitlement is to be transferred; and
-- (b) the name, IRD number, and postal address of the transferee; and
+- (a) the name and date of birth of the person from whom the entitlement is to be transferred; and
+- (b) the transferee’s name and IRD number; and
 - (c) the transferee’s tax code; and
 - (d) the start date of the transferee’s parental leave payment period; and
-- (e) the end date of the transferee’s parental leave payment period, if the combined total parental leave payment period will be less than 26 weeks; and
+- (e) the date on which the transferee will cease to qualify for the entitlement or, if the combined total parental leave payment period will be less than 26 weeks, the end date of the transferee’s parental leave payment period; and
 - (f) the particulars of a bank account into which the payment may be made.
 
-(4) The following persons must make a statement that the information given in subclause (3) is correct:
+(4) The following persons must confirm that the information included in the application is correct:
 
 - (a) in the case of a transfer under [section 71E](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121559) of the Act, both the transferee and the spouse or partner from whom the entitlements are to be transferred; and
 - (b) in the case of a succession under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act, the transferee.
@@ -359,7 +406,10 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(3)(e): amended, on 1 July 2020, by [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838) of the Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45).
+- Regulation 15(3)(a): amended, on 1 March 2021, by [regulation 13(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448792) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 15(3)(b): replaced, on 1 March 2021, by [regulation 13(2)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448792) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 15(3)(e): replaced, on 1 March 2021, by [regulation 13(3)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448792) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 15(4): amended, on 1 March 2021, by [regulation 13(4)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448792) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 
 </details>
 
@@ -373,25 +423,47 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 
 **Manner in which application must be made**
 
-(2) If an application for a parental leave payment in respect of the child has not already been made, an application for a preterm baby payment must be—
+(2) To apply for a preterm baby payment, a person must—
 
-- (a) made in writing on the same form that is provided by the Commissioner of Inland Revenue for the purpose of applying for a parental leave payment; and
-- (b) sent to the address specified for that purpose on the form.
+- (a) apply for a parental leave payment in respect of the child in accordance with [regulation 8](#DLM6781023), unless such an application has already been made; or
+- (b) if an application for a parental leave payment in respect of the child has already been made, apply for the preterm baby payment by notifying the Commissioner of Inland Revenue that——
+  - (i) the baby has been born before the end of the 36th week of gestation; and
+  - (ii) the applicant wishes to receive a preterm baby payment.
 
-(3) If an application for a parental leave payment in respect of the child has already been made, the applicant must notify the Commissioner of Inland Revenue (in writing, in person, or by telephone) that—
+(2A) An applicant for a preterm baby payment must make the application by—
 
-- (a) the baby has been born before the end of the 36th week of gestation; and
-- (b) the applicant wishes to receive a preterm baby payment.
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online application process provided by the Commissioner for that purpose; or
+- (d) telephone to the Commissioner.
+
+(2B) An applicant for a preterm baby payment who makes the application by telephone to the Commissioner, and who is required to provide documentation to the Commissioner, may provide the documentation by—
+
+- (a) posting it to a postal address specified by the Commissioner; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose.
+
+(3) *\[Revoked\]*
 
 **Information and documentation that must be provided**
 
 (4) An applicant for a preterm baby payment must—
 
-- (a) provide all information and documentation that is required under [regulations 10 to 13](#DLM6781025) for that person to apply for a parental leave payment; and
+- (a) *\[Revoked\]*
 - (b) provide—
   - (i) a copy of the baby’s birth certificate, or a medical certificate confirming the date of birth of the baby; and
   - (ii) a medical certificate from the lead maternity carer confirming the baby’s original expected due date; and
 - (c) if the applicant is an employee, provide a statement that the applicant will notify the Commissioner of Inland Revenue if he or she works more than the number of keeping-in-touch hours permitted under [section 71DB(1)](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6810663) of the Act during the period in relation to which a preterm baby payment is made.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2): replaced, on 1 March 2021, by [regulation 14(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448793) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 16(2A): inserted, on 1 March 2021, by [regulation 14(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448793) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 16(2B): inserted, on 1 March 2021, by [regulation 14(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448793) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 16(3): revoked, on 1 March 2021, by [regulation 14(1)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448793) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 16(4)(a): revoked, on 1 March 2021, by [regulation 14(2)](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448793) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -404,10 +476,24 @@ A notice under [section 36](../../../act/public/1987/129-parental-leave-and-empl
 - (a) receives a parental leave payment; and
 - (b) returns to work as an employee or a self-employed person during the period in relation to which the parental leave payment is made.
 
-(2) The notice that the person is required to give under [section 71U](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121744) of the Act—
+(2) The person must give the notice required under [section 71U](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121744) of the Act by—
 
-- (a) must be made in writing or by telephone to the Commissioner of Inland Revenue; and
-- (b) must specify the person’s IRD number and the date on which he or she returned or will return to work.
+- (a) posting it to a postal address specified by the Commissioner of Inland Revenue; or
+- (b) emailing it to an email address specified by the Commissioner; or
+- (c) submitting it through an online process provided by the Commissioner for that purpose; or
+- (d) telephone to the Commissioner.
+
+(3) The notice must specify—
+
+- (a) the person’s IRD number; and
+- (b) the date on which he or she returned or will return to work.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(2): replaced, on 1 March 2021, by [regulation 15](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448794) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+- Regulation 17(3): inserted, on 1 March 2021, by [regulation 15](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448794) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781038"></a>
 
@@ -456,6 +542,37 @@ The [Parental Leave and Employment Protection Regulations 2002](https://github.c
 
 - (a) the Commissioner of Inland Revenue may, before 1 April 2016, seek any information that these regulations require to be provided in support of an application for a parental leave payment as if these regulations were already in force; and
 - (b) the forms set out in [Schedule 2](#DLM6781044) may be used before 1 April 2016 as if these regulations were already in force.
+
+<a id="LMS457434"></a>
+
+## Part 2 Provisions relating to Parental Leave and Employment Protection Amendment Regulations 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 March 2021, by [regulation 16](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448795) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
+
+<a id="LMS457433"></a>
+
+#### 2 Applications made before commencement of Parental Leave and Employment Protection Amendment Regulations 2021
+
+(1) This clause applies if—
+
+- (a) a person has applied for 1 or more of the following:
+  - (i) to receive a parental leave payment under [section 71D](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121550) of the Act; or
+  - (ii) to transfer all or part of his or her spouse’s or partner’s entitlement to a parental leave payment under [section 71E](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121559) of the Act; or
+  - (iii) to succeed to a person’s entitlement to a parental leave payment under [section 72B](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121778) of the Act; or
+  - (iv) to receive a preterm baby payment under [section 71DA](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121555) of the Act; and
+- (b) a decision on the person’s application has not been made before 1 March 2021.
+
+(2) If this clause applies, the application must be completed, and decisions made on the application, under these regulations as in force immediately before the [Parental Leave and Employment Protection Amendment Regulations 2021](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448766) came into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 1 March 2021, by [regulation 16](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448795) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
+
+</details>
 
 <a id="DLM6781044"></a>
 
@@ -611,119 +728,25 @@ Signature of employer:
 
 ### 3 Declaration relating to parental leave payment threshold test
 
-[rr 11](#DLM6781026), [12](#DLM6781027)
+<details><summary>Amendment history</summary>
 
-This form must accompany an application for a parental leave payment by, or an application to transfer a parental leave payment to, a person who—
+- Schedule 2 form 3: revoked, on 1 March 2021, by [regulation 17](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448796) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 
-- (a) is self-employed and does not have a chartered accountant or tax advisor; or
-- (b) qualifies for a parental leave payment by meeting the parental leave payment threshold test based on work for more than 1 employer, or relies on income from more than 1 employer for the purpose of establishing the amount of the parental leave payment.
+</details>
 
-###### Declaration
-
-I, \[*name*\] of \[*address, occupation*\], solemnly and sincerely declare that—
-
-- (1) *For this paragraph select the statement that applies.*
-  - (a) I was/am\* an employee.
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-  - (b) I was/am\* self-employed because—
-
-    |  |
-    | --- |
-    | \*Select one. |
-
-    *Select the statement(s) that apply.*
-
-    - (i) I provide goods or services for hire or reward under a contract for services:
-    - (ii) I carry on a business (including a profession, a trade, manufacturing, or an undertaking carried on for pecuniary profit), including in partnership with another person:
-    - (iii) I work for a trust in a business (as defined in paragraph (ii)) carried on by the trust.
-- (2) I have worked/will have worked\* as an employee/a self-employed person\* for at least an average of 10 hours per week over any 26 of the 52 weeks immediately preceding—
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- *Select the statement that applies*
-  - (•) the expected date of delivery of my child/children\*.
-  - **or**
-  - (•) the first date on which I/my spouse or partner\* became/will become\* the primary carer in respect of the child/children\*.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (3) To the best of my knowledge, the income I have provided in my application is correct.
-
-I make this solemn declaration conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552).
-
-Declared at \[*place, date*\]
-
-(Justice of the Peace/other person authorised to take a statutory declaration\*)
-
-|  |
-| --- |
-| \*Select one. |
+*\[Revoked\]*
 
 <a id="DLM6781048"></a>
 
 ### 4 Statement and declaration to be made by chartered accountant or tax advisor in respect of self-employed persons
 
-[r 12](#DLM6781027)
+<details><summary>Amendment history</summary>
 
-This form must accompany the following applications:
+- Schedule 2 form 4: revoked, on 1 March 2021, by [regulation 17](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448796) of the Parental Leave and Employment Protection Amendment Regulations 2021 (LI 2021/9).
 
-- (a) an application for a parental leave payment, if the person applying is self-employed and has a chartered accountant or a tax advisor:
-- (b) an application for the transfer of a parental leave payment, if the person to whom all or part of the entitlement to a parental leave payment is to be transferred is self-employed.
+</details>
 
-###### Information to be provided in respect of self-employed person
-
-\[*Name of self-employed person*\] of \[*address, occupation*\]—
-
-- (a) is self-employed because he or she is working, other than as an employee, doing 1 or more of the following:
-  - (i) providing goods or services for hire or reward under a contract for services:
-  - (ii) carrying on a business (including a profession, a trade, manufacturing, or an undertaking carried on for pecuniary profit), including in partnership with another person:
-  - (iii) working for a trust in a business (as defined in paragraph (ii)) carried on by the trust; and
-- (b) has worked at least an average of 10 hours per week over any 26 of the 52 weeks immediately preceding the expected date of delivery of his or her child (or children)/the date on which he or she will become the primary carer in respect of the child (or children)\*; and
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-- (c) his or her average weekly income from work in the 6 months/12 months\* immediately preceding the expected date of delivery of his or her child (or children)/the date on which he or she became/will become\* the primary carer in respect of the child (or children)\*, as set out in his or her application, is correct.
-
-  |  |
-  | --- |
-  | \*Select one. |
-
-###### Declaration by chartered accountant/tax advisor\*
-
-I, \[*name*\], am a chartered accountant/tax advisor\* for the person named above and I declare that I have nothing in my knowledge or possession to suggest that the information provided in this statement is incorrect.
-
-|  |
-| --- |
-| \*Select one. |
-
-Date:
-
-Name:
-
-Signature:
-
-(chartered accountant/tax advisor\*)
-
-|  |
-| --- |
-| \*Select one. |
-
-###### Note
-
-This statement and declaration must be completed by a person who is—
-
-- (a) a chartered accountant; or
-- (b) a tax advisor as defined in [section 20B(4)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM350419) of the Tax Administration Act 1994.
+*\[Revoked\]*
 
 <a id="DLM6781049"></a>
 
@@ -818,6 +841,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parental Leave and Employment Protection Amendment Regulations 2021](../2021/9-parental-leave-and-employment-protection-amendment-regulations-2021.md#LMS448766) (LI 2021/9)
 
 Parental Leave and Employment Protection Amendment Act 2017 (2017 No 45): [section 26](../../../act/public/2017/45-parental-leave-and-employment-protection-amendment-act-2017.md#DLM7480838)
 
