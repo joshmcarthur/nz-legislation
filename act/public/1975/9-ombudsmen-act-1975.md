@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-02-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2021-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 February 2021
+**Version as at:** 1 March 2021
 
 **Assent:** 26 June 1975
 
@@ -1500,6 +1500,8 @@ Takeovers Panel
 
 Tāmaki Redevelopment Company Limited
 
+Taumata Arowai–the Water Services Regulator
+
 Te Mātāwai
 
 Te Pūkenga—New Zealand Institute of Skills and Technology
@@ -1816,6 +1818,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 State Services Commission: repealed, on 24 October 2019, by [section 102(2)(g)](../2019/56-statutes-amendment-act-2019.md#LMS59036) of the Statutes Amendment Act 2019 (2019 No 56).
 - Schedule 1 Part 2 Takeovers Panel: inserted, on 25 January 2005, by [section 131(1)](../2004/115-crown-entities-act-2004.md#DLM330399) of the Crown Entities Act 2004 (2004 No 115).
 - Schedule 1 Part 2 Tāmaki Redevelopment Company Limited: inserted, on 31 August 2012, by [clause 3](../../../secondary-legislation/pco-drafted/2012/251-ombudsmen-act-schedule-1tamaki-redevelopment-company-limited-order-2012.md#DLM4693013) of the Ombudsmen Act (Schedule 1—Tāmaki Redevelopment Company Limited) Order 2012 (SR 2012/251).
+- Schedule 1 Part 2 Taumata Arowai–the Water Services Regulator: inserted, on 1 March 2021, by [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399) of the Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52).
 - Schedule 1 Part 2 Te Komihana Mo Te Reo Maori: repealed, on 20 June 1991, by section 2(6)(b) of the Maori Language Amendment Act 1991 (1991 No 40).
 - Schedule 1 Part 2 Te Mātāwai: inserted, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 - Schedule 1 Part 2 Te Pūkenga—New Zealand Institute of Skills and Technology: inserted, on 25 September 2020, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md) of the Education (Name Change for NZIST) Order 2020 (LI 2020/260).
@@ -2164,6 +2167,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Ombudsmen (Border Executive Board) Order 2020](../../../secondary-legislation/pco-drafted/2020/306-ombudsmen-border-executive-board-order-2020.md#LMS436120) (LI 2020/306)
 
 Education (Name Change for NZIST) Order 2020 (LI 2020/260): [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/260-education-name-change-for-nzist-order-2020.md)
+
+Taumata Arowai–the Water Services Regulator Act 2020 (2020 No 52): [section 21](../2020/52-taumata-arowaithe-water-services-regulator-act-2020.md#LMS294399)
 
 Infrastructure Funding and Financing Act 2020 (2020 No 47): [section 161](../2020/47-infrastructure-funding-and-financing-act-2020.md#LMS276471)
 
