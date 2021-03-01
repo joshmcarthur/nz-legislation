@@ -9,11 +9,19 @@ assent: "2020-08-06"
 
 # Taumata Arowai–the Water Services Regulator Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2020-08-06B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/52-taumata-arowaithe-water-services-regulator-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/52/en/2021-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2021
 
 **Assent:** 6 August 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,6 +41,12 @@ This Act is the Taumata Arowai–the Water Services Regulator Act 2020.
 - (b) the 15-month anniversary of the date of Royal assent.
 
 (2) One or more Orders in Council may be made appointing different dates for different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 2: this Act (except sections 10(b) and 11(e)) brought into force, on 1 March 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2021/23-taumata-arowaithe-water-services-regulator-act-commencement-order-2021.md#LMS450727) of the Taumata Arowai–the Water Services Regulator Act Commencement Order 2021 (LI 2021/23).
+
+</details>
 
 <a id="LMS294380"></a>
 
@@ -507,20 +521,20 @@ In Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296), insert in it
 
 > Taumata Arowai–the Water Services Regulator
 
-**Legislative history**
+**Reprints notes**
 
-2019-12-11 Introduction (Bill 202–1)
+### 1 General
 
-2019-12-17 First reading and referral to Health Committee
+This is a reprint of the Taumata Arowai–the Water Services Regulator Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-06-17 Reported from Health Committee (Bill 202–2)
+### 2 Legal status
 
-2020-06-24 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2020-06-30 Committee of the whole House (Bill 202–3)
+### 3 Editorial and format changes
 
-2020-07-22 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2020-08-06 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Internal Affairs.
+[Taumata Arowai–the Water Services Regulator Act Commencement Order 2021](../../../secondary-legislation/pco-drafted/2021/23-taumata-arowaithe-water-services-regulator-act-commencement-order-2021.md#LMS450723) (LI 2021/23)
