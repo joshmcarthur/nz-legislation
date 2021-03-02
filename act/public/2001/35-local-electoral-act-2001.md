@@ -9,9 +9,9 @@ assent: "2001-05-29"
 
 # Local Electoral Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2020-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/35-local-electoral-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/35-local-electoral-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/35-local-electoral-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/35/en/2021-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2020
+**Version as at:** 2 March 2021
 
 **Assent:** 29 May 2001
 
@@ -286,6 +286,18 @@ The purpose of this Act is to modernise the law governing the conduct of local e
 
 </details>
 
+<a id="LMS457681"></a>
+
+#### 5AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#LMS457833) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 5AA: inserted, on 2 March 2021, by [section 4](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442039) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
 <a id="LMS350011"></a>
 
 #### 5AA Temporary definition of public notice as result of outbreak of COVID-19
@@ -421,7 +433,16 @@ This Act applies to—
 
 (6) This section does not prevent a local authority from directing the conduct of a referendum otherwise than under this section on a matter or proposal referred to in subsection (1), if that referendum is conducted separately from any election or poll.
 
-(7) The result of any referendum conducted as a consequence of a direction under this section is not binding on the local authority unless it resolves otherwise or any enactment provides otherwise.
+(7) The result of a referendum conducted as a consequence of a direction under this section is not binding on a local authority—
+
+- (a) in the case of any matter or proposal relating to the division of any district or region into 1 or more Māori wards or Māori constituencies; or
+- (b) in any other case, unless the local authority resolves otherwise or an enactment provides otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(7): replaced, on 2 March 2021, by [section 5](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442040) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
 
 <a id="DLM93441"></a>
 
@@ -1470,13 +1491,16 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 - (a) if made after a triennial general election but no later than 23 November of the year that is 2 years before the next triennial general election, takes effect, subject to paragraph (c), for the purposes of the next triennial general election of the territorial authority or regional council; and
 - (b) in any other case, takes effect, subject to paragraph (c), for the purposes of the next but one triennial general election; and
-- (c) in either case, takes effect for 2 triennial general elections of the territorial authority or regional council, and any associated election, and continues in effect after that until either—
-  - (i) a further resolution under this section takes effect; or
-  - (ii) a poll of electors of the territorial authority or regional council held under [section 19ZF](#DLM93934) takes effect.
+- (c) in either case, takes effect for 2 triennial general elections of the territorial authority or regional council, and for any associated election, and continues in effect after that until a further resolution under this section takes effect.
 
-(4) This section is subject to [section 19ZE](#DLM93932) and to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
+(4) This section—
 
-(5) In this section and in [sections 19ZB to 19ZG](#DLM93922), **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
+- (a) is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A; and
+- (b) does not apply in relation to a territorial authority or regional council if another enactment requires,—
+  - (i) in the case of a territorial authority, that the district be divided into 1 or more Māori wards; or
+  - (ii) in the case of a regional council, that the region be divided into 1 or more Māori constituencies.
+
+(5) In this section, **associated election**, in relation to any 2 successive triennial general elections of a territorial authority or regional council, means—
 
 - (a) any election to fill an extraordinary vacancy in the membership of the body concerned that is held—
   - (i) between those elections; or
@@ -1488,7 +1512,9 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 <details><summary>Amendment history</summary>
 
 - Section 19Z: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19Z(4): amended, on 28 June 2006, by [section 4](../2006/25-local-electoral-amendment-act-2006.md#DLM373905) of the Local Electoral Amendment Act 2006 (2006 No 25).
+- Section 19Z(3)(c): replaced, on 2 March 2021, by [section 6(1)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442041) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 19Z(4): replaced, on 2 March 2021, by [section 6(2)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442041) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 19Z(5): amended, on 2 March 2021, by [section 6(3)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442041) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 19Z(5)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 
 </details>
@@ -1497,201 +1523,85 @@ In determining the matters specified in paragraphs (a) to (i) of [section 19J(2)
 
 #### 19ZA Public notice of right to demand poll
 
-(1) A territorial authority or regional council that passes a resolution under [section 19Z](#DLM93915) must give public notice, not later than the required date, of the right to demand, under [section 19ZB](#DLM93922), a poll on the question whether,—
-
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
-
-(2) The public notice under subsection (1) must include—
-
-- (a) notice of the resolution under [section 19Z](#DLM93915); and
-- (b) a statement that a poll is required to countermand that resolution.
-
-(3) In subsection (1), **required date** means,—
-
-- (a) in the case of a resolution under [section 19Z](#DLM93915) that is made after a triennial general election but not later than 23 November of the year that is 2 years before the next triennial general election, 30 November in that year:
-- (b) in the case of a resolution under section 19Z that is made at some other time, the date that is 7 days after the date of the resolution.
-
-(4) This section is subject to [section 19ZE](#DLM93932).
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZA: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZA: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93922"></a>
 
 #### 19ZB Electors may demand poll
 
-(1) A specified number of electors of a territorial authority or regional council may, at any time, demand that a poll be held on the question whether,—
-
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
-
-(2) This section is subject to [section 19ZE](#DLM93932).
-
-(3) In this section and [sections 19ZC](#DLM93928) and [19ZD](#DLM93930),—
-
-**demand** means a demand referred to in subsection (1)
-
-**specified number of electors**, in relation to a territorial authority or regional council, means a number of electors equal to or greater than 5% of the number of electors enrolled as eligible to vote at the previous triennial general election of the territorial authority or regional council.
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZB: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZB: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93928"></a>
 
 #### 19ZC Requirements for valid demand
 
-(1) A demand must be made by notice in writing—
-
-- (a) signed by a specified number of electors; and
-- (b) delivered to the principal office of the territorial authority or regional council.
-
-(2) An elector may sign a demand and be treated as one of the specified number of electors only if,—
-
-- (a) in the case of a territorial authority, the name of the elector appears on the electoral roll of the territorial authority; or
-- (b) in the case of a regional council, the name of the elector appears on the electoral roll of a territorial authority and the elector's address as shown on that roll is within the region; or
-- (c) in a case where the name of an elector does not appear on a roll in accordance with paragraph (a) or paragraph (b),—
-  - (i) the name of the elector is included on the most recently published electoral roll for any electoral district under the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) or is currently the subject of a direction by the Electoral Commission under [section 115](../1993/87-electoral-act-1993.md#DLM309404) of that Act (which relates to unpublished names); and
-  - (ii) the address for which the elector is registered as a parliamentary elector is within the local government area of the territorial authority or regional council; or
-- (d) the address given by the elector who signed the demand—
-  - (i) is confirmed by the Electoral Commission as the address at which the elector is registered as a parliamentary elector; and
-  - (ii) is, if the demand was given to a territorial authority, within the district of the territorial authority; or
-  - (iii) is, if the demand was delivered to a regional council, within the region of the regional council; or
-- (e) the elector has enrolled, or has been nominated, as a ratepayer elector and is qualified to vote as a ratepayer elector in elections of the territorial authority or, as the case may require, the regional council.
-
-(3) Every elector who signs a demand must state, against his or her signature,—
-
-- (a) the elector's name; and
-- (b) the address for which the person is qualified as an elector of the territorial authority or regional council.
-
-(4) If a valid demand is received after 21 February in the year before the next triennial general election, the poll required by the demand—
-
-- (a) must be held after 21 May in that year; and
-- (b) has effect in accordance with [section 19ZG(4)](#DLM93936) (which provides that the poll has effect for the purposes of the next but one triennial general election and the subsequent triennial general election).
-
-(5) The chief executive of the territorial authority or regional council must, as soon as practicable, give notice to the electoral officer of every valid demand for a poll made in accordance with [section 19ZB](#DLM93922) and this section.
-
-(6) This section is subject to [section 19ZE](#DLM93932).
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZC: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19ZC(2)(c)(i): amended, on 1 July 2012, by [section 58(4)](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367693) of the Electoral (Administration) Amendment Act 2011 (2011 No 57).
-- Section 19ZC(2)(d)(i): amended, on 21 March 2017, by [section 114](../2017/9-electoral-amendment-act-2017.md#DLM6963887) of the Electoral Amendment Act 2017 (2017 No 9).
-- Section 19ZC(4): amended, on 26 March 2015, by [section 4](../2015/19-local-electoral-amendment-act-2015.md#DLM6403308) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 19ZC: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93930"></a>
 
 #### 19ZD Territorial authority or regional council may resolve to hold poll
 
-(1) A territorial authority or regional council may, at any time, resolve that a poll be held on the question whether,—
-
-- (a) in the case of a territorial authority, the district should be divided into 1 or more Māori wards; or
-- (b) in the case of a regional council, the region should be divided into 1 or more Māori constituencies.
-
-(2) A resolution under subsection (1) may, but need not, specify the date on which the poll is to be held.
-
-(3) The date specified for the holding of a poll must not be a date that would require deferral of the poll under [section 138A](#DLM95309).
-
-(4) The chief executive of the territorial authority or regional council must give notice to the electoral officer under subsection (1),—
-
-- (a) if no date for the holding of the poll is specified in the resolution, as soon as is practicable:
-- (b) if a date for the holding of the poll is specified in the resolution, at an appropriate time that will enable the poll to be conducted in accordance with [section 19ZF(3)](#DLM93934).
-
-(5) This section is subject to [section 19ZE](#DLM93932).
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZD: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZD: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93932"></a>
 
 #### 19ZE Limitation on division into Māori wards or Māori constituencies
 
-[Sections 19Z to 19ZD](#DLM93915) do not apply, in relation to a territorial authority or regional council, if—
-
-- (a) a poll on the proposal described in [section 19ZB](#DLM93922) or [section 19ZD](#DLM93930) held under [section 19ZF](#DLM93934) took effect at the previous triennial general election of the territorial authority or regional council or takes effect at the next triennial general election of the territorial authority or regional council; or
-- (b) another enactment requires that the district be divided into 1 or more Māori wards or the region be divided into 1 or more Māori constituencies.
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZE: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 19ZE: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93934"></a>
 
 #### 19ZF Poll of electors
 
-(1) If the electoral officer for a territorial authority or regional council receives notice under [section 19ZC(5)](#DLM93928) or [section 19ZD(4)](#DLM93930), the electoral officer must, as soon as practicable after receiving that notice, give public notice of the poll under [section 52](#DLM94326).
-
-(2) Despite subsection (1), if an electoral officer for a territorial authority or regional council receives 1 or more notices under both [section 19ZC(5)](#DLM93928) and [section 19ZD(4)](#DLM93930), or more than 1 notice under either section, in any period between 2 triennial general elections, the polls required to be taken under each notice may, to the extent that those polls would, if combined, take effect at the same general election, and if it is practicable to combine those polls, be combined.
-
-(3) A poll held under this section must be held not later than 89 days after the date on which—
-
-- (a) the notice referred to in subsection (1) is received; or
-- (b) the last notice referred to in subsection (2) is received.
-
-(4) Subsection (3) is subject to subsection (2), [section 19ZC(4)](#DLM93928), and [section 138A](#DLM95309).
-
-(5) Every poll under this section that is held in conjunction with a triennial general election or held after that date but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held determines whether, for the next 2 triennial general elections for the territorial authority or regional council and any associated election,—
-
-- (a) the district of the territorial authority is to be divided into 1 or more Māori wards; or
-- (b) the region of the regional council is to be divided into 1 or more Māori constituencies.
-
-(6) Every poll under this section that is held at some other time determines whether, for the next but one triennial general election and the following triennial general election for the territorial authority or regional council and any associated election,—
-
-- (a) the district of the territorial authority is to be divided into 1 or more Māori wards; or
-- (b) the region of the regional council is to be divided into 1 or more Māori constituencies.
-
-(7) Subsections (5) and (6) are subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZF: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19ZF(3): amended, on 26 March 2015, by [section 5](../2015/19-local-electoral-amendment-act-2015.md#DLM6403309) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 19ZF: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93936"></a>
 
 #### 19ZG Effect of poll
 
-(1) Subsection (2) applies to a poll held in conjunction with a triennial general election or held after that election but not later than 21 May in the year immediately before the year in which the next triennial general election is to be held.
-
-(2) If the result of a poll to which this subsection applies requires the division of the district of a territorial authority into 1 or more Māori wards, or the division of the region of a regional council into 1 or more Māori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
-
-- (a) in the case of a territorial authority, for the next 2 triennial general elections of the territorial authority, and any associated election; and
-- (b) in the case of a regional council, for the next 2 triennial general elections of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
-
-(3) Subsection (4) applies to a poll held at some other time.
-
-(4) If the result of a poll to which this subsection applies requires the division of a territorial authority into 1 or more Māori wards, or the division of the region of a regional council into 1 or more Māori constituencies, that district or region must be divided into those wards or constituencies, as the case requires,—
-
-- (a) in the case of a territorial authority, for the next but one triennial general election and the following triennial general election of the territorial authority, and any associated election; and
-- (b) in the case of a regional council, for the next but one triennial general election and the following triennial general election of the regional council, and any associated election; and
-- (c) for all subsequent triennial general elections, elections to fill extraordinary vacancies, and elections called under [section 258I](../2002/84-local-government-act-2002.md#DLM4925979) or [258M](../2002/84-local-government-act-2002.md#DLM4925985) of the Local Government Act 2002, until a further resolution under [section 19Z](#DLM93915) takes effect or a further poll held under [section 19ZF](#DLM93934) takes effect, whichever occurs first.
-
-(5) This section is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A.
-
 <details><summary>Amendment history</summary>
 
-- Section 19ZG: inserted, on 25 December 2002, by [section 6](../2002/85-local-electoral-amendment-act-2002.md#DLM181420) of the Local Electoral Amendment Act 2002 (2002 No 85).
-- Section 19ZG(2)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
-- Section 19ZG(4)(c): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
+- Section 19ZG: repealed, on 2 March 2021, by [section 7](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442042) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM93938"></a>
 
@@ -3272,11 +3182,11 @@ Any 10 or more electors who are in favour of or opposed to any one proposal at a
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2021-03-22
+2021-12-19
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) comes into force on 22 December 2020, and renews the principal notice until 22 March 2021, under section 7 of Epidemic Preparedness Act 2006.
+Sections 73AB and 73AC are repealed (and any orders made are revoked) when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -5092,11 +5002,11 @@ If, under [section 117(3)(b)](#DLM94773), a local authority or local board or co
 
 (3) Subsection (2) does not limit [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999.
 
-2021-03-22
+2021-12-19
 
 [Local Electoral Act 2001](#DLM93300)
 
-Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2020 (https://gazette.govt.nz/notice/id/2020-go5735) comes into force on 22 December 2020, and renews the principal notice until 22 March 2021, under section 7 of Epidemic Preparedness Act 2006.
+Sections 120A, 120B and 120C are repealed when the Epidemic Preparedness (COVID-19) Notice 2020 (https://www.gazette.govt.nz/notice/id/2020-go1368) expires or is revoked. The Epidemic Preparedness (COVID-19) Notice 2020 Renewal Notice (No 3) 2021 (https://gazette.govt.nz/notice/id/2021-go3885) comes into force on 19 September 2021, and renews the principal notice until 19 December 2021, under section 7 of Epidemic Preparedness Act 2006.
 
 <details><summary>Amendment history</summary>
 
@@ -5508,11 +5418,11 @@ In any proceedings for an offence in relation to any voting documents or other o
 
 #### 138A Special provision in relation to certain elections to fill extraordinary vacancies and certain polls
 
-(1) Despite [section 19ZF(3)](#DLM93934), [section 33(3)](#DLM93995), and [section 120(1)](#DLM94782),—
+(1) Despite [section 33(3)](#DLM93995) and [section 120(1)](#DLM94782),—
 
-- (a) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 17 February in the following year; and
-- (b) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 14 March in the following year; and
-- (c) if an electoral officer receives a notice under [section 19ZC(5)](#DLM93928), [section 19ZD(4)](#DLM93930), [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 19ZF](#DLM93934) or [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 11 April in that following year.
+- (a) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 28 September in any year and ends with the close of 20 November in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 17 February in the following year; and
+- (b) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 21 November in any year and ends with the close of 15 December in that year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 14 March in the following year; and
+- (c) if an electoral officer receives a notice under [section 30(4)](#DLM93985), [section 31(3)](#DLM93989), or [section 120(1)(a)](#DLM94782) in the period that begins on 16 December in any year and ends with the close of 12 January in the following year, the polling day for the poll under [section 33](#DLM93995), or for the election under section 120(1), must be a day not earlier than 11 April in that following year.
 
 (2) In any case to which paragraph (a) or paragraph (b) or paragraph (c) of subsection (1) applies, the requirements of this Act apply as if the notice referred to in the paragraph had been received by the electoral officer on the last day of the period specified in that paragraph.
 
@@ -5521,8 +5431,15 @@ In any proceedings for an offence in relation to any voting documents or other o
 <details><summary>Amendment history</summary>
 
 - Section 138A: inserted, on 25 December 2002, by [section 44](../2002/85-local-electoral-amendment-act-2002.md#DLM181923) of the Local Electoral Amendment Act 2002 (2002 No 85).
+- Section 138A(1): amended, on 2 March 2021, by [section 8(a)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 138A(1)(a): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 138A(1)(a): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(a): amended, on 26 March 2015, by [section 11(1)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(b): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 138A(1)(b): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(b): amended, on 26 March 2015, by [section 11(2)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
+- Section 138A(1)(c): amended, on 2 March 2021, by [section 8(b)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+- Section 138A(1)(c): amended, on 2 March 2021, by [section 8(c)](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442445) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
 - Section 138A(1)(c): amended, on 26 March 2015, by [section 11(3)](../2015/19-local-electoral-amendment-act-2015.md#DLM6403315) of the Local Electoral Amendment Act 2015 (2015 No 19).
 
 </details>
@@ -5848,6 +5765,157 @@ For the purposes of the triennial general election and any poll to be held on 13
   - (i) as if every reference to a “voting paper” or “voting papers” were a reference to a “voting document” or “voting documents”, as the case may require; and
   - (ii) with any modifications specified in regulations made under this Act; and
   - (iii) with any other necessary modifications.
+
+<a id="LMS457833"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 5AA](#LMS457681)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457832"></a>
+
+## Part 1 Provisions relating to Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457824"></a>
+
+#### 1 Definitions
+
+In this Part, unless the context otherwise requires,—
+
+**amendment Act** means the [Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442031)
+
+**commencement date** means the date on which the amendment Act comes into force
+
+**transition period** means the period beginning on the commencement date and ending on 21 May 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457826"></a>
+
+#### 2 Territorial authority or regional council may resolve during transition period to establish Māori wards or Māori constituencies for next triennial general election
+
+(1) Any territorial authority may resolve at any time during the transition period that the district be divided into 1 or more Māori wards for electoral purposes.
+
+(2) Any regional council may resolve at any time during the transition period that the region be divided into 1 or more Māori constituencies for electoral purposes.
+
+(3) A resolution under subclause (1) or (2)—
+
+- (a) may be made despite any poll held under [section 19ZF](#DLM93934) before the commencement date; and
+- (b) takes effect for the purposes of the next 2 triennial general elections of the territorial authority or regional council, and for any associated election, and continues in effect after that until a further resolution under [section 19Z](#DLM93915) takes effect.
+
+(4) This clause—
+
+- (a) is subject to [clauses 2(5)](#DLM95361) and [4(4)](#DLM95367) of Schedule 1A (as if this clause were in [Part 1A](#DLM93461) of this Act); and
+- (b) does not apply to Bay of Plenty Regional Council (*see*  the [Bay of Plenty Regional Council (Maori Constituency Empowering) Act 2001](../../local/2001/1-bay-of-plenty-regional-council-maori-constituency-empowering-act-2001.md#DLM85359)).
+
+(5) In this clause, **associated election** has the same meaning as in [section 19Z](#DLM93915).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457827"></a>
+
+#### 3 Territorial authority or regional council may revoke resolution made under section 19Z before commencement date
+
+(1) This clause applies to a resolution of a territorial authority or regional council made under [section 19Z](#DLM93915) at any time during the period—
+
+- (a) commencing on 13 October 2019; and
+- (b) ending on the day before the commencement date.
+
+(2) The territorial authority or regional council may, at any time during the transition period, revoke the resolution.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457828"></a>
+
+#### 4 No poll may be demanded on or after commencement date to countermand resolution made under section 19Z before commencement date
+
+(1) This clause applies in relation to a resolution of a territorial authority or regional council made under [section 19Z](#DLM93915) before the commencement date.
+
+(2) No demand for a poll to countermand the resolution may be made under [section 19ZB](#DLM93922) on or after the commencement date despite any public notice having been given under [section 19ZA](#DLM93919) by the territorial authority or regional council before the commencement date of a right to demand a poll.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457829"></a>
+
+#### 5 Demand for poll by electors under sections 19ZB and 19ZC before commencement date must be disregarded on commencement date
+
+(1) This clause applies if—
+
+- (a) a territorial authority or regional council receives a demand for a poll made in accordance with [sections 19ZB](#DLM93922) and [19ZC](#DLM93928) before the commencement date; and
+- (b) the poll has not been held as at the commencement date.
+
+(2) The demand must be disregarded on and after the commencement date.
+
+(3) The chief executive of the territorial authority or regional council must not give notice to the electoral officer of the demand on or after the commencement date.
+
+(4) An electoral officer for a territorial authority or regional council who, before the commencement date, receives notice under [section 19ZC(5)](#DLM93928) of a demand for a poll must not give public notice of the poll on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457830"></a>
+
+#### 6 Resolution of territorial authority or regional council made under section 19ZD before commencement date ceases to have effect on commencement date
+
+(1) This clause applies to a resolution of a territorial authority or regional council under [section 19ZD(1)](#DLM93930) if—
+
+- (a) the resolution was made before the commencement date; and
+- (b) the poll has not been held as at the commencement date.
+
+(2) The resolution ceases to have effect on the commencement date.
+
+(3) An electoral officer who, before the commencement date, received a notice under [section 19ZD](#DLM93930) of a resolution that a poll be held must not give public notice of the poll on or after the commencement date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
+
+<a id="LMS457831"></a>
+
+#### 7 Electoral officer must give public notice that any poll announced before commencement date will not be held
+
+(1) This clause applies to an electoral officer who, during the period of 89 days before the commencement date, gives public notice of a poll in accordance with [section 19ZF(1)](#DLM93934).
+
+(2) The electoral officer must, as soon as practicable after the commencement date, give public notice that the poll will not be held.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 7: inserted, on 2 March 2021, by [section 9](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442043) of the Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021 (2021 No 3).
+
+</details>
 
 <a id="DLM95338"></a>
 
@@ -6392,7 +6460,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Local Electoral Act 2001 (2001 No 35): [section 5AA](#LMS350011)
+[Local Electoral (Māori Wards and Māori Constituencies) Amendment Act 2021](../2021/3-local-electoral-maori-wards-and-maori-constituencies-amendment-act-2021.md#LMS442031) (2021 No 3)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
@@ -6434,4 +6502,4 @@ Local Government Act 2002 (2002 No 84): [section 262](../2002/84-local-governmen
 
 [Local Electoral Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/144-local-electoral-act-commencement-order-2001.md#DLM49285) (SR 2001/144)
 
-Local Electoral Act 2001 (2001 No 35): [section 145](#DLM95322)
+Local Electoral Act 2001 (2001 No 35): [sections 5AA](#LMS350011), [145](#DLM95322)
