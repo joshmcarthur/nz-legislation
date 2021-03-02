@@ -1,0 +1,88 @@
+---
+title: "COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021"
+work: "secondary-legislation/pco-drafted/2021/32"
+number: "LI 2021/32"
+made: "2021-03-02"
+gazetted: "2021-03-02"
+---
+
+<a id="LMS457519"></a>
+
+# COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2021/32/en/2021-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+This order is made by the Minister for COVID-19 Response under [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) and [15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the [COVID-19 Public Health Response Act 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) in accordance with [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of that Act.
+
+**Order**
+
+<a id="LMS457522"></a>
+
+#### 1 Title
+
+This order is the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021.
+
+<a id="LMS457523"></a>
+
+#### 2 Commencement
+
+This order comes into force at 11.59 pm on 4 March 2021.
+
+<a id="LMS457525"></a>
+
+#### 3 Principal order
+
+This order amends the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) (the **principal order**).
+
+2021-03-04
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md)
+
+11.59pm on 4 March 2021
+
+<a id="LMS457527"></a>
+
+#### 4 New clause 31A inserted (Power for Minister to grant exemptions from this order)
+
+After [clause 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md), insert:
+
+> #### 31A Power for Minister to grant exemptions from this order
+>
+> (1) The Minister may exempt any person or class of persons from the requirement to comply with any provision of this order or the application of any provision of this order if the Minister is satisfied that—
+>
+> - (a) the exemption is necessary or desirable in order to promote the purposes of the Act or the purposes of this order; and
+> - (b) the extent of the exemption is not broader than is reasonably necessary to address the matters giving rise to the exemption.
+>
+> (2) The Minister may impose conditions on the exemption as the Minister considers necessary.
+>
+> (3) The Minister must take into account the advice of the Director-General when deciding—
+>
+> - (a) whether to grant an exemption; and
+> - (b) what (if any) conditions to impose on an exemption.
+>
+> (4) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
+>
+> (5) An exemption for any class of persons must—
+>
+> - (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+> - (b) be notified in the *Gazette*.
+
+Dated at Wellington this 2nd day of March 2021.
+
+Hon Chris Hipkins,<br>Minister for COVID-19 Response.
+
+<a id="LMS457529"></a>
+
+## Explanatory note
+
+**This note is not part of the order, but is intended to indicate its general effect.**
+
+This order amends the [COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) to empower the Minister for COVID-19 Response to grant exemptions from any provision of that order. It comes into force at 11.59 pm on 4 March 2021.
+
+This order must be approved by a resolution of the House of Representatives before the end of the relevant period described in [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/12-covid-19-public-health-response-act-2020.md) of the COVID-19 Public Health Response Act 2020. If that does not happen, the order is revoked at the end of that period.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 2 March 2021.
+
+This order is administered by the Ministry of Health.
