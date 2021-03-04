@@ -10,9 +10,9 @@ gazetted: "2020-09-04"
 
 # COVID-19 Public Health Response (Maritime Border) Order (No 2) 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2020-12-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/240-covid-19-public-health-response-maritime-border-order-no-2-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/240/en/2021-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 December 2020
+**Version as at:** 4 March 2021
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -886,6 +886,35 @@ LI 2020/134 [cl 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 
 LI 2020/134 [cl 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/134-covid-19-public-health-response-maritime-border-order-2020.md)
 
+<a id="LMS458956"></a>
+
+#### 31A Power for Minister to grant exemptions from this order
+
+(1) The Minister may exempt any person or class of persons from the requirement to comply with any provision of this order or the application of any provision of this order if the Minister is satisfied that—
+
+- (a) the exemption is necessary or desirable in order to promote the purposes of the Act or the purposes of this order; and
+- (b) the extent of the exemption is not broader than is reasonably necessary to address the matters giving rise to the exemption.
+
+(2) The Minister may impose conditions on the exemption as the Minister considers necessary.
+
+(3) The Minister must take into account the advice of the Director-General when deciding—
+
+- (a) whether to grant an exemption; and
+- (b) what (if any) conditions to impose on an exemption.
+
+(4) An exemption for any specified person must be notified in writing to the applicant and the exempt person.
+
+(5) An exemption for any class of persons must—
+
+- (a) be published on a publicly accessible Internet site maintained by or on behalf of the New Zealand Government; and
+- (b) be notified in the *Gazette*.
+
+<details><summary>Amendment history</summary>
+
+- Clause 31A: inserted, at 11.59 pm on 4 March 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) of the COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021 (LI 2021/32).
+
+</details>
+
 <a id="LMS403587"></a>
 
 #### 32 Revocation
@@ -941,6 +970,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[COVID-19 Public Health Response (Maritime Border) Order (No 2) Amendment Order 2021](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2021/32-covid-19-public-health-response-maritime-border-order-no-2-amendment-order-2021.md) (LI 2021/32)
 
 COVID-19 Public Health Response (Air Border and Isolation and Quarantine) Amendment Order (No 2) 2020 (LI 2020/330): [clause 19](330-covid-19-public-health-response-air-border-and-isolation-and-quarantine.md#LMS437705)
 
