@@ -9,9 +9,9 @@ assent: "2019-08-30"
 
 # Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/46/en/2020-05-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/46/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 May 2020
+**Version as at:** 14 March 2021
 
 **Assent:** 30 August 2019
 
@@ -45,6 +45,7 @@ This Act is the Financial Markets (Derivatives Margin and Benchmarking) Reform A
 
 <details><summary>Amendment history</summary>
 
+- Section 2(2): the rest of this Act brought into force, on 14 March 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2020/314-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act.md#LMS431967) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act Commencement Order 2020 (LI 2020/314).
 - Section 2(4): amended, on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 
 </details>
@@ -1162,5 +1163,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/314-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act.md#LMS431963) (LI 2020/314)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
