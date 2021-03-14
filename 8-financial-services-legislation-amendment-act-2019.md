@@ -9,9 +9,9 @@ assent: "2019-04-08"
 
 # Financial Services Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2019-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2019
+**Version as at:** 14 March 2021
 
 **Assent:** 8 April 2019
 
@@ -206,7 +206,13 @@ After [section 14](../2013/69-financial-markets-conduct-act-2013.md#DLM4090942),
 
 #### 9 Section 18 amended (Interpretation in this Part)
 
-In [section 18](../2013/69-financial-markets-conduct-act-2013.md#DLM4702166), definition of **financial product**, paragraph (b), replace “financial product (within the meaning of section 5 of the Financial Advisers Act 2008)” with “financial advice product”.
+In [section 18](../2013/69-financial-markets-conduct-act-2013.md#DLM4702166), definition of **financial product**, paragraph (b)(i), replace “financial product (within the meaning of section 5 of the Financial Advisers Act 2008)” with “financial advice product”.
+
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386386"></a>
 
@@ -226,7 +232,13 @@ Replace [section 34(2)(b) and (c)](../2013/69-financial-markets-conduct-act-2013
 
 #### 12 Section 351 amended (Regulations modifying this Part or Part 7 for licensed markets)
 
-In [section 351(1)(ab)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091513), replace “451(d)” with “451(1)(d)”.
+<details><summary>Amendment history</summary>
+
+- Section 12: repealed, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7386389"></a>
 
@@ -318,7 +330,15 @@ Repeal [section 392](../2013/69-financial-markets-conduct-act-2013.md#DLM4702225
 
 #### 19 Section 393 amended (Principles guiding the exercise of FMA powers)
 
-In [section 393(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091570), after “section 4”, insert “or, in the case of financial advice services, section 431B”.
+After [section 393(a)(iii)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091570), insert:
+
+> - (iv) in the case of financial advice services, the additional purpose in section 431B; and
+
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386397"></a>
 
@@ -380,7 +400,7 @@ In [section 398(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091577)
 
 #### 24 Section 403 amended (When FMA may impose permitted conditions)
 
-(1) In [section 403(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091583), replace “subsection (3)” with “subsections (3) and (4)”.
+(1) *\[Repealed\]*
 
 (2) In [section 403(3)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091583), replace “financial products, issuers, or investors, or classes of financial products, issuers, or investors,” with “financial products or other financial advice products, issuers, investors, or clients, or classes of financial products or other financial advice products, issuers, investors, or clients,”.
 
@@ -396,6 +416,12 @@ In [section 398(2)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091577)
 >   - (ii) engage an individual through 1 or more interposed persons (as described in section 431E(b)) to give advice to P’s retail clients on P’s behalf:
 > - (c) if the licence includes an authorisation under paragraph (b), impose limits or restrictions on that authorisation (including, for example, by requiring the entity or an interposed person to be authorised by a licence (whether as licensee or an authorised body) to provide a financial advice service, or to be registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008, or both):
 > - (d) prohibit (whether absolutely, in specified circumstances, or unless specified requirements are met) P from engaging a financial adviser to give regulated financial advice on P’s behalf if P knows or ought to know that the financial adviser is also engaged by another financial advice provider to give regulated financial advice on that other provider’s behalf.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1): repealed, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="LMS65313"></a>
 
@@ -432,7 +458,13 @@ After [section 406](../2013/69-financial-markets-conduct-act-2013.md#DLM4091587)
 
 Replace [section 410(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091593) with:
 
-> - (b) a change that means that the requirements referred to in section 396(a) to (f) or 400(1)(a) to (e) or (1A)(a) to (e) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
+> - (b) a change that means that the requirements referred to in section 396(a) to (g) or 400(1)(a) to (e) or (1A)(a) to (e) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386402"></a>
 
@@ -440,7 +472,13 @@ Replace [section 410(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM409
 
 Replace [section 414(3)(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091600) with:
 
-> - (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in section 396(a) to (f) or 400(1)(a) to (e) or (1A)(a) to (e) (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
+> - (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in 396(a) to (g) or 400(1)(a) to (e) or (1A)(a) to (e) (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
+
+<details><summary>Amendment history</summary>
+
+- Section 27: amended, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386403"></a>
 
@@ -1090,20 +1128,28 @@ Replace [section 446](../2013/69-financial-markets-conduct-act-2013.md#DLM515527
 
 #### 33 Section 451 amended (Meaning of FMC reporting entity)
 
-(1) In [section 451(b)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241), after “scheme”, insert “or a person referred to in subsection (2)”.
+(1) *\[Repealed\]*
 
-(2) In [section 451](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241), insert as subsection (2):
+(2) In [section 451(2)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702241), after “financial benchmark”, insert “or a financial advice service (or both)”.
 
-> (2) Despite subsection (1)(b), a person who holds a licence under Part 6 is not an FMC reporting entity if—
->
-> - (a) the licence only covers a financial advice service; and
-> - (b) the person is not a person referred to in subsection (1)(a) or (c) to (k).
+<details><summary>Amendment history</summary>
+
+- Section 33(1): repealed, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 33(2): replaced, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386504"></a>
 
 #### 34 Section 452 amended (Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders)
 
-In [section 452(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702244), replace “451(a)” with “451(1)(a)”.
+<details><summary>Amendment history</summary>
+
+- Section 34: repealed, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM7386505"></a>
 
@@ -1486,11 +1532,17 @@ In Schedule 2, [clause 2(d)](../2013/69-financial-markets-conduct-act-2013.md#DL
 
 > - (f) Part 6 provides for transitional provisions relating to the Financial Services Legislation Amendment Act 2019.
 
-(4) In Schedule 4, [clause 20(2A)](../2013/69-financial-markets-conduct-act-2013.md#DLM4702400), replace “451(a)” with “451(1)(a)”.
+(4) *\[Repealed\]*
 
 (5) In Schedule 4, after [clause 70](../2013/69-financial-markets-conduct-act-2013.md#DLM7398885), insert the Part 6 set out in Part 1 of Schedule 1 of this Act.
 
 (6) In Schedule 4, after clause 80 (as inserted by subsection (5)), insert the subpart 4 of Part 6 set out in Part 2 of Schedule 1 of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 59(4): repealed, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386544"></a>
 
@@ -1569,6 +1621,7 @@ The remaining provisions of the Financial Services Legislation Amendment Act 201
 >   - (iii) acting as a provider of a discretionary investment management service:
 >   - (iv) acting as a derivatives issuer:
 >   - (v) acting as a provider of prescribed intermediary services:
+>   - (vi) acting as an administrator of a financial benchmark:
 
 (5) After [section 5(1)(m)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499), insert:
 
@@ -1579,6 +1632,12 @@ The remaining provisions of the Financial Services Legislation Amendment Act 201
 (6) Replace [section 5(2)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) with:
 
 > (2) Any term or expression that is defined in the Financial Markets Conduct Act 2013 and used in this section, but not defined in this Act, has the same meaning as in the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(4): amended, on 14 March 2021, by [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM7386563"></a>
 
@@ -3616,5 +3675,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Financial Services Legislation Amendment Act Commencement Order (No 2) 2019](../../../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md#LMS285622) (LI 2019/283)
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [section 52](46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828)
 
 Trusts Act 2019 (2019 No 38): Part 9 [subpart 5](38-trusts-act-2019.md#LMS207682)
