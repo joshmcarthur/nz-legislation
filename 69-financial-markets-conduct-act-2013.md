@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 14 March 2021
 
 **Assent:** 13 September 2013
 
@@ -144,6 +144,8 @@ This Act has the following additional purposes:
 
 **administration manager**, in relation to a managed investment scheme, means a person to whom a manager of the scheme has contracted some or all of the administration of the scheme
 
+**administrator of a financial benchmark** means a person that controls the generation and operation of a financial benchmark, including administering and applying the rules or procedures by which a financial benchmark is generated
+
 **advertisement**,—
 
 - (a) in relation to an offer, or intended offer, of financial products, means any form of communication made to the public or a section of the public for the purpose of promoting the offer or intended offer:
@@ -217,7 +219,7 @@ This Act has the following additional purposes:
 
 **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
-**contributor** means a person who makes a contribution to, or investment in, a KiwiSaver scheme, superannuation scheme, or any other scheme referred to in [section 11(2)(a)](#DLM4090929) (whether or not that person is a scheme participant)
+**contributor**, in relation to a financial benchmark, has the meaning set out in [section 448C(4)](#LMS462797)
 
 **controlling owner**, in relation to any person, has the meaning set out in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
 
@@ -308,6 +310,8 @@ This Act has the following additional purposes:
 **equity security** has the meaning set out in [section 8(2)](#DLM4090911)
 
 **exhibiting films to the public** means to exhibit to the public films within the meaning of [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993
+
+**financial benchmark** has the meaning set out subsections (6) and (7)
 
 **financial markets**—
 
@@ -479,7 +483,8 @@ This Act has the following additional purposes:
 - (c) acting as a provider of a discretionary investment management service:
 - (d) acting as a derivatives issuer:
 - (e) acting as a custodian in respect of a registered scheme or a discretionary investment management service:
-- (f) acting as a provider of prescribed intermediary services
+- (f) acting as a provider of prescribed intermediary services:
+- (g) acting as an administrator of a financial benchmark
 
 **market services licence** means a licence issued under [Part 6](#DLM4091561)
 
@@ -740,14 +745,31 @@ This Act has the following additional purposes:
   - (ii) to be calculated by reference to a formula:
   - (iii) required to be fixed by a suitably qualified person who is not associated with or interested in the entity or manager of the scheme.
 
+(6) In this Act, a **financial benchmark** is a price, estimate, rate, index, or value that is—
+
+- (a) referenced or otherwise used for purposes that include 1 or more of the following:
+  - (i) calculating the interest, or other amounts, payable under financial products or other securities:
+  - (ii) calculating the price at which a financial product or other security may be traded, redeemed, or dealt in:
+  - (iii) calculating the value of a financial product or other security:
+  - (iv) measuring the performance of a financial product or other security; and
+- (b) made available to users (whether or not for a fee); and
+- (c) generated periodically from 1 or more—
+  - (i) transactions, instruments, currencies, prices, estimates, rates (including an interest rate or exchange rate), indices, values, financial products or other securities; or
+  - (ii) other interests or property (whether tangible or intangible).
+
+(7) A **financial benchmark** does not include any price, estimate, rate, index, or value that is excluded (whether by class or in a particular case) by the regulations.
+
 <details><summary>Amendment history</summary>
 
 - Section 6(1) **accounting period**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **administrator of a financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) **contributor**: replaced, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **disclosure document** paragraph (b): amended, on 9 August 2017, by [section 47(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -756,12 +778,15 @@ This Act has the following additional purposes:
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **register entry**: replaced, on 9 August 2017, by [section 47(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(6): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(7): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -1080,9 +1105,17 @@ In this Part,—
 **financial product**—
 
 - (a) has the meaning set out in [section 7](#DLM4090909); and
-- (b) includes, for the purposes of any provision of this Part or [section 464](#DLM4091670), any class or classes of financial product (within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) declared by the regulations to be a financial product for the purposes of that provision
+- (b) includes, for the purposes of any provision of this Part or [section 464](#DLM4091670),—
+  - (i) any class or classes of financial product (within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) declared by the regulations to be a financial product for the purposes of that provision; and
+  - (ii) any security of a kind referred to in [section 6(6)(c)](#DLM4090590) (being a security that is used to generate a financial benchmark)
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking.
+
+<details><summary>Amendment history</summary>
+
+- Section 18 **financial product** paragraph (b): replaced, on 14 March 2021, by [section 34](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS231297) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 ### Misleading or deceptive conduct, false or misleading representations, and unsubstantiated representations
 
@@ -1622,7 +1655,7 @@ Corporations Act 2001 s 1012D(1) (Aust)
 
 #### 56 Director not liable if no misconduct or negligence
 
-A director is not liable under [section 55(1)(b)](#DLM4702187) or (2)(c) if he or she proves that the default in the repayment of the money was not due to any misconduct or negligence on his or her part.
+A director is not liable under [section 55(1)(b) or (2)(c)](#DLM4702187) if he or she proves that the default in the repayment of the money was not due to any misconduct or negligence on his or her part.
 
 ### Content and presentation of product disclosure statements and register entries
 
@@ -5041,11 +5074,11 @@ If a provision of [sections 221 to 225](#DLM4091246) is inconsistent with a prov
 
 A person (**A**) has a relevant interest in a financial product that another person (**B**) has if—
 
-- (a) B or B's directors are accustomed or under an obligation (whether legally enforceable or not) to act in accordance with A's directions, instructions, or wishes in relation to a power or control referred to in section 235; or
+- (a) B or B's directors are accustomed or under an obligation (whether legally enforceable or not) to act in accordance with A's directions, instructions, or wishes in relation to a power or control referred to in [section 235](#DLM4091299); or
 - (b) A has the power to exercise, or control the exercise of, the right to vote attached to 20% or more of the voting products of B; or
 - (c) A has the power to acquire or dispose of, or to control the acquisition or disposal of, 20% or more of the voting products of B; or
 - (d) A and B are related bodies corporate; or
-- (e) A and B have an agreement to act in concert in relation to a power or control referred to in section 235.
+- (e) A and B have an agreement to act in concert in relation to a power or control referred to in [section 235](#DLM4091299).
 
 1988 No 234 [s 5B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
 
@@ -6788,7 +6821,7 @@ To avoid doubt, market rules are not—
 (1) The Governor-General may, on the recommendation of the Minister in accordance with subsection (3), make regulations for any 1 or more of the following purposes:
 
 - (a) providing that any 1 or more of the provisions in [subparts 2 to 8](#DLM4091307) of this Part (including any definitions in this Act as they apply in the relevant provisions, but excluding the obligations in [section 314](#DLM4091463)) do not apply in respect of a licensed market or class of licensed markets (and accordingly do not apply in relation to any issuers listed or financial products quoted on those markets):
-- (ab) providing that [section 451(d](#DLM4702241)) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
+- (ab) providing that [section 451(1)(d)](#DLM4702241) does not apply in respect of persons that are listed issuers only in respect of a licensed market or class of licensed markets, and providing for replacement or modified requirements to apply relating to accounting records and financial reporting:
 - (b) providing for replacement or modified provisions to apply in respect of the licensed market or class of licensed markets (for example, instead of having continuous disclosure provisions in the listing rules and requiring listed issuers to comply with those provisions, having periodic or event-based disclosure or some other way of dealing with any information asymmetries in the market):
 - (c) stating which provisions of the regulations (if any) are Part 5 market provisions for the purposes of this Act and, if so, whether the provisions give rise to civil liability under [section 385(3) or (4)](#DLM4091560) (*see* [Part 8](#DLM4091662), in which Part 5 market provisions are specified to be civil liability provisions), including which provisions are alternative disclosure obligations for the purposes of [section 314](#DLM4091463):
 - (d) providing that a financial product market must not be treated as a licensed market for the purposes of any provision or provisions of this Act or any other specified enactment:
@@ -6807,6 +6840,7 @@ To avoid doubt, market rules are not—
 
 - Section 351 heading: amended, on 1 April 2014, by [section 47(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 351(1)(ab): inserted, on 1 April 2014, by [section 47(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740326) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 351(1)(ab): amended, on 14 March 2021, by [section 35](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS201344) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 351(1)(e): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(1)(f): inserted, on 9 August 2017, by [section 71(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 351(3)(b): amended, on 9 August 2017, by [section 71(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971741) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -7311,7 +7345,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 
 #### 385 Part 5 market provisions
 
-(1) All of the provisions specified in subsections (3) and (4) are Part 5 market provisions.
+(1) All of the provisions specified in subsections (3) and (4) are [Part 5](#DLM4091279) market provisions.
 
 (2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding the greatest of the consideration for the relevant transaction, 3 times the amount of the gain made or the loss avoided, and $1 million in the case of an individual or $5 million in any other case.
 
@@ -7322,7 +7356,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (c) [section 270](#DLM4091387) (continuous disclosure):
 - (d) [section 310](#DLM4091458) (need for financial product market licence):
 - (e) [section 311](#DLM4091459) (prohibition on holding out):
-- (f) any provision of regulations made under [section 351](#DLM4091513) that is stated by those regulations to be a Part 5 market provision and to give rise to civil liability under this subsection.
+- (f) any provision of regulations made under [section 351](#DLM4091513) that is stated by those regulations to be a [Part 5](#DLM4091279) market provision and to give rise to civil liability under this subsection.
 
 (4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
 
@@ -7354,9 +7388,16 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (e) [subpart 5](#DLM4091618) requires there to be client agreements for certain services:
 - (f) [subpart 6](#DLM4091621) regulates the provision of retail discretionary investment management services under a licence and the provision of related custodial services by a custodian:
 - (g) [subpart 7](#DLM4091656) provides for the making of regulations on the holding and application of investors' funds and property by derivatives issuers (whether or not they are licensed or are making regulated offers of derivatives):
+- (ga) [subpart 7A](#LMS462767) provides for additional purposes relating to licences to act as an administrator of a financial benchmark, and additional powers in respect of licensees, authorised bodies, or contributors to financial benchmarks:
 - (h) [subpart 8](#DLM4091659) identifies the civil liability provisions under this Part.
 
 (2) This section is a guide only to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 386(1)(ga): inserted, on 14 March 2021, by [section 36](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158595) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4702223"></a>
 
@@ -7415,9 +7456,18 @@ A person must not provide any of the following market services without holding, 
 
 #### 390 When providers of other market services may be licensed
 
-(1) In addition, a person may hold a market services licence to act as a provider of prescribed intermediary services (for example, a person-to-person lending intermediary or a crowd funding intermediary if prescribed by regulations).
+(1) In addition, a person may hold a market services licence—
+
+- (a) to act as a provider of prescribed intermediary services (for example, a person-to-person lending intermediary or a crowd funding intermediary if prescribed by regulations); or
+- (b) to act as an administrator of a financial benchmark.
 
 (2) *See* [clause 6](#DLM4092383) of Schedule 1 for exclusions for offers through licensed intermediaries and [subparts 4](#DLM4091610) and [5](#DLM4091618) of this Part for other provisions that may govern these services.
+
+<details><summary>Amendment history</summary>
+
+- Section 390(1): replaced, on 14 March 2021, by [section 37](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158596) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4091568"></a>
 
@@ -7458,8 +7508,17 @@ A person must not provide any of the following market services without holding, 
 
 In exercising a power under this subpart, the FMA must be guided by the following principles:
 
-- (a) exercising the power must be necessary or desirable in order to promote either or both of the main purposes of this Act as specified in [section 3](#DLM4090585) or any of the additional purposes specified in [section 4](#DLM4090586); and
+- (a) exercising the power must be necessary or desirable in order to promote 1 or more of the following:
+  - (i) either or both of the main purposes specified in [section 3](#DLM4090585):
+  - (ii) any of the additional purposes specified in [section 4](#DLM4090586):
+  - (iii) in the case of a market services licence to act as an administrator of a financial benchmark, either or both of the additional purposes specified in [section 448B](#LMS462790); and
 - (b) in exercising the power, the FMA should not unnecessarily restrict the licensing of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 393(a): replaced, on 14 March 2021, by [section 38](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158597) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 ### Issue of licences
 
@@ -7501,20 +7560,27 @@ In order to facilitate the orderly and efficient processing of applications, the
 
 #### 396 When licence must be issued
 
-The FMA must, after receiving an application under section 395, issue a licence that covers a market service or the class of market service to which the application relates if the FMA is satisfied that—
+The FMA must, after receiving an application under [section 395](#DLM4091573), issue a licence that covers a market service or the class of market service to which the application relates if the FMA is satisfied that—
 
 - (a) the eligibility criteria (if any) that are prescribed by the regulations for licences for that service are satisfied; and
 - (b) the applicant's directors, senior managers, and proposed directors and senior managers are fit and proper persons to hold their respective positions and otherwise satisfy the requirements that are prescribed by the regulations for licences for that service (if any); and
 - (c) the applicant is capable of effectively performing that service (having regard to the proposed conditions of licence); and
 - (d) there is no reason to believe that the applicant is likely to contravene the market services licensee obligations; and
 - (e) the applicant is, or will be, registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) on and from commencing to provide that service; and
-- (f) in the case of an applicant for a licence to act as a manager of a registered scheme or to be a DIMS licensee, the applicant or any authorised body under [section 400](#DLM4702235) does not have in its constitution any provision under which directors of the applicant or authorised body (as the case may be) may, when exercising powers or performing duties as a director, act otherwise than in the best interests of the applicant or authorised body.
+- (f) in the case of an applicant for a licence to act as a manager of a registered scheme or to be a DIMS licensee, the applicant or any authorised body under [section 400](#DLM4702235) does not have in its constitution any provision under which directors of the applicant or authorised body (as the case may be) may, when exercising powers or performing duties as a director, act otherwise than in the best interests of the applicant or authorised body; and
+- (g) in the case of an application for a licence to act as an administrator of a financial benchmark, the issue of a licence is necessary or desirable in order to promote either or both of the additional purposes set out in [section 448B](#LMS462790).
+
+<details><summary>Amendment history</summary>
+
+- Section 396(g): inserted, on 14 March 2021, by [section 39](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158598) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4091575"></a>
 
 #### 397 Procedural requirements
 
-(1) The FMA must, before making a decision under section 396,—
+(1) The FMA must, before making a decision under [section 396](#DLM4091574),—
 
 - (a) have regard to the prescribed matters; and
 - (b) have regard to whether the applicant, or 1 or more of the applicant's directors or senior managers, is a licensed provider (within the meaning of [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) or a member of a QFE group; and
@@ -7542,7 +7608,7 @@ The FMA must, after receiving an application under section 395, issue a licence 
 
 #### 398 Notice of decision
 
-(1) The FMA must give written notice of its decision under section 396 to—
+(1) The FMA must give written notice of its decision under [section 396](#DLM4091574) to—
 
 - (a) the applicant; and
 - (b) every other prescribed person.
@@ -7613,7 +7679,7 @@ The FMA must, after receiving an application under section 395, issue a licence 
 (1) The licence is subject to—
 
 - (a) a condition that the licensee or authorised body may, under the licence, provide only the market services or class of market services to which the licence relates and for which each person is authorised under the licence; and
-- (b) the conditions imposed by the FMA under section 403; and
+- (b) the conditions imposed by the FMA under [section 403](#DLM4091583); and
 - (c) the conditions imposed by regulations (if any).
 
 (2) The condition in subsection (1)(a) is subject to the limits and restrictions imposed under [section 403(3)(a)](#DLM4091583).
@@ -7629,19 +7695,28 @@ The FMA must, after receiving an application under section 395, issue a licence 
 - (a) impose conditions on a licence when the licence is issued; and
 - (b) vary, revoke, add to, or substitute any conditions of licence imposed under this section at any time after the licence is issued.
 
-(2) A condition referred to in subsection (1) may only be of a prescribed kind or relate to a prescribed matter (except as set out in subsection (3)).
+(2) A condition referred to in subsection (1) may only be of a prescribed kind or relate to a prescribed matter (except as set out in subsections (3) to (5)).
 
 (3) A condition referred to in subsection (1) may—
 
 - (a) impose limits or restrictions on the services that are covered by the licence (for example, by reference to particular financial products, issuers, or investors, or classes of financial products, issuers, or investors, or by reference to any other matters):
-- (b) impose conditions relating to the requirements referred to in section 396 or 400 (for example, to ensure that those requirements continue to be satisfied and to require verification that those requirements continue to be satisfied):
+- (b) impose conditions relating to the requirements referred to in [section 396](#DLM4091574) or [400](#DLM4702235) (for example, to ensure that those requirements continue to be satisfied and to require verification that those requirements continue to be satisfied):
 - (c) specify the date of expiry of the licence (the **expiry date**).
+
+(5) In the case of a licence to act as an administrator of a financial benchmark, a condition referred to in subsection (1) may also impose conditions to achieve the purposes set out in [section 448B](#LMS462790) (for example, to ensure that the benchmark complies with applicable international requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 403(2): amended, on 14 March 2021, by [section 40(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 403(5): inserted, on 14 March 2021, by [section 40(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4091585"></a>
 
 #### 404 Licensee may apply for variation of conditions
 
-(1) A licensee may apply, in the manner that is specified by the FMA, for the FMA to exercise a power under section 403(1)(b) (for example, to vary a condition that imposes restrictions on the services that can be provided under the licence or to vary the authorised bodies or the market services or class of services that those bodies may provide).
+(1) A licensee may apply, in the manner that is specified by the FMA, for the FMA to exercise a power under [section 403(1)(b)](#DLM4091583) (for example, to vary a condition that imposes restrictions on the services that can be provided under the licence or to vary the authorised bodies or the market services or class of services that those bodies may provide).
 
 (2) A licensee must provide to the FMA the information that is required by the FMA to assist it in determining the application.
 
@@ -7660,7 +7735,7 @@ The FMA must not exercise a power under [section 403(1)(b)](#DLM4091583) (except
 
 #### 406 Consequences of contravening conditions
 
-(1) If a licensee or an authorised body contravenes a condition of a licence, the FMA may exercise a power under subpart 3 (for example, it may require the licensee or authorised body to submit an action plan).
+(1) If a licensee or an authorised body contravenes a condition of a licence, the FMA may exercise a power under [subpart 3](#DLM4091592) (for example, it may require the licensee or authorised body to submit an action plan).
 
 (2) Subsection (1) does not limit [subpart 3](#DLM4091700) of Part 8 (which provides for civil liability that may be imposed in relation to a contravention of a condition imposed by regulations).
 
@@ -7682,13 +7757,13 @@ The FMA may suspend (for a specified period or until a specified requirement is 
 
 - (a) if the licensee, by written notice, requests the FMA to do so; or
 - (b) if the FMA is satisfied that the licensee or an authorised body has died, is incapacitated, has ceased to exist, or has become subject to an insolvency event; or
-- (c) in accordance with subpart 3.
+- (c) in accordance with [subpart 3](#DLM4091592).
 
 <a id="DLM4091591"></a>
 
 #### 409 Effect of expiry, suspension, or cancellation of licence on appointments
 
-(1) The expiry or cancellation of a licence does not, of itself, terminate an appointment held by the licensee or any authorised body (but, if the person continues to hold the appointment and does not obtain a licence, or authorisation under a licence, that covers the appointment, the person may contravene section 388).
+(1) The expiry or cancellation of a licence does not, of itself, terminate an appointment held by the licensee or any authorised body (but, if the person continues to hold the appointment and does not obtain a licence, or authorisation under a licence, that covers the appointment, the person may contravene [section 388](#DLM4091564)).
 
 (2) If a licence is suspended, the person or persons to whom the suspension relates are taken not to hold, or be authorised by, that licence while the suspension is in effect.
 
@@ -7703,7 +7778,13 @@ The FMA may suspend (for a specified period or until a specified requirement is 
 In this subpart, **material change of circumstances**, in relation to a licence, means—
 
 - (a) a change that adversely affects the licensee’s or an authorised body's capacity to perform the market services covered by the licence in an effective manner; or
-- (b) a change that means that the requirements referred to in [section 396(a) to (f)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
+- (b) a change that means that the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
+
+<details><summary>Amendment history</summary>
+
+- Section 410(b): amended, on 14 March 2021, by [section 41](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS198674) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 ### Reports
 
@@ -7751,7 +7832,7 @@ A report provided by a licensee under [section 412](#DLM4091597) is not admissib
 
 - (a) a licensee or an authorised body has materially contravened a market services licensee obligation; or
 - (b) a material change of circumstances has occurred in relation to a licence; or
-- (c) the information provided under section 395 or 404 by a licensee is false or misleading in a material particular; or
+- (c) the information provided under [section 395](#DLM4091573) or [404](#DLM4091585) by a licensee is false or misleading in a material particular; or
 - (d) a licensee or an authorised body is likely to materially contravene a market services licensee obligation or a material change of circumstances is likely to occur in relation to a licence.
 
 (2) The FMA may, by written notice to the licensee or an authorised body and otherwise in the prescribed manner, do 1 or more of the following:
@@ -7763,9 +7844,15 @@ A report provided by a licensee under [section 412](#DLM4091597) is not admissib
 (3) The FMA may also, by written notice to the licensee and otherwise in the prescribed manner, suspend (for a specified period or until a specified requirement is met and in relation to the licensee, any authorised body or bodies, or all of them) or cancel the licence of the licensee if it is satisfied that—
 
 - (a) subsection (1)(a), (b), or (c) applies; and
-- (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in [section 396(a) to (f)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
+- (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
 
 (4) [Section 403](#DLM4091583) also provides for the FMA to vary, revoke, add to, or substitute any conditions of a licence (for example, by removing an authorisation for an authorised body).
+
+<details><summary>Amendment history</summary>
+
+- Section 414(3)(b): amended, on 14 March 2021, by [section 42](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS198676) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4091601"></a>
 
@@ -8289,6 +8376,217 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 </details>
 
+<a id="LMS462767"></a>
+
+### Subpart 7A Additional regulation of licences relating to financial benchmarks
+
+<details><summary>Amendment history</summary>
+
+- Subpart 7A: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS462788"></a>
+
+#### 448A Application of subpart
+
+This subpart applies to market services licences to act as an administrator of a financial benchmark.
+
+<details><summary>Amendment history</summary>
+
+- Section 448A: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS462790"></a>
+
+#### 448B Additional purposes for licences relating to financial benchmarks
+
+(1) In relation to market services licences to act as an administrator of a financial benchmark, this Part has the purposes (in addition to those set out in [sections 3](#DLM4090585) and [4](#DLM4090586)) of—
+
+- (a) ensuring the accuracy, integrity, and reliability of financial benchmarks, and providing for their continued availability, to support the purposes set out in [sections 3](#DLM4090585) and [4](#DLM4090586); and
+- (b) promoting the recognition of New Zealand financial benchmarks in overseas jurisdictions by ensuring that—
+  - (i) those benchmarks comply with applicable international requirements; and
+  - (ii) an administrator of a financial benchmark is subject to effective regulation when generating and operating those benchmarks; and
+  - (iii) those benchmarks may be referenced or otherwise used in international instruments.
+
+(2) This section does not limit [section 3](#DLM4090585) or [4](#DLM4090586).
+
+<details><summary>Amendment history</summary>
+
+- Section 448B: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS462797"></a>
+
+#### 448C FMA’s powers to direct contributor to provide information or data
+
+(1) The FMA may exercise a power under subsection (2) if it is satisfied that—
+
+- (a) a contributor has ceased or is likely to cease providing or making available information or data relevant to the generation or operation of the financial benchmark specified in a licence; and
+- (b) it is necessary or desirable in order to promote any of the purposes set out in [section 448B](#LMS462790).
+
+(2) The FMA may, by written notice and otherwise in the prescribed manner, give a direction to a contributor requiring the contributor to provide information or data to a licensee, an authorised body, or another entity, where the provision of that information or data is necessary or desirable for the generation or operation of the financial benchmark specified in a licence.
+
+(3) A direction may (without limitation) specify either or both of the following:
+
+- (a) requirements relating to the manner and form in which the information or data must be provided:
+- (b) the entity to which the information or data must be provided.
+
+(4) In this subpart, **contributor** means a person whose activities have previously resulted in information or data being provided or made available to a licensee or an authorised body for the generation or operation of the financial benchmark specified in a licence (regardless of whether the information or data is provided or made available directly or indirectly to the licensee or authorised body).
+
+(5) Subsection (4) applies regardless of where a contributor is resident, is incorporated, or carries on business.
+
+(6) The contributor must comply with the direction (*see* [subpart 3](#DLM4091700) of Part 8, which provides for civil liability for a contravention of this section).
+
+<details><summary>Amendment history</summary>
+
+- Section 448C: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS462862"></a>
+
+#### 448D FMA’s powers to direct administration of financial benchmark
+
+(1) The FMA may exercise a power under subsection (2) if it is satisfied that—
+
+- (a) a licensee or an authorised body has ceased or is likely to cease generating or operating a financial benchmark specified in a licence; and
+- (b) it is necessary or desirable in order to promote any of the purposes set out in [section 448B](#LMS462790).
+
+(2) The FMA may, by written notice and otherwise in the prescribed manner, give a direction to a licensee or an authorised body—
+
+- (a) to continue to generate or operate the financial benchmark in a particular way; or
+- (b) to transfer or cease the generation or operation of the financial benchmark in a particular way.
+
+(3) A direction may (without limitation) specify 1 or more requirements relating to the following:
+
+- (a) changes to the rules or procedures by which the financial benchmark is generated:
+- (b) changes to the documents under which the financial benchmark is generated or operated (for example, any compliance documents required by a condition of the licence):
+- (c) the orderly transfer of the generation or operation of the financial benchmark to another person:
+- (d) the orderly cessation of the generation or operation of the financial benchmark:
+- (e) the provision of material (including information, data, computer software, instructions, methodologies, formulas, or algorithms) to another person, where the provision of that material is necessary or desirable for the generation, operation, or transfer of that financial benchmark.
+
+(4) The licensee or authorised body must—
+
+- (a) give the FMA all reasonable assistance to facilitate the continued generation and operation of the financial benchmark (or the orderly cessation of the financial benchmark); and
+- (b) comply with the direction.
+
+(5) *See* [subpart 3](#DLM4091700) of Part 8, which provides for civil liability for a contravention of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 448D: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS462869"></a>
+
+#### 448E Duration of direction
+
+(1) A direction under [section 448C](#LMS462797) or [448D](#LMS462862) must specify the period (not exceeding 12 months) during which the contributor, licensee, or authorised body must comply with the direction.
+
+(2) The FMA may, by written notice, extend the period referred to in subsection (1) by a further period of not more than 12 months.
+
+<details><summary>Amendment history</summary>
+
+- Section 448E: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS463025"></a>
+
+#### 448F FMA must follow steps for giving direction
+
+[Sections 475 to 477](#DLM4091687) apply to a direction under [section 448C](#LMS462797) or [448D](#LMS462862) as if the direction were an order under [Part 8](#DLM4091662).
+
+<details><summary>Amendment history</summary>
+
+- Section 448F: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS463033"></a>
+
+#### 448G FMA may give interim direction pending exercise of power
+
+(1) The FMA may give an interim direction (an **interim direction**) of the kind referred to in [section 448C](#LMS462797) or [448D](#LMS462862) that is in force for the period referred to in subsection (2) if—
+
+- (a) the FMA is considering, at any time, whether it may exercise a power under [section 448C](#LMS462797) or [448D](#LMS462862); and
+- (b) the FMA considers that making an interim direction is necessary or desirable in the public interest.
+
+(2) An interim direction is in force from the time at which it is given until the close of—
+
+- (a) the date that is 15 working days after the day on which it is given; or
+- (b) a later date specified by the FMA by notice to the person to whom the interim direction relates.
+
+(3) For the purposes of subsection (2)(b),—
+
+- (a) the FMA may specify a later date if the FMA is of the opinion that it is not reasonably practicable for it to complete its consideration as referred to in subsection (1)(a) within the 15-working-day period referred to in subsection (2)(a); and
+- (b) the later date must be a date that is no more than 30 working days after the day on which the interim direction is given.
+
+(4) The FMA—
+
+- (a) may act under subsection (1) or (2)(b) without giving the person to whom the interim direction relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter; but
+- (b) must, after acting under subsection (1) or (2)(b), give that person or that person’s representative an opportunity to make written submissions and to be heard on the matter.
+
+(5) The person to whom the interim direction relates must comply with the direction (*see* [subpart 3](#DLM4091700) of Part 8, which provides for civil liability for a contravention of this section).
+
+<details><summary>Amendment history</summary>
+
+- Section 448G: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS463035"></a>
+
+#### 448H FMA must give notice after giving interim direction
+
+If the FMA gives an interim direction, the FMA—
+
+- (a) must, as soon as is reasonably practicable, give written notice to the person to whom the interim direction relates of—
+  - (i) the terms and conditions of the interim direction; and
+  - (ii) the reasons for the interim direction; and
+  - (iii) any other information the FMA thinks relevant in the circumstances; and
+- (b) in the case of an interim direction to a contributor, must also give the written notice referred to in paragraph (a) to the relevant licensee in respect of the financial benchmark; and
+- (c) may also make the direction available on its Internet site; and
+- (d) may also give notice to any other person of those matters.
+
+<details><summary>Amendment history</summary>
+
+- Section 448H: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS463039"></a>
+
+#### 448I General provisions on FMA’s directions
+
+(1) The FMA may give a direction under this subpart on the terms and conditions that the FMA thinks fit.
+
+(2) The FMA may vary a direction in the same way as it may give the direction under this subpart.
+
+(3) The FMA may revoke a direction or suspend a direction on the terms and conditions it thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 448I: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS463041"></a>
+
+#### 448J Protection for persons in respect of provision of material, information, or data under this subpart
+
+No civil or criminal proceedings may be brought against a person by reason of the person having provided material, information, or data in good faith and in accordance with a direction under this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 448J: inserted, on 14 March 2021, by [section 43](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158613) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
 <a id="DLM4091659"></a>
 
 ### Subpart 8 Miscellaneous provisions
@@ -8327,6 +8625,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 - (i) [section 437](#DLM4091641) (requirement for agreed investment authority):
 - (j) [section 438](#DLM4091642) (action that must be taken on limit breaks):
 - (k) [section 440](#DLM4091647) (general prohibition on transactions giving related party benefits):
+- (ka) [section 448C](#LMS462797), [448D](#LMS462862), or [448G](#LMS463033) (directions to a contributor or an administrator of a financial benchmark):
 - (l) those conditions imposed on a market services licence by the regulations that are stated by those regulations to be [Part 6](#DLM4091561) services provisions:
 - (m) those provisions of the regulations made under [subpart 7](#DLM4091656) that are stated by those regulations to be [Part 6](#DLM4091561) services provisions.
 
@@ -8335,6 +8634,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 - Section 449(3)(c): amended, on 30 March 2018, by [section 79(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)(g): amended, on 30 March 2018, by [section 79(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)(ga): inserted, on 30 March 2018, by [section 79(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)(ka): inserted, on 14 March 2021, by [section 44](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158614) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -8379,10 +8679,10 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 
 #### 451 Meaning of FMC reporting entity
 
-In this Act, **FMC reporting entity** means—
+(1) In this Act, **FMC reporting entity** means—
 
 - (a) every person who is an issuer of a regulated product (but *see* [section 452](#DLM4702244)):
-- (b) every person who holds a licence under [Part 6](#DLM4091561) (other than an independent trustee of a restricted scheme):
+- (b) every person who holds a licence under [Part 6](#DLM4091561) (other than an independent trustee of a restricted scheme or a person referred to in subsection (2)):
 - (c) every licensed supervisor:
 - (d) every listed issuer (but *see* [section 351(1)(ab)](#DLM4091513)):
 - (e) every operator of a licensed market (other than a market licensed under [section 317](#DLM4091467) (overseas-regulated markets)):
@@ -8393,9 +8693,16 @@ In this Act, **FMC reporting entity** means—
 - (j) every building society:
 - (k) every person that is an FMC reporting entity under [clause 27A](#DLM6028715) of Schedule 1.
 
+(2) Despite subsection (1)(b), a person who holds a licence under [Part 6](#DLM4091561) is not an FMC reporting entity if—
+
+- (a) the licence only covers acting as an administrator of a financial benchmark; and
+- (b) the person is not a person referred to in subsection (1)(a) or (c) to (k).
+
 <details><summary>Amendment history</summary>
 
 - Section 451: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 451(1)(b): amended, on 14 March 2021, by [section 45(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 451(2): inserted, on 14 March 2021, by [section 45(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -8403,7 +8710,7 @@ In this Act, **FMC reporting entity** means—
 
 #### 452 Company that issues equity securities not FMC reporting entity if fewer than 50 shareholders
 
-(1) A company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 is not an FMC reporting entity under [section 451(a)](#DLM4702241) if it—
+(1) A company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993 is not an FMC reporting entity under [section 451(1)(a)](#DLM4702241) if it—
 
 - (a) has fewer than 50 shareholders or fewer than 50 parcels of shares that are voting products; and
 - (b) would, but for this section, be an FMC reporting entity by reason only of being an issuer of equity securities that are both voting products and regulated products.
@@ -8415,6 +8722,7 @@ In this Act, **FMC reporting entity** means—
 <details><summary>Amendment history</summary>
 
 - Section 452: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 452(1): amended, on 14 March 2021, by [section 46](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS201345) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -9050,7 +9358,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 
 (4) The FMA—
 
-- (a) may act under subsection (1) or (2)(b) without giving the issuer, offeror, or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter (and, accordingly, section 475 does not apply); but
+- (a) may act under subsection (1) or (2)(b) without giving the issuer, offeror, or service provider to which the order relates an opportunity to make submissions to, or be heard before, the FMA in respect of the matter (and, accordingly, [section 475](#DLM4091687) does not apply); but
 - (b) must, after acting under subsection (1) or (2)(b), give that issuer, offeror, or service provider or that person's representative an opportunity to make written submissions and to be heard on the matter.
 
 1978 No 103 [s 43K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
@@ -9064,7 +9372,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 - (a) [section 463(a), (b), (d), or (e)](#DLM4091669) may apply to any person specified in the order (for example, an issuer, an offeror, or a service provider):
 - (b) [section 463(c)](#DLM4091669) may apply to 1 or more of an issuer, an offeror, a service provider, or any associated persons of an issuer, an offeror, or a service provider.
 
-(2) If a stop order or an interim stop order of the kind referred to in section 463(c) extends to associated persons of the issuer, offeror, or service provider, the order may require—
+(2) If a stop order or an interim stop order of the kind referred to in [section 463(c)](#DLM4091669) extends to associated persons of the issuer, offeror, or service provider, the order may require—
 
 - (a) all, or any specified class or classes, of the associated persons to comply with the order (including associated persons that may be incorporated or formed after the date of the order); and
 - (b) the issuer, offeror, or service provider to provide a copy of the order to all or any of those associated persons.
@@ -9337,7 +9645,7 @@ The court may, on application by any person, make any order that the FMA may mak
 - (a) a declaration of contravention:
 - (b) a pecuniary penalty order (on application by the FMA only):
 - (c) a compensatory order:
-- (d) other civil liability orders under section 497.
+- (d) other civil liability orders under [section 497](#DLM4091725).
 
 (2) This section is a guide only to the general scheme and effect of this subpart.
 
@@ -9524,7 +9832,7 @@ If the court orders that a person pay a pecuniary penalty, the court must also o
 
 #### 495 Terms of compensatory orders
 
-(1) If section 494 applies, the court may make any order it thinks just to compensate an aggrieved person in whole or in part for the loss or damage, or to prevent or reduce the loss or damage, referred to in that section.
+(1) If [section 494](#DLM4091716) applies, the court may make any order it thinks just to compensate an aggrieved person in whole or in part for the loss or damage, or to prevent or reduce the loss or damage, referred to in that section.
 
 (2) An order under this section may include an order to direct a relevant person to pay to the aggrieved person the amount of the loss or damage (in whole or in part).
 
@@ -10233,9 +10541,16 @@ An aggrieved person that considers that any of the following decisions of the FM
 - (d) a decision under [section 195](#DLM4091212) (cancellation of the registration of a scheme):
 - (e) a decision under [section 205](#DLM4091224) (direction to the supervisor or issuer):
 - (f) a decision under [section 361](#DLM4091525) (direction to a licensed market operator):
+- (fa) a decision under [section 448C](#LMS462797), [448D](#LMS462862), or [448G](#LMS463033) (directions to a contributor or an administrator of a financial benchmark):
 - (g) a decision under [subpart 1](#DLM4091666) (FMA's enforcement powers).
 
 1988 No 234 [s 47A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 532(fa): inserted, on 14 March 2021, by [section 47](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158616) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
 
 <a id="DLM4091791"></a>
 
@@ -10634,6 +10949,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (ii) conditions that impose prudential requirements on licensees or authorised bodies or otherwise regulate the business, operation, or management of licensees or authorised bodies (for example, requirements to have a credit rating or to maintain a minimum amount of capital, requirements relating to margins, or requirements relating to the receipt of money and property from clients):
   - (iii) in the case of a DIMS licensee, the conditions subject to which a custodian of investor money or investor property is permitted to be an associated person of the DIMS licensee:
   - (iv) in the case of a licence relating to a financial advice service, conditions of a kind described in [section 403(4)](#DLM4091583):
+  - (v) in the case of a licence to act as an administrator of a financial benchmark, conditions of a kind described in [section 403(5)](#DLM4091583):
 - (e) stating whether a condition imposed on a market services licence by the regulations is a [Part 6](#DLM4091561) services provision that gives rise to civil liability under [section 449(4)](#DLM4091661):
 
 **Reporting**
@@ -10702,6 +11018,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 - Section 546(1)(c): replaced, on 9 April 2019, by [section 48(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)(ca): inserted, on 9 April 2019, by [section 48(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 546(1)(d)(iv): inserted, on 9 April 2019, by [section 48(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386527) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 546(1)(d)(v): inserted, on 14 March 2021, by [section 48](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158617) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 546(1)(ka): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)(kb): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 546(1)(kc): inserted, on 9 August 2017, by [section 92](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971770) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
@@ -10797,6 +11114,7 @@ See s547(4).
   - (v) declaring interests or rights not to be securities for the purposes of this Act:
   - (vi) prescribing circumstances for the purposes of [section 6(3)](#DLM4090590) (whether in relation to the redemption date, the interest rate, or both):
   - (vii) prescribing matters for the purposes of [section 8(4)(a)(ii)](#DLM4090911):
+  - (viii) excluding (whether by class or in a particular case) a price, estimate, rate, index, or value from being a financial benchmark for the purposes of [section 6(7)](#DLM4090590):
 - (e) prescribing kinds of schemes and deposit products for the purposes of [section 11(2)](#DLM4090929) and specifying conduct for the purposes of [section 11(2)(c)(iv)](#DLM4090929) (definitions relating to issued and issuer):
 - (f) prescribing circumstances for the purposes of [section 13(3)](#DLM4090941):
 - (g) prescribing matters relating to when information may be incorporated by reference for the purposes of [section 13(4)](#DLM4090941):
@@ -10858,7 +11176,7 @@ See s547(4).
 - (t) prescribing clauses of [Schedule 1](#DLM4092365) for the purposes of [clause 59(1)](#DLM5566412) of Schedule 4:
 - (u) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) Subsection (1)(b), (d)(i), (ii), (iii), and (v), (h), and (ha) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
+(2) Subsection (1)(b), (d)(i), (ii), (iii), (v), and (viii), (h), and (ha) are subject to [section 550](#DLM4091811) (which provides for certain procedural requirements relating to regulations made under those subparagraphs).
 
 (3) Subsection (1)(d)(iii) is repealed on 1 April 2017 (but any regulations made under that subparagraph continue in force despite that repeal).
 
@@ -10876,9 +11194,11 @@ s 548(1)(d)(iii) repealed on 1 April 2017. See s 548(3).
 - Section 548(1)(d)(ia): inserted, on 9 April 2019, by [section 49(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 548(1)(d)(iii): repealed, on 1 April 2017, by section 548(3).
 - Section 548(1)(d)(iva): inserted, on 9 April 2019, by [section 49(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(1)(d)(viii): inserted, on 14 March 2021, by [section 49(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158618) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 548(1)(ha) heading: inserted, on 30 January 2021, by [section 171(1)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)(ha): inserted, on 30 January 2021, by [section 171(1)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
 - Section 548(1)(ja): inserted, on 9 April 2019, by [section 49(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386528) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 548(2): amended, on 14 March 2021, by [section 49(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158618) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 548(2): amended, on 30 January 2021, by [section 171(2)](../2019/38-trusts-act-2019.md#DLM7383124) of the Trusts Act 2019 (2019 No 38).
 
 </details>
@@ -10910,7 +11230,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 - (da) [section 546(1)(me), (mf), (mg), (mh), and (mi)](#DLM4091807) (regulations may prescribe matters in relation to exclusions from definitions of financial advice, regulated financial advice, and regulated client money or property service):
 - (db) [section 546(1)(mn)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
 - (e) [section 546(1)(o)](#DLM4091807) (regulations may prescribe circumstances in which requirements do not apply):
-- (f) [section 548(1)(d)(i), (ii), and (v)](#DLM4091810) (regulations relating to definitions):
+- (f) [section 548(1)(d)(i), (ii), (v), and (viii)](#DLM4091810) (regulations relating to definitions):
 - (g) [section 548(1)(h)](#DLM4091810) (regulations may prescribe circumstances in which [section 534](#DLM4702285) does not apply):
 - (h) [section 548(1)(ha)](#DLM4091810) (regulations may disapply provisions of [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802)).
 
@@ -10925,6 +11245,7 @@ The Minister must consult the FMA before making a recommendation under this subp
 - Section 550(2)(d): amended, on 9 April 2019, by [section 50(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(da): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 550(2)(db): inserted, on 9 April 2019, by [section 50(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386529) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 550(2)(f): amended, on 14 March 2021, by [section 50](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158619) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 550(2)(h): inserted, on 30 January 2021, by [section 172(3)](../2019/38-trusts-act-2019.md#DLM7383125) of the Trusts Act 2019 (2019 No 38).
 
 </details>
@@ -13378,7 +13699,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 
 (2) The provisions referred to in subclause (1) apply with all necessary modifications as if the security had been offered and allotted under a regulated offer under this Act.
 
-(2A) For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under [section 451(a)](#DLM4702241) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless [section 452](#DLM4702244) applies).
+(2A) For the purposes of subclause (1), the security must, on and after the effective date, be treated as being a regulated product under [section 451(1)(a)](#DLM4702241) and, accordingly, the issuer must be treated as being an FMC reporting entity (unless [section 452](#DLM4702244) applies).
 
 (2B) *See* [section 56](101-financial-reporting-act-2013.md#DLM5703112) of the Financial Reporting Act 2013 (which provides for the former law to generally continue to apply to accounting periods that commence before the commencement of that Act).
 
@@ -13392,6 +13713,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 20(2A): inserted, on 1 April 2014, by [section 61(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740394) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Schedule 4 clause 20(2A): amended, on 14 March 2021, by [section 51](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS201346) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Schedule 4 clause 20(2B): inserted, on 1 April 2014, by [section 61(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740394) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 
 </details>
@@ -13443,7 +13765,7 @@ Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (
 - (f) a workplace savings scheme if, immediately before the effective date, the scheme was registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) and an Order in Council has designated the scheme as a workplace savings scheme under subclause (2):
 - (g) a workplace savings scheme that is a restricted scheme if paragraph (f) applies and an Order in Council has designated the scheme as a restricted scheme under subclause (2):
 - (h) a restricted scheme that is an employer-related scheme if paragraph (b), (d), or (g) applies and an Order in Council under subclause (2) has designated the scheme as an employer-related scheme:
-- (i) a complying superannuation fund if paragraph (c) applies and, immediately before the effective date, the scheme was approved as a complying superannuation fund under section 35 of the Superannuation Schemes Act 1989.
+- (i) a complying superannuation fund if paragraph (c) applies and, immediately before the effective date, the scheme was approved as a complying superannuation fund under [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) of the Superannuation Schemes Act 1989.
 
 (2) The Governor-General may, by Order in Council, on the advice of the Minister given in accordance with a recommendation of the FMA,—
 
@@ -13750,7 +14072,7 @@ Every enactment that is repealed or revoked by this Act and that was, immediatel
 
 (2) On and from the commencement of this subclause, every existing exchange is deemed to hold, under this Act, for each market of the existing exchange, a financial product market licence that authorises the existing exchange to operate a financial product market that is of the same kind as the existing market of the existing exchange.
 
-(3) Every existing market rule for an existing market continues to have effect in relation to that market as if it had been approved under [section 331](#DLM4091485) or, as the case requires, been notified under section 334.
+(3) Every existing market rule for an existing market continues to have effect in relation to that market as if it had been approved under [section 331](#DLM4091485) or, as the case requires, been notified under [section 334](#DLM4091488).
 
 (4) [Section 321](#DLM4091472), so far as applicable and with any necessary modifications, applies to each existing market, and the FMA must, as soon as practicable after the commencement of this subclause, set out, for each existing market, the matters required to be included by subsection (2) of that section and, in doing so, must—
 
@@ -14470,6 +14792,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Partnership Law Act 2019 (2019 No 53): [section 86](../2019/53-partnership-law-act-2019.md#LMS206107)
 
 Kāinga Ora–Homes and Communities Act 2019 (2019 No 50): [section 33](../2019/50-kainga-orahomes-and-communities-act-2019.md#LMS191136)
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [Part 2](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158620)
 
 Trusts Act 2019 (2019 No 38): [sections 161](../2019/38-trusts-act-2019.md#DLM7383110), [166–175](../2019/38-trusts-act-2019.md#DLM7383115)
 
