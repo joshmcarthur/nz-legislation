@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 14 March 2021
 
 **Assent:** 17 December 1986
 
@@ -3941,7 +3941,9 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 **financial product**—
 
 - (a) has the same meaning as in [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013; and
-- (b) includes, in relation to any provision of [sections 9 to 13](#DLM96903), any class or classes of financial product declared by regulations made under [section 548(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of that Act to be a financial product for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act
+- (b) includes, in relation to any provision of [sections 9 to 13](#DLM96903),—
+  - (i) any class or classes of financial advice product declared by regulations made under [section 548(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810) of that Act to be a financial product for the purposes of the provision of [Part 2](../2013/69-financial-markets-conduct-act-2013.md#DLM4090947) of that Act that corresponds to that provision of this Act; and
+  - (ii) any security of a kind referred to in [section 6(6)(c)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of that Act (being a security that is used to generate a financial benchmark)
 
 **financial service**—
 
@@ -3953,6 +3955,7 @@ Nothing in [sections 48B to 48L](#DLM4854605) or any co-operation arrangement pr
 
 - Section 48P: inserted, on 1 April 2014, by [section 8](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561123) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 48P(6) **financial service**: replaced, on 30 May 2017, by [section 41](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971692) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 48P(6) **financial service** paragraph (b): replaced, on 14 March 2021, by [section 52](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
@@ -4227,6 +4230,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): Part 2 [subpart 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184321)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 5](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85601)
+
+Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46): [section 52](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS200828)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
