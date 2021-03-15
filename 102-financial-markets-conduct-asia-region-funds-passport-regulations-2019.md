@@ -10,7 +10,9 @@ gazetted: "2019-05-16"
 
 # Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/102/en/2019-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/102-financial-markets-conduct-asia-region-funds-passport-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/102/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 13th day of May 2019
 
 Present:<br>Her Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9 and [sections 576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849) and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)—
 
@@ -198,11 +206,22 @@ LI 2014/326 [r 260](../2014/326-financial-markets-conduct-regulations-2014.md#DL
 
 (2) Every operator is exempted from [Part 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Act with respect to a particular accounting period if the operator, during the period, would be an FMC reporting entity only because managed investment products issued by the operator are regulated products.
 
+(2A) Every operator and every foreign passport fund is exempted from the licensing requirement under [section 388(ba)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091564) of the Act (financial advice services) to the extent that—
+
+- (a) the operator or foreign passport fund provides a financial advice service in relation to offering managed investment products under a recognised offer; and
+- (b) that financial advice service is provided to or through a qualified distributor that is acting in relation to the offer as referred to in section 2(2) and (3) of Annex 1 of the memorandum.
+
 (3) This regulation ceases to apply to the interests in a scheme if the scheme ceases to be a foreign passport fund.
 
 (4) *See also* [Part 6](../2014/326-financial-markets-conduct-regulations-2014.md#LMS49011) of Schedule 4 of the Financial Markets Conduct Regulations 2014 (which modifies PDS, register entry, and annual report requirements for managed investment products offered under a recognised offer).
 
 LI 2014/326 [r 261](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293735)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2A): inserted, on 15 March 2021, by [regulation 40](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314290) of the Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315).
+
+</details>
 
 ### Preconditions
 
@@ -3050,42 +3069,24 @@ The \[insert relevant Signatory or Signatories – Government/Agency/Regulator\]
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="LMS68066"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations come into force on 14 June 2019.
-
-These regulations are related to amendments made to the [Financial Markets Conduct Regulations 2014](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900) (the **2014 regulations**) by the Financial Markets Conduct (Asia Region Funds Passport) Amendment Regulations 2019.
-
-These regulations and the amendments made to the 2014 regulations provide for a new recognition and application regime to be implemented under [subpart 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091843) of Part 9 of the Financial Markets Conduct Act 2013 (the **Act**). This gives effect to the Memorandum of Cooperation on the Establishment and Implementation of the Asia Region Funds Passport (the **memorandum**) entered into between New Zealand and Australia, Japan, the Republic of Korea, and Thailand.
-
-Under these arrangements,—
-
-- investments in certain overseas managed investment schemes (**foreign passport funds**) are able to be offered in New Zealand. Each foreign passport fund is primarily regulated under the laws of its home country (instead of New Zealand law); and
-- investments in certain New Zealand managed investment schemes (**New Zealand passport funds**) are able to be offered in Australia, Japan, the Republic of Korea, and Thailand. The New Zealand passport fund is primarily regulated under New Zealand law (for example, the governance requirements of [Part 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act) rather than overseas law.
-
-In summary, these regulations—
-
-- exempt certain offers of investments in foreign passport funds from most governance requirements in [Part 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091073) of the Act and from financial reporting obligations in [Part 7](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702238) of the Act (*see [regulations 6 to 10](#LMS67794)*). The disclosure requirements in [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act still apply to these offers in New Zealand:
-- provide for the exemptions to apply only if certain preconditions are meet (*see [regulations 11 to 16](#LMS67801)*). For example, the operator must apply to the Financial Markets Authority (the **FMA**) for entry of the foreign passport fund in accordance with the memorandum:
-- require the operator of the foreign passport fund to comply with certain terms and conditions (*see [regulations 17 to 22](#LMS67812)*). For example, the operator must comply with the rules under the memorandum:
-- require the operator of the foreign passport fund to notify certain information to the FMA (*see [regulations 23 and 24](#LMS67819)*):
-- provide for the application of the Act and the 2014 regulations (apart from disclosure requirements in [Part 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090967) of the Act) to be extended when a New Zealand offeror offers managed investment products in Australia, Japan, the Republic of Korea, or Thailand under a passport fund recognition scheme (*see [Part 2](#LMS67827)*).
-
-**Regulatory impact assessment**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact assessment on 7 April 2016 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact assessment can be found at—
-
-- https://www.mbie.govt.nz/assets/bffe1d5d39/ris-joining-the-asia-region-funds-passport.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ria
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 16 May 2019.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Asia Region Funds Passport) Regulations 2019 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Markets Conduct Amendment Regulations 2020 (LI 2020/315): [Part 2](../2020/315-financial-markets-conduct-amendment-regulations-2020.md#LMS314291)
