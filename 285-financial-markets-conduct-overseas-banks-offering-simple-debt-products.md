@@ -10,9 +10,17 @@ gazetted: "2016-11-24"
 
 # Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Notice 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/285/en/2016-11-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/285-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/285/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Financial Markets Conduct Act 2013, the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
+**Version as at:** 15 March 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+Pursuant to [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the Financial Markets Authority, being satisfied of the matters set out in [section 557](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091822) of that Act, gives the following notice.
 
 **Notice**
 
@@ -70,7 +78,7 @@ This notice is revoked on the close of 30 November 2021.
 
 **simple debt products** means—
 
-- (a) call debt securities within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008; and
+- (a) call debt securities; and
 - (b) debt securities under which—
   - (i) money is deposited with an overseas bank; and
   - (ii) a fixed rate of interest is payable if the money on deposit is held by the overseas bank for a fixed period of time; and
@@ -79,6 +87,12 @@ This notice is revoked on the close of 30 November 2021.
 **specified overseas jurisdiction** means a jurisdiction set out in the [Schedule](#DLM7037109).
 
 (2) Any term or expression that is defined in the Act or the Regulations and used, but not defined, in this notice has the same meaning as in the Act or the Regulations.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(1) **simple debt products** paragraph (a): amended, on 15 March 2021, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/333-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) of the Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Amendment Notice 2020 (LI 2020/333).
+
+</details>
 
 <a id="DLM7037149"></a>
 
@@ -146,6 +160,10 @@ Nick Kynoch,<br>General Counsel.
 
 ## Statement of reasons
 
+**Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Amendment Notice 2020**
+
 This notice comes into force on 1 December 2016 and is revoked on the close of 30 November 2021.
 
 This notice applies to banks that are licensed, registered, or otherwise authorised to carry on banking business (**registered**) in overseas jurisdictions that have been determined by the Financial Markets Authority (the **FMA**) to have regulatory oversight standards that are broadly equivalent to those that apply in New Zealand and to have signed the International Organization of Securities Commissions Multilateral Memorandum of Understanding (**specified overseas jurisdictions**).
@@ -170,8 +188,28 @@ The FMA, after satisfying itself as to the matters set out in [section 557](../.
 - the FMA is therefore satisfied that the granting of the exemptions is desirable to promote the purposes of the Act, specifically by promoting the confident and informed participation of businesses, investors, and consumers in the financial markets and avoiding unnecessary compliance costs:
 - given the limited application of the exemptions to simple debt products and to banks registered in specified overseas jurisdictions, and the further qualifications and requirements placed on those banks by the conditions, the exemptions are no broader than is reasonably necessary to address the matters to which they relate.
 
+**Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Amendment Notice 2020**
+
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 November 2016.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Notice 2016 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Overseas Banks Offering Simple Debt Products) Exemption Amendment Notice 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/333-financial-markets-conduct-overseas-banks-offering-simple-debt-products.md) (LI 2020/333)
