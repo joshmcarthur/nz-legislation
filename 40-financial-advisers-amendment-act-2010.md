@@ -9,11 +9,25 @@ assent: "2010-06-30"
 
 # Financial Advisers Amendment Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/40/en/2010-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/40-financial-advisers-amendment-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/40/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 **Assent:** 30 June 2010
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers Amendment Act 2010: repealed, on 15 March 2021, pursuant to [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -84,8 +98,6 @@ The purpose of this Act is to prepare for the effective and efficient implementa
 (2) [Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by inserting the following paragraph after paragraph (c):
 
 > - (ca) Part 3A (Brokers' disclosure and conduct obligations):
-
-.
 
 <a id="DLM2607816"></a>
 
@@ -201,8 +213,6 @@ The purpose of this Act is to prepare for the effective and efficient implementa
 >
 > **wholesale client** has the meaning set out in section 5C
 
-.
-
 (2) [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing the definitions of **advertisement**, **approved dispute resolution scheme**, **call debt security**, **category 1 product**, **category 2 product**, **client**, **conduct obligation**, **disclosure obligation**, **entity**, **financial adviser service**, **qualifying financial entity**, **registered**, and **security** and inserting the following definitions in their appropriate alphabetical order:
 
 > **advertisement** means a form of communication that is to be, or has been, distributed to a person and—
@@ -279,8 +289,6 @@ The purpose of this Act is to prepare for the effective and efficient implementa
 >   - (i) a security exempted from Part 2 of the Securities Act 1978 under any of paragraphs (b) to (h) of section 5(1) of that Act; or
 >   - (ii) an investment-linked contract of insurance; or
 >   - (iii) a life insurance policy (within the meaning of section 2(1) of the Securities Act 1978) issued before 1 January 2009
-
-.
 
 (3) [Section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is amended by repealing the definitions of **authorised advertisement**, **financial planning service**, **investment transaction**, **life insurance policy**, **related company**, and **trust account**.
 
@@ -1784,8 +1792,6 @@ The following heading and sections are inserted after [section 134](https://gith
 
 > ### Miscellaneous offences
 
-.
-
 (2) The heading above [section 136](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is repealed.
 
 <a id="DLM3021868"></a>
@@ -2353,10 +2359,20 @@ Commencement of section 164(4) of the Financial Advisers Act 2008 (SR 2010/232) 
 
 [Rule 65](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10701) of the Schedule: revoke.
 
-**Legislative history**
+**Reprints notes**
 
-2010-06-22 Divided from Financial Service Providers (Pre-Implementation Adjustments) Bill (Bill 109–2) by committee of the whole House, third reading
+### 1 General
 
-2010-06-30 Royal assent
+This is a reprint of the Financial Advisers Amendment Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Ministry of Economic Development.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
