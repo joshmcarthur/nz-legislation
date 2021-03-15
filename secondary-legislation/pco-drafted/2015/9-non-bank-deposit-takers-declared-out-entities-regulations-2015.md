@@ -10,7 +10,9 @@ gazetted: "2015-02-05"
 
 # Non-bank Deposit Takers (Declared-out Entities) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/9/en/2015-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/9-non-bank-deposit-takers-declared-out-entities-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/9/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 2nd day of February 2015
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 73(1)(d)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919099) of the Non-bank Deposit Takers Act 2013, His Excellency the Governor-General makes the following regulations, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Reserve Bank of New Zealand.
+
+Pursuant to [section 73(1)(d)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919099) of the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the advice of the Minister of Finance, given after having regard to the matters in [section 73(2)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919099) of that Act, and in accordance with a recommendation of the Reserve Bank of New Zealand made—
@@ -50,7 +58,7 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902)
 
-**call debt security** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
+**call debt security** has the same meaning as in [regulation 5(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Financial Markets Conduct Regulations 2014
 
 **company** means a company, or an overseas company, within the meaning of [section 2(1)](../../../act/public/1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
 
@@ -71,6 +79,12 @@ In these regulations, unless the context otherwise requires,—
 **equity security** has the same meaning as in [section 8(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
 **registered bank** has the same meaning as in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **call debt security**: replaced, on 15 March 2021, by [regulation 4](../2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md#LMS431636) of the Non-bank Deposit Takers (Declared-out Entities) Amendment Regulations 2020 (LI 2020/303).
+
+</details>
 
 <a id="DLM6377462"></a>
 
@@ -386,60 +400,24 @@ In this regulation and [regulation 16](#DLM6377442),—
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6377684"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 April 2015, specify certain classes of entity and 1 named entity (Public Trust) and declare that, in certain circumstances (which are different for each class of entity and for Public Trust), an entity within a specified class, or Public Trust, is not an NBDT for the purposes of the [Non-bank Deposit Takers Act 2013](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902) (the **Act**). The classes of entity are—
-
-- intra-group funding vehicles:
-- payment facility providers:
-- special purpose vehicles established for a particular purpose:
-- small charities that would otherwise be NBDTs for the purposes of the Act.
-
-If the specified circumstances apply to an entity within a specified class, or to Public Trust, the effect of these regulations is that the entity (or Public Trust)—
-
-- will not have to be (nor will be able to be) licensed as an NBDT under the Act; and
-- will not be subject to the other prudential obligations in the Act; and
-- must not, directly or indirectly, hold out that it is an NBDT.
-
-In the past, the Reserve Bank of New Zealand (the **Bank**) has exempted by notice a number of entities that will be covered by these regulations, including Public Trust, from most (or all) of the equivalent prudential requirements applying to NBDTs (subject to meeting certain conditions) other than the licensing requirement, which is a new prudential requirement under the Act. These regulations replace or partially replace the following exemption notices:
-
-- [Deposit Takers (Funding Conduits) Exemption Notice 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/53-deposit-takers-funding-conduits-exemption-notice-2010.md) (replaced):
-- [Deposit Takers (Insurance Australia Group Limited) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/94-deposit-takers-insurance-australia-group-limited-exemption-notice-2012.md) (replaced):
-- [Deposit Takers (Payment Facility Providers) Exemption Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/307-deposit-takers-payment-facility-providers-exemption-notice-2009.md) (replaced):
-- [Deposit Takers (Banks’ Regulatory Capital) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/70-deposit-takers-banks-regulatory-capital-exemption-notice-2014.md) (replaced):
-- [Deposit Takers (Charities) Exemption Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/64-deposit-takers-charities-exemption-notice-2014.md) (partially replaced):
-- [Deposit Takers (Public Trust) Exemption Notice (No 2) 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/443-deposit-takers-public-trust-exemption-notice-no-2-2010.md) (replaced).
-
-However, there are some differences between the entities covered by the replaced or partially replaced exemption notices (and the conditions that applied to the exemptions) and the entities covered by these regulations (and the circumstances that must apply in order for an entity to be declared not to be an NBDT for the purposes of the Act (**declared out**)). These differences include the following:
-
-- aside from Public Trust, these regulations apply to general classes of entity. The exemption notices specified the individual intra-group funding vehicles and payment facility providers that were exempt from prudential requirements (subject to meeting certain conditions):
-- some exemption notice conditions were ongoing, that is, if an entity no longer met those conditions, the exemption ceased (in the absence of a new notice). Except in the case of Public Trust, these regulations apply to circumstances existing at a point in time. That is, the declaration applies to an entity within a class when the circumstances apply to the entity. If an entity begins or recommences operating in such a way that the circumstances apply to that entity, then from that point, and for so long as the circumstances continue to apply, the entity is within the class declared out:
-- there has been a change to the amount of funds raised from debt securities issued under NBDT regulated offers that an intra-group funding vehicle (that is a subsidiary) must use to provide credit to or acquire equity securities in its parent or a member of its group (from 95% of subscriptions raised to 100% of net proceeds):
-- these regulations do not require the parent of a subsidiary intra-group funding vehicle to be liable to repay the outstanding amount of the principal sums under all debt securities issued by the subsidiary in order for the vehicle to be declared out:
-- these regulations do not require a subsidiary intra-group funding conduit to be wholly-owned by a specified parent:
-- these regulations do not require a parent of an intra-group funding vehicle to have and disclose a current credit rating, or to have a written programme setting out procedures used to effectively identify and manage group risk:
-- these regulations allow an intra-group funding vehicle that is a subsidiary to lend funds to or subscribe for equity securities in associates or to persons with whom the intra-group funding vehicle is carrying out a joint venture, and still be declared out under these regulations. (Previous exemption notices required lending to be to, or equity securities to be obtained in, the parent or other group member.):
-- these regulations do not require any entities to provide investors with written notification of exemptions from the Act (although under the Act, a declared-out entity must not, directly or indirectly, hold out that it is an NBDT. And a transitional provision requires every charity seeking to be declared out by these regulations before 1 October 2015 to include a statement on its Internet site to the effect that it is declared not to be an NBDT for the purposes of the Act):
-- these regulations do not require payment facility providers to provide investors with a description of all risks associated with investing in call debt securities:
-- these regulations do not prohibit any entities from disclosing any assessment that is in substance a credit rating issued by an agency that is not approved by the Bank:
-- in the case of Public Trust, the circumstances that must apply are significantly different from those under the relevant pre-existing exemption notice. To be (and remain) declared out under these regulations, Public Trust must not carry on the business of new lending or make any NBDT regulated offers of debt securities, though the latter does not operate to prevent Public Trust from accepting unsolicited requests to renew existing debt securities on the same terms or with minor variations to terms, or from accepting unsolicited subscriptions in existing call accounts.
-
-**Regulatory impact statement**
-
-The Reserve Bank of New Zealand produced regulatory impact statements in April 2014 and February 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- http://www.rbnz.govt.nz/regulation\_and\_supervision/non-bank\_deposit\_takers/5778523.pdf
-- http://www.rbnz.govt.nz/regulation\_and\_supervision/non-bank\_deposit\_takers/6003899.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 February 2015.
 
-These regulations are administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Non-bank Deposit Takers (Declared-out Entities) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Non-bank Deposit Takers (Declared-out Entities) Amendment Regulations 2020](../2020/303-non-bank-deposit-takers-declared-out-entities-amendment-regulations-2020.md#LMS431626) (LI 2020/303)
