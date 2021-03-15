@@ -10,9 +10,9 @@ gazetted: "2010-11-25"
 
 # Financial Service Providers (Exemptions) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2019-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/423-financial-service-providers-exemptions-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/423/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 March 2019
+**Version as at:** 15 March 2021
 
 Anand Satyanand, Governor-General
 
@@ -71,9 +71,15 @@ In these regulations, unless the context otherwise requires,—
 
 **provide** includes to offer to provide
 
-**relevant service** means any conduct referred to in any of paragraphs (a) to (n) of [section 5](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act
+**relevant service** means any conduct referred to in any of paragraphs (a) to (n) of [section 5(1)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act
 
 **user**, in respect of a facility, means the person who is entitled to use the facility to make payments (for example, by using the debit card in accordance with its terms) and not the person who receives the payments.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **relevant service**: amended, on 15 March 2021, by [regulation 4](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433129) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
+
+</details>
 
 <a id="DLM3362945"></a>
 
@@ -83,7 +89,46 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Exemption for directors of promoters
 
-A director of a promoter of securities is exempt from the application of the Act in respect of the director's participation as a promoter in the offer of those securities to the public (within the meaning of [section 5(i)](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of the Act).
+<details><summary>Amendment history</summary>
+
+- Regulation 4: revoked, on 15 March 2021, by [regulation 5](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433130) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="LMS462540"></a>
+
+#### 4A Exemption for overseas providers that do not promote services in New Zealand
+
+A person (**P**) is exempt from the application of the Act in respect of a relevant service if—
+
+- (a) P has no place of business in New Zealand; and
+- (b) P does not distribute any communications to the public in New Zealand or any section of the public in New Zealand for the purpose of promoting the supply of the service to persons in New Zealand; and
+- (c) P is not required to hold, or be authorised under, a licence to provide the service; and
+- (d) P is not required to be registered under the Act in relation to the service by or under any other Act; and
+- (e) P is not required to be a member of an approved dispute resolution scheme in relation to the service by or under any other Act; and
+- (f) in the case of a service referred to in [section 390](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091565) of the Financial Markets Conduct Act 2013, P does not hold, and is not authorised under, a licence that covers the service.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4A: inserted, on 15 March 2021, by [regulation 6](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433137) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
+
+</details>
+
+<a id="LMS462544"></a>
+
+#### 4B Exemption for Australian offeror for services relating to offer under mutual recognition regime
+
+(1) An Australian offeror is exempt from the application of the Act in respect of a relevant service provided in relation to financial products that are offered under a recognised offer.
+
+(2) In this regulation, **Australian offeror**, **financial products**, and **recognised offer** have the same meanings as in [regulation 256](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293699) of the Financial Markets Conduct Regulations 2014.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 15 March 2021, by [regulation 6](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433137) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
+
+</details>
 
 <a id="DLM3362947"></a>
 
@@ -108,21 +153,13 @@ A director of a promoter of securities is exempt from the application of the Act
 
 #### 6 Exemption for sole adviser practice
 
-(1) A sole adviser practice is exempt from the application of the Act in respect of all financial adviser services or broking services it provides (and any other relevant service provided in connection with those services).
+<details><summary>Amendment history</summary>
 
-(2) A **sole adviser practice** is a body corporate that is in the business of providing financial adviser services and to which all of the following apply:
+- Regulation 6: revoked, on 15 March 2021, by [regulation 7](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433138) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
 
-- (a) there is only 1 financial adviser employed or engaged by the body corporate in providing those services (the **individual adviser**); and
-- (b) the individual adviser is—
-  - (i) the only director, or 1 of only 2 directors, of the body corporate; and
-  - (ii) the only senior manager (if any) of the body corporate.
+</details>
 
-(3) However, the exemption applies only if—
-
-- (a) the individual adviser is registered; and
-- (b) the sole adviser practice's name or trading name is stated on the register as the individual adviser's trading name or principal; and
-- (c) the sole adviser practice provides only the types of financial services for which the individual adviser is registered; and
-- (d) the sole adviser practice is a member of an approved dispute resolution scheme or the reserve scheme (if [section 48](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1585427) would have applied to the sole adviser practice if it were not exempted from the Act by this regulation).
+*\[Revoked\]*
 
 <a id="DLM3362952"></a>
 
@@ -183,14 +220,24 @@ A non-financial service business is exempt from the application of the Act in re
 
 <a id="DLM3362958"></a>
 
-#### 12 Exemption for individual members of angel organisations
+#### 12 Exemption for members of angel organisations
 
-(1) An individual who is a member of an angel organisation is exempt from the application of the Act in respect of financial adviser services provided to any other member of that or any other angel organisation.
+(1) A person (**A**) who is a member of an angel organisation is exempt from the application of the Act in respect of financial advice services provided to—
+
+- (a) any other member of the angel organisation; or
+- (b) any member of any other angel organisation.
 
 (2) However, the exemption applies only if—
 
-- (a) the angel organisation of which the individual is a member is registered; and
-- (b) the individual is named on a list of individual members kept by the angel organisation and (if reasonably requested) provided to the Registrar.
+- (a) the angel organisation of which A is a member is registered; and
+- (b) A is named on a list of members kept by that angel organisation and (if reasonably requested) provided to the Registrar; and
+- (c) all of the members of the angel organisation referred to in subclause (1)(a) or (b) (as the case may be) to whom the service is provided are wholesale clients (within the meaning of [clause 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#LMS465857) of Schedule 5 of the Financial Markets Conduct Act 2013).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 15 March 2021, by [regulation 8](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433141) of the Financial Service Providers (Exemptions) Amendment Regulations 2020 (LI 2020/317).
+
+</details>
 
 <a id="DLM3362959"></a>
 
@@ -371,6 +418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Service Providers (Exemptions) Amendment Regulations 2020](../2020/317-financial-service-providers-exemptions-amendment-regulations-2020.md#LMS433121) (LI 2020/317)
 
 [Financial Service Providers (Exemptions) Amendment Regulations 2019](../2019/54-financial-service-providers-exemptions-amendment-regulations-2019.md#LMS169735) (LI 2019/54)
 
