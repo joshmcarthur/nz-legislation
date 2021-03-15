@@ -9,11 +9,25 @@ assent: "2011-04-18"
 
 # Financial Advisers Amendment Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/9/en/2011-04-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/9-financial-advisers-amendment-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/9/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 **Assent:** 18 April 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers Amendment Act 2011: repealed, on 15 March 2021, pursuant to [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -97,9 +111,9 @@ The heading to [section 137](https://github.com/joshmcarthur/nz-legislation/blob
 
 #### 12 Consequential replacements of references to Commissioner
 
-(1) The provisions specified in [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Schedule are consequentially amended by omitting “Commissioner” in each place where it appears and substituting in each case “FMA”.
+(1) The provisions specified in [Part 1](#DLM3638262) of the Schedule are consequentially amended by omitting “Commissioner” in each place where it appears and substituting in each case “FMA”.
 
-(2) The provisions specified in [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Schedule are consequentially amended by omitting “Commissioner's” in each place where it appears and substituting in each case “FMA's”.
+(2) The provisions specified in [Part 2](#DLM3638263) of the Schedule are consequentially amended by omitting “Commissioner's” in each place where it appears and substituting in each case “FMA's”.
 
 (3) [Section 89(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) is consequentially amended by omitting “he or she” and substituting “it”.
 
@@ -170,12 +184,20 @@ Heading to [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guid
 
 Heading to [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
 
-**Legislative history**
+**Reprints notes**
 
-2011-04-05 Divided from Financial Markets (Regulators and KiwiSaver) Bill (Bill 211–2) by committee of the whole House as Bill 211–3E
+### 1 General
 
-2011-04-07 Third reading
+This is a reprint of the Financial Advisers Amendment Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2011-04-18 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Economic Development.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
