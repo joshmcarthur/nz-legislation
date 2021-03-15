@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 15 March 2021
 
 Anand Satyanand, Governor-General
 
@@ -419,29 +419,56 @@ For the purposes of paragraph (c) of the definition of customer in [section 5(1)
 
 <a id="DLM3845867"></a>
 
-#### 16 Inclusion: certain financial advisers
+#### 16 Inclusion: certain financial advice providers
 
-(1) This regulation applies to a person so far as the person arranges for a reporting entity to provide a relevant service to a customer or an intended customer of the reporting entity, if the person is—
+(1) This regulation applies to a financial advice provider so far as that provider arranges for a reporting entity to provide a relevant service in respect of a relevant product to a customer or an intended customer of the reporting entity.
 
-- (a) an individual who is required to be an authorised financial adviser; or
-- (b) an entity that provides financial adviser services in respect of a category 1 product, including to wholesale clients.
-
-(2) Subject to [regulation 20](#DLM3845824), a person to whom this regulation applies is declared to be a reporting entity for the purposes of the Act.
+(2) Subject to [regulation 20](#DLM3845824), a financial advice provider to whom this regulation applies is declared to be a reporting entity for the purposes of the Act.
 
 (3) An individual (**person A**) to whom this regulation applies is deemed to have complied with the Act and any regulations if—
 
 - (a) the obligations that apply to person A under the Act and any regulations are discharged by another reporting entity (**person B**); and
 - (b) person A is a partner, director, employee, agent, or other person acting in the course of, and for the purposes of, person B’s business.
 
-(4) For the purposes of this regulation,—
+(4) In this regulation,—
 
-**authorised financial adviser**, **category 1 product**, and **financial adviser service** have the same meanings as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
+- (a) **bank notice product**, **bonus bond**, **call building society share**, **call credit union share**, **call debt security**, **co-operative share**, **credit union fixed term deposit product**, **credit union savings account product**, **fixed term redeemable building society share**, **PIE call fund unit**, and **PIE term fund unit** have the same meanings as in [regulation 5(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Financial Markets Conduct Regulations 2014:
+- (b) **DIMS facility**, **financial advice provider**, **financial product**, and **investment authority** have the same meanings as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013:
+- (c) **investment-linked contract of insurance** means any contract of insurance other than—
+  - (i) a pure risk contract of insurance (within the meaning of [section 9(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013); or
+  - (ii) a life insurance policy (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) issued before 1 January 2009.
 
-**wholesale client** has the same meaning as in [section 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
+(5) In this regulation, **relevant product**—
+
+- (a) means—
+  - (i) a financial product (other than a product referred to in paragraph (b)); or
+  - (ii) a DIMS facility (other than a facility referred to in paragraph (b)(xiii)); or
+  - (iii) an investment-linked contract of insurance; or
+  - (iv) a renewal or variation of the terms or conditions of an existing product referred to in any of subparagraphs (i) to (iii); but
+- (b) does not include any of the following products:
+  - (i) a bank notice product:
+  - (ii) a bonus bond:
+  - (iii) a call building society share:
+  - (iv) a call credit union share:
+  - (v) a call debt security:
+  - (vi) a co-operative share:
+  - (vii) a credit union fixed term deposit product:
+  - (viii) a credit union savings account product:
+  - (ix) a fixed term deposit product issued by a registered bank:
+  - (x) a fixed term redeemable building society share:
+  - (xi) a PIE call fund unit:
+  - (xii) a PIE term fund unit:
+  - (xiii) a DIMS facility, if the investment authority covers only 1 or more products referred to in any of subparagraphs (i) to (xii):
+  - (xiv) a renewal or variation of the terms or conditions of an existing product referred to in any of subparagraphs (i) to (xiii).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 16 heading: amended, on 15 March 2021, by [regulation 4(1)](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020 (LI 2020/311).
+- Regulation 16(1): replaced, on 15 March 2021, by [regulation 4(2)](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020 (LI 2020/311).
+- Regulation 16(2): amended, on 15 March 2021, by [regulation 4(3)](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020 (LI 2020/311).
+- Regulation 16(4): replaced, on 15 March 2021, by [regulation 4(4)](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020 (LI 2020/311).
+- Regulation 16(5): inserted, on 15 March 2021, by [regulation 4(4)](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431419) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020 (LI 2020/311).
 
 </details>
 
@@ -709,11 +736,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2020](../2020/311-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS431395) (LI 2020/311)
+
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
 Racing Industry Act 2020 (2020 No 28): [section 129](../../../act/public/2020/28-racing-industry-act-2020.md#LMS292230)
 
-[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204755) (LI 2019/143).
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2019](../2019/143-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS204755) (LI 2019/143)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations (No 2) 2018](../2018/199-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#LMS92690) (LI 2018/199) (as amended by [Racing Reform Act 2019](../../../act/public/2019/32-racing-reform-act-2019.md#LMS201150) (2019 No 32))
 
