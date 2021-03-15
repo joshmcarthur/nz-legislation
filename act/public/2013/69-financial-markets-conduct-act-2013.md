@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 13 September 2013
 
@@ -108,8 +108,10 @@ This Act has the following additional purposes:
   - (v) providing for the transfer of financial products:
   - (vi) the making of regulations setting rules for unsolicited offers to purchase financial products:
 - (f) [Part 6](#DLM4091561) regulates certain financial market services, including—
-  - (i) the licensing of certain financial market service providers (for example, managers of registered schemes, certain issuers of derivatives, and providers of intermediary services):
+  - (i) the licensing of certain financial market service providers (for example, providers of financial advice services, managers of registered schemes, certain issuers of derivatives, and providers of intermediary services):
   - (ii) providing for disclosure obligations and the need for client agreements in connection with some of those financial market services:
+  - (iia) imposing other obligations on providers of financial advice services and persons who give financial advice:
+  - (iib) providing for disclosure and conduct obligations for providers of client money or property services:
   - (iii) imposing other conduct obligations on providers of discretionary investment management services and on their custodians:
   - (iv) providing for the making of regulations regulating the holding and application of investor funds and property by issuers of derivatives:
 - (g) [Part 7](#DLM4702238) provides for financial reporting obligations:
@@ -117,7 +119,7 @@ This Act has the following additional purposes:
   - (i) providing the FMA and the High Court with certain powers to avoid, remedy, or mitigate any actual or likely adverse effects of contraventions of this Act or the regulations:
   - (ii) the imposition of civil liability (including pecuniary penalty orders and compensation orders):
   - (iii) offences:
-  - (iv) providing for appeals against the FMA's decisions:
+  - (iv) providing for appeals against the FMA's decisions or (in the case of financial advisers) the disciplinary committee’s decisions:
 - (i) [Part 9](#DLM4091802) provides for—
   - (i) regulations and exemptions, including powers to prescribe matters relating to the form and content of product disclosure statements, and powers for the FMA to designate financial products and offers, and to grant exemptions, where this is necessary or desirable in order to promote the main purposes of this Act specified in [section 3](#DLM4090585) or any of the additional purposes of this Act specified in [section 4](#DLM4090586):
   - (ii) transitional provisions (*see* [Schedule 4](#DLM4702346)) and miscellaneous matters.
@@ -125,6 +127,15 @@ This Act has the following additional purposes:
 (2) This section is only a guide to the general scheme and effect of this Act.
 
 (3) In addition, the [Financial Markets (Repeals and Amendments) Act 2013](70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561103) repeals and revokes the legislation replaced by this Act and makes amendments to other enactments.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1)(f)(i): amended, on 15 March 2021, by [section 4(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(f)(iia): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(f)(iib): inserted, on 15 March 2021, by [section 4(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 5(1)(h)(iv): amended, on 15 March 2021, by [section 4(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386319) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Interpretation
 
@@ -140,7 +151,8 @@ This Act has the following additional purposes:
 
 - (a) includes obtain by buying, subscribing, or taking an assignment or transfer of; and
 - (b) includes, in [Part 5](#DLM4091279), agreeing to acquire; and
-- (c) in relation to a derivative, includes entering into the legal relationship that constitutes the derivative
+- (c) in relation to a derivative, a contract of insurance, a consumer credit contract, or a DIMS facility, includes entering into the legal relationship that constitutes the derivative, contract, or facility; and
+- (d) in relation to a renewal or variation of the terms or conditions of an existing financial advice product, includes entering into the legal relationship that provides for the renewal or variation
 
 **administration manager**, in relation to a managed investment scheme, means a person to whom a manager of the scheme has contracted some or all of the administration of the scheme
 
@@ -165,9 +177,7 @@ This Act has the following additional purposes:
 
 **audio or visual service** means an audio or visual service provided to users of the service by means of telecommunications
 
-**authorised body**, in relation to a market services licence, means a related body corporate of a licensee that is authorised under [section 400](#DLM4702235) to provide a market service under the licence
-
-**authorised financial adviser** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
+**authorised body**, in relation to a market services licence, means an entity that is authorised under [section 400](#DLM4702235) to provide a market service under the licence
 
 **balance date** has the same meaning as in [section 41](101-financial-reporting-act-2013.md#DLM4632954) of the Financial Reporting Act 2013
 
@@ -181,13 +191,17 @@ This Act has the following additional purposes:
 
 **business rules** means the rules for a financial product market that deal with the matters set out in [section 328(4)(a) to (d)](#DLM4091482)
 
-**category 2 product** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
 **civil liability order** has the meaning set out in [section 484](#DLM4091702)
 
 **civil liability provision** has the meaning set out in [section 485](#DLM4091703)
 
 **class**, in relation to financial products, has the meaning set out in subsection (3)
+
+**client**, in relation to a financial advice service or client money or property service, has the meaning set out in [clause 2](#LMS465850) of Schedule 5
+
+**client money or property service** has the meaning set out in [section 431W(1)](#LMS465973)
+
+**code of conduct** or **code** means the code of professional conduct in force under [clause 39](#LMS465916) of Schedule 5
 
 **company**—
 
@@ -206,6 +220,8 @@ This Act has the following additional purposes:
 - (a) in the case of a company within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993, the constitution of the company; and
 - (b) in the case of any other entity, the documents or instruments constituting or defining the constitution of the entity
 
+**consumer credit contract** has the same meaning as in [section 11](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM212749) of the Credit Contracts and Consumer Finance Act 2003
+
 **continuous disclosure exemption** means an exemption or a waiver of a continuous disclosure provision or provisions of the listing rules of the licensed market
 
 **continuous disclosure obligation** means an obligation under [section 270](#DLM4091387) and any listing rules with which that section requires compliance
@@ -219,6 +235,8 @@ This Act has the following additional purposes:
 
 **continuous issuer** means an issuer that in the ordinary course of its business continuously offers financial products
 
+**contract of insurance** has the same meaning as in [section 7](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478259) of the Insurance (Prudential Supervision) Act 2010
+
 **contributor**, in relation to a financial benchmark, has the meaning set out in [section 448C(4)](#LMS462797)
 
 **controlling owner**, in relation to any person, has the meaning set out in [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (applied to that person as if it were a financial service provider even if it is not)
@@ -230,6 +248,8 @@ This Act has the following additional purposes:
 **court** means, in relation to any matter, the court before which the matter is to be determined (*see* [section 538](#DLM4091793), which confers exclusive jurisdiction on the High Court in proceedings other than proceedings for offences)
 
 **credit union** has the same meaning as in [section 2](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982
+
+**custodial service** has the meaning set out in [section 431W(2)](#LMS465973)
 
 **custodian** means,—
 
@@ -255,7 +275,9 @@ This Act has the following additional purposes:
 
 **derivatives issuer** means a person that is in the business of entering into derivatives
 
-**DIMS licensee** has the meaning set out in [section 392](#DLM4702225)
+**DIMS facility** means an agreement for the provision of a discretionary investment management service
+
+**DIMS licensee** has the meaning set out in [section 432A(3)](#LMS465846)
 
 **direction order** means an order under [section 468](#DLM4091678)
 
@@ -267,19 +289,22 @@ This Act has the following additional purposes:
 - (d) in relation to a body corporate or unincorporate, other than a company, partnership, or limited partnership, any person occupying a position in the body that is comparable with that of a director of a company:
 - (e) in relation to any other person, that person
 
+**disciplinary committee** means the disciplinary committee established under [clause 49](#LMS465939) of Schedule 5
+
 **disclosure document** means any of the following:
 
 - (a) a PDS:
 - (b) a limited disclosure document under [clause 26](#DLM4092435) of Schedule 1:
 - (c) information made available under [subpart 4](#DLM4091060) of Part 3:
-- (d) a disclosure statement or other information made available under [subpart 4](#DLM4091610) of Part 6
+- (d) a disclosure statement or other information made available under [subpart 4](#DLM4091610), [5A](#LMS465835), or [5B](#LMS465996) of Part 6
 
-**discretionary investment management service** has the meaning set out in [section 392](#DLM4702225)
+**discretionary investment management service** or **DIMS** has the meaning set out in [section 432A(1)](#LMS465846)
 
 **dispose of**—
 
 - (a) includes dispose of by issuing, selling, assigning, or transferring; and
-- (b) includes withdrawing from, terminating, or closing out the legal relationship that constitutes the financial product; and
+- (b) includes withdrawing from, terminating, or closing out the legal relationship that constitutes the financial product or other financial advice product; and
+- (ba) in relation to a renewal or variation of the terms or conditions of an existing financial advice product, includes withdrawing from or terminating the product or refusing to agree to the renewal or variation; and
 - (c) includes agreeing to dispose of
 
 **distribute** includes—
@@ -292,6 +317,8 @@ This Act has the following additional purposes:
 **employee share purchase scheme** means a scheme established by an entity under which employees or directors of the entity or of any of its subsidiaries (or other eligible persons referred to in [clause 8](#DLM4092389) of Schedule 1) may acquire specified financial products (as defined in that clause) that are issued by the entity
 
 **encourage**, in [subpart 2](#DLM4091307) of Part 5, includes incite, counsel, or procure
+
+**engaged**, in relation to a person who gives financial advice, has the meaning set out in [section 431E](#LMS465792)
 
 **engaging in conduct** means doing or refusing to do an act, and includes—
 
@@ -310,6 +337,26 @@ This Act has the following additional purposes:
 **equity security** has the meaning set out in [section 8(2)](#DLM4090911)
 
 **exhibiting films to the public** means to exhibit to the public films within the meaning of [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993
+
+**financial advice** has the meaning set out in [section 431C(1)](#LMS465785)
+
+**financial advice product** means—
+
+- (a) a financial product (as defined in [section 7](#DLM4090909)); or
+- (b) a DIMS facility; or
+- (c) a contract of insurance; or
+- (d) a consumer credit contract; or
+- (e) any other product declared by the regulations to be a financial advice product; or
+- (f) a renewal or variation of the terms or conditions of an existing financial advice product
+
+**financial advice provider** means a person that provides a financial advice service (*see* [section 431D](#LMS465788))
+
+**financial advice service** means the service of giving regulated financial advice as referred to in [section 431D](#LMS465788)
+
+**financial adviser**—
+
+- (a) means an individual who is registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) in relation to a financial advice service; but
+- (b) does not include a financial advice provider
 
 **financial benchmark** has the meaning set out subsections (6) and (7)
 
@@ -396,7 +443,7 @@ This Act has the following additional purposes:
 
 **interim stop order** has the meaning set out in [section 465](#DLM4091673)
 
-**investment authority** has the meaning set out in [section 392](#DLM4702225)
+**investment authority** has the meaning set out in [section 432A(3)](#LMS465846)
 
 **investment manager** means, in relation to a managed investment scheme, a person to whom a manager of the scheme has contracted the investment of some or all of the scheme property
 
@@ -483,6 +530,8 @@ This Act has the following additional purposes:
 - (c) acting as a provider of a discretionary investment management service:
 - (d) acting as a derivatives issuer:
 - (e) acting as a custodian in respect of a registered scheme or a discretionary investment management service:
+- (ea) acting as a provider of a financial advice service:
+- (eb) providing a client money or property service:
 - (f) acting as a provider of prescribed intermediary services:
 - (g) acting as an administrator of a financial benchmark
 
@@ -510,6 +559,8 @@ This Act has the following additional purposes:
 **NBDT** has the same meaning as in [section 5](104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013
 
 **New Zealand resident for tax purposes** means a person that is a New Zealand resident, as determined under [sections YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) and [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) of the Income Tax Act 2007
+
+**nominated representative** means an individual who is nominated by a financial advice provider under [section 431T](#LMS465833)
 
 **non-quoted financial products** means financial products that are not quoted
 
@@ -549,13 +600,17 @@ This Act has the following additional purposes:
 - (b) in the case of any other financial product, the person who is registered as the holder of the product in a register kept under [subpart 4](#DLM4091238) of Part 4 (subject to paragraph (c)); or
 - (c) in the case of a derivative, any party to the derivative that did not make a regulated offer of the derivative
 
+**product provider**, in relation to a financial advice product, means,—
+
+- (a) for a financial product, the issuer:
+- (b) for a DIMS facility, the person to whom the investment authority is granted:
+- (c) for a contract of insurance, the insurer:
+- (d) for a consumer credit contract, the creditor:
+- (e) for any other financial advice product, the person specified in the regulations
+
 **protected disclosure** has the meaning set out in [section 214(4)](#DLM4091236)
 
-**provider of a discretionary investment management service** has the meaning set out in [section 392](#DLM4702225)
-
-**QFE** or **qualifying financial entity** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-**QFE adviser** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
+**provider of a discretionary investment management service** has the meaning set out in [section 432A(3)](#LMS465846)
 
 **qualified auditor** has the meaning set out in [section 461E](#DLM6027074)
 
@@ -582,6 +637,10 @@ This Act has the following additional purposes:
 **registered scheme** means a managed investment scheme that is registered on the register of managed investment schemes
 
 **Registrar** means the Registrar of Financial Service Providers appointed under [section 35](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109541) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008
+
+**regulated client money or property service** has the meaning set out in [section 431W(4)](#LMS465973)
+
+**regulated financial advice** has the meaning set out in [section 431C(3)](#LMS465785)
 
 **regulated offer** has the meaning set out in [section 41](#DLM4090971)
 
@@ -621,6 +680,8 @@ This Act has the following additional purposes:
 **restricted communication** has the meaning set out in [section 464](#DLM4091670)
 
 **restricted scheme** means a scheme that is registered on the register of managed investment schemes as a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme and that is identified as a restricted scheme on that register
+
+**retail client**, in relation to a financial advice service or a client money or property service, has the meaning set out in [clause 3](#LMS465852) of Schedule 5
 
 **retail investor** has the meaning set out in [clause 35](#DLM4702329) of Schedule 1
 
@@ -714,6 +775,8 @@ This Act has the following additional purposes:
   - (v) on a proposal for the disposal of the whole or a material part of the property, business, and undertaking of the entity:
   - (vi) during the liquidation of the entity
 
+**wholesale client**, in relation to a financial advice service or a client money or property service, has the meaning set out in [clause 4](#LMS465857) of Schedule 5
+
 **wholesale investor**—
 
 - (a) has the meaning set out in [clause 3(2) and (3)](#DLM4092370) of Schedule 1, in relation to an offer of financial products; and
@@ -762,29 +825,66 @@ This Act has the following additional purposes:
 <details><summary>Amendment history</summary>
 
 - Section 6(1) **accounting period**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **acquire** paragraph (c): replaced, on 15 March 2021, by [section 5(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **acquire** paragraph (d): inserted, on 15 March 2021, by [section 5(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **administrator of a financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **applicable auditing and assurance standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **applicable financial reporting standard**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **authorised body**: replaced, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **authorised financial adviser**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **balance date**: replaced, on 1 April 2014, by [section 46(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **category 2 product**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Section 6(1) **client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **code of conduct** or **code**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **consumer credit contract**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **contract of insurance**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **contributor**: replaced, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 6(1) **custodial service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **DIMS facility**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **DIMS licensee**: amended, on 15 March 2021, by [section 5(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **disciplinary committee**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **disclosure document** paragraph (b): amended, on 9 August 2017, by [section 47(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **disclosure document** paragraph (d): amended, on 15 March 2021, by [section 5(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **discretionary investment management service**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **discretionary investment management service** or **DIMS**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **dispose of** paragraph (b): amended, on 15 March 2021, by [section 5(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **dispose of** paragraph (ba): inserted, on 15 March 2021, by [section 5(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **engaged**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial advice product**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial advice provider**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial advice service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **financial adviser**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **financial benchmark**: inserted, on 14 March 2021, by [section 33(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **FMC reporting entity**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **generally accepted accounting practice**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **group financial statements**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **investment authority**: amended, on 15 March 2021, by [section 5(8)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **issuer obligation** paragraph (f): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
 - Section 6(1) **licensed insurer**: inserted, on 1 April 2014, by [section 46(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **limited disclosure document**: inserted, on 9 August 2017, by [section 47(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **market service** paragraph (ea): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **market service** paragraph (eb): inserted, on 15 March 2021, by [section 5(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **market service** paragraph (g): inserted, on 14 March 2021, by [section 33(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(1) **NBDT**: inserted, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Section 6(1) **nominated representative**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **Part 7 financial reporting provision**: replaced, on 1 April 2014, by [section 46(3)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **product provider**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **provider of a discretionary investment management service**: amended, on 15 March 2021, by [section 5(10)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **QFE** or **qualifying financial entity**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **QFE adviser**: repealed, on 15 March 2021, by [section 5(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **qualified auditor**: replaced, on 1 April 2014, by [section 46(4)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 6(1) **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 6(1) **register entry**: replaced, on 9 August 2017, by [section 47(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971707) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 6(1) **regulated client money or property service**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **regulated financial advice**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 6(1) **retail client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(1) **subsidiary**: replaced, on 1 April 2014, by [section 46(5)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740295) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 6(1) **wholesale client**: inserted, on 15 March 2021, by [section 5(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386320) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 6(6): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 6(7): inserted, on 14 March 2021, by [section 33(3)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158594) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
@@ -899,7 +999,7 @@ This Act has the following additional purposes:
 
 **Discretionary investment management services**
 
-- (b) a discretionary investment management service supplied by a DIMS licensee or by an authorised financial adviser who is authorised to provide that service under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
+- (b) a discretionary investment management service supplied by a DIMS licensee:
 
 **Insurance contracts**
 
@@ -909,6 +1009,12 @@ This Act has the following additional purposes:
 (3) In subsection (2), **pure risk contract of insurance** means a contract of insurance that does not, and never will, have a value on its cancellation or surrender that is greater than the sum of premiums paid to the insurer.
 
 (4) A managed investment scheme as defined in subsection (1) also includes a scheme declared to be a managed investment scheme under [subpart 3](#DLM4091826) of Part 9.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(2)(b): replaced, on 15 March 2021, by [section 7](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386380) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4702165"></a>
 
@@ -1106,7 +1212,7 @@ In this Part,—
 
 - (a) has the meaning set out in [section 7](#DLM4090909); and
 - (b) includes, for the purposes of any provision of this Part or [section 464](#DLM4091670),—
-  - (i) any class or classes of financial product (within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) declared by the regulations to be a financial product for the purposes of that provision; and
+  - (i) any class or classes of financial advice product declared by the regulations to be a financial product for the purposes of that provision; and
   - (ii) any security of a kind referred to in [section 6(6)(c)](#DLM4090590) (being a security that is used to generate a financial benchmark)
 
 **trade** means any trade, business, industry, profession, occupation, activity of commerce, or undertaking.
@@ -1114,6 +1220,7 @@ In this Part,—
 <details><summary>Amendment history</summary>
 
 - Section 18 **financial product** paragraph (b): replaced, on 14 March 2021, by [section 34](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS231297) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 18 **financial product** paragraph (b)(i): amended, on 15 March 2021, by [section 9](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386384) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -1225,11 +1332,18 @@ Despite anything to the contrary in [Part 8](#DLM4091662), only the FMA may comm
 
 #### 28 Certain conduct does not contravene various provisions
 
-(1) Conduct that contravenes [section 82](#DLM4091033), [99](#DLM4091069), [262](#DLM4091370), [265](#DLM4091373), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 does not contravene [sections 19 to 23](#DLM4090948).
+(1) Conduct that contravenes [section 82](#DLM4091033), [99](#DLM4091069), [262](#DLM4091370), [265](#DLM4091373), [427](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1 does not contravene [sections 19 to 23](#DLM4090948).
 
-(2) For the purpose of this section, conduct must be treated as contravening [section 82](#DLM4091033), [99](#DLM4091069), [262](#DLM4091370), [265](#DLM4091373), or [427](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 even if the conduct does not constitute an offence, or does not lead to any liability, because of the availability of a defence.
+(2) For the purpose of this section, conduct must be treated as contravening [section 82](#DLM4091033), [99](#DLM4091069), [262](#DLM4091370), [265](#DLM4091373), [427](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1 even if the conduct does not constitute an offence, or does not lead to any liability, because of the availability of a defence.
 
 Australian Securities and Investments Commission Act 2001 ss 12DA(1A), 12DB(2) (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 15 March 2021, by [section 10](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386386) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 28(2): amended, on 15 March 2021, by [section 10](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386386) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4090954"></a>
 
@@ -1323,8 +1437,8 @@ A licensed market operator does not contravene any of [sections 19 to 23](#DLM40
 (2) Subsection (1) does not prohibit an offer of financial products if—
 
 - (a) the offer does not require disclosure under [Part 3](#DLM4090967) because of an exclusion under [Part 1](#DLM4092366) of Schedule 1 (other than an exclusion under [clause 12](#DLM4092407) or [16](#DLM4092417) of that schedule); or
-- (b) the offer is through an authorised financial adviser or a QFE adviser who is acting in the ordinary course of business as a financial adviser; or
-- (c) the offer is an offer of quoted financial products made to A through a person who, under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), is permitted to give personalised financial advice to A in respect of those products (including as a result of an exemption by or under that Act); or
+- (b) the offer is through a financial advice provider that is acting in the ordinary course of business as a financial advice provider; or
+- (c) *\[Repealed\]*
 - (d) the offer is an offer of the financial products of a co-operative where becoming a holder of those products is—
   - (i) a necessary incident of doing business with the co-operative; or
   - (ii) the means by which a person can access the benefits of membership of the co-operative; or
@@ -1349,6 +1463,13 @@ A licensed market operator does not contravene any of [sections 19 to 23](#DLM40
 - (c) an entity of a prescribed kind.
 
 Corporations Act 2001 s 736 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 34(2)(b): replaced, on 15 March 2021, by [section 11](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386387) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 34(2)(c): repealed, on 15 March 2021, by [section 11](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386387) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4702180"></a>
 
@@ -7345,7 +7466,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 
 #### 385 Part 5 market provisions
 
-(1) All of the provisions specified in subsections (3) and (4) are [Part 5](#DLM4091279) market provisions.
+(1) All of the provisions specified in subsections (3) and (4) are Part 5 market provisions.
 
 (2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding the greatest of the consideration for the relevant transaction, 3 times the amount of the gain made or the loss avoided, and $1 million in the case of an individual or $5 million in any other case.
 
@@ -7356,7 +7477,7 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (c) [section 270](#DLM4091387) (continuous disclosure):
 - (d) [section 310](#DLM4091458) (need for financial product market licence):
 - (e) [section 311](#DLM4091459) (prohibition on holding out):
-- (f) any provision of regulations made under [section 351](#DLM4091513) that is stated by those regulations to be a [Part 5](#DLM4091279) market provision and to give rise to civil liability under this subsection.
+- (f) any provision of regulations made under [section 351](#DLM4091513) that is stated by those regulations to be a Part 5 market provision and to give rise to civil liability under this subsection.
 
 (4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
 
@@ -7386,6 +7507,8 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 - (c) [subpart 3](#DLM4091592) provides for the monitoring and enforcement of those licences:
 - (d) [subpart 4](#DLM4091610) provides for disclosure to investors about certain services:
 - (e) [subpart 5](#DLM4091618) requires there to be client agreements for certain services:
+- (ea) [subpart 5A](#LMS465835) regulates the giving of financial advice and the provision of financial advice services:
+- (eb) [subpart 5B](#LMS465996) provides disclosure and conduct obligations for providers of client money or property services:
 - (f) [subpart 6](#DLM4091621) regulates the provision of retail discretionary investment management services under a licence and the provision of related custodial services by a custodian:
 - (g) [subpart 7](#DLM4091656) provides for the making of regulations on the holding and application of investors' funds and property by derivatives issuers (whether or not they are licensed or are making regulated offers of derivatives):
 - (ga) [subpart 7A](#LMS462767) provides for additional purposes relating to licences to act as an administrator of a financial benchmark, and additional powers in respect of licensees, authorised bodies, or contributors to financial benchmarks:
@@ -7395,17 +7518,43 @@ The regulations made under [section 382](#DLM4091556) may, without limiting that
 
 <details><summary>Amendment history</summary>
 
+- Section 386(1)(ea): inserted, on 15 March 2021, by [section 13](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386389) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 386(1)(eb): inserted, on 15 March 2021, by [section 13](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386389) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 386(1)(ga): inserted, on 14 March 2021, by [section 36](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158595) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
 
 <a id="DLM4702223"></a>
 
-#### 387 Territorial scope for licensing of certain market services
+#### 387 Territorial scope for licensing and other regulation of certain market services
 
-(1) This Part applies to a discretionary investment management service or a prescribed intermediary service received by an investor in New Zealand, regardless of where the person providing the service is resident, is incorporated, or carries on business.
+(1) This Part applies to the following services received by a client or an investor in New Zealand, regardless of where the person providing the service is resident, is incorporated, or carries on business:
+
+- (a) a financial advice service:
+- (b) a discretionary investment management service:
+- (c) a prescribed intermediary service:
+- (d) a client money or property service.
 
 (2) For other licensed market services that relate to regulated offers, *see* [section 47](#DLM4090978) as to the territorial scope of [Part 3](#DLM4090967).
+
+<details><summary>Amendment history</summary>
+
+- Section 387 heading: amended, on 15 March 2021, by [section 14(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 387(1): replaced, on 15 March 2021, by [section 14(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386390) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465771"></a>
+
+#### 387A Other provisions relating to financial advice services and client money or property services
+
+The provisions set out in [Schedule 5](#LMS465957) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 387A: inserted, on 15 March 2021, by [section 15](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386391) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4091563"></a>
 
@@ -7419,12 +7568,21 @@ A person must not provide any of the following market services without holding, 
 
 - (a) acting as a manager of a registered scheme (other than a restricted scheme):
 - (b) acting as an independent trustee of a restricted scheme:
+- (ba) acting as a provider of a financial advice service (*see* [section 431D](#LMS465788)):
 - (c) acting as a provider of a discretionary investment management service (*see* [subparts 4 to 6](#DLM4091610)):
 - (d) acting as a derivatives issuer in respect of a regulated offer of derivatives that is made by the derivatives issuer (*see* [subpart 5](#DLM4091618)).
+
+<details><summary>Amendment history</summary>
+
+- Section 388(ba): inserted, on 15 March 2021, by [section 16](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386393) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4702224"></a>
 
 #### 389 Exemptions from need for market services licence
+
+**General exemptions**
 
 (1) A person is exempt from the licensing requirement under [section 388](#DLM4091564) to the extent that the person—
 
@@ -7432,7 +7590,23 @@ A person must not provide any of the following market services without holding, 
 - (b) acts as the operator of a designated settlement system (within the meaning of [Part 5C](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201599) of the Reserve Bank of New Zealand Act 1989):
 - (c) carries out activities as a participant in a licensed market, or in another prescribed overseas market, in the prescribed circumstances.
 
-(2) A person is exempt from the licensing requirement under [section 388(c)](#DLM4091564) in respect of a service (unless a declaration applies under subpart 3 of Part 9) to the extent that—
+**Exemptions for financial advice service**
+
+(2) A person is exempt from the licensing requirement under [section 388(ba)](#DLM4091564) in respect of a service (unless a declaration applies under [subpart 3](#DLM4091826) of Part 9) to the extent that—
+
+- (a) the service is not provided to any retail clients; or
+
+  **Example**
+
+  **Example**
+
+  A service provider may provide a financial advice service to a number of clients. As long as the service provider has no retail clients for that service, the provider need not be licensed as a financial advice provider.
+
+- (b) the service is a prescribed exempt service.
+
+**Exemptions for DIMS**
+
+(3) A person is exempt from the licensing requirement under [section 388(c)](#DLM4091564) in respect of a service (unless a declaration applies under [subpart 3](#DLM4091826) of Part 9) to the extent that—
 
 - (a) the service is not a retail service (*see* [clause 35](#DLM4702329) of Schedule 1); or
 
@@ -7440,17 +7614,19 @@ A person must not provide any of the following market services without holding, 
 
   **Example**
 
-  A financial services firm may provide a discretionary investment management service to a number of investors using a model portfolio. As long as no retail investor is within the relevant class of investors, the firm need not be a DIMS licensee (and, as a result of section 14(1)(ka)(ii) of the Financial Advisers Act 2008, the firm need not come within sections 17 to 20 of the Financial Advisers Act 2008 either).
+  A service provider may provide a discretionary investment management service to a number of investors using a model portfolio. As long as no retail investor is within the relevant class of investors, the provider need not be a DIMS licensee.
 
-- (b) the person provides the service under [sections 17 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008; or
+- (b) the service is a prescribed exempt service.
 
-  **Example**
+<details><summary>Amendment history</summary>
 
-  **Example**
+- Section 389(1) heading: inserted, on 15 March 2021, by [section 17(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(2) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(2): replaced, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(3) heading: inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 389(3): inserted, on 15 March 2021, by [section 17(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386394) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
-  An authorised financial adviser may, under section 18 of the Financial Advisers Act 2008, provide a personalised service that is a discretionary investment management service to a retail client (as defined in that Act) and need not be a DIMS licensee.
-
-- (c) the service is a prescribed exempt service.
+</details>
 
 <a id="DLM4091565"></a>
 
@@ -7481,22 +7657,13 @@ A person must not provide any of the following market services without holding, 
 
 #### 392 Meaning of discretionary investment management service and related terms
 
-(1) In this Act, a person (**A**) provides a **discretionary investment management service** if—
+<details><summary>Amendment history</summary>
 
-- (a) A—
-  - (i) decides which financial products to acquire or dispose of on behalf of an investor (**B**); and
-  - (ii) in doing so is acting under an authority granted to A to manage some or all of B's holdings of financial products; or
-- (b) A provides financial advice in the ordinary course of, and incidentally to, providing a discretionary investment management service under paragraph (a) (for example, as to the appropriate scope of an investment authority).
+- Section 392: repealed, on 15 March 2021, by [section 18](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386395) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
-(2) In determining whether A has an authority under subsection (1)(a)(ii), it does not matter if B has the right to be consulted on, or to countermand, A's decisions.
+</details>
 
-(3) In this Act,—
-
-**DIMS licensee** means a person that acts as a provider of a discretionary investment management service under a licence under this Part
-
-**investment authority** means, in relation to a discretionary investment management service, the authority granted by an investor to manage some or all of an investor's holdings of financial products under the service
-
-**provider of a discretionary investment management service** means a person who is in the business of providing a discretionary investment management service.
+*\[Repealed\]*
 
 <a id="DLM4091569"></a>
 
@@ -7511,12 +7678,14 @@ In exercising a power under this subpart, the FMA must be guided by the followin
 - (a) exercising the power must be necessary or desirable in order to promote 1 or more of the following:
   - (i) either or both of the main purposes specified in [section 3](#DLM4090585):
   - (ii) any of the additional purposes specified in [section 4](#DLM4090586):
-  - (iii) in the case of a market services licence to act as an administrator of a financial benchmark, either or both of the additional purposes specified in [section 448B](#LMS462790); and
+  - (iii) in the case of a market services licence to act as an administrator of a financial benchmark, either or both of the additional purposes specified in [section 448B](#LMS462790):
+  - (iv) in the case of financial advice services, the additional purpose in [section 431B](#LMS465781); and
 - (b) in exercising the power, the FMA should not unnecessarily restrict the licensing of persons.
 
 <details><summary>Amendment history</summary>
 
 - Section 393(a): replaced, on 14 March 2021, by [section 38](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158597) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 393(a)(iv): inserted, on 15 March 2021, by [section 19](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386396) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7583,24 +7752,28 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 (1) The FMA must, before making a decision under [section 396](#DLM4091574),—
 
 - (a) have regard to the prescribed matters; and
-- (b) have regard to whether the applicant, or 1 or more of the applicant's directors or senior managers, is a licensed provider (within the meaning of [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) or a member of a QFE group; and
+- (b) have regard to whether the applicant, or 1 or more of the applicant's directors or senior managers, is a licensed provider (within the meaning of [section 4](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109434) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008); and
 - (c) have regard to whether the provision of the market service to which the application relates is merely incidental to the provision of another market service that is or will be covered by a licence; and
 - (d) consult all prescribed persons or classes of prescribed persons (if any).
 
 (1A) The FMA must make a decision under [section 396](#DLM4091574) in the prescribed manner (if any).
 
-(2) The FMA must not refuse to issue a licence, or include limits or restrictions under [section 403(3)(a)](#DLM4091583) that are materially more restrictive than those requested in the application, unless—
+(2) The FMA must not refuse to issue a licence, or include limits, restrictions, or other conditions under [section 403(3)(a) or (4)](#DLM4091583) that are materially more restrictive than those requested in the application, unless—
 
 - (a) the FMA gives the applicant no less than 10 working days' written notice of the following matters before it exercises the power:
-  - (i) that the FMA may refuse to issue the licence or impose the limits or restrictions; and
+  - (i) that the FMA may refuse to issue the licence or impose the limits, restrictions, or other conditions; and
   - (ii) the reasons why it may exercise that power; and
 - (b) the FMA gives the applicant or the applicant's representative an opportunity to make written submissions on the matter within that notice period.
 
-(3) In this section, **member of a QFE group** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
+- Section 397(1)(b): amended, on 15 March 2021, by [section 21(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386398) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 397(1A): inserted, on 9 August 2017, by [section 73](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971743) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 397(2): amended, on 15 March 2021, by [section 21(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386398) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 397(2)(a)(i): amended, on 15 March 2021, by [section 21(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386398) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 397(3): repealed, on 15 March 2021, by [section 21(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386398) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7613,7 +7786,13 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 - (a) the applicant; and
 - (b) every other prescribed person.
 
-(2) If the FMA refuses to issue a licence or includes limits or restrictions under [section 403(3)(a)](#DLM4091583) that are materially more restrictive than those requested in the application, the written notice under subsection (1) must include a statement of the FMA's reasons for exercising the power.
+(2) If the FMA refuses to issue a licence or includes limits, restrictions, or other conditions under [section 403(3)(a) or (4)](#DLM4091583) that are materially more restrictive than those requested in the application, the written notice under subsection (1) must include a statement of the FMA's reasons for exercising the power.
+
+<details><summary>Amendment history</summary>
+
+- Section 398(2): amended, on 15 March 2021, by [section 22](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46033) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4091578"></a>
 
@@ -7631,7 +7810,7 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 
 <a id="DLM4702235"></a>
 
-#### 400 Licence may cover related bodies corporate as authorised bodies
+#### 400 Licence may cover authorised bodies
 
 (1) A licence may, in its conditions, authorise 1 or more named related bodies corporate of the licensee to provide a market service covered by the licence if the FMA is satisfied that—
 
@@ -7641,16 +7820,31 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 - (d) the related body corporate is, or will be, registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) on and from commencing to provide that service; and
 - (e) the related body corporate meets the eligibility criteria and other requirements prescribed by the regulations for the purposes of this section (if any).
 
+(1A) A licence may also, in its conditions, authorise 1 or more named entities to provide a financial advice service covered by the licence if the FMA is satisfied that—
+
+- (a) arrangements are or will be in place to ensure that the licensee will maintain appropriate control or supervision over the provision of that service by the entity under the licence; and
+- (b) the entity is capable of effectively providing that service (having regard to the proposed conditions of the licence); and
+- (c) there is no reason to believe that the entity is likely to contravene the market services licensee obligations; and
+- (d) the entity is, or will be, registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) on and from commencing to provide that service; and
+- (e) the entity meets the eligibility criteria and other requirements prescribed by the regulations for the purposes of this section (if any).
+
+(1B) However, subsections (1) and (1A) do not apply if the licensee is an individual.
+
 (2) The licence may also, in its conditions, determine that, for the purposes of 1 or more provisions of this Part, notices or reports need to be given to or by, or powers or duties may be exercised or performed by, only—
 
-- (a) the licensee (and in this case the relevant action must be treated, for that purpose, as being given to or by, or exercised or performed by, the 1 or more bodies authorised under subsection (1)); or
-- (b) 1 or more bodies authorised under subsection (1) (and in this case the relevant action must be treated, for that purpose, as being given to or by, or exercised or performed by, the licensee).
+- (a) the licensee (and in this case the relevant action must be treated, for that purpose, as being given to or by, or exercised or performed by, the 1 or more bodies authorised under subsection (1) or (1A)); or
+- (b) 1 or more bodies authorised under subsection (1) or (1A) (and in this case the relevant action must be treated, for that purpose, as being given to or by, or exercised or performed by, the licensee).
 
 (3) If an authorised body contravenes any market services licensee obligation, the licensee must be treated as also having contravened that market services licensee obligation.
 
 <details><summary>Amendment history</summary>
 
+- Section 400 heading: amended, on 15 March 2021, by [section 23(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386399) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 400(1)(c): replaced, on 9 August 2017, by [section 74](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971744) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 400(1A): inserted, on 15 March 2021, by [section 23(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386399) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 400(1B): inserted, on 15 March 2021, by [section 23(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386399) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 400(2)(a): amended, on 15 March 2021, by [section 23(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386399) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 400(2)(b): amended, on 15 March 2021, by [section 23(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386399) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7699,15 +7893,28 @@ The FMA must, after receiving an application under [section 395](#DLM4091573), i
 
 (3) A condition referred to in subsection (1) may—
 
-- (a) impose limits or restrictions on the services that are covered by the licence (for example, by reference to particular financial products, issuers, or investors, or classes of financial products, issuers, or investors, or by reference to any other matters):
+- (a) impose limits or restrictions on the services that are covered by the licence (for example, by reference to particular financial products or other financial advice products, issuers, investors, or clients, or classes of financial products or other financial advice products, issuers, investors, or clients, or by reference to any other matters):
 - (b) impose conditions relating to the requirements referred to in [section 396](#DLM4091574) or [400](#DLM4702235) (for example, to ensure that those requirements continue to be satisfied and to require verification that those requirements continue to be satisfied):
 - (c) specify the date of expiry of the licence (the **expiry date**).
+
+(4) In the case of a licence relating to a financial advice service, a condition referred to in subsection (1) may also—
+
+- (a) state which types of financial advice may, or may not, be given by the following on behalf of the licensee or an authorised body:
+  - (i) financial advisers in general, a class or classes of financial advisers, or 1 or more particular financial advisers:
+  - (ii) nominated representatives in general, a class or classes of nominated representatives, or 1 or more particular nominated representatives:
+- (b) authorise the licensee or an authorised body (**P**) to do either or both of the following:
+  - (i) engage an entity to give regulated financial advice to P’s retail clients on P’s behalf:
+  - (ii) engage an individual through 1 or more interposed persons (as described in [section 431E(b)](#LMS465792)) to give advice to P’s retail clients on P’s behalf:
+- (c) if the licence includes an authorisation under paragraph (b), impose limits or restrictions on that authorisation (including, for example, by requiring the entity or an interposed person to be authorised by a licence (whether as licensee or an authorised body) to provide a financial advice service, or to be registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), or both):
+- (d) prohibit (whether absolutely, in specified circumstances, or unless specified requirements are met) P from engaging a financial adviser to give regulated financial advice on P’s behalf if P knows or ought to know that the financial adviser is also engaged by another financial advice provider to give regulated financial advice on that other provider’s behalf.
 
 (5) In the case of a licence to act as an administrator of a financial benchmark, a condition referred to in subsection (1) may also impose conditions to achieve the purposes set out in [section 448B](#LMS462790) (for example, to ensure that the benchmark complies with applicable international requirements).
 
 <details><summary>Amendment history</summary>
 
 - Section 403(2): amended, on 14 March 2021, by [section 40(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 403(3)(a): amended, on 15 March 2021, by [section 24(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386400) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 403(4): inserted, on 15 March 2021, by [section 24(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386400) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 403(5): inserted, on 14 March 2021, by [section 40(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158599) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
@@ -7738,6 +7945,37 @@ The FMA must not exercise a power under [section 403(1)(b)](#DLM4091583) (except
 (1) If a licensee or an authorised body contravenes a condition of a licence, the FMA may exercise a power under [subpart 3](#DLM4091592) (for example, it may require the licensee or authorised body to submit an action plan).
 
 (2) Subsection (1) does not limit [subpart 3](#DLM4091700) of Part 8 (which provides for civil liability that may be imposed in relation to a contravention of a condition imposed by regulations).
+
+<a id="LMS465778"></a>
+
+#### 406A Effect of condition requiring giver of advice or interposed person to be authorised by licence or registered
+
+(1) This section applies if, under [section 403(4)(b) and (c)](#DLM4091583), a licence relating to a financial advice service—
+
+- (a) authorises the licensee or an authorised body (**P**) to do either or both of the following:
+  - (i) engage an entity (**E**) to give regulated financial advice to P’s retail clients on P’s behalf:
+  - (ii) engage an individual through 1 or more interposed persons (**F**) to give advice to P’s retail clients on P’s behalf; and
+- (b) includes either or both of the following conditions:
+  - (i) a condition requiring E or F to be authorised by a licence to provide a financial advice service (a **licensing condition**):
+  - (ii) a condition requiring E or F to be registered under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (**FSP Act**) (a **registration condition**).
+
+(2) If the licence includes a licensing condition, for the purpose of enabling compliance with that condition, this Part applies,—
+
+- (a) in relation to E, as if E, in giving regulated financial advice on behalf of P, were providing a financial advice service; and
+- (b) in relation to F, as if F, in engaging individuals to give regulated financial advice on behalf of P, were providing a financial advice service.
+
+(3) If the licence includes a registration condition, for the purpose of enabling compliance with that condition, the FSP Act applies,—
+
+- (a) in relation to E, as if E, in giving regulated financial advice on behalf of P, were providing a financial advice service; and
+- (b) in relation to F, as if F, in engaging individuals to give regulated financial advice on behalf of P, were providing a financial advice service.
+
+(4) This section does not affect the application of this Part or the FSP Act to P.
+
+<details><summary>Amendment history</summary>
+
+- Section 406A: inserted, on 15 March 2021, by [section 25](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS65313) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Expiry, suspension, or cancellation of licences
 
@@ -7778,11 +8016,11 @@ The FMA may suspend (for a specified period or until a specified requirement is 
 In this subpart, **material change of circumstances**, in relation to a licence, means—
 
 - (a) a change that adversely affects the licensee’s or an authorised body's capacity to perform the market services covered by the licence in an effective manner; or
-- (b) a change that means that the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
+- (b) a change that means that the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e) or (1A)(a) to (e)](#DLM4702235) are not, or are no longer, satisfied (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
 
 <details><summary>Amendment history</summary>
 
-- Section 410(b): amended, on 14 March 2021, by [section 41](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS198674) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 410(b): replaced, on 15 March 2021, by [section 26](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386401) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7844,13 +8082,13 @@ A report provided by a licensee under [section 412](#DLM4091597) is not admissib
 (3) The FMA may also, by written notice to the licensee and otherwise in the prescribed manner, suspend (for a specified period or until a specified requirement is met and in relation to the licensee, any authorised body or bodies, or all of them) or cancel the licence of the licensee if it is satisfied that—
 
 - (a) subsection (1)(a), (b), or (c) applies; and
-- (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e)](#DLM4702235) (where those provisions are applied with all necessary modifications as if references to the applicant or related body corporate were references to the licensee or authorised body respectively).
+- (b) the licensee or an authorised body does not meet, or no longer meets, the requirements referred to in [section 396(a) to (g)](#DLM4091574) or [400(1)(a) to (e) or (1A)(a) to (e)](#DLM4702235) (where those provisions are applied with all necessary modifications as if references to the applicant or body corporate (or entity) were references to the licensee or authorised body respectively).
 
 (4) [Section 403](#DLM4091583) also provides for the FMA to vary, revoke, add to, or substitute any conditions of a licence (for example, by removing an authorisation for an authorised body).
 
 <details><summary>Amendment history</summary>
 
-- Section 414(3)(b): amended, on 14 March 2021, by [section 42](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS198676) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 414(3)(b): replaced, on 15 March 2021, by [section 27](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386402) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7996,7 +8234,7 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 
 #### 426 Disclosure statement
 
-(1) A disclosure statement may be combined with other disclosure statements under [section 423](#DLM4091612) (and may be combined with other disclosure statements under this Act, the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) except in the prescribed circumstances.
+(1) A disclosure statement may be combined with other disclosure statements under [section 423](#DLM4091612) (and may be combined with other disclosure statements under this Act or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) except in the prescribed circumstances.
 
 (2) A disclosure statement must—
 
@@ -8010,6 +8248,12 @@ The purpose of a disclosure statement under [section 423](#DLM4091612) is to pro
 (3) The disclosure statement must comply with all requirements of the regulations relating to the form and presentation of the statement.
 
 (4) Subsection (2) does not apply to the minimum prescribed disclosure statement referred to in [section 424(3)(a)](#DLM4091613).
+
+<details><summary>Amendment history</summary>
+
+- Section 426(1): amended, on 15 March 2021, by [section 28](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386403) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="LMS28995"></a>
 
@@ -8119,6 +8363,946 @@ This subpart applies to a licensee or an authorised body in respect of any of th
 
 (4) The client agreement has no effect to the extent that it contravenes, or is inconsistent with, this Act or any term implied into it by or under this Act.
 
+<a id="LMS465835"></a>
+
+### Subpart 5A Additional regulation of financial advice and financial advice services
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5A: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Preliminary matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465780"></a>
+
+#### 431A Overview of financial advice and financial advice services regime
+
+(1) This subpart and other parts of this Act regulate financial advice and financial advice services as follows:
+
+- (a) a person gives financial advice if the person makes a recommendation, gives an opinion, or provides financial planning of a kind described in [section 431C(1)](#LMS465785). The advice is regulated financial advice if it is given in the ordinary course of a business and is not excluded under [clauses 8 to 18](#LMS465864) of Schedule 5 (*see* section 431C(3)):
+- (b) a person must not carry on a business of giving regulated financial advice unless the person is authorised by a market services licence or exempt from the licensing requirement (*see* [sections 388(ba)](#DLM4091564), [389(2)](#DLM4702224), and [431D](#LMS465788)). A person may be authorised as a licensee or as an authorised body (*see* [section 400](#DLM4702235)):
+- (c) there are limitations on who can give regulated financial advice on behalf of a financial advice provider to a retail client (*see* [section 431F](#LMS465797)). This section is a Part 6 services provision, contravention of which may give rise to civil liability (*see* [section 449](#DLM4091661)):
+- (d) conditions of the provider’s licence may also limit the types of advice that may be given by financial advisers or nominated representatives (*see* [sections 403(4)(a)](#DLM4091583) and [546(1)(d)(iv)](#DLM4091807)):
+- (e) people who give financial advice, financial advice providers, and any interposed persons are subject to the duties set out in [sections 431I to 431R](#LMS465810):
+- (f) [section 431H](#LMS465809) sets out who is responsible if those duties are contravened and the nature of the person’s liability. [Sections 431I to 431R](#LMS465810) are also Part 6 services provisions under [section 449](#DLM4091661).
+
+(2) This section is a guide only to the general scheme and effect of this Act in relation to financial advice and financial advice services.
+
+<details><summary>Amendment history</summary>
+
+- Section 431A: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465781"></a>
+
+#### 431B Additional purpose of subpart
+
+(1) This subpart has the additional purpose (in addition to those set out in [sections 3](#DLM4090585) and [4](#DLM4090586)) of regulating the giving of financial advice and provision of financial advice services with a view to ensuring—
+
+- (a) the availability of financial advice for persons seeking that advice; and
+- (b) the quality of financial advice and financial advice services.
+
+(2) This section does not limit [section 3](#DLM4090585) or [4](#DLM4090586).
+
+<details><summary>Amendment history</summary>
+
+- Section 431B: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465785"></a>
+
+#### 431C Meaning of financial advice and regulated financial advice
+
+(1) A person gives **financial advice** if the person—
+
+- (a) makes a recommendation or gives an opinion about acquiring or disposing of (or not acquiring or disposing of) a financial advice product; or
+- (b) makes a recommendation or gives an opinion about switching funds within a managed investment scheme; or
+- (c) designs an investment plan for a person that—
+  - (i) purports to be based on—
+    - (A) an analysis of the person’s current and future overall financial situation (including investment needs); and
+    - (B) the identification of the person’s investment goals; and
+  - (ii) includes 1 or more recommendations or opinions on how to realise 1 or more of those goals; or
+- (d) provides financial planning of a kind prescribed by the regulations.
+
+(2) However, a person does not give financial advice merely by doing 1 or more of the things set out in [clause 7](#LMS465862) of Schedule 5.
+
+(3) Financial advice is **regulated financial advice** if—
+
+- (a) it is given in the ordinary course of a business; and
+- (b) it is not excluded under any of [clauses 8 to 18](#LMS465864) of Schedule 5.
+
+(4) Subsections (1) and (3) are subject to a declaration under [section 562(1)(gb)](#DLM4091827).
+
+<details><summary>Amendment history</summary>
+
+- Section 431C: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465788"></a>
+
+#### 431D When financial advice service is provided
+
+(1) A person (**P**) provides a **financial advice service** if, in the ordinary course of P’s business,—
+
+- (a) P engages 1 or more other persons to give regulated financial advice to P’s clients on P’s behalf; or
+- (b) P gives regulated financial advice to P’s clients on P’s own account.
+
+(2) Subsection (1) is subject to a declaration under [section 562(1)(gc)](#DLM4091827).
+
+**Example**
+
+**Example**
+
+ABC Limited (**ABC**) is a firm that gives a range of investment advice to its clients. Some of this advice is given through its employees. Some of this advice is given through its Internet site. ABC provides a financial advice service (and must be licensed or be an authorised body under a licence (*see* section 388(ba))). ABC is also required to be registered under the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (the **FSP Act**).
+
+As part of ABC’s business, Susan is employed by ABC to give financial advice to ABC’s clients on its behalf. Although Susan is giving advice, she is not giving it on her own account, so she is not providing a financial advice service (and does not need to hold a licence).
+
+Under the conditions of ABC’s licence, the type of service that Susan gives may not be given by a nominated representative. The type of service can be given only by a financial adviser (that is, a person who is registered under the FSP Act in relation to a financial advice service). *See* section 22C of the FSP Act, which allows Susan to register even though, as an employee, she is not in the business of providing financial advice services.
+
+If Susan were to leave ABC and set up business giving financial advice on her own account, she would be providing a financial advice service and would therefore be a financial advice provider (who must, therefore, hold a licence).
+
+<details><summary>Amendment history</summary>
+
+- Section 431D: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465792"></a>
+
+#### 431E Meaning of engaged
+
+A person (**A**) is **engaged** by another person (**P**) if—
+
+- (a) A is engaged directly by P (for example, if A is an employee or a contractor of P); or
+- (b) A is engaged indirectly through 1 or more interposed persons (for example, if A is an employee of another person who is a contractor of P).
+
+<details><summary>Amendment history</summary>
+
+- Section 431E: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Limitations on giving regulated financial advice and holding out
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465797"></a>
+
+#### 431F Limitation on who can give regulated financial advice to retail clients on behalf of financial advice provider
+
+(1) A person (**A**) must not give regulated financial advice on behalf of a financial advice provider (**P**) to a retail client unless—
+
+- (a) both of the following apply:
+  - (i) A is a financial adviser or a nominated representative nominated under [section 431T](#LMS465833) by P:
+  - (ii) A is engaged directly by P (as described in [section 431E(a)](#LMS465792)); or
+- (b) all of the following apply:
+  - (i) A is a financial adviser or a nominated representative nominated under [section 431T](#LMS465833) by P:
+  - (ii) A is engaged by P indirectly through 1 or more interposed persons (as described in [section 431E(b)](#LMS465792)):
+  - (iii) the conditions on P’s licence authorise P to engage A through those interposed persons to give the advice; or
+- (c) both of the following apply:
+  - (i) A is an entity:
+  - (ii) the conditions on P’s licence authorise P to engage A to give the advice.
+
+(2) A financial advice provider or an interposed person must not allow a person engaged by the provider or person to give advice in contravention of subsection (1).
+
+(3) In this section, **P’s licence** means the licence under which P is authorised (as licensee or an authorised body) to provide the financial advice service.
+
+<details><summary>Amendment history</summary>
+
+- Section 431F: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465798"></a>
+
+#### 431G Prohibitions on holding out in relation to giving financial advice
+
+A person must not hold out that the person, or another person,—
+
+- (a) is a financial advice provider, a financial adviser, or a nominated representative if that is not the case; or
+- (b) is lawfully able to do any of the following if that is not the case:
+  - (i) provide a financial advice service:
+  - (ii) provide a particular kind of financial advice service:
+  - (iii) give regulated financial advice:
+  - (iv) give a particular kind of regulated financial advice:
+  - (v) give regulated financial advice about a particular financial advice product or a particular kind of financial advice product:
+  - (vi) give regulated financial advice to retail clients, to wholesale clients, or to retail and wholesale clients:
+  - (vii) provide a financial advice service, or give regulated financial advice, in particular circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 431G: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Duties on persons giving regulated financial advice
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465809"></a>
+
+#### 431H Liability for duties
+
+(1) [Sections 431I to 431P](#LMS465810) (the **duty provisions**) impose duties on persons who give regulated financial advice to clients.
+
+(2) [Sections 431Q](#LMS465825) and [431R](#LMS465827) impose additional duties on financial advice providers and interposed persons that engage others to give regulated financial advice.
+
+(3) If a financial advice provider contravenes a duty provision or [section 431Q](#LMS465825) or [431R](#LMS465827), the provider—
+
+- (a) may be civilly liable for the contravention:
+- (b) is not liable to disciplinary action or a deregistration or suspension order:
+- (c) may face consequences under [subpart 3](#DLM4091592) (which relates to enforcement of licences).
+
+(4) If a person (**A**) who gives advice on behalf of a financial advice provider (**P**) contravenes a duty provision, liability is as follows:
+
+- (a) if A is a financial adviser, A—
+  - (i) is not civilly liable for the contravention; but
+  - (ii) may be subject to either or both of the following:
+    - (A) disciplinary action:
+    - (B) a deregistration or suspension order:
+- (b) if A is an individual but not a financial adviser, A is not civilly liable for the contravention:
+- (c) if A is an entity, A may be civilly liable for the contravention:
+- (d) P—
+  - (i) may be civilly liable for contravening the duty provision as a result of the operation of [sections 535](#DLM4679204) and [536](#DLM4679206) (which relate to the attribution of state of mind and conduct) (but *see also* [section 431U](#LMS465834), which limits when pecuniary penalty orders may be made); and
+  - (ii) may be liable for contravening [section 431Q](#LMS465825):
+- (e) if A was engaged by P indirectly through 1 or more interposed persons (as described in [section 431E(b)](#LMS465792)), each interposed person—
+  - (i) may be civilly liable for contravening the duty provision as a result of the operation of [sections 535](#DLM4679204) and [536](#DLM4679206) (which relate to the attribution of state of mind and conduct); and
+  - (ii) may be liable for contravening [section 431Q](#LMS465825).
+
+(5) If an interposed person (as described in [section 431E(b)](#LMS465792)), contravenes [section 431Q](#LMS465825) or [431R](#LMS465827), that person—
+
+- (a) may be civilly liable for the contravention:
+- (b) is not liable to disciplinary action or a deregistration or suspension order:
+- (c) if they are a licensee or an authorised body, may face consequences under [subpart 3](#DLM4091592) (which relates to enforcement of licences).
+
+(6) The fact that an interposed person may be liable under subsection (4)(e) or (5) does not affect the liability of any other interposed person or of the provider.
+
+(7) This section—
+
+- (a) does not affect any liability that a person may have for a contravention as a person who is involved in the contravention (*see* [section 533](#DLM4702283)); and
+- (b) does not affect any criminal liability that a person may have for a contravention (for example, under [section 511](#DLM4091741) for contravening [section 431P](#LMS465823)); and
+- (c) does not limit the exercise by the FMA or a court of any of its powers under [Part 8](#DLM4091662) other than [subpart 3](#DLM4091700).
+
+(8) In this section,—
+
+**civil liability**, in relation to the contravention of a provision that is a Part 6 services provision (*see* [section 449](#DLM4091661)), means civil liability under [subpart 3](#DLM4091700) of Part 8 for that contravention
+
+**deregistration or suspension order** means an order under [section 469(2)](#DLM4091681) in relation to a person’s registration under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+**disciplinary action**, in relation to a contravention of a provision, means disciplinary action under [Part 5](#LMS465956) of Schedule 5 for the conduct constituting the contravention.
+
+<details><summary>Amendment history</summary>
+
+- Section 431H: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465810"></a>
+
+#### 431I Duty to meet standards of competence, knowledge, and skill
+
+A person must not give regulated financial advice to a retail client unless the person meets—
+
+- (a) the standards of competence, knowledge, and skill (including any continuing professional development requirements) provided in the code of conduct for giving the advice; and
+- (b) any prescribed eligibility criteria in relation to the giving of the advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 431I: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465811"></a>
+
+#### 431J Duty to ensure client understands nature and scope of advice
+
+A person must not give regulated financial advice to a retail client unless the person has taken reasonable steps to ensure that the client understands the nature and scope of the advice being given, including any limitations on the nature and scope of the advice.
+
+<details><summary>Amendment history</summary>
+
+- Section 431J: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465815"></a>
+
+#### 431K Duty to give priority to client’s interests
+
+(1) This section applies if—
+
+- (a) a person (**A**) gives regulated financial advice to a client (**C**); and
+- (b) A knows, or ought reasonably to know, that there is a conflict between—
+  - (i) C’s interests; and
+  - (ii) A’s own interests or the interests of a person connected with the giving of the advice.
+
+(2) In giving the advice, A must give priority to C’s interests by taking all reasonable steps to ensure that the advice is not materially influenced by any of the following:
+
+- (a) A’s own interests:
+- (b) the interests of a person connected with the giving of the advice.
+
+(3) In this section, each of the following is a person **connected with the giving of the advice**:
+
+- (a) a person associated with A:
+- (b) if A gives the advice on behalf of a financial advice provider,—
+  - (i) the financial advice provider:
+  - (ii) a person associated with the financial advice provider:
+  - (iii) if A is engaged by the provider through 1 or more interposed persons,—
+    - (A) an interposed person:
+    - (B) a person associated with an interposed person.
+
+<details><summary>Amendment history</summary>
+
+- Section 431K: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465816"></a>
+
+#### 431L Duty to exercise care, diligence, and skill
+
+A person who gives regulated financial advice to a client must exercise the care, diligence, and skill that a prudent person engaged in the occupation of giving regulated financial advice would exercise in the same circumstances.
+
+2008 No 91 [s 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431L: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465817"></a>
+
+#### 431M Duty to comply with code of conduct
+
+A person who gives regulated financial advice to a retail client must comply with the standards of ethical behaviour, conduct, and client care required by the code of conduct.
+
+2008 No 91 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431M: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465821"></a>
+
+#### 431N Duty relating to offer that contravenes Act or regulations
+
+(1) A person (**A**) who gives regulated financial advice to a client (**C**) must not recommend that C acquire a financial product if—
+
+- (a) the product is a contravening product; and
+- (b) A knows, or ought reasonably to know, that the product is a contravening product.
+
+(2) A financial product is a **contravening product**—
+
+- (a) if the product is being offered under a regulated offer and that offer contravenes this Act or the regulations; or
+- (b) if,—
+  - (i) when the product was offered, the offer was a regulated offer and contravened this Act or the regulations; and
+  - (ii) the contravention has not been remedied.
+
+<details><summary>Amendment history</summary>
+
+- Section 431N: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465822"></a>
+
+#### 431O Duty to make prescribed information available
+
+(1) A person who gives regulated financial advice to a client must make the prescribed information available in the prescribed manner when required to do so by the regulations.
+
+(2) The regulations may (without limitation) require information to be made available—
+
+- (a) at the request of a prescribed person, at prescribed times, or when a prescribed event occurs:
+- (b) to a particular person or persons or to the public.
+
+**Example**
+
+**Examples**
+
+ABC Limited (**ABC**) provides investment advice to a client (**C**).
+
+ABC must (if required by the regulations) provide information to C when the service is first provided (for example, about fees, material interests, relationships and associations, the type of advice, dispute resolution arrangements, and other matters relevant to the performance of the service).
+
+ABC must also (if required by the regulations) provide ongoing information to C.
+
+2008 No 91 [ss 21–31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431O: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465823"></a>
+
+#### 431P False or misleading statements and omissions
+
+(1) A person must not make information available under [section 431O](#LMS465822) if—
+
+- (a) there is—
+  - (i) a statement in the information that is false or misleading or is likely to mislead; or
+  - (ii) an omission from the information that is required by the regulations; and
+- (b) the statement or omission is materially adverse from the point of view of the client.
+
+(2) For the purposes of this section, information about a future matter (including the doing, or not doing, of an act) is misleading if the person making the statement does not have reasonable grounds for making it.
+
+(3) Subsection (2) does not limit the meaning of a reference to a misleading statement.
+
+(4) This section does not limit [section 431O](#LMS465822).
+
+(5) *See* [section 511](#DLM4091741) (offence to knowingly or recklessly contravene this section).
+
+2008 No 91 [s 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431P: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Additional duties on financial advice providers and interposed persons that engage others to give advice
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465825"></a>
+
+#### 431Q Persons engaging others to give advice must ensure compliance with duties
+
+(1) A financial advice provider that engages another person (**A**) to give regulated financial advice must take all reasonable steps to ensure that A complies with [sections 431I to 431P](#LMS465810).
+
+(2) If A is engaged by the provider indirectly through 1 or more interposed persons (as described in [section 431E(b)](#LMS465792)), each of those interposed persons must also take all reasonable steps to ensure that A complies with [sections 431I to 431P](#LMS465810).
+
+<details><summary>Amendment history</summary>
+
+- Section 431Q: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465827"></a>
+
+#### 431R Duties of persons who engage nominated representatives
+
+(1) A financial advice provider (**P**) that engages 1 or more nominated representatives to give regulated financial advice on P’s behalf must have in place processes and controls that—
+
+- (a) limit the nature and scope of the advice that the nominated representatives give; and
+- (b) allow P to regulate what advice is given and the circumstances in which it is given.
+
+(2) The processes and controls must ensure that the advice given by a nominated representative is commensurate with their competence, knowledge, and skill.
+
+(3) P and any interposed person through whom any of the nominated representatives are engaged must—
+
+- (a) ensure that the nominated representatives comply with P’s processes and controls; and
+- (b) monitor the nominated representatives and the advice they give to ensure that—
+  - (i) those processes and controls are effective and are complied with; and
+  - (ii) the nominated representatives comply with their duties under this subpart.
+
+(4) Neither the provider nor any interposed person may give, or offer to give, to any of its nominated representatives any kind of payment or other incentive that is intended to encourage, or is likely to have the effect of encouraging, a nominated representative to engage in conduct that contravenes any duty under [sections 431I to 431P](#LMS465810).
+
+<details><summary>Amendment history</summary>
+
+- Section 431R: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465830"></a>
+
+#### 431S Protection of individual who reports breach
+
+(1) This section applies if an individual who gives regulated financial advice (**A**)—
+
+- (a) reasonably believes that a person has contravened a provision of this Act that relates to the giving of financial advice or the provision of a financial advice service; and
+- (b) reports that belief to the FMA.
+
+(2) If A makes the report in good faith,—
+
+- (a) no civil, criminal, or disciplinary proceedings may be brought against A as a result of A having made the report; and
+- (b) no person may terminate A’s employment or appointment as a result of A having made the report; and
+- (c) no tribunal, body, or authority that has jurisdiction in respect of A’s professional conduct may make an order against, or do any act in relation to, A as a result of A having made the report.
+
+<details><summary>Amendment history</summary>
+
+- Section 431S: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465833"></a>
+
+#### 431T Nomination of nominated representatives
+
+(1) A financial advice provider (**P**) may nominate an individual (**A**) as a nominated representative of P if—
+
+- (a) P holds, or is authorised to provide a service under, a licence that covers financial advice services; and
+- (b) A—
+  - (i) is engaged by P to give financial advice on P’s behalf; and
+  - (ii) is not a financial adviser or a financial advice provider; and
+  - (iii) is not a nominated representative of any other financial advice provider.
+
+(2) However, subsection (1)(b)(iii) does not prevent an individual being nominated as a nominated representative of 2 or more financial advice providers if—
+
+- (a) the providers are authorised to provide a financial advice service under the same licence; or
+- (b) the nomination of the same individual as a nominated representative of 2 or more providers is authorised by conditions on the providers’ licences and those conditions are related to an arrangement referred to in [section 403(4)(b)(ii)](#DLM4091583).
+
+(3) A nomination must be made in the manner (if any) specified by the FMA.
+
+(4) A nomination—
+
+- (a) takes effect on the date it is made or any later date specified in it; and
+- (b) remains in force until the first to occur of the following:
+  - (i) P revokes the nomination by giving written notice to A:
+  - (ii) P ceases to comply with subsection (1)(a):
+  - (iii) A ceases to comply with subsection (1)(b).
+
+(5) A financial advice provider must keep an up-to-date record of its nominated representatives in the prescribed manner.
+
+<details><summary>Amendment history</summary>
+
+- Section 431T: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465834"></a>
+
+#### 431U Limitation on pecuniary penalty orders against financial advice providers
+
+(1) This section applies if—
+
+- (a) a financial adviser contravenes a duty provision (as defined in [section 431H(1)](#LMS465809)); and
+- (b) the financial advice provider on whose behalf the financial adviser was acting is civilly liable for the contravention of a duty provision (as described in [section 431H(4)(d)(i)](#LMS465809)); and
+- (c) the financial advice provider took all reasonable steps to ensure that the financial adviser did not contravene the duty provision.
+
+(2) A pecuniary penalty order may not be made under [section 489](#DLM4091709) against the financial advice provider in relation to the contravention of the duty provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 431U: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465996"></a>
+
+### Subpart 5B Regulation of client money or property services
+
+<details><summary>Amendment history</summary>
+
+- Subpart 5B: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465958"></a>
+
+#### 431V Overview of client money or property services regime
+
+(1) This subpart and other legislation regulate client money or property services as follows:
+
+- (a) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) provides for when a person in the business of providing the service must be registered under that Act and when that provider must be a member of an approved dispute resolution scheme. The provider is not required to hold a market services licence:
+- (b) a person who provides the service must—
+  - (i) disclose information to retail clients under [section 431X](#LMS465975); and
+  - (ii) exercise care, diligence, and skill under [section 431ZA](#LMS465979); and
+  - (iii) handle client money and property in accordance with [sections 431ZC to 431ZH](#LMS465983), including holding the money or property on trust (if those duties apply under [section 431Z(2)](#LMS465978)):
+- (c) [section 431ZI](#LMS465993) sets out who is responsible if those duties are contravened.
+
+(2) This section is a guide only to the general scheme and effect of this subpart and other legislation in relation to client money or property services.
+
+<details><summary>Amendment history</summary>
+
+- Section 431V: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465973"></a>
+
+#### 431W Meaning of client money or property service and certain other terms
+
+(1) A **client money or property service**—
+
+- (a) is the receipt of client money or client property by a person and the holding, payment, or transfer of that client money or client property; and
+- (b) includes a custodial service.
+
+(2) A **custodial service** is the holding of client money or client property by a person (**A**) in trust for, or on behalf of, a client (**C**), or another person nominated by C, under an agreement between A and C or between A and another person with whom C has an agreement (whether or not there are also other parties to the agreement).
+
+(3) The mere transmission of a non-transferable instrument payable to another person is not a client money or property service.
+
+(4) A client money or property service is a **regulated client money or property service** if it is not excluded under any of [clauses 19 to 23](#LMS465892) of Schedule 5.
+
+(5) In this subpart,—
+
+**client money** means money—
+
+- (a) received in connection with acquiring, holding, or disposing of a financial advice product or otherwise in connection with a financial advice product; and
+- (b) received from, or on account of, a client by a person (**A**) (and not on A's own account)
+
+**client property** means property (other than money) to which the following apply:
+
+- (a) the property is a financial advice product, is a beneficial interest in a financial advice product, or is received in connection with a financial advice product; and
+- (b) the property is received from, or on account of, the client by a person (**A**) (and not on A's own account)
+
+**provider** means a provider of client money or property services.
+
+2008 No 91 [s 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431W: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Disclosure obligations for services for retail clients
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465975"></a>
+
+#### 431X Provider must make disclosure before receiving client money or client property from retail client
+
+A person who provides a regulated client money or property service to a retail client must, in the prescribed manner, disclose the prescribed information to the retail client—
+
+- (a) before receiving client money or client property from or on behalf of the client; or
+- (b) if not practicable before, as soon as practicable after receiving client money or client property from or on behalf of the client.
+
+2008 No 91 [s 77E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431X: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465976"></a>
+
+#### 431Y False or misleading statements and omissions
+
+(1) A person must not provide information under [section 431X](#LMS465975) if—
+
+- (a) there is—
+  - (i) a statement in the information that is false or misleading or is likely to mislead; or
+  - (ii) an omission from the information that is required by the regulations; and
+- (b) the statement or omission is materially adverse from the point of view of a client.
+
+(2) For the purposes of this section, information about a future matter (including the doing, or not doing, of an act) is misleading if the person making the statement does not have reasonable grounds for making it.
+
+(3) Subsection (2) does not limit the meaning of a reference to a misleading statement.
+
+(4) This section does not limit [section 431X](#LMS465975).
+
+(5) *See* [section 511](#DLM4091741) (offence to knowingly or recklessly contravene this section).
+
+<details><summary>Amendment history</summary>
+
+- Section 431Y: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Conduct obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465978"></a>
+
+#### 431Z Application of conduct obligations
+
+(1) [Sections 431ZA](#LMS465979) and [431ZB](#LMS465981) apply to all regulated client money or property services.
+
+(2) [Sections 431ZC to 431ZH](#LMS465983)—
+
+- (a) apply to regulated client money or property services provided to a retail client; and
+- (b) apply to custodial and other regulated client money or property services provided to every investor under a retail service of a DIMS licensee (as provided by [section 446](#DLM5155271)); and
+- (c) otherwise apply to client money or property services provided to a wholesale client only if provided by the regulations; and
+- (d) do not apply to a broker within the meaning of the [Insurance Intermediaries Act 1994](../1994/41-insurance-intermediaries-act-1994.md#DLM331828) in relation to any money to which [section 14](../1994/41-insurance-intermediaries-act-1994.md#DLM331875) or [15](../1994/41-insurance-intermediaries-act-1994.md#DLM331876) of that Act applies.
+
+2008 No 91 [s 77J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431Z: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465979"></a>
+
+#### 431ZA Provider must exercise care, diligence, and skill
+
+A provider must, when providing a regulated client money or property service, exercise the care, diligence, and skill that a prudent person engaged in the business of providing the service would exercise in the same circumstances.
+
+2008 No 91 [s 77K](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZA: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465981"></a>
+
+#### 431ZB Provider must not receive client money if offer contravenes Act or regulations
+
+(1) A provider must not receive client money or client property from a person for the acquisition of a financial product if—
+
+- (a) the product is a contravening product; and
+- (b) the provider knows, or ought reasonably to know, that the product is a contravening product.
+
+(2) A financial product is a **contravening product**—
+
+- (a) if the product is being offered under a regulated offer and that offer contravenes this Act or the regulations; or
+- (b) if,—
+  - (i) when the product was offered, the offer was a regulated offer and contravened this Act or the regulations; and
+  - (ii) the contravention has not been remedied.
+
+2008 No 91 [s 77O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZB: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Obligations for handling client money and client property
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465983"></a>
+
+#### 431ZC Provider must pay client money into separate trust account and hold client property on trust
+
+(1) A provider who receives client money or client property, as part of a client money or property service,—
+
+- (a) must hold the client money or client property, or ensure the client money or client property is held, on trust for the client; and
+- (b) must ensure that the client money is paid promptly into a bank in New Zealand (or into any other prescribed entity) to—
+  - (i) a trust account of the provider or of a related body corporate specified in the regulations; or
+  - (ii) if [section 445](#DLM4091654) applies, a trust account of a person permitted to hold the money under that section.
+
+(2) A provider must ensure that the client money and client property are held separate from money or property held by or for the provider, or other person referred to in subsection (1)(b)(i) or (ii), on its own account.
+
+(3) However,—
+
+- (a) subsection (2) does not apply in the prescribed circumstances; and
+- (b) money or property that is not held separate from client money or client property—
+  - (i) must be treated as client money or client property for all or any purposes if the regulations so provide:
+  - (ii) must be separated from client money or client property if required by the regulations or may be so separated if permitted by the regulations.
+
+(4) A provider must comply with any prescribed duties and other requirements in relation to the client money and client property held on trust under this section.
+
+2008 No 91 [s 77P](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZC: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465984"></a>
+
+#### 431ZD Provider must account for client money and client property
+
+A provider who receives or holds client money or client property on trust for a client must account properly, or ensure that account is properly made, to the client for that client money or client property.
+
+2008 No 91 [s 77Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZD: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465985"></a>
+
+#### 431ZE Provider must keep records of client money and client property
+
+(1) A provider who receives or holds client money on trust for a client must keep, or ensure that there are kept, trust account records that disclose clearly the position of the client money in the trust account.
+
+(2) A provider who receives or holds client property on trust for a client must keep, or ensure that there are kept, records that—
+
+- (a) identify the client property; and
+- (b) show the date when the client property was received; and
+- (c) if the client property has been disposed of, show when the client property was disposed of and to whom.
+
+(3) A provider must also keep all other prescribed records.
+
+(4) A provider must—
+
+- (a) keep the records required by this section, or ensure that they are kept, in a manner that enables those records to be conveniently and properly audited, reviewed, or inspected; and
+- (b) comply with the prescribed requirements (if any) relating to those records and their audit, review, or inspection.
+
+2008 No 91 [s 77R](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZE: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465987"></a>
+
+#### 431ZF Provider must report on client money and client property
+
+(1) A provider must, in the prescribed circumstances, provide confirmation information to a client or other prescribed persons in respect of client money or client property received or held on behalf of the client.
+
+(2) The confirmation information must be provided in the prescribed manner.
+
+(3) In this section, **confirmation information** means the information relating to the client money or client property, or transactions relating to it, that is prescribed.
+
+2008 No 91 [s 77RA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZF: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465988"></a>
+
+#### 431ZG Restrictions on use of client money and client property
+
+A person must not use or apply client money or client property received or held on trust for a client by a provider in any way except—
+
+- (a) as expressly directed by the client (either generally or specifically); or
+- (b) in accordance with [section 431ZC](#LMS465983) (which relates to payment of client money into a trust account).
+
+2008 No 91 [s 77S](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZG: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465989"></a>
+
+#### 431ZH Protection of client money and client property held on trust
+
+(1) The client money or client property that is received or held by a provider on trust for a client—
+
+- (a) is not available for the payment of the debts owing to any other creditor of the provider; and
+- (b) is not liable to be attached or taken in execution under the order or process of any court at the instance of another creditor of the provider.
+
+(2) Nothing in [section 431ZG](#LMS465988) or this section takes away or affects any lawful lien or claim that a provider who holds client money or client property has against the client money or client property.
+
+2008 No 91 [s 77T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZH: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Persons acting in course of business of employers or principals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465993"></a>
+
+#### 431ZI Who is responsible for obligations
+
+(1) If a client money or property service is provided by a person (**A**) on behalf of the business of another person (**B**), B (and not A) is treated as the provider of the service having the obligations under this subpart.
+
+(2) This section does not affect the liability of A or B under any other Act or rule of law for A’s actions.
+
+2008 No 91 [s 77U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZI: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Application of Trusts Act 2019
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465995"></a>
+
+#### 431ZJ Application of Trusts Act 2019
+
+(1) This section applies to a trust constituted (or to be constituted) for the purposes of [section 431ZC](#LMS465983).
+
+(2) The following provisions of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) do not apply to a trust referred to in subsection (1):
+
+- (a) [section 29](../2019/38-trusts-act-2019.md#DLM7382908) (general duty of care):
+- (b) [section 39](../2019/38-trusts-act-2019.md#DLM7382900) (adviser must alert settlor to modification or exclusion of default duty):
+- (c) [sections 45 to 48](../2019/38-trusts-act-2019.md#DLM7382927) (documents to be kept by trustees):
+- (d) [sections 49 to 55](../2019/38-trusts-act-2019.md#DLM7382932) (giving information to beneficiaries):
+- (e) [section 56](../2019/38-trusts-act-2019.md#DLM7382947) (general powers of trustee):
+- (f) [section 72](../2019/38-trusts-act-2019.md#DLM7382970) (trustee’s liability for acts of delegate limited):
+- (g) [sections 81 to 85](../2019/38-trusts-act-2019.md#DLM7382988) (trustees’ indemnities):
+- (h) [sections 142 to 148](../2019/38-trusts-act-2019.md#DLM7383075) (alternative dispute resolution):
+- (i) [sections 153 to 158](../2019/38-trusts-act-2019.md#DLM7383097) (investigation of condition and accounts of certain trust property).
+
+(3) If this section commences before the commencement of the [Trusts Act 2019](../2019/38-trusts-act-2019.md#DLM7382802) under [section 2(1)](../2019/38-trusts-act-2019.md#DLM7382819) of that Act, this section applies only on or after the commencement of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 431ZJ: inserted, on 15 March 2021, by [section 29](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386404) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
 <a id="DLM4091621"></a>
 
 ### Subpart 6 Additional regulation of discretionary investment management services
@@ -8131,6 +9315,33 @@ This subpart applies to—
 
 - (a) a DIMS licensee in respect of the provision of a discretionary investment management service that is a retail service under a licence:
 - (b) a person who acts as a custodian of investor money or investor property under a discretionary investment management service of that kind.
+
+<a id="LMS465846"></a>
+
+#### 432A Meaning of discretionary investment management service and related terms
+
+(1) In this Act, a person (**A**) provides a **discretionary investment management service** (a **DIMS**) if—
+
+- (a) A—
+  - (i) decides which financial products to acquire or dispose of on behalf of an investor (**B**); and
+  - (ii) in doing so, is acting under an authority granted to A to manage some or all of B's holdings of financial products; or
+- (b) A gives financial advice in the ordinary course of, and incidentally to, providing a discretionary investment management service under paragraph (a) (for example, as to the appropriate scope of an investment authority).
+
+(2) In determining whether A has an authority under subsection (1)(a)(ii), it does not matter if B has the right to be consulted on, or to countermand, A's decisions.
+
+(3) In this Act,—
+
+**DIMS licensee** means a person that acts as a provider of a discretionary investment management service under a licence under this Part
+
+**investment authority** means, in relation to a discretionary investment management service, the authority granted by an investor to manage some or all of an investor's holdings of financial products under the service
+
+**provider of a discretionary investment management service** means a person who is in the business of providing a discretionary investment management service.
+
+<details><summary>Amendment history</summary>
+
+- Section 432A: inserted, on 15 March 2021, by [section 30](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386489) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Duties of DIMS licensee
 
@@ -8334,15 +9545,19 @@ In this Act,—
 
 <a id="DLM5155271"></a>
 
-#### 446 Certain broker obligations of Financial Advisers Act 2008 may be enforced also under this Act
+#### 446 Certain client money or property service obligations under subpart 5B apply
 
-(1) A DIMS licensee, and a custodian of investor money or investor property under the service, must provide the custodial and other broking services under the service to every investor in accordance with the conduct obligations in [sections 77P to 77T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
+(1) A DIMS licensee, and a custodian of investor money or investor property under the service, must provide the custodial and other client money or property services under the service to every investor in accordance with [sections 431ZC to 431ZH](#LMS465983).
 
-(2) Those provisions of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) apply as if every reference to a client were to the investor and every reference to client money or client property were to investor money or investor property.
+(2) Those sections apply as if every reference to a client were to the investor and every reference to client money or client property were to investor money or investor property.
 
-(3) *See* Part 8, which provides for enforcement of this obligation under this Act as a civil liability provision.
+(3) This section does not limit the application of those sections to a DIMS licensee or a custodian as a provider of a client money or property service.
 
-(4) This section does not limit the application of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) to a DIMS licensee or a custodian as brokers under that Act (but [Part 8](#DLM4091662) prevents both a fine under the Financial Advisers Act 2008 and a pecuniary penalty under this Act being applied for the same conduct).
+<details><summary>Amendment history</summary>
+
+- Section 446: replaced, on 15 March 2021, by [section 31](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386500) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4091656"></a>
 
@@ -8366,7 +9581,7 @@ Regulations made under this subpart may apply to a derivatives issuer (whether o
 - (d) providing for the protection of money deposited into investors' funds accounts and property deposited in safe custody from claims against derivatives issuers:
 - (e) providing for the investment of money referred to in paragraph (d):
 - (f) providing for the FMA to carry out functions under the regulations, and its powers and procedures in doing so:
-- (g) stating which provisions are [Part 6](#DLM4091561) services provisions for the purposes of this Act.
+- (g) stating which provisions are Part 6 services provisions for the purposes of this Act.
 
 (2) The Minister must consult the FMA before making a recommendation under this section.
 
@@ -8597,7 +9812,7 @@ No civil or criminal proceedings may be brought against a person by reason of th
 
 #### 449 Part 6 services provisions
 
-(1) All of the provisions specified in subsections (3) and (4) are [Part 6](#DLM4091561) services provisions.
+(1) All of the provisions specified in subsections (3) and (4) are Part 6 services provisions.
 
 (2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding the greatest of the consideration for the relevant transaction, 3 times the amount of the gain made or the loss avoided, and $1 million in the case of an individual or $5 million in any other case.
 
@@ -8608,8 +9823,10 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - (c) [section 427(2), (3), and (6)](#DLM4091616) (false or misleading statements and omissions):
 - (d) [section 430](#DLM4702236) (need for client agreement):
 - (e) [section 431](#DLM4091620) (contents, form, and effect of client agreement):
+- (ea) [section 431P](#LMS465823), to the extent that a person may be civilly liable for a contravention of the provision under [section 431H](#LMS465809) (false or misleading statements and omissions):
+- (eb) [section 431Y](#LMS465976) (false or misleading statements and omissions):
 - (f) [section 445](#DLM4091654) (requirements for custodian):
-- (g) [section 446](#DLM5155271) (certain broker obligations of [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) may be enforced also under this Act).
+- (g) [section 446](#DLM5155271) (certain client money or property service obligations under [subpart 5B](#LMS465996) apply to DIMS licensees and custodians).
 
 (4) A contravention of any of the following may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding $200,000 in the case of an individual or $600,000 in any other case:
 
@@ -8621,19 +9838,36 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - (f) [section 423](#DLM4091612) (disclosure must be made to retail investor):
 - (g) [section 426A](#LMS28995) (further prescribed information to be made available):
 - (ga) [section 427(4) or (5)](#DLM4091616) (failure to provide a new disclosure statement):
+- (gb) [section 431F](#LMS465797) (limitation on who can give regulated financial advice to retail clients on behalf of financial advice provider):
+- (gc) [section 431G](#LMS465798) (prohibitions on holding out in relation to giving financial advice):
+- (gd) [sections 431I to 431O](#LMS465810), to the extent that a person may be civilly liable for a contravention of the provision under [section 431H](#LMS465809) (duties on persons giving regulated financial advice):
+- (ge) [sections 431Q](#LMS465825), [431R](#LMS465827), and [431T(5)](#LMS465833) (additional duties on financial advice providers and interposed persons that engage others to give advice):
+- (gf) [section 431X](#LMS465975) (client money or property service disclosure obligations):
+- (gg) [sections 431ZA](#LMS465979) and [431ZB](#LMS465981) (client money or property service conduct obligations):
+- (gh) [sections 431ZC to 431ZH](#LMS465983) (obligations for handling client money and client property):
 - (h) [sections 433 to 435](#DLM4091637) (duties of DIMS licensee and of directors and senior managers of DIMS licensee):
 - (i) [section 437](#DLM4091641) (requirement for agreed investment authority):
 - (j) [section 438](#DLM4091642) (action that must be taken on limit breaks):
 - (k) [section 440](#DLM4091647) (general prohibition on transactions giving related party benefits):
 - (ka) [section 448C](#LMS462797), [448D](#LMS462862), or [448G](#LMS463033) (directions to a contributor or an administrator of a financial benchmark):
-- (l) those conditions imposed on a market services licence by the regulations that are stated by those regulations to be [Part 6](#DLM4091561) services provisions:
-- (m) those provisions of the regulations made under [subpart 7](#DLM4091656) that are stated by those regulations to be [Part 6](#DLM4091561) services provisions.
+- (l) those conditions imposed on a market services licence by the regulations that are stated by those regulations to be Part 6 services provisions:
+- (m) those provisions of the regulations made under [subpart 7](#DLM4091656) that are stated by those regulations to be Part 6 services provisions.
 
 <details><summary>Amendment history</summary>
 
 - Section 449(3)(c): amended, on 30 March 2018, by [section 79(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(3)(ea): inserted, on 15 March 2021, by [section 32(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(3)(eb): inserted, on 15 March 2021, by [section 32(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(3)(g): replaced, on 15 March 2021, by [section 32(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)(g): amended, on 30 March 2018, by [section 79(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 - Section 449(4)(ga): inserted, on 30 March 2018, by [section 79(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971754) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 449(4)(gb): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(gc): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(gd): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(ge): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(gf): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(gg): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 449(4)(gh): inserted, on 15 March 2021, by [section 32(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386502) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 449(4)(ka): inserted, on 14 March 2021, by [section 44](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158614) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 
 </details>
@@ -8695,7 +9929,7 @@ No civil or criminal proceedings may be brought against a person by reason of th
 
 (2) Despite subsection (1)(b), a person who holds a licence under [Part 6](#DLM4091561) is not an FMC reporting entity if—
 
-- (a) the licence only covers acting as an administrator of a financial benchmark; and
+- (a) the licence only covers acting as an administrator of a financial benchmark or a financial advice service (or both); and
 - (b) the person is not a person referred to in subsection (1)(a) or (c) to (k).
 
 <details><summary>Amendment history</summary>
@@ -8703,6 +9937,7 @@ No civil or criminal proceedings may be brought against a person by reason of th
 - Section 451: replaced, on 1 April 2014, by [section 48](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740327) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 451(1)(b): amended, on 14 March 2021, by [section 45(1)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
 - Section 451(2): inserted, on 14 March 2021, by [section 45(2)](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158615) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+- Section 451(2)(a): amended, on 15 March 2021, by [section 33(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386503) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -9239,7 +10474,7 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 
 #### 461M Part 7 financial reporting provisions
 
-(1) All of the provisions specified in subsections (3) and (4) are [Part 7](#DLM4702238) financial reporting provisions.
+(1) All of the provisions specified in subsections (3) and (4) are Part 7 financial reporting provisions.
 
 (2) A contravention of any of the provisions listed in subsection (3) may give rise to civil liability (*see* [subpart 3](#DLM4091700) of Part 8), including a pecuniary penalty not exceeding the greatest of the consideration for the relevant transaction, 3 times the amount of the gain made or the loss avoided, and $1 million in the case of an individual or $5 million in any other case.
 
@@ -9287,11 +10522,12 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
   - (ii) is materially inconsistent with any disclosure document referred to in it; or
   - (iii) contains any material misdescription or material error or any material matter that is not clearly legible; or
   - (iv) does not comply with this Act or the regulations; or
-- (g) disclosure relating to financial products under [subpart 4](#DLM4091060) of Part 3, or a disclosure statement relating to market services required under [subpart 4](#DLM4091610) of Part 6,—
+- (g) disclosure relating to financial products under [subpart 4](#DLM4091060) of Part 3, or a disclosure document relating to market services under [subpart 4](#DLM4091610), [5A](#LMS465835), or [5B](#LMS465996) of Part 6,—
   - (i) is false or misleading, or is likely to mislead or confuse, in a material particular; or
-  - (ii) does not comply with this Act or the regulations; or
+  - (ii) contains any material misdescription or material error or any material matter that is not clearly legible; or
+  - (iii) does not comply with this Act or the regulations; or
 - (ga) an issuer of financial products, or a person that provides a licensed market service, has contravened any provision of [Part 7](#DLM4702238); or
-- (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), or [423](#DLM4091612) has been, or is likely to be, contravened in respect of the supply of market services.
+- (h) any provision of [section 388](#DLM4091564), [391](#DLM4091568), [423](#DLM4091612), [431G](#LMS465798), [431O](#LMS465822), or [431X](#LMS465975) has been, or is likely to be, contravened in respect of the supply of market services.
 
 (2) If the FMA is satisfied that a provision referred to in subsection (1)(b) to (d) or (h) is likely to be contravened by a person (**A**) in the future, the FMA may make a stop order—
 
@@ -9301,7 +10537,9 @@ An auditor must, in carrying out an audit for the purposes of [section 461D](#DL
 <details><summary>Amendment history</summary>
 
 - Section 462(1)(a): amended, on 9 August 2017, by [section 83](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971758) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 462(1)(g): replaced, on 15 March 2021, by [section 35(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386505) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 462(1)(ga): inserted, on 1 April 2014, by [section 49](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740375) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 462(1)(h): amended, on 15 March 2021, by [section 35(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386505) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -9395,12 +10633,12 @@ A stop order may, in relation to the offer, financial products, registered schem
 
 (1) The FMA may make a direction order if it is satisfied that, by engaging in any conduct, a person (**the relevant person**) has contravened, or is likely to contravene,—
 
-- (a) a [Part 2](#DLM4090947) fair dealing provision:
-- (b) a [Part 3](#DLM4090967) offer provision:
-- (c) a [Part 4](#DLM4091073) governance provision:
-- (d) a [Part 5](#DLM4091279) market provision:
-- (e) a [Part 6](#DLM4091561) services provision:
-- (f) a [Part 7](#DLM4702238) financial reporting provision:
+- (a) a Part 2 fair dealing provision:
+- (b) a Part 3 offer provision:
+- (c) a Part 4 governance provision:
+- (d) a Part 5 market provision:
+- (e) a Part 6 services provision:
+- (f) a Part 7 financial reporting provision:
 - (g) an infringement offence provision:
 - (h) an obligation under [Schedule 3](#DLM4092522) or under a trust deed for a Schedule 3 scheme:
 - (i) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), [25](#DLM4702405), or [39](#DLM4702430) of Schedule 4 (transitional requirements):
@@ -9417,7 +10655,7 @@ A stop order may, in relation to the offer, financial products, registered schem
 
 #### 469 Terms of direction orders
 
-A direction order may—
+(1) A direction order may—
 
 - (a) direct the relevant person to comply with the relevant provision referred to in [section 468](#DLM4091678) (the **provision**):
 - (b) stipulate any reasonable steps that the relevant person must take in order to comply with the provision or to avoid or mitigate any actual or potential adverse effects of a contravention, including (without limitation)—
@@ -9426,6 +10664,20 @@ A direction order may—
   - (iii) complying in accordance with the order with a prohibition or restriction on the making of any statement or the distribution of any document by, or on behalf of, the relevant person for the purpose of preventing a contravention or further contravention of the provision:
 - (c) in the case of [section 468(1)(j)](#DLM4091678), prohibit the relevant person from relying on the exemption:
 - (d) require the relevant person to report to the FMA within the time specified in the order stating how and when the order has been or will be implemented.
+
+(2) If the FMA is satisfied that the relevant person (**A**) is a financial adviser who, by engaging in any conduct, has contravened, or is likely to contravene, any of [sections 431I to 431P](#LMS465810), a direction order may do 1 or more of the following (whether or not in addition to an order under subsection (1)):
+
+- (a) direct the Registrar to deregister A under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **FSP Act**):
+- (b) direct the Registrar to—
+  - (i) deregister A under the FSP Act; and
+  - (ii) prevent A for a specified period from being reregistered for a financial advice service under the FSP Act:
+- (c) direct the Registrar to suspend A's registration under the FSP Act for a period of no more than 12 months or until A meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months).
+
+<details><summary>Amendment history</summary>
+
+- Section 469(2): inserted, on 15 March 2021, by [section 36](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386506) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Order to prohibit use of simplified disclosure PDS
 
@@ -9525,7 +10777,15 @@ Corporations Act 2001 s 1200P(1) (Aust); SR 2008/153 r 13(4)
 - (a) the FMA may shorten these steps in accordance with [section 476](#DLM4091688); and
 - (b) in the case of a stop order under [section 463(c)](#DLM4091669), the FMA does not have to give the notice referred to in subsection (1)(a) to any associated persons of the issuer, offeror, or service provider.
 
+(3) In the case of a direction order under [section 469(2)](#DLM4091681), the financial adviser that is the subject of the order is the person referred to in subsection (1)(a) and (d) and [section 477(1)(a)](#DLM4091689).
+
 1988 No 234 [s 42F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 475(3): inserted, on 15 March 2021, by[section 37](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386509) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4091688"></a>
 
@@ -9657,13 +10917,13 @@ The court may, on application by any person, make any order that the FMA may mak
 
 In this subpart, a **civil liability provision** is—
 
-- (a) a [Part 2](#DLM4090947) fair dealing provision:
-- (b) a [Part 3](#DLM4090967) offer provision:
-- (c) a [Part 4](#DLM4091073) governance provision:
-- (d) a [Part 5](#DLM4091279) market provision:
+- (a) a Part 2 fair dealing provision:
+- (b) a Part 3 offer provision:
+- (c) a Part 4 governance provision:
+- (d) a Part 5 market provision:
 - (e) an unsolicited offer provision:
-- (f) a [Part 6](#DLM4091561) services provision:
-- (g) a [Part 7](#DLM4702238) financial reporting provision:
+- (f) a Part 6 services provision:
+- (g) a Part 7 financial reporting provision:
 - (h) [section 479(1)](#DLM4091692) (failing to comply with FMA's orders):
 - (i) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), [25](#DLM4702405), or [39](#DLM4702430) of Schedule 4 (transitional requirements).
 
@@ -9720,7 +10980,7 @@ A declaration of contravention must state the following:
 (3) However, a pecuniary penalty order may not be made—
 
 - (a) for a contravention, or involvement in a contravention, of [section 19](#DLM4090948):
-- (b) in the circumstances referred to in [section 461C](#DLM6027070).
+- (b) in the circumstances referred to in [section 431U](#LMS465834) or [461C](#DLM6027070).
 
 (4) The court may make a pecuniary penalty order against a director who is treated as contravening a civil liability provision under [section 534](#DLM4702285) (but only if the FMA has applied for the order against the director).
 
@@ -9729,6 +10989,7 @@ A declaration of contravention must state the following:
 <details><summary>Amendment history</summary>
 
 - Section 489(3): replaced, on 1 April 2014, by [section 50](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740376) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 489(3)(b): amended, on 15 March 2021, by [section 38](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386510) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -9744,12 +11005,12 @@ A declaration of contravention must state the following:
 
 (2) The civil liability provisions to which subsection (1) applies are—
 
-- (a) a [Part 2](#DLM4090947) fair dealing provision (other than a provision specified in [section 38(3)](#DLM4702185)):
-- (b) a [Part 3](#DLM4090967) offer provision (other than a provision specified in [section 101(4)](#DLM4091072)):
-- (c) a [Part 4](#DLM4091073) governance provision (other than a provision specified in [section 228(4)](#DLM4091278)):
-- (d) a [Part 5](#DLM4091279) market provision (other than a provision specified in [section 385(4)](#DLM4091560)):
-- (e) a [Part 6](#DLM4091561) services provision (other than a provision specified in [section 449(4)](#DLM4091661)):
-- (f) a [Part 7](#DLM4702238) financial reporting provision (other than a provision specified in [section 461M(4)](#DLM6027088)):
+- (a) a Part 2 fair dealing provision (other than a provision specified in [section 38(3)](#DLM4702185)):
+- (b) a Part 3 offer provision (other than a provision specified in [section 101(4)](#DLM4091072)):
+- (c) a Part 4 governance provision (other than a provision specified in [section 228(4)](#DLM4091278)):
+- (d) a Part 5 market provision (other than a provision specified in [section 385(4)](#DLM4091560)):
+- (e) a Part 6 services provision (other than a provision specified in [section 449(4)](#DLM4091661)):
+- (f) a Part 7 financial reporting provision (other than a provision specified in [section 461M(4)](#DLM6027088)):
 - (g) an unsolicited offer provision:
 - (h) [clause 21](#DLM4702401), [22(1)(b) or (c)](#DLM4702402), or [25](#DLM4702405) of Schedule 4 (transitional requirements).
 
@@ -9914,13 +11175,13 @@ A civil liability order under [section 497](#DLM4091725) may—
 
 (2) For the purposes of subsection (1)(a) and (b), **another person** does not include a director, an employee, or an agent of A.
 
-(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in [sections 500](#DLM4702261) and [501](#DLM4702265)).
+(3) Subsection (1)(b) does not apply to a contravention of [section 82](#DLM4091033), [99](#DLM4091069), [427(2) or (6)](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1 (but *see* the defences in [sections 500](#DLM4702261) and [501](#DLM4702265)).
 
 1986 No 121 [s 44(1) and (2)](../1986/121-fair-trading-act-1986.md#DLM97313)
 
 <details><summary>Amendment history</summary>
 
-- Section 499(3): amended, on 30 March 2018, by [section 84](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971759) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 499(3): amended, on 15 March 2021, by [section 39](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386511) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -9928,12 +11189,12 @@ A civil liability order under [section 497](#DLM4091725) may—
 
 #### 500 Disclosure defences for person in contravention
 
-(1) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of a statement that is false or misleading or that is likely to mislead, it is a defence if A proves that A—
+(1) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), [427(2) or (6)](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1 because of a statement that is false or misleading or that is likely to mislead, it is a defence if A proves that A—
 
 - (a) made all inquiries (if any) that were reasonable in the circumstances; and
 - (b) after doing so, believed on reasonable grounds that the statement was not false or misleading.
 
-(2) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 because of an omission from a disclosure document or register entry in relation to a particular matter, it is a defence if A proves that A—
+(2) In any proceeding under this subpart against a person (**A**) for a contravention of [section 82](#DLM4091033), [99](#DLM4091069), [427(2) or (6)](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1 because of an omission from a disclosure document or register entry in relation to a particular matter, it is a defence if A proves that A—
 
 - (a) made all inquiries (if any) that were reasonable in the circumstances; and
 - (b) after doing so, believed on reasonable grounds that there was no omission from the disclosure document or register entry in relation to that matter.
@@ -9944,8 +11205,8 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 500(1): amended, on 30 March 2018, by [section 85](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971760) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 500(2): amended, on 30 March 2018, by [section 85](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971760) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 500(1): amended, on 15 March 2021, by [section 40](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386512) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 500(2): amended, on 15 March 2021, by [section 40](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386512) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -9958,7 +11219,7 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 - (a) a person (**A**) contravenes any of [sections 82](#DLM4091033), [99](#DLM4091069), [427](#DLM4091616), [460 to 461B](#DLM4702253), [461D](#DLM6027073), and [461H](#DLM6027081) or [clause 27](#DLM4092438) of Schedule 1; and
 - (b) a person (**B**) is a director of A who is treated as being in contravention under [section 534](#DLM4702285).
 
-(2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable and proper steps to ensure that A complied with the provision referred to in subsection (1)(a).
+(2) In any proceeding under this subpart against B, it is a defence if B proves that B took all reasonable steps to ensure that A complied with the provision referred to in subsection (1)(a).
 
 (3) Subsection (2) does not limit any defence that B may have under [section 499](#DLM4702260) or [500](#DLM4702261) (as a person who is treated as contravening a provision referred to in subsection (1)(a)).
 
@@ -9966,6 +11227,7 @@ Corporations Act 2001 ss 731, 733(4) (Aust)
 
 - Section 501 heading: amended, on 1 April 2014, by [section 52(1)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 501(1)(a): amended, on 1 April 2014, by [section 52(2)](102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740378) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 501(2): amended, on 15 March 2021, by [section 41](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386513) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 501(3): amended, on 9 August 2017, by [section 86](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971761) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
 
 </details>
@@ -10009,11 +11271,18 @@ In this Act, conduct must still be treated as contravening a civil liability pro
 (2) In any proceeding under this subpart against B for involvement in the contravention of a civil liability provision, it is a defence if B proves that—
 
 - (a) B's involvement in the contravention was due to reasonable reliance on information supplied by another person; or
-- (b) B took all reasonable and proper steps to ensure that A complied with the provision.
+- (b) B took all reasonable steps to ensure that A complied with the provision.
 
 (3) For the purposes of subsection (2)(a), **another person** does not include a director, an employee, or an agent of B.
 
-(4) To avoid doubt, this section applies to an involvement in the contravention of any civil liability provision, including [sections 82](#DLM4091033), [99](#DLM4091069), and [427](#DLM4091616) and [clause 27](#DLM4092438) of Schedule 1.
+(4) To avoid doubt, this section applies to an involvement in the contravention of any civil liability provision, including [sections 82](#DLM4091033), [99](#DLM4091069), [427](#DLM4091616), [431P](#LMS465823), and [431Y](#LMS465976) and [clause 27](#DLM4092438) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 503(2)(b): amended, on 15 March 2021, by [section 42(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386514) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 503(4): amended, on 15 March 2021, by [section 42(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386514) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Miscellaneous provisions relating to defences
 
@@ -10055,9 +11324,15 @@ If conduct by a person constitutes a contravention, or the involvement in the co
 
 #### 507 No pecuniary penalty and fine for same conduct
 
-A person cannot be ordered to pay a pecuniary penalty and be liable for a fine under this Act, the Fair Trading Act 1986, or the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) for the same conduct.
+A person cannot be ordered to pay a pecuniary penalty and be liable for a fine under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), or the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) for the same conduct.
 
 1978 No 103 [s 65F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); 1988 No 234 [s 43ZC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 507: amended, on 15 March 2021, by [section 43](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386515) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Limitation defences
 
@@ -10123,41 +11398,48 @@ The proceedings under this subpart are civil proceedings and the usual rules of 
 
 #### 511 Offence of knowingly or recklessly contravening other provisions relating to defective disclosure
 
-(1) A person who contravenes [section 99](#DLM4091069) or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1 commits an offence if the person—
+(1) A person who contravenes a disclosure provision commits an offence if the person—
 
-- (a) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i) or (6)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
-- (b) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii) or (6)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
+- (a) knows that, or is reckless as to whether, the relevant statement is false or misleading or is likely to mislead; or
+- (b) knows that, or is reckless as to whether, there is a relevant omission.
 
-(2) If an entity contravenes [section 99](#DLM4091069) or [427(2) or (6)](#DLM4091616) or [clause 27](#DLM4092438) of Schedule 1, a director of the entity commits an offence if—
+(2) If an entity contravenes a disclosure provision, a director of the entity commits an offence if—
 
 - (a) the relevant act takes place with the director's authority, permission, or consent; and
 - (b) the director—
-  - (i) knows that, or is reckless as to whether, the statement referred to in [section 99(1)(a)(i)](#DLM4091069) or [427(1)(a)(i) or (6)(a)(i)](#DLM4091616) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be) is false or misleading or is likely to mislead; or
-  - (ii) knows that, or is reckless as to whether, there is an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069) or [427(1)(a)(ii) or (6)(a)(ii)](#DLM4091616) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be).
+  - (i) knows that, or is reckless as to whether, the relevant statement is false or misleading or is likely to mislead; or
+  - (ii) knows that, or is reckless as to whether, there is a relevant omission.
 
 (3) A person who commits an offence under subsection (1) or (2) is liable on conviction,—
 
 - (a) in the case of an individual, to imprisonment for a term not exceeding 5 years, a fine not exceeding $500,000, or both; and
 - (b) in any other case, to a fine not exceeding $2.5 million.
 
-(4) In this section, **relevant act** means,—
+(4) In this section,—
+
+**disclosure provision** means [section 99](#DLM4091069), [427(2) or (6)](#DLM4091616), [431P](#LMS465823), or [431Y](#LMS465976) or [clause 27](#DLM4092438) of Schedule 1
+
+**relevant act** means,—
 
 - (a) in relation to [section 99](#DLM4091069), the act of providing or making available the ongoing disclosure:
 - (b) in relation to [section 427(2)](#DLM4091616), the act of providing the disclosure statement to a person:
 - (c) in relation to [section 427(6)](#DLM4091616), the act of providing or making available the further disclosure:
-- (d) in relation to [clause 27](#DLM4092438) of Schedule 1, the act of providing the limited disclosure document to a person.
+- (d) in relation to [section 431P](#LMS465823) or [431Y](#LMS465976), the act of making the information available to a person:
+- (e) in relation to [clause 27](#DLM4092438) of Schedule 1, the act of providing the limited disclosure document to a person
+
+**relevant omission** means an omission as referred to in [section 99(1)(a)(ii)](#DLM4091069), [427(1)(a)(ii) or (6)(a)(ii)](#DLM4091616), [431P(1)(a)(ii)](#LMS465823), or [431Y(1)(a)(ii)](#LMS465976) or [clause 27(1)(a)(ii)](#DLM4092438) of Schedule 1 (as the case may be)
+
+**relevant statement** means the statement referred to in [section 99(1)(a)(i)](#DLM4091069), [427(1)(a)(i) or (6)(a)(i)](#DLM4091616), [431P(1)(a)(i)](#LMS465823), or [431Y(1)(a)(i)](#LMS465976) or [clause 27(1)(a)(i)](#DLM4092438) of Schedule 1 (as the case may be).
 
 <details><summary>Amendment history</summary>
 
-- Section 511(1): amended, on 30 March 2018, by [section 88(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(1)(a): amended, on 30 March 2018, by [section 88(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(1)(b): amended, on 30 March 2018, by [section 88(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(2): amended, on 30 March 2018, by [section 88(1)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(2)(b)(i): amended, on 30 March 2018, by [section 88(2)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(2)(b)(ii): amended, on 30 March 2018, by [section 88(3)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(4)(b): replaced, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(4)(c): replaced, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
-- Section 511(4)(d): inserted, on 30 March 2018, by [section 88(4)](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971766) of the Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12).
+- Section 511(1): amended, on 15 March 2021, by [section 44(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(1)(a): amended, on 15 March 2021, by [section 44(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(1)(b): amended, on 15 March 2021, by [section 44(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(2): amended, on 15 March 2021, by [section 44(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(2)(b)(i): amended, on 15 March 2021, by [section 44(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(2)(b)(ii): amended, on 15 March 2021, by [section 44(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 511(4): replaced, on 15 March 2021, by [section 44(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#LMS46111) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -10284,11 +11566,17 @@ The FMA must pay all infringement fees received into a Crown Bank Account.
 (1) A banning order may, permanently or for a period specified in the order, prohibit or restrict the person, without the leave of the court, from doing either or both of the following things:
 
 - (a) being a director or promoter of, or in any way (whether directly or indirectly) being concerned or taking part in the management of, an entity (other than an overseas company, or other entity, that does not carry on business in New Zealand):
-- (b) providing financial adviser services or broking services (within the meaning of those terms in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008), or contributing, as employee or agent, to the provision of those services.
+- (b) providing financial advice services or client money or property services, or contributing, as employee or agent, to the provision of those services.
 
 (2) The court may make a banning order permanent or for a period longer than 10 years only in the most serious of cases for which a banning order may be made.
 
 1978 No 103 [s 60B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); 1988 No 234 [s 43G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 518(1)(b): replaced, on 15 March 2021, by [section 45](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386521) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4091753"></a>
 
@@ -10549,6 +11837,53 @@ An aggrieved person that considers that any of the following decisions of the FM
 <details><summary>Amendment history</summary>
 
 - Section 532(fa): inserted, on 14 March 2021, by [section 47](../2019/46-financial-markets-derivatives-margin-and-benchmarking-reform-amendment-act-2019.md#LMS158616) of the Financial Markets (Derivatives Margin and Benchmarking) Reform Amendment Act 2019 (2019 No 46).
+
+</details>
+
+<a id="LMS465847"></a>
+
+#### 532A Appeals against decisions of disciplinary committee
+
+(1) A person may appeal to the District Court against a decision of the disciplinary committee to take any action referred to in [clause 46](#LMS465935) of Schedule 5 against the person.
+
+(2) The decision of the District Court on an appeal under this section is final, except as provided in [section 532C](#LMS465998).
+
+<details><summary>Amendment history</summary>
+
+- Section 532A: inserted, on 15 March 2021, by [section 46](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386522) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465997"></a>
+
+#### 532B Orders as to publication of names
+
+(1) On an appeal under [section 532A](#LMS465847), the District Court may, if in its opinion it is proper to do so, prohibit the publication of the name or particulars of the affairs of a financial adviser or any other person.
+
+(2) In deciding whether to make an order, the court must have regard to—
+
+- (a) the interests of any person (including, without limitation, the privacy of any complainant); and
+- (b) the public interest.
+
+2008 No 91 [s 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 532B: inserted, on 15 March 2021, by [section 46](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386522) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465998"></a>
+
+#### 532C Appeal on question of law
+
+A party to an appeal under [section 532A](#LMS465847) may appeal to the High Court against a decision of the District Court on a question of law only.
+
+2008 No 91 [s 146](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 532C: inserted, on 15 March 2021, by [section 46](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386522) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -10950,7 +12285,7 @@ Nothing in this Act limits or diminishes any liability that any person may incur
   - (iii) in the case of a DIMS licensee, the conditions subject to which a custodian of investor money or investor property is permitted to be an associated person of the DIMS licensee:
   - (iv) in the case of a licence relating to a financial advice service, conditions of a kind described in [section 403(4)](#DLM4091583):
   - (v) in the case of a licence to act as an administrator of a financial benchmark, conditions of a kind described in [section 403(5)](#DLM4091583):
-- (e) stating whether a condition imposed on a market services licence by the regulations is a [Part 6](#DLM4091561) services provision that gives rise to civil liability under [section 449(4)](#DLM4091661):
+- (e) stating whether a condition imposed on a market services licence by the regulations is a Part 6 services provision that gives rise to civil liability under [section 449(4)](#DLM4091661):
 
 **Reporting**
 
@@ -10974,24 +12309,24 @@ Nothing in this Act limits or diminishes any liability that any person may incur
 
 **Financial advice services and client money or property services**
 
-- (ma) prescribing kinds of financial planning for the purposes of section 431C(1)(d):
-- (mb) prescribing eligibility criteria for the purposes of section 431I:
-- (mc) prescribing the information that must be made available under section 431O, and when and the manner in which it must be made available:
-- (md) prescribing the information that must be disclosed under section 431X and the manner in which it must be disclosed (including prescribing the manner in which the information is to be presented, calculated, or prepared):
-- (me) prescribing documents or information the giving of which does not constitute the giving of financial advice under clause 7(f) of Schedule 5:
-- (mf) prescribing activities for the purposes of clause 7(g) of Schedule 5 (activities that are not giving financial advice):
-- (mg) prescribing occupations for the purposes of clause 8(2) or 19(1) of Schedule 5:
-- (mh) prescribing circumstances in which financial advice is not regulated financial advice for the purposes of clause 17 of Schedule 5:
-- (mi) prescribing circumstances in which a client money or property service is not a regulated client money or property service for the purposes of clause 22 of Schedule 5:
-- (mj) providing for any or all of sections 431ZC to 431ZH to apply to wholesale clients and the extent to which and the circumstances in which they so apply:
+- (ma) prescribing kinds of financial planning for the purposes of [section 431C(1)(d)](#LMS465785):
+- (mb) prescribing eligibility criteria for the purposes of [section 431I](#LMS465810):
+- (mc) prescribing the information that must be made available under [section 431O](#LMS465822), and when and the manner in which it must be made available:
+- (md) prescribing the information that must be disclosed under [section 431X](#LMS465975) and the manner in which it must be disclosed (including prescribing the manner in which the information is to be presented, calculated, or prepared):
+- (me) prescribing documents or information the giving of which does not constitute the giving of financial advice under [clause 7(f)](#LMS465862) of Schedule 5:
+- (mf) prescribing activities for the purposes of [clause 7(g)](#LMS465862) of Schedule 5 (activities that are not giving financial advice):
+- (mg) prescribing occupations for the purposes of [clause 8(2)](#LMS465864) or [19(1)](#LMS465892) of Schedule 5:
+- (mh) prescribing circumstances in which financial advice is not regulated financial advice for the purposes of [clause 17](#LMS465888) of Schedule 5:
+- (mi) prescribing circumstances in which a client money or property service is not a regulated client money or property service for the purposes of [clause 22](#LMS465895) of Schedule 5:
+- (mj) providing for any or all of [sections 431ZC to 431ZH](#LMS465983) to apply to wholesale clients and the extent to which and the circumstances in which they so apply:
 - (mk) prescribing the duties and obligations of providers of client money or property services in relation to client money and client property:
-- (ml) prescribing entities for the purposes of section 431ZC:
-- (mm) specifying who may be a related body corporate for the purposes of section 431ZC:
-- (mn) prescribing circumstances for the purposes of section 431ZC(3)(a):
-- (mo) providing for the matters referred to in section 431ZC(3)(b):
-- (mp) regulating the establishment and operation of a trust account under subpart 5B of Part 6 and the receipt, handling, and application of client money and client property by a provider of client money or property services (including prescribing requirements relating to the investment of money that is held in trust and providing for how interest or other income from that investment is to be paid, retained, or otherwise dealt with):
+- (ml) prescribing entities for the purposes of [section 431ZC](#LMS465983):
+- (mm) specifying who may be a related body corporate for the purposes of [section 431ZC](#LMS465983):
+- (mn) prescribing circumstances for the purposes of [section 431ZC(3)(a)](#LMS465983):
+- (mo) providing for the matters referred to in [section 431ZC(3)(b)](#LMS465983):
+- (mp) regulating the establishment and operation of a trust account under [subpart 5B](#LMS465996) of Part 6 and the receipt, handling, and application of client money and client property by a provider of client money or property services (including prescribing requirements relating to the investment of money that is held in trust and providing for how interest or other income from that investment is to be paid, retained, or otherwise dealt with):
 - (mq) regulating the keeping, retention, reconciliation, inspection, and audit or review of trust account records and other records and procedures of providers of client money or property services:
-- (mr) prescribing any other requirements necessary or desirable to ensure that trust accounts are duly kept and that persons on whose behalf client money and client property are held by providers are informed of the client money and client property held and of the transactions made in connection with it (including prescribing what confirmation information must be made available and any other matters for the purposes of section 431ZF):
+- (mr) prescribing any other requirements necessary or desirable to ensure that trust accounts are duly kept and that persons on whose behalf client money and client property are held by providers are informed of the client money and client property held and of the transactions made in connection with it (including prescribing what confirmation information must be made available and any other matters for the purposes of [section 431ZF](#LMS465987)):
 - (ms) prescribing matters to regulate the delivery of client money or client property to the person on whose behalf they are held, and other steps to be taken or provisions to apply, in connection with the termination of any client money or property service:
 
 **Discretionary investment management services**
@@ -11132,7 +12467,7 @@ See s547(4).
 **Schedule 3 schemes**
 
 - (i) prescribing the information that must be prepared and provided under [clause 6](#DLM4092528) of Schedule 3, the times or events referred to in that clause, and the manner of providing the information (including prescribing the manner in which the information is to be presented, calculated, or prepared):
-- (j) prescribing provisions to be implied in a trust deed of a [Schedule 3](#DLM4092522) scheme (which may, without limitation, specify duties under the trust deed, including by supplementing, or adding to, any duties prescribed by this Act):
+- (j) prescribing provisions to be implied in a trust deed of a Schedule 3 scheme (which may, without limitation, specify duties under the trust deed, including by supplementing, or adding to, any duties prescribed by this Act):
 - (ja) prescribing criteria, requirements, or both for the purposes of [clause 2(1)(b)(iv)](#DLM4092524) of Schedule 3:
 
 **Registers**
@@ -11524,7 +12859,7 @@ Accordingly, the FMA grants an exemption (on terms and conditions) from those re
 - (a) it is satisfied that the declaration is necessary or desirable in order to promote either or both of the main purposes of this Act specified in [section 3](#DLM4090585) or any of the additional purposes specified in [section 4](#DLM4090586); and
 - (b) in the case of [section 562(1)(a) to (d)](#DLM4091827), it has had regard to the economic substance of the relevant security; and
 - (c) in the case of [section 562(1)(e)](#DLM4091827), it is satisfied that the offer or class of offers has, or would have, a purpose or an effect of circumventing, evading, or defeating any of the purposes referred to in paragraph (a) (having regard to the economic substance of the offer or offers); and
-- (ca) in the case of [section 562(1)(gb), (gc), or (h)(i)](#DLM4091827), it is satisfied that the declaration is necessary or desirable in order to promote the additional purpose specified in section 431B; and
+- (ca) in the case of [section 562(1)(gb), (gc), or (h)(i)](#DLM4091827), it is satisfied that the declaration is necessary or desirable in order to promote the additional purpose specified in [section 431B](#LMS465781); and
 - (d) it has consulted the persons or representatives of the persons that the FMA considers will be substantially affected by the declaration.
 
 (2) A failure to comply with subsection (1)(d) does not affect the validity of the declaration.
@@ -12043,7 +13378,7 @@ The provisions in [Schedule 2](#DLM4092497) apply to the keeping of registers un
 
 #### 596 Schedule 3 schemes
 
-The FMA may approve, or withdraw an approval of, a scheme as a [Schedule 3](#DLM4092522) scheme under Schedule 3, and the provisions of that schedule apply to a Schedule 3 scheme.
+The FMA may approve, or withdraw an approval of, a scheme as a Schedule 3 scheme under [Schedule 3](#DLM4092522), and the provisions of that schedule apply to a Schedule 3 scheme.
 
 <a id="DLM4702299"></a>
 
@@ -12462,14 +13797,22 @@ An offer of managed investment products does not require disclosure under [Part 
 
 <a id="DLM4092423"></a>
 
-#### 21 Offers of category 2 products or debt securities by registered banks
+#### 21 Offers of prescribed financial products or debt securities by registered banks
 
 An offer of financial products does not require disclosure under [Part 3](#DLM4090967) of this Act if the financial products are—
 
-- (a) category 2 products issued by a registered bank; or
+- (a) financial products of a kind prescribed for the purposes of this paragraph that are issued by a registered bank; or
 - (b) debt securities issued by a registered bank; or
-- (c) category 2 products of a kind prescribed for the purposes of this paragraph that are issued by a subsidiary of a registered bank; or
+- (c) financial products of a kind prescribed for the purposes of this paragraph that are issued by a subsidiary of a registered bank; or
 - (d) prescribed currency forwards that are issued by a registered bank or a subsidiary of a registered bank.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 21 heading: amended, on 15 March 2021, by [section 56(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 21(a): replaced, on 15 March 2021, by [section 56(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 21(c): amended, on 15 March 2021, by [section 56(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 ### Exclusion for the Crown, etc
 
@@ -12811,15 +14154,15 @@ A person is a **wholesale investor**,—
 - (a) an entity whose principal business consists of 1 or more of the following:
   - (i) investing in financial products; or
   - (ii) acting as an underwriter; or
-  - (iii) providing a financial adviser service (within the meaning of [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) in relation to financial products; or
-  - (iv) providing a broking service (within the meaning of [section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008) in relation to financial products; or
+  - (iii) providing a financial advice service; or
+  - (iv) providing a client money or property service; or
   - (v) trading in financial products on behalf of other persons; or
 - (b) a registered bank; or
 - (c) an NBDT; or
 - (d) a licensed insurer (within the meaning of [section 6(1)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478128) of the Insurance (Prudential Supervision) Act 2010); or
 - (e) a manager of a registered scheme, or a discretionary investment management service, that holds a market services licence; or
 - (f) a derivatives issuer that holds a market services licence; or
-- (g) a QFE or an authorised financial adviser.
+- (g) a financial adviser.
 
 (2) Subclause (1)(a) does not apply to an entity if the entity was established or acquired with a view to using it as an entity to which offers of financial products may be made in reliance upon the exclusion in [clause 3](#DLM4092370).
 
@@ -12827,7 +14170,10 @@ A person is a **wholesale investor**,—
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 37(1)(a)(iii): replaced, on 15 March 2021, by [section 56(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 37(1)(a)(iv): replaced, on 15 March 2021, by [section 56(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 37(1)(c): replaced, on 1 May 2014, by [section 102](104-non-bank-deposit-takers-act-2013.md#DLM5742521) of the Non-bank Deposit Takers Act 2013 (2013 No 104).
+- Schedule 1 clause 37(1)(g): replaced, on 15 March 2021, by [section 56(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -12851,9 +14197,15 @@ A person is a **wholesale investor**,—
 
 (4) In this clause, **specified financial products**, in relation to A, means financial products other than—
 
-- (a) category 2 products:
+- (a) financial products of a kind prescribed for the purposes of this paragraph:
 - (b) interests in a retirement scheme:
 - (c) financial products issued by an associated person of A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 38(4)(a): replaced, on 15 March 2021, by [section 56(7)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4092474"></a>
 
@@ -12892,16 +14244,22 @@ A **government agency** is any of the following:
 (1) A person (**A**) is an **eligible investor**, in relation to a relevant transaction or class of relevant transactions, if—
 
 - (a) A certifies in writing, before the relevant time,—
-  - (i) as to the matters specified in subclause (2) or (3) or (4) (as the case may be); and
+  - (i) as to the matters specified in subclause (2) or (2A) or (3) or (4) (as the case may be); and
   - (ii) that A understands the consequences of certifying himself, herself, or itself to be an eligible investor; and
 - (b) A states in the certificate the grounds for this certification; and
-- (c) an authorised financial adviser, a qualified statutory accountant, or a lawyer signs a written confirmation of the certification in accordance with clause 43.
+- (c) a financial adviser, a qualified statutory accountant, or a lawyer signs a written confirmation of the certification in accordance with [clause 43](#DLM4092483).
 
 (2) In relation to an offer of financial products (or a class of those transactions), A must certify that A has previous experience in acquiring or disposing of financial products that allows A to assess—
 
 - (a) the merits of the transaction or class of transactions (including assessing the value and the risks of the financial products involved); and
 - (b) A's own information needs in relation to the transaction or those transactions; and
 - (c) the adequacy of the information provided by any person involved in the transaction or those transactions.
+
+(2A) In relation to the supply of a financial advice service or a client money or property service (or a class of those services), A must certify that A has previous experience in acquiring or disposing of financial advice products that allows A to assess—
+
+- (a) the merits of the service or services to be provided (including assessing their value and the risks involved); and
+- (b) A’s own information needs in relation to the service or services; and
+- (c) the adequacy of the information provided by any person involved in the service or services.
 
 (3) In relation to the supply of a discretionary investment management service (or a class of those services), A must certify that A has previous experience in acquiring or disposing of financial products that allows A to assess—
 
@@ -12913,9 +14271,15 @@ A **government agency** is any of the following:
 
 (5) The certification must specify the offer of financial products, market service, or other relevant transaction or class of relevant transactions to which it applies.
 
+(6) In relation to the supply of a financial advice service or client money or property service (or a class of those services), the certification under subclause (1)(a)(ii) must include a certificate that A understands that the competency standards and requirements of the code of conduct will not be applicable (if relevant) and that the financial adviser or provider may not be a member of an approved dispute resolution scheme.
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 41(1)(a)(i): amended, on 15 March 2021, by [section 56(8)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 41(1)(c): amended, on 15 March 2021, by [section 56(9)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 41(1)(c): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Schedule 1 clause 41(2A): inserted, on 15 March 2021, by [section 56(10)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 41(6): inserted, on 15 March 2021, by [section 56(11)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -12923,18 +14287,21 @@ A **government agency** is any of the following:
 
 #### 42 Offeror may not rely on eligible investor certificate in certain circumstances
 
-(1) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the offeror, provider, or other relevant person, before the relevant time, knew that A did not in fact have previous experience of the kind referred to in [clause 41(2), (3), or (4)](#DLM4092479) (as the case may be).
+(1) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the offeror, provider, or other relevant person, before the relevant time, knew that A did not in fact have previous experience of the kind referred to in [clause 41(2), (2A), (3), or (4)](#DLM4092479) (as the case may be).
 
 (2) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the offeror, provider, or other relevant person knew, or had reasonable grounds to believe, that the—
 
-- (a) authorised financial adviser, qualified statutory accountant, or lawyer referred to in [clause 41(1)(c)](#DLM4092479) was an associated person of the offeror, provider, or other relevant person; or
-- (b) authorised financial adviser or qualified statutory accountant referred to in [clause 41(1)(c)](#DLM4092479) had, within the 2 years immediately before the relevant time, provided professional services to the offeror, provider, or other relevant person, or a related body corporate of the offeror, provider, or relevant person.
+- (a) financial adviser, qualified statutory accountant, or lawyer referred to in [clause 41(1)(c)](#DLM4092479) was an associated person of the offeror, provider, or other relevant person; or
+- (b) financial adviser or qualified statutory accountant referred to in [clause 41(1)(c)](#DLM4092479) had, within the 2 years immediately before the relevant time, provided professional services to the offeror, provider, or other relevant person, or a related body corporate of the offeror, provider, or relevant person.
 
 (3) [Clause 41](#DLM4092479) does not apply to an offer of financial products, the supply of a market service, or any other relevant transaction if the certificate was given more than 2 years before the relevant time.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 42(1): amended, on 15 March 2021, by [section 56(12)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 42(2)(a): amended, on 15 March 2021, by [section 56(13)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 42(2)(a): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+- Schedule 1 clause 42(2)(b): amended, on 15 March 2021, by [section 56(13)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 42(2)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
@@ -12943,7 +14310,7 @@ A **government agency** is any of the following:
 
 #### 43 Confirmation of certification
 
-(1) An authorised financial adviser, a qualified statutory accountant, or a lawyer (**A**) must not confirm a certification of a person (**B**) under clause 41 unless A, having considered B's grounds for the certification,—
+(1) A financial adviser, a qualified statutory accountant, or a lawyer (**A**) must not confirm a certification of a person (**B**) under [clause 41](#DLM4092479) unless A, having considered B's grounds for the certification,—
 
 - (a) is satisfied that B has been sufficiently advised of the consequences of the certification; and
 - (b) has no reason to believe that the certification is incorrect or that further information or investigation is required as to whether or not the certification is correct.
@@ -12952,6 +14319,7 @@ A **government agency** is any of the following:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 43(1): amended, on 15 March 2021, by [section 56(14)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Schedule 1 clause 43(1): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 1 clause 43(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
@@ -13042,6 +14410,7 @@ Corporations Act 2001 s 50AA (Aust)
 **relevant person**, in relation to—
 
 - (a) an offer of financial products, means the offeror:
+- (ab) the supply of a financial advice service or a client money or property service to a person, means the provider of the service:
 - (b) the supply of a discretionary investment management service, means the provider of that service:
 - (c) any other relevant transaction, means the person prescribed for the purposes of this definition
 
@@ -13049,16 +14418,26 @@ Corporations Act 2001 s 50AA (Aust)
 
 - (a) applying the investment activity criteria in [clause 38](#DLM4092471) and the meaning of large in [clause 39](#DLM4092474) for the purposes of a certificate given under [clause 44](#DLM4092486), means immediately before the certificate is given:
 - (b) an offer of financial products to a person in any other case, means immediately before financial products are issued or transferred to the person under the offer:
+- (ba) the supply of a financial advice service or a client money or property service to a person, means immediately before the service is supplied:
 - (c) the supply of a discretionary investment management service to a person in any other case, means immediately before the investment authority for the service is granted:
 - (d) a relevant transaction in any other case, means the time prescribed for the purposes of this definition
 
 **relevant transaction** means—
 
 - (a) an offer of financial products for issue or sale; or
+- (ab) the supply of a financial advice service or client money or property service; or
 - (b) the supply of a discretionary investment management service; or
 - (c) any other prescribed transaction or service involving any dealing in financial products or any supply of a market service.
 
 (2) For the purposes of determining the notional value of a derivative under this schedule, the frameworks and methodologies prescribed by the FMA under [subpart 4](#DLM4091832) of Part 9 of this Act for the purposes of this subclause (if any) must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 49(1) **relevant person** paragraph (ab): inserted, on 15 March 2021, by [section 56(15)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 49(1) **relevant time** paragraph (ba): inserted, on 15 March 2021, by [section 56(16)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 1 clause 49(1) **relevant transaction** paragraph (ab): inserted, on 15 March 2021, by [section 56(17)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386536) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4092497"></a>
 
@@ -13088,12 +14467,18 @@ The purposes of the register of offers of financial products are—
   - (ii) obtain other information about, or copies of documents relating to, offers of financial products; and
   - (iii) compare information about offers of financial products; and
 - (c) to assist any person to decide whether or not to acquire financial products under an offer of financial products; and
-- (d) to assist any person to perform a financial adviser service (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) or to otherwise comment on an offer of financial products; and
+- (d) to assist any person to give financial advice or to otherwise comment on an offer of financial products; and
 - (e) to assist any person—
   - (i) in the exercise of the person's powers under this Act or any other enactment; or
   - (ii) in the performance of the person's functions or duties under this Act or any other enactment.
 
 1978 No 103 [s 43O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 2(d): amended, on 15 March 2021, by [section 57](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386540) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4092501"></a>
 
@@ -13315,13 +14700,24 @@ The purpose of this schedule is to provide for the statutory recognition of sing
 
 #### 2 Approval of Schedule 3 schemes
 
-The FMA may, by written notice to the trustees of a scheme,—
+(1) The FMA may, by written notice to the trustees of a scheme,—
 
 - (a) approve the scheme as a Schedule 3 scheme if it is satisfied the scheme meets the approval criteria set out in [clause 3](#DLM4092525):
 - (b) withdraw an approval of the scheme if—
   - (i) it is no longer satisfied that the scheme meets those approval criteria; or
   - (ii) the trustees have contravened the obligations relating to the scheme under this schedule; or
-  - (iii) the trustees have contravened the trust deed.
+  - (iii) the trustees have contravened the trust deed; or
+  - (iv) the trustees apply for the approval to be withdrawn and the FMA is satisfied that the prescribed criteria and requirements (if any) are satisfied.
+
+(2) If a [Schedule 3](#DLM4092522) scheme is wound up, the approval of the scheme must be treated as withdrawn as soon as the distribution of assets has been completed.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 2(1)(b)(iii): replaced, on 15 March 2021, by [section 58(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386541) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 3 clause 2(1)(b)(iv): inserted, on 15 March 2021, by [section 58(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386541) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Schedule 3 clause 2(2): inserted, on 15 March 2021, by [section 58(2)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386541) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4092525"></a>
 
@@ -13355,35 +14751,47 @@ The FMA may, by written notice to the trustees of a scheme,—
 
 #### 4 Procedure for exercising powers
 
-The FMA must not exercise a power under [clause 2(b)](#DLM4092524) unless—
+The FMA must not exercise a power under [clause 2(1)(b)(i) to (iii)](#DLM4092524), or refuse an application for approval to be withdrawn, unless—
 
-- (a) the FMA gives the trustees no less than 10 working days' written notice of the following matters before it exercises the power:
-  - (i) that the FMA may exercise the power; and
-  - (ii) the reasons why it may exercise the power; and
-- (b) the FMA gives the trustees or the trustees' representative an opportunity to make written submissions on the matter within that notice period.
+- (a) the FMA gives the trustees no less than 10 working days’ written notice of the following matters before it exercises the power:
+  - (i) that the FMA may exercise the power or refuse the application; and
+  - (ii) the reasons why it may do so; and
+- (b) the FMA gives the trustees or the trustees’ representative an opportunity to make written submissions on the matter within that notice period.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 4: replaced, on 15 March 2021, by [section 58(3)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386541) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM4092527"></a>
 
 #### 5 Notice requirements
 
-(1) The notice under [clause 2(b)](#DLM4092524) must—
+(1) The notice under [clause 2(1)(b)](#DLM4092524) must—
 
 - (a) state the FMA's reasons for giving the notice; and
 - (b) specify the date on which the withdrawal of the approval takes effect.
 
 (2) The FMA must give a copy of the notice to every prescribed person.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(1): amended, on 15 March 2021, by [section 58(4)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386541) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
 <a id="DLM4092528"></a>
 
 #### 6 Reporting obligations for approved Schedule 3 schemes
 
-The trustees of an approved Schedule 3 scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the FMA reports that contain the information that is required to be provided by the regulations.
+The trustees of an approved [Schedule 3](#DLM4092522) scheme must, at the prescribed times or on the occurrence of the prescribed events and otherwise in the prescribed manner, prepare and provide to the FMA reports that contain the information that is required to be provided by the regulations.
 
 <a id="DLM5155389"></a>
 
 #### 7 Implied provisions of trust deed
 
-(1) The trust deed of an approved Schedule 3 scheme is treated as containing any provision that is implied into it under this Act.
+(1) The trust deed of an approved [Schedule 3](#DLM4092522) scheme is treated as containing any provision that is implied into it under this Act.
 
 (2) The trust deed has no effect to the extent that it contravenes, or is inconsistent with, any implied provision.
 
@@ -13393,8 +14801,8 @@ The trustees of an approved Schedule 3 scheme must, at the prescribed times or o
 
 [Section 14](../2019/38-trusts-act-2019.md#DLM7382880) of the Trusts Act 2019 (sole trustee cannot be sole beneficiary) does not apply to—
 
-- (a) an approved Schedule 3 scheme; or
-- (b) a scheme that has been or will be constituted with the intention that the scheme will be approved as a Schedule 3 scheme.
+- (a) an approved [Schedule 3](#DLM4092522) scheme; or
+- (b) a scheme that has been or will be constituted with the intention that the scheme will be approved as a [Schedule 3](#DLM4092522) scheme.
 
 <details><summary>Amendment history</summary>
 
@@ -13980,7 +15388,7 @@ If the former enactments continue to apply to securities or a scheme under this 
 
 (3) The transition period for a superannuation scheme is the period beginning on the date on which this clause comes into force and ending on the close of the day before the earlier of the following dates:
 
-- (a) the date that the scheme is registered as a registered scheme under this Act or is approved as a Schedule 3 scheme; or
+- (a) the date that the scheme is registered as a registered scheme under this Act or is approved as a [Schedule 3](#DLM4092522) scheme; or
 - (b) the date that is 2 years after the commencement of this clause.
 
 ### Amended enactments continue to apply or have effect in connection with schemes
@@ -14548,7 +15956,7 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 #### 75 Certain transitional licence holders may not engage nominated representatives
 
-(1) A transitional licence is subject to a condition that the licensee or an authorised body may nominate an individual as a nominated representative of the licensee or body under section 431T only if, immediately before the commencement of this clause, the licensee or body (as the case may be) was any of the following:
+(1) A transitional licence is subject to a condition that the licensee or an authorised body may nominate an individual as a nominated representative of the licensee or body under [section 431T](#LMS465833) only if, immediately before the commencement of this clause, the licensee or body (as the case may be) was any of the following:
 
 - (a) a qualifying financial entity (QFE) or a member of a QFE group under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
 - (b) an entity that—
@@ -14575,7 +15983,7 @@ The FMA must, after receiving an application for a transitional licence, issue t
   - (i) P engages E to give financial advice to P’s retail clients on P’s behalf:
   - (ii) P engages E, who engages 1 or more individuals to give financial advice to P’s retail clients on P’s behalf.
 
-(2) P’s licence is subject to a condition that authorises P and E to continue the conduct that is the subject of the agreement referred to in subclause (1)(c) (*see* section 431F(1)(b)).
+(2) P’s licence is subject to a condition that authorises P and E to continue the conduct that is the subject of the agreement referred to in subclause (1)(c) (*see* [section 431F(1)(b)](#LMS465797)).
 
 (3) This clause is subject to any other conditions on P’s licence (which may, for example, impose limits or restrictions on the type of advice that may be given).
 
@@ -14690,21 +16098,272 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 #### 80 Code may be prepared before commencement
 
-(1) Any action taken by or on behalf of the body of persons appointed by the Minister and known as the code working group in preparing the code of conduct must be treated as having been validly taken by the code committee under, and for the purposes of, clauses 32 to 39 of Schedule 5.
+(1) Any action taken by or on behalf of the body of persons appointed by the Minister and known as the code working group in preparing the code of conduct must be treated as having been validly taken by the code committee under, and for the purposes of, [clauses 32 to 39](#LMS465909) of Schedule 5.
 
-(2) For the purposes of subclause (1), a reference in clauses 32 to 39 of Schedule 5 to the code committee includes a reference to the code working group.
+(2) For the purposes of subclause (1), a reference in [clauses 32 to 39](#LMS465909) of Schedule 5 to the code committee includes a reference to the code working group.
 
-(3) The Minister may exercise or perform a power or duty under Schedule 5 before that schedule comes into force.
+(3) The Minister may exercise or perform a power or duty under [Schedule 5](#LMS465957) before that schedule comes into force.
 
 (4) Subclauses (1) and (3) apply regardless of whether the action is taken before or after the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302) is enacted.
 
-(5) The Minister must ensure that the code comes into force no later than the date on which subpart 5A of Part 6 comes into force.
+(5) The Minister must ensure that the code comes into force no later than the date on which [subpart 5A](#LMS465835) of Part 6 comes into force.
 
-(6) If Schedule 5 requires the code or any other information to be published on an Internet site maintained by or on behalf of the code committee, the code or information may instead, before the commencement of that schedule, be published on an Internet site maintained by or on behalf of the department of State that is responsible for the administration of this Act.
+(6) If [Schedule 5](#LMS465957) requires the code or any other information to be published on an Internet site maintained by or on behalf of the code committee, the code or information may instead, before the commencement of that schedule, be published on an Internet site maintained by or on behalf of the department of State that is responsible for the administration of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 80: inserted, on 9 April 2019, by [section 59(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466701"></a>
+
+### Subpart 4 Miscellaneous transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 Part 6 subpart 4: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466672"></a>
+
+#### 81 New competency requirements do not prevent certain persons from continuing to give certain advice
+
+(1) This clause applies to a person (**A**) if,—
+
+- (a) immediately before the commencement of this clause, A is—
+  - (i) an authorised financial adviser (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)); or
+  - (ii) an individual who is registered under the FSP Act in respect of a financial adviser service; or
+  - (iii) a qualifying financial entity (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)) or an entity that is registered under the FSP Act in respect of a financial adviser service; and
+- (b) in the case of—
+  - (i) paragraph (a)(i) or (ii),—
+    - (A) A is engaged by a financial advice provider (**P**) to give regulated financial advice as a financial adviser on P’s behalf; or
+    - (B) A holds a transitional licence, or a licence issued under [subpart 2](#DLM4091569) of Part 6 of this Act, that covers the service of acting as a provider of a financial advice service; or
+  - (ii) paragraph (a)(iii), A is a financial advice provider that is registered under the FSP Act in respect of a financial advice service.
+
+(2) [Section 431I](#LMS465810) (duty to meet standards of competence) does not prevent A from giving regulated financial advice about a particular matter or in particular circumstances if, immediately before the commencement of this clause, A would have been permitted to provide that advice under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
+
+(3) Accordingly, P is not required to ensure compliance with [section 431I](#LMS465810) (and is not otherwise liable in relation to that section) to the extent that A is permitted to act under subclause (2).
+
+(4) In the case of subclause (1)(b)(i)(A), subclause (2) applies only if the advice is given on P’s behalf.
+
+(5) This clause is subject to the conditions on A’s licence or P’s licence (which may, for example, impose limits or restrictions on the services that are covered by the licence).
+
+(6) In this clause,—
+
+**financial adviser service** has the same meaning as in the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (as in force before its repeal)
+
+**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+
+(7) This clause ceases to apply on the close of the date that is 2 years after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 81: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466681"></a>
+
+#### 82 Former QFE advisers not prevented from providing certain services
+
+(1) This clause applies to an individual (**A**)—
+
+- (a) who, immediately before the commencement of this clause, is a QFE adviser (within the meaning of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)); and
+- (b) who, after the commencement of this clause, has become a financial adviser; and
+- (c) who is engaged by a financial advice provider (**P**) to give regulated financial advice on P’s behalf.
+
+(2) [Section 431I](#LMS465810) (duty to meet standards of competence) does not prevent A from providing, on behalf of P,—
+
+- (a) a personalised service in relation to P’s category 1 products (but only if, immediately before the commencement of this clause, P was a QFE or member of a QFE group that engaged A); or
+- (b) a personalised service in relation to category 2 products; or
+- (c) a class service in relation to category 1 products or category 2 products.
+
+(3) Accordingly, P is not required to ensure compliance with [section 431I](#LMS465810) (and is not otherwise liable in relation to that section) to the extent that A is permitted to act under subclause (2).
+
+(4) This clause is subject to the conditions on P’s licence (which may, for example, impose limits or restrictions on the services that are covered by the licence).
+
+(5) In this clause and [clause 83](#LMS466684), **category 1 product**, **category 2 product**, **class service**, **personalised service**, **QFE**, and **QFE group** have the same meanings as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 as in force before its repeal.
+
+(6) This clause ceases to apply on the close of the date that is 2 years after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 82: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466684"></a>
+
+#### 83 Nominated representatives not prevented from providing certain services
+
+(1) This clause applies to an individual (**A**)—
+
+- (a) who becomes a nominated representative in accordance with [clause 75](#LMS189546); and
+- (b) who is engaged by a financial advice provider (**P**) to give regulated financial advice on P’s behalf.
+
+(2) [Section 431I](#LMS465810) (duty to meet standards of competence) does not prevent A from providing, on behalf of P,—
+
+- (a) a personalised service in relation to P’s category 1 products; or
+- (b) a personalised service in relation to category 2 products; or
+- (c) a class service in relation to category 1 products or category 2 products.
+
+(3) Accordingly, P is not required to ensure compliance with [section 431I](#LMS465810) (and is not otherwise liable in relation to that section) to the extent that A is permitted to act under subclause (2).
+
+(4) However, this clause is subject to [clause 75(2)](#LMS189546) (which imposes a condition restricting the advice that certain nominated representatives may provide).
+
+(5) This clause ceases to apply on the close of the date that is 2 years after the commencement of this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 83: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466686"></a>
+
+#### 84 Financial advisers treated as holding DIMS licence
+
+(1) This clause applies to a person (**A**) who, immediately before the commencement of this clause,—
+
+- (a) is permitted to provide a discretionary investment management service under [section 18(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008; and
+- (b) provides that service to 1 or more retail clients (as defined in that Act).
+
+(2) A must, on and after the commencement of this clause, be treated as holding a market services licence that—
+
+- (a) covers the service of acting as a provider of a discretionary investment management service; and
+- (b) is subject to a condition that the service that A can provide under the licence is limited to the discretionary investment management service that A could provide immediately before the commencement of this clause; and
+- (c) is subject to the conditions, limitations, or restrictions that, immediately before the commencement of this clause, were imposed by or under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) on A’s authorisation under that Act, except standard conditions as defined in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of that Act (and those conditions, limitations, or restrictions that the licence is subject to must be treated as conditions of the licence for the purposes of this Act); and
+- (d) has an expiry date that is the earliest of the following:
+  - (i) the date that A is issued with another licence that covers the service; and
+  - (ii) the date that the licence is cancelled; and
+  - (iii) the date that is 2 years after the commencement of this clause.
+
+(3) However, subclause (2) does not apply if, before the commencement of this clause, A has given written notification to the FMA that A does not want subclause (2) to apply.
+
+(4) Nothing in this clause—
+
+- (a) prevents the FMA from exercising any power in relation to the licence; or
+- (b) limits the conditions that the licence is subject to under [section 402](#DLM4091582) (for example, conditions imposed by regulations).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 84: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466696"></a>
+
+#### 85 How service disclosure statement for existing DIMS is made available to existing clients
+
+(1) This clause applies if—
+
+- (a) a person (**A**)—
+  - (i) is a person referred to in [clause 84(1)](#LMS466686); and
+  - (ii) provides a DIMS under the licence referred to in [clause 84(2)](#LMS466686) or a licence issued under [Part 6](#DLM4091561) of this Act; and
+- (b) A is providing a DIMS to an investor (**C**) under an investment authority that was granted before the commencement of this clause.
+
+(2) The requirement in [sections 423](#DLM4091612) and [424](#DLM4091613) to provide an SDS relating to the DIMS to C does not apply.
+
+(3) However, subclause (2) ceases to apply on the specified date unless A, before the specified date, has sent a written notice that contains, or is accompanied by, the following information to C at C's last known address:
+
+- (a) a statement to the effect that the requirements of this Act apply to the DIMS on and after a date that is referred to in the statement (being the date on which [clause 84](#LMS466686) comes into force):
+- (b) the names and addresses of A and the custodian (if any):
+- (c) either—
+  - (i) a copy of the SDS relating to the DIMS (being an SDS that complies with [regulation 205](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293579) of the 2014 regulations but subject to subclause (4)(b) of this clause); or
+  - (ii) a statement to the effect that C may obtain a copy of that SDS on request to A and also by electronic means, and a statement as to how C may obtain a copy of that SDS by electronic means (for example, from a specified Internet site address).
+
+(4) If subclause (2) applies,—
+
+- (a) [regulation 206](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293580) of the 2014 regulations (investment proposal must be provided to investors) does not apply in relation to the DIMS provided by A to C; and
+- (b) the SDS that is made available to C under subclause (3)(c)—
+  - (i) is not required to refer to the investment proposal; but
+  - (ii) must state that information about the investment strategy applying to the investor, and about the returns, fees, and expenses of that strategy, will be made available to the investor by way of regular reports; and
+- (c) [regulation 226(1)(a)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293630) of the 2014 regulations does not apply to the client agreement in respect of the DIMS provided to C.
+
+(5) However, subclause (4)(c) ceases to apply on the specified date unless the SDS that is made available to C under subclause (3)(c) provides adequately for the matters in [regulation 226(1)(a)(i) to (iv)](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6293630) of the 2014 regulations.
+
+(6) [Section 437(2) to (4)](#DLM4091641) does not apply to an investment authority referred to in subclause (1)(b).
+
+(7) However,—
+
+- (a) subclause (6) ceases to apply on the specified date unless A, before the specified date, has sent a written notice that discloses the scope of the investment authority to C at C's last known address, including the matters referred to in [section 437(2)(a) to (c)](#DLM4091641); and
+- (b) if there are no limits on the investment authority on a matter referred to in [section 437(2)(a) or (b)](#DLM4091641) or if the matter is capable of change without the prior written consent of C, the written notice under paragraph (a) must clearly disclose that fact.
+
+(8) This clause does not apply to an investment authority granted after the licence referred to in subclause (1) is issued.
+
+(9) In this clause,—
+
+**2014 regulations** means the [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)
+
+**SDS** or **service disclosure statement**, in relation to the DIMS, means a disclosure statement under [section 423](#DLM4091612) for the DIMS
+
+**specified date** means the first anniversary of the date on which this clause comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 85: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466697"></a>
+
+#### 86 Code working group continues as code committee
+
+(1) The body of persons appointed by the Minister and known as the code working group, its chairperson, and its other members immediately before the commencement of this clause must be treated as being the code committee, its chairperson, and its members under [clauses 24](#LMS465900) and [26 to 28](#LMS465902) of Schedule 5 (with the chairperson and other members having the same period of appointment as they respectively have as members of the code working group).
+
+(2) This clause does not limit [clauses 26(1)(b), (2), and (4)](#LMS465902) and [28(2) and (3)](#LMS465904) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 86: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466698"></a>
+
+#### 87 Certification for eligible investors under Financial Advisers Act 2008 continues under this Act
+
+(1) A certification given under [section 5D(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 that is in effect immediately before the repeal of that Act remains in effect after the repeal as if it were a certificate given under [clause 41(1) and (2A)](#DLM4092479) of Schedule 1 of this Act.
+
+(2) Subclause (1) is subject to [clause 42](#DLM4092482) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 87: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466699"></a>
+
+#### 88 Disciplinary committee continues
+
+(1) The disciplinary committee established under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 must be treated as being the disciplinary committee established under [clause 49](#LMS465939) of Schedule 5.
+
+(2) A person who, immediately before the commencement of this clause, is the chairperson or another member of the disciplinary committee established under [section 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008 must be treated as being the chairperson or another member of the disciplinary committee established under [clause 49](#LMS465939) of Schedule 5.
+
+(3) A person’s period of appointment under subclause (2) ends on the same date that the person’s appointment would have ended under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
+
+(4) Subclauses (2) and (3) do not limit [clause 52](#LMS465942) of Schedule 5.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 88: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS466700"></a>
+
+#### 89 Continuation of pending investigations and disciplinary proceedings
+
+(1) All investigations and disciplinary proceedings under [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of Part 4 of the Financial Advisers Act 2008 that have been commenced before the commencement of this clause and that have not been completed before that commencement are to be continued and completed as if the [Financial Services Legislation Amendment Act 2019](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386302) had not been enacted (with the disciplinary committee established under [clause 49](#LMS465939) of Schedule 5 acting as the disciplinary committee).
+
+(2) However, the disciplinary committee may exercise a power under [clause 46](#LMS465935) of Schedule 5 in relation to any of those proceedings if the committee is satisfied that the person who is the subject of the complaint to which the proceedings relate has breached the code of conduct under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 89: inserted, on 15 March 2021, by [section 59(6)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -14724,7 +16383,7 @@ The FMA must, after receiving an application for a transitional licence, issue t
 
 (1) The Governor-General may, by Order in Council, on the recommendation of the Minister made in accordance with [section 549](#DLM4702294), make regulations for any of the following purposes:
 
-- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the amending Act (in addition to, or in substitution for, any provisions in this Part or Part 1 of Schedule 1AA of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) apply during the whole or any part of the period ending on the 3-year date:
+- (a) providing that, subject to any conditions stated in the regulations, transitional or savings provisions prescribed by the regulations that relate to the implementation of the amending Act (in addition to, or in substitution for, any provisions in this Part or [Part 1](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#LMS286278) of Schedule 1AA of the Financial Service Providers (Registration and Dispute Resolution) Act 2008) apply during the whole or any part of the period ending on the 3-year date:
 - (b) providing that, during the whole or any part of the period ending on the 3-year date and subject to any conditions stated in the regulations, specified provisions of this Act, of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), or of other enactments amended, revoked, or repealed by the amending Act—
   - (i) do not apply; or
   - (ii) continue to apply; or
@@ -14766,6 +16425,1527 @@ See 90(3)-(5). Section 16 of 2019 No 8 may come into force on 2021–05–01, or
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 90: inserted, on 9 April 2019, by [section 59(5)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386543) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465957"></a>
+
+## Schedule 5 Other provisions relating to financial advice services and client money or property services
+
+[ss 6](#DLM4090590), [387A](#LMS465771), [431C](#LMS465785), [431W](#LMS465973)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465848"></a>
+
+#### 1 Overview
+
+(1) This schedule provides for matters relating to—
+
+- (a) financial advice services (*see* [subpart 5A](#LMS465835) of Part 6 of this Act); and
+- (b) client money or property services (*see* [subpart 5B](#LMS465996) of Part 6 of this Act).
+
+(2) In particular,—
+
+- (a) [Part 1](#LMS465861) identifies when a client is a retail client or a wholesale client. This determines whether a financial advice provider needs to be licensed and whether certain duties apply:
+- (b) [Part 2](#LMS465891) sets out situations when financial advice is not provided and when financial advice services are not regulated under this Act:
+- (c) [Part 3](#LMS465898) sets out situations when client money or property services are not regulated under this Act:
+- (d) [Part 4](#LMS465919) provides for a code of professional conduct for financial advice services and for the establishment and operation of a code committee:
+- (e) [Part 5](#LMS465956) provides for complaints and disciplinary proceedings against financial advisers.
+
+(3) This clause is only a guide to the general scheme and effect of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 1: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465861"></a>
+
+## Part 1 Retail and wholesale financial advice or client money or property service clients
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 1: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465850"></a>
+
+#### 2 Who are clients
+
+In this Act, a **client**,—
+
+- (a) in relation to a financial advice service, means a person who receives the service (whether or not on payment of a charge); and
+- (b) in relation to a client money or property service, means the person on whose behalf the client money or client property is received, held, paid, or transferred under the service (but excludes the product provider); but
+- (c) does not include a person who receives the financial advice or client money or property service from another person if the service is both provided and received in the course of, and for the purposes of,—
+  - (i) the same business; or
+  - (ii) the businesses of related bodies corporate; or
+  - (iii) the businesses of a group of entities that consists of a licensee and its authorised bodies.
+
+  **Example**
+
+  **Example**
+
+  If a company employee (**A**) gives financial advice to the board of directors on investments to be made by the company, the directors are not clients of A. However, if A, in the course of business, gives that same financial advice to another employee (**B**) in relation to B's own investments, B is a client of A for the purposes of this Act.
+
+2008 No 91 [s 5A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 2: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465852"></a>
+
+#### 3 Who are retail clients
+
+A **retail client**, in respect of a financial advice service or a client money or property service, is a client of a provider of that service who is not a wholesale client.
+
+2008 No 91 [s 5B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 3: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465857"></a>
+
+#### 4 Who are wholesale clients
+
+(1) A person is a **wholesale client**, in relation to a financial advice service or a client money or property service (unless the person has opted out from being a wholesale client under [clause 5](#LMS465859)) if—
+
+- (a) the person is an investment business under [clause 37](#DLM4092469) of Schedule 1; or
+- (b) the person meets the investment activity criteria specified in [clause 38](#DLM4092471) of Schedule 1; or
+- (c) the person is large under [clause 39](#DLM4092474) of Schedule 1; or
+- (d) the person is a government agency under [clause 40](#DLM4092477) of Schedule 1; or
+- (e) the person is in the business of being a product provider and receives the financial advice service or client money or property service in the course of that business; or
+- (f) the person is an eligible investor in relation to the service under [clause 41](#DLM4092479) of Schedule 1.
+
+(2) The **relevant time**, for the purposes of applying [Schedule 1](#DLM4092365) under subclause (1), is the time immediately before the service is supplied to the person.
+
+(3) If subclause (1) applies to a person (**C**), it applies equally to any entity controlled by C to the same extent as it applies to C (where **controlled** has a meaning that corresponds to the definition of control in [clause 48](#DLM4092495) of Schedule 1).
+
+2008 No 91 [s 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465859"></a>
+
+#### 5 How to opt out of being wholesale client
+
+(1) A person may opt out of being a wholesale client, in relation to a financial advice provider or CMPS provider, by giving the financial advice provider or CMPS provider a signed notification to that effect.
+
+(2) A notification may be specific to a particular service, or class of services, or may be general for all services provided by the financial advice provider or CMPS provider to whom it is given.
+
+(3) A person may vary or revoke a notification in the same way as the notification may be given.
+
+(4) A notification (or variation or revocation of a notification) under this clause is effective only in relation to services provided after it is given.
+
+(5) This clause does not apply if a person is a wholesale client by reason of being an eligible investor under [clause 41](#DLM4092479) of Schedule 1.
+
+(6) In this clause and [clause 6](#LMS465860), **CMPS provider** means a provider of a client money or property service.
+
+2008 No 91 [s 5G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 5: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465860"></a>
+
+#### 6 Giving notification of opt out
+
+(1) A notification under [clause 5](#LMS465859) is sufficiently given to a financial advice provider or CMPS provider if it is—
+
+- (a) provided to the financial advice provider or CMPS provider; or
+- (b) delivered or posted to the financial advice provider or CMPS provider at the person's business address stated on the register under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) or the person's last known place of business in New Zealand; or
+- (c) sent by email to the person's email address stated on the register under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400).
+
+(2) The notification is treated as received by the person no later than 7 days after it is posted or 2 days after it is emailed, unless the person to whom it is posted or sent proves that it was not received (otherwise than through fault on the person's part).
+
+2008 No 91 [s 5H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 6: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465891"></a>
+
+## Part 2 Financial advice exclusions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465862"></a>
+
+#### 7 Exclusions from definition of financial advice
+
+A person does not give financial advice merely by doing 1 or more of the following:
+
+- (a) providing factual information (for example, information about the cost or terms and conditions of a financial advice product, or about the procedure for acquiring or disposing of a financial advice product):
+- (b) carrying out an instruction from a person to acquire or dispose of, or not to acquire or dispose of, a financial advice product for that person:
+- (c) making a recommendation or giving an opinion about a kind of financial advice product in general rather than a particular financial advice product (for example, an opinion about shares generally rather than shares of a particular company):
+- (d) recommending that a person obtain financial advice:
+- (e) passing on financial advice given by another person (unless the person holds out that the financial advice is the person’s own advice):
+- (f) giving or making available any of the following:
+  - (i) a disclosure document:
+  - (ii) information from a register entry:
+  - (iii) an advertisement referred to in [section 89](#DLM4091052):
+  - (iv) any other document or information that the person is required by law to give or make available:
+  - (v) a document or information prescribed by the regulations:
+- (g) carrying out a prescribed activity.
+
+2008 No 91 [ss 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), [14(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Exclusions from regulated financial advice
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465864"></a>
+
+#### 8 Ancillary services and other occupations
+
+(1) Financial advice is not regulated financial advice if it is given by an incorporated law firm (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006)—
+
+- (a) in the ordinary course of its business; and
+- (b) as an ancillary part of providing legal services or conveyancing services (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of that Act).
+
+(2) Financial advice is not regulated financial advice if the person giving the advice—
+
+- (a) carries on one of the following occupations:
+  - (i) conveyancing practitioner (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006):
+  - (ii) journalist:
+  - (iii) lawyer:
+  - (iv) lecturer (being a person employed by an institution (as defined in [section 159](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) to teach or instruct students of the institution):
+  - (v) qualified statutory accountant:
+  - (vi) real estate agent (being an agent as defined in [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008):
+  - (vii) registered legal executive (being a member of the New Zealand Institute of Legal Executives Incorporated who holds a current annual registration certificate issued by that body):
+  - (viii) registered valuer (as defined in [section 2](../1948/63-valuers-act-1948.md#DLM249947) of the Valuers Act 1948):
+  - (ix) tax agent (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994):
+  - (x) teacher (being a person who holds a teaching position as defined in [section 348](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989):
+  - (xi) an occupation prescribed by the regulations; and
+- (b) gives the advice—
+  - (i) in the ordinary course of carrying on that occupation; and
+  - (ii) as an ancillary part of carrying on the principal activity of that occupation, being an activity that is not the provision of a financial service.
+
+(3) Financial advice is not regulated financial advice if—
+
+- (a) it is given by a person who is not an incorporated law firm and is not carrying on an occupation referred to in subclause (2)(a); and
+- (b) it is given only as an ancillary part of a business whose principal activity is not the provision of a financial service.
+
+(4) Financial advice is not regulated financial advice if it is given by a director of an entity in the person’s capacity as a director.
+
+2008 No 91 [ss 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), [14(1)(a), (d), (i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465866"></a>
+
+#### 9 Incidental to provision of credit by business not providing financial service
+
+(1) Financial advice is not regulated financial advice if—
+
+- (a) it is given in connection with providing credit under a credit contract; and
+- (b) the credit is provided, and the advice is given, as an incidental part of a business the principal activity of which is not the provision of a financial service.
+
+(2) In this clause, something is an **incidental part** of a business if it is carried on to facilitate the carrying out of the business or is ancillary to the business.
+
+2008 No 91 [s 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 9: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465878"></a>
+
+#### 10 Advice given for purpose of complying with lender responsibilities
+
+(1) Financial advice is not regulated financial advice if—
+
+- (a) the advice is given—
+  - (i) by a lender to a borrower; and
+  - (ii) in relation to a consumer credit contract or relevant insurance contract (the **agreement**); and
+  - (iii) either—
+    - (A) in order to comply with the lender’s lender responsibilities; or
+    - (B) as a reasonably incidental consequence of complying with the lender’s lender responsibilities; and
+- (b) the lender has taken reasonable steps to ensure that the borrower understands that the advice is not regulated financial advice and the implications of that.
+
+(2) A lender is taken to have complied with subclause (1)(b) if the lender gives the borrower a statement in the prescribed manner.
+
+(3) In this clause,—
+
+**borrower** has the same meaning as in [section 9B(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501304) of the CCCF Act
+
+**CCCF Act** means the [Credit Contracts and Consumer Finance Act 2003](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM211511)
+
+**lender** has the same meaning as in [section 9B(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501304) of the CCCF Act
+
+**lender responsibilities** means the lender responsibilities set out in [section 9C(3)(a) to (e) and 9C(5)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501318) of the CCCF Act
+
+**relevant insurance contract** has the same meaning as in [section 9B(1)](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501304) of the CCCF Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 10: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465879"></a>
+
+#### 11 Crown-related entities
+
+(1) Financial advice is not regulated financial advice if it is given in the ordinary course of the business of one of the following:
+
+- (a) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, other than Public Trust:
+- (b) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (c) a government-related organisation as defined in [section 4](../2002/37-crown-organisations-criminal-liability-act-2002.md#DLM156449) of the Crown Organisations (Criminal Liability) Act 2002:
+- (d) the Reserve Bank.
+
+(2) Financial advice is not regulated financial advice if the person giving the advice—
+
+- (a) is one of the following:
+  - (i) a Minister of the Crown:
+  - (ii) a member of Parliament:
+  - (iii) an employee (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+  - (iv) a chief executive in any part of the State services (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+  - (v) the holder of, or a person performing the duties of, an office established by an enactment (other than the Māori Trustee):
+  - (vi) a person performing duties that are expressly conferred on him or her by virtue of his or her office by an enactment; and
+- (b) gives the advice in the ordinary course of carrying on that occupation, or exercising the powers or performing the functions of that office or position.
+
+2008 No 91 [s 14(1)(a), (b), (c), (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 11: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465881"></a>
+
+#### 12 Trustee corporations
+
+(1) Financial advice is not regulated financial advice if it is given in the ordinary course of the business of a trustee corporation providing—
+
+- (a) legal or financial services in relation to the preparation of a will; or
+- (b) estate management and administration services (and associated legal, financial, and other services carried out under the Act governing the corporation).
+
+(2) In this clause, **trustee corporation** means one of the following:
+
+- (a) Public Trust:
+- (b) the Māori Trustee:
+- (c) a corporation that is authorised by an Act to administer the estates of deceased persons and other trust estates:
+- (d) a wholly owned subsidiary of a corporation referred to in paragraph (c) that is guaranteed by the corporation.
+
+2008 No 91 [s 14(1)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 12: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465883"></a>
+
+#### 13 Non-financial not-for-profit organisation
+
+(1) Financial advice is not regulated financial advice if it is given—
+
+- (a) in the ordinary course of the business of a non-financial not-for-profit organisation; and
+- (b) for no charge.
+
+(2) In this clause, **non-financial not-for-profit organisation** means an organisation—
+
+- (a) that operates other than for the purposes of profit or gain to an owner, a member, or a shareholder; and
+- (b) that is not the product provider (or related to the product provider) of a financial advice product.
+
+2008 No 91 [s 14(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 13: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465884"></a>
+
+#### 14 Workplace financial products
+
+Financial advice is not regulated financial advice if it is given—
+
+- (a) by or for an employer; and
+- (b) to an employee of the employer; and
+- (c) in relation to a financial advice product that is made available through the employee’s workplace.
+
+2008 No 91 [s 14(1)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 14: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465885"></a>
+
+#### 15 Advice to product provider
+
+Financial advice is not regulated financial advice if it is given—
+
+- (a) in connection with a financial advice product; and
+- (b) to the provider of the financial advice product; and
+- (c) by a person engaged by the provider to give the advice.
+
+2008 No 91 [s 14(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 15: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465887"></a>
+
+#### 16 Activities governed by other regulatory frameworks
+
+(1) Financial advice is not regulated financial advice if—
+
+- (a) the advice is given as part of a discretionary investment management service; and
+- (b) the provision of that service is—
+  - (i) covered by a market services licence; or
+  - (ii) exempted from the licensing requirement under [section 389](#DLM4702224).
+
+(2) Financial advice is not regulated financial advice if it is given—
+
+- (a) in the ordinary course of a business carried on by a rating agency approved under [section 86](104-non-bank-deposit-takers-act-2013.md#DLM3919115) of the Non-bank Deposit Takers Act 2013 or [section 62](../2010/111-insurance-prudential-supervision-act-2010.md#DLM1794840) of the Insurance (Prudential Supervision) Act 2010; and
+- (b) in connection with a rating given or to be given by the agency.
+
+(3) Financial advice given to a person (**A**) is not regulated financial advice if—
+
+- (a) the advice is given—
+  - (i) in connection with an offer of a financial product; and
+  - (ii) by or on behalf of the offeror; and
+- (b) the offer to A does not require disclosure under [Part 3](#DLM4090967) because of any 1 or more of [clauses 3 to 5](#DLM4092370) of Schedule 1.
+
+(4) Financial advice is not regulated financial advice if it is given—
+
+- (a) by an offeror or a target company in the course of a takeover offer that is regulated under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106); or
+- (b) by an independent adviser in the course of exercising his or her functions under the [Takeovers Code](../../../secondary-legislation/pco-drafted/2000/210-takeovers-code-approval-order-2000.md#DLM10106).
+
+2008 No 91 [s 14(1)(j)–(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 16: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465888"></a>
+
+#### 17 Prescribed circumstances
+
+Financial advice is not regulated financial advice if it is given in prescribed circumstances.
+
+2008 No 91 [s 14(1)(q)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 17: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465890"></a>
+
+#### 18 Controlling owners, directors, etc
+
+If an exclusion under [clauses 8 to 17](#LMS465864) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A’s business to the same extent as it applies to A.
+
+2008 No 91 [s 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 18: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465898"></a>
+
+## Part 3 Client money or property service exclusions
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465892"></a>
+
+#### 19 Service given in course of carrying out other occupations
+
+(1) A client money or property service is not a regulated client money or property service if the person giving the service—
+
+- (a) carries on one of the following occupations:
+  - (i) conveyancing practitioner (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006):
+  - (ii) lawyer:
+  - (iii) qualified statutory accountant:
+  - (iv) real estate agent (being an agent as defined in [section 4(1)](../2008/66-real-estate-agents-act-2008.md#DLM1151928) of the Real Estate Agents Act 2008):
+  - (v) registered legal executive (being a member of the New Zealand Institute of Legal Executives Incorporated who holds a current annual registration certificate issued by that body):
+  - (vi) tax agent (as defined in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994):
+  - (vii) an occupation prescribed by the regulations; and
+- (b) gives the service—
+  - (i) in the ordinary course of carrying on that occupation; and
+  - (ii) as an ancillary part of carrying on the principal activity of that occupation, being an activity that is not the provision of a financial service.
+
+(2) A client money or property service is not a regulated client money or property service if it is given by an incorporated law firm (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006)—
+
+- (a) in the ordinary course of its business; and
+- (b) as an ancillary part of providing legal services or conveyancing services (as defined in [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of that Act).
+
+2008 No 91 [s 77C(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 19: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465893"></a>
+
+#### 20 Crown-related entities
+
+(1) A client money or property service is not a regulated client money or property service if it is given in the ordinary course of the business of one of the following:
+
+- (a) a Crown entity under [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004, other than Public Trust:
+- (b) a department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
+- (c) a government-related organisation as defined in section 4 of the Crown Organisations (Criminal Liability) Act 2002:
+- (d) the Reserve Bank.
+
+(2) A client money or property service is not a regulated client money or property service if the person giving the service—
+
+- (a) is one of the following:
+  - (i) an employee (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+  - (ii) a chief executive in any part of the State services (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988):
+  - (iii) the holder of, or a person performing the duties of, an office established by an enactment:
+  - (iv) a person performing duties that are expressly conferred on him or her by virtue of his or her office by an enactment; and
+- (b) gives the service in the ordinary course of carrying on that occupation, or exercising the powers or performing the functions of that office or position.
+
+2008 No 91 [s 77C(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 20: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465894"></a>
+
+#### 21 Other exclusions
+
+A client money or property service is not a regulated client money or property service if—
+
+- (a) the person giving the service is an operator of a designated settlement system under [section 156N](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202025) of the Reserve Bank of New Zealand Act 1989 and the service is provided by the receipt, holding, payment, or transfer of money or property in accordance with the rules of that settlement system; or
+- (b) the service is provided by a derivatives issuer in the ordinary course of acting as a derivatives issuer under a licence under [Part 6](#DLM4091561); or
+- (c) the service is provided by an employer to an employee in connection with a financial product made available through the person’s workplace.
+
+2008 No 91 [s 77C(1)(c)–(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 21: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465895"></a>
+
+#### 22 Prescribed circumstances
+
+A client money or property service is not a regulated client money or property service if it is given in prescribed circumstances.
+
+2008 No 91 [s 77C(1)(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 22: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465897"></a>
+
+#### 23 Controlling owners, directors, etc
+
+If an exemption under [clauses 19 to 22](#LMS465892) applies to a person (**A**), it applies equally to any controlling owner, director, employee, agent, or other person acting in the course of, and for the purposes of, A’s business to the same extent as it applies to A.
+
+2008 No 91 [s 77C(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 23: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465919"></a>
+
+## Part 4 Code of professional conduct and code committee
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 4: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Code committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465900"></a>
+
+#### 24 Establishment of code committee
+
+The code committee is established.
+
+2008 No 91 [s 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 24: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465901"></a>
+
+#### 25 Functions of code committee
+
+(1) The functions of the code committee are—
+
+- (a) to produce a draft code for approval by the Minister; and
+- (b) to review the code from time to time; and
+- (c) to recommend to the Minister changes to the code as the code committee thinks fit; and
+- (d) to liaise from time to time with the following about the development, review, and implementation of the code:
+  - (i) the Minister:
+  - (ii) the FMA:
+  - (iii) persons that the committee reasonably considers to be representative of the financial advice industry:
+  - (iv) persons that the committee reasonably considers to be representative of consumers of financial advice.
+
+(2) *See* [clause 80](#LMS189557) of Schedule 4 (which provides for the code to be prepared before the commencement of [clauses 32 to 39](#LMS465909)).
+
+2008 No 91 [s 82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 25: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465902"></a>
+
+#### 26 Membership of code committee
+
+(1) The Minister may at any time—
+
+- (a) appoint a member of the code committee; or
+- (b) discharge a member of the code committee (and the Minister may exercise this power entirely at his or her discretion).
+
+(2) The appointment of a member of the code committee must be for a specified period, but a member may be discharged under subclause (1)(b) before his or her period of appointment has expired.
+
+(3) The code committee must have not less than 7 members and not more than 11 members, and the Minister must ensure that the number of current members does not fall below 7.
+
+(4) A member of the code committee may resign by notice in writing to the Minister.
+
+2008 No 91 [s 83(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 26: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465903"></a>
+
+#### 27 Who Minister must appoint
+
+The Minister must appoint as members of the code committee—
+
+- (a) 2 persons who, in the Minister’s opinion, are each qualified for appointment because of their knowledge of, and skills and experience in relation to, consumer affairs or dispute resolution; and
+- (b) other persons who, in the Minister's opinion, are each qualified for appointment because of—
+  - (i) their individual knowledge of, and skills and experience in relation to, the provision of financial services; or
+  - (ii) any other appropriate knowledge, skills, and experience that will assist the code committee to perform its functions.
+
+2008 No 91 [s 83(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 27: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465904"></a>
+
+#### 28 Chairperson
+
+(1) The Minister must appoint one of the members of the code committee as the chairperson of the code committee.
+
+(2) The Minister may, at any time and entirely at his or her discretion, discharge the chairperson from that office (whether or not the Minister also discharges the chairperson as a member of the code committee).
+
+(3) The chairperson may, without resigning as a member of the code committee, resign from that office by notice in writing to the Minister.
+
+2008 No 91 [s 84(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 28: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465905"></a>
+
+#### 29 Proceedings of code committee
+
+(1) Meetings of the code committee must be held at the times and places as the code committee or the chairperson from time to time decides.
+
+(2) The quorum for a meeting of the code committee is 5 members.
+
+(3) Every question before the code committee must be determined by a majority of the votes of the members present or otherwise.
+
+(4) The chairperson of the code committee has a deliberative vote and, in the case of an equality of votes, a casting vote.
+
+(5) The code committee may regulate its own procedure.
+
+(6) Subclause (5) applies except as provided in this clause and in any regulations.
+
+2008 No 91 [s 84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 29: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465906"></a>
+
+#### 30 Certain provisions of Crown Entities Act 2004 apply to members of code committee
+
+[Clause 15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004 applies as if the code committee were a committee appointed under [clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of that schedule and with all other necessary modifications.
+
+2008 No 91 [s 85](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 30: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465907"></a>
+
+#### 31 Funding of code committee
+
+The FMA must fund the code committee.
+
+2008 No 91 [s 85A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 31: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Code of professional conduct for financial advice services
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465909"></a>
+
+#### 32 Content of code
+
+(1) The code must provide for minimum standards of professional conduct that must be demonstrated by persons who give regulated financial advice, including minimum standards—
+
+- (a) of general competence, knowledge, and skills that apply to all persons that give financial advice; and
+- (b) of particular competence, knowledge, and skills that apply in respect of different types of financial advice, financial advice products, or other circumstances; and
+- (c) of ethical behaviour; and
+- (d) of conduct and client care.
+
+(2) However, the code must not include limits on the types of financial advice that may be given by a person because the person is a nominated representative.
+
+(3) The code—
+
+- (a) must identify different types of financial advice, financial advice products, or other circumstances for the purposes of subclause (1)(b); and
+- (b) may specify different standards under subclause (1), or other matters under subclause (4), in respect of different types of financial advice, financial advice products, or other circumstances.
+
+(4) The code must also provide for—
+
+- (a) continuing professional development for persons that give financial advice, including specification of minimum requirements that a person must meet for the purpose of continuing professional development:
+- (b) the way or ways in which a person may demonstrate their competence, knowledge, and skill.
+
+(5) Subclause (4)(b) does not prevent a person from demonstrating their competence, knowledge, or skill in a way that is not specifically set out in the code.
+
+(6) The code may limit or modify standards, or provide for separate standards, for the duration of 1 or more periods of transition.
+
+2008 No 91 [s 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 32: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465910"></a>
+
+#### 33 Code committee must prepare code
+
+(1) The code committee must prepare a draft code.
+
+(2) In preparing the draft code, the code committee must—
+
+- (a) have regard to—
+  - (i) the main and additional purposes of this Act specified in [sections 3](#DLM4090585) and [4](#DLM4090586) and the additional purpose set out in [section 431B](#LMS465781); and
+  - (ii) New Zealand’s international obligations that are relevant to financial markets or financial advice services; and
+- (b) prepare an impact analysis document that describes how the proposed standards may contribute to, or detract from, the matters referred to in paragraph (a) (including a description of any trade-offs between those impacts); and
+- (c) consult the FMA; and
+- (d) consult any persons that it reasonably considers to be representative of the financial advice industry; and
+- (e) consult any persons that it reasonably considers to be representative of consumers of financial advice; and
+- (f) allow an opportunity for any person affected by the code to make submissions to the code committee.
+
+(3) The code committee must publish, on an Internet site maintained by or on behalf of the committee,—
+
+- (a) the impact analysis document prepared under subclause (2)(b); and
+- (b) a summary of the submissions made to the committee; and
+- (c) a brief response to those submissions.
+
+2008 No 91 [s 87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 33: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465911"></a>
+
+#### 34 Minister’s approval of draft code
+
+(1) After receiving the draft code prepared by the code committee, the Minister must—
+
+- (a) approve it; or
+- (b) decline to approve it.
+
+(2) The Minister must approve the draft code prepared by the code committee if the Minister is satisfied that—
+
+- (a) a majority of the code committee has approved the draft code; and
+- (b) the code committee has complied with its obligations under [clause 33(2)](#LMS465910); and
+- (c) the draft code is consistent with this Act.
+
+(3) A failure by the code committee to comply with its obligations under [clause 33(2) or (3)](#LMS465910) does not affect the validity of the code.
+
+(4) This clause is subject to [clause 35](#LMS465912).
+
+2008 No 91 [s 88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 34: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465912"></a>
+
+#### 35 Minister may require revision or consultation
+
+(1) If the Minister is not satisfied as to a matter specified in [clause 34(2)](#LMS465911),—
+
+- (a) the Minister must direct the code committee to revise the draft code or undertake further consultation or receive submissions, as necessary; and
+- (b) the code committee must as soon as practicable comply with the Minister's direction.
+
+(2) If the Minister considers that the draft code is not consistent with this Act, the Minister must, in directing the code committee to revise the draft code, state in what respects the Minister considers that the draft code is not consistent.
+
+2008 No 91 [s 89](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 35: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465913"></a>
+
+#### 36 Minister's approval of revised draft code
+
+(1) After receiving a revised draft code, the Minister must—
+
+- (a) approve the revised draft code; or
+- (b) if the Minister considers that the draft code requires further amendment to be consistent with this Act,—
+  - (i) make any amendments to the draft code that the Minister considers necessary; and
+  - (ii) approve the draft code as amended.
+
+(2) Before making any amendment to the draft code under this clause, the Minister must—
+
+- (a) advise the code committee of the Minister's intention to do so; and
+- (b) give the code committee a reasonable opportunity to make submissions on the matter; and
+- (c) consider those submissions.
+
+2008 No 91 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 36: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465914"></a>
+
+#### 37 Consultation with FMA
+
+The Minister must consult the FMA before exercising a power under [clauses 34 to 36](#LMS465911).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 37: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465915"></a>
+
+#### 38 Deadline for Minister’s approval of draft code
+
+The Minister must approve the draft code within 90 days after receiving the draft code or, if [clause 35](#LMS465912) applies, within 90 days after receiving the revised draft code.
+
+2008 No 91 [s 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 38: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465916"></a>
+
+#### 39 Code comes into force by *Gazette* notice
+
+(1) After the Minister has approved the draft code or after the 90-day deadline for approval specified in [clause 38](#LMS465915) has expired, the Minister must give notice in the *Gazette* of the date or dates on which the provisions of the code come into force.
+
+(2) The notice may state different dates for different provisions, but no date may be before the 28th day after the date on which the notice is published in the *Gazette*.
+
+(3) Each provision in the code comes into force on the date stated in the notice that applies to the provision.
+
+(4) The code and the notice are each disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(5) The code must be published on an Internet site maintained by, or on behalf of, the code committee.
+
+2008 No 91 [s 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 39: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Changes to code
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465918"></a>
+
+#### 40 Changes to code
+
+(1) A change to the code may be proposed by—
+
+- (a) the code committee; or
+- (b) the FMA; or
+- (c) the Minister.
+
+(2) The procedure for changing the code is the same as the procedure set out in [clauses 32 to 39](#LMS465909) for the preparation and approval of the draft code.
+
+(3) However, the code committee must, in relation to a proposed change,—
+
+- (a) prepare an impact analysis document that describes how the proposed change may contribute to, or detract from, the matters referred to in [clause 33(2)(a)](#LMS465910) (including a description of any trade-offs between those impacts); and
+- (b) publish the document on an Internet site maintained by or on behalf of the code committee.
+
+2008 No 91 [s 95](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 40: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465956"></a>
+
+## Part 5 Complaints and disciplinary proceedings
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 5: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Who deals with complaints
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465922"></a>
+
+#### 41 Complaint about financial adviser
+
+(1) Any person may complain to the FMA about the conduct of another person (**A**) in A’s capacity as a financial adviser.
+
+(2) The FMA may initiate a complaint.
+
+2008 No 91 [s 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 41: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465923"></a>
+
+#### 42 Investigation by FMA
+
+(1) After receiving or initiating a complaint, the FMA may investigate the complaint if it is practicable to do so having regard to—
+
+- (a) the nature and number of complaints to be investigated; and
+- (b) the FMA's regulatory priorities as reflected in its statement of intent; and
+- (c) the FMA's available resources.
+
+(2) The FMA need not investigate a complaint if it is satisfied that—
+
+- (a) the complaint is vexatious; or
+- (b) the complaint is not sufficiently serious to warrant investigation.
+
+2008 No 91 [s 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 42: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Complaint about financial adviser
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465925"></a>
+
+#### 43 FMA may refer complaint to disciplinary committee
+
+When the FMA has, under [clause 42](#LMS465923), investigated a complaint about a financial adviser, it may refer the complaint to the disciplinary committee if, in the FMA's opinion, the conduct complained of amounts to a contravention of a provision of [subpart 5A](#LMS465835) of Part 6 (for example, a contravention of the code).
+
+2008 No 91 [s 98](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 43: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465926"></a>
+
+#### 44 Disciplinary committee must give notice of complaint
+
+The disciplinary committee must serve a written notice of the complaint on a financial adviser if—
+
+- (a) the FMA refers a complaint about the financial adviser to the disciplinary committee; and
+- (b) the disciplinary committee considers that a hearing is necessary to deal with the complaint.
+
+2008 No 91 [s 99](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 44: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465928"></a>
+
+#### 45 Content of notice of complaint
+
+The disciplinary committee's notice of complaint to the financial adviser concerned (**A**) must—
+
+- (a) state that the disciplinary committee considers that there is reason to believe that A may have contravened a provision of [subpart 5A](#LMS465835) of Part 6; and
+- (b) contain the particulars that are reasonably necessary to clearly inform A of the nature of the contravention; and
+- (c) specify a date, which must not be sooner than 20 working days after the date of service of the notice, on which the disciplinary committee intends to hear the matter.
+
+2008 No 91 [s 100](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 45: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465935"></a>
+
+#### 46 Disciplinary committee may discipline financial adviser
+
+(1) In this clause,—
+
+**A** is the person who is the subject of the complaint
+
+**FSP Act** means the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400)
+
+**Registrar** means the Registrar of Financial Service Providers.
+
+(2) The disciplinary committee may take any of the actions referred to in subclause (3) if it is satisfied that A has contravened a provision of [subpart 5A](#LMS465835) of Part 6.
+
+(3) The disciplinary committee may do 1 or more of the following:
+
+- (a) direct the Registrar to deregister A under the FSP Act:
+- (b) direct the Registrar to—
+  - (i) deregister A under the FSP Act; and
+  - (ii) prevent A from being reregistered for a financial advice service under the FSP Act for a specified period:
+- (c) direct the Registrar to suspend A's registration under the FSP Act for a period of no more than 12 months or until A meets specified conditions relating to the registration (but, in any case, not for a period of more than 12 months):
+- (d) censure A:
+- (e) order that A may, for a period not exceeding 3 years, give regulated financial advice for the purposes of a financial advice service only subject to any conditions as to employment, engagement, supervision, or otherwise that the disciplinary committee may specify in the order:
+- (f) order that A undertake training specified in the order:
+- (g) order that A must pay a fine not exceeding $10,000:
+- (h) take no action.
+
+(4) Deregistration or suspension of A’s registration under the FSP Act under subclause (3) relates only to A’s registration for a financial advice service.
+
+(5) *See* [sections 532A to 532C](#LMS465847), which provide for an appeal from a decision under this clause.
+
+2008 No 91 [s 101(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 46: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465936"></a>
+
+#### 47 Other matters relating to discipline
+
+(1) No fine may be imposed under [clause 46(3)(g)](#LMS465935) in relation to an act or omission that constitutes—
+
+- (a) an offence for which A has been convicted by a court; or
+- (b) a contravention, or an involvement in a contravention, for which A has been ordered to pay a pecuniary penalty.
+
+(2) In any case to which [clause 46(2)](#LMS465935) applies, the disciplinary committee may order that A must pay costs and expenses of, and incidental to, the investigation by the FMA and the disciplinary committee’s proceeding.
+
+(3) The disciplinary committee may publicly notify the action in any way that it thinks fit.
+
+(4) [Clause 46](#LMS465935) and this clause apply whether or not A is a financial adviser at the time of the complaint, the investigation, or the disciplinary proceeding.
+
+2008 No 91 [s 101(4)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 47: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465937"></a>
+
+#### 48 Reasonable opportunity to be heard
+
+The disciplinary committee must not take any of the actions specified in [clause 46(3)](#LMS465935) unless it has first—
+
+- (a) informed A in writing as to why it may take any of those actions; and
+- (b) given A or his or her representative a reasonable opportunity to make written submissions and be heard on the question.
+
+2008 No 91 [s 102](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 48: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+### Disciplinary committee
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465939"></a>
+
+#### 49 Minister must establish disciplinary committee
+
+The Minister must establish a disciplinary committee.
+
+2008 No 91 [s 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 49: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465940"></a>
+
+#### 50 Functions of disciplinary committee
+
+The functions of the disciplinary committee are to—
+
+- (a) conduct disciplinary proceedings arising out of complaints regarding financial advisers referred to it by the FMA; and
+- (b) take any of the actions referred to in [clause 46(3)](#LMS465935) as a result of disciplinary proceedings.
+
+2008 No 91 [s 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 50: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465941"></a>
+
+#### 51 Membership of disciplinary committee
+
+(1) The Minister may at any time appoint a member of the disciplinary committee.
+
+(2) The appointment of a member of the disciplinary committee must be for a specified period.
+
+(3) The Minister must appoint one of the members of the disciplinary committee as the chairperson of the disciplinary committee.
+
+(4) The disciplinary committee must have not less than 4 members and not more than 6 members including the chairperson, and the Minister must ensure that the number of current members does not fall below 4.
+
+(5) Apart from the chairperson, the Minister must appoint as members of the disciplinary committee—
+
+- (a) at least 1 member who works or has worked in the financial advice industry; and
+- (b) at least 1 member who is independent of the financial advice industry; and
+- (c) at least 1 member who is a lawyer with not less than 7 years' legal experience.
+
+2008 No 91 [s 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 51: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465942"></a>
+
+#### 52 Ceasing to be member of disciplinary committee
+
+(1) A person ceases to be a member of the disciplinary committee if—
+
+- (a) the person is convicted by any court in New Zealand or elsewhere of any offence punishable by imprisonment for a term of 3 months or longer; or
+- (b) the person dies or is, under the [Insolvency Act 2006](../2006/55-insolvency-act-2006.md#DLM385298), adjudged bankrupt; or
+- (c) the Minister, by notice to the person, removes the person from the committee on the grounds of inability to perform the functions of the office, or for neglect of duty, or misconduct, proved to the satisfaction of the Minister; or
+- (d) the person resigns by notice in writing to the Minister.
+
+(2) A person who ceases to be a member of the disciplinary committee is not entitled to compensation.
+
+(3) A member continues in office despite the expiry of his or her period of appointment until—
+
+- (a) the member is reappointed; or
+- (b) the member’s successor is appointed; or
+- (c) the member is notified that a replacement member will not be appointed; or
+- (d) the member vacates or is removed from office.
+
+(4) A member who continues in office for any period under subclause (3), unless he or she was removed from office, may act as a member during that period for the purpose of—
+
+- (a) completing any proceedings partly heard by the committee before the expiry of his or her period of appointment:
+- (b) hearing any other proceedings.
+
+(5) A member who has resigned, or whose successor is appointed or who will not be replaced (unless he or she was removed from office), may continue in office for the purpose of completing any proceedings that are partly or wholly heard.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 52: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465943"></a>
+
+#### 53 Delegation by chairperson of disciplinary committee
+
+(1) The chairperson of the disciplinary committee may delegate any of the chairperson’s functions, duties, and powers to a member of the disciplinary committee who the chairperson is satisfied has the necessary capability, skills, and experience to perform or exercise those functions, duties, and powers.
+
+(2) A delegation—
+
+- (a) must be in writing; and
+- (b) must be to a named person; and
+- (c) is revocable at any time, in writing; and
+- (d) does not prevent the performance or exercise of a function, duty, or power by the chairperson.
+
+(3) A person to whom any functions, duties, or powers are delegated may perform or exercise them in the same manner and with the same effect as if they had been conferred directly by this Act and not by delegation.
+
+(4) A person who appears to act under a delegation is presumed to be acting in accordance with its terms in the absence of evidence to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 53: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465944"></a>
+
+#### 54 Proceedings of disciplinary committee
+
+(1) Meetings of the disciplinary committee must be held at the times and places as the disciplinary committee or the chairperson from time to time decides.
+
+(2) The quorum for a meeting of the disciplinary committee is 3 members.
+
+(3) Every question before the disciplinary committee must be determined by a majority of the votes of the members present at the meeting.
+
+(4) The chairperson of the disciplinary committee has a deliberative vote and, in the case of an equality of votes, a casting vote.
+
+(5) The disciplinary committee may regulate its own procedure.
+
+(6) Subclause (5) applies except as provided in this clause and in any regulations.
+
+2008 No 91 [s 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 54: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465945"></a>
+
+#### 55 Disciplinary committee may hear evidence in disciplinary proceeding
+
+(1) In a disciplinary proceeding, the disciplinary committee may—
+
+- (a) receive evidence on oath (and for that purpose a member of the disciplinary committee may administer an oath):
+- (b) permit a person appearing as a witness before it to give evidence by tendering a written statement and verifying that statement by oath, statutory declaration, or otherwise.
+
+(2) A hearing before the disciplinary committee in a disciplinary proceeding is a judicial proceeding for the purposes of [sections 108](../1961/43-crimes-act-1961.md#DLM328793) and [109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961.
+
+2008 No 91 [s 107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 55: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465946"></a>
+
+#### 56 Determining proceeding on papers
+
+(1) Despite anything in this Act to the contrary, the disciplinary committee may determine a disciplinary proceeding on the papers if the committee considers it appropriate.
+
+(2) Before doing so, the disciplinary committee must give the parties a reasonable opportunity to comment on whether the proceeding should be dealt with in that manner.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 56: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465948"></a>
+
+#### 57 Issuing of summons by disciplinary committee
+
+(1) For the purposes of any matter before the disciplinary committee, the committee may, on the application of any party to a proceeding, or on the committee’s own initiative, issue a summons to any person requiring that person to attend a hearing before the disciplinary committee and to do all or any of the following:
+
+- (a) give evidence:
+- (b) give evidence under oath:
+- (c) produce documents, things, or information, or any specified documents, things, or information, in the possession or control of that person, that are relevant to the hearing.
+
+(2) The summons must be in writing, be signed by a relevant person, and state—
+
+- (a) the date and time when, and the place where, the person must attend; and
+- (b) the documents, things, or information that the person is required to bring and produce to the disciplinary committee; and
+- (c) the entitlement to be tendered or paid a sum in respect of witnesses' fees, allowances, and expenses; and
+- (d) the penalty for failing to attend.
+
+(3) In subclause (2), **relevant person** means—
+
+- (a) the chairperson of the disciplinary committee; or
+- (b) any officer of the disciplinary committee purporting to act by the direction or with the authority of the chairperson.
+
+(4) The disciplinary committee may require that any documents, things, or information produced under this clause be verified by oath, statutory declaration, or otherwise.
+
+2008 No 91 [s 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 57: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465949"></a>
+
+#### 58 Serving of summons
+
+(1) A summons may be served—
+
+- (a) by delivering it personally to the person summoned; or
+- (b) by posting it to the person summoned at that person's usual place of residence; or
+- (c) by emailing it to the person summoned at an email address that is used by the person.
+
+(2) A summons must,—
+
+- (a) if it is to be served under subclause (1)(a), be served at least 48 hours before the attendance of the witness is required:
+- (b) if it is to be served under subclause (1)(b) or (c), be served at least 10 days before the attendance of the witness is required.
+
+(3) A summons that is posted is treated as having been served when it would have been delivered in the ordinary course of post.
+
+(4) In the absence of proof to the contrary, a summons that is emailed to a person must be treated as served on the person on the second working day after the date on which it is emailed, and, in proving that the summons was emailed, it is sufficient to prove that the summons was properly addressed and sent to the email address.
+
+2008 No 91 [s 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 58: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465950"></a>
+
+#### 59 Failure to comply with summons to attend disciplinary committee hearing
+
+(1) A person summoned under [clause 57](#LMS465948) commits an offence if he or she, without reasonable excuse,—
+
+- (a) fails to attend in accordance with the summons; or
+- (b) does not give evidence when required to do so; or
+- (c) does not give evidence under oath when required to do so; or
+- (d) does not answer any question that is lawfully asked by the disciplinary committee; or
+- (e) does not provide any documents, things, or information that the summons requires the person to provide.
+
+(2) A person who commits an offence under this clause is liable on conviction to a fine not exceeding $5,000.
+
+(3) A person must not be convicted of an offence under this clause if witnesses’ fees, allowances, and expenses to which the person is entitled under [clause 60](#LMS465951) have not been paid or tendered to him or her.
+
+2008 No 91 [s 137](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 59: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465951"></a>
+
+#### 60 Witnesses’ fees, allowances, and expenses
+
+(1) A witness appearing before the disciplinary committee under a summons is entitled to be paid witnesses’ fees, allowances, and expenses in accordance with the scales prescribed by regulations under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902).
+
+(2) The person requiring attendance of the witness must pay or tender to the witness the fees, allowances, and expenses at the time the summons is served or at some other reasonable time before the hearing.
+
+2008 No 91 [s 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 60: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465952"></a>
+
+#### 61 Protection for witnesses and counsel in disciplinary proceeding
+
+(1) Every person who does the following things has the same privileges as witnesses have in a court:
+
+- (a) provides documents, things, or information to the disciplinary committee in relation to a disciplinary matter; or
+- (b) gives evidence or answers questions at a hearing of the disciplinary committee in relation to a disciplinary matter.
+
+(2) Every counsel appearing before the disciplinary committee in relation to a disciplinary matter has the same privileges and immunities as counsel in a court.
+
+2008 No 91 [s 112](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 61: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465953"></a>
+
+#### 62 Contempt of disciplinary committee
+
+(1) Every person commits an offence and is liable on conviction to a fine not exceeding $5,000 who—
+
+- (a) assaults, threatens, intimidates, or wilfully insults any person, being a member of the disciplinary committee, an officer of the disciplinary committee, or any witness, during that person’s sitting or attendance in the disciplinary committee, or in going to or returning from the disciplinary committee; or
+- (b) wilfully interrupts or obstructs a proceeding of the disciplinary committee or otherwise misbehaves in the disciplinary committee; or
+- (c) wilfully and without lawful excuse disobeys any order or direction of the disciplinary committee in the course of the hearing of any proceeding; or
+- (d) contravenes a condition of an order made by the disciplinary committee under [clause 46(3)(e)](#LMS465935).
+
+(2) A member of the disciplinary committee may order the exclusion from a sitting of the disciplinary committee of any person whose behaviour, in that member’s opinion, constitutes an offence against subclause (1), whether or not that person is charged with the offence.
+
+(3) Any constable may take the steps that are reasonably necessary to enforce the exclusion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 62: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465954"></a>
+
+#### 63 Certain provisions of Crown Entities Act 2004 apply to members of disciplinary committee
+
+[Clause 15](../2004/115-crown-entities-act-2004.md#DLM331148) of Schedule 5 of the Crown Entities Act 2004 applies as if the disciplinary committee were a committee appointed under clause 14 of that schedule and with all other necessary modifications.
+
+2008 No 91 [s 113](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 63: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+<a id="LMS465955"></a>
+
+#### 64 Funding of disciplinary committee
+
+The FMA must fund the disciplinary committee.
+
+2008 No 91 [s 113A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 64: inserted, on 15 March 2021, by [section 60](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386544) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
