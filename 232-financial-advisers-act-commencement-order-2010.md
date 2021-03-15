@@ -10,7 +10,9 @@ gazetted: "2010-08-12"
 
 # Financial Advisers Act Commencement Order 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/232/en/2010-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/232-financial-advisers-act-commencement-order-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/232/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Economic Development.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers Act Commencement Order 2010: revoked, on 15 March 2021, pursuant to [section 97(1)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+Pursuant to [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
 **Order**
 
@@ -110,7 +124,7 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 This order brings into force, in specified stages, the provisions of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (**FAA**) that are not already in force.
 
-The transitional scheme for financial advisers under this order, when taken together with the Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010 and the [Financial Service Providers and Financial Advisers Transitional Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) (the **Transitional Regulations**), is as follows:
+The transitional scheme for financial advisers under this order, when taken together with the [Financial Service Providers (Registration and Dispute Resolution) Act Commencement Order 2010](231-financial-service-providers-registration-and-dispute-resolution-act.md#DLM3149922) and the [Financial Service Providers and Financial Advisers Transitional Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/233-financial-service-providers-and-financial-advisers-transitional-regulations-2010.md) (the **Transitional Regulations**), is as follows:
 
 - (a) on and from 16 August 2010—
   - (i) the register opens under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) (the **FSP Act**) and persons may register under that Act, but are not required to do so:
@@ -128,8 +142,24 @@ The transitional scheme for financial advisers under this order, when taken toge
 
 This order does not apply to [sections 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [161A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FAA on the basis that these provisions are redundant because they relate to provisions that have been repealed and have no operative effect.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-This order is administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers Act Commencement Order 2010 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(1)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
