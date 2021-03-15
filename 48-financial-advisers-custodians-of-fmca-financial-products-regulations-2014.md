@@ -10,9 +10,9 @@ gazetted: "2014-02-27"
 
 # Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/48/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/48/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 15 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,13 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the recommendation of the Minister of Commerce made after consulting the Financial Markets Authority and on the advice and with the consent of the Executive Council, makes the following regulations.
+<details><summary>Amendment history</summary>
+
+- Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014: revoked, on 15 March 2021, by [section 97(2)(a)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+Pursuant to [section 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), His Excellency the Governor-General, acting on the recommendation of the Minister of Commerce made after consulting the Financial Markets Authority and on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -64,7 +70,7 @@ In these regulations, unless the context otherwise requires,—
 
 **custodian** means a person to whom these regulations apply under [regulation 4(1)](#DLM5946829)
 
-**family trust** has the meaning given to it in [section 173M(5)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357975) of the Tax Administration Act 1994
+**family trust** has the meaning given to it in [section 173M(5)](../../../act/public/1994/166-tax-administration-act-1994.md#DLM357961) of the Tax Administration Act 1994
 
 **FMCA custodial service** means a custodial service (as that term is defined in [section 77B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) that—
 
@@ -321,6 +327,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(2)(a)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
 
 [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) (LI 2015/277)
 
