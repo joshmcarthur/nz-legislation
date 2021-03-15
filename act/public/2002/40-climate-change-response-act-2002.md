@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 18 November 2002
 
@@ -3688,6 +3688,19 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 - (g) specify financial processes that a person must follow when participating in an auction, including requirements for financial assurance, payment, and delivery:
 - (h) provide for the results of each auction to be made publicly available.
 
+(2A) If regulations are to be made under this section,—
+
+- (a) the Minister may, after considering the main matters and additional matters in [section 30GC(5) and (6)](#LMS364586) of the Act, recommend the making of regulations that provide for the Minister to set a methodology that the person who conducts an auction must use to calculate a minimum price that,—
+  - (i) if the price is greater than the lowest trigger price prescribed under [section 30GB(2)(e)(ii)](#DLM4970254), must be recalculated as that trigger price (despite the initial calculation); and
+  - (ii) if the price (as recalculated or, if not, as initially calculated) is greater than the minimum price prescribed under [section 30GB(2)(e)(iii)](#DLM4970254), becomes the **confidential reserve price** below which New Zealand units must not be sold at the auction; and
+- (b) the Minister must, if recommending the making of regulations under paragraph (a), also recommend that the regulations—
+  - (i) specify criteria or requirements for the Minister’s decision to set the methodology, including a requirement to ensure that the methodology promotes the purpose of confidential reserve prices; and
+  - (ii) specify that the purpose of confidential reserve prices is to prevent sales by auction under [section 6A](#DLM4970228) at prices significantly below the prices of New Zealand units sold at the time in other ways (on **secondary markets**) so that the sales by auction do not unduly affect secondary markets; and
+  - (iii) require the methodology and any calculated prices to be kept confidential so that they are not disclosed to any potential buyer who participates in an auction; and
+  - (iv) require the auction operator to provide the following information to the chief executive at a specified time after 1 or more auctions:
+    - (A) details of the calculation of the price or prices using the methodology; and
+    - (B) details of the auction bids in a form that does not identify any bidder, so that the chief executive can assess how any confidential reserve prices are working.
+
 (3) If regulations are to be made under this section, the Minister may recommend the making of regulations for any or all of the following purposes:
 
 - (a) providing for pilot auctions to be conducted, whether before or after the date on which auctions commence:
@@ -3705,6 +3718,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 <details><summary>Amendment history</summary>
 
 - Section 30GA: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GA(2A): inserted, on 15 March 2021, by [section 4](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438640) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
 
 </details>
 
@@ -3733,7 +3747,7 @@ No action may be brought against the Crown or the Registrar for any loss or dama
 - (e) prescribe the following **price control settings**:
   - (i) the reserve amount of New Zealand units for each trigger price, which may be a single reserve amount of zero:
   - (ii) the 1 or more trigger prices, unless the reserve amount is zero:
-  - (iii) the minimum price at which units may be sold by auction, which may be zero.
+  - (iii) the minimum price below which units must not be sold by auction, which may be zero.
 
 (3) The Minister must recommend the making of regulations under this section so that,—
 
@@ -3780,6 +3794,7 @@ Regulations are first made under this section in December 2020. They must prescr
 <details><summary>Amendment history</summary>
 
 - Section 30GB: replaced, on 23 June 2020, by [section 50](../2020/22-climate-change-response-emissions-trading-reform-amendment-act-2020.md#LMS257102) of the Climate Change Response (Emissions Trading Reform) Amendment Act 2020 (2020 No 22).
+- Section 30GB(2)(e)(iii): replaced, on 15 March 2021, by [section 5](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438641) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
 
 </details>
 
@@ -16295,6 +16310,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 1](../2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438642)
 
 [Climate Change (Kyoto Protocol) Order 2020](../../../secondary-legislation/pco-drafted/2020/301-climate-change-kyoto-protocol-order-2020.md#LMS431048) (LI 2020/301)
 
