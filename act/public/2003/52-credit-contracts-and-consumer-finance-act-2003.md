@@ -9,9 +9,9 @@ assent: "2003-10-13"
 
 # Credit Contracts and Consumer Finance Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2020-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/52/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2020
+**Version as at:** 15 March 2021
 
 **Assent:** 13 October 2003
 
@@ -681,7 +681,7 @@ This Act binds the Crown.
   - (i) the agreement is not oppressive:
   - (ii) the lender does not exercise a right or power conferred by the agreement in an oppressive manner:
   - (iii) the lender does not induce the borrower to enter into the agreement by oppressive means; and
-- (f) meet all the lender's legal obligations to the borrower, including under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), which include—
+- (f) meet all the lender's legal obligations to the borrower, including under this Act, the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438), the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), and [subpart 5A](../2013/69-financial-markets-conduct-act-2013.md#LMS465835) of Part 6 of the Financial Markets Conduct Act 2013, which include—
   - (i) obligations in relation to disclosure, credit fees, unforeseen hardship applications, and credit repossession under this Act; and
   - (ii) prohibitions on false or misleading representations and unfair contract terms under the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438); and
   - (iii) the guarantee that the service of providing credit and any other services will be carried out with reasonable care and skill under the [Consumer Guarantees Act 1993](../1993/91-consumer-guarantees-act-1993.md#DLM311052).
@@ -719,6 +719,7 @@ This Act binds the Crown.
 - Section 9C: inserted, on 6 June 2015, by [section 9](../2014/33-credit-contracts-and-consumer-finance-amendment-act-2014.md#DLM6108971) of the Credit Contracts and Consumer Finance Amendment Act 2014 (2014 No 33).
 - Section 9C(2)(a): replaced, on 13 January 2020, by [section 21](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85590) of the Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62).
 - Section 9C(3)(b)(i): replaced, on 1 June 2020, by [section 10(2)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
+- Section 9C(3)(f): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 9C(5A): inserted, on 1 June 2020, by [section 10(6)](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184203) of the Credit Contracts Legislation Amendment Act 2019 (2019 No 81).
 
 </details>
@@ -7103,6 +7104,8 @@ COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020
 Credit Contracts Legislation Amendment Act 2019 (2019 No 81): [Part 1](../2019/81-credit-contracts-legislation-amendment-act-2019.md#LMS184317)
 
 Regulatory Systems (Economic Development) Amendment Act 2019 (2019 No 62): [Part 4](../2019/62-regulatory-systems-economic-development-amendment-act-2019.md#LMS85598)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624)
 
 Tribunals Powers and Procedures Legislation Act 2018 (2018 No 51): [section 340(2)](../2018/51-tribunals-powers-and-procedures-legislation-act-2018.md#DLM7374725)
 
