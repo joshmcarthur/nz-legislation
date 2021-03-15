@@ -10,7 +10,9 @@ gazetted: "2012-06-07"
 
 # Financial Service Providers (Registration) Amendment Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/123/en/2012-06-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/123-financial-service-providers-registration-amendment-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/123/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -20,7 +22,19 @@ At Wellington this 5th day of June 2012
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Pursuant to [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Service Providers (Registration) Amendment Regulations 2012: revoked, on 15 March 2021, pursuant to [regulation 25](../2020/316-financial-service-providers-registration-regulations-2020.md#LMS252714) of the Financial Service Providers (Registration) Regulations 2020 (LI 2020/316).
+
+</details>
+
+Pursuant to [section 44](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109552) of the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce, makes the following regulations.
 
 **Regulations**
 
@@ -108,10 +122,26 @@ Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 These regulations, which come into force on 1 August 2012, amend the [Financial Service Providers (Registration) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) (the **principal regulations**). The principal regulations are amended to require registered financial service providers to include in their annual confirmation under [section 28](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109531) of the Financial Service Providers (Registration and Dispute Resolution) Act 2008 (the **FSP Act**) information required for the application of the Financial Markets Authority (Levies) Regulations 2012.
 
-The [principal regulations](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/235-financial-service-providers-registration-regulations-2010.md) are also amended to require registered financial service providers that are managers or superannuation trustees (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in respect of securities offered to the public to report their total managed assets.
+The principal regulations are also amended to require registered financial service providers that are managers or superannuation trustees (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978) in respect of securities offered to the public to report their total managed assets.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 June 2012.
 
-These regulations are administered by the Ministry of Economic Development.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Service Providers (Registration) Amendment Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Service Providers (Registration) Regulations 2020 (LI 2020/316): [regulation 25](../2020/316-financial-service-providers-registration-regulations-2020.md#LMS252714)
