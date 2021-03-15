@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 6 September 2006
 
@@ -1179,7 +1179,7 @@ Every information pack supplied by the Commissioner under this subpart must cont
 - (b) a statement that membership of the overall KiwiSaver scheme, and of any individual KiwiSaver scheme, is at the member’s own risk; and
 - (c) a summary of what could happen under the default allocation rules or if an employer has a chosen KiwiSaver scheme; and
 - (d) a description of how to access information about KiwiSaver schemes; and
-- (e) a statement that people should seek financial advice from a professional financial adviser (rather than an employer) if they want information in relation to—
+- (e) a statement that people should seek financial advice from a financial advice provider (rather than an employer) if they want information in relation to—
   - (i) their personal financial circumstances; or
   - (ii) deciding whether to opt in or opt out or not; or
   - (iii) choosing a KiwiSaver scheme or investment product of a KiwiSaver scheme; or
@@ -1190,6 +1190,7 @@ Every information pack supplied by the Commissioner under this subpart must cont
 
 <details><summary>Amendment history</summary>
 
+- Section 41(e): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 41(g): replaced, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
 
 </details>
@@ -4959,9 +4960,9 @@ The FMA must give notice to the Commissioner as soon as practicable after an emp
 
 <a id="DLM379186"></a>
 
-#### 162 Factual description of, or transmission of information about, KiwiSaver scheme not financial adviser service
+#### 162 Factual description of, or transmission of information about, KiwiSaver scheme not financial advice service
 
-For the avoidance of doubt, the Crown or any other person does not perform a financial adviser service for the purposes of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) if the Crown or that person—
+For the avoidance of doubt, the Crown or any other person does not provide a financial advice service for the purposes of the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) if the Crown or that person—
 
 - (a) supplies an information pack as required or authorised by this Act; or
 - (b) gives a factual description to another person of the features of a KiwiSaver scheme or of KiwiSaver schemes (for example, information about admission as a member or termination of membership); or
@@ -4974,6 +4975,8 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 <details><summary>Amendment history</summary>
 
 - Section 162: replaced, on 1 December 2014, by [section 92](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561388) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 162 heading: amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 162: amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -6592,7 +6595,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 (3) This clause does not prevent minor financial advantages that are incidental or secondary to a KiwiSaver scheme membership from being provided to or in respect of a member, including such advantages in the form of—
 
 - (a) an inducement or incentive or other form of reward to contribute to, or be a member of, the scheme; or
-- (b) a reduction or rebate of the fees or commission payable to a financial adviser, or for financial adviser services, that takes into account the member's accumulation; or
+- (b) a reduction or rebate of the fees or commission payable to a financial advice provider, or for financial advice services, that takes into account the member's accumulation; or
 - (c) rewards such as discounts on fees payable in respect of non-KiwiSaver services or products.
 
 (4) In this clause, **associated person** has the same meaning as in [section 12](../2013/69-financial-markets-conduct-act-2013.md#DLM4090933) of the Financial Markets Conduct Act 2013.
@@ -6600,6 +6603,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 4A: inserted, on 1 December 2014, by [section 106](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561490) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 clause 4A(3)(b): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -7302,6 +7306,8 @@ Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5): 
 [KiwiSaver (Oranga Tamariki Guardians) Amendment Act 2019](../2019/45-kiwisaver-oranga-tamariki-guardians-amendment-act-2019.md#LMS31316) (2019 No 45)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [sections 308–321](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55654)
 
