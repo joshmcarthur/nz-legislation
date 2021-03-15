@@ -10,7 +10,9 @@ gazetted: "2013-06-06"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/241/en/2013-06-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/241-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/241/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 4th day of June 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Pursuant to [section 154(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consulting the Financial Markets Authority in accordance with section 154(4) of that Act, makes the following regulations.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013: revoked, on 15 March 2021, pursuant to [section 97(2)(b)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+Pursuant to [section 154(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce made after consulting the Financial Markets Authority in accordance with section 154(4) of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -102,8 +116,24 @@ The principal regulations already specify a certain kind of credit union share (
 - under an FSCU share, the rate of return provided does not alter as a result of a repayment demand being made. However, under a credit union fixed term deposit product, the rate of interest payable may alter as a result of a demand being made:
 - under an FSCU share, no fee is payable as a result of the principal sum not having been held by the credit union for a particular period of time. However, under a credit union savings account product, a fee of up to $50 may be payable.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 June 2013.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(2)(b)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
