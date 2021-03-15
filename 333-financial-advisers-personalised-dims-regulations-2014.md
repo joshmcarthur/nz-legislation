@@ -10,7 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Advisers (Personalised DIMS) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/333/en/2014-11-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/333-financial-advisers-personalised-dims-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/333/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -20,7 +22,19 @@ At Wellington this 3rd day of November 2014
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to sections 29A, [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)(a)(iiia), and [154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)(1)(a), (ga), (gb), (gd), and (3) of the Financial Advisers Act 2008, His Excellency the Governor-General makes the following regulations, acting—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the  Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers (Personalised DIMS) Regulations 2014: revoked, on 15 March 2021, by [section 97(2)(e)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
+
+Pursuant to [sections 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), [42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), [54(a)(iiia)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), and [154(1)(a), (ga), (gb), (gd), and (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), His Excellency the Governor-General makes the following regulations, acting—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [section 154(4) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of that Act.
@@ -165,7 +179,7 @@ LI 2014/50 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 7 Ongoing reporting information
 
-(1) An authorised financial adviser who provides a personalised DIMS to a retail client is required under section 29A of the Act to make available to the client, as regulation 8 prescribes, the information prescribed in subclauses (2) to (4).
+(1) An authorised financial adviser who provides a personalised DIMS to a retail client is required under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act to make available to the client, as [regulation 8](#DLM6290592) prescribes, the information prescribed in subclauses (2) to (4).
 
 (2) The information is a record of all transactions made by the adviser on behalf of the client under the service during the reporting period, including for each transaction (to the extent applicable)—
 
@@ -189,7 +203,7 @@ LI 2014/50 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (5) If the information required under subclause (2), (3), or (4) is made available to a client by a person (**A**) on behalf of the authorised financial adviser (for example, by a custodian), the information must be accompanied by a statement to that effect (and the statement must include A’s name and role).
 
-(6) An authorised financial adviser who provides a personalised DIMS to a retail client is required under section 29A of the Act to make available to the client, within 5 working days after receiving a request, the following requested information to the retail client who makes the request:
+(6) An authorised financial adviser who provides a personalised DIMS to a retail client is required under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act to make available to the client, within 5 working days after receiving a request, the following requested information to the retail client who makes the request:
 
 - (a) the current value or the most recent valuation of any of the financial products in the client’s portfolio and a statement of—
   - (i) the basis on which that value is assessed or the valuation is carried out (for example, the value of quoted products is the market price); and
@@ -233,7 +247,7 @@ LI 2014/50 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 9 Annual reporting information
 
-(1) An authorised financial adviser who provides a personalised DIMS to a retail client is required under section 29A of the Act to make available to the client, as [regulation 10](#DLM6290526) prescribes, the following information in respect of the most recently completed disclosure year:
+(1) An authorised financial adviser who provides a personalised DIMS to a retail client is required under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act to make available to the client, as [regulation 10](#DLM6290526) prescribes, the following information in respect of the most recently completed disclosure year:
 
 - (a) a description of—
   - (i) the investment strategy to which the information provided under this regulation relates (including the investment objectives and a diagram or other description summarising the target investment mix under the strategy); and
@@ -302,7 +316,7 @@ LI 2014/50 [r 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 [Clauses 2](#DLM6290535), [3](#DLM6290537), and [4](#DLM6290539) apply to a person (**A**) who—
 
 - (a) at the close of 30 November 2014 was permitted by [sections 17(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) and [18 to 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act to provide a financial adviser service that is a discretionary investment management service (even if not a personalised DIMS); and
-- (b) is therefore also a person to whom the Financial Markets Conduct Regulations 2014, Schedule 1, clause 5 (existing DIMS providers not subject to licensing until either 31 May 2015 or 1 December 2015) applies.
+- (b) is therefore also a person to whom the Financial Markets Conduct Regulations 2014, Schedule 1, [clause 5](326-financial-markets-conduct-regulations-2014.md#DLM6293791) (existing DIMS providers not subject to licensing until either 31 May 2015 or 1 December 2015) applies.
 
 <a id="DLM6290535"></a>
 
@@ -349,13 +363,13 @@ These regulations prescribe—
 
 - eligibility criteria for a person to be authorised as an AFA in respect of a personalised DIMS (whether provided to retail clients or wholesale clients):
 - matters to be contained, or that must be provided for adequately, in a client agreement governing a personalised DIMS provided to a retail client:
-- further (ongoing or annual reporting) information an AFA is required by section 29A of the FA Act to make available to retail clients provided a personalised DIMS by the AFA.
+- further (ongoing or annual reporting) information an AFA is required by [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the FA Act to make available to retail clients provided a personalised DIMS by the AFA.
 
 These regulations do not limit the AFA’s obligations under the [Financial Advisers (Disclosure) Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/378-financial-advisers-disclosure-regulations-2010.md).
 
 Transitional arrangements in these regulations, and that apply to specified existing DIMS providers,—
 
-- must be read together with the Financial Markets Conduct Regulations 2014, Schedule 1, clause 5, which—
+- must be read together with the Financial Markets Conduct Regulations 2014, Schedule 1, [clause 5](326-financial-markets-conduct-regulations-2014.md#DLM6293791), which—
   - excepts specified existing DIMS providers, until either 31 May 2015 or 1 December 2015, from the requirement to hold a DIMS licence under the FMC Act; and
   - ensures the FA Act and regulations made under that Act, as in force immediately before 1 December 2014, continue to apply to a DIMS provided by them while they are excepted from that requirement:
 - enable them to be exempt, on and after 1 June 2015, from the requirement that the client agreement provide adequately for prescribed matters, but ensure that prescribed provisions are implied into the client agreement:
@@ -366,4 +380,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 4 November 2014.
 
-These regulations are administered by the  Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Advisers (Personalised DIMS) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(2)(e)](../../../act/public/2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
