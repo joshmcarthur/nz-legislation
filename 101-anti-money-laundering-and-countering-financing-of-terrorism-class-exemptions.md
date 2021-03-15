@@ -10,7 +10,15 @@ gazetted: "2018-06-26"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2018-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/101-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/101/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry of Justice.
 
 Pursuant to [section 157(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700), the Associate Minister of Justice gives the following notice,—
 
@@ -270,11 +278,16 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
     - (ii) the reporting entity is only required to conduct enhanced customer due diligence because [section 22(1)(a)(i) or (b)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act applies.
 - (2) In this exemption,—
 
+  **financial advice provider** has the same meaning as in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
   **licensed managing intermediary** means any of the following:
 
   - (a) an NBDT (as defined in [section 5](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918989) of the Non-bank Deposit Takers Act 2013) holding an NBDT licence granted under [section 17](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919009) of that Act:
   - (b) a registered scheme (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
-  - (c) a person who holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013:
+  - (c) a person, other than a financial advice provider, who holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013:
+  - (ca) a financial advice provider who—
+    - (i) holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013; and
+    - (ii) is a reporting entity under [regulation 16](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845867) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011:
   - (d) a supervisor or statutory supervisor holding a licence under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the Financial Markets Supervisors Act 2011:
   - (e) an FMA appointee (as defined in [sections 22(2)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651192) and [37(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651242) of the Financial Markets Supervisors Act 2011)
 
@@ -283,6 +296,7 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
   - (a) that is a customer of a licensed managing intermediary; and
   - (b) on whose behalf a transaction is conducted by the licensed managing intermediary giving instructions to the reporting entity (whether alone or together with the person); and
   - (c) to whom the reporting entity provides a facility in the name of the person for the purposes of acting on those instructions.
+- (2A) If a customer of a reporting entity is a licensed managing intermediary that is exempt from any of [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act, this exemption does not apply to the reporting entity to the extent of that exemption.
 - (3) In respect of a customer that is a licensed managing intermediary, this exemption is made subject to the following conditions:
   - (a) the reporting entity must conduct simplified customer due diligence on the licensed managing intermediary in respect of which the exemption is relied on; and
   - (b) the reporting entity must, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on, carry out the identification and verification requirements under [sections 23 and 24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act on those beneficial owners of the customer that have effective control, or own more than 25%, of the customer; and
@@ -311,6 +325,15 @@ Part 4 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 5 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5 clause 2 **financial advice provider**: inserted, on 15 March 2021, by [clause 4(3)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule, Part 5 clause 2 paragraph (c) **licensed managing intermediary**: amended, on 15 March 2021, by [clause 4(1)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 5 clause 2 paragraph (ca) **licensed managing intermediary**: inserted, on 15 March 2021, by [clause 4(2)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 5 clause 2A: inserted, on 15 March 2021, by [clause 4(4)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+
+</details>
 
 <a id="LMS52527"></a>
 
@@ -423,46 +446,36 @@ Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 <a id="LMS52550"></a>
 
-## Part 8 Financial advisers arranging for relevant services to be provided for retirement schemes
+## Part 8 Financial advice providers arranging for relevant services to be provided for retirement schemes
 
-- (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all financial advisers who arrange for a manager of a retirement scheme to provide relevant services to a customer or an intended customer of the retirement scheme from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act.
+- (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all financial advice providers who arrange for a manager of a retirement scheme to provide relevant services to a customer or an intended customer of the retirement scheme from [sections 10 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) of the Act.
 - (2) For the purposes of this exemption,—
 
-  **DIMS licensee** has the same meaning as in [section 392](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702225) of the Financial Markets Conduct Act 2013
-
-  **financial adviser** has the same meaning as in [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-  **financial adviser service** has the same meaning as in [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-  **financial product** has the same meaning as in [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008
-
-  **investment-linked contract of insurance** has the same meaning as in [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
+  **financial advice provider** has the same meaning as in [section 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
 
   **managed investment product** has the same meaning as in [section 8(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090911) of the Financial Markets Conduct Act 2013
 
   **manager** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 and, for the purposes of this exemption, includes any authorised body of the manager as that term is defined in section 6(1) of the Financial Markets Conduct Act 2013
 
+  **relevant product** has the same meaning as in [regulation 16(5)](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845867) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
+
   **relevant service** has the same meaning as in [regulation 4](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845871) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
   **retirement scheme** has the same meaning as in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013 and, for the purposes of this exemption, excludes a Schedule 3 scheme (as defined in section 6(1) of the Financial Markets Conduct Act 2013).
 
-- (3) This exemption does not apply to financial advisers to the extent that they provide a financial adviser service in respect of any of the following:
-  - (a) a financial product (other than a managed investment product that is an interest in a retirement scheme):
-  - (b) a discretionary investment management service supplied by a DIMS licensee or by an authorised financial adviser who is authorised to provide that service under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
-  - (c) an investment-linked contract of insurance:
-  - (d) a renewal or variation of the terms and conditions of any product specified in paragraphs (a) to (c).
+- (3) If a financial advice provider arranges for a reporting entity to provide a relevant service in respect of any relevant product (other than a managed investment product that is an interest in a retirement scheme), then this exemption does not apply to that financial advice provider.
 - (4) This exemption is made subject to the following conditions:
-  - (a) the relevant financial adviser has reasonable cause to believe the manager of the relevant retirement scheme is compliant with its obligations under the Act; and
-  - (b) the relevant financial adviser must, for the purposes of [section 34](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140881) of the Act, act as an agent of the manager of the relevant retirement scheme, and agree to carry out, and carry out, the following obligations on behalf of the manager:
-    - (i) conducting customer due diligence and obtaining and verifying any information required under the Act for each customer or intended customer of the retirement scheme introduced by the financial adviser:
-    - (ii) reporting to the manager any suspicious activities or patterns of activities that the financial adviser becomes aware of in relation to any customer or intended customer introduced to the retirement scheme by the financial adviser:
+  - (a) the relevant financial advice provider has reasonable cause to believe the manager of the relevant retirement scheme is compliant with its obligations under the Act; and
+  - (b) the relevant financial advice provider must, for the purposes of [section 34](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140881) of the Act, act as an agent of the manager of the relevant retirement scheme, and agree to carry out, and carry out, the following obligations on behalf of the manager:
+    - (i) conducting customer due diligence and obtaining and verifying any information required under the Act for each customer or intended customer of the retirement scheme introduced by the financial advice provider:
+    - (ii) reporting to the manager any suspicious activities or patterns of activities that the financial advice provider becomes aware of in relation to any customer or intended customer introduced to the retirement scheme by the financial advice provider:
     - (iii) providing transaction records and identity verification records to the manager in a timely manner:
-    - (iv) ensuring that any employee engaged in AML/CFT-related duties by the financial adviser is appropriately vetted and provided with training on the manager’s obligations under the Act:
+    - (iv) ensuring that any employee engaged in AML/CFT-related duties by the financial advice provider is appropriately vetted and provided with training on the manager’s obligations under the Act:
     - (v) establishing procedures that are consistent with the manager’s risk assessment and that are compliant with the Act.
 - (5) The exemption has been made for the following reasons:
-  - (a) financial advisers act on behalf of retirement scheme managers to undertake anti-money laundering and countering financing of terrorism obligations:
+  - (a) financial advice providers act on behalf of retirement scheme managers to undertake anti-money laundering and countering financing of terrorism obligations:
   - (b) there is a low risk of money laundering or financing of terrorism in relation to retirement schemes:
-  - (c) the exemption reduces the compliance burden for financial advisers that only provide advice on retirement schemes and removes any duplication of costs relating to customer due diligence and transaction reporting that must be carried out by retirement scheme managers in relation to the same customers.
+  - (c) the exemption reduces the compliance burden for financial advice providers that only provide advice on retirement schemes and removes any duplication of costs relating to customer due diligence and transaction reporting that must be carried out by retirement scheme managers in relation to the same customers.
 - (6) This exemption comes into force on 30 June 2018.
 - (7) This exemption will expire on 30 June 2023.
 
@@ -471,6 +484,28 @@ Part 7 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
 
 Part 8 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 8 heading: amended, on 15 March 2021, by [clause 4(5)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 1: amended, on 15 March 2021, by [clause 4(6)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **DIMS licensee**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **financial advice provider**: inserted, on 15 March 2021, by [clause 4(8)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **financial adviser**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **financial adviser service**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **financial product**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **investment-linked contract of insurance**: revoked, on 15 March 2021, by [clause 4(7)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 2 **relevant product**: inserted, on 15 March 2021, by [clause 4(8)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 3: replaced, on 15 March 2021, by [clause 4(9)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 4 paragraph (a): amended, on 15 March 2021, by [clause 4(10)(a)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 4 paragraph (b): amended, on 15 March 2021, by [clause 4(10)(b)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 4 paragraph (b)(i): amended, on 15 March 2021, by [clause 4(10)(c)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 4 paragraph (b)(ii): amended, on 15 March 2021, by [clause 4(10)(d)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 4 paragraph (b)(iv): amended, on 15 March 2021, by [clause 4(10)(e)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 5 paragraph (a): amended, on 15 March 2021, by [clause 4(11)(a)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+- Schedule Part 8 clause 5 paragraph (c): amended, on 15 March 2021, by [clause 4(11)(b)](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456202) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021 (LI 2021/38).
+
+</details>
 
 <a id="LMS52570"></a>
 
@@ -703,20 +738,250 @@ Part 12 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
 Part 13 expires and is revoked (see clause 3(2)) (PJ 26/6/18)
 
+<a id="LMS462855"></a>
+
+## Part 14 Transactions of tax pooling intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (1) As the Associate Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Act, I exempt specified tax pooling transactions from the following sections of the Act:
+  - (a) [sections 10 to 21](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140841) (standard and simplified customer due diligence):
+  - (b) [sections 22](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) and [23 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) (enhanced due diligence except in circumstances where [section 22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) applies):
+  - (c) [sections 29](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140869) and [30](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140873) (correspondent banking relationships):
+  - (d) [sections 32 to 39](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) (reliance on third parties and prohibitions):
+  - (e) [sections 50 to 55](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140905) (identity and verification of records):
+  - (f) [sections 68 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933) (cross-border transportation of cash).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 1: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (2) For the purposes of this exemption,—
+
+  **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
+
+  **ML/TF** means money laundering and terrorist financing
+
+  **specified tax pooling transaction**—
+
+  - (a) means a payment that is—
+    - (i) a deposit, made by a client into a TPI’s tax pooling account, that will be available for immediate on-payment to the Inland Revenue Department to meet an existing or anticipated tax liability in respect of the client; or
+    - (ii) a purchase of an existing tax deposit in a TPI’s tax pooling account available for immediate on-payment to the Inland Revenue Department; and
+  - (b) does not include any refund of money from a TPI’s tax pooling account to any person
+
+  **tax pooling account** has the same meaning as in [section RP 17B](../../../act/public/2007/97-income-tax-act-2007.md#DLM2630341) of the Income Tax Act 2007
+
+  **TPI** means a tax pooling intermediary that is described in [section RP 17](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520536) of the Income Tax Act 2007 and that is a reporting entity for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 2: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (3) This exemption is subject to the following conditions:
+  - (a) in respect of each client that is a company, a TPI must hold identity information that is publicly available in relation to that company at the time the business relationship between the client and the TPI is entered into and at such time the client instructs the TPI to refund a deposit, or any portion of that deposit:
+  - (b) in respect of all clients, a TPI must hold identity information for at least 1 individual who has authority to act on behalf of the client:
+  - (c) before a client’s deposit is transferred from the TPI’s tax pooling account to the client’s account at the Inland Revenue Department, the TPI must take reasonable steps to ascertain the amount of the client’s tax liability that the transfer is made to satisfy:
+  - (d) a TPI must, when a refund from the TPI’s tax pooling account is requested by a client, ensure that it has completed CDD to the level required under the Act before that refund is made:
+  - (e) in respect of all clients and transactions, a TPI must continue to meet all other requirements of the Act (unless otherwise exempted from above) including account monitoring, suspicious activity reporting, and prescribed transaction reporting:
+  - (f) a TPI must, when a suspicious activity report is required to be submitted pursuant to [section 40](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140892) of the Act,—
+    - (i) obtain identity information required under [section 15](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140853) of the Act; and
+    - (ii) carry out enhanced customer due diligence as described in [sections 23 to 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) where required by [section 22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) of the Act for making suspicious activity reports.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 3: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (4) The exemption has been granted for the following reasons:
+  - (a) there is a low risk of ML/TF associated with specified tax pooling transactions and the conditions associated with the conditions sufficiently mitigate remaining ML/TF risk:
+  - (b) in the absence of the exemption, the regulatory burden of compliance in respect of specified tax pooling transactions would be disproportionate to the benefits:
+  - (c) the compliance obligations continue to apply in respect of other higher-risk transactions involving a tax pooling account, including any refunds made from the account.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 4: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (5) This exemption comes into force on 15 March 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 5: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (6) This exemption expires at the close of 1 July 2025.
+
+2025-07-02
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 14 expires at the close of 1 July 2025 and is revoked (see clause 3(2)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 14 clause 6: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+<a id="LMS462950"></a>
+
+## Part 15 Barristers sole
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (1) As the Associate Minister of Justice, and under [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Act, I exempt barristers as a class of reporting entities from provisions of the Act as set out in this Part.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 1: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (2) A barrister who receives instructions from a solicitor (who is not an in-house lawyer, other than an in-house lawyer employed by the Crown) in respect of a client is exempt from the following provisions of the Act in relation to the client as a customer under that Act:
+  - (a) [sections 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) (customer due diligence) and [12](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140849) (reliance on risk assessment when establishing level of risk):
+  - (b) [sections 14 to 21](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) (standard and simplified customer due diligence):
+  - (c) [section 22(1), (2), and (5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) (circumstances in which enhanced customer due diligence applies):
+  - (d) [sections 22A to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) (enhanced customer due diligence):
+  - (e) [section 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353125) (politically exposed person):
+  - (f) [section 30](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140873) (new or developing technologies, or products, that might favour anonymity):
+  - (g) [section 31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) (ongoing customer due diligence and account monitoring):
+  - (h) [sections 37 to 39](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140885) (prohibitions):
+  - (i) [sections 56](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912) (reporting entity must have AML/CFT programme and AML/CFT compliance officer) and [57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) (minimum requirements for AML/CFT programmes):
+  - (j) [sections 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) (risk assessment) and [59](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140917) (review and audit of risk assessment and AML/CFT programmes):
+  - (k) [section 59B](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407687) (who carries out audit):
+  - (l) [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) (annual AML/CFT report).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 2: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (3) Barristers who receive instructions from the Crown are exempt from the following provisions of the Act:
+  - (a) [section 11](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) (customer due diligence), except where [sections 22(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) and [22A](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407350) apply:
+  - (b) [section 12](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140849) (reliance on risk assessment when establishing level of risk):
+  - (c) [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) (standard customer due diligence):
+  - (d) [section 22(2) and (5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) (circumstances in which enhanced customer due diligence applies):
+  - (e) [section 26](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2353125) (politically exposed person):
+  - (f) [sections 30](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140873) (new or developing technologies, or products, that might favour anonymity) and [31](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140875) (ongoing customer due diligence and account monitoring):
+  - (g) [sections 56](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912) (reporting entity must have AML/CFT programme and AML/CFT compliance officer) and [57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) (minimum requirements for AML/CFT programmes):
+  - (h) [sections 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) (risk assessment) and [59](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140917) (review and audit of risk assessment and AML/CFT programmes):
+  - (i) [section 59B](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM7407687) (who carries out audit):
+  - (j) [section 60](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140918) (annual AML/CFT report).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 3: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (4) The exemption does not apply to—
+  - (a) a barrister who receives instructions directly from a client (other than the Crown or a solicitor in respect of a client); or
+  - (b) a barrister who performs the activities listed in the definition of a designated non-financial business or profession in [section 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Act (outside of the instructions of a lawyer).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 4: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (5) For the purposes of this exemption,—
+
+  **Act** means the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700)
+
+  **barrister** means a person who holds a practising certificate as a barrister only, and not as a barrister and solicitor, in accordance with the Lawyers and Conveyancers Act 2006
+
+  **Crown** means a customer described in [section 18(2)(b) to (f), (j), (l), or (m)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333612) of the Act
+
+  **in-house lawyer** has the same meaning as in [rule 15.1](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437964) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008
+
+  **ML/TF** means money laundering and terrorist financing
+
+  **solicitor** means a person holding a practising certificate as a barrister and solicitor in accordance with the [Lawyers and Conveyancers Act 2006](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 5: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (6) The exemption has been granted for the following reasons:
+  - (a) the ML/TF risks associated with barristers are mitigated by—
+    - (i) the restrictions on the activities a barrister may perform under [rule 14.2](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437958) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008; and
+    - (ii) the obligations to report relevant information under [rules 2.4](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437848), [2.8 to 2.10](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437851), and [7](../2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md#DLM1437886) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008; and
+    - (iii) solicitors’ obligations to clients under the Act (as a second reporting entity, where the barrister receives instruction); and
+    - (iv) the low ML/TF risk associated with instructions from Crown entities:
+  - (b) barristers who are captured by the Act will still be required to file suspicious activity reports, complete simplified customer due diligence when taking instructions from the Crown, conduct enhanced due diligence in specific circumstances, keep the appropriate records, and make the records available to the Department of Internal Affairs when requested:
+  - (c) the instructing solicitor is subject to full AML/CFT obligations with respect to the same work and same client. This means that requiring barristers to comply with the full suite of obligations under [Part 2](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365724) of the Act is unlikely to increase the overall effectiveness of the AML/CFT regime:
+  - (d) given how barristers operate their business (as sole practitioners with few, if any, dedicated support staff), full AML/CFT obligations would result in a disproportionate compliance burden for barristers.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 6: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (7) This exemption comes into force on 15 March 2021.
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 7: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
+- (8) This exemption expires at the close of 15 March 2026.
+
+2026-03-16
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018](#LMS52465)
+
+Part 15 expires at the close of 15 March 2021 and is revoked (see clause 3(2)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 15 clause 8: inserted, on 15 March 2021, by [clause 4](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436714) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021 (LI 2021/39).
+
+</details>
+
 Dated at Wellington this 21st day of June 2018.
 
 Hon Aupito William Sio,<br>Associate Minister of Justice.
-
-<a id="LMS52612"></a>
-
-## Explanatory note
-
-**This note is not part of the notice, but is intended to indicate its general effect.**
-
-This notice, which comes into force on 30 June 2018, satisfies the publication requirement under [section 157(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**) for class exemptions that the Minister of Justice grants under section 157(1) of the Act. Each Part of the *[Schedule](#LMS52610)* sets out a class exemption. A class exemption applies on and from the date, and expires on the date, specified in the Part of the *Schedule* that sets out its particulars. When a class exemption expires, the relevant Part of the *Schedule* is revoked.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 June 2018.
 
-This notice is administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2018 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2021](../2021/39-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS436707) (LI 2021/39)
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2021](../2021/38-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md#LMS456182) (LI 2021/38)
