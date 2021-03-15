@@ -9,9 +9,9 @@ assent: "2008-09-27"
 
 # Financial Advisers Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/91-financial-advisers-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/91-financial-advisers-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/91/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 27 September 2008
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Financial Advisers Act 2008: repealed, on 15 March 2021, by [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM1584206"></a>
 
@@ -5096,7 +5102,7 @@ A temporary banning order may prohibit or restrict a person from doing all or an
 - (a) the FMA to—
   - (i) decline authorisation under [section 55(4)](#DLM1584696); or
   - (ii) decline QFE status under [section 67(4)](#DLM1584710); or
-  - (iii) take any action referred to in [section 59(2)](#DLM1584701) or [71(2)](#DLM1584715); or
+  - (iii) take any action referred to in [section 59(2)](#DLM1584701) or [75D(2)](#DLM3083706); or
   - (iv) give a direction under [section 49](#DLM1629610), [61](#DLM1584703), [75F](#DLM3083708), or [77V](#DLM3083766); or
 - (b) the disciplinary committee to take any action referred to in [section 101(3) or (5)](#DLM1584755).
 
@@ -5967,6 +5973,8 @@ Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS2
 Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1): [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md)
 
 Trusts Act 2019 (2019 No 38): Part 9 [subpart 3](../2019/38-trusts-act-2019.md#DLM7383126)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 97(1)](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386623)
 
 Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5): [section 367](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55708)
 
