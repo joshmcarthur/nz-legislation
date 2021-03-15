@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Financial Markets Authority Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/5-financial-markets-authority-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/5-financial-markets-authority-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/5/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 18 April 2011
 
@@ -1748,8 +1748,6 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 
 [Auditor Regulation Act 2011](21-auditor-regulation-act-2011.md#DLM3230554)
 
-[Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md)
-
 [Financial Markets Authority Act 2011](#DLM3231004)
 
 [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
@@ -1765,6 +1763,7 @@ The enactments specified in [Schedule 3](#DLM3232289) are amended in the manner 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1: replaced, on 1 December 2014, by [section 72(1)](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561326) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 Part 1: amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -3845,6 +3844,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
 Trusts Act 2019 (2019 No 38): Part 9 [subpart 4](../2019/38-trusts-act-2019.md#DLM7383132)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624)
 
 Regulatory Systems (Commercial Matters) Amendment Act 2017 (2017 No 12): Part 1 [subpart 6](../2017/12-regulatory-systems-commercial-matters-amendment-act-2017.md#DLM6971700)
 
