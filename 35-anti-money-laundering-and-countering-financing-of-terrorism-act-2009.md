@@ -9,9 +9,9 @@ assent: "2009-10-16"
 
 # Anti-Money Laundering and Countering Financing of Terrorism Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/35/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 16 October 2009
 
@@ -1682,7 +1682,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 - (a) law enforcement purposes:
 - (b) the detection, investigation, and prosecution of any offence under the following Acts:
   - (i) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
-  - (ii) the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
+  - (ii) *\[Repealed\]*
   - (iii) the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400):
   - (iv) the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496):
   - (v) the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
@@ -1691,6 +1691,7 @@ An AML/CFT supervisor that has, in the performance and exercise of its functions
 <details><summary>Amendment history</summary>
 
 - Section 48: replaced, on 11 August 2017, by [section 25](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161289) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
+- Section 48(b)(ii): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -3252,7 +3253,7 @@ In this subpart, unless the context otherwise requires,—
 (1A) For the purposes of subsection (1)(b), the persons are any of the following:
 
 - (a) persons registered, or required to be registered, under the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400) by virtue of providing any of the services referred to in—
-  - (i) [section 5(1)(a), (ab), (d), or (i) to (id)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act; or
+  - (i) [section 5(1)(a), (ab), (d), (i) to (id), and (ma)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act; or
   - (ii) [section 5(1)(k)](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109499) of that Act (but only to the extent that it relates to the service of trading in financial products on behalf of other persons):
 - (b) statutory supervisors within the meaning of [section 5](../2003/112-retirement-villages-act-2003.md#DLM220373) of the Retirement Villages Act 2003.
 
@@ -3278,6 +3279,7 @@ In this subpart, unless the context otherwise requires,—
 - Section 130(1)(d): inserted, on 11 August 2017, by [section 46](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161327) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 130(1)(d): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 130(1A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 130(1A)(a)(i): replaced, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 
 </details>
 
@@ -3412,9 +3414,9 @@ The functions of an AML/CFT supervisor are to—
 
 (3) The Reserve Bank may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), the [Insurance (Prudential Supervision) Act 2010](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478100), and the [Non-bank Deposit Takers Act 2013](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918902).
 
-(4) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
+(4) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
-(5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), and the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md).
+(5) The Financial Markets Authority may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under this Act as an AML/CFT supervisor for the purpose of exercising its powers or performing its functions and duties under the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004) and the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
 
 (6) The Department of Internal Affairs may use any information obtained or held by it in the exercise of its powers or the performance of its functions and duties under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496), the [Racing Industry Act 2020](../2020/28-racing-industry-act-2020.md#LMS291909), and the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367) for the purpose of exercising its powers or performing its functions and duties under this Act as an AML/CFT supervisor.
 
@@ -3425,8 +3427,10 @@ The functions of an AML/CFT supervisor are to—
 - Section 137(2): amended, on 11 August 2017, by [section 49(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 137(3): amended, on 11 August 2017, by [section 49(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 137(4): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137(4): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 137(4): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137(5): substituted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 137(5): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 137(5): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 137(6): amended, on 1 August 2020, by [section 129](../2020/28-racing-industry-act-2020.md#LMS292230) of the Racing Industry Act 2020 (2020 No 28).
 - Section 137(6): amended, on 11 August 2017, by [section 49(3)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161328) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
@@ -3495,7 +3499,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - (b) the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
 - (c) the [Customs and Excise Act 2018](../2018/4-customs-and-excise-act-2018.md#DLM7038920):
 - (d) the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md):
-- (e) the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md):
+- (e) *\[Repealed\]*
 - (f) the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004):
 - (g) the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 - (h) [Parts 1 to 7](../2017/10-intelligence-and-security-act-2017.md#DLM6920828) of the Intelligence and Security Act 2017:
@@ -3523,6 +3527,7 @@ An AML/CFT supervisor may only use information obtained under [section 137](#DLM
 - Section 140(1): amended, on 11 August 2017, by [section 52(1)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2): replaced, on 11 August 2017, by [section 52(2)](../2017/35-anti-money-laundering-and-countering-financing-of-terrorism-amendment-act-2017.md#DLM7161332) of the Anti-Money Laundering and Countering Financing of Terrorism Amendment Act 2017 (2017 No 35).
 - Section 140(2)(c): replaced, on 1 October 2018, by [section 443(3)](../2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Section 140(2)(e): repealed, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
 - Section 140(2)(h): replaced, on 28 September 2017, by [section 335](../2017/10-intelligence-and-security-act-2017.md#DLM6921475) of the Intelligence and Security Act 2017 (2017 No 10).
 - Section 140(2)(ha): inserted, on 24 October 2019, by [section 5](../2019/56-statutes-amendment-act-2019.md#LMS58873) of the Statutes Amendment Act 2019 (2019 No 56).
 - Section 140(2)(pa): inserted, on 16 June 2020, by [section 58](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342576) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -4414,6 +4419,8 @@ Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): [section 
 Statutes Amendment Act 2019 (2019 No 56): [Part 1](../2019/56-statutes-amendment-act-2019.md#LMS58874)
 
 Trusts Act 2019 (2019 No 38): [section 161](../2019/38-trusts-act-2019.md#DLM7383110)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624)
 
 Statutes Amendment Act 2018 (2018 No 27): [Part 2](../2018/27-statutes-amendment-act-2018.md#LMS11629)
 
