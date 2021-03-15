@@ -10,7 +10,9 @@ gazetted: "2020-09-24"
 
 # Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2020-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2020/264-climate-change-auctions-limits-and-price-controls-for-units-regulations-2020.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/264/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 15 March 2021
 
 Patsy Reddy, Governor-General
 
@@ -19,6 +21,12 @@ Patsy Reddy, Governor-General
 At Wellington this 21st day of September 2020
 
 Present:<br>The Right Hon Jacinda Ardern presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 These regulations are made under [sections 30GA](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970251) and [30GB](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970254) of the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)—
 
@@ -49,6 +57,8 @@ These regulations come into force on 4 January 2021.
 
 **Act** means the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583)
 
+**auction monitor** has the meaning given in [section 30GD(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS364589) of the Act
+
 **auction operator** means the Minister or an agent appointed by the Minister under [section 6A(b)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970228) of the Act to conduct the sale of New Zealand units by auction
 
 **bid price** has the meaning given in [regulation 24](#LMS382098)
@@ -62,6 +72,8 @@ These regulations come into force on 4 January 2021.
 **collateral**, in relation to a bid, means the collateral that is required by [regulation 25](#LMS381177)
 
 **collateral account** means a Crown Bank Account nominated by the auction operator for holding collateral
+
+**confidential reserve price**, in relation to an auction, has the meaning given in [regulation 15A(1)(b)](#LMS463952)
 
 **cumulative volume** has the meaning given in [regulation 13](#LMS382835)
 
@@ -92,6 +104,13 @@ These regulations come into force on 4 January 2021.
 (2) In these regulations, unless the context otherwise requires, **approved overseas unit**, **auction**, **chief executive**, **holding account**, **primary representative**, **publicly available**, and **Registrar** have the meanings given in [section 4(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act.
 
 (3) Any other term or expression that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **auction monitor**: inserted, on 15 March 2021, by [section 7](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438647) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Regulation 3(1) **confidential reserve price**: inserted, on 15 March 2021, by [section 7](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438647) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 <a id="LMS375245"></a>
 
@@ -264,11 +283,107 @@ The auction operator must make available for sale, at each auction in a calendar
 
 #### 15 Price control settings for units
 
-In a calendar year listed in column 1 of the price control settings table in [Schedule 3](#LMS376569),—
+(1) In a calendar year listed in column 1 of the price control settings table in [Schedule 3](#LMS376569),—
 
 - (a) New Zealand units must not be sold at auction for a price that is less than the minimum price stated for that year in column 2 of the table (the **prescribed minimum price**); and
 - (b) the trigger prices are the prices stated for that year in column 3 of the table; and
 - (c) the reserve amount of New Zealand units for each trigger price is the number of units stated for that trigger price in column 4 of the table.
+
+(2) To avoid doubt, if there is a confidential reserve price at an auction, that price (rather than the prescribed minimum price) is the lowest price at which New Zealand units may be sold at that auction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): inserted, on 15 March 2021, by [section 8](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438648) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+### Methodology and calculation of confidential reserve prices for auctions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2021, by [section 9](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438655) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463952"></a>
+
+#### 15A Minister must set methodology for calculating confidential reserve price
+
+(1) The Minister must set a methodology that an auction operator must use to calculate a price that,—
+
+- (a) if the price is greater than the lowest trigger price for the auction, must be recalculated as that trigger price (despite the initial calculation); and
+- (b) if the price (as recalculated or, if not, as initially calculated) is greater than the prescribed minimum price for the auction, becomes the **confidential reserve price** below which New Zealand units must not be sold at the auction.
+
+(2) In setting the methodology, the Minister must—
+
+- (a) consider the main matters and additional matters in [section 30GC(5) and (6)](../../../act/public/2002/40-climate-change-response-act-2002.md#LMS364586) of the Act; and
+- (b) ensure that the methodology promotes the purpose of confidential reserve prices, which is to prevent sales by auction under [section 6A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970228) of the Act at prices significantly below the prices of New Zealand units sold at the time in other ways (on **secondary markets**) so that the sales by auction do not unduly affect secondary markets; and
+- (c) ensure that the methodology includes—
+  - (i) a way to determine a representative price for New Zealand units sold on secondary markets recently before the auction, taking into account any volatility in prices; and
+  - (ii) a way to determine a price below the representative price that will achieve the purpose of confidential reserve prices.
+
+(3) In setting the methodology, the Minister must consult—
+
+- (a) the Minister of Finance; and
+- (b) the 1 or more auction monitors, if any.
+
+(4) The Minister—
+
+- (a) must ensure that the methodology is set, and remains set, from the commencement of this regulation; but
+- (b) may change the methodology by setting it differently at any time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15A: inserted, on 15 March 2021, by [section 9](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438655) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463953"></a>
+
+#### 15B Minister must review methodology after certain auctions
+
+(1) This regulation applies if, at any auction, no bids are successful because the final clearing price is less than the confidential reserve price.
+
+(2) The Minister must—
+
+- (a) review the methodology by complying with [regulation 15A](#LMS463952) as if setting the methodology; and
+- (b) if required, change the methodology by setting it under that regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15B: inserted, on 15 March 2021, by [section 9](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438655) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463954"></a>
+
+#### 15C Auction operator must calculate confidential reserve price
+
+(1) The chief executive must provide the methodology to an auction operator as soon as is reasonably practicable after it is set under [regulation 15A](#LMS463952).
+
+(2) The auction operator must use the methodology to calculate a price that, if greater than the prescribed minimum price for the auction, is the confidential reserve price.
+
+(3) The methodology that must be used is the one that, 2 working days before the start of the day of the auction, had been most recently provided by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15C: inserted, on 15 March 2021, by [section 9](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438655) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463955"></a>
+
+#### 15D Methodology and calculated prices are confidential
+
+(1) The auction operator, and any other person, must keep confidential the methodology and the calculated price so that they are not disclosed to any potential buyer who participates in an auction.
+
+(2) To avoid doubt, as long as that information is not disclosed to any potential buyer who participates in an auction, this regulation does not prevent information from being provided (for example, under [regulation 36A](#LMS463304) or to an auction monitor).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15D: inserted, on 15 March 2021, by [section 9](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438655) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 ### Auction notices and information
 
@@ -284,6 +399,7 @@ In a calendar year listed in column 1 of the price control settings table in [Sc
 - (b) the cumulative volume available for sale at the auction and the number of units within the cumulative volume, if any, that are unsold units from previous auctions in the same calendar year:
 - (c) any trigger prices and reserve volumes for the auction:
 - (d) the prescribed minimum price for the auction:
+- (da) a statement that there may also be a confidential reserve price for the auction that is not known to bidders:
 - (e) a statement that only those who are registered bidders immediately before the start of the auction’s bidding window are eligible to submit a bid at the auction:
 - (f) the date by which collateral must be provided for bids at the auction (which must be 5 working days before the date of the auction):
 - (g) a statement that the Crown (as defined in [regulation 19(2)](#LMS405846)) is not entitled to register as a bidder or submit a bid at the auction.
@@ -294,6 +410,12 @@ In a calendar year listed in column 1 of the price control settings table in [Sc
 
 - (a) the information specified in subclause (2), not including subclause (2)(e); and
 - (b) a statement that only those who are registered bidders immediately before the start of the original bidding window and immediately before the start of the rescheduled auction’s bidding window are eligible to submit a bid at the auction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(2)(da): inserted, on 15 March 2021, by [section 10](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438656) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 <a id="LMS378431"></a>
 
@@ -581,7 +703,13 @@ A bid at an auction must specify—
 (5) As soon as practicable after completing step 2, the auction operator must—
 
 - (a) determine the final clearing price in accordance with [regulation 32](#LMS382209); and
-- (b) sell units at that price under [regulation 33](#LMS407774).
+- (b) sell units at that price if required by [regulation 33](#LMS407774) (if there are successful bids under that regulation).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(5)(b): replaced, on 15 March 2021, by [section 11](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS440343) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 <a id="LMS403288"></a>
 
@@ -646,7 +774,18 @@ The clearing price for an auction is the bid price of the lowest-ranked bid (or 
 
 #### 33 Requirement to sell at final clearing price
 
-As soon as practicable after completing the process set out in [regulation 30](#LMS375260), the auction operator must sell to bidders, and the bidders must buy, at the final clearing price, the number of units allocated to their bids under [regulation 31](#LMS403288).
+(1) As soon as practicable after completing the process set out in [regulation 30](#LMS375260), the auction operator must sell to bidders, and the bidders must buy, at the final clearing price, the number of units allocated to their bids under [regulation 31](#LMS403288).
+
+(2) However, no bids are successful, and no units may be sold to bidders, if—
+
+- (a) there is a confidential reserve price at the auction; and
+- (b) the final clearing price is less than the confidential reserve price.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 33(2): inserted, on 15 March 2021, by [section 12](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438657) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 ### Settlement of auction sales
 
@@ -686,7 +825,13 @@ As soon as practicable after completing the process set out in [regulation 30](#
 
 (3) From the collateral provided for the bid, an amount is forfeit to the Crown that is 25% of the amount calculated by multiplying the bid volume by the final clearing price.
 
-### Publication of auction results
+### Publication of auction results and provision of certain information
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 15 March 2021, by [section 13](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438658) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 <a id="LMS382787"></a>
 
@@ -694,7 +839,7 @@ As soon as practicable after completing the process set out in [regulation 30](#
 
 (1) The auction operator must make the auction results publicly available as soon as is reasonably practicable after they have been determined, and on the same day as the auction.
 
-(2) In this regulation, **auction results** means all of the following:
+(2) The **auction results** are all of the following:
 
 - (a) the final clearing price:
 - (b) the total auction volume, which is the sum of the cumulative volume for the auction and any reserve volume that was released for sale:
@@ -705,6 +850,30 @@ As soon as practicable after completing the process set out in [regulation 30](#
 - (g) the number of bidders at the auction who made successful bids:
 - (h) the number of units not sold at the auction, if any:
 - (i) a statement that the number of units not sold at the auction may increase if any auction sales are not settled in time.
+
+(3) However, if no bids were successful because the final clearing price was less than the confidential reserve price, the **auction results** are solely a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(2): amended, on 15 March 2021, by [section 14(1)](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS440350) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+- Regulation 36(3): inserted, on 15 March 2021, by [section 14(2)](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS440350) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463304"></a>
+
+#### 36A Requirement to provide information relevant to confidential reserve price
+
+The auction operator must, as soon as is reasonably practicable after an auction, provide the following information about the auction to the chief executive:
+
+- (a) details of the calculation of the price using the methodology set under [regulation 15A](#LMS463952); and
+- (b) the bid volume and bid price of each bid in a form that does not identify the bidder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36A: inserted, on 15 March 2021, by [section 15](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438660) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
 
 ### Revocation
 
@@ -742,6 +911,55 @@ The [Climate Change (Limits and Price Control Settings for Units) Regulations 20
 
 The auction operator has until 15 February 2021 to make publicly available the information referred to in [regulation 17](#LMS378431).
 
+<a id="LMS463309"></a>
+
+## Part 2 Provisions relating to Climate Change Response (Auction Price) Amendment Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 15 March 2021, by [section 16](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438661) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463306"></a>
+
+#### 3 Meaning of amendments
+
+In this Part, **amendments** means the amendments made to these regulations by the [Climate Change Response (Auction Price) Amendment Act 2021](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438631).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 3: inserted, on 15 March 2021, by [section 16](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438661) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463307"></a>
+
+#### 4 Setting and providing first methodology
+
+Actions done for the following purposes are taken as having been done under the amendments, even if they are done before the amendments commence or are enacted:
+
+- (a) setting the first methodology under [regulation 15A](#LMS463952), to ensure that regulation 15A(4)(a) is satisfied; and
+- (b) providing the first methodology to an auction operator under [regulation 15C](#LMS463954), to ensure that regulation 15C is satisfied.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: inserted, on 15 March 2021, by [section 16](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438661) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
+<a id="LMS463308"></a>
+
+#### 5 Auction notice for early auction
+
+If an auction is held within 30 days after the amendments commence, the notice under [regulation 16](#LMS376665) need not include the statement in regulation 16(2)(da).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: inserted, on 15 March 2021, by [section 16](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438661) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
 <a id="LMS375270"></a>
 
 ## Schedule 2 Auction dates included in indicative schedule
@@ -778,7 +996,7 @@ rr [14](#LMS376564), [15](#LMS376570)
 
 ##### Price control settings
 
-| **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price at which units may be sold by auction**<br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
+| **Column 1**<br>**Calendar year** | **Column 2**<br>**Minimum price below which units must not be sold by auction** <br> **($)** | **Column 3**<br>**Trigger price for sale of reserve amount of New Zealand units**<br> **($)** | **Column 4**<br>**Reserve amount of New Zealand units**<br> **(millions)** |
 | --- | --- | --- | --- |
 | 2021 | 20.00 | 50.00 | 7.0 |
 | 2022 | 20.40 | 51.00 | 7.0 |
@@ -786,91 +1004,32 @@ rr [14](#LMS376564), [15](#LMS376570)
 | 2024 | 21.22 | 53.06 | 7.0 |
 | 2025 | 21.65 | 54.12 | 6.9 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 15 March 2021, by [section 17](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438662) of the Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="LMS375276"></a>
-
-## Explanatory note
-
-**This note is not part of the regulations, but is intended to indicate their general effect.**
-
-These regulations, which come into force on 4 January 2021, provide for auctions to sell New Zealand units under the [Climate Change Response Act 2002](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158583) (the **Act**), and also set limits and price controls for units.
-
-### When auctions are held
-
-Auctions will commence on 17 March 2021 (*[regulation 5](#LMS375247)*).
-
-The Minister for Climate Change or their agent (the **auction operator**) will hold auctions on dates set by the chief executive of the Ministry for the Environment. The auction dates must be consistent with an indicative schedule and meet certain date requirements (*[regulations 7](#LMS375249) and [8](#LMS400862)*). The indicative schedule is for auctions to be planned to be held on the 4 auction dates that are set out in *[Schedule 2](#LMS375270)* and then 4 times a year at reasonably regular intervals (*[regulation 6](#LMS375250)*). Auctions may be postponed in exceptional circumstances, or if the bidding window is disrupted by outages, but they cannot be cancelled (*[regulations 10](#LMS375254) and [11](#LMS399891)*).
-
-### Auction volumes
-
-The New Zealand units that are available for auction in a calendar year, other than units from the reserve amount, are distributed across the auction dates set for that year (*[regulations 12](#LMS382840) and [13](#LMS382835)*). Units from the reserve amount are released for sale at an auction only when an interim clearing price exceeds the trigger price for the reserve amount (*[regulations 12](#LMS382840), [13](#LMS382835), and [30](#LMS375260)*).
-
-### Limits and price control settings for units
-
-*[Regulation 14](#LMS376564)* sets, for each of the 2021 to 2025 calendar years,—
-
-- an individual limit on the New Zealand units available by auction (*column 2 of the limits table in [Schedule 3](#LMS376569)* (the **limits table**)); and
-- an individual limit on the approved overseas units used (*column 3 of the limits table*); and
-- an overall limit on the sum of the New Zealand units available by auction, the approved overseas units used, and the New Zealand units available by other means (*column 4 of the limits table*).
-
-There is no individual limit for the New Zealand units available by other means in a calendar year, and the number of those units may cause an overall limit to be exceeded (*[regulation 14(2)](#LMS376564)*).
-
-*[Regulation 15](#LMS376570)* sets, for each of the 2021 to 2025 calendar years,—
-
-- the minimum price at which units may be sold by auction (*column 2 of the price settings table in [Schedule 3](#LMS376569)* (the **price control settings table**)); and
-- the trigger price for the release for sale of the reserve amount of New Zealand units (*column 3 of the price control settings table*); and
-- the reserve amount of New Zealand units that will be released for sale at an auction if the trigger price is reached or exceeded (*column 4 of the price control settings table*).
-
-*[Regulations 14](#LMS376564) and [15](#LMS376570) and [Schedule 3](#LMS376569)* replace the [Climate Change (Limits and Price Control Settings for Units) Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/185-climate-change-limits-and-price-control-settings-for-units-regulations-2020.md), which are revoked by *[clause 37](#LMS384141)*,—
-
-- to incorporate the limits and price control settings into the substantive regulations about auctions; and
-- to correct the individual limits set for New Zealand units available by auction for the years 2021 to 2025 and the overall limits on units set for those years. These had been incorrectly calculated to exclude the reserve amount (*see* [section 30GB(2)(b)(i)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970254) of the Act); and
-- to also correct the overall limits on units set for the years 2021 to 2025 to the extent that they were previously calculated to include units to be withheld from auctioning to reduce the stockpile (*see* [section 30GB(2)(a)(iii)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4970254) of the Act).
-
-### Auction notices and information
-
-Auction notices must be made publicly available at least 30 days before an auction. They must include details of when the auction will be held, the volumes of units available for auction, the prescribed minimum price for the auction, and who can participate in the auction (*[regulation 16](#LMS376665)*). General information for potential bidders must also be made publicly available (*[regulation 17](#LMS378431)*).
-
-### Registration of bidders
-
-Only registered bidders can bid at an auction (*[regulation 18](#LMS378674)*), and only those with a holding account can apply to be registered (*[regulation 19](#LMS405846)*). However, the Crown, as defined in *regulation 19(5)*, is not eligible to register or bid at an auction. The application process, including the information applicants must provide and how it is to be verified, is set out in *[regulations 20](#LMS378627) and [21](#LMS378673)*. The auction operator will keep a register of registered bidders (*[regulation 22](#LMS378729)*), but this will not be publicly available.
-
-### How auctions are run
-
-Bids may be made at an auction only between 9 am and 12 pm on the day of the auction (the **bidding window**: *see [regulation 23](#LMS381443)*). The auction operator must accept each bid submitted during the bidding window (*see [regulation 27](#LMS381175)*) unless—
-
-- the bid does not meet the bid volume and bid price requirements set out in *[regulation 24](#LMS382098)*; or
-- the bidder has not provided collateral for the bid in advance, as required by *[regulation 25](#LMS381177)*; or
-- the bidder has not agreed to any terms or conditions that the auction operator has set under *[regulation 26](#LMS399957)*.
-
-Bids may be amended or withdrawn during the bidding window (*[regulation 28](#LMS382097)*), and the auction operator must keep bid details confidential (*[regulation 29](#LMS382702)*).
-
-### How auction results are determined
-
-The New Zealand units available for sale at an auction are allocated to bids in order of their bid price, starting with the bid or tied bids that have the highest bid price (*[regulation 30](#LMS375260)*). If there are not enough units left to allocate a bid its full bid volume, the bid is allocated the remaining volume or, in the case of a tied bid, its proportional share of the remaining volume (*[regulation 31](#LMS403288)*). Units are allocated in 100-unit lots.
-
-The clearing price for an auction is the bid price of the lowest-ranked bid to be allocated units (*[regulation 32](#LMS382209)*), and the auction operator must sell, at that clearing price, all the units allocated to bids (*[regulation 33](#LMS407774)*).
-
-### Settlement of auction sales
-
-Successful bidders must pay for their units in full within 4 working days after the auction date (*[regulation 34](#LMS382566)*). If they fail to do so, their units are treated as unsold and the collateral that they provided for the bid, up to the amount that is 25% of the required payment, is forfeit to the Crown (*[regulation 35](#LMS400456)*). Once payment is received, the units are transferred from the Crown holding account to the bidder’s holding account.
-
-### Publication of auction results
-
-The auction operator must make detailed auction results publicly available as soon as is reasonably practicable after they have been determined, and on the same day as the auction (*[regulation 36](#LMS382787)*).
-
-**Regulatory impact statement**
-
-The Ministry for the Environment produced a regulatory impact statement on 8 May 2020 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- https://www.mfe.govt.nz/more/briefings-cabinet-papers-and-related-material-search/regulatory-impact-statements/nz-ets-unit
-- http://www.treasury.govt.nz/publications/informationreleases/ria
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 September 2020.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Climate Change (Auctions, Limits, and Price Controls for Units) Regulations 2020 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Climate Change Response (Auction Price) Amendment Act 2021 (2021 No 4): [Part 2](../../../act/public/2021/4-climate-change-response-auction-price-amendment-act-2021.md#LMS438663)
