@@ -9,9 +9,9 @@ assent: "2019-04-08"
 
 # Financial Services Legislation Amendment Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2021-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/8-financial-services-legislation-amendment-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/8/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 8 April 2019
 
@@ -46,6 +46,7 @@ This Act is the Financial Services Legislation Amendment Act 2019.
 <details><summary>Amendment history</summary>
 
 - Section 2(2): section 95 and Schedule 3 (except clause 3(1)(b) and (c) of new Schedule 1AA) brought into force, on 26 November 2019, by [clause 2](../../../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md#LMS285626) of the Financial Services Legislation Amendment Act Commencement Order (No 2) 2019 (LI 2019/283).
+- Section 2(2): the rest of this Act brought into force, on 15 March 2021, by [clause 2](../../../secondary-legislation/pco-drafted/2020/131-financial-services-legislation-amendment-act-commencement-order-2020.md#LMS354320) of the Financial Services Legislation Amendment Act Commencement Order 2020 (LI 2020/131).
 
 </details>
 
@@ -3673,6 +3674,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Services Legislation Amendment Act Commencement Order 2020](../../../secondary-legislation/pco-drafted/2020/131-financial-services-legislation-amendment-act-commencement-order-2020.md#LMS354316) (LI 2020/131)
 
 [Financial Services Legislation Amendment Act Commencement Order (No 2) 2019](../../../secondary-legislation/pco-drafted/2019/283-financial-services-legislation-amendment-act-commencement-order-no-2-2019.md#LMS285622) (LI 2019/283)
 
