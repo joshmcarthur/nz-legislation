@@ -9,9 +9,9 @@ assent: "2014-08-07"
 
 # Veterans' Support Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/56-veterans-support-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/56-veterans-support-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/56-veterans-support-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/56/en/2021-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 15 March 2021
 
 **Assent:** 7 August 2014
 
@@ -2827,7 +2827,7 @@ A veteran with total lower body mobility impairment or with severe lower body mo
   - (iii) any other payment under this Act that is specified in regulations made under [section 265](#DLM5551225) for the purposes of this section; and
 - (b) if the payment is equal to or greater than the prescribed amount.
 
-(2) VANZ must provide or meet the cost of providing the veteran with financial advice from an authorised financial adviser under the Financial Advisers Act 2008 for the purpose of enabling the veteran to make an informed decision about investing the lump sum.
+(2) VANZ must provide or meet the cost of providing the veteran with financial advice from a financial advice provider under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) for the purpose of enabling the veteran to make an informed decision about investing the lump sum.
 
 (3) Regulations may be made under [section 265](#DLM5551225) that specify—
 
@@ -2836,7 +2836,14 @@ A veteran with total lower body mobility impairment or with severe lower body mo
 - (c) any limits on the extent to which VANZ provides or meets the cost of providing financial advice:
 - (d) whether VANZ will arrange for the provision of financial advice in all cases or meet the costs of financial advice in all cases or a combination of both.
 
-(4) To avoid doubt, VANZ is under no liability for advice provided by an authorised financial adviser under this section.
+(4) To avoid doubt, VANZ is under no liability for advice provided by a financial advice provider under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 157(2): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+- Section 157(4): amended, on 15 March 2021, by [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624) of the Financial Services Legislation Amendment Act 2019 (2019 No 8).
+
+</details>
 
 <a id="DLM5537987"></a>
 
@@ -7793,6 +7800,8 @@ Social Assistance Legislation (Budget 2019 Welfare Package) Amendment Act 2019 (
 Health Practitioners Competence Assurance Amendment Act 2019 (2019 No 11): [section 50](../2019/11-health-practitioners-competence-assurance-amendment-act-2019.md#LMS57905)
 
 Accident Compensation Amendment Act 2019 (2019 No 10): Part 2 [subpart 2](../2019/10-accident-compensation-amendment-act-2019.md#LMS31121)
+
+Financial Services Legislation Amendment Act 2019 (2019 No 8): [section 98](../2019/8-financial-services-legislation-amendment-act-2019.md#DLM7386624)
 
 Social Assistance (Residency Qualification) Legislation Act 2018 (2018 No 45): [Part 2](../2018/45-social-assistance-residency-qualification-legislation-act-2018.md#LMS26085)
 
