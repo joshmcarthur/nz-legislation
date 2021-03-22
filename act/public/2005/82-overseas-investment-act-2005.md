@@ -9,9 +9,9 @@ assent: "2005-06-21"
 
 # Overseas Investment Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/82-overseas-investment-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/82-overseas-investment-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/82-overseas-investment-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/82/en/2021-03-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 22 March 2021
 
 **Assent:** 21 June 2005
 
@@ -249,9 +249,9 @@ This Act is the Overseas Investment Act 2005.
 
 **interest** includes a legal or equitable interest
 
-**investor test**, in relation to an overseas investment in sensitive land, means the test set out in [section 16(2)](#DLM358027)
+**investor test** means the test set out in [section 18A](#LMS468073)
 
-**investor test factors** means the factors set out in section 18A(4)
+**investor test factors** means the factors set out in [section 18A(4)](#LMS468073)
 
 **involved**, in relation to a contravention, an offence, or a failure to comply, has the meaning set out in subsection (7)
 
@@ -555,7 +555,7 @@ where terms used in this definition have the same meanings as in the [Financial 
 - Section 6(1) **increased housing test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 6(1) **intelligence or security agency**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **interim direction order**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 6(1) **investor test**: inserted, on 22 October 2018, by [section 8(1)](../2018/25-overseas-investment-amendment-act-2018.md#DLM7512926) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 6(1) **investor test**: replaced, on 22 March 2021, by [section 6(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **investor test factors**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **involved**: replaced, on 16 June 2020, by [section 6(5)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 6(1) **listed issuer**: inserted, on 16 June 2020, by [section 6(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342381) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
@@ -906,14 +906,9 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 
 - (g) if the overseas investment in sensitive land is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](#LMS357521)).
 
-(2) For the purposes of this section, the investor test is met if the relevant Ministers are satisfied that—
+(2) *\[Repealed\]*
 
-- (a) the relevant overseas person has, or (if that person is not an individual) the individuals with control of the relevant overseas person collectively have, business experience and acumen relevant to that overseas investment; and
-- (b) the relevant overseas person has demonstrated financial commitment to the overseas investment; and
-- (c) the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, of good character; and
-- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act).
-
-(3) Subsection (1)(a) (the investor test) does not apply to an overseas investment in sensitive land if either of the following circumstances applies:
+(3) The investor test does not apply to an overseas investment in sensitive land if either of the following circumstances applies:
 
 - (a) **Circumstance 1**:
   - (i) the application for consent is under the commitment to reside in New Zealand test only; and
@@ -926,7 +921,7 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 
 (4) *See also* [clause 4(5)](#LMS112303) of Schedule 2 (which relates to the commitment to reside in New Zealand test and relationship property) for a circumstance in which an individual with control of the relevant overseas person can be disregarded in determining whether the investor test is met.
 
-(5) *See* section 19 in relation to subsection (2)(c) and (d).
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -942,11 +937,12 @@ An **overseas investment in sensitive land** is the acquisition by an overseas p
 - Section 16(1)(e): replaced, on 22 October 2018, by [section 12(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
 - Section 16(1)(g) heading: inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(1)(g): inserted, on 16 June 2020, by [section 12(6)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 16(2): replaced, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(2): repealed, on 22 March 2021, by [section 12(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3): inserted, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(3): amended, on 22 March 2021, by [section 12(8)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(3)(b)(iii): amended, on 16 June 2020, by [section 12(9)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 16(4): inserted, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 16(5): inserted, on 22 October 2018, by [section 12(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS39730) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 16(5): repealed, on 22 March 2021, by [section 12(7)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342392) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -1158,22 +1154,75 @@ If consent is granted, each part of the residential land will be covered by a se
 
 <a id="DLM358029"></a>
 
-#### 18 Criteria for overseas investments in significant business assets
+#### 18 Criteria for consent for overseas investments in significant business assets
 
-(1) The criteria for an overseas investment in significant business assets are all of the following:
+The criteria for an overseas investment in significant business assets are both of the following:
 
-- (a) the relevant overseas person has, or (if that person is not an individual) the individuals with control of the relevant overseas person collectively have, business experience and acumen relevant to that overseas investment:
-- (b) the relevant overseas person has demonstrated financial commitment to the overseas investment:
-- (c) the relevant overseas person is, or (if that person is not an individual) all the individuals with control of the relevant overseas person are, of good character:
-- (d) the relevant overseas person is not, or (if that person is not an individual) each individual with control of the relevant overseas person is not, an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which sections list certain persons not eligible for visas or entry permission under that Act):
-- (e) if the overseas investment in significant business assets is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](#LMS357521)).
-
-(2) *See* [section 19](#DLM358030) in relation to subsection (1)(c) and (d).
+- (a) the investor test is met:
+- (b) if the overseas investment in significant business assets is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](#LMS357521)).
 
 <details><summary>Amendment history</summary>
 
-- Section 18(1)(d): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 18(1)(e): inserted, on 16 June 2020, by [section 14(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342396) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 18: replaced, on 22 March 2021, by [section 14(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342396) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+
+</details>
+
+<a id="LMS468073"></a>
+
+#### 18A Investor test
+
+**Purpose**
+
+(1) The purpose of the investor test is to determine whether investors are unsuitable to own or control any sensitive New Zealand assets, by assessing whether they are likely to pose risks to New Zealand, based on factors relating to their character and capability.
+
+**When investor test is met**
+
+(2) The investor test is met in respect of an overseas investment if the relevant Ministers are satisfied that all of the following persons (**investors**), excluding persons who are not overseas persons, meet the investor test:
+
+- (a) the relevant overseas person; and
+- (b) all the individuals with control of the relevant overseas person, to the extent that the relevant overseas person is not an individual.
+
+(3) The investor test is met in respect of an investor (**A**) if the relevant Ministers are satisfied that—
+
+- (a) none of the investor test factors are established; or
+- (b) any investor test factor or factors that are established do not make A unsuitable to own or control any sensitive New Zealand assets.
+
+**Investor test factors**
+
+(4) The investor test factors are—
+
+**Character**
+
+- (a) the following, whether in New Zealand or any other jurisdiction:
+  - (i) whether A has, at any time, been convicted of an offence for which A has been sentenced to imprisonment for a term of 5 years or more, or for an indeterminate period capable of running for 5 years or more:
+  - (ii) whether A has, at any time in the preceding 10 years, been convicted of an offence for which A has been sentenced to imprisonment for a term of 12 months or more, or for an indeterminate period capable of running for 12 months or more:
+  - (iii) if A is not an individual, whether A has, at any time in the preceding 10 years, been convicted of an offence for which A has been sentenced to pay a fine:
+  - (iv) whether A has been ordered, in the preceding 10 years, by a court, any other court in New Zealand, or any equivalent body overseas to pay a civil pecuniary penalty in respect of a contravention of any enactment:
+  - (v) whether, at any time in the preceding 10 years, a court has imposed a penalty on A for a contravention of this Act or the regulations:
+  - (vi) whether any other proceedings have been begun against A, and have not been completed, for any offence, or contravention of an enactment, that carries a penalty corresponding to those listed in subparagraphs (i) to (v):
+  - (vii) whether A has entered, in the preceding 10 years, into an enforceable undertaking or an equivalent agreement with any regulator in respect of any contravention or alleged contravention of any enactment:
+- (b) whether A is an individual of a kind referred to in [section 16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (certain persons not eligible for visas or entry permission under that Act):
+
+**Capability**
+
+- (c) whether A is a person prohibited from being a director or promoter of, or concerned in the management of, an incorporated or unincorporated body under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569), the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (d) whether A is a person subject to a management banning order under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508) or is subject to an order under [section 108](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213193) of the Credit Contracts and Consumer Finance Act 2003:
+- (e) whether A has become liable, in the preceding 10 years, to pay a penalty in respect of any of the following:
+  - (i) an abusive tax position under [section 141D](../1994/166-tax-administration-act-1994.md#DLM356459) of the Tax Administration Act 1994 or an equivalent enactment in another jurisdiction:
+  - (ii) evasion or a similar act under [section 141E](../1994/166-tax-administration-act-1994.md#DLM356469) of the Tax Administration Act 1994 or an equivalent enactment in another jurisdiction:
+- (f) whether A, at the date on which the application is made, has outstanding unpaid tax of $5 million or more due and payable in New Zealand or an equivalent amount due and payable in another jurisdiction (where the amount is converted into New Zealand currency by applying the close of trading spot exchange rate on the date or dates on which the tax became due and payable).
+
+(5) For the purposes of this section,—
+
+- (a) **enactment** means an enactment that is or was part of the law of New Zealand or of any other jurisdiction:
+- (b) **preceding 10 years** means the period of 10 years ending with the date of application:
+- (c) **tax** includes any interest or penalty imposed in respect of any tax (in New Zealand or another jurisdiction):
+- (d) [section 15(2)](../2009/51-immigration-act-2009.md#DLM1440598) of the Immigration Act 2009 applies to subsection (4)(a) in the same way as it applies to [section 15(1)(a) and (b)](../2009/51-immigration-act-2009.md#DLM1440598) of that Act:
+- (e) an individual is not **an individual of a kind referred to in section 16 of the Immigration Act 2009** if a special direction referred to in [section 17(1)(a)](../2009/51-immigration-act-2009.md#DLM1440600) of that Act has been made permitting a visa or entry permission to be granted to that individual.
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 22 March 2021, by [section 15](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342404) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -1181,22 +1230,13 @@ If consent is granted, each part of the residential land will be covered by a se
 
 #### 19 Applying good character and Immigration Act 2009 criteria
 
-(1) For the purposes of [sections 16(2)(c)](#DLM358027) and [18(1)(c)](#DLM358029), the relevant Minister or Ministers must take the following factors into account (without limitation) in assessing whether or not a person (**A**) is of good character:
-
-- (a) offences or contraventions of the law by A, or by any person in which A has, or had at the time of the offence or contravention, a more than 25% ownership or control interest (whether convicted or not):
-- (b) any other matter that reflects adversely on the person's fitness to have the particular overseas investment.
-
-(2) For the purposes of [sections 16(2)(d)](#DLM358027) and [18(1)(d)](#DLM358029), an individual is not an individual of a kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 if a special direction referred to in [section 17(1)(a)](../2009/51-immigration-act-2009.md#DLM1440600) of that Act has been made permitting a visa or entry permission to be granted to that individual.
-
 <details><summary>Amendment history</summary>
 
-- Section 19 heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 19(1): amended, on 22 October 2018, by [section 15(1)](../2018/25-overseas-investment-amendment-act-2018.md#LMS40711) of the Overseas Investment Amendment Act 2018 (2018 No 25).
-- Section 19(1)(a): amended, on 16 June 2020, by [section 7(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342386) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
-- Section 19(2): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 19(2): amended, on 22 October 2018, by [section 15(2)](../2018/25-overseas-investment-amendment-act-2018.md#LMS40711) of the Overseas Investment Amendment Act 2018 (2018 No 25).
+- Section 19: repealed, on 22 March 2021, by [section 16](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342405) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM358031"></a>
 
@@ -5006,7 +5046,7 @@ Nothing in the [Comprehensive and Progressive Agreement for Trans-Pacific Partne
 
 #### 17 Investor test
 
-When applying new section 18A after commencement, the factors in new section 18A(4) apply to events (for example, convictions) before commencement in the same way as they apply to events after commencement.
+When applying new [section 18A](#LMS468073) after commencement, the factors in new section 18A(4) apply to events (for example, convictions) before commencement in the same way as they apply to events after commencement.
 
 <details><summary>Amendment history</summary>
 
@@ -5151,17 +5191,17 @@ This Part applies to matters under [sections 56 to 58B](../1996/88-fisheries-act
 
 (6) This clause is repealed on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent.
 
-2099-12-01
-
-[Overseas Investment Act 2005](#DLM356880)
-
-Clause 26 is repealed on the 42nd day after the date on which the Overseas Investment Amendment Act (No 3) 2020 receives the Royal assent
-
-2021-06-16
+2021-06-17
 
 [Overseas Investment Act 2005](#DLM356880)
 
 This clause is repealed on the close of the 1-year date see clause 26(3) above
+
+2021-06-17
+
+[Overseas Investment (Transitional Matters) Amendment Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/117-overseas-investment-transitional-matters-amendment-regulations-2020.md)
+
+See s 26(4).
 
 <details><summary>Amendment history</summary>
 
@@ -6459,8 +6499,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 Search and Surveillance Act 2012 (2012 No 24): [section 286](../2012/24-search-and-surveillance-act-2012.md#DLM2137045)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349)
 
