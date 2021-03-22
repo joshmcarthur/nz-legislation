@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2021-03-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 22 March 2021
 
 **Assent:** 13 August 1996
 
@@ -2759,22 +2759,27 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 (1) The criteria for an overseas investment in fishing quota are all of the following:
 
-- (a) the relevant overseas person is a body corporate:
-- (b) the individuals with control of the relevant overseas person collectively have business experience and acumen relevant to that overseas investment:
-- (c) the relevant overseas person has demonstrated financial commitment to the overseas investment:
-- (d) all the individuals with control of the relevant overseas person are of good character:
-- (e) none of the individuals with control of the relevant overseas person are individuals of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1441529) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 (which list certain persons not eligible for visas or entry permission under that Act):
+- (a) the investor test is met:
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
 - (f) the interest in fishing quota is capable of being registered in the Quota Register or the Annual Catch Entitlement Register:
 - (g) the granting of consent is in the national interest, as determined by the relevant Ministers under [section 57H](#DLM396316):
 - (h) if the overseas investment in fishing quota is a transaction of national interest, the Minister has not declined consent to the transaction (*see* [section 20C](../2005/82-overseas-investment-act-2005.md#LMS357521) of the Overseas Investment Act 2005).
 
-(2) *See* [section 57I](#DLM396318) in relation to subsection (1)(d) and (e).
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 57G: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 57G(1)(e): replaced, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 57G(1)(a): replaced, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G(1)(b): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G(1)(c): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G(1)(d): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G(1)(e): repealed, on 22 March 2021, by [section 63(2)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 - Section 57G(1)(h): inserted, on 16 June 2020, by [section 63(1)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
+- Section 57G(2): repealed, on 22 March 2021, by [section 63(3)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
 
@@ -2809,20 +2814,13 @@ An **overseas investment in fishing quota** is the acquisition by an overseas pe
 
 #### 57I Applying good character and Immigration Act 2009 criteria
 
-(1) For the purposes of [section 57G(1)(d)](#DLM396314), the relevant Ministers must take the following factors into account (without limitation) in assessing whether or not a person (**A**) is of good character:
-
-- (a) offences or contraventions of the law by A, or by any person in which A has, or had at the time of the offence or contravention, a 25% or more ownership or control interest (whether convicted or not):
-- (b) any other matter that reflects adversely on the person's fitness to have the particular overseas investment.
-
-(2) For the purposes of [section 57G(1)(e)](#DLM396314), an individual is not an individual of the kind referred to in [section 15](../2009/51-immigration-act-2009.md#DLM1440598) or [16](../2009/51-immigration-act-2009.md#DLM1440599) of the Immigration Act 2009 if a special direction referred to in [section 17(1)(a)](../2009/51-immigration-act-2009.md#DLM1440600)of that Act has been made permitting a visa and entry permission to be granted to that individual under that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 57I: inserted, on 25 August 2005, by [section 73](../2005/82-overseas-investment-act-2005.md#DLM358500) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 57I heading: amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 57I(2): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+- Section 57I: repealed, on 22 March 2021, by [section 63(4)](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342583) of the Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM396321"></a>
 
@@ -19111,8 +19109,6 @@ Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3): [section 128](../2
 Ministry of Agriculture and Fisheries (Restructuring) Amendment Act 2010 (2010 No 19): [section 6](../2010/19-ministry-of-agriculture-and-fisheries-restructuring-amendment-act-2010.md#DLM2853309)
 
 [Fisheries Amendment Act 2010](../2010/16-fisheries-amendment-act-2010.md#DLM2853221) (2010 No 16)
-
-Immigration Act 2009 (2009 No 51): [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347)
 
 Fisheries (Declaration of New Stocks Subject to and Stocks Determined Not to be Subject to Quota Management System) Notice 2009 (SR 2009/325): [clause 8](../../../secondary-legislation/pco-drafted/2009/325-fisheries-declaration-of-new-stocks-subject-to-and-stocks-determined-not-to-be.md#DLM2433303)
 
