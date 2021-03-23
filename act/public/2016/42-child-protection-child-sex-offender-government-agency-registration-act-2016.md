@@ -9,9 +9,9 @@ assent: "2016-09-14"
 
 # Child Protection (Child Sex Offender Government Agency Registration) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/42/en/2021-03-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 23 March 2021
 
 **Assent:** 14 September 2016
 
@@ -189,7 +189,7 @@ Child Protection (Offenders Registration) Act 2000 s 19BB(1), (4) (NSW)
 
 (1) If a court imposes on a person a non-custodial sentence in respect of a conviction for a qualifying offence, the court may order that the person must be placed on the register and must comply with the reporting obligations of this Act.
 
-(1A) For the purposes of subsection (1), the date on which the person was charged with the offence is irrelevant.
+(1A) *\[Repealed\]*
 
 (2) A court may make an order under this section (a **registration order**) only if the court is satisfied that the person poses a risk to the lives or sexual safety of 1 or more children, or of children generally.
 
@@ -217,7 +217,7 @@ Child Protection (Offenders Registration) Act 2000 s 3D(1), (2) (NSW)
 <details><summary>Amendment history</summary>
 
 - Section 9(1): amended (with effect on 14 October 2016), on 8 March 2017, by [section 6(1)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146420) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
-- Section 9(1A): inserted (with effect on 14 October 2016), on 8 March 2017, by [section 6(2)](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146420) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Section 9(1A): repealed, on 23 March 2021, by [section 4](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464305) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1161,9 +1161,19 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 ## Part 1 Provisions relating to Act as enacted
 
+### Retrospective application provisions as inserted in 2017 (with effect on and after 14 October 2016)
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2021, by [section 5(1)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
 <a id="DLM6747700"></a>
 
 #### 1 Retrospective application
+
+**Subject to sentence of imprisonment, etc, on 14 October 2016**
 
 (1) This clause applies to a person who, on 14 October 2016, is, in respect of a qualifying offence,—
 
@@ -1173,12 +1183,16 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 - (d) subject to a public protection order or an interim detention order following the sentence of imprisonment that was imposed for that offence; or
 - (e) no longer serving the sentence of imprisonment that was imposed for that offence, but still subject to release conditions following the sentence expiry date of that sentence.
 
+**Convicted of qualifying offence before, but sentenced in respect of that conviction on or after, 14 October 2016**
+
 (2) This clause applies to a person who—
 
 - (a) was convicted before 14 October 2016 of a qualifying offence; and
 - (b) on or after 14 October 2016, in respect of that conviction,—
   - (i) was or is sentenced to imprisonment; or
   - (ii) was or is sentenced to a non-custodial sentence and made subject to a registration order.
+
+**Convicted of corresponding foreign offence before, but sentenced, etc, as a consequence of that conviction on or after, 14 October 2016**
 
 (3) This clause applies to a person who—
 
@@ -1188,6 +1202,8 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
   - (ii) was or is required to report in that jurisdiction information about himself or herself to a person or body performing functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information); or
   - (iii) was or is deported from that jurisdiction.
 
+**Person to whom clause applies is registrable offender**
+
 (4) A person to whom this clause applies—
 
 - (a) is a registrable offender for the purposes of [section 7(1)](#DLM6463973) and this schedule (if subclause (1) or (2) applies); and
@@ -1196,7 +1212,19 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Part 1 clause 1(1) heading: inserted, on 23 March 2021, by [section 5(2)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 - Schedule 1 Part 1 clause 1: replaced (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+- Schedule 1 Part 1 clause 1(2) heading: inserted, on 23 March 2021, by [section 5(3)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 Part 1 clause 1(3) heading: inserted, on 23 March 2021, by [section 5(4)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+- Schedule 1 Part 1 clause 1(4) heading: inserted, on 23 March 2021, by [section 5(5)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+### Related provisions inserted in 2017
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2021, by [section 5(6)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1259,6 +1287,196 @@ After [section 348](../2011/81-criminal-procedure-act-2011.md#DLM3360553), inser
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 clause 4: inserted (with effect on 14 October 2016), on 8 March 2017, by [section 7](../2017/6-child-protection-child-sex-offender-government-agency-registration-amendment.md#DLM7146422) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2017 (2017 No 6).
+
+</details>
+
+### Further retrospective application provisions inserted in 2021
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469160"></a>
+
+#### 5 Further retrospective application to fill gap identified in *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2
+
+**Committed qualifying offence before, but convicted and sentenced in respect of that offence on or after, 14 October 2016**
+
+(1) This clause applies to a person who—
+
+- (a) committed before 14 October 2016 a qualifying offence; and
+- (b) was convicted on or after 14 October 2016 of the qualifying offence; and
+- (c) on or after 14 October 2016, in respect of that conviction,—
+  - (i) was or is sentenced to imprisonment; or
+  - (ii) was or is sentenced to a non-custodial sentence, and was or is made subject to a registration order.
+
+**Committed corresponding offence in foreign jurisdiction before, but convicted and sentenced, etc, as a consequence of that conviction on or after, 14 October 2016**
+
+(2) This clause applies to a person who—
+
+- (a) committed before 14 October 2016 a corresponding offence in a foreign jurisdiction; and
+- (b) was convicted on or after 14 October 2016 of the corresponding offence in a foreign jurisdiction; and
+- (c) as a consequence of that conviction, on or after 14 October 2016,—
+  - (i) was or is sentenced to imprisonment; or
+  - (ii) was or is required to report in that jurisdiction information about himself or herself to a person or body performing functions substantially similar to those of the Commissioner under this Act, and to keep that information current for a particular period (and would, if the person were currently in that jurisdiction, still be required to report that information); or
+  - (iii) was or is deported from that jurisdiction.
+
+**Person to whom clause applies must be taken to have been, or to be, registrable offender**
+
+(3) A person to whom this clause applies must be taken to have been, or to be,—
+
+- (a) a registrable offender for the purposes of [section 7(1)](#DLM6463973) and this schedule (if subclause (1) applies); and
+- (b) a corresponding registrable offender for the purposes of [section 8](#DLM6463975) and a registrable offender for the purposes of [section 7(2)](#DLM6463973) and this schedule (if subclause (2) applies); and
+- (c) subject to all other provisions of this Act with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 5: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+### Related provisions inserted in 2021
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469165"></a>
+
+#### 6 Validation of specified registrations
+
+This clause makes valid, from when it occurred, a registration—
+
+- (a) under [section 7(1)(a) or (2)](#DLM6463973); and
+- (b) that occurred on or after 14 October 2016 and before the commencement of the [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464293); and
+- (c) that occurred in respect of a person and a conviction specified in [clause 5(1) or (2)](#LMS469160); and
+- (d) that is invalid, but would be valid if [clause 5](#LMS469160) were in force when the registration occurred; and
+- (e) even if the registration is in any way undone or deprived of effect by the Commissioner or a court before that commencement on the ground only that a person to whom [clause 5](#LMS469160) applies was not a registrable offender.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 6: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469182"></a>
+
+#### 7 Validation of specified registration orders
+
+This clause makes valid, from when it was made, a registration order—
+
+- (a) made by a court under [sections 7(1)(b)](#DLM6463973) and [9](#DLM6463978); and
+- (b) made on or after 14 October 2016 and before the commencement of the [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464293); and
+- (c) made in respect of a person and a conviction specified in [clause 5(1) or (2)](#LMS469160); and
+- (d) that is invalid, but would be valid if [clause 5](#LMS469160) were in force when the order was made; and
+- (e) even if the order is in any way undone or deprived of effect by a court before that commencement on the ground only that a person to whom [clause 5](#LMS469160) applies was not a registrable offender.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 7: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469195"></a>
+
+#### 8 Application for registration order
+
+(1) This clause applies in respect of a person who—
+
+- (a) committed before 14 October 2016 a qualifying offence; and
+- (b) was convicted on or after 14 October 2016 of the qualifying offence; and
+- (c) in respect of that conviction, was sentenced to a non-custodial sentence (for example, in substitution for a custodial sentence), but was not made subject to a registration order (whether or not one was applied for),—
+  - (i) after judgment was delivered, on 9 February 2021, in *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2; and
+  - (ii) before the commencement of the [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464293).
+
+(2) Despite [section 9(4)](#DLM6463978), the prosecutor may, in respect of a person described in subclause (1), apply to the court that imposed the sentence for a registration order (which may be made because [clause 5](#LMS469160) and this clause apply to the person).
+
+(3) However, subclause (2) does not apply if, at the time of sentencing, the court declined to make a registration order because it was not satisfied that the person posed a risk to the lives or sexual safety of 1 or more children, or of children generally.
+
+(4) [Section 9](#DLM6463978) applies, with any necessary modifications, to an application made under this clause.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 8: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469197"></a>
+
+#### 9 Exceptions to clauses about further retrospective application, etc
+
+(1) [Clauses 5 to 7](#LMS469160) are subject to [clause 10](#LMS469199).
+
+(2) [Clauses 5 to 8](#LMS469160) are subject to [clause 11](#LMS469203).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 9: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469199"></a>
+
+#### 10 Exception for obligations between decision and Amendment Act
+
+(1) Despite [clauses 5 to 7](#LMS469160), a person to whom clause 5 applies has, under clauses 5 to 7, no obligations of a registrable offender—
+
+- (a) after judgment was delivered, on 9 February 2021, in *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2; and
+- (b) before the commencement of the [Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464293).
+
+(2) This clause does not alter or affect a registrable offender’s length of reporting period or period on the register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 10: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469203"></a>
+
+#### 11 Exception for particular appellant and decision as it relates to them
+
+[Clauses 5 to 8](#LMS469160) do not—
+
+- (a) apply to the particular appellant in *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2; or
+- (b) affect that judgment as it relates to that appellant.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 11: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+### Overriding any inconsistent other law
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
+
+</details>
+
+<a id="LMS469313"></a>
+
+#### 12 Clauses 1 and 5 to 8 override any inconsistent other law
+
+(1) The following clauses had effect, and have effect, despite any other law if, or to the extent that, the other law is inconsistent with them:
+
+- (a) [clause 1](#DLM6747700) as inserted on 8 March 2017 with effect on and after 14 October 2016:
+- (b) [clauses 5 to 8](#LMS469160).
+
+(2) In particular, any **other law**, for the purposes of subclause (1), includes any law in all or any of the following:
+
+- (a) [section 6(1) and (2)](../2002/9-sentencing-act-2002.md#DLM135540) of the Sentencing Act 2002:
+- (b) [sections 25(g)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225527) and [26(2)](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM225528) of the New Zealand Bill of Rights Act 1990:
+- (c) *D (SC 31/2019) v New Zealand Police* \[2021\] NZSC 2.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 clause 12: inserted, on 23 March 2021, by [section 5(7)](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464321) of the Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021 (2021 No 5).
 
 </details>
 
@@ -1331,6 +1549,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Child Protection (Child Sex Offender Government Agency Registration) Amendment Act 2021](../2021/5-child-protection-child-sex-offender-government-agency-registration-amendment.md#LMS464293) (2021 No 5)
 
 Privacy Act 2020 (2020 No 31): [section 217](../2020/31-privacy-act-2020.md#LMS23706)
 
