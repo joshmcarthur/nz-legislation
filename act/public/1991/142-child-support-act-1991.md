@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2020-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2021-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2020
+**Version as at:** 24 March 2021
 
 **Assent:** 18 December 1991
 
@@ -193,6 +193,8 @@ Title
 - (a) a carer of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a receiving carer of the child; or
 - (b) a person who is entitled to receive child support under [section 58(1)](#DLM254094) or [68(1)](#DLM254321)
 
+**social security beneficiary** means a person who is in receipt of a social security benefit
+
 **social security benefit** means—
 
 - (a) sole parent support under [section 29](../2018/32-social-security-act-2018.md#DLM6783166) of the Social Security Act 2018:
@@ -299,6 +301,7 @@ Title
 - Section 2(1) **receiving carer**: replaced, on 25 February 2016, by [section 4(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **social security beneficiary**: inserted (with effect on 26 November 2018), on 24 March 2021, by [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931) of the Child Support Amendment Act 2021 (2021 No 6).
 - Section 2(1) **social security benefit**: replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
 - Section 2(1) **social security benefit** paragraph (e): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 2(1) **social security benefit** paragraph (f): inserted (with effect on 20 April 2020), on 30 April 2020, by [section 25(2)](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340966) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
@@ -6343,7 +6346,7 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 <details><summary>Amendment history</summary>
 
-- Section 135GA: inserted, on 25 February 2016, by [section 45](../1994/166-tax-administration-act-1994.md#DLM351396) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135GA: inserted, on 25 February 2016, by [section 45](../2013/12-child-support-amendment-act-2013.md#DLM4071892) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 135GA(1)(b): replaced, on 1 April 2016, by [section 46(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 135GA(2)(b): replaced, on 1 April 2016, by [section 46(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 135GA(2)(c): inserted, on 1 April 2016, by [section 46(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495411) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -10738,6 +10741,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Child Support Amendment Act 2021 (2021 No 6): [section 4(2)](../2021/6-child-support-amendment-act-2021.md#LMS301931)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
