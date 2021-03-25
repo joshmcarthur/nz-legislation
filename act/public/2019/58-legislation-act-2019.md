@@ -9,9 +9,9 @@ assent: "2019-10-28"
 
 # Legislation Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/58-legislation-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/58-legislation-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/58-legislation-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/58/en/2021-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 25 March 2021
 
 **Assent:** 28 October 2019
 
@@ -38,11 +38,21 @@ This Act is the Legislation Act 2019.
 (1) This Act comes into force as follows:
 
 - (a) [section 147](#DLM7298481) (which contains regulation-making powers) comes into force on the day after the date of Royal assent:
+- (aa) the following provisions (which contain regulation-making powers) come into force on the day after the date on which the [Secondary Legislation Act 2021](../2021/7-secondary-legislation-act-2021.md#LMS268923) receives the Royal assent:
+  - (i) [clause 19](#DLM7298577) of Schedule 1 and [section 6](#DLM7298186) (but only for the purpose of giving effect to clause 19):
+  - (ii) [section 147A](#LMS475679):
 - (b) the rest of this Act comes into force—
   - (i) on 1 or more dates set by Order in Council; or
-  - (ii) to the extent not brought into force earlier, on the fifth anniversary of the date of Royal assent.
+  - (ii) to the extent not brought into force earlier, on the fifth anniversary of the date on which the [Secondary Legislation Act 2021](../2021/7-secondary-legislation-act-2021.md#LMS268923) receives the Royal assent.
 
 (2) One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(aa): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 2(1)(b)(ii): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298130"></a>
 
@@ -112,6 +122,8 @@ This Act is the Legislation Act 2019.
 
 **current drafting practice**, in [subpart 2](#DLM7298371) of Part 3, has the meaning set out in [section 85](#DLM7298373)
 
+**disallowance exemption** means an exemption under [section 115(a) to (d)](#DLM7298431)
+
 **empowering legislation**, in relation to any secondary legislation or instrument, means—
 
 - (a) the legislation that empowers the making of the secondary legislation or instrument; or
@@ -162,7 +174,7 @@ This Act is the Legislation Act 2019.
 **secondary legislation** means an instrument (whatever it is called) that—
 
 - (a) is made under an Act if the Act (or any other legislation) states that the instrument is secondary legislation; or
-- (b) is made under the Royal prerogative and has legislative effect
+- (b) is made under the Royal prerogative in a form and for a purpose set out in [Schedule 1A](#LMS475828)
 
 **Example**
 
@@ -175,6 +187,13 @@ The ABC Act 2018 enables the Governor-General, by Order in Council, either to ma
 (2) In this Act, a reference to the **maker** of any secondary legislation or instrument is, if the Governor-General is empowered to make that legislation or instrument, a reference to the relevant Minister for that secondary legislation or instrument.
 
 (3) *See also* the definitions of terms for all legislation in [section 13](#DLM7298197), which also apply to this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1) **disallowance exemption**: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 5(1) **secondary legislation** paragraph (b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298186"></a>
 
@@ -287,7 +306,7 @@ In legislation,—
 
 **Minister**, in relation to any legislation, means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is responsible for the administration of the legislation
 
-**Ministry**, in relation to any legislation, means the department or departmental agency (within the meaning of [section 27A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
+**Ministry**, in relation to any legislation, means the department, departmental agency, or interdepartmental venture (as named in Part 1, 2, or 4 of [Schedule 2](../2020/40-public-service-act-2020.md#LMS207451) of the Public Service Act 2020) that, with the authority of the Prime Minister, is responsible for the administration of the legislation
 
 **month** means a calendar month
 
@@ -350,6 +369,7 @@ In legislation,—
 <details><summary>Amendment history</summary>
 
 - Section 13 **department**: replaced, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
+- Section 13 **Ministry**: replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -494,9 +514,18 @@ Acts Interpretation Act 1901 s 15AD (Aust)
 
 (2) If an Act does not state or provide for a commencement date for the Act or part, the Act or part comes into force on the day after Royal assent.
 
-(3) However, an Act’s Title and commencement sections, and any section identifying the principal legislation amended, come into force on Royal assent (and no reference in the commencement section includes them).
+(3) However, an Act’s Title and commencement sections, and any principal legislation provision, come into force on Royal assent (and no reference in the commencement section includes them).
+
+(4) In subsection (3), **principal legislation provision** means a section or part of a section that identifies legislation being amended.
 
 1999 No 85 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 25(3): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 25(4): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298273"></a>
 
@@ -865,19 +894,42 @@ A form is not invalid just because it contains minor differences from an approve
 
 #### 53 Extension of power to approve or prescribe forms
 
-(1) This section applies to a power conferred by legislation to approve or prescribe a form used to supply information that must or may be supplied to any person, or made available, for any purpose.
+(1) This section applies to a power (**power A**) conferred by legislation to approve or prescribe a form used to supply information that must or may be supplied to any person, or made available, for any purpose.
 
-(2) The power includes a power to do any 1 or more of the following:
+(2) Power A includes a power (**power B**) to do any 1 or more of the following:
 
 - (a) identify the information to be supplied or made available:
 - (b) approve or prescribe a method, format, or medium for supplying information or making information available:
-- (c) in the case of a power to prescribe a form, authorise a prescribed person to approve or prescribe a form or a method, format, or medium for supplying information or making information available.
+- (c) if power A is a power to prescribe a form, authorise a prescribed person to approve or prescribe a form or a method, format, or medium for supplying information or making information available.
 
-(3) The power to do anything under subsection (2) may be exercised in place of, or as well as, the power to approve or prescribe a form.
+(3) Power B may be exercised in place of, or as well as, power A.
 
-(4) Information supplied or made available under the power under subsection (2) complies with legislation that refers to, requires, or otherwise operates with the form as if the information had been supplied or made available in an approved or a prescribed form (and the legislation applies, with all necessary modifications, accordingly).
+(4) Information supplied or made available under power B complies with legislation that refers to, requires, or otherwise operates with the form as if the information had been supplied or made available in an approved or a prescribed form (and the legislation applies, with all necessary modifications, accordingly).
+
+(5) Subsection (6) applies if—
+
+- (a) power A is itself a power to make secondary legislation; and
+- (b) secondary legislation made under power A (and in reliance on the power B referred to in subsection (2)(c)) authorises a person to approve or prescribe a form and, in doing so, to determine the information to be supplied or made available; and
+- (c) the form, rather than the secondary legislation, will identify the information to be supplied or made available.
+
+(6) If this subsection applies,—
+
+- (a) the instrument by which the person approves or prescribes the form is secondary legislation (*see* [Part 3](#DLM7298343) of the Legislation Act 2019 for publication requirements); and
+- (b) the secondary legislation referred to in subsection (5)(b) must contain a statement to that effect.
 
 1995 No 16 [s 87B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md); 2002 No 35 [s 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md); 2008 No 91 [s 154](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md); 2013 No 69 [ss 543(1)(e)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091804), [544(1)(a)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091805), [546(1)(g), (i)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091807), [548(1)(i)](../2013/69-financial-markets-conduct-act-2013.md#DLM4091810)
+
+<details><summary>Amendment history</summary>
+
+- Section 53(1): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(2): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(2)(c): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(3): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(4): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(5): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 53(6): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Time and distance
 
@@ -1217,28 +1269,46 @@ The PCO must ensure that,—
 
 (2) The maker of the secondary legislation must comply with the applicable publication requirements (if any) for that secondary legislation.
 
+(3) For the purpose of this Act and any other legislation, the secondary legislation is published under this Act when the maker first complies with the applicable publication requirements.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(3): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS260122"></a>
 
 #### 74 Applicable publication requirements for secondary legislation not published by PCO
 
 (1) The **applicable publication requirements** for any secondary legislation not published by the PCO are the first of the following that applies to its empowering provision:
 
+- (aa) the minimum requirements that apply under regulations made under this Act (if any):
 - (a) the requirements recorded and published by the PCO under [clause 14](#LMS208655) of Schedule 1 (if any):
-- (b) the 1 or more requirements to publish, notify, or otherwise make secondary legislation available (together with any exemptions or limits on those requirements) that applied to the empowering provision immediately before this section came into force (if any):
-- (c) the minimum requirements that apply under regulations made under this Act (if any).
+- (b) the 1 or more requirements to publish, notify, or otherwise make secondary legislation available (together with any exemptions or limits on those requirements) that applied under an Act to the empowering provision immediately before this section came into force (if any).
+- (c) *\[Repealed\]*
 
-(2) However, if [section 75](#LMS260406) applies to the secondary legislation, the **applicable publication requirements** are those set in that section.
+(2) In addition, if [section 75](#LMS260406) applies to the secondary legislation, the **applicable publication requirements** include those set out in that section.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1)(aa): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(1)(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(1)(c): repealed, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 74(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS260406"></a>
 
-#### 75 Applicable publication requirements for secondary legislation with international transparency obligations under CPTPP
+#### 75 Additional applicable publication requirements for secondary legislation with international transparency obligations under CPTPP
 
 (1) This section applies to secondary legislation not published by the PCO that—
 
 - (a) is made by a Minister or a relevant central government entity (even if the Minister or entity is performing a statutorily independent function); and
 - (b) relates to international transparency obligations (because the publishing under this Part of copies of and links to the legislation would help meet those obligations).
 
-(2) The applicable publication requirements for secondary legislation with international transparency obligations are that the maker must ensure that—
+(2) The additional applicable publication requirements for secondary legislation with international transparency obligations are that the maker must ensure that—
 
 - (a) the secondary legislation is published on the maker’s website as soon as practicable; and
 - (b) the secondary legislation’s details are in, or with, the secondary legislation as published on the maker’s website; and
@@ -1252,6 +1322,13 @@ The PCO must ensure that,—
 - (c) the details are in or with a consolidation of the principal secondary legislation that is published as required by subsection (2).
 
 2012 No 119 [ss 36C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36D(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36E(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [36F(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75 heading: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 75(2): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS260414"></a>
 
@@ -1343,6 +1420,23 @@ In this section and [sections 74 to 76](#LMS260122),—
 
 2012 No 119 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
+<a id="LMS475215"></a>
+
+#### 79A Legislative status of publication notes and information
+
+The following, inserted by the PCO in carrying out its functions of publishing and consolidating legislation, do not form part of the text of the official version of legislation (even if published in that version):
+
+- (a) machine-readable text, links, or other metadata inserted as an aid to assist users of electronic versions of legislation:
+- (b) a record of the legislative history of the legislation (including a record of the fact that changes have been made by the PCO under [subpart 2](#DLM7298371)):
+- (c) information recorded and published by the PCO under [clause 14](#LMS208655) of Schedule 1 or as an aid to assist users to understand how this Act applies to secondary legislation:
+- (d) any other note or information that is clearly identified, in a suitable place on the legislation website, as not forming part of the legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 79A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS38631"></a>
 
 #### 80 Evidential status of minimum legislative information
@@ -1398,6 +1492,31 @@ All courts and persons acting judicially must take judicial notice of all legisl
 (2) A direction given by the Attorney-General under this Part must be given to the PCO in writing.
 
 2012 No 119 [ss 6(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+### Annual report on exemptions from presentation and other drafting and publication matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS475824"></a>
+
+#### 83A Annual report on exemptions from presentation and other drafting and publication matters
+
+(1) The Chief Parliamentary Counsel must, as soon as practicable after the end of each financial year of the PCO, prepare a report on the following matters and provide it to the Attorney-General:
+
+- (a) the extent to which makers have relied on presentation exemptions during the previous financial year; and
+- (b) any other practices relating to the design, drafting, and publication of legislation that the Chief Parliamentary Counsel thinks fit.
+
+(2) The Attorney-General must present the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 83A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298371"></a>
 
@@ -1570,14 +1689,23 @@ For the purposes of amendments to, incorporation of, or reference to legislation
 
 <a id="DLM7298383"></a>
 
-#### 91 Changes to be noted in legislation
+#### 91 Changes to legislation to be noted on legislation website
 
-If changes authorised by this subpart are made, the relevant version of the legislation must—
+If changes authorised by this subpart are made, the PCO must—
 
-- (a) indicate that fact in a suitable place; and
-- (b) outline in general terms, and in a suitable place, the changes made.
+- (a) indicate that fact in a suitable place in the legislation or otherwise on the legislation website; and
+- (b) outline in general terms, and in a suitable place in the legislation or otherwise on the legislation website, the changes made.
 
 2012 No 119 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 91 heading: replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91(a): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 91(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298384"></a>
 
@@ -1867,7 +1995,7 @@ In this Part, unless the context otherwise requires,—
 - (a) specify 1 or more classes of secondary legislation to which [section 103](#DLM7298414) applies:
 - (b) in addition to the information referred to in subsection (2)(a), require a disclosure statement to contain, or have a link to, other information about specified matters (for example, information about the drafting of the legislation or about plans for the implementation, monitoring, or review of the legislation).
 
-(4) A notice under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+(4) A notice under this section is secondary legislation (*see* Part 3 for publication requirements).
 
 <a id="DLM7298420"></a>
 
@@ -1943,10 +2071,16 @@ The purpose of this Part is to support Parliament in overseeing and controlling 
 
 (2) However,—
 
-- (a) if a presentation exemption applies to secondary legislation (or a part of secondary legislation) under [Part 1](#LMS263893) of Schedule 3, or under legislation listed in that Part, this requirement does not apply to that legislation or part; and
+- (a) if a presentation exemption applies to secondary legislation (or a part of secondary legislation) under [Schedule 3](#DLM7298606), this requirement does not apply to that legislation or part; and
 - (b) *see also* section 161A of the Local Government Act 2002, which provides that this requirement does not apply to secondary legislation made by a local authority or a council-controlled organisation unless the empowering legislation (or other legislation) expressly requires presentation to the House of Representatives.
 
 2012 No 119 [s 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 114(2)(a): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298430"></a>
 
@@ -1961,9 +2095,15 @@ This subpart applies to secondary legislation other than—
 - (a) secondary legislation made by resolution of the House of Representatives; or
 - (b) secondary legislation made under the Royal prerogative; or
 - (c) a bylaw as defined in [section 2](../1910/28-by-laws-act-1910.md#DLM176987) of the Bylaws Act 1910; or
-- (d) secondary legislation made under an empowering provision that is listed in [Part 2](#LMS263894) of Schedule 3.
+- (d) secondary legislation to which a disallowance exemption applies under [Schedule 3](#DLM7298606).
 
 2012 No 119 [s 38(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 115(d): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="DLM7298432"></a>
 
@@ -2032,7 +2172,7 @@ This subpart applies to secondary legislation other than—
 
 #### 120 Resolution or motion is secondary legislation
 
-(1) A resolution or a motion that (whether itself or as a result of [section 117](#DLM7298433)) disallows, amends, or replaces secondary legislation under this subpart is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+(1) A resolution or a motion that (whether itself or as a result of [section 117](#DLM7298433)) disallows, amends, or replaces secondary legislation under this subpart is secondary legislation (*see* Part 3 for publication requirements).
 
 (2) For that purpose, the Clerk of the House of Representatives must lodge a copy of the resolution or notice of the motion with the PCO, and the PCO must publish it as if it had been drafted by the PCO, under [section 69(3)](#DLM7298353).
 
@@ -2292,7 +2432,7 @@ The Chief Parliamentary Counsel has all the powers that are reasonably necessary
 
 (4) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, specify countries and jurisdictions for the purposes of subsections (1)(b) and (2)(b).
 
-(5) An order under this section is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+(5) An order under this section is secondary legislation (*see* Part 3 for publication requirements).
 
 2012 No 119 [s 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
@@ -2420,7 +2560,10 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 - (a) prescribing additional minimum legislative information for the purposes of the definition of that term in [section 5(1)](#DLM7298133):
 - (b) prescribing information for the purposes of the obligation for the PCO to notify the making of secondary legislation in the *Gazette* under [section 69](#DLM7298353):
-- (c) prescribing minimum requirements for the manner in which secondary legislation, or a part of secondary legislation, must be published, notified, or otherwise made available for the purpose of the applicable publication requirements under [section 74(1)](#LMS260122) (but only for empowering provisions that are enacted on or after the main commencement date):
+- (c) prescribing minimum requirements for the manner in which secondary legislation, or a part of secondary legislation, must be published, notified, or otherwise made available for the purpose of the applicable publication requirements under [section 74(1)](#LMS260122) (but only for empowering provisions that—
+  - (i) are enacted on or after the main commencement date; or
+  - (ii) were enacted before the main commencement date and are specified in the regulations as ones to which [section 74(1)(aa)](#LMS260122) applies); or
+  - (iii) are in this Act:
 - (d) prescribing any instrument of the Crown for the purposes of paragraph (d) of the definition of relevant central government entity in [section 77](#LMS260423) (as in force on the main commencement date):
 
 **Requirements for publication and lodgement for publication on and after publication commencement date**
@@ -2462,10 +2605,7 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
   - (iii) any matters set out in paragraphs (a) to (l) that are relevant to minimum legislative information or secondary legislation that is lodged under that subpart:
 - (t) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-(2) The following are secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements):
-
-- (a) regulations under this section:
-- (b) a notice under subsection (1)(i).
+(2) The Attorney-General must, before making a recommendation to specify an empowering provision under subsection (1)(c)(ii), be satisfied that the maker of the secondary legislation under that empowering provision has recommended that [section 74(1)(aa)](#LMS260122) apply to the empowering provision.
 
 (3) The Attorney-General must, before making a recommendation in relation to an exemption under subsection (1)(k),—
 
@@ -2484,9 +2624,54 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 (7) Any fee, charge, or cost payable to the PCO is recoverable by the PCO in any court of competent jurisdiction as a debt due to the PCO.
 
+(7A) Regulations made under this section are secondary legislation (*see* Part 3 for publication requirements).
+
+(7B) If regulations made under subsection (1)(i) authorise the PCO to determine or prescribe matters by notice,—
+
+- (a) a notice made under the regulations is secondary legislation (*see* Part 3 for publication requirements); and
+- (b) the regulations must contain a statement to that effect.
+
 (8) References to sections of this Act (or to terms) in subsection (1)(f) to (l) are to sections as in force (and to terms as defined) on and after the publication commencement date.
 
 (9) In this section, **main commencement date** and **publication commencement date** have the meanings set out in [clause 2](#DLM7298528) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Section 147(1)(c): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(1)(c)(i): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(1)(c)(ii): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(1)(c)(iii): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(7A): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Section 147(7B): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+<a id="LMS475679"></a>
+
+#### 147A Regulations may make consequential amendments to other secondary legislation that authorises sub-delegated legislation
+
+(1) This section applies to any secondary legislation that—
+
+- (a) authorises the making of other secondary legislation (**sub-delegated legislation**); and
+- (b) is required, by its own empowering legislation, to contain a statement to the effect that the sub-delegated legislation is secondary legislation.
+
+(2) A failure to contain that statement does not affect the validity of either the secondary legislation or the sub-delegated legislation.
+
+(3) However, the Governor-General may, by Order in Council, make regulations to amend the secondary legislation (whether or not made by the Governor-General) to—
+
+- (a) contain a statement to that effect and refer to [Part 3](#DLM7298343) of this Act as containing the publication requirements; and
+- (b) make any other consequential amendments.
+
+(4) The only facts, circumstances, or preconditions that must exist or be satisfied before those amendments are made are those that apply under this section.
+
+(5) Regulations made under this section are secondary legislation (*see* Part 3 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 147A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Review of revision programme provisions
 
@@ -2761,10 +2946,19 @@ The order is secondary legislation.
 (2) For the purposes of the applicable publication requirements under that paragraph (as in force on the main commencement date),—
 
 - (a) the PCO may record and publish, as the applicable publication requirements for the empowering provision,—
-  - (i) the 1 or more requirements to publish, notify, or otherwise make available secondary legislation made under the empowering provision that applied, with the same or substantially the same effect, immediately before the main commencement date; and with
+  - (i) the 1 or more requirements to publish, notify, or otherwise make available secondary legislation made under the empowering provision that applied under an Act, with the same or substantially the same effect, immediately before the main commencement date; and with
   - (ii) any exemptions or limits on those requirements; and with
   - (iii) any necessary modifications in light of other amendments made to the legislation on or after the main commencement date; and
 - (b) the PCO must publish those applicable publication requirements, on the legislation website, by publishing either a link to the previous provision that set out that requirement or the record made under paragraph (a).
+
+(3) Nothing in this clause limits the information that the PCO may record and publish in relation to an Act in relation to an empowering provision (for example, as an aid to assist users to understand how this Act applies to secondary legislation).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14(2)(a)(i): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 14(3): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS43303"></a>
 
@@ -2799,8 +2993,14 @@ The order is secondary legislation.
 (6) For the purposes of subclause (2)(b), in relation to the applicable publication requirements for secondary legislation with international transparency obligations,—
 
 - (a) [sections 75 to 77](#LMS260406) continue to apply (as in force immediately before the publication commencement date):
-- (b) any direction made under [section 76](#LMS260414) (or previously under [section 36E(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012) continues in force, and may continue to be amended or revoked as if section 76 were still in force:
+- (b) any direction made under [section 76](#LMS260414) (or previously under [section 36E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) or [36F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012) continues in force, and may continue to be amended or revoked as if section 76 were still in force:
 - (c) any regulations made for the purposes of the definition of relevant central government entity continue in force, and may continue to be amended or revoked as if [section 147(1)(d)](#DLM7298481) were still in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15(6)(b): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS46000"></a>
 
@@ -2845,36 +3045,48 @@ The following sections do not apply to minimum legislative information lodged, o
 
 <a id="DLM7298577"></a>
 
-#### 19 Transitional regulation-making power to clarify or correct legislative status of instruments
+#### 19 Transitional regulation-making power
 
 (1) The purpose of this clause is to facilitate an orderly implementation of this Act by enabling amendments that—
 
 - (a) ensure that instruments are secondary legislation under this Act if they have, or any part of them has, legislative effect (and exclude instruments from being secondary legislation if no part of them has legislative effect); and
+- (ab) if they are secondary legislation, ensure that this Act applies appropriately to them; and
 - (b) are consistent with the purpose of this Act.
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General,—
+(2) The Governor-General may, by Order in Council made on the recommendation of the Attorney-General, make regulations for any 1 or more of the following purposes:
 
-- (a) declare that instruments made under legislation are secondary legislation or are excluded from being secondary legislation; and
-- (b) make any 1 or more of the following amendments to legislation to give effect to that declaration or exclusion:
-  - (i) insert or repeal any statement to the effect that those instruments are secondary legislation (and must be published under this Act):
-  - (ii) in the case of an inclusion, repeal any requirement for those instruments to be published or notified by another means:
-  - (iii) in the case of an exclusion, insert a requirement for those instruments to be published, notified, or otherwise made available by another means:
-  - (iv) make any other amendment that is necessary for that purpose or that is consequential on other amendments authorised by this clause (for example, removing any reference to disallowable instruments).
+- (a) to amend legislation to insert, delete, or amend a statement to the effect that an instrument or a class of instruments is secondary legislation (together with a statement referring to [Part 3](#DLM7298343) of this Act for publication requirements):
+- (b) to amend [Schedule 1A](#LMS475828) of this Act to insert, delete, or amend a description of an instrument made by Royal prerogative:
+- (c) to amend [Schedule 3](#DLM7298606) of this Act to insert, delete, or amend an exemption from this Act:
+- (d) to make another amendment to legislation that is necessary or desirable—
+  - (i) as a consequence of an instrument, or a class of instruments, being secondary legislation or not (for example, to delete any reference to disallowable instruments or to insert publication or notification requirements for instruments that are not secondary legislation); or
+  - (ii) to ensure that this Act applies appropriately in relation to the instrument (for example, to clarify the maker of the instrument or to permit the instrument to continue to come into force despite not yet being published); or
+  - (iii) as a consequence of another amendment authorised by this clause (for example, to update the legislation to reflect changed section references or procedural requirements).
 
 (3) The Attorney-General may make a recommendation under this clause only after—
 
 - (a) consulting the committee of the House of Representatives that is responsible for the review of secondary legislation; and
 - (b) having regard to the purpose of this clause.
 
-(4) An order under this clause is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+(4) Regulations made under this clause are secondary legislation (*see* Part 3 for publication requirements).
 
-(5) This clause is repealed on the third anniversary of the main commencement date.
+(5) This clause is repealed on the publication commencement date.
 
 2027-10-28
 
 [Legislation Act 2019](#DLM7298104)
 
 Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of Legislation (Repeals and Amendments) Act 2019 (2019 No 59) and subs (5) above and definition of ‘main commencement date’ in clause 2 of this schedule.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 19 heading: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(1)(ab): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(2): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(4): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 19(5): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS40798"></a>
 
@@ -2916,7 +3128,7 @@ Or earlier by OIC otherwise 28 October 2024 plus 3 years. See section 2(1)(b) of
 - (b) the provision provides for all or part of the Act to be brought into force by Order in Council; and
 - (c) the commencement provision does not state that a commencement order under the provision is secondary legislation.
 
-(2) A commencement order made under the provision is secondary legislation (*see* [Part 3](#DLM7298343) for publication requirements).
+(2) A commencement order made under the provision is secondary legislation (*see* Part 3 for publication requirements).
 
 <a id="DLM7298578"></a>
 
@@ -2969,6 +3181,21 @@ The PCO may, after the main commencement date, continue to draft and publish any
 
 (2) [Sections 16C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 continue to apply to those copies despite the repeal of that Act.
 
+<a id="LMS475727"></a>
+
+#### 27A Annual report on exemptions from presentation and other drafting and publication matters
+
+The first annual report required under [section 83A](#LMS475824) must—
+
+- (a) be provided to the Attorney-General as soon as practicable after the end of the financial year ending on 30 June 2022; and
+- (b) cover the period from the main commencement date to 30 June 2022.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 27A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 ### Correcting errors and making other editorial changes
 
 <a id="DLM7298588"></a>
@@ -3018,15 +3245,28 @@ The PCO may, after the main commencement date, continue to draft and publish any
 
 #### 32 Limited application of presentation requirements to secondary legislation made before publication deadline
 
-(1) [Subpart 1](#DLM7298428) of Part 5 of this Act, which requires secondary legislation to be presented to the House of Representatives,—
+(1AA) This clause applies to secondary legislation that is made before the publication deadline for the secondary legislation.
 
-- (a) applies to secondary legislation made on or after the main commencement date if, before that date, instruments made under the same empowering provision were—
+(1) [Subpart 1](#DLM7298428) of Part 5 of this Act, which requires secondary legislation to be presented to the House of Representatives, applies to the secondary legislation only if—
+
+- (a) it is made under an empowering provision that was enacted before the main commencement date and, before that date, instruments made under the provision were—
   - (i) legislative instruments; or
   - (ii) instruments stated by an Act to be disallowable instruments for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); or
-  - (iii) expressly required to be presented to the House of Representatives; and
-- (b) applies to other secondary legislation only if it is made after its publication deadline or it is required to be published by the PCO under this Act.
+  - (iii) expressly required to be presented to the House of Representatives; or
+- (b) it is made under an empowering provision that was enacted on or after the main commencement date.
 
-(2) Subclause (1)(a) does not affect any requirement for the legislation to be presented to the House of Representatives that applied when the secondary legislation was made.
+(2) This clause does not affect any requirement for the legislation to be presented to the House of Representatives that applied when the secondary legislation was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 32(1AA): inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 32(1): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 32(1)(a): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 32(1)(a)(iii): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 32(1)(b): replaced, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 1 clause 32(2): amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Disallowance
 
@@ -3035,6 +3275,21 @@ The PCO may, after the main commencement date, continue to draft and publish any
 #### 33 Old disallowance provisions continue to apply to existing notices of motion, etc
 
 [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 continues to apply to a notice of motion to disallow or amend a disallowable instrument (as defined in that Act) that is given, and not withdrawn or disposed of, before the main commencement date.
+
+<a id="LMS475786"></a>
+
+#### 33A New disallowance provisions apply to previously disallowable instruments
+
+[Subpart 2](#DLM7298430) of Part 5 of this Act (which provides for disallowance of secondary legislation), applies to anything that was an instrument of the following type at the time it was made (or an amendment to that instrument made at any time):
+
+- (a) a legislative instrument (other than a legislative instrument that was stated by an Act not to be disallowable for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)):
+- (b) an instrument that was stated by an Act to be a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 33A: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Confirmation
 
@@ -3053,6 +3308,28 @@ The PCO may, after the main commencement date, continue to draft and publish any
 #### 35 Saving for existing appointment
 
 The Chief Parliamentary Counsel holding office under [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 continues to hold that office under [section 135](#DLM7298466) of this Act.
+
+<a id="LMS475828"></a>
+
+## Schedule 1A Secondary legislation made by Royal prerogative
+
+[s 5(1)](#DLM7298133)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: inserted, on 25 March 2021, by [section 4(3)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
+|  |  |
+| --- | --- |
+| **Form** | **Purpose(s) for which made** |
+| Letters Patent | Constituting the Office of Governor-General of New Zealand (including constituting the Executive Council, conferring powers on the Governor-General and Executive Council, and otherwise providing for them). |
+| Rules | Regulating the use of images of the Royal family for commercial purposes. |
+| Royal Warrant | Establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |
+| Regulations or rules | Regulating the eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |
+| Rules | Regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |
+| Rules | Regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |
 
 <a id="DLM7298598"></a>
 
@@ -3134,21 +3411,110 @@ A failure to comply with this schedule does not invalidate secondary legislation
 
 <a id="DLM7298606"></a>
 
-## Schedule 3 Secondary legislation exempted from presentation or disallowance under this Act
+## Schedule 3 Exemptions from presentation or disallowance under this Act
 
 [ss 114](#DLM7298429), [115](#DLM7298431)
 
-<a id="LMS263893"></a>
+<details><summary>Amendment history</summary>
 
-### Part 1 Exemptions from presentation under section 114
+- Schedule 3: replaced, on 25 March 2021, by [section 4(4)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
-There are no exemptions recorded on enactment (but exemptions may be recorded, by amendment or replacement of this schedule, before commencement of [section 114](#DLM7298429)).
+</details>
 
-<a id="LMS263894"></a>
+- (1) A presentation or disallowance exemption applies to secondary legislation (or part of secondary legislation) under this schedule if—
+  - (a) it is made under an empowering provision to which that exemption applies in accordance with the tables below; and
+  - (b) any exemption ground is met (if specified in the tables for the exemption).
+- (2) Any term or expression that is used in this schedule in relation to any empowering legislation, but not defined in this Act, has the same meaning as in that empowering legislation.
+- (3) *See also* [clause 32](#LMS7911) of Schedule 1 for transitional presentation exemptions.
 
-### Part 2 Exemptions from disallowance under section 115
+| **Empowering provision** | **Exemption grounds** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115(d))** |
+| --- | --- | --- | --- |
+| **Animal Products Act 1999** |  |  |  |
+| [Section 167(1](../1999/93-animal-products-act-1999.md#DLM36133)) (for the purposes of [section 38(2)(b)](../1999/93-animal-products-act-1999.md#DLM34391) or [60](../1999/93-animal-products-act-1999.md#DLM34835)) |  |  | Exemption applies |
+| **Child Poverty Reduction Act 2018** |  |  |  |
+| [Section 6](../2018/57-child-poverty-reduction-act-2018.md#LMS8363) (in combination with [section 34](../2018/57-child-poverty-reduction-act-2018.md#LMS8395)) |  |  | Exemption applies |
+| **Civil Aviation Act 1990** |  |  |  |
+| [Section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 34A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance is inappropriate for reasons of security. | Exemption applies if exemption ground is met |  |
+| [Section 77A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 77B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) | **Exemption ground**<br>Compliance would prejudice the national security interests of New Zealand. | Exemption applies if exemption ground is met |  |
+| [Section 107(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |  |  | Exemption applies |
+| **Civil Defence Emergency Management Act 2002** |  |  |  |
+| [Section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) |  |  | Exemption applies |
+| **Commerce Act 1986** |  |  |  |
+| [Section 52P](../1986/5-commerce-act-1986.md#DLM1685455) |  |  | Exemption applies |
+| [Section 52W](../1986/5-commerce-act-1986.md#DLM1685463) |  |  | Exemption applies |
+| [Section 53ZG](../1986/5-commerce-act-1986.md#DLM1685643) |  |  | Exemption applies |
+| **District Court Act 2016** |  |  |  |
+| [Section 60(1)(b), (2)](../2016/49-district-court-act-2016.md#DLM6942351) |  |  | Exemption applies |
+| **Dog Control Act 1996** |  |  |  |
+| [Section 78A(1)](../1996/13-dog-control-act-1996.md#DLM375476) |  |  | Exemption applies |
+| **Financial Markets Conduct Act 2013** |  |  |  |
+| [Section 556](../2013/69-financial-markets-conduct-act-2013.md#DLM4091821) | **Exemption ground**<br>If the FMA is satisfied on reasonable grounds that it is proper to defer compliance on the ground of commercial confidentiality. | Exemption applies if exemption ground is met |  |
+| **Fisheries Act 1996** |  |  |  |
+| Regulations made under [section 186](../1996/88-fisheries-act-1996.md#DLM397972) | **Exemption ground**<br>The secondary legislation is bylaws made under the regulations for the purposes of [section 49](19-nga-rohe-moana-o-nga-hapu-o-ngati-porou-act-2019.md#LMS16840) of Ngā Rohe Moana o Ngā Hapū o Ngāti Porou Act 2019. |  | Exemption applies if exemption ground is met |
+| **Governor-General Act 2010** |  |  |  |
+| [Section 5](../2010/122-governor-general-act-2010.md#DLM2999122) |  |  | Exemption applies |
+| [Section 6](../2010/122-governor-general-act-2010.md#DLM2999123) |  |  | Exemption applies |
+| [Section 8](../2010/122-governor-general-act-2010.md#DLM2999125) |  |  | Exemption applies |
+| **Health and Safety at Work Act 2015** |  |  |  |
+| [Section 7(5)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976671) |  |  | Exemption applies |
+| [Section 8(2)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104) |  |  | Exemption applies |
+| **Members of Parliament (Remuneration and Services) Act 2013** |  |  |  |
+| [Section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
+| [Section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
+| [Section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  |  | Exemption applies |
+| [Section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  |  | Exemption applies |
+| [Section 32(4), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
+| [Section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
+| [Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) |  | Exemption applies | Exemption applies |
+| **Misuse of Drugs Act 1975** |  |  |  |
+| [Section 4(1), (1B)](../1975/116-misuse-of-drugs-act-1975.md#DLM436192) |  |  | Exemption applies |
+| **Ombudsmen Act 1975** |  |  |  |
+| [Section 15](../1975/9-ombudsmen-act-1975.md#DLM431127) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
+| **Parliamentary Service Act 2000** |  |  |  |
+| [Section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) |  | Exemption applies | *See* [s 115(a)](#DLM7298431) |
+| **Remuneration Authority Act 1977** |  |  |  |
+| [Section 12B(1), (2)](../1977/110-higher-salaries-commission-act-1977.md#DLM16119) |  | Exemption applies | Exemption applies |
+| **Takeovers Act 1993** |  |  |  |
+| [Section 45(1)(a), (b)](../1993/107-takeovers-act-1993.md#DLM326754) | **Exemption ground**<br>The Takeovers Panel is satisfied on reasonable grounds that it is proper to defer compliance for reasons of commercial confidentiality. | Exemption applies while exemption ground is met |  |
+| **Telecommunications Act 2001** |  |  |  |
+| [Section 27](../2001/103-telecommunications-act-2001.md#DLM125799) |  |  | Exemption applies |
+| [Section 30M](../2001/103-telecommunications-act-2001.md#DLM126039) |  |  | Exemption applies |
+| [Section 30R](../2001/103-telecommunications-act-2001.md#DLM126049) |  |  | Exemption applies |
+| [Section 39](../2001/103-telecommunications-act-2001.md#DLM126097) |  |  | Exemption applies |
+| [Section 51](../2001/103-telecommunications-act-2001.md#DLM126425) |  |  | Exemption applies |
+| [Section 58](../2001/103-telecommunications-act-2001.md#DLM126436) |  |  | Exemption applies |
+| [Section 59](../2001/103-telecommunications-act-2001.md#DLM126438) |  |  | Exemption applies |
+| [Section 87](../2001/103-telecommunications-act-2001.md#DLM127114) |  |  | Exemption applies |
+| [Section 94J](../2001/103-telecommunications-act-2001.md#DLM3872916) |  |  | Exemption applies |
+| [Section 170(1)](../2001/103-telecommunications-act-2001.md#LMS131959) |  |  | Exemption applies |
+| [Section 180](../2001/103-telecommunications-act-2001.md#LMS131980) |  |  | Exemption applies |
+| [Section 222](../2001/103-telecommunications-act-2001.md#LMS132042) |  |  | Exemption applies |
+| [Section 236](../2001/103-telecommunications-act-2001.md#LMS134643) |  |  | Exemption applies |
+| [Section 238](../2001/103-telecommunications-act-2001.md#LMS134652) |  |  | Exemption applies |
+| Schedule 2, [clause 10](../2001/103-telecommunications-act-2001.md#DLM128230) |  |  | Exemption applies |
+| Schedule 2, [clause 17](../2001/103-telecommunications-act-2001.md#DLM128251) |  |  | Exemption applies |
+| Schedule 2A, [clause 3](../2001/103-telecommunications-act-2001.md#LMS131519) |  |  | Exemption applies |
+| **Telecommunications (Interception Capability and Security) Act 2013** |  |  |  |
+| [Section 29](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178061) |  |  | Exemption applies |
+| [Section 34](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178065) |  |  | Exemption applies |
+| [Section 49](../2013/91-telecommunications-interception-capability-and-security-act-2013.md#DLM5178094) |  |  | Exemption applies |
+| **Wine Act 2003** |  |  |  |
+| [Section 120(1)](../2003/114-wine-act-2003.md#DLM223281) (for the purposes of [section 41(2)](../2003/114-wine-act-2003.md#DLM222982)) |  |  | Exemption applies |
 
-There are no exemptions recorded on enactment (but exemptions may be recorded, by amendment or replacement of this schedule, before commencement of [section 115](#DLM7298431)).
+\_\_\_\_
+
+| **Empowering provision** | **Presentation exemption (s 114(2)(a))** | **Disallowance exemption (s 115)** |
+| --- | --- | --- |
+| **Royal prerogative** |  |  |
+| Letters Patent Constituting the Office of Governor-General of New Zealand (and other matters included under [Schedule 1A](#LMS475828)). |  | *See* [s 115(b)](#DLM7298431) |
+| Rules regulating the use of images of the Royal family for commercial purposes. |  | *See* [s 115(b)](#DLM7298431) |
+| Royal Warrants establishing Royal Honours and regulating the granting, use, and retention of those Honours (including by delegating any matter to regulations or rules). |  | *See* [s 115(b)](#DLM7298431) |
+| Regulations or rules regulating eligibility and other matters delegated by Royal Warrant in relation to Royal Honours. |  | *See* [s 115(b)](#DLM7298431) |
+| Rules regulating the acceptance and wearing of Commonwealth, foreign, and international Honours by New Zealand citizens. |  | *See* [s 115(b)](#DLM7298431) |
+| Rules regulating the granting, use, and retention of the titles “The Right Honourable” and “The Honourable” in New Zealand. |  | *See* [s 115(b)](#DLM7298431) |
 
 <a id="DLM7298608"></a>
 
@@ -3187,14 +3553,17 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 | Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |  |
 | Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |  |
 | Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |  |
+| Forests Act 1949 | 63ZZI |  |
 | Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |  |
 | Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |  |
 | KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |  |
-| Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) and [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Act 1998 | [167(1)(j)](../1998/110-land-transport-act-1998.md#DLM435407) | Only if the regulations prescribe fees or charges that are identified as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) | Only if the regulations prescribe fees or charges that are identified, or are to be treated, as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
 | Land Transport Management Act 2003 | [65ZJ(1)](../2003/118-land-transport-management-act-2003.md#LMS56402) |  |
 | Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |  |
 | National Animal Identification and Tracing Act 2012 | [62](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) |  |
 | National Animal Identification and Tracing Act 2012 | [67(2)](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430562) |  |
+| New Zealand Horticulture Export Authority Act 1987 | [62B](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM7070875) |  |
 | New Zealand Superannuation and Retirement Income Act 2001 | [15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) |  |
 | New Zealand Superannuation and Retirement Income Act 2001 | [30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) |  |
 | Parental Leave and Employment Protection Act 1987 | [71O](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121728) and [73(1)(ad)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) |  |
@@ -3217,7 +3586,10 @@ There are no exemptions recorded on enactment (but exemptions may be recorded, b
 
 - Schedule 4 Part 1 Education Act 1989: repealed, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 4 Part 1 Education and Training Act 2020: inserted, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
+- Schedule 4 Part 1 Forests Act 1949: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 - Schedule 4 Part 1 Industry Training and Apprenticeships Act 1992: repealed, on 1 April 2020, by [section 78(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/1-education-vocational-education-and-training-reform-amendment-act-2020.md) of the Education (Vocational Education and Training Reform) Amendment Act 2020 (2020 No 1).
+- Schedule 4 Part 1 Land Transport Act 1998: amended, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 4 Part 1 New Zealand Horticulture Export Authority Act 1987: inserted, on 25 March 2021, by [section 4(2)](../2021/7-secondary-legislation-act-2021.md#LMS268933) of the Secondary Legislation Act 2021 (2021 No 7).
 
 </details>
 
@@ -3249,6 +3621,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Secondary Legislation Act 2021 (2021 No 7): [section 4](../2021/7-secondary-legislation-act-2021.md#LMS268933)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
