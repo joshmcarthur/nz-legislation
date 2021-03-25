@@ -10,9 +10,9 @@ gazetted: "2017-06-08"
 
 # Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Regulations 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2020-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2017/122-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/122/en/2021-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2020
+**Version as at:** 25 March 2021
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -197,6 +197,8 @@ Montserrat (1 April 2018)
 
 Netherlands
 
+New Caledonia (1 April 2020)
+
 Nigeria (1 April 2018)
 
 Niue (1 April 2018)
@@ -261,6 +263,7 @@ Vanuatu (1 April 2018)
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 25 March 2021, by [regulation 4](../2021/22-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS448892) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2021 (LI 2021/22).
 - Schedule: amended, on 26 March 2020, by [regulation 4](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306381) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020 (LI 2020/23).
 - Schedule: amended, on 28 March 2019, by [regulation 4](../2019/34-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS155645) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2019 (LI 2019/34).
 - Schedule: amended, on 29 March 2018, by [regulation 5](../2018/27-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS10020) of the Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2018 (LI 2018/27).
@@ -288,6 +291,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2021](../2021/22-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS448885) (LI 2021/22)
 
 [Tax Administration (Reportable Jurisdictions for Application of CRS Standard) Amendment Regulations 2020](../2020/23-tax-administration-reportable-jurisdictions-for-application-of-crs-standard.md#LMS306374) (LI 2020/23)
 
