@@ -9,11 +9,19 @@ assent: "2019-10-28"
 
 # Legislation (Repeals and Amendments) Act 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/59/en/2019-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2019/59-legislation-repeals-and-amendments-act-2019.md) · [Official version](https://www.legislation.govt.nz/act/public/2019/59/en/2021-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 March 2021
 
 **Assent:** 28 October 2019
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Parliamentary Counsel Office.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,9 +40,15 @@ This Act is the Legislation (Repeals and Amendments) Act 2019.
 - (a) [Part 1](#LMS265606) and [Schedule 1](#LMS265687) (which contain interim amendments to the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and other Acts) come into force on the day after the date of Royal assent:
 - (b) the rest of this Act comes into force—
   - (i) on 1 or more dates set by Order in Council; or
-  - (ii) to the extent not brought into force earlier, on the fifth anniversary of the date of Royal assent.
+  - (ii) to the extent not brought into force earlier, on the fifth anniversary of the date on which the [Secondary Legislation Act 2021](../2021/7-secondary-legislation-act-2021.md#LMS268923) receives the Royal assent.
 
 (2) One or more Orders in Council may set different dates for different provisions (and, for that purpose, may commence a provision only for the purpose of giving effect to some, but not other, parts of this Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1)(b)(ii): amended, on 25 March 2021, by [section 6(2)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 <a id="LMS265606"></a>
 
@@ -86,11 +100,11 @@ Copies or reprints of legislation published under the [Legislation Act 2012](htt
 
 The [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) (1999 No 85) is repealed.
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 ### Amendments to Imperial Laws Application Act 1988
 
@@ -100,11 +114,11 @@ May be brought into force earlier by OIC — see s 2(2)(b)
 
 [Sections 8](#LMS265611) and [9](#LMS265617) amend the [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073).
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Imperial Laws Application Act 1988](../1988/112-imperial-laws-application-act-1988.md#DLM135073)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 <a id="LMS265611"></a>
 
@@ -149,11 +163,11 @@ After [section 6](../1988/112-imperial-laws-application-act-1988.md#DLM135089), 
 
 The [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) (2012 No 119) is repealed.
 
-2024-10-28
+OIC 2021/251 2021-10-28
 
 [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 <a id="LMS265623"></a>
 
@@ -167,13 +181,19 @@ May be brought into force earlier by OIC — see s 2(2)(b)
 - (b) [Legislation (Recognition of Overseas Lawyers) Order 2014](../../../secondary-legislation/pco-drafted/2014/123-legislation-recognition-of-overseas-lawyers-order-2014.md#DLM6026200) as if made under [section 137](58-legislation-act-2019.md#DLM7298468):
 - (c) [Legislation (Official Versions) Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/267-legislation-official-versions-regulations-2015.md) as if made under [section 147](58-legislation-act-2019.md#DLM7298481):
 - (d) any order made under [section 36C(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 as if made under [section 147(1)(d)](58-legislation-act-2019.md#DLM7298481):
-- (e) any direction given under [section 36E(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 as if made under [section 76](58-legislation-act-2019.md#LMS260414).
+- (e) any direction given under [section 36E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) or [36F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 as if made under [section 76](58-legislation-act-2019.md#LMS260414).
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Legislation (Publication) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/244-legislation-publication-order-2013.md)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
+
+<details><summary>Amendment history</summary>
+
+- Section 11(2)(e): amended, on 25 March 2021, by [section 6(3)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
 
 ### Repeal of Reprint of Statutes Act 1931
 
@@ -183,11 +203,11 @@ May be brought into force earlier by OIC — see s 2(2)(b)
 
 The [Reprint of Statutes Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md) (1931 No 13) is repealed.
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Reprint of Statutes Act 1931](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1931/13-reprint-of-statutes-act-1931.md)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 ### Amendment to Local Government Act 2002
 
@@ -197,11 +217,11 @@ May be brought into force earlier by OIC — see s 2(2)(b)
 
 [Section 14](#LMS265638) amends the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) (the **principal Act**).
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 <a id="LMS265638"></a>
 
@@ -279,11 +299,11 @@ After [section 161](../2002/84-local-government-act-2002.md#DLM173419), insert:
 
 [Section 16](#LMS265644) amends the [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md) (the **principal Act**).
 
-2024-10-28
+OIC LI 2021/251 2021-10-28
 
 [Parliamentary Privilege Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+Part brought into force by LI 2021/251
 
 <a id="LMS265644"></a>
 
@@ -311,11 +331,11 @@ In Part 4, after [subpart 5](https://github.com/joshmcarthur/nz-legislation/blob
 
 Amend the [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104) as set out in [Schedule 2](#LMS265913).
 
-2024-10-28
+2026-03-24
 
 [Legislation Act 2019](58-legislation-act-2019.md#DLM7298104)
 
-May be brought into force earlier by OIC — see s 2(2)(b)
+May be brought into force earlier by OIC — see s 2(1)(b). Note commencement section 2(1)(b)(ii) has now been updated by the Secondary Legislation Act 2021 (section 6(2)). amend notes has been changed to reflect new date by new wording in s 2(1)(b)(ii) (Doreen 7/4/21)
 
 <a id="LMS265687"></a>
 
@@ -731,7 +751,7 @@ Replace [sections 69 to 77](58-legislation-act-2019.md#DLM7298353), and the cros
 > - (c) all secondary legislation; and
 > - (d) minimum legislative information for all secondary legislation.
 >
-> (2) However, if exemptions of the following type apply (whether under section 77, the empowering legislation, or other legislation), the following sections and obligations do not apply:
+> (2) However, if exemptions of the following type apply (whether under section 77, Schedule 3, or other legislation), the following sections and obligations do not apply:
 >
 > |  |  |
 > | --- | --- |
@@ -805,13 +825,15 @@ Replace [sections 69 to 77](58-legislation-act-2019.md#DLM7298353), and the cros
 >
 > (4) However, this section does not apply if—
 >
-> - (a) the empowering legislation or any other Act expressly authorises the legislation to commence despite it not being published or at a time that is before the relevant publication requirement is practicably capable of being met; or
+> - (a) the empowering legislation or any other enactment expressly authorises the legislation or part to commence—
+>   - (i) even if it is not yet published; or
+>   - (ii) on or after a particular date or event; or
 > - (b) a list exemption applies; or
 > - (c) an exemption from this section applies under regulations made under this Act.
 >
 > (5) In this section,—
 >
-> **commencement date** means the date or time when the secondary legislation or part would otherwise commence (including as a result of sections 25 to 29)
+> **commencement date** means the date or time when the secondary legislation or part would otherwise commence (including as a result of sections 26 to 29)
 >
 > **relevant publication requirement**, in relation to any secondary legislation or part, means—
 >
@@ -875,6 +897,14 @@ Replace [sections 69 to 77](58-legislation-act-2019.md#DLM7298353), and the cros
 >
 > (5) An exemption under this section is secondary legislation (*see* this Part for publication requirements).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 new section 69(2): amended, on 25 March 2021, by [section 6(4)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 2 new section 73(4)(a): replaced, on 25 March 2021, by [section 6(5)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
+- Schedule 2 new section 73(5) **commencement date**: amended, on 25 March 2021, by [section 6(6)](../2021/7-secondary-legislation-act-2021.md#LMS268934) of the Secondary Legislation Act 2021 (2021 No 7).
+
+</details>
+
 <a id="LMS265909"></a>
 
 #### Section 80
@@ -903,12 +933,20 @@ Replace [section 120(2)](58-legislation-act-2019.md#DLM7298437) with:
 
 Repeal [section 147(1)(b) to (d)](58-legislation-act-2019.md#DLM7298481).
 
-**Legislative history**
+**Reprints notes**
 
-2019-10-16 Divided from Legislation Bill (Bill 275–2) as Bill 275–3A
+### 1 General
 
-2019-10-22 Third reading
+This is a reprint of the Legislation (Repeals and Amendments) Act 2019 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2019-10-28 Royal assent
+### 2 Legal status
 
-This Act is administered by the Parliamentary Counsel Office.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Secondary Legislation Act 2021 (2021 No 7): [section 6](../2021/7-secondary-legislation-act-2021.md#LMS268934)
