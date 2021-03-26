@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2021-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 26 March 2021
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [section 228](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the KiwiSaver Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 228](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -639,6 +639,33 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 </details>
 
+### Withdrawal for life-shortening congenital conditions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 26 March 2021, by [regulation 4](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449990) of the KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021 (LI 2021/25).
+
+</details>
+
+<a id="LMS471206"></a>
+
+#### 32 List of life-shortening congenital conditions for purposes of KiwiSaver scheme rules
+
+(1) This regulation prescribes the life-shortening congenital conditions for the purposes of [clause 12B(1)(a)](../../../act/public/2006/40-kiwisaver-act-2006.md#LMS333528) of the KiwiSaver scheme rules.
+
+(2) The conditions are—
+
+- (a) Down syndrome (Down’s syndrome); and
+- (b) cerebral palsy; and
+- (c) Huntington’s disease (Huntington’s chorea); and
+- (d) fetal alcohol spectrum disorder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32: inserted, on 26 March 2021, by [regulation 4](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449990) of the KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021 (LI 2021/25).
+
+</details>
+
 ### Implied term as to no external financial advantages
 
 <details><summary>Amendment history</summary>
@@ -647,7 +674,7 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 </details>
 
-<a id="DLM4859001"></a>
+<a id="LMS473391"></a>
 
 #### 32 Implied term as to no external financial advantages
 
@@ -812,6 +839,7 @@ Annual return for year ended 31 March \[*year*\]
 | KiwiSaver end payment date withdrawals | \[*number*\] | \[*amount*\] |  |
 | Withdrawals on death | \[*number*\] | \[*amount*\] |  |
 | Serious illness withdrawals | \[*number*\] | \[*amount*\] |  |
+| Life-shortening congenital condition withdrawals | \[*number*\] | \[*amount*\] |  |
 | Withdrawals or transfers on permanent emigration | \[*number*\] | \[*amount*\] |  |
 | Significant financial hardship withdrawals | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations out of scheme into other KiwiSaver schemes | \[*number*\] | \[*amount*\] |  |
@@ -831,6 +859,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 1 table 1: amended, on 26 March 2021, by [regulation 5(1)](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449993) of the KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021 (LI 2021/25).
 - Schedule 1 form 1 table 1: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 1 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
@@ -1005,6 +1034,7 @@ Annual return for year ended 31 March \[*year*\]
 | KiwiSaver end payment date withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Withdrawals on death | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Serious illness withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
+| Life-shortening congenital condition withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Withdrawals or transfers on permanent emigration | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Significant financial hardship withdrawals | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
 | Transfers of members’ accumulations out of scheme into Australian superannuation schemes | \[*number*\] | \[*amount*\] |  | \[*number*\] | \[*amount*\] |  |
@@ -1023,6 +1053,7 @@ Annual return for year ended 31 March \[*year*\]
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 form 2 table 1: amended, on 26 March 2021, by [regulation 5(2)](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449993) of the KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021 (LI 2021/25).
 - Schedule 1 form 2 table 1: amended, on 1 December 2014, by [regulation 19](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287731) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
 - Schedule 1 form 2 table 1: amended, on 31 March 2012, by [regulation 6](../2012/32-kiwisaver-amendment-regulations-2012.md#DLM4310211) of the KiwiSaver Amendment Regulations 2012 (SR 2012/32).
 
@@ -1213,6 +1244,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[KiwiSaver (Life-shortening Congenital Conditions) Amendment Regulations 2021](../2021/25-kiwisaver-life-shortening-congenital-conditions-amendment-regulations-2021.md#LMS449981) (LI 2021/25)
+
 [KiwiSaver Amendment Regulations 2016](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848911) (LI 2016/109)
 
 [KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749) (LI 2014/338)
@@ -1227,7 +1260,7 @@ Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009
 
 Taxation (Budget Tax Measures) Act 2009 (2009 No 14): [sections 7](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095420), [8](../../../act/public/2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095421)
 
-KiwiSaver Amendment Regulations (No 2) 2008 (SR 2008/307)
+[KiwiSaver Amendment Regulations (No 2) 2008](../2008/307-kiwisaver-amendment-regulations-no-2-2008.md#DLM1607900) (SR 2008/307)
 
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 113–118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107372)
 
