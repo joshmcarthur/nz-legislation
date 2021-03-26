@@ -10,9 +10,9 @@ gazetted: "2015-11-12"
 
 # Customs and Excise (Border Processing Levy) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2018-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/262-customs-and-excise-border-processing-levy-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/262/en/2021-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2018
+**Version as at:** 26 March 2021
 
 Jerry Mateparae, Governor-General
 
@@ -89,8 +89,11 @@ In this order, unless the context otherwise requires,—
 **levy period** means—
 
 - (a) the initial levy period; or
-- (b) the period of 36 months beginning with 1 July 2018 and ending with 30 June 2021; or
-- (c) a period of 36 months beginning with the 1 July that immediately follows the close of a period that is a levy period under paragraph (b) of this definition or under this paragraph
+- (b) the period of 36 months beginning with 1 July 2018 and ending with 30 June 2021 (the **second levy period**); or
+- (c) the period beginning with 1 July 2021 and ending with a day, selected by the chief executive, that is not less than 5 months and not more than 36 months after the period begins (the **third levy period**); or
+- (d) a period—
+  - (i) beginning with the start of the day that immediately follows the close of the third levy period or the close of a levy period under this paragraph; and
+  - (ii) ending with a day, selected by the chief executive, that is not more than 36 months after the period begins
 
 **non-levy funded exempt traveller** means a traveller who is exempt from the levy under any of paragraphs (f) to (m) of [clause 11(1)](#DLM6642702) (whether or not the traveller is also exempt under any of paragraphs (a) to (e) of clause 11(1))
 
@@ -112,6 +115,7 @@ In this order, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Clause 3 **Act**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
+- Clause 3 **levy period**: replaced, on 26 March 2021, by [clause 4](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450433) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
 - Clause 3 **traveller**: amended, on 1 October 2018, by [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957) of the Customs and Excise Act 2018 (2018 No 4).
 
 </details>
@@ -141,7 +145,15 @@ In this order, unless the context otherwise requires,—
 
 (1) The rates of levy for each levy period after the initial levy period must be set and notified as follows.
 
-(2) The chief executive must, before the levy period begins, set the rates of levy referred to in subclause (3) for the levy period in accordance with [clauses 6 to 9](#DLM6642709).
+(2) The chief executive must, before the levy period begins,—
+
+- (a) decide the duration of the levy period; and
+- (b) set the rates of levy referred to in subclause (3) for the levy period in accordance with [clauses 6 to 9](#DLM6642709).
+
+(2A) Despite subclause (2) and [clauses 6 to 9](#DLM6642709),—
+
+- (a) the rates of levy set for, and applying immediately before the close of, the second levy period are the rates that are set for the third levy period:
+- (b) if the third levy period is less than 36 months long, the chief executive may, before the close of the third levy period, extend the third levy period by notice in the *Gazette*. However, the third levy period, even if extended, must not exceed 36 months.
 
 (3) The rates of levy to be set are as follows:
 
@@ -150,11 +162,26 @@ In this order, unless the context otherwise requires,—
 - (c) the rate for a departing traveller other than a departing cruise ship traveller:
 - (d) the rate for a departing cruise ship traveller.
 
-(4) The rates of levy set under subclause (2) are exclusive of goods and services tax.
+(4) The rates of levy set under this clause are exclusive of goods and services tax.
 
-(5) The chief executive must, before the levy period begins, notify by notice in the *Gazette* each rate of levy set under subclause (2) that is higher or lower than the corresponding rate for the previous levy period.
+(5) The chief executive must, before the levy period begins, notify by notice in the *Gazette*—
+
+- (a) the duration of the levy period; and
+- (b) each rate of levy set under subclause (2) that is higher or lower than the corresponding rate for the previous levy period.
 
 (6) *See also* [clause 10](#DLM6642712), which provides that a rate of levy may be reset because of unanticipated circumstances.
+
+(7) Subclauses (2)(a) and (5)(a) do not apply to the second levy period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(2): replaced, on 26 March 2021, by [clause 5(1)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+- Clause 5(2A): inserted, on 26 March 2021, by [clause 5(1)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+- Clause 5(4): amended, on 26 March 2021, by [clause 5(2)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+- Clause 5(5): replaced, on 26 March 2021, by [clause 5(3)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+- Clause 5(7): inserted, on 26 March 2021, by [clause 5(4)](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450434) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+
+</details>
 
 <a id="DLM6642709"></a>
 
@@ -306,6 +333,14 @@ where—
 - (a) the size (or the increased size) of any shortfall in recovery, or any over-recovery, of costs that is likely to result from the occurrence of the circumstances if the rate of levy is not reset; and
 - (b) the amount of time remaining in the levy period; and
 - (c) any other matters that the chief executive considers relevant.
+
+(6) This clause may not be used to reset a rate of levy for the third levy period.
+
+<details><summary>Amendment history</summary>
+
+- Clause 10(6): inserted, on 26 March 2021, by [clause 6](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450435) of the Customs and Excise (Border Processing Levy) Amendment Order 2021 (LI 2021/26).
+
+</details>
 
 ### Exemptions
 
@@ -566,5 +601,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise (Border Processing Levy) Amendment Order 2021](../2021/26-customs-and-excise-border-processing-levy-amendment-order-2021.md#LMS450421) (LI 2021/26)
 
 Customs and Excise Act 2018 (2018 No 4): [section 443(4)](../../../act/public/2018/4-customs-and-excise-act-2018.md#DLM7039957)
