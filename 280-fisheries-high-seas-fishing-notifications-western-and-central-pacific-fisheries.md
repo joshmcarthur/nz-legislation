@@ -10,9 +10,23 @@ gazetted: "2013-06-20"
 
 # Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/280/en/2013-06-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/280-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/280/en/2021-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the Fisheries Act 1996, the Secretary of Foreign Affairs and Trade gives the following notice.
+**Version as at:** 26 March 2021
+
+The Parliamentary Counsel Office has made editorial and format changes to this version using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019.
+
+Note 4 at the end of this version provides a list of the amendments included in it.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2013: revoked, on 26 March 2021, pursuant to clause 6 of the Fisheries (High Seas Fishing Notifications—Western and Central Pacific Fisheries Commission) Notice 2021 (*Gazette* 2021-go1111).
+
+</details>
+
+Pursuant to [section 113C](../../../act/public/1996/88-fisheries-act-1996.md#DLM397324) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Secretary of Foreign Affairs and Trade gives the following notice.
 
 **Notice**
 
@@ -42,7 +56,7 @@ This notice amends the [Fisheries (High Seas Fishing Notifications: Western and 
 
 #### 4 Schedule replaced
 
-Replace the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) with the Schedule set out in the Schedule of this notice.
+Replace the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md) with the Schedule set out in the [Schedule](#DLM5287409) of this notice.
 
 <a id="DLM5287409"></a>
 
@@ -105,8 +119,26 @@ John Allen,<br>Secretary of Foreign Affairs and Trade.
 
 This notice amends the [Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/111-fisheries-high-seas-fishing-notifications-western-and-central-pacific-fisheries.md). The amendment updates the list of international conservation and management measures that have been adopted by the Western and Central Pacific Fisheries Commission. The notice comes into force on the day after the date of its notification in the *Gazette*.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2019](../../../act/public/2019/58-legislation-act-2019.md#DLM7298104).
 
 Date of notification in *Gazette*: 20 June 2013.
 
-This notice is administered by the Ministry for Primary Industries.
+**Notes**
+
+### 1 General
+
+This is a consolidation of the Fisheries (High Seas Fishing Notifications: Western and Central Pacific Fisheries Commission) Amendment Notice 2013 that incorporates the amendments made to the legislation so that it shows the law as at its stated date.
+
+### 2 Legal status
+
+A consolidation is taken to correctly state, as at its stated date, the law enacted or made by the legislation consolidated and by the amendments. This presumption applies unless the contrary is shown.
+
+[Section 78](../../../act/public/2019/58-legislation-act-2019.md#DLM7298365) of the Legislation Act 2019 provides that this consolidation, published as an electronic version, is an official version. A printed version of legislation that is produced directly from this official electronic version is also an official version.
+
+### 3 Editorial and format changes
+
+The Parliamentary Counsel Office makes editorial and format changes to consolidations using the powers under [subpart 2](../../../act/public/2019/58-legislation-act-2019.md#DLM7298371) of Part 3 of the Legislation Act 2019. See also PCO editorial conventions for consolidations.
+
+### 4 Amendments incorporated in this consolidation
+
+Fisheries (High Seas Fishing Notifications—Western and Central Pacific Fisheries Commission) Notice 2021 (*Gazette* 2021-go1111): clause 6
