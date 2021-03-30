@@ -9,11 +9,19 @@ assent: "2020-12-07"
 
 # Taxation (Income Tax Rate and Other Amendments) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/65/en/2020-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/65/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 March 2021
 
 **Assent:** 7 December 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -236,7 +244,7 @@ Replace [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, tabl
 > | 2 | The payer of the interest— |  |  |
 > |  | (a) | has been supplied with the tax file number of a person; and |  |
 > |  | (b) | has not received a payment rate election from the recipient of the interest; and |  |
-> |  | (c) | is not required to use a rate notified by the Commissioner under section 26B of the Tax Administration Act 1994. | 0.390 |
+> |  | (c) | is not required to use a rate notified by the Commissioner under section 26B of the Tax Administration Act 1994. | 0.330 |
 > | 3 | The payer of the interest— |  |  |
 > |  | (a) | has been supplied with the tax file number of a person who is paid the interest; and |  |
 > |  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.390 payment rate. | 0.390 |
@@ -257,6 +265,12 @@ Replace [schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), part D, tabl
 > |  | (a) | has been supplied with the tax file number of a person who is paid the interest as a trustee of a testamentary trust to which section HC 37 applies; and |  |
 > |  | (b) | has received a payment rate election from the recipient of the interest choosing the 0.105 payment rate. | 0.105 |
 > | How to use this table: Find the applicable condition in the second column, in order to find the relevant rate to apply, in the third column. |  |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Section 19: amended, on 30 March 2021, by [section 220](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468431) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="LMS430770"></a>
 
@@ -527,12 +541,20 @@ see section 2(1)
 
 In [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575), definition of **trust rules**, paragraph (h), replace “59” with “59, 59BA, 59BAB”.
 
-**Legislative history**
+**Reprints notes**
 
-2020-12-01 Introduction (Bill 2–1)
+### 1 General
 
-2020-12-02 First reading, second reading, committee of the whole House, third reading
+This is a reprint of the Taxation (Income Tax Rate and Other Amendments) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2020-12-07 Royal assent
+### 2 Legal status
 
-This Act is administered by the Inland Revenue Department.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 220](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468431)
