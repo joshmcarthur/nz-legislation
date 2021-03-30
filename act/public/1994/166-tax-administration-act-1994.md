@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-02-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 February 2021
+**Version as at:** 30 March 2021
 
 **Assent:** 20 December 1994
 
@@ -284,7 +284,8 @@ as the context requires
 
 - (a) an amount of tax, assessed under a tax law as payable by the person, in relation to which the person makes a competent objection under [Part 8](#DLM355624) or that the person challenges under [Part 8A](#DLM355922):
 - (b) goods and services tax, payable (as defined in [section 20A(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83849) of the Goods and Services Tax Act 1985) by the person on a due date, in relation to which the person makes a competent objection under [Part 8](#DLM355624) or that the person challenges under [Part 8A](#DLM355922):
-- (c) an amount of tax assessed under a tax law as payable by the person and described in [section RP 17B(3)(bb)](../2007/97-income-tax-act-2007.md#DLM2630341) of the Income Tax Act 2007
+- (c) an amount of tax assessed under a tax law as payable by the person and described in [section RP 17B(3)(bb)](../2007/97-income-tax-act-2007.md#DLM2630341) of the Income Tax Act 2007:
+- (d) an amount of tax for which the person’s liability depends on the liability of another person (the **disputant**) for an amount of tax and the disputant has a current dispute with the Commissioner concerning the disputant’s liability after making a competent objection or challenge that meets the requirements of paragraph (a) or (b) for the disputant or entering an agreement with the Commissioner referred to in [section RP 17B(3)(bb)](../2007/97-income-tax-act-2007.md#DLM2630341) of the Income Tax Act 2007
 
 **department** means the Inland Revenue Department
 
@@ -512,6 +513,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 - (b) for the purposes of [sections 177](#DLM358340) and [177A](#DLM358350), includes a natural person who is acting in the capacity of trustee
 
 **new provisional taxpayer** means a person who has an initial provisional tax liability as described in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+
+**New Zealand superannuation qualification age** means the age at which a person becomes entitled to receive New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
 
 **nominated person** means a person who—
 
@@ -826,6 +829,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (xii) is a tax prescribed in [section 173D](#DLM357939):
   - (xiii) *\[Repealed\]*
   - (xiv) a fee described in [section 226C](#DLM3997080):
+  - (xv) a registration fee referred to in [section 59B](#DLM351802):
+  - (xvi) a return filing fee referred to in [section 59D](#DLM7127021):
 - (ab) for the purposes of the application of this Act in relation to a regulation made under [section CV 8](../2007/97-income-tax-act-2007.md#DLM1513101) of the Income Tax Act 2007, includes an Australian wine producer rebate:
 - (b) for the purposes of [section 4A](#DLM350116) and [Parts 7](#DLM354985), [8](#DLM355624), [8A](#DLM355922), [9](#DLM356110), [10](#DLM356976), and [11](#DLM358317), also includes a civil penalty:
 - (c) for the purposes of [sections 6](#DLM350134), [6A](#DLM350137), and [6B](#DLM350139), includes—
@@ -837,7 +842,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
   - (ii) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011:
   - (iii) *\[Repealed\]*
 - (cb) for the purposes of [sections 156 to 165](#DLM356978), includes a combined tax and earner-related payment:
-- (cc) for the purposes of [sections 6](#DLM350134), [6A](#DLM350137), [6B](#DLM350139), [156 to 165](#DLM356978), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), and [177A to 177CA](#DLM358350), includes an amount payable in relation to a loan made under the small business cashflow scheme:
+- (cc) for the purposes of [Part 10B](#DLM357953), and [sections 6](#DLM350134), [6A](#DLM350137), [6B](#DLM350139), [156 to 165](#DLM356978), [174AA](#DLM358323), [176](#DLM358332), [177](#DLM358340), and [177A to 177CA](#DLM358350), includes an amount payable in relation to a loan made under the small business cashflow scheme:
 - (cd) for the purposes of [sections 6 to 6B](#DLM350134), [156 to 165](#DLM356978), [173L](#DLM357958), [173M](#DLM357961), [173S](#DLM358311), [173T](#DLM358313), [174AA](#DLM358323), and [176 to 177CA](#DLM358332), includes an amount payable in relation to a grant made under the COVID-19 resurgence support payments scheme:
 - (d) for the purpose of [sections 176](#DLM358332), [177](#DLM358340), and [177A to 177D](#DLM358350), means—
   - (i) a tax, levy or duty of any type imposed by a tax law, regardless of how the tax, levy or duty is described:
@@ -883,7 +888,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax law** means—
 
-- (a) a provision of the Inland Revenue Acts or an Act that an Inland Revenue Act replaces:
+- (a) a provision of an Inland Revenue Act other than the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), or an Act that such an Inland Revenue Act replaces:
 - (b) an Order in Council or a regulation made under another tax law:
 - (c) a non-disputable decision:
 - (d) in relation to an obligation to provide a tax return or a tax form, also includes a provision of the Accident Rehabilitation and Compensation Insurance Act 1992 or a regulation made under that Act or the Accident Insurance Act 1998 or a regulation made under that Act or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or a regulation made under that Act
@@ -1091,6 +1096,8 @@ under the tax law
 - Section 3(1) **debtor**: repealed, on 31 August 2017, by [section 299(10)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **debtor information**: repealed, on 31 August 2017, by [section 299(11)](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM7030487) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
 - Section 3(1) **deferrable tax**: replaced, on 24 February 2016, by [section 245(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 3(1) **deferrable tax** paragraph (c): amended, on 30 March 2021, by [section 144(2)(a)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 3(1) **deferrable tax** paragraph (d): inserted, on 30 March 2021, by [section 144(2)(b)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **deficient tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(14)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **Deputy Commissioner of Inland Revenue** or **Deputy Commissioner**: repealed, on 10 April 1995, by section 3(3) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 3(1) **determination**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
@@ -1225,6 +1232,7 @@ under the tax law
 - Section 3(1) **natural person**: inserted, on 29 March 2018, by [section 261(11)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **new provisional taxpayer**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **new return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 3(1) **New Zealand superannuation qualification age**: inserted (with effect on 1 April 2020), on 30 March 2021, by [section 144(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **New Zealand tax**: repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by[section 189(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **nominated person**: inserted, on 18 March 2019, by [section 5(35)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **non-exempt person**: repealed, on 1 April 2020, by [section 261(12)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -1389,6 +1397,8 @@ under the tax law
 - Section 3(1) **tax** paragraph (a)(xii): inserted, on 8 September 1999 (applying on or after 20 May 1999), by [section 58(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39075) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 3(1) **tax** paragraph (a)(xiii): repealed, on 1 April 2020, by [section 261(24)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175611) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 3(1) **tax** paragraph (a)(xiv): inserted, on 29 August 2011, by [section 142(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388880) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 3(1) **tax** paragraph (a)(xv): inserted (with effect on 21 February 2017), on 30 March 2021, by [section 144(4)(d)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 3(1) **tax** paragraph (a)(xvi): inserted (with effect on 21 February 2017), on 30 March 2021, by [section 144(4)(d)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (ab): inserted, on 21 December 2005, by [section 9](../2005/121-taxation-urgent-measures-act-2005.md#DLM363018) of the Taxation (Urgent Measures) Act 2005 (2005 No 121).
 - Section 3(1) **tax** paragraph (ab): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (c): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
@@ -1397,6 +1407,7 @@ under the tax law
 - Section 3(1) **tax** paragraph (ca)(iii): repealed, on 1 April 2019, by [section 5(62)(b)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55246) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 3(1) **tax** paragraph (cb): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax** paragraph (cc): inserted (with effect on 30 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
+- Section 3(1) **tax** paragraph (cc): amended, on 30 March 2021, by [section 144(4)(e)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax** paragraph (cd): inserted, on 18 February 2021, by [section 4(4)](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452942) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
 - Section 3(1) **tax** paragraph (d): inserted, on 10 October 2000 (applying to 2001–2002 and subsequent income years), by [section 60(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70818) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 3(1) **tax** paragraph (d): amended, on 17 October 2002 (applying on or after 1 December 2002), by [section 73(7)(b)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -1421,6 +1432,7 @@ under the tax law
 - Section 3(1) **tax file number**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **tax form**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax law**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **tax law** paragraph (a): replaced, on 30 March 2021, by [section 144(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 3(1) **tax law** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 3(1) **tax law** paragraph (d): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 3(1) **tax law** paragraph (d): amended, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
@@ -2883,7 +2895,7 @@ The purposes of this subpart are—
 
 **Documents included**
 
-(2) In this section and in [sections 17](#DLM350197), [17G](#LMS181090), and [17H](#LMS181097), a requirement to provide information includes a requirement to produce a document.
+(2) In this section and in sections [17](#DLM350197) and [17G to 17H](#LMS181090), a requirement to provide information includes a requirement to produce a document.
 
 **Requirements**
 
@@ -2902,11 +2914,13 @@ The purposes of this subpart are—
 
 **Particular requirements for information demands and inquiries**
 
-(5) [Sections 17F to 17K](#LMS181087) set out some particular requirements for information demands and inquiries.
+(5) Sections [17F](#LMS181087), [17G](#LMS181090), and [17H to 17K](#LMS181097) set out some particular requirements for information demands and inquiries.
 
 <details><summary>Amendment history</summary>
 
 - Section 17B: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17B(2): amended (with effect on 7 December 2020), on 30 March 2021, by [section 146(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468344) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17B(5): amended (with effect on 7 December 2020), on 30 March 2021, by [section 146(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468344) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -2916,7 +2930,7 @@ The purposes of this subpart are—
 
 **Taking extracts, making copies, removing for inspection**
 
-(1) In relation to a document accessed under [section 17](#DLM350197), provided under [section 17B](#LMS181063) or [17G](#LMS181090), or produced under [section 17H](#LMS181097), the Commissioner may—
+(1) In relation to a document accessed under [section 17](#DLM350197), or produced under 1 or more of [sections 17B](#LMS181063), [17GB](#LMS437229), [17H(6)](#LMS181097), and [17I](#LMS181100), the Commissioner may—
 
 - (a) take an extract from the document:
 - (b) make a copy of the document:
@@ -2940,7 +2954,7 @@ The purposes of this subpart are—
 
 **Owner’s inspection**
 
-(5) The owner of a document that is provided, accessed, or removed under subsection (1) may inspect and obtain a copy of the document at the premises to which it is removed—
+(5) The owner of a document that is removed under subsection (1) may inspect and obtain a copy of the document at the premises to which it is removed—
 
 - (a) at the time the document is removed to the premises:
 - (b) at all reasonable times subsequently.
@@ -2952,6 +2966,9 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 17C: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17C(1): amended, on 30 March 2021, by [section 147(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17C(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 147(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17C(5): amended, on 30 March 2021, by [section 147(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352705) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -2999,7 +3016,7 @@ The purposes of this subpart are—
 
 **Non-residents**
 
-(1) For the purposes of [sections 17B(1)](#LMS181063), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document that is in the knowledge, possession, or control of a non-resident is treated as being in the knowledge, possession, or control of a New Zealand resident if the New Zealand resident controls, directly or indirectly, the non-resident. For this purpose,—
+(1) For the purposes of sections [17B(1)](#LMS181063), [17GB(1)](#LMS437229), [143(2)](#DLM356684), and [143A(2)](#DLM356691), information or a document that is in the knowledge, possession, or control of a non-resident is treated as being in the knowledge, possession, or control of a New Zealand resident if the New Zealand resident controls, directly or indirectly, the non-resident. For this purpose,—
 
 - (a) a New Zealand resident is treated as holding anything held by a person who—
   - (i) is resident in New Zealand and is associated with the New Zealand resident:
@@ -3008,11 +3025,13 @@ The purposes of this subpart are—
 
 **Large multinational groups**
 
-(2) For the purposes of [sections 17B(1)](#LMS181063) and [139AB](#LMS57676), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
+(2) For the purposes of sections [17B(1)](#LMS181063), [17GB(1)](#LMS437229), and [139AB](#LMS57676), information or a document is treated as being in the knowledge, possession, or control of a member of a large multinational group in an income year, disregarding any law of a foreign country relating to the secrecy of information, if the information or document is relevant to the taxation of the large multinational group and is in the knowledge, possession, or control of the member or another member of the large multinational group.
 
 <details><summary>Amendment history</summary>
 
 - Section 17E: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17E(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 148(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468345) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 17E(2): amended (with effect on 7 December 2020), on 30 March 2021, by [section 148(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468345) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 17E(2): amended (with effect on 18 March 2019), on 26 June 2019, by [section 91](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS175675) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
@@ -3141,7 +3160,7 @@ The purposes of this subpart are—
 
 **Applying to Court for orders**
 
-(1) When a person does not fully comply with an information demand under [section 17B](#LMS181063) or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
+(1) When a person does not fully comply with a notice under [section 17B](#LMS181063) or [17GB](#LMS437229), or does not provide a tax return required under the Inland Revenue Acts, the Commissioner may apply to the District Court for an order requiring the person to provide the information or the tax return, as applicable.
 
 **Application as alternative remedy**
 
@@ -3198,6 +3217,7 @@ The purposes of this subpart are—
 <details><summary>Amendment history</summary>
 
 - Section 17H: inserted, on 18 March 2019, by [section 10](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55315) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 17H(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 149](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468422) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -3773,7 +3793,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 #### 20 Privilege for confidential communications between legal practitioners and their clients
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 17E](#DLM350182), [17GB to 17I](#LMS437229), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
 
 - (a) it is a confidential communication passing between—
   - (i) a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
@@ -3788,7 +3808,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 (3) Where the information or document consists wholly or partly of, or relates wholly or partly to investment receipts (being receipts arising or accruing on or after 1 April 1975 from any money lodged at any time with a legal practitioner for investment) of any person or persons (whether the legal practitioner, the practitioner's client or clients, or any other person or persons), it shall not be privileged from disclosure if it is contained in, or comprises the whole or part of, any book, account, statement, or other record prepared or kept by the legal practitioner in connection with a trust account of the legal practitioner within the meaning of [section 6](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Lawyers and Conveyancers Act 2006.
 
-(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
+(4) Except as provided in subsection (1), no information or document shall for the purposes of [sections 16 to 17E](#DLM350182), [17GB to 17I](#LMS437229), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907) be privileged from disclosure on the ground that it is a communication passing between one legal practitioner and another legal practitioner or between a legal practitioner and the practitioner's client.
 
 (5) Where any person refuses to disclose any information or document on the ground that it is privileged under this section, the Commissioner or that person may apply to a District Court Judge for an order determining whether or not the claim of privilege is valid; and, for the purposes of determining any such application, the District Court Judge may require the information or document to be produced to the District Court Judge. An application under this subsection may be made in the course of an inquiry under [section 17J](#LMS181103) to the District Court Judge who is holding the inquiry.
 
@@ -3801,6 +3821,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 <details><summary>Amendment history</summary>
 
 - Section 20 heading: replaced (with effect on 1 April 1995), on 12 December 1995, by section 3 of the Tax Administration Amendment Act (No 3) 1995 (1995 No 77).
+- Section 20(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 150(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468423) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -3810,6 +3831,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 - Section 20(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 29 August 2011, by [section 149(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(3): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 20(4): amended (with effect on 7 December 2020), on 30 March 2021, by [section 150(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468423) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20(4): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20(4): amended, on 29 August 2011, by [section 149(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(4): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -3824,7 +3846,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 #### 20B No requirement to disclose tax advice document
 
-(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16 to 17E](#DLM350182), [17H](#LMS181097), and [17I](#LMS181100) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
+(1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), a person (called in this section and [sections 20C to 20G](#DLM350424) an **information holder**) who is required under 1 or more of [sections 16](#DLM350182) to [17E](#LMS181081) and [17GB to 17I](#LMS437229) or under a discovery obligation to disclose information in relation to the information holder or another person is not required to disclose a document that is a tax advice document for the person to whom the information relates.
 
 (2) A document is eligible to be a tax advice document for a person if the document—
 
@@ -3854,6 +3876,7 @@ In any case where the Commissioner has reason to believe that the funds of any g
 <details><summary>Amendment history</summary>
 
 - Section 20B: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 20B(1): amended (with effect on 7 December 2020), on 30 March 2021, by [section 151](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468424) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20B(1): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20B(1): amended, on 1 September 2013, by [section 302(11)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20B(1): amended, on 29 August 2011, by [section 150(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389002) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -3937,10 +3960,10 @@ In any case where the Commissioner has reason to believe that the funds of any g
 
 (4) A claim that a document is a tax advice document for a person must be made—
 
-- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) or [17C](#LMS181067)—
+- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) and [17C](#LMS181067)—
   - (i) on the day on which the Commissioner or an officer of the department exercises the right of inspection or removal that leads to the claim:
   - (ii) by a later date to which the Commissioner agrees:
-- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17C](#LMS181067), by the date that is the later of the following:
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17GB](#LMS437229), by the date that is the later of the following:
   - (i) the date that is given by the Commissioner in the request for disclosure of the information:
   - (ii) the date that is 28 days after the date of the request by the Commissioner for disclosure of the information:
 - (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
@@ -3965,7 +3988,9 @@ In any case where the Commissioner has reason to believe that the funds of any g
 - Section 20D(3)(d): amended, on 29 August 2011, by [section 152(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(3)(e): amended, on 29 August 2011, by [section 152(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20D(4): amended, on 29 August 2011, by [section 152(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20D(4)(a): amended (with effect on 7 December 2020), on 30 March 2021, by [section 152(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468425) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20D(4)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20D(4)(b): amended (with effect on 7 December 2020), on 30 March 2021, by [section 152(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468425) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20D(4)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20D(4)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -4002,8 +4027,8 @@ An information holder who is required to disclose information in relation to a p
 
 (2) A disclosure under subsection (1) of a description of tax contextual information from a document must be made—
 
-- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) or [17C](#LMS181067), by the date that is determined by the Commissioner:
-- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17C](#LMS181067) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
+- (a) if the requirement to disclose information is under [section 17](#DLM350197) or under [section 17](#DLM350197) and [17C](#LMS181067), by the date that is determined by the Commissioner:
+- (b) if the requirement to disclose information is under [section 17B](#LMS181063) or [17GB](#LMS437229) and the requirement is accompanied or followed by a requirement for disclosure of a description of tax contextual information, by the date that is the later of—
   - (i) the date that is given by the Commissioner in the requirement for disclosure of the description:
   - (ii) the date that is 28 days after the date of the requirement by the Commissioner for disclosure of the description:
 - (c) if the requirement to disclose information is under [section 17H](#LMS181097), [17J](#LMS181103), or [17K](#LMS181106), by the date on which the court requires the production of information:
@@ -4042,7 +4067,9 @@ An information holder who is required to disclose information in relation to a p
 - Section 20F: inserted, on 21 June 2005 (applying to a requirement to disclose information for which notice of the requirement is given after 21 June 2005), by [section 122(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356032) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 20F(1): amended, on 29 August 2011, by [section 154(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20F(2): amended, on 29 August 2011, by [section 154(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389006) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20F(2)(a): amended (with effect on 7 December 2020), on 30 March 2021, by [section 153(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468426) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20F(2)(a): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 20F(2)(b): amended (with effect on 7 December 2020), on 30 March 2021, by [section 153(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468426) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 20F(2)(b): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)(c): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 20F(2)(d): amended, on 18 March 2019, by [section 113](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55456) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -5522,11 +5549,11 @@ The Commissioner may vary the requirements set out in this subpart and [schedule
 - (a) a schedular payment, *see* [sections 24F](#DLM1253917), [24G](#DLM1253919), and [24H](#DLM1252607), and [schedule 5](#LMS195590), part C:
 - (b) an extra pay, *see* [sections RD 7](../2007/97-income-tax-act-2007.md#DLM1519952) and [RD 17](../2007/97-income-tax-act-2007.md#DLM1519976) of the Income Tax Act 2007.
 
-**Income-tested benefits, New Zealand superannuation, and veteran’s pension**
+**Main benefits, New Zealand superannuation, and veteran’s pension**
 
 (3) The amount of tax for a payment of any of the following is determined under [section RD 11(3)](../2007/97-income-tax-act-2007.md#DLM1519963) of the Income Tax Act 2007:
 
-- (a) an income-tested benefit:
+- (a) a main benefit:
 - (b) New Zealand superannuation:
 - (c) a veteran’s pension.
 
@@ -5544,7 +5571,9 @@ The Commissioner may vary the requirements set out in this subpart and [schedule
 - Section 24B(1) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(2) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 24B(3) heading: replaced, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3) heading: amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 24B(3): replaced, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
+- Section 24B(3)(a): replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 24B(3B) heading: inserted, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(3B): inserted, on 9 November 2020, by [section 48](../2020/36-new-zealand-superannuation-and-veterans-pension-legislation-amendment-act-2020.md#LMS301427) of the New Zealand Superannuation and Veteran’s Pension Legislation Amendment Act 2020 (2020 No 36).
 - Section 24B(4) heading: inserted, on 1 April 2019, by [section 18](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55341) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -5987,8 +6016,8 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 - (c) a company that pays a taxable dividend to a person, including a dividend described in [section RE 9](../2007/97-income-tax-act-2007.md#DLM1520218) of the Income Tax Act 2007, *see* [section 25G](#LMS336630):
 - (d) a person who pays a royalty to a non-resident person, *see* [section 25H](#LMS336631):
 - (e) a Maori authority that makes a taxable distribution to a member of the authority, other than a retirement scheme contribution, *see* [section 25I](#LMS336632):
-- (f) a multi-rate PIE, other than a superannuation fund or retirement savings scheme, that attributes income to an investor or a proxy for an investor, *see* [section 25J](#LMS336633):
-- (g) a multi-rate PIE that is a superannuation fund or retirement savings scheme that attributes income to an investor or a proxy for an investor, *see* [section 25K](#LMS336634):
+- (f) a multi-rate PIE that attributes income to an investor or a proxy for an investor, *see* [section 25J](#LMS336633):
+- (g) *\[Repealed\]*
 - (h) a public unit trust that pays an amount that is treated as a taxable dividend on a withdrawal from the trust, *see* [section 25L](#LMS336635):
 - (i) an emigrating company that is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 as paying a dividend to shareholders, *see* [section 25M](#LMS336636):
 - (ib) a custodial institution that pays on or transfers an amount of investment income to an end investor, *see* [section 25MB](#LMS337495):
@@ -6010,6 +6039,8 @@ For the purposes of this subpart and [section 227E](#LMS195558), and [schedule 6
 
 - Section 25E: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 25E(1) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Section 25E(1)(f): amended (with effect on 1 April 2020), on 30 March 2021, by [section 154(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352706) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 25E(1)(g): repealed (with effect on 1 April 2020), on 30 March 2021, by [section 154(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352706) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 25E(1)(ib): inserted, on 1 April 2020, by [section 200(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 25E(2) heading: inserted, on 1 April 2020, by [section 26](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55351) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 25E(3): inserted, on 1 April 2020, by [section 200(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263026) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
@@ -6086,7 +6117,7 @@ A payer referred to in [section 25E(1)(e)](#LMS336628) must deliver the investme
 
 <a id="LMS336633"></a>
 
-#### 25J Information on attributed PIE income: non-locked-in funds
+#### 25J Information on attributed PIE income
 
 A payer referred to in [section 25E(1)(f)](#LMS336628) must deliver the investment income information for the relevant attributed PIE income as set out in [schedule 6](#LMS336832), table 1, rows 1 to 10, 12, 13, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
 
@@ -6099,6 +6130,7 @@ A payer referred to in [section 25E(1)(f)](#LMS336628) must deliver the investme
 <details><summary>Amendment history</summary>
 
 - Section 25J: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25J heading: replaced (with effect on 1 April 2020), on 30 March 2021, by [section 155](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352707) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -6106,19 +6138,13 @@ A payer referred to in [section 25E(1)(f)](#LMS336628) must deliver the investme
 
 #### 25K Information on attributed PIE income: locked-in funds
 
-A payer referred to in [section 25E(1)(g)](#LMS336628) must deliver the investment income information for the relevant attributed PIE income as set out in [schedule 6](#LMS336832), table 1, rows 1 to 10, 12, 13, 14, 16, 21, and 22, as applicable, for a tax year to the Commissioner—
-
-- (a) in electronic form and by means of an electronic communication as prescribed by the Commissioner; and
-- (b) by the following relevant date:
-  - (i) 30 June after the end of the tax year, if the PIE has a corresponding income year that does not end after the end of the tax year:
-  - (ii) the end of the second month after that in which the PIE’s corresponding income year ends, if the PIE has a corresponding income year that ends after the end of the tax year:
-  - (iii) the end of the third month after that in which the PIE loses PIE status, if the cessation occurs in the corresponding income year.
-
 <details><summary>Amendment history</summary>
 
-- Section 25K: inserted, on 1 April 2020, by [section 287](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175710) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 25K: repealed (with effect on 1 April 2020), on 30 March 2021, by [section 156](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352708) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="LMS336635"></a>
 
@@ -6189,9 +6215,7 @@ A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investme
 (7) For the purposes of this subpart, a **custodial institution** means an entity—
 
 - (a) that holds financial assets or financial instruments as a bare trustee on account for another person; and
-- (b) whose activities,—
-  - (i) for a resident entity, are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363):
-  - (ii) for a non-resident entity, other than an institution that is carrying on a business in New Zealand through a fixed establishment in New Zealand, are supervised or regulated under the corresponding legislation in the relevant jurisdiction, or under legislation that is substantially similar.
+- (b) whose activities are supervised or regulated under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503), the [Financial Markets Authority Act 2011](../2011/5-financial-markets-authority-act-2011.md#DLM3231004), the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), or the [Reserve Bank of New Zealand Act 1989](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), or are supervised or regulated under corresponding legislation in another jurisdiction.
 
 **Meaning of end investor**
 
@@ -6205,6 +6229,7 @@ A payer referred to in [section 25E(1)(i)](#LMS336628) must deliver the investme
 <details><summary>Amendment history</summary>
 
 - Section 25MB: inserted, on 1 April 2020, by [section 201](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS263031) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 25MB(7)(b): replaced (with effect on 1 April 2020), on 30 March 2021, by [section 157](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352709) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -8719,7 +8744,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 
 #### 54C Information in relation to payment of RLWT
 
-(1) This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is within 5 years of—
+(1) This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is either within 5 years if [section CZ 39](../2007/97-income-tax-act-2007.md#LMS478297) applies, or within 10 years if [section CB 6A](../2007/97-income-tax-act-2007.md#DLM6662300) applies, of—
 
 - (a) the date on which the instrument to transfer the land to the person was registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
 - (b) their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
@@ -8749,7 +8774,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 <details><summary>Amendment history</summary>
 
 - Section 54C: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 54C(1): amended, on 29 March 2018, by [section 321(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#LMS21155) (see section 321(2) for application) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 54C(1): amended (with effect on 27 March 2021), on 30 March 2021, by [section 158](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468346) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -8760,7 +8785,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 (1) For the purposes of deciding if an amount of RLWT may be repaid for a person under [section RL 6](../2007/97-income-tax-act-2007.md#DLM6890131) of the Income Tax Act 2007, the Commissioner must prescribe a form that requires—
 
 - (a) a person’s income and deductions for land for the period of the part of the income year before the date that is 1 month after the relevant disposal of residential land; and
-- (b) whether or not the person, for the relevant disposal of residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109); and
+- (b) whether or not the person, for the relevant disposal of residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) or [CZ 40](../2007/97-income-tax-act-2007.md#LMS478299); and
 - (c) other relevant particulars.
 
 (2) The Commissioner may also prescribe any appropriate documents to accompany the form.
@@ -8768,6 +8793,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 <details><summary>Amendment history</summary>
 
 - Section 54D: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 54D(1)(b): amended (with effect on 27 March 2021), on 30 March 2021, by [section 159](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468427) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -8794,7 +8820,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
   - (ii) if the person is a limited partnership, a partner of the person; and
 - (c) has complied with all obligations for the 2 years before the person applies for the certificate, or the counted associate has complied with all obligations for the 2 years before the person applies for the certificate.
 
-(4) The requirements in this subsection are that the person, for the residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109).
+(4) The requirements in this subsection are that the person, for the residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109) or [CZ 40](../2007/97-income-tax-act-2007.md#LMS478299).
 
 (5) The Commissioner must issue an RLWT certificate of exemption to the person.
 
@@ -8803,6 +8829,7 @@ section 46C(3C) expires and is repealed on 31 December 2021.
 - Section 54E: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 54E(3)(b): replaced (with effect on 1 July 2016), on 21 February 2017, by [section 109](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034429) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
 - Section 54E(3)(c): replaced (with effect on 1 July 2016), on 21 February 2017, by [section 109](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM7034429) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 54E(4): amended (with effect on 27 March 2021), on 30 March 2021, by [section 160](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468428) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -8917,13 +8944,13 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 
 #### 57B Requirements for multi-rate PIEs
 
-(1) This section sets out the responsibilities for a multi-rate PIE or a proxy for an investor in the PIE. [Sections 25J](#LMS336633) and [25K](#LMS336634) set out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
+(1) This section sets out the responsibilities for a multi-rate PIE or a proxy for an investor in the PIE. [Section 25J](#LMS336633) sets out how and when investment income information on attributed PIE income must be delivered to the Commissioner.
 
 (2) The responsibilities for each period are—
 
 - (a) to file a return in the prescribed form—
   - (i) showing the amount of the tax liability of the entity for the period; and
-  - (ii) providing the investment income information required under [sections 25J](#LMS336633) and [25K](#LMS336634), as applicable; and
+  - (ii) providing the investment income information required under [section 25J](#LMS336633); and
   - (iii) providing further information that the Commissioner considers relevant; and
 - (b) to pay an amount of tax equal to the PIE’s tax liability for the investor for the period.
 
@@ -8954,7 +8981,9 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 - Section 57B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 626(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 57B heading: amended, on 1 April 2020, by [section 325(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(1): replaced, on 1 April 2020, by [section 325(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(1): amended (with effect on 1 April 2020), on 30 March 2021, by [section 161(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352710) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 57B(2)(a): replaced, on 1 April 2020, by [section 325(3)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 57B(2)(a)(ii): amended (with effect on 1 April 2020), on 30 March 2021, by [section 161(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352710) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 57B(5B): inserted, on 2 November 2012, by [section 188](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505218) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 57B(7): repealed, on 1 April 2020, by [section 325(5)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 57B(8): inserted, on 1 April 2020, by [section 325(6)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175771) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -9012,9 +9041,9 @@ that person shall disclose to the Commissioner in the prescribed form and within
 
 #### 59BA Annual return for trusts
 
-(1) A trustee of a trust must file a return for a tax year of all income derived in the corresponding income year by the trustee as trustee of the trust, together with the other information required under this section.
+(1) A trustee of a trust who derives assessable income for a tax year must file a return for the tax year of all income derived in the corresponding income year by the trustee as trustee of the trust.
 
-(2) A return of income and the information required under this section for a trustee and a tax year must be in the form prescribed by the Commissioner and include—
+(2) A trustee who is required to file a return for a tax year under subsection (1) and does not meet the requirements of subsection (3) must make the return in the form prescribed by the Commissioner and include, unless otherwise required by the Commissioner,—
 
 - (a) a statement of profit or loss and a statement of financial position:
 - (b) the amount, and nature, of each settlement that—
@@ -9027,18 +9056,32 @@ that person shall disclose to the Commissioner in the prescribed form and within
 - (e) the name, date of birth, jurisdiction of tax residence, and tax file number and taxpayer identification number, of each person having a power under the trust to appoint or dismiss a trustee, to add or remove a beneficiary, or to amend the trust deed:
 - (f) the other information required by the Commissioner.
 
-(3) A trustee of a trust is not required to file a return or provide information under subsection (1) if—
+(3) A trustee of a trust who is required to file a return for a tax year under subsection (1) is not required to file a return in the form required by subsection (2) if—
 
 - (a) the trustee is excluded from the requirement to make a return by [section 43B](#DLM6661704) (which relates to non-active trusts):
 - (b) the trustee is required to make a return by [section 59D](#DLM7127021) (which relates to foreign trusts):
 - (c) the trustees of the trust are incorporated as a board under the [Charitable Trusts Act 1957](../1957/18-charitable-trusts-act-1957.md#DLM308795):
-- (d) the trustee is eligible under [section HF 2](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority.
+- (d) the trust is a charitable trust registered under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
+- (e) the trustee is eligible under [section HF 2](../2007/97-income-tax-act-2007.md#DLM1517475) of the Income Tax Act 2007 to choose under [section HF 11](../2007/97-income-tax-act-2007.md#DLM1517497) of that Act to become a Maori authority:
+- (f) the trust is a widely-held superannuation fund, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (g) the trust is an employee share scheme that is an exempt ESS, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (h) the trustee is a debt funding special purpose vehicle, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (i) the trustee is a lines trust established under the [Energy Companies Act 1992](../1992/56-energy-companies-act-1992.md#DLM267121).
 
 (4) If the trustee of a trust is a non-resident, a settlor of the trust who is a New Zealand resident is responsible for ensuring the performance of the obligations imposed on the trustee by this section.
+
+(5) The Commissioner may vary the requirements set out in subsection (2) for a trustee or class of trustees.
+
+(6) A variation under subsection (5) is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
 
 <details><summary>Amendment history</summary>
 
 - Section 59BA: inserted, on 7 December 2020, by [section 35(1)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) (and see [section 35(2)](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430795) for application) of the Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65).
+- Section 59BA(1): replaced, on 30 March 2021, by [section 162(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(2): amended, on 30 March 2021, by [section 162(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(3): replaced, on 30 March 2021, by [section 162(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(5): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 59BA(6): inserted, on 30 March 2021, by [section 162(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468347) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -9233,7 +9276,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 
 (1B) A resident foreign trustee of a foreign trust who makes the disclosure required by [section 59B](#DLM351802) is exempt from the requirements of subsection (1).
 
-(1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 25J](#LMS336633) or [25K](#LMS336634), as applicable.
+(1C) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must make a disclosure under subsection (1) in the prescribed form within the time allowed by [section 37](#DLM351161) for filing its return for the corresponding tax year under [section 25J](#LMS336633).
 
 (2) The Commissioner may exempt any person or class of persons from the requirements of subsection (1) where, in the opinion of the Commissioner, disclosure by that person or class or classes of persons is not necessary for the administration of the international tax rules.
 
@@ -9250,7 +9293,7 @@ provided that, unless the Commissioner requires, no person shall be required to 
 - Section 61(1) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 61(1B): inserted, on 1 October 2006, by [section 222](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370297) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 61(1C): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 628(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401630) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 61(1C): amended, on 1 April 2020, by [section 326](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175772) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
+- Section 61(1C): amended (with effect on 1 April 2020), on 30 March 2021, by [section 163](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352711) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -9509,7 +9552,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
   - (i) the person’s application for approval does not contain a material omission or misrepresentation; and
   - (ii) the person complies with any conditions in the Commissioner’s approval; and
   - (iii) there is no material change in the provisions in [subpart LY](../2007/97-income-tax-act-2007.md#LMS199262) of the Income Tax Act 2007 and any associated provisions; and
-  - (iv) has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* [sections 33E](#LMS200698) and [124ZI](#LMS337356)).
+  - (iv) the person has, for the income year, given to the Commissioner a research and development certificate with the person’s research and development supplementary return (*see:* [sections 33E](#LMS200698) and [124ZI](#LMS337356)).
 
 (3) The Commissioner may, in accordance with this section, approve a person’s criteria and methodologies for an income year (the **first income year**) and up to 2 further consecutive income years, if the person makes an application in accordance with subsection (4) on or before the 7th day of the 2nd month after the end of the first income year.
 
@@ -9536,6 +9579,7 @@ A company or person apportioning its interest expenditure under [section FE 6B](
 
 - Section 68CC: replaced, on 1 April 2020, by [section 45](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110369) (and see [section 38](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153152) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 68CC(2)(a): repealed, on 1 April 2020, by [section 207(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) (and see [section 207(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS260316) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 68CC(2)(b)(iv): amended (with effect on 1 April 2020), on 30 March 2021, by [section 164(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) (and see [section 164(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352712) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -10499,7 +10543,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 (3) The period—
 
 - (a) starts on the day following the day that the chief executive says is the last day that the person is entitled to—
-  - (i) an income-tested benefit, an orphan’s benefit, or an unsupported child’s benefit; or
+  - (i) a main benefit, an orphan’s benefit, or an unsupported child’s benefit; or
   - (ii) a WFF tax credit paid under [section 80KN](#DLM1258192); and
 - (b) ends on the earlier of—
   - (i) the day before the first day stated in a notice of entitlement that is provided later:
@@ -10527,6 +10571,7 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 - Section 80KK(2)(a): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(2)(b): inserted, on 1 July 2018, by [section 31(3)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KK(3)(a)(i): replaced, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 80KK(3)(a)(i): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KK(3)(a)(i): amended (with effect on 20 April 2020), on 30 April 2020, by [section 20](../2020/10-covid-19-response-taxation-and-other-regulatory-urgent-measures-act-2020.md#LMS340951) of the COVID-19 Response (Taxation and Other Regulatory Urgent Measures) Act 2020 (2020 No 10).
 - Section 80KK(3)(a)(ii): amended, on 1 April 2008, by [section 212(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172180) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KK(4): amended, on 1 July 2018, by [section 31(4)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512381) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -10608,12 +10653,12 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 
 (1) This section applies when—
 
-- (a) in a tax year, the chief executive of the administering department pays to a person an income-tested benefit; and
+- (a) in a tax year, the chief executive of the administering department pays to a person a main benefit; and
 - (b) the chief executive is satisfied that—
   - (i) the person is entitled to receive a WFF tax credit for which the amount of the family credit abatement or the Best Start credit abatement, as applicable, is zero; or
   - (ii) the chief executive is authorised by an Order in Council made under [section 225A](#DLM359315) to pay the person a WFF tax credit for which the family credit abatement or the Best Start credit abatement, as applicable, is more than zero.
 
-(2) When paying the income-tested benefit, the chief executive must pay to the person the WFF tax credit that the chief executive considers that the person is entitled to at the time of the payment, unless the chief executive and the Commissioner agree that the Commissioner will, and the chief executive will not, pay to the person, or each person in a class of persons to which the person belongs, the WFF tax credit that they are entitled to receive.
+(2) When paying the main benefit, the chief executive must pay to the person the WFF tax credit that the chief executive considers that the person is entitled to at the time of the payment, unless the chief executive and the Commissioner agree that the Commissioner will, and the chief executive will not, pay to the person, or each person in a class of persons to which the person belongs, the WFF tax credit that they are entitled to receive.
 
 (3) An agreement between the chief executive and the Commissioner referred to in subsection (2) may be terminated by agreement between the chief executive and the Commissioner.
 
@@ -10622,10 +10667,12 @@ A notice of entitlement issued under [section 80KD](#DLM1258189)—
 <details><summary>Amendment history</summary>
 
 - Section 80KN: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KN(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KN(1)(b)(i): amended, on 1 July 2018, by [section 32(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512382) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KN(1)(b)(i): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KN(1)(b)(ii): amended, on 1 July 2018, by [section 32(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512382) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KN(1)(b)(ii): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 80KN(2): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KN(2): amended (with effect on 1 July 2018), on 18 March 2019, by [section 48(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145061) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 80KN(2): amended, on 1 April 2008, by [section 213](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172181) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KN(3): inserted (with effect on 1 July 2018), on 18 March 2019, by [section 48(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145061) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -10658,25 +10705,28 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 
 <a id="DLM1259624"></a>
 
-#### 80KP When entitlement to income-tested benefit ends
+#### 80KP When entitlement to main benefit ends
 
 (1) This section applies for the purposes of [section 80KN](#DLM1258192) when—
 
-- (a) a person’s entitlement to an income-tested benefit ends; and
+- (a) a person’s entitlement to a main benefit ends; and
 - (b) they apply to the chief executive to have the payment of their following tax credits continued:
   - (i) the family tax credit:
   - (ii) the Best Start tax credit.
 
-(2) The chief executive must continue to pay the family tax credit or the Best Start tax credit, as applicable, to the person for a period determined by the chief executive in consultation with the Commissioner. The amount is determined as if the person were still being paid an income-tested benefit during this period.
+(2) The chief executive must continue to pay the family tax credit or the Best Start tax credit, as applicable, to the person for a period determined by the chief executive in consultation with the Commissioner. The amount is determined as if the person were still being paid a main benefit during this period.
 
 2004 No 35 [s KD 6(1B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 80KP: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KP heading: amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 80KP(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KP(1)(b): amended, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KP(1)(b)(i): inserted, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KP(1)(b)(ii): inserted, on 1 July 2018, by [section 34(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
+- Section 80KP(2): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KP(2): amended, on 1 July 2018, by [section 34(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512384) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 
 </details>
@@ -10777,7 +10827,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 
 (1) This section applies when—
 
-- (a) in a tax year, the chief executive stops paying a person an amount of tax credit with an income-tested benefit; and
+- (a) in a tax year, the chief executive stops paying a person an amount of tax credit with a main benefit; and
 - (b) the person applies to the Commissioner for payment of WFF tax credit, family tax credit, minimum family tax credit, or Best Start tax credit; and
 - (c) the Commissioner determines that the person is entitled to the following tax credits for the period described in subsection (3):
   - (i) the tax credit under [section MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) of the Income Tax Act 2007:
@@ -10797,6 +10847,7 @@ In determining the amount of WFF tax credit that is payable under [section 80KN]
 <details><summary>Amendment history</summary>
 
 - Section 80KU: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80KU(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 80KU(1)(b): amended, on 1 July 2018, by [section 35(1)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
 - Section 80KU(1)(b): amended, on 1 April 2008, by [section 218(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172186) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 80KU(1)(c): amended, on 1 July 2018, by [section 35(2)](../2017/51-families-package-income-tax-and-benefits-act-2017.md#DLM7512385) of the Families Package (Income Tax and Benefits) Act 2017 (2017 No 51).
@@ -11432,7 +11483,12 @@ The Commissioner must issue a notice of proposed adjustment before the Commissio
 - (a) issues a notice of assessment to a taxpayer; and
 - (b) has not previously issued a notice of proposed adjustment to the taxpayer in respect of the assessment, whether or not in breach of [section 89C](#DLM353145),—
 
-the taxpayer may, subject to subsection (2), issue a notice of proposed adjustment in respect of the assessment except to the extent to which the assessment takes into account amounts arising under [subpart HB](../2007/97-income-tax-act-2007.md#DLM3683716)of the Income Tax Act 2007.
+the taxpayer may, subject to subsections (1B) and (2), issue a notice of proposed adjustment in respect of the assessment except to the extent to which the assessment takes into account amounts arising under [subpart HB](../2007/97-income-tax-act-2007.md#DLM3683716)of the Income Tax Act 2007.
+
+(1B) If the assessment by the Commissioner is an amended assessment, the taxpayer’s entitlement to dispute the assessment is limited to disputing—
+
+- (a) a liability imposed by the assessment that was not imposed by the assessment being amended:
+- (b) an increase imposed by the assessment in a liability that was imposed by the assessment being amended.
 
 (2) A taxpayer who has not furnished a return of income for an assessment period may dispute the assessment made by the Commissioner only by furnishing a return of income for the assessment period.
 
@@ -11460,7 +11516,9 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 <details><summary>Amendment history</summary>
 
 - Section 89D: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89D(1): amended, on 30 March 2021, by [section 165(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352713) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 89D(1): amended, on 1 April 2011, by [section 153](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425829) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89D(1B): inserted, on 30 March 2021, by [section 165(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352713) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 89D(2): replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2A): inserted, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 203(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116789) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 89D(2B): replaced, on 1 April 2019, by [section 52](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55372) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -11482,6 +11540,11 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 - (ab) to the extent to which the assessment relates to an amount of research and development tax credit and the taxpayer has not filed a research and development supplementary return in relation to the credit within the time allowed under [section 33E](#LMS200698):
 - (b) if the Commissioner has previously issued a notice of proposed adjustment to the taxpayer in respect of the assessment.
 
+(1B) If the assessment by the taxpayer is an amended assessment, the taxpayer’s entitlement to dispute the assessment is limited to disputing—
+
+- (a) a liability imposed by the assessment that was not imposed by the assessment being amended:
+- (b) an increase imposed by the assessment in a liability that was imposed by the assessment being amended.
+
 (2) A notice of proposed adjustment under this section is not effective unless it is issued within the response period for the notice.
 
 (3) A taxpayer who makes an assessment of an amount of research and development credit but does not provide a statement under [section 68D](#DLM1189156) or [68E](#DLM1189157) in relation to the tax year referred to in subsection (1), may dispute the assessment only by providing a statement for the tax year within the time allowed under section 68D or 68E, as applicable.
@@ -11497,6 +11560,7 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 - Section 89DA(1)(a): inserted, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 89DA(1)(ab): inserted, on 1 April 2019, by [section 31](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110350) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
 - Section 89DA(1)(b): inserted, on 1 April 2011, by [section 154(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 89DA(1B): inserted, on 30 March 2021, by [section 166](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352714) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 89DA(2): replaced, on 21 December 2004 (applying to notices issued in relation to GST return periods that begin on or after 1 April 2005), by [section 97(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326273) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89DA(3): inserted (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 644(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401647) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 89DA(4): inserted, on 1 April 2011, by [section 154(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425830) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -13330,6 +13394,7 @@ In this Part—
 - (b) the [Gaming Duties Act 1971](../1971/34-gaming-duties-act-1971.md#DLM398477); or
 - (c) the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), except [sections 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) and [13](../1985/141-goods-and-services-tax-act-1985.md#DLM83076) of that Act; or
 - (d) the [Stamp and Cheque Duties Act 1971](../1971/51-stamp-and-cheque-duties-act-1971.md#DLM399728); or
+- (db) the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422); or
 - (e) the Income Tax Act 1994, except to the extent to which the matter in question is or could have been, before the repeal of the Income Tax Act 1994 the subject of a determination of the Commissioner under—
   - (i) [sections 90](#DLM353323) or [90AC](#DLM353362) of this Act in relation to a financial arrangement; or
   - (ia) [section 90A](#DLM353391) of this Act in relation to the extent to which a financial arrangement provides funds to a party under the arrangement; or
@@ -13390,6 +13455,7 @@ In this Part—
 <details><summary>Amendment history</summary>
 
 - Section 91C: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91C(1)(db): inserted, on 30 March 2021, by [section 167](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS432718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 91C(1)(e): amended (with effect on 1 April 2008), on 8 December 2009, by [section 139(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226659) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 91C(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91C(1)(e)(i): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 76(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28957) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -15550,7 +15616,10 @@ the Commissioner may not amend the assessment so as to increase the amount asses
 
 (1D) For the purposes of the time bar in subsection (1C)(b), a taxpayer who furnishes a statement referred to in subsection (1C)(a)(ii) is treated as having met the requirements for furnishing a tax return for non-resident withholding tax.
 
-(1E) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account a notice of proposed adjustment initiated by a taxpayer in accordance with [section 113E](#LMS200829).
+(1E) Despite subsection (1), the Commissioner may not amend an assessment so as to increase an amount of research and development tax credit if 1 year has passed from the latest date to provide a return of income for the relevant tax year, except if the increase is to take into account—
+
+- (a) a notice of proposed adjustment initiated by a taxpayer in accordance with [section 113E](#LMS200829):
+- (b) a request under [section 113](#DLM354948) initiated by a taxpayer in accordance with [section 113E](#LMS200829).
 
 (2) If the Commissioner is of the opinion that a tax return provided by a taxpayer—
 
@@ -15588,8 +15657,7 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 - Section 108(1C)(a)(iii): inserted, on 1 April 2019, by [section 72(2)(d)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) (and see [section 72(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1C)(b): amended, on 1 April 2019, by [section 72(2)(e)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) (and see [section 72(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55406) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 108(1D): inserted (with effect on 3 May 2016), on 30 March 2017, by [section 335](../2017/14-taxation-annual-rates-for-201617-closely-held-companies-and-remedial-matters.md#DLM6832888) of the Taxation (Annual Rates for 2016–17, Closely Held Companies, and Remedial Matters) Act 2017 (2017 No 14).
-- Section 108(1E): inserted, on 1 April 2019, by [section 32(2)](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS110351) (and see [section 3](../2019/15-taxation-research-and-development-tax-credits-act-2019.md#LMS153151) for application) of the Taxation (Research and Development Tax Credits) Act 2019 (2019 No 15).
-- Section 108(1E): amended (with effect on 1 April 2019), on 23 March 2020, by [section 216(1)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217889) (and see [section 216(2)](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS217889) for application) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 108(1E): replaced (with effect on 1 April 2019), on 30 March 2021, by [section 168](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352715) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 108(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 108(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 108(2)(b): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -16505,7 +16573,7 @@ The Governor-General may from time to time, by Order in Council,—
 
 <a id="DLM7227374"></a>
 
-#### 120KBB Interest for most standard method and some estimation method provisional taxpayers
+#### 120KBB Interest for most standard method provisional taxpayers
 
 (1) This section applies if, for a tax year and a provisional taxpayer (the **person**),—
 
@@ -16546,6 +16614,7 @@ The Governor-General may from time to time, by Order in Council,—
 <details><summary>Amendment history</summary>
 
 - Section 120KBB: inserted, on 1 April 2017 (applying for the 2017–18 and later income years), by [section 115(1)](../2017/3-taxation-business-tax-exchange-of-information-and-remedial-matters-act-2017.md#DLM6912654) of the Taxation (Business Tax, Exchange of Information, and Remedial Matters) Act 2017 (2017 No 3).
+- Section 120KBB heading: amended, on 30 March 2021, by [section 170](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS429908) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 120KBB(1)(c): replaced (with effect on 15 April 2020), on 16 May 2020, by [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374) of the COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13).
 - Section 120KBB(2): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) (and see [section 80(3)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067) for application) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 120KBB(3): amended (with effect on 1 April 2017), on 18 March 2019, by [section 80(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145067), of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
@@ -19199,14 +19268,14 @@ The purposes of this Part are—
 
 #### 139A Late filing penalty for certain returns
 
-(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the reconciliation statement required to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the statement required to be provided under [section 54B](#DLM6890193) of this Act, and the employment income information required to be provided under [sections 23E to 23J](#LMS191839).
+(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the statement required to be provided under [section 54B](#DLM6890193) of this Act, and the employment income information required to be provided under [sections 23E to 23J](#LMS191839).
 
 (2) A taxpayer is liable to pay a late filing penalty if—
 
 - (a) the taxpayer does not complete and provide on time—
   - (i) an annual tax return:
   - (ii) an annual ICA return required to be furnished under [section 69(1) and (2)(a)](#DLM351858):
-  - (iii) a reconciliation statement:
+  - (iii) *\[Repealed\]*
   - (iiib) a return required to be furnished under [section 57B](#DLM351593):
   - (iiic) a statement for payment of RLWT required to be provided under [section 54B](#DLM6890193):
   - (iv) their employment income information; and
@@ -19249,15 +19318,15 @@ The purposes of this Part are—
 - Section 139A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139A heading: amended (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(1): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): amended, on 30 March 2021, by [section 171(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352717) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(1): amended, on 1 April 2019, by [section 352(1)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 139A(1): amended, on 1 July 2016, by [section 82(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
-- Section 139A(1): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 139A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 139A(1): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 139A(1): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 139A(2)(a): replaced (with effect on 1 April 2003), on 25 November 2003, by [section 128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 139A(2)(a)(iii): repealed, on 30 March 2021, by [section 171(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352717) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by [section 198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 139A(2)(a)(iiic): inserted, on 1 July 2016, by [section 82(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(2)(a)(iv): amended, on 1 April 2019, by [section 352(2)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175797) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
@@ -19363,7 +19432,7 @@ The purposes of this Part are—
 
 (1) A member of a large multinational group is liable to pay a penalty under this section if—
 
-- (a) the Commissioner requires the member under [section 17](#DLM350197) to provide information or a document that is treated under section 17(1CB) as being in the knowledge, possession, or control of the company; and
+- (a) the Commissioner requires the member under [section 17](#DLM350197) to provide information or a document that is treated under [section 17E(2)](#LMS181081) as being in the knowledge, possession, or control of the company; and
 - (b) the member fails to provide the information or document within the time allowed by the Commissioner.
 
 (2) The penalty under this section is the amount specified by the Commissioner, which must not exceed $100,000.
@@ -19371,6 +19440,7 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139AB: inserted, on 27 June 2018, by [section 59](../2018/16-taxation-neutralising-base-erosion-and-profit-shifting-act-2018.md#DLM7506033) of the Taxation (Neutralising Base Erosion and Profit Shifting) Act 2018 (2018 No 16).
+- Section 139AB(1)(a): amended (with effect on 18 March 2019), on 30 March 2021, by [section 172](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -23020,6 +23090,18 @@ Despite [sections 173L](#DLM357958) and [173M](#DLM357961), a taxpayer may not r
 
 </details>
 
+<a id="LMS477194"></a>
+
+#### 173V Transfer of unclaimed money on request
+
+If a taxpayer is entitled to a payment from the Commissioner of unclaimed money under the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422), the taxpayer or their agent may request the Commissioner to transfer all or part of the unclaimed money to a tax type and period of the taxpayer as if the amount were excess tax.
+
+<details><summary>Amendment history</summary>
+
+- Section 173V: inserted, on 30 March 2021, by [section 174](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS449818) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM358317"></a>
 
 ## Part 11 Remission, relief, and refunds
@@ -24002,7 +24084,10 @@ If a double tax agreement exempts from tax any income derived before the date of
 - (f) a repayment obligation, as defined in [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011, if the borrower has chosen to receive a refund under [section 132](../2011/62-student-loan-scheme-act-2011.md#DLM3885563) of that Act:
 - (g) unclaimed money under the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422):
 - (h) an amount in an income equalisation account:
-- (i) an amount in an environmental restoration account.
+- (i) an amount in an environmental restoration account:
+- (j) an amount of the problem gambling levy payable under—
+  - (i) Part 4, [subpart 4](../2003/51-gambling-act-2003.md#DLM210254) of the Gambling Act 2003 and regulations made under [section 319](../2003/51-gambling-act-2003.md#DLM210257) of that Act:
+  - (ii) [section 101](../2020/28-racing-industry-act-2020.md#LMS292169) of the Racing Industry Act 2020.
 
 (6) This section applies to the direct crediting of a type of tax once an Order in Council has been promulgated specifying the date from which the type of tax may be refunded by direct credit.
 
@@ -24018,6 +24103,7 @@ If a double tax agreement exempts from tax any income derived before the date of
 - Section 184A(5)(g): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(5)(h): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
 - Section 184A(5)(i): inserted, on 23 March 2020, by [section 237](../2020/5-taxation-kiwisaver-student-loans-and-remedial-matters-act-2020.md#LMS262620) of the Taxation (KiwiSaver, Student Loans, and Remedial Matters) Act 2020 (2020 No 5).
+- Section 184A(5)(j): inserted, on 30 March 2021, by [section 175](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS425778) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 184A(6): inserted, on 8 September 1999 (applying on and after 8 September 1999), by [section 75(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39094) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
 </details>
@@ -25050,15 +25136,15 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 (1) The Governor-General may from time to time, by Order in Council—
 
-- (a) specify a class of persons being paid an income-tested benefit to whom the chief executive of the administering department may make payments under [section 80KP](#DLM1259624), or to whom the chief executive must stop making such payments:
+- (a) specify a class of persons being paid a main benefit to whom the chief executive of the administering department may make payments under [section 80KP](#DLM1259624), or to whom the chief executive must stop making such payments:
 - (b) appoint a date on which the chief executive of that department may start making payments under [section 80KP](#DLM1259624) or a date on which the chief executive must stop making such payments.
 
 (2) An Order in Council made under subsection (1) may—
 
-- (a) provide that the chief executive of that department may make payments, or must stop making payments, under [section 80KP](#DLM1259624) to all persons receiving an income-tested benefit; or
-- (b) specify a class of persons being paid an income-tested benefit to whom the chief executive of that department may make payments, or must stop making payments, under [section 80KP](#DLM1259624), by reference to 1 or more of the following:
-  - (i) the type of income-tested benefit received by the person:
-  - (ii) the amount of the income-tested benefit received by the person:
+- (a) provide that the chief executive of that department may make payments, or must stop making payments, under [section 80KP](#DLM1259624) to all persons receiving a main benefit; or
+- (b) specify a class of persons being paid a main benefit to whom the chief executive of that department may make payments, or must stop making payments, under [section 80KP](#DLM1259624), by reference to 1 or more of the following:
+  - (i) the type of main benefit received by the person:
+  - (ii) the amount of the main benefit received by the person:
   - (iii) the amount of the WFF tax credit to which the person may be entitled, as determined by the chief executive of that department:
   - (iv) any amount used or calculated by the chief executive of that department in determining the amount of the WFF tax credit to which a person may be entitled.
 
@@ -25068,15 +25154,53 @@ The information in [section 185I(1)(a) and (b)](#DLM6191605) must be provided to
 
 - Section 225A: replaced, on 24 May 1999 (applying on and after 1 October 1999), by [section 21](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30028) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
 - Section 225A heading: amended, on 1 April 2008, by [section 267(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 225A(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 225A(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 225A(1)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 225A(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(b): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 225A(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225A(2)(b)(i): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 225A(2)(b)(ii): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 225A(2)(b)(iii): amended (with effect on 1 April 2008), on 6 October 2009, by [section 702(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401695) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225A(2)(b)(iii): amended, on 1 April 2008, by [section 267(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(2)(b)(iv): amended (with effect on 1 April 2008), on 6 October 2009, by [section 702(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401695) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 225A(2)(b)(iv): amended, on 1 April 2008, by [section 267(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172259) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 225A(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+<a id="LMS477199"></a>
+
+#### 225ABA Orders in Council: periods for purposes of certain provisions of Income Tax Act 2007 relating to disposals of trading stock
+
+(1) This section provides a power to extend the period, or specify another later period, during which certain provisions of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) apply in relation to certain disposals of trading stock.
+
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister of Revenue,—
+
+- (a) replace the date on which the period specified in 1 or more of [sections FZ 9(c)(i)](../2007/97-income-tax-act-2007.md#LMS484618), [GZ 4(b)(i)](../2007/97-income-tax-act-2007.md#LMS483809), and [GZ 5(1)(b)(i)](../2007/97-income-tax-act-2007.md#LMS483812) of the Income Tax Act 2007 ends with another date that is later than the one it replaces:
+- (b) specify a period for the purposes of 1 or more of [sections FZ 9(c)(ii)](../2007/97-income-tax-act-2007.md#LMS484618), [GZ 4(b)(ii)](../2007/97-income-tax-act-2007.md#LMS483809), and [GZ 5(1)(b)(ii)](../2007/97-income-tax-act-2007.md#LMS483812) of that Act.
+
+(3) An Order in Council under subsection (2)(a) to replace the existing end date of a period must be made before that date.
+
+(4) The Minister of Revenue may recommend the making of an Order in Council under subsection (2)(a) only if satisfied that people in New Zealand are likely to continue, beyond the expiry of the existing period, to be significantly adversely affected by COVID-19.
+
+(5) The period specified by an Order in Council made under subsection (2)(b) may begin before the date on which the Order in Council comes into force.
+
+(6) The Minister of Revenue may recommend the making of an Order in Council under subsection (2)(b) only if satisfied that—
+
+- (a) an event has occurred that meets the requirements of paragraphs (a) and (b) of the definition of emergency in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002; and
+- (b) people in New Zealand were being significantly adversely affected as a consequence of the event at the beginning of the period that is to be recommended is specified; and
+- (c) people in New Zealand—
+  - (i) were being significantly adversely affected as a consequence of the event at the end of the period that is to be recommended is specified; or
+  - (ii) are likely to continue to be significantly adversely affected as a consequence of the event at least until the end of the period that is to be recommended is specified.
+
+(7) An Order in Council made under this section is secondary legislation (*see* [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 for publication requirements).
+
+<details><summary>Amendment history</summary>
+
+- Section 225ABA: inserted, on 30 March 2021, by [section 176](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468349) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -25541,6 +25665,18 @@ For income years in the period from the 2000–01 income year to the 2019–20 i
 
 </details>
 
+<a id="LMS477202"></a>
+
+#### 227H Transitional provision relating to annual return for trusts
+
+A variation under [section 59BA(5)](#LMS437234) is a disallowable instrument if the variation is made in the period from the date on which the [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352573) receives the Royal assent to the date on which [Part 3](../2019/58-legislation-act-2019.md#DLM7298343) of the Legislation Act 2019 comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 227H: inserted, on 30 March 2021, by [section 177](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS468430) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM359328"></a>
 
 #### 228 Commissioner and department
@@ -25626,8 +25762,11 @@ Tax Administration Act 1994
 
 [Taxation Review Authorities Act 1994](165-taxation-review-authorities-act-1994.md#DLM347443)
 
+[Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422)
+
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended (with effect on 1 March 2021), on 30 March 2021, by [section 178](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS432495) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 1: amended (with effect on 1 April 2012), on 30 March 2013, by [section 52(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683029) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Schedule 1: amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Schedule 1: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -25861,7 +26000,7 @@ Tax Administration Act 1994
 
 (2) The table in [clause 4](#LMS195594) lists the tax codes from which an employee must choose the code that applies to their circumstances unless they have a tailored tax code under [part B](#LMS195602), clauses 1 to 3.
 
-(3) An employee who receives a PAYE income payment of an income-tested benefit and a PAYE income payment that does not consist of an income-tested benefit may choose, for their non-benefit income, a secondary tax code set out in the table in [clause 4](#LMS195594), rows 3 to 6, that applies to their circumstances.
+(3) An employee who receives a PAYE income payment of a main benefit and a PAYE income payment that does not consist of a main benefit may choose, for their non-benefit income, a secondary tax code set out in the table in [clause 4](#LMS195594), rows 3 to 6, that applies to their circumstances.
 
 (4) If another Act requires an employer to withhold the amount of tax for a PAYE income payment to an employee and pay the amount to the Commissioner, the tax code may be combined with another code applying under that Act.
 
@@ -25869,6 +26008,7 @@ Tax Administration Act 1994
 
 - Schedule 5 Part A clause 1: inserted, on 1 April 2019, by [section 372(1)(c)](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175821) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Schedule 5 Part A clause 1(2): amended, on 1 April 2019, by [section 109(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55454) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
+- Schedule 5 Part A clause 1(3): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -26457,6 +26597,22 @@ This schedule contains the following parts:
 <details><summary>Amendment history</summary>
 
 - Schedule 7 clause 13B: inserted, on 18 February 2021, by [section 7](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452949) of the Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1).
+
+</details>
+
+<a id="LMS477225"></a>
+
+#### 13C Unclaimed money
+
+[Section 18](#DLM350412) does not prevent the Commissioner publishing information that relates to unclaimed money held by the Commissioner under the [Unclaimed Money Act 1971](../1971/28-unclaimed-money-act-1971.md#DLM398422) and is intended to enable the owner of the unclaimed money to make a claim of ownership, including—
+
+- (a) the name of the holder that transferred the unclaimed money to the Commissioner:
+- (b) the location of the business of the holder:
+- (c) the name and other details provided by the holder that associate the owner with the unclaimed money.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 7 clause 13C: inserted, on 30 March 2021, by [section 179](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS438137) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -27501,9 +27657,16 @@ This schedule contains the following parts:
 
 Subject to [clause 2](#LMS198022), the Commissioner must write off the following amounts under [section 22J](#LMS191597):
 
-- (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $200:
-- (b) an amount of tax relating to reportable income that is derived for a tax year by an individual solely from—
-  - (i) an income-tested benefit:
+- (a) an amount of tax relating to income derived for a tax year by a qualifying individual that is equal to or less than $50:
+- (ab) an amount of tax that—
+  - (i) relates to reportable income derived for a tax year by an individual who uses a tailored tax code; and
+  - (ii) is derived solely from a payment of New Zealand superannuation or a veteran’s pension; and
+  - (iii) is equal to or less than $50:
+- (ac) an amount of tax that, for a tax year in which an individual who uses a tailored tax code reaches the New Zealand superannuation qualification age,—
+  - (i) relates to income derived from 1 or more of the amounts described in paragraph (b); and
+  - (ii) is equal to or less than $50:
+- (b) subject to paragraphs (ab) and (ac), an amount of tax relating to reportable income that is derived for a tax year by an individual solely from—
+  - (i) a main benefit:
   - (ii) an education grant:
   - (iii) a payment of New Zealand superannuation:
   - (iv) a veteran’s pension:
@@ -27515,7 +27678,12 @@ Subject to [clause 2](#LMS198022), the Commissioner must write off the following
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 1: replaced, on 1 April 2020, by [section 112](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS145084) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
-- Schedule 8 clause 1(a): amended, on 3 June 2020, by [clause 3](../../../secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md#LMS349489) of the Tax Administration (Write Off Amount) Order 2020 (LI 2020/102).
+- Schedule 8 clause 1(a): amended, on 30 March 2021, by [section 180(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) (and see [section 180(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 8 clause 1(a): amended, on 30 March 2021, by [section 180(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) (and see [section 180(5)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 8 clause 1(ab): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 180(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) (and see [section 180(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 8 clause 1(ac): inserted (with effect on 1 April 2020), on 30 March 2021, by [section 180(3)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) (and see [section 180(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 8 clause 1(b): amended (with effect on 1 April 2019), on 30 March 2021, by [section 180(4)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) (and see [section 180(6)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352720) for application) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Schedule 8 clause 1(b)(i): replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -28528,6 +28696,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696), [144–180](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352703)
+
 Taxation (COVID-19 Resurgence Support Payments and Other Matters) Act 2021 (2021 No 1): [Part 1](../2021/1-taxation-covid-19-resurgence-support-payments-and-other-matters-act-2021.md#LMS452950)
 
 Taxation (Income Tax Rate and Other Amendments) Act 2020 (2020 No 65): [sections 33–35](../2020/65-taxation-income-tax-rate-and-other-amendments-act-2020.md#LMS430791)
@@ -28545,8 +28715,6 @@ Privacy Act 2020 (2020 No 31): [sections 190](../2020/31-privacy-act-2020.md#LMS
 Racing Industry Act 2020 (2020 No 28): [section 129](../2020/28-racing-industry-act-2020.md#LMS292230)
 
 Overseas Investment (Urgent Measures) Amendment Act 2020 (2020 No 21): Part 2 [subpart 3](../2020/21-overseas-investment-urgent-measures-amendment-act-2020.md#LMS342591)
-
-[Tax Administration (Write Off Amount) Order 2020](../../../secondary-legislation/pco-drafted/2020/102-tax-administration-write-off-amount-order-2020.md#LMS349484) (LI 2020/102)
 
 COVID-19 Response (Further Management Measures) Legislation Act 2020 (2020 No 13): [section 3](../2020/13-covid-19-response-further-management-measures-legislation-act-2020.md#LMS339374)
 
@@ -28649,8 +28817,6 @@ Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedia
 Taxation (Budget Measures) Act 2010 (2010 No 27): [sections 42](../2010/27-taxation-budget-measures-act-2010.md#DLM2981080), [43](../2010/27-taxation-budget-measures-act-2010.md#DLM2981081), [55](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098), [56](../2010/27-taxation-budget-measures-act-2010.md#DLM2981099), [73](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135), [100](../2010/27-taxation-budget-measures-act-2010.md#DLM2981206)
 
 Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3): [sections 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md), [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md)
-
-Accident Compensation Amendment Act 2010 (2010 No 1): [sections 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701), [49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572)
 
 Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63): [Part 2](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226642)
 
