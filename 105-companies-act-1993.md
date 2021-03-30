@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-01-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 January 2021
+**Version as at:** 30 March 2021
 
 **Assent:** 28 September 1993
 
@@ -1182,7 +1182,7 @@ A share is issued when the name of the holder is entered on the share register.
 
 (2) The board of a company must not authorise a differential dividend unless—
 
-- (a) the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a portfolio tax rate entity, as a result of [section HL 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
+- (a) the amount of the dividend in respect of a share of that class is in proportion to the amount paid to the company in satisfaction of the liability of the shareholder under the constitution of the company or under the terms of issue of the share or is required, for a multi-rate PIE, as a result of [section HM 48](../2007/97-income-tax-act-2007.md#DLM2888815) of the Income Tax Act 2007; or
 - (b) the company’s constitution provides for differential dividends as permitted by subsection (2A) and the dividend is authorised in accordance with the constitution.
 
 (2A) The constitution of a company may provide for differential dividends in respect of the shares in a class of shares, which may be determined on any differential basis, but only if the differential basis is based on objective criteria and not on the exercise of a discretion by, or an opinion of, the board of the company.
@@ -1205,6 +1205,7 @@ The company’s constitution could not provide for dividends based on a discreti
 <details><summary>Amendment history</summary>
 
 - Section 53(2): replaced, on 17 November 2019, by [section 4(1)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
+- Section 53(2)(a): amended (with effect on 17 November 2019), on 30 March 2021, by [section 194](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352739) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 53(2A): inserted, on 17 November 2019, by [section 4(1)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
 - Section 53(4): inserted, on 17 November 2019, by [section 4(2)](../2019/68-companies-clarification-of-dividend-rules-in-companies-amendment-act-2019.md#LMS158485) of the Companies (Clarification of Dividend Rules in Companies) Amendment Act 2019 (2019 No 68).
 
@@ -19433,6 +19434,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 194](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352739)
 
 [Companies (COVID-19—Business Debt Hibernation) Regulations 2020](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/294-companies-covid-19business-debt-hibernation-regulations-2020.md) (LI 2020/294)
 
