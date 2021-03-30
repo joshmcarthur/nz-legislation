@@ -9,7 +9,7 @@ assent: "2021-03-30"
 
 # Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/8/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2021/8/en/2021-03-30B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 30 March 2021
 
@@ -106,6 +106,12 @@ This Act is the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, a
 - (a) the day that is 1 year after this Act receives the Royal assent:
 - (b) the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(38)(b): sections 135(4) and 192(2) brought into force, on 8 December 2021.
+
+</details>
+
 <a id="LMS352583"></a>
 
 ## Part 1 Annual rates of income tax
@@ -124,7 +130,7 @@ Income tax imposed by [section BB 1](../2007/97-income-tax-act-2007.md#DLM151232
 
 #### 4 Income Tax Act 2007
 
-[Sections 10 to 141](#LMS468158) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and [section 142](#LMS352696) makes consequential amendments to other enactments.
+[Sections 5 to 141](#LMS431036) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and [section 142](#LMS352696) makes consequential amendments to other enactments.
 
 2021-03-30
 
@@ -138,11 +144,11 @@ for retrospective effect dates see: section 2(2), (3), (4), (5), (7), (8), (9), 
 
 per section 2(35)
 
-the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability. 2022-03-30
+the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability. 2021-12-08
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-section 2(38): section 135(4) comes into force on earlier of 30 March 2022 (see 2(38)(a)) and event specified in 2(38)(b)
+section 2(38): section 135(4) comes into force on 8 December 2021, which is the day specified in relevant diplomatic notes, per section 2(38)(b), as confirmed by IRD and Alana Belin
 
 2022-04-01
 
@@ -2849,7 +2855,7 @@ In [section RL 1(2)(a)](../2007/97-income-tax-act-2007.md#DLM6891039), replace �
 > **group of persons**—
 >
 > - (a) includes 1 person:
-> - (b) is defined in section CB 16A(2C) (Main home exclusion for disposal within 5 years) for the purposes of that section:
+> - (b) is defined in section CB 16A(5) (Main home exclusion for disposal within 5 years) for the purposes of that section:
 > - (c) is defined in section CB 16(5) (Residential exclusion from sections CB 6 to CB 11) for the purposes of that section:
 > - (d) is defined in section CB 19(2C) (Business exclusion from sections CB 6 to CB 11) for the purposes of that section
 
@@ -3612,11 +3618,11 @@ After [section 208(2)(c)](../2011/62-student-loan-scheme-act-2011.md#DLM3180423)
 
 per section 2(1), and see section 2(23) for retrospective effect date
 
-the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability. 2022-03-30
+the day specified in the relevant notes exchanged by the Governments of Australia and New Zealand, as provided by clause 17 of the Arrangement between them on trans-Tasman retirement savings portability. 2021-12-08
 
 [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
-per section 2(38): section 192(2) may come into force on earlier of 30 March 2022 (see 2(38)(a)) and event specified in 2(38)(b)
+per section 2(38): section 192(2) comes into force on 8 December 2021, which is the day specified in relevant diplomatic notes, per section 2(38)(b), as confirmed by IRD and Alana Belin
 
 <a id="LMS352737"></a>
 
@@ -3764,13 +3770,13 @@ In schedule 1, after [clause 14](../2017/30-land-transfer-act-2017.md#LMS302006)
 >
 > #### 15 Content of tax statements before regulations are made prescribing content
 >
-> (1) This clause applies from the 2020 commencement date until the first regulations prescribing information for the purposes of new section 79(1)(a) come into force.
+> (1) This clause applies from the 2021 commencement date until the first regulations prescribing information for the purposes of new section 79(1)(a) come into force.
 >
-> (2) The information required by section 79 (as in force before the 2020 commencement date) to be included in a tax statement is taken to be the information required to be included in a tax statement under new section 79(1)(a) as if it were information prescribed in regulations made for the purposes of new section 79(1)(a).
+> (2) The information required by section 79 (as in force before the 2021 commencement date) to be included in a tax statement is taken to be the information required to be included in a tax statement under new section 79(1)(a) as if it were information prescribed in regulations made for the purposes of new section 79(1)(a).
 >
 > (3) In this clause,—
 >
-> **2020 commencement date** means the date on which the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 receives the Royal assent
+> **2021 commencement date** means the date on which the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 receives the Royal assent
 >
 > **new section 79(1)(a)** means section 79(1)(a) as inserted by the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021.
 
