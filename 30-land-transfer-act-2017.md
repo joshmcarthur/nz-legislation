@@ -9,9 +9,9 @@ assent: "2017-07-10"
 
 # Land Transfer Act 2017
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2020-08-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2017/30-land-transfer-act-2017.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2017/30-land-transfer-act-2017.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2017/30-land-transfer-act-2017.md) · [Official version](https://www.legislation.govt.nz/act/public/2017/30/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 August 2020
+**Version as at:** 30 March 2021
 
 **Assent:** 10 July 2017
 
@@ -1414,8 +1414,8 @@ The Crown is subrogated, to the extent of any compensation made or to be made, t
 - (a) register under [section 76](#DLM6731225) a life estate with successive future estates or any other freehold estate that terminates when a future event happens:
 - (b) register under [section 108](#DLM6731258) an easement or a *profit à prendre* or the surrender of an easement or a *profit à prendre*:
 - (c) note on the register under [section 116](#DLM6731267)—
-  - (i) a covenant to which [section 307](../2007/91-property-law-act-2007.md#DLM969536) or 307F of the Property Law Act 2007 applies, on registration of a transfer instrument that transfers an estate or interest in land and provides for the covenant; or
-  - (ii) the assignment of the benefit of a covenant in gross to which section 307F of the Property Law Act 2007 applies.
+  - (i) a covenant to which [section 307](../2007/91-property-law-act-2007.md#DLM969536) or [307F](../2007/91-property-law-act-2007.md#LMS120043) of the Property Law Act 2007 applies, on registration of a transfer instrument that transfers an estate or interest in land and provides for the covenant; or
+  - (ii) the assignment of the benefit of a covenant in gross to which [section 307F](../2007/91-property-law-act-2007.md#LMS120043) of the Property Law Act 2007 applies.
 
 1952 No 52 [s 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
@@ -1480,6 +1480,8 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 **exempt transfer** means a transfer of a specified estate in land that is specified as exempt from the requirements of [section 78](#DLM6635220) by regulations made under this Act
 
+**IRD number** has the meaning given to tax file number by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
 **nominee** has the meaning given to it in [section YB 21(2)](../2007/97-income-tax-act-2007.md#DLM1523052) of the Income Tax Act 2007
 
 **non-notifiable transfer** means a transfer specified in regulations made under this Act as a non-notifiable transfer
@@ -1493,10 +1495,7 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 - (e) licences to occupy (as defined in [section 122(1)](#DLM6731275)); and
 - (f) any other estate in land declared to be a specified estate in land by regulations made under this Act
 
-**tax information** means the information specified in a tax statement in accordance with—
-
-- (a) [section 79(1)(b) to (g)](#DLM6635221) and (if applicable) (2); and
-- (b) if applicable, [section 80](#DLM6635224)
+**tax information** means the information specified in a tax statement in accordance with [section 79(1)(a)](#DLM6635221) and (if applicable) [section 80](#DLM6635224)
 
 **tax statement** means a statement that is completed and given in accordance with—
 
@@ -1509,9 +1508,11 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 <details><summary>Amendment history</summary>
 
+- Section 77(1) **IRD number**: inserted, on 30 March 2021, by [section 196(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352747) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 77(1) **main home**: repealed, on 1 January 2020, by [section 131(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 77(1) **non-notifiable transfer**: inserted, on 1 January 2020, by [section 131(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 - Section 77(1) **offshore person**: repealed, on 1 January 2020, by [section 131(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 77(1) **tax information**: replaced, on 30 March 2021, by [section 196(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352747) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 77(2): repealed, on 1 January 2020, by [section 131(3)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214479) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
 
 </details>
@@ -1540,61 +1541,17 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 #### 79 Content of tax statement
 
-(1) A tax statement completed by or on behalf of a transferor or transferee must—
+(1) A tax statement must—
 
-- (a) be signed by the transferor or transferee; and
-- (b) be dated on the date on which it was signed; and
-- (c) state the transferor or transferee’s full name; and
-- (d) state whether the transfer is of land that has a home on it; and
-- (da) if the land has a home on it, state whether the transfer is a main home transfer in relation to the transferor or transferee; and
-- (e) state whether the transferor or, as the case may be, the transferee, or a member of that person’s immediate family, is a New Zealand citizen or a holder of a resident visa, work visa, or student visa; and
-- (f) in the case of a transferee, if the transferee or a member of the transferee’s immediate family is a holder of a work visa or student visa, state whether the transferee or a member of the transferee’s immediate family intends living on the land; and
-- (g) either—
-  - (i) state that the transfer instrument is for a non-notifiable transfer (or, as the case may be, is, in respect of the transferor or transferee making the statement, a non-notifiable transfer) and specify the category of that non-notifiable transfer; or
-  - (ii) provide all of the information set out in subsection (2).
+- (a) contain the prescribed information; and
+- (b) be completed by or on behalf of the transferor or transferee; and
+- (c) be signed by the transferor or transferee.
 
-(2) The information must include all of the following:
-
-- (a) the transferor’s or transferee’s IRD number; and
-- (b) whether the transferor or transferee (without taking into account any double tax agreement that would otherwise apply) is, or is not, treated as tax resident in a jurisdiction other than New Zealand as at the date of the statement; and
-- (c) if the transferor or transferee is (without taking into account any double tax agreement that would otherwise apply) treated as tax resident in a jurisdiction other than New Zealand as at the date of the statement,—
-  - (i) the name of that jurisdiction; and
-  - (ii) the country code for that jurisdiction as prescribed by the Commissioner of Inland Revenue; and
-  - (iii) the equivalent of the transferor’s or transferee’s IRD number in that jurisdiction.
-
-(3) However, if a transferor or transferee is—
-
-- (a) acting in the capacity of the trustee of a trust, the information must relate to the trustee in that capacity; or
-- (b) acting as a nominee or under a power of attorney, the information must relate to the person who made the nomination or granted the power of attorney; or
-- (c) acting in the capacity of a partner in a partnership, the information must relate to the partnership; or
-- (d) a person acting on behalf of an unincorporated body, the information must relate to the unincorporated body.
-
-(4) To avoid doubt, a transferor or transferee who does not have an IRD number must request one for the purpose of providing the information required by subsection (2)(a).
-
-(5) In this section,—
-
-**home** means a dwelling mainly used as a residence
-
-**IRD number** has the meaning given to tax file number by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
-
-**main home transfer** means—
-
-- (a) in relation to a transferor, a transfer of land that has a home on it if the transferor—
-  - (i) is a natural person, is not acting in the capacity of the trustee of a trust, and has resided in the home for more than 50% of the period during which the transferor has been an owner of the land; or
-  - (ii) is a trustee of a trust a beneficiary of which is a natural person who has resided in the home for more than 50% of the period during which the land has been the property of that trust:
-- (b) in relation to a transferee, a transfer of land that has a home on it if the transferee—
-  - (i) is a natural person, is not acting in the capacity of the trustee of a trust, and intends to reside in the home; or
-  - (ii) is a trustee of a trust a beneficiary of which is a natural person who intends to reside in the home.
-
-(6) *\[Repealed\]*
-
-1952 No 52 [s 156C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+(2) If the prescribed information includes the transferor’s or transferee’s IRD number and they do not have one, they must request an IRD number for the purpose of providing that information.
 
 <details><summary>Amendment history</summary>
 
-- Section 79(1)(da): inserted, on 1 January 2020, by [section 132(1)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 79(5): replaced, on 1 January 2020, by [section 132(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
-- Section 79(6): repealed, on 1 January 2020, by [section 132(2)](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214486) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+- Section 79: replaced, on 30 March 2021, by [section 197](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352749) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -1650,16 +1607,44 @@ On registration of a transfer instrument that transfers or assigns an estate or 
 
 </details>
 
+<a id="LMS475633"></a>
+
+#### 82A Chief executive must supply tax information to Statistician
+
+(1) The chief executive must supply to the Statistician (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975) tax information and details about the transfer or transfers to which the tax information relates that are held by Land Information New Zealand, if the Statistician requests the information for the purposes of the [Statistics Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md).
+
+(2) Subsection (1) applies despite anything in the [Family Violence Act 2018](../2018/46-family-violence-act-2018.md#DLM7159300).
+
+<details><summary>Amendment history</summary>
+
+- Section 82A: inserted, on 30 March 2021, by [section 198](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS450700) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM6635227"></a>
 
 #### 83 Other provisions concerning use of tax information
 
-The chief executive may release the information specified in [section 79(1)(d), (e), (f), and (g), (2)(b), and (c)(i) and (ii)](#DLM6635221) that is held by Land Information New Zealand, or give that information to any person as soon as practicable after receiving a request in writing from the person, provided that information is given—
+(1) The chief executive may release tax information, other than identifying information, that is held by Land Information New Zealand, or give that information to any person as soon as practicable after receiving a request in writing from the person, provided that information is given—
 
 - (a) in aggregate form only; and
 - (b) in a manner that prevents any particular person, estate in land, or transaction from being identified.
 
+(2) In this section, **identifying information** means any of the following (if it is part of the prescribed tax information):
+
+- (a) a person’s name:
+- (b) a person’s IRD number:
+- (c) a person’s number in another jurisdiction that is equivalent to an IRD number:
+- (d) any other tax information declared to be identifying information by regulations made under this Act.
+
 1952 No 52 [s 156G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 83(1): amended, on 30 March 2021, by [section 199(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352751) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 83(2): inserted, on 30 March 2021, by [section 199(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352751) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM6635228"></a>
 
@@ -1681,11 +1666,17 @@ The chief executive may release the information specified in [section 79(1)(d), 
 
 #### 85 Status of tax information
 
-(1) The chief executive and certifiers must not use tax information, or disclose tax information to any person, except as set out in [sections 78](#DLM6635220), [80](#DLM6635224), [82](#DLM6635226), [83](#DLM6635227), [84](#DLM6635228), and [86](#DLM6640700), or as authorised or required by order of a court.
+(1) The chief executive and certifiers must not use tax information, or disclose tax information to any person, except as set out in [sections 78](#DLM6635220), [80](#DLM6635224), [82](#DLM6635226), [82A](#LMS475633), [83](#DLM6635227), [84](#DLM6635228), and [86](#DLM6640700), or as authorised or required by order of a court.
 
 (2) Tax information does not form part of the register and must not be made accessible to the public.
 
 1952 No 52 [s 156I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 85(1): amended, on 30 March 2021, by [section 200](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS450717) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM6640700"></a>
 
@@ -1693,7 +1684,7 @@ The chief executive may release the information specified in [section 79(1)(d), 
 
 (1) No obligation as to secrecy or other restrictions imposed by an enactment or otherwise on the disclosure of information prevents—
 
-- (a) an authorised person from disclosing tax information to another authorised person for the purpose of [sections 78](#DLM6635220), [80](#DLM6635224), [82](#DLM6635226), [83](#DLM6635227), and [84](#DLM6635228); or
+- (a) an authorised person from disclosing tax information to another authorised person for the purpose of [sections 78](#DLM6635220), [80](#DLM6635224), [82](#DLM6635226), [82A](#LMS475633), [83](#DLM6635227), and [84](#DLM6635228); or
 - (b) an authorised person from disclosing to another authorised person any information for the purpose of verifying tax information; or
 - (c) an authorised person from disclosing to another authorised person any information for the purpose of administering the Inland Revenue Acts, to the extent that the administration of those Acts concerns tax information; or
 - (d) an authorised person from disclosing to another authorised person any information for the purpose of detecting, investigating, or prosecuting a potential offence under [section 81](#DLM6635236).
@@ -1703,11 +1694,19 @@ The chief executive may release the information specified in [section 79(1)(d), 
 **authorised person** means—
 
 - (a) the Commissioner of Inland Revenue or an Inland Revenue officer who is authorised by the Commissioner to disclose and receive information under this section; or
+- (aa) the Statistician or an employee of the department (as those terms are defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/1-statistics-act-1975.md) of the Statistics Act 1975) who is authorised by the Statistician to disclose and receive information under this section; or
 - (b) the chief executive or an employee of the department who is authorised by the chief executive to disclose and receive information under this section
 
 **Inland Revenue Acts** has the meaning given in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
 
 1952 No 52 [s 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 86(1)(a): amended, on 30 March 2021, by [section 201(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS450718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 86(2) **authorised person** paragraph (aa): inserted, on 30 March 2021, by [section 201(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS450718) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Transmissions
 
@@ -2352,7 +2351,7 @@ In this subpart,—
 
 (7) Notation of a covenant in gross under section 307F of the Property Law Act 2007 has no greater effect than that specified in subsections (3) and (4) of that section.
 
-(8) A transfer instrument must be used in order to note on the register the assignment of the benefit of a covenant in gross to which section 307F of the Property Law Act 2007 applies.
+(8) A transfer instrument must be used in order to note on the register the assignment of the benefit of a covenant in gross to which [section 307F](../2007/91-property-law-act-2007.md#LMS120043) of the Property Law Act 2007 applies.
 
 1952 No 52 [s 90F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md)
 
@@ -4294,7 +4293,7 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 
 - (1) regulating the practice applying to and the conduct of dealings under this Act:
 - (2) prescribing forms for the purposes of this Act:
-- (3) prescribing information to be contained in, and documents that must accompany, any instrument, application, notice, certificate, record, or any other thing for the purposes of this Act:
+- (3) prescribing information to be contained in, and documents that must accompany, any instrument, application, notice, certificate, record, statement, or any other thing for the purposes of this Act:
 - (4) prescribing, or authorising the Registrar to approve, any matter related to the format or medium, or both, required to be used for supplying any information prescribed under paragraph (3):
 - (5) prescribing the periods of time within which anything must be done or over which anything must be done:
 - (6) prescribing a fixed period, or a range of periods from which a fixed period may be chosen, for any period to be specified in a notice given under this Act:
@@ -4327,6 +4326,7 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
   - (i) specifying transfers of specified estates in land that are exempt from the requirements of [section 78](#DLM6635220), including by reference to the nature of the transferor, transferee, transaction, type of estate in land, class of estate in land, or otherwise:
   - (ii) specifying transfers of specified estates in land that are non-notifiable transfers (which may be non-notifiable in relation to the transferee or the transferor, or both), including by reference to the nature of the transferor, transferee, transaction, type of estate in land, class of estate in land, or otherwise:
 - (27) declaring estates in land that are specified estates in land for the purposes of [section 77](#DLM6635202):
+- (27A) declaring tax information to be identifying information for the purposes of [section 83](#DLM6635227):
 - (28) prescribing for the purposes of [section 102](#DLM6731245) conditions and powers that are, on registration of a mortgage priority instrument, implied in a mortgage the priority of which is postponed:
 - (29) prescribing the rights and powers implied in different classes of easements for the purposes of [section 111](#DLM6731261):
 - (30) specifying classes of instruments that the Registrar may, under [section 140(2)(l)](#DLM6731318), register or note in the register despite a caveat against dealings on the register:
@@ -4346,6 +4346,13 @@ The Crown must meet the cost of a survey certified by the Surveyor-General as re
 
 - (a) commence a review of regulations made under subsection (1)(26); and
 - (b) consider as part of that review whether any matter contained in the regulations should be enacted in this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 227(1)(3): amended, on 30 March 2021, by [section 202(1)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352752) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 227(1)(27A): inserted, on 30 March 2021, by [section 202(2)](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352752) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM6962708"></a>
 
@@ -5042,6 +5049,36 @@ Except as provided in [clauses 1 to 12](#DLM6731495) or in regulations made unde
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 14: inserted, on 1 January 2020, by [section 133](../2019/33-taxation-annual-rates-for-201920-gst-offshore-supplier-registration-and.md#LMS214490) of the Taxation (Annual Rates for 2019–20, GST Offshore Supplier Registration, and Remedial Matters) Act 2019 (2019 No 33).
+
+</details>
+
+<a id="LMS475650"></a>
+
+## Part 3 Provision relating to Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 3: inserted, on 30 March 2021, by [section 203](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352759) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
+<a id="LMS475649"></a>
+
+#### 15 Content of tax statements before regulations are made prescribing content
+
+(1) This clause applies from the 2021 commencement date until the first regulations prescribing information for the purposes of new [section 79(1)(a)](#DLM6635221) come into force.
+
+(2) The information required by section 79 (as in force before the 2021 commencement date) to be included in a tax statement is taken to be the information required to be included in a tax statement under new [section 79(1)(a)](#DLM6635221) as if it were information prescribed in regulations made for the purposes of new section 79(1)(a).
+
+(3) In this clause,—
+
+**2021 commencement date** means the date on which the [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352573) receives the Royal assent
+
+**new section 79(1)(a)** means [section 79(1)(a)](#DLM6635221) as inserted by the [Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352573).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: inserted, on 30 March 2021, by [section 203](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352759) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -9730,6 +9767,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 196–203](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352747)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
