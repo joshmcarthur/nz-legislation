@@ -10,9 +10,9 @@ gazetted: "2018-09-27"
 
 # Public and Community Housing Management (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/173-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/173/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 30 March 2021
 
 **Former title:** Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Regulations 2018
 
@@ -84,7 +84,7 @@ These regulations come into force on 1 October 2018.
 
 **disability support services** has the same meaning as in [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) of the New Zealand Public Health and Disability Act 2000
 
-**income-tested benefit** has the same meaning as in [Schedule 2](../../../act/public/2018/32-social-security-act-2018.md#DLM6784375) of the Social Security Act 2018
+**main benefit** has the same meaning as in [section 349](../../../act/public/2018/32-social-security-act-2018.md#DLM6783836) of the Social Security Act 2018
 
 **predecessor in title**, in relation to a DHB, has the same meaning as in [section 2(1)](../../../act/public/1993/23-health-reforms-transitional-provisions-act-1993.md#DLM294922) of the Health Sector (Transfers) Act 1993
 
@@ -100,7 +100,8 @@ These regulations come into force on 1 October 2018.
 - Regulation 3(1) **COVID-19 Income Relief Payment Programme**: revoked, on 11 February 2021, by [clause 2(2)](#LMS353424) of the Schedule.
 - Regulation 3(1) **Crown** paragraph (b): amended, on 7 August 2020, by [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Regulation 3(1) **dependent child** paragraph (b): amended, on 30 November 2018, by [regulation 4(2)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
-- Regulation 3(1) **income-tested benefit**: amended, on 30 November 2018, by [regulation 4(3)](237-housing-restructuring-and-tenancy-matters-prescribed-elements-of-calculation.md#LMS130123) of the Housing Restructuring and Tenancy Matters (Prescribed Elements of Calculation Mechanism) Amendment Regulations 2018 (LI 2018/237).
+- Regulation 3(1) **income-tested benefit**: revoked, on 30 March 2021, by [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Regulation 3(1) **main benefit**: inserted, on 30 March 2021, by [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -180,7 +181,7 @@ For the purpose of [section 109(2)](../../../act/public/1992/76-housing-restruct
 For the purpose of [section 110(1)(a)](../../../act/public/1992/76-housing-restructuring-act-1992.md#DLM6090033), a person’s weekly income includes—
 
 - (a) the appropriate weekly proportion of every amount or payment received as—
-  - (i) an income-tested benefit other than an orphan’s benefit or an unsupported child’s benefit; or
+  - (i) a main benefit other than an orphan’s benefit or an unsupported child’s benefit; or
   - (ia) *\[Revoked\]*
   - (ii) New Zealand superannuation under the [New Zealand Superannuation and Retirement Income Act 2001](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113923) or a veteran’s pension under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans’ Support Act 2014; or
   - (iii) a study grant; and
@@ -189,6 +190,7 @@ For the purpose of [section 110(1)(a)](../../../act/public/1992/76-housing-restr
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(a)(i): amended, on 30 March 2021, by [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Regulation 13(a)(ia): revoked, on 11 February 2021, by [clause 2(3)](#LMS353424) of the Schedule.
 
 </details>
@@ -336,6 +338,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 142](../../../act/public/2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696)
 
 Public Service Act 2020 (2020 No 40): [section 135](../../../act/public/2020/40-public-service-act-2020.md#LMS176959)
 
