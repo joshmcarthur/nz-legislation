@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 March 2021
 
 **Assent:** 29 August 2011
 
@@ -1127,9 +1127,9 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 - (a) “SL”; or
 - (b) “TTC”.
 
-(2) The repayment code “STC” applies to a borrower if—
+(2) The repayment code “TTC” applies to a borrower if—
 
-- (a) the employer is issued with a tailored tax code certificate under [section 24D(a)](../1994/166-tax-administration-act-1994.md#DLM1253913) and schedule 5, part B, clause 1 of the Tax Administration Act 1994; or
+- (a) the employer is issued with a tailored tax code certificate under [section 24D(a)](../1994/166-tax-administration-act-1994.md#DLM1253913) and schedule 5, part B, [clause 1](../1994/166-tax-administration-act-1994.md#LMS195599) of the Tax Administration Act 1994; or
 - (b) the Commissioner requires or permits its use in any other case.
 
 (3) If another Act requires an employer to withhold an amount of tax for a PAYE income payment to a borrower and pay the amount to the Commissioner,—
@@ -1143,6 +1143,7 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 - Section 34(1)(b): amended, on 1 April 2019, by [section 328(1)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 34(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 34(2): amended (with effect on 1 April 2012), on 30 March 2021, by [section 189](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352732) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 34(2)(a): amended, on 1 April 2019, by [section 328(2)](../2019/5-taxation-annual-rates-for-201819-modernising-tax-administration-and-remedial.md#LMS55677) of the Taxation (Annual Rates for 2018–19, Modernising Tax Administration, and Remedial Matters) Act 2019 (2019 No 5).
 - Section 34(2)(a): amended, on 1 April 2019, by [section 391](../2018/5-taxation-annual-rates-for-201718-employment-and-investment-income-and-remedial.md#DLM7175850) of the Taxation (Annual Rates for 2017–18, Employment and Investment Income, and Remedial Matters) Act 2018 (2018 No 5).
 - Section 34(3): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 9](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337302) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
@@ -1287,17 +1288,17 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 <a id="DLM3180108"></a>
 
-#### 40 Deductions from income-tested benefits
+#### 40 Deductions from main benefits
 
 (1) This section applies if—
 
-- (a) a borrower receives an income-tested benefit for a pay period; and
-- (b) the equivalent gross amount of that income-tested benefit exceeds the pay period repayment threshold (calculated in accordance with [section 37(4)](#DLM3180105)) for that pay period.
+- (a) a borrower receives a main benefit for a pay period; and
+- (b) the equivalent gross amount of that main benefit exceeds the pay period repayment threshold (calculated in accordance with [section 37(4)](#DLM3180105)) for that pay period.
 
 (2) The chief executive—
 
-- (a) must not make a salary or wage deduction from the income-tested benefit; and
-- (b) must make a deduction from the income-tested benefit of an amount determined by the Commissioner in consultation with the chief executive.
+- (a) must not make a salary or wage deduction from the main benefit; and
+- (b) must make a deduction from the main benefit of an amount determined by the Commissioner in consultation with the chief executive.
 
 (2A) If the amount of the deduction determined under subsection (2)(b) is zero, then [sections 34](#DLM3180101) and [35](#DLM3180102) do not apply.
 
@@ -1307,17 +1308,26 @@ This subpart applies to New Zealand-based borrowers who derive salary or wages.
 
 **equivalent gross amount** means the sum of—
 
-- (a) the amount of an income-tested benefit; and
-- (b) any amount that was paid to the Commissioner in accordance with [sections 349](../2018/32-social-security-act-2018.md#DLM6783836), [350](../2018/32-social-security-act-2018.md#DLM6783843), [351](../2018/32-social-security-act-2018.md#DLM6783844), and [352](../2018/32-social-security-act-2018.md#DLM6783845) of the Social Security Act 2018 for income tax payable on that income-tested benefit
+- (a) the amount of a main benefit; and
+- (b) any amount that was paid to the Commissioner in accordance with [sections 349](../2018/32-social-security-act-2018.md#DLM6783836), [350](../2018/32-social-security-act-2018.md#DLM6783843), [351](../2018/32-social-security-act-2018.md#DLM6783844), and [352](../2018/32-social-security-act-2018.md#DLM6783845) of the Social Security Act 2018 for income tax payable on that main benefit
 
-**income-tested benefit** means an income-tested benefit as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+**main benefit** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1992 No 141 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 40 heading: amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(1)(b): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(2)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(2)(b): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 40(2A): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 15](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337308) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 40(4) **equivalent gross amount** paragraph (a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(4) **equivalent gross amount** paragraph (b): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 40(4) **equivalent gross amount** paragraph (b): amended, on 26 November 2018, by [section 459](../2018/32-social-security-act-2018.md#DLM6784038) of the Social Security Act 2018 (2018 No 32).
+- Section 40(4) **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 40(4) **main benefit**: inserted, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 
 </details>
 
@@ -7078,6 +7088,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [sections 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696), [189](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352732)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
