@@ -9,11 +9,19 @@ assent: "2020-03-25"
 
 # COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/8/en/2020-03-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2020/8-covid-19-response-taxation-and-social-assistance-urgent-measures-act-2020.md) · [Official version](https://www.legislation.govt.nz/act/public/2020/8/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 March 2021
 
 **Assent:** 25 March 2020
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department and the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -71,7 +79,15 @@ refer to section 2(6)
 
 #### 4 Section DB 65 repealed (Allowance for certain commercial buildings)
 
-Repeal [section DB 65](../2007/97-income-tax-act-2007.md#DLM3683702).
+(1) Repeal [section DB 65](../2007/97-income-tax-act-2007.md#DLM3683702).
+
+(2) This section applies for the 2020–21 and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2): inserted (with effect on 25 March 2020), on 30 March 2021, by [section 219](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS421614) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="LMS327179"></a>
 
@@ -628,10 +644,20 @@ Repeal [section 155](5-taxation-kiwisaver-student-loans-and-remedial-matters-act
 
 (2) This section applies for the 2020–21 and later income years.
 
-**Legislative history**
+**Reprints notes**
 
-2020-03-25 Introduction (Bill 237–1), first reading, second reading, third reading
+### 1 General
 
-2020-03-25 Royal assent
+This is a reprint of the COVID-19 Response (Taxation and Social Assistance Urgent Measures) Act 2020 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Inland Revenue Department and the Ministry of Social Development.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 219](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS421614)
