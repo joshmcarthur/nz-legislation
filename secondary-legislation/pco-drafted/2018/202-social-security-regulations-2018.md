@@ -10,9 +10,9 @@ gazetted: "2018-10-18"
 
 # Social Security Regulations 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2018/202-social-security-regulations-2018.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2018/202/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 March 2021
 
 Patsy Reddy, Governor-General
 
@@ -4069,11 +4069,7 @@ MSD may, under [section 334](../../../act/public/2018/32-social-security-act-201
 - (c) the beneficiary resides in, or is present in and cannot reasonably leave, an area in respect of which a state of local emergency or state of national emergency is in force under [Part 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002:
 - (d) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by an outbreak of a quarantinable disease in respect of which an epidemic notice has been given, and is in force, under [section 5(1)](../../../act/public/2006/85-epidemic-preparedness-act-2006.md#DLM404483) of the Epidemic Preparedness Act 2006:
 - (e) the beneficiary resides in, or is present in and cannot reasonably leave, an area that is or may be affected by any exceptional circumstances other than those prescribed by paragraphs (c) and (d):
-- (f) the beneficiary’s specified benefit expires in the period—
-  - (i) starting on the day that is the earlier of—
-    - (A) the day on which the Epidemic Preparedness (COVID-19) Notice 2020 expires or is revoked; and
-    - (B) 24 September 2020; and
-  - (ii) ending on the close of 29 March 2021.
+- (f) *\[Revoked\]*
 
 SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/251-social-security-expiry-and-re-grant-of-specified-benefits-regulations-2013.md)
 
@@ -4081,7 +4077,7 @@ SR 2013/251 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 - Regulation 189(d): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
 - Regulation 189(e): inserted, on 30 March 2020, by [regulation 5](../2020/53-social-security-covid-19temporary-additional-support-and-expiry-and-regrant-of.md#LMS328722) of the Social Security (COVID-19—Temporary Additional Support and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/53).
-- Regulation 189(f): inserted, on 10 August 2020, by [regulation 6](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379818) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
+- Regulation 189(f): revoked, on 30 March 2021, by [regulation 7](../2020/179-social-security-covid-19-recoveryexemption-from-stand-down-and-expiry-and.md#LMS379819) of the Social Security (COVID-19 Recovery—Exemption from Stand Down, and Expiry and Regrant of Benefits) Amendment Regulations 2020 (LI 2020/179).
 
 </details>
 
