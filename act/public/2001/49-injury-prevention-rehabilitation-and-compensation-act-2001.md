@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2020-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2020
+**Version as at:** 30 March 2021
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -614,7 +614,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 
 (1) **Earnings as an employee**, in relation to any person and any tax year, does not include—
 
-- (a) any income-tested benefit, veteran's pension, New Zealand superannuation, or schedular payment; or
+- (a) any main benefit, veteran's pension, New Zealand superannuation, or schedular payment; or
 - (aa) any parental leave payments paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987; or
 - (ab) any payment paid under the [Compensation for Live Organ Donors Act 2016](../2016/96-compensation-for-live-organ-donors-act-2016.md#DLM4297824); or
 - (b) any student allowance established in accordance with regulations made under [section 645](../2020/38-education-and-training-act-2020.md#LMS202230) of the Education and Training Act 2020; or
@@ -629,13 +629,14 @@ irrespective of whether or not the particular person qualifies for New Zealand s
   - (ii) section DF 8A or section DF 8B of the Income Tax Act 1994 or [section DC 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 or [section DC 3](../2007/97-income-tax-act-2007.md#DLM1513762) of the Income Tax Act 2007:
   - (iii) [sections FB 11](../2007/97-income-tax-act-2007.md#DLM1516349) and [FB 12](../2007/97-income-tax-act-2007.md#DLM1516351) of the Income Tax Act 2007.
 
-(2) In this section, **income-tested benefit**, **veteran's pension**, **New Zealand superannuation**, and **schedular payment** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
+(2) In this section, **main benefit**, **veteran's pension**, **New Zealand superannuation**, and **schedular payment** have the same meanings as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
 
 1998 No 114 s 19
 
 <details><summary>Amendment history</summary>
 
 - Section 11(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 11(1)(a): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(1)(a): amended, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 11(1)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(aa): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -650,6 +651,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 11(1)(h)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(h)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 11(1)(h)(iii): substituted, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 11(2): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Section 11(2): amended, on 2 September 2013, by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Section 11(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -13685,6 +13687,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696)
 
 Education and Training Act 2020 (2020 No 38): [section 668](../2020/38-education-and-training-act-2020.md#LMS367713)
 
