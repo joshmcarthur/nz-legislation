@@ -10,9 +10,9 @@ gazetted: "2019-12-19"
 
 # Misuse of Drugs (Medicinal Cannabis) Regulations 2019
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2020-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2019/321/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2020
+**Version as at:** 30 March 2021
 
 Patsy Reddy, Governor-General
 
@@ -1422,10 +1422,11 @@ After [regulation 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 - (a) that, at the commencement of these regulations, has been imported into New Zealand by the holder of a licence to import controlled drugs issued under the [Misuse of Drugs Regulations 1977](../1977/37-misuse-of-drugs-regulations-1977.md#DLM54839); and
 - (b) for which that licence holder has applied for a medicinal cannabis licence for a supply activity no later than 30 days after the commencement of these regulations.
 
-(2) The minimum quality standard does not apply to any of that product of the licence holder until 1 April 2021.
+(2) The minimum quality standard does not apply to any of that product of the licence holder until 1 October 2021.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1(2): amended, on 30 March 2021, by [regulation 4](../2021/43-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2021.md#LMS459236) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2021 (LI 2021/43).
 - Schedule 1 clause 1(2): amended, on 30 September 2020, by [regulation 4](../2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md#LMS409265) of the Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2020 (LI 2020/261).
 
 </details>
@@ -1470,5 +1471,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2021](../2021/43-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2021.md#LMS459229) (LI 2021/43)
 
 [Misuse of Drugs (Medicinal Cannabis) Amendment Regulations 2020](../2020/261-misuse-of-drugs-medicinal-cannabis-amendment-regulations-2020.md#LMS409258) (LI 2020/261)
