@@ -9,9 +9,9 @@ assent: "2018-09-28"
 
 # Social Security Act 2018
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-02-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2018/32-social-security-act-2018.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2018/32-social-security-act-2018.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2018/32-social-security-act-2018.md) · [Official version](https://www.legislation.govt.nz/act/public/2018/32/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 February 2021
+**Version as at:** 30 March 2021
 
 **Assent:** 28 September 2018
 
@@ -6041,12 +6041,13 @@ If an instalment of a benefit is payable after the beneficiary’s death, that i
 
 In this section and [sections 350 to 352](#DLM6783843),—
 
-**income-tested benefit** has the same meaning as in whichever of the following apply:
+**main benefit** means any of the following:
 
-- (a) section 2 of the Income Tax Act 1976; or
-- (b) section OB 1 of the Income Tax Act 1994; or
-- (c) [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004; or
-- (d) [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
+- (a) a main benefit as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007:
+- (b) an income-tested benefit, as that term is defined in whichever of the following apply:
+  - (i) section 2 of the Income Tax Act 1976; or
+  - (ii) section OB 1 of the Income Tax Act 1994; or
+  - (iii) [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004
 
 **source deduction payment** means a payment that is—
 
@@ -6066,17 +6067,31 @@ In this section and [sections 350 to 352](#DLM6783843),—
 
 1964 No 136 [s 83A(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 349 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 349 **main benefit**: inserted, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
+
 <a id="DLM6783843"></a>
 
-#### 350 MSD may pay tax on income-tested benefit other than by tax deduction from source deduction payment
+#### 350 MSD may pay tax on main benefit other than by tax deduction from source deduction payment
 
-(1) This section applies to a source deduction payment that is an instalment or a payment of an income-tested benefit.
+(1) This section applies to a source deduction payment that is an instalment or a payment of a main benefit.
 
 (2) MSD may, instead of making a tax deduction from the source deduction payment, pay to the Commissioner of Inland Revenue, at a time the Commissioner determines in consultation with MSD, an amount for income tax payable on that payment, that is calculated under subsection (3).
 
 (3) The amount for income tax payable on a source deduction payment is the amount of the tax deduction that would be made, at the rate determined under the appropriate specified provision, if the payment were increased by an amount that, after the tax deduction were made, would result in an amount equal to the source deduction payment.
 
 1964 No 136 [s 83A(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 350 heading: amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+- Section 350(1): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 <a id="DLM6783844"></a>
 
@@ -6097,7 +6112,7 @@ An amount for income tax paid by MSD to the Commissioner under [section 350(2)](
 
 #### 352 Recovery amount paid in excess of amount properly payable
 
-(1) This section applies if, as a result of the review, suspension, or cancellation of an income-tested benefit, MSD determines that an amount for tax on the benefit has been paid under [section 350(2)](#DLM6783843) to the Commissioner in excess of the amount that is properly payable under section 350(2).
+(1) This section applies if, as a result of the review, suspension, or cancellation of a main benefit, MSD determines that an amount for tax on the benefit has been paid under [section 350(2)](#DLM6783843) to the Commissioner in excess of the amount that is properly payable under section 350(2).
 
 (2) MSD cannot recover the excess amount under regulations made under [section 444](#DLM6784017), but may recover that amount by—
 
@@ -6105,6 +6120,12 @@ An amount for income tax paid by MSD to the Commissioner under [section 350(2)](
 - (b) making other arrangements for its refund that are agreed with the Commissioner.
 
 1964 No 136 [s 83A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 352(1): amended, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
+
+</details>
 
 ### Debts and deductions
 
@@ -9919,8 +9940,6 @@ In this Act, unless the context otherwise requires,—
 
 **Income Test 4** means that the applicable rate of benefit must be reduced by 35 cents for every $1 of the total income of the beneficiary and the beneficiary’s spouse or partner that is more than $90 a week
 
-**income-tested benefit** is defined in [section 349](#DLM6783836) for the purposes of [sections 349](#DLM6783836), [350](#DLM6783843), [351](#DLM6783844), and [352](#DLM6783845)
-
 **institution for the treatment of alcoholism or drug addiction** is defined in [section 208(3)](#DLM6783550) for the purposes of section 208(1)
 
 **institutional care** is defined in [section 40(3)](#DLM6783188) for the purposes of [subpart 4](#DLM6783173) of Part 2 (supported living payment)
@@ -9931,15 +9950,17 @@ In this Act, unless the context otherwise requires,—
 
 **living with a parent** is defined in clause 8 of, for the purposes of clause 1(a)(i) of, [Part 1](#DLM6784850) of Schedule 4 (rates of jobseeker support)
 
-**main benefit under this Act** or **main benefit**, means a benefit under this Act that is—
+**main benefit under this Act** or **main benefit**,—
 
-- (a) jobseeker support; or
-- (b) sole parent support; or
-- (c) a supported living payment on the ground of restricted work capacity or total blindness, under [section 34](#DLM6783175); or
-- (d) a supported living payment on the ground of caring for another person, under [section 40](#DLM6783188); or
-- (e) a youth payment; or
-- (f) a young parent payment; or
-- (g) an emergency benefit
+- (a) means a benefit under this Act that is—
+  - (i) jobseeker support; or
+  - (ii) sole parent support; or
+  - (iii) a supported living payment on the ground of restricted work capacity or total blindness, under [section 34](#DLM6783175); or
+  - (iv) a supported living payment on the ground of caring for another person, under [section 40](#DLM6783188); or
+  - (v) a youth payment; or
+  - (vi) a young parent payment; or
+  - (vii) an emergency benefit:
+- (b) is defined in [section 349](#DLM6783836) for the purposes of sections 349 to 352
 
 **maintenance debt** is defined in [clause 49](#DLM6784351) of Schedule 1 for the purposes of that clause
 
@@ -10384,7 +10405,9 @@ The person’s obligation under section 147(1) to undertake and pass a drug test
 - Schedule 2 **Income Test 3** paragraph (a): amended, on 1 April 2020, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 3** paragraph (b): amended, on 1 April 2020, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
 - Schedule 2 **Income Test 4**: amended, on 1 April 2020, by [clause 3(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2020/14-social-security-definitions-of-income-test-1-income-test-2-income-test-3-and.md) of the Social Security (Definitions of Income Test 1, Income Test 2, Income Test 3, and Income Test 4) Order 2020 (LI 2020/14).
+- Schedule 2 **income-tested benefit**: repealed, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **information-matching programme**: repealed, on 1 December 2020, by [section 217](../2020/31-privacy-act-2020.md#LMS23706) of the Privacy Act 2020 (2020 No 31).
+- Schedule 2 **main benefit under this Act** or **main benefit**: replaced, on 30 March 2021, by [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696) of the Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8).
 - Schedule 2 **MSD** paragraph (b)(ii): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
 - Schedule 2 **NCEA level 2**: amended, on 1 August 2020, by [section 668](../2020/38-education-and-training-act-2020.md#LMS367713) of the Education and Training Act 2020 (2020 No 38).
 - Schedule 2 **responsible department** paragraph (b): amended, on 7 August 2020, by [section 135](../2020/40-public-service-act-2020.md#LMS176959) of the Public Service Act 2020 (2020 No 40).
@@ -14838,6 +14861,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2020–21, Feasibility Expenditure, and Remedial Matters) Act 2021 (2021 No 8): [section 142](../2021/8-taxation-annual-rates-for-202021-feasibility-expenditure-and-remedial-matters.md#LMS352696)
 
 Public Service Act 2020 (2020 No 40): [section 135](../2020/40-public-service-act-2020.md#LMS176959)
 
