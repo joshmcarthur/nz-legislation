@@ -10,9 +10,9 @@ gazetted: "1984-06-07"
 
 # Medicines Regulations 1984
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2020-11-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1984/143/en/2021-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 November 2020
+**Version as at:** 30 March 2021
 
 David Beattie, Governor-General
 
@@ -224,13 +224,14 @@ whether natural or synthetic, that is intended for diagnostic, prophylactic, or 
 
 (3) Subclause (4) applies to a CBD product of a type that, at the commencement of this regulation, has been imported into New Zealand by the holder of a licence issued under the [Medicines Act 1981](../../../act/public/1981/118-medicines-act-1981.md#DLM53789).
 
-(4) The minimum quality standard does not apply to any of that product of the licence holder until 1 April 2021.
+(4) The minimum quality standard does not apply to any of that product of the licence holder until 1 October 2021.
 
 (5) In this regulation, **CBD product** has the meaning given by [section 2A](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#LMS148483) of the Misuse of Drugs Act 1975.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 4A: inserted, on 1 April 2020, by [regulation 84](../2019/321-misuse-of-drugs-medicinal-cannabis-regulations-2019.md#LMS288165) of the Misuse of Drugs (Medicinal Cannabis) Regulations 2019 (LI 2019/321).
+- Regulation 4A(4): amended, on 30 March 2021, by [regulation 4](../2020/262-medicines-amendment-regulations-2020.md#LMS409247) of the Medicines Amendment Regulations 2021 (LI 2021/44).
 - Regulation 4A(4): amended, on 30 September 2020, by [regulation 4](../2020/262-medicines-amendment-regulations-2020.md#LMS409247) of the Medicines Amendment Regulations 2020 (LI 2020/262).
 
 </details>
@@ -5503,6 +5504,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Medicines Amendment Regulations 2021](../2021/44-medicines-amendment-regulations-2021.md#LMS459250) (LI 2021/44)
 
 [Medicines Amendment Regulations 2020](../2020/262-medicines-amendment-regulations-2020.md#LMS409240) (LI 2020/262)
 
